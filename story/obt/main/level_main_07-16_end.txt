@@ -1,0 +1,745 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 
+[stopmusic]
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_chercen_2",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[playMusic(intro="$exciting_intro", key="$exciting_loop", volume=0.4)]
+[Character]
+[Dialog]
+[PlaySound(key="$d_gen_walk_n")]
+[Character(name="avg_npc_025_1",fadetime=1,block=true)]
+[delay(time=3)]
+[Character(name="char_003_kalts_1#3")]
+[name="Kal'tsit"]  Mon3tr, resisti!
+[Character]
+[name="Mon3tr"]  (Stridio)
+[Character(name="char_003_kalts_1#3")]
+[name="Kal'tsit"]  Cecchini, continuate a martellargli il torso: la sua armatura è già gravemente danneggiata. Incantatori, tenete a bada gli altri guerriglieri, non lasciate che si intromettano.
+[Dialog]
+[PlaySound(key="$d_gen_walk_n")]
+[Character(name="avg_npc_025_1")]
+[delay(time=2)]
+[Character]
+[name="Mon3tr"]  (Gemito)
+[Character(name="char_003_kalts_1#3")]
+[name="Kal'tsit"]  Indietro, Mon3tr, nel corpo a corpo non hai nessun vantaggio! Ormai non riesci più a fermarne l'avanzata!
+[Character(name="avg_npc_042")]
+[name="Rosmontis"]  La spada mi sta sfuggendo! Lui… anche quando provo ad afferrarlo direttamente, non riesco a controllarlo. È come cercare di trattenere una frana…
+[Character(name="char_003_kalts_1#3")]
+[name="Kal'tsit"]  Concentra l'energia in un fascio… stringilo. Ancora, stringilo fino a farne una linea, e puntalo dritto al suo cuore!
+[Character]
+[name="Mon3tr"]  (Urlo lacerante)
+[Character(name="char_003_kalts_1#3")]
+[name="Kal'tsit"]  Fuoco. Adesso!
+[Dialog]
+[Character(name="avg_npc_025_1")]
+[playsound(key="$p_imp_blunt_h")]
+[PlaySound(key="$d_sp_ballista")]
+[Blocker(a=1, r=0.95, g=0.95, b=0.95, fadetime=0.2, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.25, block=true)]
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[delay(time=2)]
+[name="Patriot"]  ——
+[Character]
+[name="Mon3tr"]  (Ringhio sordo)
+[Character(name="char_003_kalts_1#3")]
+[name="Kal'tsit"]  Nemmeno questo basta a mettere fuori uso il suo corpo…
+[Dialog]
+[Decision(options="Perché non riusciamo ad avere la meglio…!", values="1")]
+[Predicate(references="1")]
+[Character(name="char_003_kalts_1#3")]
+[name="Kal'tsit"]  “Ogni battaglia è una lotta all'ultimo sangue, in ogni battaglia si mette in gioco la vita, perché la vita torna al sangue della stirpe, e vivrà per sempre nel corpo di un altro…”
+[name="Kal'tsit"]  Guardie, non mollate… No, ritiratevi. Anche il suo corpo può scatenare il rito del “cannibalismo”: lui stesso è un gigantesco congegno di stregoneria…
+[name="Kal'tsit"]  Buldrokkas'tee, molti Sarkaz non vorrebbero vedere un Wendigo come te sacrificarsi inutilmente.
+[PlaySound(key="$d_gen_walk_n")]
+[Character(name="avg_npc_025_1")]
+[name="Patriot"]  No. Come potrei, sacrificarmi?
+[name="Patriot"]  Posso ancora muovermi. Posso ancora, uccidervi.
+[name="Patriot"]  Il mio corpo, obbedisce ancora, ai miei ordini.
+[name="Patriot"]  Non ho ancora patito fino in fondo, il dolore… la rabbia, il rimpianto.
+[name="Patriot"]  Basta questo? Davvero, basta questo?
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]  Signor Buldrokkas'tee… si fermi, la prego… si fermi! Continuare a combattere è solo una tortura!
+[PlaySound(key="$d_gen_walk_n")]
+[Character(name="avg_npc_025_1")]
+[name="Patriot"]  Un guerriero.
+[name="Patriot"]  Un guerriero, deve portare sulle spalle, tutti i morti.
+[name="Patriot"]  Io porto, il loro dolore, il loro odio, il loro silenzio.
+[name="Patriot"]  Se io, mi fermo…
+[name="Patriot"]  saranno morti, per niente.
+[name="Patriot"]  Tortura? Siete voi, a doverla sentire.
+[name="Patriot"]  Voi, non potete battermi.
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]  Ngh…
+[stopmusic(fadetime=3)]
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[cameraEffect(effect="Grayscale", keep=true, amount=1, fadetime=0)]
+[Background(image="bg_indoor_u",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[playMusic(intro="$loneliness_intro", key="$loneliness_loop", volume=0.4)]
+[name="Moglie"]  Mio caro… non sia triste.
+[name="Moglie"]  Non vuole risposarsi? Non faccia così, mio caro…
+[name="Moglie"]  Ah, ma tanto non darà retta a queste mie chiacchiere. È testardo come un sasso: quando mai sono riuscita a convincerla di qualcosa?
+[name="Moglie"]  Continuerà a combattere, vero?
+[name="Moglie"]  Me lo prometta, Buldrokkas'tee, me lo prometta. Non muoia in battaglia.
+[name="Moglie"]  Desidero soltanto che non soffra più. Ci pensi: quando me ne sarò andata, qui avrà ancora accanto la nostra famiglia. Guardi, il piccolo Gro…
+[name="Moglie"]  Il suo visino mentre dorme… che faccino adorabile.
+[name="Moglie"]  Quelle due piccole corna rosse, che non si sono ancora indurite…
+[name="Moglie"]  Questa è la vita. È la continuazione della mia vita. I figli sono la continuazione della vita di tutti, su questa terra.
+[name="Moglie"]  So che non mi mangerà. Detesta le tradizioni dei Wendigo.
+[name="Moglie"]  Eppure, quanto vorrei scorrere per sempre nella sua vita.
+[name="Moglie"]  Ma del resto, la vita… non muore mai.
+[name="Moglie"]  Si sta consumando. Tutto questo dolore finirà per distruggerla. Il nostro bambino avrà ancora bisogno delle sue cure: se resta qui a tormentarsi, si rovinerà.
+[name="Moglie"]  …No, Buldrokkas'tee. Lei non è un mostro a sangue freddo.
+[name="Moglie"]  Il suo amore per me è sincero. Persino una donna come me, capace solo di detestare il prossimo, le ha voluto bene altrettanto.
+[name="Moglie"]  È sorpreso… La prego, non lo sia. Io la amo, così come lei ha amato me, con tanta generosità e tanto calore.
+[name="Moglie"]  Buldrokkas'tee, amore mio… la famiglia che avrà in futuro sarà anche la mia famiglia.
+[name="Moglie"]  È così che la amo.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[cameraEffect(effect="Grayscale", keep=true, amount=0, fadetime=0)]
+[Background(image="bg_black",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[name="Patriot"]  Helen. Non merito il tuo amore.
+[name="Patriot"]  Non ho saputo proteggerti. E non ho saputo, mantenere il giuramento.
+[name="Patriot"]  La mia famiglia, non sono riuscito, a proteggerne nessuno.
+[name="Patriot"]  L'amore… non lo merito.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_chercen_2",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="avg_npc_025_1")]
+[name="Patriot"]  Chi godeva di fiducia, ha tradito la promessa.
+[name="Patriot"]  Chi ha tradito la promessa, è ancora vivo. Eppure, la promessa, resta.
+[name="Patriot"]  Perché nella promessa, c'è anche il rimorso.
+[Character(name="avg_npc_042")]
+[name="Rosmontis"]  ……
+[Character(name="avg_npc_025_1")]
+[name="Patriot"]  Non solo, i morti. Feline, il tuo rimorso, dov'è?
+[Character(name="avg_npc_042")]
+[name="Rosmontis"]  Io…
+[Character(name="avg_npc_025_1")]
+[name="Patriot"]  Devi portarlo, sulle spalle, e andare avanti.
+[name="Patriot"]  La gente di questa città. Gli infetti di Ursus. Chi, su questa terra, ha perso i genitori. Chi, su questa terra, ha genitori che hanno sbagliato.
+[name="Patriot"]  Qualcuno, li porterà tutti.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[cameraEffect(effect="Grayscale", keep=true, amount=1, fadetime=0)]
+[Background(image="bg_cherbefore_1",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[name="Figlio"]  Padre, ti scongiuro! Non stare più, non stare più dalla parte dell'Impero!
+[name="Figlio"]  Ordini? Gli ordini dell'Impero sono una barzelletta!
+[name="Figlio"]  No, scusami, padre… non ti stavo deridendo. No. Non lo farei mai.
+[name="Figlio"]  Ma le leggi dell'Impero sono un inganno crudele teso a tutti noi.
+[name="Figlio"]  Il mio amico Hector è stato bastonato a morte sul ponte, solo perché avevano scoperto che aveva l'oripatia!
+[name="Figlio"]  Anche a te piacevano le sue poesie, no? Non le recitavi forse ad alta voce la sera, fino a piangere di gioia?
+[name="Figlio"]  È morto! Si è incamminato sulla via buia della morte, ci ha lasciati per sempre, e non tornerà mai più!
+[name="Figlio"]  Era un poeta: a parte la letteratura, nessuno aveva il diritto di farlo morire!
+[name="Figlio"]  La cosiddetta legge dell'Impero sugli infetti è solo un malvivente che ci ha fatto irruzione nel cuore!
+[name="Figlio"]  Una morte così… guardala, la morte di un infetto! Toglie la dignità sia a chi la dà sia a chi la riceve!
+[name="Figlio"]  I soldati dell'Impero ricevono i favori dell'imperatore per azioni così indegne? È assurdo!
+[name="Figlio"]  Tu, che vieni da Kazdel, che sei cresciuto con quei Sarkaz infetti… tu puoi capire anche noi infetti di Ursus, ne sono sicuro!
+[name="Figlio"]  …Perché te ne importa così poco? Hai il cuore di ferro anche tu? O forse, visto che sei un Sarkaz che non è stato contagiato, non provi nemmeno un briciolo di compassione?
+[name="Figlio"]  Noi Sarkaz… chi rischia di ammalarsi di oripatia più di noi Sarkaz?
+[name="Figlio"]  E allora, quando qualcuno di noi si ammalerà, capirai quanto è ridicola un'accusa del genere!
+[name="Figlio"]  Forse solo allora lascerai la strada di sangue che percorri adesso, e prenderai la via ampia della pietà!
+[name="Figlio"]  Padre… basta, lasciamo stare! Tu sei Buldrokkas'tee, dopotutto! L'oripatia non tormenterà mai un soldato forte come te, e allora non le resterà che arrampicarsi su di me!
+[name="Figlio"]  E quando se ne starà acquattata sul mio cadavere a riderti in faccia, solo allora capirai il tuo errore!
+[name="Figlio"]  Non fare in modo di doverti pentire, padre!
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[cameraEffect(effect="Grayscale", keep=true, amount=0, fadetime=0)]
+[Background(image="bg_black",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[name="Patriot"]  …Grrovae'zeeal, eri innocente. Non avevi alcuna colpa.
+[name="Patriot"]  L'infetto, ero io. E chi l'ha nascosto, ero io.
+[name="Patriot"]  Tuo padre, aveva occhi ma era cieco. Tuo padre, non ha saputo, prendere la strada giusta.
+[name="Patriot"]  Io… me ne pento.
+[name="Patriot"]  Me ne pento, davvero.
+[name="Patriot"]  Figlio mio… tuo padre ti ha ucciso, e tuo padre, ti ha lasciato morire per niente.
+[name="Patriot"]  Tuo padre… non merita, di essere tuo padre.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_chercen_2",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="avg_npc_025_1")]
+[name="Patriot"]  Se smetto di combattere, li tradisco.
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]  Sempre di più… vedo… sempre di più.
+[name="Amiya"]  Signor Patriot… così tanti, così tanti rimpianti… e non ne ha mai parlato? Non si è mai confidato con nessuno?
+[Character(name="avg_npc_025_1")]
+[name="Patriot"]  ……
+[name="Patriot"]  I miei rimpianti, posso sopportarli, solo io.
+[Character(name="char_003_kalts_1#3")]
+[name="Kal'tsit"]  Mon3tr, stagli lontano!
+[Character(name="avg_npc_025_1")]
+[name="Patriot"]  Mi chiedo, perché, una persona come Sua Altezza, abbia fatto, una fine simile.
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  ——
+[Character(name="avg_npc_025_1")]
+[name="Patriot"]  Lei non mi risponderà. La morte di Sua Altezza, ancora oggi, è avvolta nel mistero.
+[name="Patriot"]  Ma io so, che non è mai fuggita. Dal principio alla fine, ha affrontato tutto, con un sorriso.
+[name="Patriot"]  Se smetto di combattere, ogni resistenza, perde senso. Se smetto di combattere, è una fuga.
+[name="Patriot"]  Non posso fermarmi.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[cameraEffect(effect="Grayscale", keep=true, amount=1, fadetime=0)]
+[Background(image="bg_snow_2",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[name="Figlia"]  Noi non siamo parenti di sangue, vero? È un po' strano continuare a chiamarti papà.
+[name="Figlia"]  …Non hai una bella cera, sai?
+[name="Figlia"]  Non è vero! Non è mica perché… perché i miei fratelli e le mie sorelle hanno paura di me!
+[name="Figlia"]  Ehi, ehi, ce l'hai un'idea? Un modo perché non mi stiano alla larga per colpa tua?
+[name="Figlia"]  Se ce l'hai, ti chiamo pure papà!
+[name="Figlia"]  Eh? Ricatto? Che vuol dire quella parola? Non me l'hai ancora insegnata.
+[name="Figlia"]  Uffa, dici sempre che mio fratello impara tutto in fretta, mentre io devo andare passo passo… E adesso dov'è, mio fratello?
+[name="Figlia"]  Eh, eh?! Perché mi abbracci così all'improvviso?! Ti congelerai!
+[name="Figlia"]  …Stai piangendo? Mi sembra che mi sia caduta dell'acqua sulla spalla…
+[name="Figlia"]  No? Tutti dicono che papà non ha né sangue né lacrime: vuol dire che papà non piange mai?
+[name="Figlia"]  Però papà piange, eccome…
+[name="Figlia"]  …Prima dicevo tanto per dire, tanto per dire! Papà piange perché il freddo gli fa troppo male?
+[name="Figlia"]  Papà, papà! Non dirò più cose come prima, e poi, quando sarò grande, quando sarò grande… quando sarò grande ti preparerò di sicuro una medicina che non ti fa più congelare!
+[name="Figlia"]  Così non piangerai più dal dolore, vero? Crescerò prestissimo, vedrai!
+[name="Figlia"]  Famiglia?
+[name="Figlia"]  Ah, vuoi dire che i miei fratelli e le mie sorelle, e io e te, siamo tutti una famiglia? Anche mio fratello che non è qui?
+[name="Figlia"]  Mmh… allora papà è il papà di tutti!
+[name="Figlia"]  Anch'io imparerò da papà, vendicherò la nonna e ucciderò tutti quelli che ci fanno del male!
+[name="Figlia"]  Non devo dirlo?
+[name="Figlia"]  Perché?! Papà li ammazza tutti i giorni, quei cattivi!
+[name="Figlia"]  …Che vuol dire che non vuoi che diventi come te? Papà non è buono?
+[name="Figlia"]  Perché anche papà sarebbe cattivo?! Non capisco, spiegamelo! Come fa papà a essere cattivo!
+[name="Figlia"]  Odio papà. Lo odio!
+[name="Figlia"]  …Se non imparo da papà, posso andare in città?
+[name="Figlia"]  Papà… dici che possiamo andarci davvero, in città?
+[name="Figlia"]  Quelle dita di zucchero di cui parlavi… sono buone davvero?
+[name="Figlia"]  Se per mangiarle non devo diventare come papà… mmh…!
+[name="Figlia"]  Non capisco.
+[name="Figlia"]  Papà…
+[name="Figlia"]  Secondo me, comunque vada, posso essere buona o cattiva, mi va bene uguale.
+[name="Figlia"]  Basta che io stia sempre con papà, e con i miei fratelli e le mie sorelle… sempre insieme.
+[name="Figlia"]  Papà è la mia famiglia. Lo so: papà è il migliore di tutta la mia famiglia.
+[name="Figlia"]  Ovvio, al secondo posto c'è… al terzo c'è…
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background]
+[cameraEffect(effect="Grayscale", keep=true, amount=0, fadetime=0)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[name="Patriot"]  Yelena… Yelena… figlia mia.
+[name="Patriot"]  Figlia mia… tuo padre, non è riuscito, a fare niente, per te.
+[name="Patriot"]  Non ho fatto, niente.
+[name="Patriot"]  Ti devo, troppo.
+[name="Patriot"]  Troppo.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_chercen_2",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]  ……
+[name="Amiya"]  Troppo, davvero troppo…
+[Character(name="avg_npc_025_1")]
+[name="Patriot"]  Ragazza Cautus. Tu sei, la leader di Rhodes Island.
+[name="Patriot"]  Che cos'hai, di speciale?
+[name="Patriot"]  Uno dei vostri, mi ha parlato di te.
+[name="Patriot"]  I vostri guerrieri, sono eccellenti. Ma essere eccellenti, non basta, a non morire.
+[name="Patriot"]  Che altro hai, che mi mostri, il tuo valore?
+[name="Patriot"]  Vuoi fermare, la città nucleo, e non riesci, a battermi?
+[Character(name="avg_npc_042")]
+[name="Rosmontis"]  Non toccare Amiya!
+[Dialog]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[PlaySound(key="$e_skill_skulsrsword", volume=0.9)]
+[Blocker(a=0, fadetime=2, block=false)]
+[CameraShake(duration=0.2, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[PlaySound(key="$e_skill_skulsrsword", volume=0.9)]
+[Blocker(a=0, fadetime=2, block=false)]
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[PlaySound(key="$e_skill_skulsrsword", volume=0.9)]
+[Blocker(a=0, fadetime=2, block=false)]
+[CameraShake(duration=0.5, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[delay(time=1)]
+[name="Rosmontis"]  Una, due, tre… e la quarta!
+[Character]
+[Dialog]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[PlaySound(key="$e_skill_skulsrsword", volume=0.9)]
+[Blocker(a=0, fadetime=2, block=false)]
+[CameraShake(duration=0.5, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[delay(time=0.4)]
+[playsound(key="$p_imp_blunt_h")]
+[PlaySound(key="$d_sp_ballista")]
+[Blocker(a=1, r=0.95, g=0.95, b=0.95, fadetime=0.2, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.25, block=true)]
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[stopmusic(fadetime=3)]
+[delay(time=3)]
+Lo scudo, in frantumi.
+L'alabarda, spezzata.
+Il mostro gigantesco non si ferma.
+[Character(name="avg_npc_025_1")]
+[CameraShake(duration=0.4, xstrength=0, ystrength=8, vibrato=30, randomness=30, fadeout=true, block=false)]
+[name="Patriot"]  Heh.
+[name="Patriot"]  Sei riuscita, a trapassare l'armatura. Quest'armatura, è arrivata finalmente al limite.
+[Character(name="avg_npc_042")]
+[name="Rosmontis"]  …Non riuscirai a liberarti…!
+[Character(name="avg_npc_025_1")]
+[name="Patriot"]  Feline, sei forte. Sei una minaccia, per me.
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  Aspetti, signor Patriot.
+[Character(name="avg_npc_025_1")]
+[name="Patriot"]  Sono a soli, dieci passi da te. Non c'è più niente, da aspettare.
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  È già al limite, lo so.
+[name="Amiya"]  Perché dopotutto lei non è come la signorina FrostNova: non è un incantatore…
+[Dialog]
+[Character]
+[PlaySound(key="$p_skill_spiritexplo", volume=1)]
+[delay(time=0.4)]
+[CameraShake(duration=1, xstrength=10, ystrength=8, vibrato=20, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.2, block=true)]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0.25, block=true)]
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  E allora basta già questo colpo.
+[name="Amiya"]  In queste Arti c'è… tutto quello che ho visto. Tutto quello che ho visto in lei.
+[name="Amiya"]  …Ora basta, signor Patriot.
+[Dialog]
+[Character]
+[Blocker(a=0.2, r=0, g=0, b=0, fadetime=1, block=true)]
+Basta così.
+[Character]
+[Dialog]
+[playMusic(intro="$patriot_intro", key="$patriot_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="avg_npc_025_1")]
+[CameraShake(duration=0.4, xstrength=0, ystrength=8, vibrato=30, randomness=30, fadeout=true, block=false)]
+[name="Patriot"]  Com'è… possibile… cos'è… questo?
+[name="Patriot"]  Questo colpo, è preciso.
+[name="Patriot"]  Non riesco, a fare un altro passo.
+[Character(name="char_003_kalts_1#3")]
+[name="Kal'tsit"]  …Tutte le ferite si sono sommate, fino al limite.
+[name="Kal'tsit"]  Buldrokkas'tee…
+[Character(name="avg_npc_025_1")]
+[name="Patriot"]  (Volevo, sconfiggervi, e poi far uccidere Talulah, dalla guerriglia, a vostro nome.)
+[name="Patriot"]  (Ora, non serve più. Avete vinto, ne avete pieno diritto. Andate a uccidere, Talulah.)
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]  (Signor… Patriot?)
+[Character(name="avg_npc_025_1")]
+[name="Patriot"]  (Come potrei permettere, che gli infetti, siano usati, da chi rende schiavi gli altri?)
+[name="Patriot"]  (La mia vita, prendetela e usatela. È il bottino, dei vincitori.)
+[name="Patriot"]  Voi, avete vinto.
+[name="Patriot"]  Mia signora, questo, lo prenda, per favore.
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  —Che cos'è?
+[Character(name="avg_npc_025_1")]
+[name="Patriot"]  La chiave, per fermare Chernobog.
+[name="Patriot"]  Se andate, al ponte di comando… dovete portarla con voi.
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]  Signor Patriot, lei… solo per…
+[name="Amiya"]  Ngh…
+[Character(name="avg_npc_025_1")]
+[name="Patriot"]  No.
+[name="Patriot"]  Intendevo davvero, uccidervi.
+[name="Patriot"]  Ma ora, mi avete battuto. Ve la siete meritata.
+[Decision(options="Perché arrivare fino a questo punto?", values="1")]
+[Predicate(references="1")]
+[name="Patriot"]  Perché non mi fido di voi.
+[name="Patriot"]  Credo soltanto, all'esito della guerra.
+[name="Patriot"]  Mia figlia, era solo ingenua. Avrebbe concesso, una via d'uscita, e immaginato un finale.
+[name="Patriot"]  Io no. Io aspetto solo, il risultato.
+[name="Patriot"]  E il risultato migliore… è questo.
+[name="Patriot"]  I miei soldati, colti di sorpresa, non hanno dato il massimo. Sono vivi.
+[name="Patriot"]  Solo io… muoio per questo. È una morte, degna.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background(image="bg_corridor",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[name="Operatore di Rhodes Island"]  …Che succede?!
+[name="Operatore di Rhodes Island"]  Closure, la capsula 13 della sala di trattamento biologico, mandami i grafici!
+[name="Operatore di Rhodes Island"]  La temperatura interna della capsula sta salendo alle stelle! L'energia si sta disperdendo all'esterno!
+[name="Operatore di Rhodes Island"]  Aspetta, sta cambiando forma! Dopo quattordici ore di trattamento, come fa a entrare in questa fase?
+[name="Operatore di Rhodes Island"]  PRTS, chi ha usato questa capsula poco fa?
+[name="Operatore di Rhodes Island"]  Dr. {@nickname}? Abbiamo perso degli operatori nella battaglia di Lungmen? Chi c'è in trattamento?
+[name="Operatore di Rhodes Island"]  Cosa?
+[name="Operatore di Rhodes Island"]  Aspetta, parla più piano. Chi hai detto che Dr. {@nickname} ha messo nella capsula?
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_chercen_2",screenadapt="coverall", fadetime=0)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="avg_npc_025_1")]
+[name="Patriot"]  Mia signora!
+[Character(name="char_003_kalts_1",name2="avg_npc_025_1", focus=1)]
+[name="Kal'tsit"]  Ti ascolto, Buldrokkas'tee.
+[Character(name="char_003_kalts_1",name2="avg_npc_025_1", focus=2)]
+[name="Patriot"]  Noi Wendigo, ci siamo esiliati, abbiamo perso tutto.
+[name="Patriot"]  Ma portiamo con noi, le tradizioni dei Sarkaz.
+[name="Patriot"]  Gli antenati, mi hanno plasmato, cresciuto, osservato. Perciò, mi faccia da testimone.
+[Character(name="char_003_kalts_1",name2="avg_npc_025_1", focus=1)]
+[name="Kal'tsit"]  Buldrokkas'tee…
+[name="Kal'tsit"]  …Non so se ne sono all'altezza.
+[Character(name="char_003_kalts_1",name2="avg_npc_025_1", focus=2)]
+[name="Patriot"]  Credo che lei sia, la persona migliore.
+[Character(name="char_003_kalts_1",name2="avg_npc_025_1", focus=1)]
+[name="Kal'tsit"]  ……
+[name="Kal'tsit"]  “…Io qui mi faccio testimone di un Sarkaz. Buldrokkas'tee, Wendigo di Kazdel, in tutta la sua vita non ha mai tradito la carne e il sangue, né ha mai disonorato la sua stirpe.”
+[name="Kal'tsit"]  “Egli lascerà la sua vita nel corpo che giace sotto la luce…”
+[name="Kal'tsit"]  “…e il suo spirito tornerà nel caldo sangue dei Wendigo.”
+[name="Kal'tsit"]  Questa è una maledizione.
+[Character(name="char_003_kalts_1",name2="avg_npc_025_1", focus=2)]
+[name="Patriot"]  Per me, non lo è.
+[name="Patriot"]  Ah— sento… sento che la mia vista, così limpida, comincia ad annebbiarsi.
+[name="Patriot"]  Grazie, mia signora.
+[Character(name="char_003_kalts_1",name2="avg_npc_025_1", focus=1)]
+[name="Kal'tsit"]  Credevo che detestassi queste cose.
+[Character(name="char_003_kalts_1",name2="avg_npc_025_1", focus=2)]
+[name="Patriot"]  Ma io, ormai sono vecchio.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background(image="bg_perimeter",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[Character(name="avg_npc_016")]
+[name="Balestriere fantasma"]  No…
+[name="Balestriere fantasma"]  Dove siamo?
+[Character(name="avg_npc_016", name2="avg_npc_053", focus=2)]
+[name="Guerriero Sarkaz"]  ……
+[Character(name="avg_npc_016", name2="avg_npc_053", focus=1)]
+[name="Balestriere fantasma"]  Ah, dunque è così. Ah.
+[name="Balestriere fantasma"]  Talulah ci ha traditi davvero.
+[name="Balestriere fantasma"]  Credi che ce ne staremo qui ad aspettare la morte?!
+[Character(name="avg_npc_016", name2="avg_npc_053", focus=2)]
+[name="Guerriero Sarkaz"]  Non siete alla nostra altezza.
+[name="Guerriero Sarkaz"]  Se c'è un'altra vita, vendicatevi lì.
+[Character(name="avg_npc_016", name2="avg_npc_053", focus=1)]
+[name="Balestriere fantasma"]  Solo perché sappiamo che moriremo, dovremmo arrenderci?
+[name="Balestriere fantasma"]  Farci ammazzare così da voi, senza motivo, e—
+[Character(name="char_1507_Mephisto_1#2")]
+[name="Mephisto"]  Non uccideteli.
+[Character(name="char_1507_Mephisto_1#2", name2="avg_npc_053", focus=2)]
+[name="Guerriero Sarkaz"]  ……？
+[Character(name="char_1507_Mephisto_1#2", name2="avg_npc_053", focus=1)]
+[name="Mephisto"]  Lasciateli andare.
+[Character(name="char_1507_Mephisto_1#2", name2="avg_npc_053", focus=2)]
+[name="Guerriero Sarkaz"]  Mephisto…?
+[Character(name="char_1507_Mephisto_1#2", name2="avg_npc_053", focus=1)]
+[name="Mephisto"]  Sarkaz, vi darò corpi che non conoscono il dolore. Lasciateli andare.
+[Character(name="char_1507_Mephisto_1#2", name2="avg_npc_053", focus=2)]
+[name="Guerriero Sarkaz"]  Siamo molto più forti del tuo gregge.
+[Character(name="char_1507_Mephisto_1#2", name2="avg_npc_053", focus=1)]
+[name="Mephisto"]  Posso condividere la mia vita con voi: potrete combattere davvero per sempre, senza stancarvi mai.
+[Character(name="char_1507_Mephisto_1#2", name2="avg_npc_053", focus=2)]
+[name="Guerriero Sarkaz"]  …D'accordo.
+[name="Guerriero Sarkaz"]  Ma se escono, devono essere sorvegliati dai miei compagni. Per ora non possiamo ancora disobbedire agli ordini di Talulah.
+[name="Guerriero Sarkaz"]  Voi, balestrieri. Fuori.
+[Character(name="avg_npc_016")]
+[name="Balestriere fantasma"]  Mephisto?!
+[name="Balestriere fantasma"]  (Perché ci salva…? Che Talulah abbia in mente qualche altro piano?)
+[Character(name="char_1507_Mephisto_1#2", name2="avg_npc_053", focus=2)]
+[name="Guerriero Sarkaz"]  Comunque, perché ci tenevi tanto a venire proprio qui?
+[Character(name="char_1507_Mephisto_1#2", name2="avg_npc_053", focus=1)]
+[name="Mephisto"]  …Perché voglio entrare qui dentro. Voglio sapere che segreti nasconde questo posto. Voglio sapere perché Rhodes Island ha portato via una persona proprio da qui.
+[name="Mephisto"]  Perché nelle registrazioni ho visto quella persona uscire da qui.
+[Character(name="char_1507_Mephisto_1#2", name2="avg_npc_016", focus=2)]
+[name="Balestriere fantasma"]  Mephisto…? Perché?
+[Character(name="char_1507_Mephisto_1#2")]
+[name="Mephisto"]  Volete… sentire una canzone?
+[Character(name="char_1507_Mephisto_1#2", name2="avg_npc_016", focus=2)]
+[name="Balestriere fantasma"]  Ma il capitano Faust ha detto, ha detto…
+[Character(name="char_1507_Mephisto_1#2")]
+[name="Mephisto"]  Già, è vero. Non so più cantare.
+[name="Mephisto"]  Mmh, ma posso provarci.
+[name="Mephisto"]  Dovrebbe essere una ninna nanna, credo. Non ricordo chi me l'abbia insegnata… non me lo ricordo.
+[name="Mephisto"]  So solo che qualcuno, nei miei sogni, la canticchiava sempre.
+[Dialog]
+[Character]
+[delay(time=1)]
+Dormite, su, dormite♪
+porcospini di pezza e orsacchiotti…
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background(image="bg_chercen_2",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[Character(name="avg_npc_025_1")]
+[name="Patriot"]  Gli infetti, di Ursus, dove andranno ancora?
+[name="Patriot"]  La notte buia, quante stelle… nasconderà ancora?
+[Character(name="avg_npc_058")]
+[name="Guardia scudata"]  …Capitano, capitano!
+[Character(name="avg_npc_025_1")]
+[name="Patriot"]  Ultimo ordine.
+[Character(name="avg_npc_058")]
+[name="Guardia scudata"]  Capitano…
+[Character(name="avg_npc_025_1")]
+[name="Patriot"]  Continuate a combattere. Continuate a vivere.
+[name="Patriot"]  La vostra strada, potete percorrerla… solo voi.
+[name="Patriot"]  La strada, nasce, solo camminando.
+[name="Patriot"]  Devo morire. Solo, non so, se debba essere adesso.
+[name="Patriot"]  La nostra morte, cosa può, cambiare davvero?
+[name="Patriot"]  Forse, a questa domanda, potete rispondere, solo voi.
+[Dialog]
+[Character]
+[delay(time=1)]
+Sprofondate nel nero silenzioso…
+fratelli e sorelle, grandi e piccini, il paese dei sogni li avvolge tutti…♪
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_building_3",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[Character(name="char_136_hsguma")]
+[name="Hoshiguma"]  “Missy”? Che ci fai qui a frignare…
+[Character(name="char_136_hsguma", name2="char_308_swire_1", focus=2)]
+[name="Swire"]  Chi starebbe piangendo!
+[Character(name="char_136_hsguma", name2="char_308_swire_1", focus=1)]
+[name="Hoshiguma"]  Va bene, va bene. Però siamo proprio davanti all'ingresso del palazzo dell'L.G.D.
+[name="Hoshiguma"]  Sei sicura di voler farti vedere piangere dagli altri?
+[Character(name="char_136_hsguma", name2="char_308_swire_1", focus=2)]
+[name="Swire"]  Tanto… tanto non c'è nessuno!
+[Character(name="char_136_hsguma", name2="char_308_swire_1", focus=1)]
+[name="Hoshiguma"]  Facciamo così: mi siedo sul gradino davanti a te.
+[name="Hoshiguma"]  Sono grossa: se ti copro io, nessuno ti vede.
+[Character(name="char_136_hsguma", name2="char_308_swire_1", focus=2)]
+[name="Swire"]  Ma che fai…
+[Character(name="char_136_hsguma", name2="char_308_swire_1", focus=1)]
+[name="Hoshiguma"]  Ah. È che le cose non ci sono andate bene, ed è per questo che ci rode, no?
+[name="Hoshiguma"]  Missy, direi che abbiamo fallito tutte e due.
+[Character(name="char_136_hsguma", name2="char_308_swire_1", focus=2)]
+[name="Swire"]  Non m'importa… non m'importa dove sia andata!
+[Character(name="char_136_hsguma", name2="char_308_swire_1", focus=1)]
+[name="Hoshiguma"]  Mh, sì. Lo so.
+[Character(name="char_136_hsguma", name2="char_308_swire_1", focus=2)]
+[name="Swire"]  ……
+[Character(name="char_136_hsguma", name2="char_308_swire_1", focus=1)]
+[name="Hoshiguma"]  Ehi, non picchiarmi. Ho idea che qualunque cosa risponda, me le darai lo stesso. 
+[Character]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background]
+[Background(image="bg_light",x=0, y=0, xScale=0.86, yScale=0.86, fadetime=0)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[name="Patriot"]  Finalmente…
+[name="Patriot"]  La mia… vita… può finire.
+[name="Patriot"]  Helen… Grrovae'zeeal… Yelena…
+[name="Patriot"]  Siete voi…
+[name="Patriot"]  Finalmente… posso tornare a casa…
+[Dialog]
+[stopmusic(fadetime=2)]
+[delay(time=2)]
+No.
+[Dialog]
+[delay(time=1)]
+—No.
+[Dialog]
+[delay(time=1)]
+[Character(name="avg_npc_025_1")]
+[name="Patriot"]  ——
+[name="Patriot"]  No.
+[name="Patriot"]  Un'illusione.
+[name="Patriot"]  Com'è possibile… Io, non voglio illusioni, non voglio consolazioni!
+[CameraShake(duration=0.4, xstrength=0, ystrength=8, vibrato=30, randomness=30, fadeout=true, block=false)]
+[name="Patriot"]  Chi è…
+[name="Patriot"]  Chi mi mostra… queste illusioni!
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_chercen_2",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[playMusic(intro="$bat_patriotextra_intro", key="$bat_patriotextra_loop", volume=0.4)]
+[Character(name="char_002_amiya_1#6")]
+[name="Amiya"]  Ah… perché… perché il signor Patriot è riuscito… a liberarsene?
+[Character(name="avg_npc_025_1")]
+[name="Patriot"]  Dunque, è così.
+[name="Patriot"]  —Sei tu. Cautus. Sei tu.
+[name="Patriot"]  Allora sei tu… l'erede.
+[name="Patriot"]  Theresis, ha mentito. Sua Altezza… aveva un erede.
+[name="Patriot"]  Tu sei, il Re dei Sarkaz.
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  Ah…!
+[Character(name="avg_npc_025_1")]
+[name="Patriot"]  Muoio… per mano del Re dei Sarkaz.
+[name="Patriot"]  Io… com'è possibile?
+[name="Patriot"]  Alla fine, non sono sfuggito, al destino.
+[name="Patriot"]  No. No…
+[name="Patriot"]  No. 
+[Character(name="char_003_kalts_1#3")]
+[CameraShake(duration=0.4, xstrength=0, ystrength=8, vibrato=30, randomness=30, fadeout=true, block=false)]
+[name="Kal'tsit"]  Amiya?! Non devi…?!
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]  S-scusa! Ma, ma dottoressa Kal'tsit…
+[Character(name="avg_npc_025_1")]
+[name="Patriot"]  Ho sentito dire, che un tempo, i sovrani dei Sarkaz, concedevano visioni e conforto, come ricompensa.
+[name="Patriot"]  I loro fedeli più valorosi, potevano vedere mura imponenti, o i propri cari scomparsi—
+[name="Patriot"]  Innumerevoli guerrieri, per quelle visioni, hanno combattuto senza tregua.
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]  Io volevo solo, io volevo solo… signor Patriot, io non volevo… non volevo…
+[name="Amiya"]  …La fine della sua vita… non doveva essere così misera!
+[name="Amiya"]  Ho visto… ho visto, ho visto i suoi oltre duecento anni…
+[name="Amiya"]  Combattere senza fine… combattere senza fine, perdere, perdere… perdere tutto…
+[name="Amiya"]  Non voglio… non voglio che questa sia la sua… fine!
+[Character(name="avg_npc_025_1")]
+[name="Patriot"]  La mia, fine?
+[name="Patriot"]  …No.
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]  Volevo darle… una fine migliore…
+[Character(name="avg_npc_025_1")]
+[name="Patriot"]  No!
+[name="Patriot"]  La mia fine, come può, darmela qualcun altro!
+[name="Patriot"]  Un'illusione? No! Quella non è una fine!
+[name="Patriot"]  Se è misera, che sia misera. Se è stupida, che sia stupida!
+[name="Patriot"]  Questa è, la mia fine. È la fine… che mi spetta.
+[name="Patriot"]  Ho vissuto, mi sono ribellato, ho fallito.
+[name="Patriot"]  Ora, basta.
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]  Perché, perché… perché basta così?
+[name="Amiya"]  Nessuno dovrebbe perdere tutto in questo modo!
+[Character(name="avg_npc_025_1")]
+[name="Patriot"]  …Sei ancora, una bambina.
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  Non sono una bambina! Ho già combattuto non so quante volte!
+[Character(name="avg_npc_025_1")]
+[name="Patriot"]  …Un buon finale, non è mai scontato. Solo i bambini, credono alle favole.
+[name="Patriot"]  Tu e mia figlia, siete solo, bambine che credono alle favole.
+[name="Patriot"]  Lo dicevo a FrostNova, che quel peso, era troppo… troppo grande.
+[name="Patriot"]  Non ero d'accordo, con le sue idee. Era solo… una bambina. Solo, una bambina.
+[name="Patriot"]  L'oripatia, i padroni di schiavi, questa terra… non c'era posto, nemmeno per una bambina.
+[name="Patriot"]  Talulah l'ha mandata, a morire.
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  Allora perché non affrontiamo Talulah insieme—
+[Character(name="avg_npc_025_1")]
+[name="Patriot"]  Che cosa puoi, darmi tu?
+[name="Patriot"]  Quello che Talulah, un tempo, mi ha dato, tu non sei ancora, nemmeno in grado di darmelo.
+[name="Patriot"]  E dopo, tu, che cosa diventerai?
+[name="Patriot"]  Questo è il destino. Ne ho assaggiato, ogni sapore.
+[name="Patriot"]  Non chinerò mai il capo, davanti al destino.
+[name="Patriot"]  Anche se il destino, ogni volta, mi concede, la stessa fine…
+[name="Patriot"]  preferisco, lottarci contro ogni giorno, finché il sole, non sorgerà di nuovo.
+[name="Patriot"]  Ma… tu, forse, puoi cambiare le cose.
+[name="Patriot"]  Ho lottato contro il destino, per anni infiniti… e alla fine, non sono riuscito, a vincere.
+[name="Patriot"]  Ma tu… tu forse, sei diversa…
+[name="Patriot"]  Sei davvero degna, di succedere a Sua Altezza?
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]  Ah…
+[Character(name="avg_npc_025_1")]
+[name="Patriot"]  Hai davvero la forza, di uscire viva da qui?
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]  ……
+[Character(name="avg_npc_025_1")]
+[name="Patriot"]  Hai davvero il coraggio, di inoltrarti nelle lande sconfinate?
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  Da sola non potrei mai farcela.
+[name="Amiya"]  Ma io non sono sola.
+[Character(name="avg_npc_025_1")]
+[name="Patriot"]  Forse…
+[name="Patriot"]  Tutto questo… appartiene a voi. Tocca solo a voi… farlo.
+[name="Patriot"]  Quel… tiranno, di Reunion, il destino… rovesciateli… voi stessi. 
+[Dialog]
+[Character]
+[delay(time=1)]
+Aspetta.
+Qualcosa non torna.
+Kal'tsit alza lo sguardo verso il cielo plumbeo.
+Dove ho già visto tutto questo?
+Possibile che…
+[Character(name="char_003_kalts_1#3")]
+[name="Kal'tsit"]  Amiya… Amiya…?
+[name="Kal'tsit"]  Le profezie dei Sarkaz nascono dalla fusione totale della memoria della stirpe. Un'esplosione di energia di Originium in una zona dove l'Originium prolifera… e la città nucleo finita proprio in mezzo a una Catastrofe.
+[name="Kal'tsit"]  L'altare… Amiya… il Wendigo… il Re dei Sarkaz?!
+[name="Kal'tsit"]  Aspetta, se questo può influire direttamente su… Impossibile! L'ultima stirpe degli antichi Wendigo è collegata direttamente all'intero popolo dei Sarkaz?!
+[name="Kal'tsit"]  Questa profezia… questa profezia?!
+[name="Kal'tsit"]  La neve? Il “cannibalismo” di Buldrokkas'tee è entrato in risonanza con tutti gli altari?! E quello che ho appena compiuto io… il ritorno dell'anima dei Wendigo…!
+[name="Kal'tsit"]  A tutti gli operatori!!
+[name="Kal'tsit"]  Qualunque cosa dica… qualunque cosa dica Buldrokkas'tee!
+[name="Kal'tsit"]  Non credetegli! Nemmeno una parola!
+[Dialog]
+[Character]
+Il Wendigo parla all'improvviso, e la sua voce roca sembra riecheggiare per tutto il distretto centrale.
+[Dialog]
+[Character]
+[delay(time=1)]
+Vedo città, ridotte in macerie.
+Vedo l'Originium, ricoprire la terra.
+Vedo te, con la Corona Nera sul capo, consumare milioni di vite, fino a farne ricordi.
+Vedo il Re dei Sarkaz, ridurre in schiavitù, ogni popolo.
+[Character(name="avg_npc_058")]
+[name="Guardia scudata"]  Eh…?!
+[Character(name="avg_npc_025_1")]
+[name="Patriot"]  …Co… sa?
+[name="Patriot"]  Impossibile… no…
+[Character(name="char_003_kalts_1#3")]
+[name="Kal'tsit"]  Patriot! Le profezie non sono affidabili! Sono solo un residuo fisiologico delle Arti dell'Originium!
+[Character(name="avg_npc_025_1")]
+[name="Patriot"]  Ma… ma io so… che tutte le profezie… si sono avverate.
+[name="Patriot"]  E io sto morendo, per mano, del Re dei Sarkaz.
+[name="Patriot"]  …Mia signora. No. Mia signora.
+[Character(name="char_003_kalts_1#3")]
+[name="Kal'tsit"]  Buldrokkas'tee!! Non hai passato tutta la vita a ribellarti al destino?!
+[Character(name="avg_npc_025_1")]
+[name="Patriot"]  Il giovane, Re dei Sarkaz…
+[name="Patriot"]  …Tu, tu…
+[Dialog]
+[Character]
+sarai la sciagura più tremenda di questa terra.
+[Dialog]
+[delay(time=1)]
+Deve morire!
+Altrimenti, a morire sarà questa terra!
+[Character(name="avg_npc_025_1")]
+[name="Patriot"]  Non posso lasciarti, vivere.
+[name="Patriot"]  Odiami pure.
+[Dialog]
+[Character]
+Ti arriva alle orecchie il clangore dell'armatura.
+Il mostro, ormai a pezzi, tende all'improvviso la mano verso Amiya.
+[Character]
+[stopmusic(fadetime=3)]
+[name="Kal'tsit"]  —Amiya!
+[name="Rosmontis"]  A-attenta!
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Image(image="avg_7_13",x=0, y=0, xScale=0.86, yScale=0.86, fadetime=0)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Image(image="avg_7_14",x=0, y=0, xScale=0.86, yScale=0.86, fadetime=0)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Image(image="avg_7_15",x=0, y=0, xScale=0.86, yScale=0.86, fadetime=0)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[name="Amiya"]  ……
+La ragazza Cautus non si scansa. L'ombra della morte le cala sul volto annerito dal fumo; lei non si muove, non grida, si limita a fissare Patriot negli occhi.
+Come se volesse guardargli dentro l'anima.
+Nello stesso istante, pesanti spade nere e fasci d'energia dal bagliore sinistro trafiggono fulminei il corpo immortale del gigante, ma neppure così riescono a smuoverlo di un millimetro.
+Proprio mentre Patriot sta per frantumare il cranio della ragazza vestita di nero…
+[Dialog] 
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Image(image="avg_7_16",x=0, y=0, xScale=1, yScale=1, fadetime=0)]
+[ImageTween(xScaleFrom=1, yScaleFrom=1, xScaleTo=0.87, yScaleTo=0.87, duration=30, block=false)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+il Wendigo si blocca di colpo.
+Qualcosa sembra gocciolare in silenzio dal suo elmo.
+……
+Passa un minuto.
+In quel lunghissimo minuto, a parte il rombo della città mobile, non senti nient'altro.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Image(image="avg_7_17",x=0, y=0, xScale=0.86, yScale=0.86, fadetime=0)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+Ti rendi conto che il mostro davanti a te è morto.
+Non ha mai fatto un passo indietro. Non si è mai arreso, neppure per un secondo. Eppure, alla fine, la morte ha fermato la marcia di tutta una vita.
+[Dialog]
+[Blocker(fadetime=3,block=true)]
+[Image]

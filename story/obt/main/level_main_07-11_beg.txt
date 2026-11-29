@@ -1,0 +1,417 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[Character]
+[Blocker(fadetime=1,block=true)]
+[Dialog(fadetime=2,block=true)]
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background(image="bg_chercen_1",screenadapt="coverall")]
+[PlaySound(key="$d_gen_soldiersrun",volume=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+Distretto centrale di Chernobog  13:20
+[playMusic(intro="$batmeeting_intro", key="$batmeeting_loop", volume=0.4)]
+[Dialog]
+[Character(name="char_003_kalts_1",fadetime=1,block=true)]
+[delay(time=1)]
+[PlaySound(key="$d_gen_transmissionget", volume=1)]
+[name="Kal'tsit"]  Raidian, qui Kal'tsit. Siamo ai margini del distretto centrale della città nucleo. Quattrocentodieci metri dall'uscita della zona dei magazzini, 17, 67, direzione sud-ovest.
+[name="Kal'tsit"]  Sei in posizione? Ci sono stati imprevisti durante l'operazione?
+[name="Kal'tsit"]  “Via libera”?
+[name="Kal'tsit"]  …Sembra che i fatti coincidano in tutto e per tutto con le nostre previsioni.
+[name="Kal'tsit"]  Reunion ha concentrato i guerriglieri nei vari snodi della città nucleo, e nelle altre aree ha piazzato i membri comuni di Reunion e i mercenari sarkaz.
+[name="Kal'tsit"]  Schierare difese in ogni settore sarebbe poco saggio: le forze d'élite verranno concentrate nei punti chiave. Se fossi il comandante sul campo di Reunion, farei lo stesso.
+[Character(name="char_002_amiya_1#2")]
+[name="Amiya"]  Dottoressa!
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  So che vuoi parlare con Raidian, Amiya. Non c'è fretta.
+[Character(name="avg_npc_042")]
+[name="Rosmontis"]  Anch'io, anch'io voglio…
+[Character(name="char_003_kalts_1",name2="avg_npc_042",focus=1)]
+[name="Kal'tsit"]  …Abbiamo una missione da compiere. La prossima volta, va bene?
+[Character(name="char_003_kalts_1",name2="avg_npc_042",focus=2)]
+[name="Rosmontis"]  Uhm, mh… va bene.
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  Raidian, ti passo Amiya.
+[Character(name="char_002_amiya_1#3")]
+[name="Amiya"]  Sì!
+[PlaySound(key="$d_gen_transmissionget", volume=1)]
+[name="Amiya"]  Raidian, sono Amiya.
+[Dialog]
+[Character]
+[Decision(options="(Che tipo è Raidian?)", values="1")]
+[Predicate(references="1")]
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  (Mh… hai visto anche tu le facce di Amiya e di Rosmontis.)
+[name="Kal'tsit"]  (Raidian è un'operatrice molto amata dal personale di bordo più giovane. Agli adulti, invece, può sembrare un po' troppo calorosa e premurosa.)
+[name="Kal'tsit"]  (Chi si scontra di più con lei sono gli adolescenti.)
+[Decision(options="(Perché?)", values="1")]
+[Predicate(references="1")]
+[name="Kal'tsit"]  (Il bisogno impellente di costruirsi un'identità entra in forte conflitto con l'istinto materno inopportuno di Raidian.)
+[name="Kal'tsit"]  (Di norma non li assegno alla stessa squadra. In futuro, quando organizzerai le squadre, potrai consultare il manuale anche per dettagli come questi.)
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  Mh… L'ho visto, Raidian, sì.
+[name="Amiya"]  Hai ragione. Sì, quello non è lo schieramento tattico di semplici guerriglieri. Direi piuttosto… mmh…
+[Dialog]
+[Character]
+[Decision(options="Di militari?", values="1")]
+[Predicate(references="1")]
+[Character(name="char_002_amiya_1#3")]
+[name="Amiya"]  Esatto! Raidian, come ha detto il Dottore: anche se l'hanno adattato, lo schieramento di Reunion qui ricorda ancora l'ordinamento militare di Ursus.
+[name="Amiya"]  Hanno ricevuto un rigido addestramento militare… sì, è molto probabile.
+[name="Amiya"]  Forse anche il cosiddetto “sistema nervoso centrale” di Reunion è formato da infetti che per un breve periodo hanno ricevuto un addestramento militare di Ursus.
+[name="Amiya"]  Solo loro potrebbero assumersi il compito di chiamare a raccolta così tanti infetti.
+[name="Amiya"]  In questa battaglia, è facile prevederlo, non abbiamo nessuna possibilità di vincere facilmente.
+[name="Amiya"]  Mh? No, io sto bene. Io, Rosmontis e gli operatori di Rhodes Island… siamo qui perché l'abbiamo scelto noi.
+[name="Amiya"]  Sì, sì, stai tranquilla, Raidian. Con me ci sono anche Dr. {@nickname} e la dottoressa Kal'tsit.
+[Dialog]
+[Character]
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  Allora, Amiya, cominciamo.
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  Ho capito. Allora, Raidian, lascio tutto a te e alla dottoressa Kal'tsit.
+[Character(name="char_003_kalts_1")]
+[PlaySound(key="$d_gen_transmissionget", volume=1)]
+[name="Kal'tsit"]  …Per prima cosa, sfruttiamo al meglio i nostri mezzi di comunicazione.
+[name="Kal'tsit"]  Squadra R-4, attivate tutti i dispositivi che avete installato.
+[name="Kal'tsit"]  Raidian, nei dieci minuti in cui Rosmontis userà le sue Arti, la comunicazione tra noi non deve interrompersi nemmeno per un istante, a meno che qualcuno di noi non giudichi necessario sospenderla.
+[name="Kal'tsit"]  Usare a lungo le Arti dell'Originium ti farà stare male. Se la nausea dovesse diventare difficile da sopportare, prendi subito il farmaco di supporto che ti ho preparato.
+[name="Kal'tsit"]  L'effetto collaterale è un capogiro moderato. Non danneggerà il tuo sistema nervoso, ma ti consumerà molte energie.
+[name="Kal'tsit"]  Mi raccomando, non superare la dose. Dopo i dieci minuti, potrai procedere a intervalli. Non spingere il tuo corpo oltre il limite, per nessun motivo.
+[name="Kal'tsit"]  Ti chiedo molto, Raidian.
+[Dialog]
+[Character]
+[delay(time=1)]
+[Character(name="char_003_kalts_1",name2="avg_npc_042",focus=1)]
+[name="Kal'tsit"]  Rosmontis, le caratteristiche di tutte le staffette nemiche ti arriveranno direttamente sul terminale portatile, attraverso i segnali elettrici inviati da Raidian. Tu le percepisci, tu le registri.
+[name="Kal'tsit"]  Anche se cambiano posizione, devi resistere: cerca di non mollare la presa. Afferra la sensazione della loro presenza, e registrala di nuovo.
+[name="Kal'tsit"]  Estendi il tuo corpo, Rosmontis. Immagina di camminare per questa città.
+[Character(name="char_003_kalts_1",name2="avg_npc_042",focus=2)]
+[name="Rosmontis"]  Ho capito, dottoressa Kal'tsit.
+[Character(name="char_003_kalts_1",name2="char_002_amiya_1#7",focus=1)]
+[name="Kal'tsit"]  Amiya…
+[Character(name="char_003_kalts_1",name2="char_002_amiya_1#7",focus=2)]
+[name="Amiya"]  Lo so.
+[Character(name="char_003_kalts_1",name2="char_002_amiya_1#7",focus=1)]
+[name="Kal'tsit"]  Vi chiedo uno sforzo. Al minimo segno di anomalia, interromperò le vostre Arti. Se sentite dolore, ditelo subito.
+[Character(name="char_002_amiya_1#3")]
+[name="Amiya"]  Rosmontis… mi avvicino un po' a te.
+[Character(name="char_002_amiya_1#3",name2="avg_npc_042",focus=2)]
+[name="Rosmontis"]  Mh, anch'io sono pronta. Non ho paura. Amiya, non avere paura di me.
+[Character(name="char_002_amiya_1#3",name2="avg_npc_042",focus=1)]
+[CameraShake(duration=0.4, xstrength=0, ystrength=8, vibrato=30, randomness=30, fadeout=true, block=false)]
+[name="Amiya"]  Non ne avrò. Non ho paura di Rosmontis. Non avremo paura.
+[Dialog]
+[Character]
+[Decision(options="Le loro fronti si toccano…", values="1")]
+[Predicate(references="1")]
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  Amiya sta stabilizzando le emozioni di Rosmontis.
+[name="Kal'tsit"]  Ti consiglio di non guardare direttamente, Dr. {@nickname}. A parte i guerrieri segnati da tragedie, sconsiglio a chiunque di guardare direttamente l'espandersi dell'essenza delle Arti di Rosmontis.
+[Decision(options="Ho sentito bene?!;…Amiya…?;Non vorrai dire che la nostra coniglietta…", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[name="Kal'tsit"]  ——
+[name="Kal'tsit"]  Pensavo che l'avresti capito prima.
+[name="Kal'tsit"]  Oppure che lo sapessi già, ma non avessi ancora avuto modo di dirmelo.
+[name="Kal'tsit"]  Ma sì, Dr. {@nickname}.
+[name="Kal'tsit"]  …Le battaglie che Amiya ha vissuto, di persona o nella mente, non sono certo qualcosa che un singolo essere umano dovrebbe sopportare.
+[Decision(options="Voi…", values="1")]
+[Predicate(references="1")]
+[name="Kal'tsit"]  Ma in due, forse, si può. Anche in tre, forse. Più persone condividono il peso, più persone lo sostengono.
+[name="Kal'tsit"]  Dr. {@nickname}, non parlo solo di un ricordo o di esperienze sul campo di battaglia. Si tratta anche di responsabilità e di resistenza fisica.
+[name="Kal'tsit"]  Se vuoi, puoi stringere la mano di Amiya e prenderti una parte del suo peso.
+[Decision(options="(Tendere la mano verso Amiya);(Non fare niente)", values="1;2")]
+[Predicate(references="1;2")]
+[name="Kal'tsit"]  No, in ogni caso, oggi no. Tu e io abbiamo un altro compito urgente.
+[name="Kal'tsit"]  Dentro lo spazio che hanno tracciato, dobbiamo far guadagnare loro tempo prezioso.
+[name="Kal'tsit"]  ——
+[name="Kal'tsit"]  Un'azienda farmaceutica deve indagare a fondo sulle cause di un problema, adattarsi all'ambiente, distribuire bene i compiti e cercare un punto di svolta.
+[name="Kal'tsit"]  Rispetto a una guerra convenzionale, il nostro obiettivo è molto più piccolo, molto più preciso. E un attacco di piccole squadre somiglia più a un intervento chirurgico che a una guerra.
+[name="Kal'tsit"]  Ciò in cui i guerrafondai non sono bravi rientra invece nelle nostre competenze.
+[name="Kal'tsit"]  Quella di Rhodes Island nella città nucleo è un'operazione di decapitazione. Ogni obiettivo che ci siamo posti ruota attorno all'eliminazione del focolaio.
+[name="Kal'tsit"]  Ma anche asportando la parte malata, se non si chiarisce davvero la causa della malattia, il problema non sarà risolto alla radice.
+[name="Kal'tsit"]  Dr. {@nickname}, vorrei che anche tu riflettessi su questo.
+[name="Kal'tsit"]  —Chi è il nostro paziente?
+[name="Kal'tsit"]  I comuni infetti? La gente di Ursus contagiata suo malgrado? Reunion? O questa città?
+[name="Kal'tsit"]  E dov'è la radice della sua malattia?
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  Come abbiamo già detto, Reunion non ha mantenuto in funzione i nodi di comunicazione della città.
+[name="Kal'tsit"]  Ora possiamo vedere chiaramente che Talulah, per tenere la città in un caos permanente, ha lasciato di proposito gli ammassi di Originium portati dalla Catastrofe.
+[name="Kal'tsit"]  Questo disturba enormemente le comunicazioni.
+[name="Kal'tsit"]  In condizioni simili, nemmeno le apparecchiature più avanzate possono funzionare a dovere.
+[name="Kal'tsit"]  Ma ora, grazie alle capacità dell'operatrice d'élite Raidian, possiamo distinguere le onde radio altrimenti confuse.
+[name="Kal'tsit"]  Così disponiamo di comunicazioni più dirette e più comode: è il nostro vantaggio sul piano dei mezzi.
+[Decision(options="Un solo vantaggio non basta.", values="1")]
+[Predicate(references="1")]
+[name="Kal'tsit"]  Esatto.
+[name="Kal'tsit"]  Hai visto anche tu quelle staffette con gli altoparlanti in spalla: in un ambiente di comunicazione così primitivo, i guerriglieri trasmettono informazioni e ordini con istruzioni cifrate.
+[name="Kal'tsit"]  Non siamo ancora riusciti a ricostruire i movimenti complessivi delle staffette su questo campo di battaglia, ma Rosmontis li troverà per noi.
+[name="Kal'tsit"]  I messaggi delle staffette forse non sono immediati, e hanno anche un limite di distanza, ma in un ambiente ostile sono il sistema più stabile, quello che meglio mantiene la disciplina.
+[name="Kal'tsit"]  Prova a indovinare: qual è il punto debole di questo ciclo?
+[Decision(options="Chi dà il primo ordine?;…L'origine.;Un esercito non ha solo staffette: c'è anche chi dà gli ordini.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[name="Kal'tsit"]  Sì.
+[name="Kal'tsit"]  Il vero comandante ha nascosto la propria posizione.
+[name="Kal'tsit"]  Tu cosa faresti, Dottore?
+[Decision(options="Lo costringerei a uscire allo scoperto!!;…Un'esca.;Bisognerebbe inventarsi qualche trucco per poterlo incontrare.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[name="Kal'tsit"]  Giusto.
+[name="Kal'tsit"]  Ora il nostro ragionamento ha un bersaglio preciso: questo è il vantaggio tattico.
+[name="Kal'tsit"]  ……
+[name="Kal'tsit"]  Dottore, le Arti dell'Originium che Rosmontis sta liberando possono determinare la posizione in tempo reale e il percorso di pattuglia di tutte le staffette.
+[name="Kal'tsit"]  Rosmontis espanderà la sua volontà fino a catturare ogni forma fisica nel suo raggio, ma intanto il suo stato mentale scivolerà a poco a poco nel caos.
+[name="Kal'tsit"]  Amiya sta cercando di placare le sue emozioni.
+[name="Kal'tsit"]  Raidian è il centro delle nostre comunicazioni. Grazie alle sue Arti, possiamo comunicare senza ostacoli per un breve periodo.
+[name="Kal'tsit"]  Ci basta aspettare che Rosmontis finisca la mappatura, poi agiremo.
+[name="Kal'tsit"]  Nel frattempo, i guerriglieri non sanno ancora niente di noi.
+[name="Kal'tsit"]  Non sanno che abbiamo deciso di smantellare il sistema con cui tutta la guerriglia si passa i messaggi, né che abbiamo contromisure per l'antica stregoneria sarkaz disposta sul campo di battaglia…
+[name="Kal'tsit"]  Per quanto limitate nell'effetto, le abbiamo.
+[name="Kal'tsit"]  Quando avremo colpito le staffette, i guerriglieri reagiranno: in meno di mezz'ora entreranno in servizio staffette di riserva, e sarà più difficile attaccarle.
+[name="Kal'tsit"]  A quel punto saranno più vigili di adesso, quasi senza punti deboli.
+[name="Kal'tsit"]  E la nostra posizione e la nostra tattica saranno state scoperte: allora ci troveremo in difficoltà.
+[name="Kal'tsit"]  Ma attaccheremo in modo sistematico una volta sola. Con quell'unico colpo, costringeremo il loro reparto di comando a uscire allo scoperto.
+[name="Kal'tsit"]  I guerriglieri non immaginano che esista un'altra squadra speciale di infetti.
+[name="Kal'tsit"]  Questo è il nostro vantaggio strategico.
+[Decision(options="Mi preoccupa di più come la metteremo in pratica. Funzionerà?", values="1")]
+[Predicate(references="1")]
+[name="Kal'tsit"]  —In un momento come questo, non ho intenzione di esagerare.
+[name="Kal'tsit"]  Dr. {@nickname}, anche con questi tre vantaggi, abbiamo più probabilità di fallire che di riuscire.
+[Decision(options="E allora perché organizzarla così?", values="1")]
+[Predicate(references="1")]
+[name="Kal'tsit"]  Perché con qualsiasi altro piano le probabilità sono ancora più basse.
+[name="Kal'tsit"]  …Rosmontis dovrebbe iniziare la ricerca. Trattieni il respiro, e non guardare.
+[stopmusic(fadetime=2)]
+[Dialog]
+[Character]
+[name="Rosmontis"]  —Prima volta—
+[name="Rosmontis"]  Io… ne ho trovate tre.
+[name="Amiya"]  Rosmontis… va tutto bene. Avvicinati, ancora un po'.
+[name="Rosmontis"]  …Quattro.
+[name="Amiya"]  Il tuo orecchio. Ti passo l'indice sull'orecchio, così… lo senti. Sono solo frammenti d'immaginazione messi insieme, li hai già visti tutti.
+[name="Rosmontis"]  Mh…
+[name="Rosmontis"]  Cinque.
+[Dialog]
+[delay(time=1)]
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  ……
+[name="Kal'tsit"]  Dottore, hai paura di farti male?
+[Decision(options="…Eh?", values="1")]
+[Predicate(references="1")]
+[name="Kal'tsit"]  Le nostre tre squadre combatteranno separate. Ognuna si occuperà delle squadre nemiche di un'area diversa e paralizzerà le staffette: non devono avere nessuna possibilità di lanciare segnali.
+[name="Kal'tsit"]  Anzi, ogni squadra ridistribuirà ancora una volta la propria forza d'attacco; ho già pianificato tutto, non devi preoccuparti.
+[name="Kal'tsit"]  Quanto a te, verrai con me.
+[Decision(options="Con te?!;…Un'esca.;Devo proprio?", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[name="Kal'tsit"]  Ti prego di muoverti insieme alla tua scorta personale. Non hai il diritto di rifiutare, direi.
+[name="Kal'tsit"]  I guerriglieri dispongono di equipaggiamenti di prim'ordine, simili a quelli dell'esercito di Ursus, e applicano una disciplina e tattiche più severe ed efficaci di quelle dell'esercito di Ursus.
+[name="Kal'tsit"]  Sarkaz, Ursus, Liberi e tante altre razze, riunite sotto un unico nome.
+[name="Kal'tsit"]  Solo sotto la mia protezione sarai al sicuro. Non voglio che Rosmontis ti uccida per sbaglio, né che Amiya si distragga di nuovo per proteggerti. E Raidian non l'hai nemmeno mai vista.
+[name="Kal'tsit"]  Accanto a me, non ci saranno guai inutili.
+[name="Kal'tsit"]  …Aspetta.
+[name="Kal'tsit"]  —Rosmontis?
+[Character(name="avg_npc_042")]
+[name="Rosmontis"]  Ah… ngh…
+[playMusic(intro="$nervous_intro", key="$nervous_loop", volume=0.4)]
+[Character(name="char_003_kalts_1#2")]
+[CameraShake(duration=0.4, xstrength=0, ystrength=8, vibrato=30, randomness=30, fadeout=true, block=false)]
+[name="Kal'tsit"]  Raidian, interrompi il collegamento di Rosmontis. Subito!
+[name="Kal'tsit"]  Amiya, il suo stato mentale?
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]  Ma, ma Rosmontis… la scena che sentivo era stabilissima, non stava succedendo niente di strano… non dovrebbe…
+[name="Amiya"]  Che sia… una caduta? Lei… sta guardando il cielo?
+[name="Amiya"]  …Sconforto. È sconfortata. Sta precipitando.
+[Character(name="char_003_kalts_1#2")]
+[name="Kal'tsit"]  Temperatura corporea in calo, respiro affannoso… i livelli di endorfine stanno crollando.
+[Decision(options="Serve un'iniezione d'emergenza?", values="1")]
+[Predicate(references="1")]
+[name="Kal'tsit"]  (Scuote la testa)
+[name="Kal'tsit"]  A differenza di Raidian, che usa farmaci di supporto per recuperare energie, le Arti dell'Originium di Rosmontis hanno sbilanciato l'omeostasi del suo organismo, senza però rompere davvero il suo equilibrio fisiologico.
+[name="Kal'tsit"]  Un'iniezione di ormoni ne stimolerebbe la secrezione in pochi minuti, ma in seguito sconvolgerebbe gravemente il suo sistema endocrino, fino a farle perdere i meccanismi di inibizione.
+[Character(name="avg_npc_042")]
+[name="Rosmontis"]  Io… io…
+[name="Rosmontis"]  Lasciarmi sola? Perché… io devo…
+[CameraShake(duration=0.4, xstrength=0, ystrength=8, vibrato=30, randomness=30, fadeout=true, block=false)]
+[name="Rosmontis"]  —Perché mi lasciate sola…?
+[Dialog]
+[Decision(options="Ma la situazione è critica.", values="1")]
+[Predicate(references="1")]
+[Character(name="char_003_kalts_1#2")]
+[name="Kal'tsit"]  Che sia critica non mi autorizza a essere incapace.
+[name="Kal'tsit"]  Dr. {@nickname}, misure d'emergenza che danneggiano le funzioni dell'organismo… non le userei mai su un'altra persona. Per quanto efficaci siano.
+[name="Kal'tsit"]  Il problema di Rosmontis non è fisiologico: dunque, lo si può affrontare solo partendo da lei.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  Rosmontis.
+[name="Kal'tsit"]  Rosmontis, guarda la mia mano.
+[Character(name="avg_npc_042")]
+[name="Rosmontis"]  Dotto… ressa… Kal'tsit…
+[Character(name="avg_npc_042",name2="char_003_kalts_1",focus=2)]
+[name="Kal'tsit"]  Guarda, la mano della dottoressa.
+[name="Kal'tsit"]  Adesso la dottoressa ti sta posando la mano sul viso. La dottoressa Kal'tsit ti sta tenendo il viso. Guarda il mio viso.
+[Character(name="avg_npc_042",name2="char_003_kalts_1",focus=1)]
+[name="Rosmontis"]  …Mh.
+[Character(name="avg_npc_042",name2="char_003_kalts_1",focus=2)]
+[name="Kal'tsit"]  Rosmontis, Kal'tsit non ha molto tempo da passare con te, e nemmeno Amiya.
+[name="Kal'tsit"]  Né Outcast, né Misery, né Blaze. Nessuno.
+[name="Kal'tsit"]  Ma adesso io e Amiya siamo qui.
+[Character(name="avg_npc_042",name2="char_003_kalts_1",focus=1)]
+[name="Rosmontis"]  Mh… mh.
+[Character(name="avg_npc_042",name2="char_003_kalts_1",focus=2)]
+[name="Kal'tsit"]  Forza, Rosmontis. Cammina avanti.
+[Character(name="char_002_amiya_1#3",name2="avg_npc_042",focus=1)]
+[name="Amiya"]  Sì, Rosmontis… vieni qui. Vieni fin qui. Questo è il ponte della nave.
+[name="Amiya"]  È tanto duro… ma, Rosmontis, questo è il ponte: puoi metterci i piedi sopra. Non cadrai nel vuoto.
+[name="Amiya"]  Questa è Rhodes Island.
+[Character(name="avg_npc_042",name2="char_003_kalts_1",focus=2)]
+[name="Kal'tsit"]  Siamo con te.
+[Character(name="char_002_amiya_1#3",name2="avg_npc_042",focus=1)]
+[name="Amiya"]  Io sono con te.
+[stopmusic(fadetime=3)]
+[Character(name="avg_npc_042")]
+[name="Rosmontis"]  —Lo so.
+[Dialog]
+[Character]
+[delay(time=1)]
+[Decision(options="Il suo respiro… si sta calmando.", values="1")]
+[Predicate(references="1")]
+[Character(name="avg_npc_042")]
+[name="Rosmontis"]  …Dottoressa… dammi…
+[name="Rosmontis"]  i… dati.
+[Character(name="avg_npc_042",name2="char_003_kalts_1",focus=2)]
+[name="Kal'tsit"]  —Mh.
+[name="Kal'tsit"]  Raidian, collega il terminale di Rosmontis. Ora sta bene.
+[name="Kal'tsit"]  Te lo garantisco. Procedi.
+[Character(name="avg_npc_042")]
+[name="Rosmontis"]  —Seconda volta.
+[name="Rosmontis"]  Sette.
+[Dialog]
+[Character]
+[delay(time=1)]
+[Character(name="char_002_amiya_1")]
+[playMusic(intro="$storyendjp_intro", key="$storyendjp_loop", volume=0.4)]
+[name="Amiya"]  Vedo…
+[name="Amiya"]  Lei… Rosmontis adesso si è alzata in piedi. La calma le sta crescendo e fiorendo nella mente. Mh… è come un cestino tutto soffice e pelosetto che le raccoglie i sogni.
+[Character(name="char_002_amiya_1#3")]
+[name="Amiya"]  Va tutto bene. Ora va tutto bene, dottoressa Kal'tsit.
+[Decision(options="Un cestino soffice e pelosetto…", values="1")]
+[Predicate(references="1")]
+[Decision(options="…Un gattino?;Che carino.;È proprio… da te.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Character(name="char_002_amiya_1#5")]
+[name="Amiya"]  (Eh…?)
+[Character(name="avg_npc_042")]
+[name="Rosmontis"]  Pff.
+[name="Rosmontis"]  Amiya è arrossita, Dr. {@nickname}.
+[Character(name="char_002_amiya_1#5",name2="avg_npc_042",focus=1)]
+[name="Amiya"]  …Non volevo fartelo vedere!
+[Character(name="char_002_amiya_1#5",name2="avg_npc_042",focus=2)]
+[name="Rosmontis"]  Va tutto bene, mh. Va tutto bene.
+[name="Rosmontis"]  Ancora… ancora una volta. Amiya, andiamo un po' più avanti. Lo sento.
+[name="Rosmontis"]  Terza volta.
+[Character(name="avg_npc_042")]
+[name="Rosmontis"]  …Dottoressa Kal'tsit. Le ho trovate. Tutte.
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  Siamo pronti.
+[Character(name="avg_npc_042")]
+[name="Rosmontis"]  Mh, grazie. Grazie anche a te, Amiya.
+[Character(name="char_002_amiya_1#3",name2="avg_npc_042",focus=1)]
+[name="Amiya"]  Non si ringrazia per quello che si deve fare, Rosmontis… niente grazie. Come dico sempre io, no?
+[Character(name="char_002_amiya_1#3",name2="avg_npc_042",focus=2)]
+[name="Rosmontis"]  Mh. Però mi hai portata attraverso il ponte di comando, fino su quella montagna… le nuvole erano bellissime.
+[name="Rosmontis"]  La strada è ancora lunga.
+[name="Rosmontis"]  Amiya, entriamo in azione. Andiamo avanti.
+[Character(name="char_003_kalts_1")]
+[PlaySound(key="$d_gen_transmissionget", volume=1)]
+[stopmusic(fadetime=3)]
+[name="Kal'tsit"]  Raidian, separa i collegamenti. Hai cinque minuti per riposarti un po'.
+[name="Kal'tsit"]  Amiya, Rosmontis, mantenete le comunicazioni aperte.
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  Va bene. Allora, Raidian, dottoressa, Rosmontis…
+[name="Amiya"]  che l'operazione abbia inizio.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[PlaySound(key="$d_gen_soldiersrun",volume=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[playMusic(intro="$exciting_intro", key="$exciting_loop", volume=0.4)]
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  Sembra che tu voglia chiedermi ancora qualcosa.
+[Decision(options="Il tuo tono è molto più gentile di una volta.", values="1")]
+[Predicate(references="1")]
+[name="Kal'tsit"]  Non sarà solo questo che vuoi chiedermi. Se preferisci, posso trattarti con più severità.
+[Decision(options="Parlami di quel gattino.;…Rosmontis.;Vorrei che mi parlassi di quella ragazzina dai capelli d'argento.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[name="Kal'tsit"]  Poco fa, in realtà, hai avuto fortuna.
+[name="Kal'tsit"]  Se non altro, forse Rosmontis non ti detesta. Ha trattenuto il suo sfogo.
+[name="Kal'tsit"]  Altrimenti, mentre per curiosità guardavi me e Amiya che la guidavamo, alla vista della forma concreta delle sue Arti avresti probabilmente finito per morderti la lingua fino a staccartela.
+[name="Kal'tsit"]  …Rosmontis è un'infetta nata in un istituto di ricerca.
+[name="Kal'tsit"]  A differenza della tragica sorte della maggior parte degli infetti usati negli esperimenti, non è morta man mano che gli esperimenti si facevano più crudeli.
+[name="Kal'tsit"]  Mentre il progetto andava avanti, è stata lei a stritolare l'intero istituto, un pezzo alla volta.
+[name="Kal'tsit"]  Non è stato l'istituto a distruggere lei: è stata lei a distruggere l'istituto. Le sue Arti sono legate al suo stato mentale.
+[name="Kal'tsit"]  L'organizzazione che l'ha trovata l'ha ceduta in segreto a Rhodes Island, per far passare all'esterno il messaggio che “Rosmontis non esiste”.
+[name="Kal'tsit"]  So cosa stai pensando. No: che sia con la costrizione o con la persuasione, non permetterei mai che un infetto con un passato simile venisse arruolato tra gli operatori.
+[name="Kal'tsit"]  Ma Rosmontis ha scelto da sé responsabilità, addestramento e compagni.
+[name="Kal'tsit"]  Visto che le sue Arti, usate senza volerlo, continuavano a provocare danni, gli operatori incantatori decisero di addestrarla. Doveva maturare più in fretta degli altri, e questo era anche il suo desiderio.
+[name="Kal'tsit"]  Non volevamo abbandonarla nelle terre selvagge. Non volevamo iniettarle inibitori. Non volevamo che anche Rhodes Island finisse ridotta in briciole.
+[name="Kal'tsit"]  È stata una soluzione obbligata. Dobbiamo insegnarle a usare le proprie Arti, invece di lasciarla fare o di rinchiuderla.
+[name="Kal'tsit"]  Lei e Amiya si somigliano in una cosa, e in un'altra sono molto diverse.
+[Decision(options="Smettila di tenermi sulle spine.;…Spiegati.;Detta così non capisco bene.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[name="Kal'tsit"]  Allora lasciami finire, per cortesia.
+[name="Kal'tsit"]  Si somigliano perché sono entrambe disposte a combattere senza sosta per gli altri.
+[name="Kal'tsit"]  Quanto a ciò in cui differiscono—
+[name="Kal'tsit"]  come sai, Amiya non ha mai voluto essere nemica di nessuno. Nemmeno quando è costretta a esserlo, nemmeno quando ci si sforza tra le lacrime. Nemmeno quando, alla fine, il nemico lo annienta.
+[name="Kal'tsit"]  Ma Rosmontis, posso dirtelo, Dottore, Rosmontis…
+[name="Kal'tsit"]  non ha mai rinunciato a una missione, neanche una volta. Qualunque sia la situazione, la gestisce come si deve, e vince.
+[name="Kal'tsit"]  Quella che hai visto è Rosmontis, la specialista dell'annientamento, razionale e irragionevole al tempo stesso.
+[name="Kal'tsit"]  È diventata un'operatrice d'élite per un solo motivo: ha superato tutte le valutazioni, sotto ogni aspetto. Nient'altro.
+[name="Kal'tsit"]  Gli operatori che la temevano hanno finito per conoscerla davvero, e sono disposti ad affidarle la propria vita…
+[name="Kal'tsit"]  semplicemente perché lei protegge gli operatori, e per loro è pronta a usare tutta la sua forza.
+[name="Kal'tsit"]  Se Blaze ha guidato la sua squadra fino a guadagnarsi il rispetto di tutti, Rosmontis invece combatte con il sostegno di tutti.
+[name="Kal'tsit"]  Ha risposto alle aspettative di tutti, e le ha superate.
+[Decision(options="Ma farla partecipare a questa operazione ha anche delle ragioni pratiche.", values="1")]
+[Predicate(references="1")]
+[name="Kal'tsit"]  Ci sono altri operatori con Arti dell'Originium simili alla capacità di Rosmontis di individuare il nemico, ognuno con condizioni d'uso diverse.
+[name="Kal'tsit"]  Ma Rosmontis non si limita a localizzare: l'hai vista combattere.
+[name="Kal'tsit"]  Dr. {@nickname}. Se abbiamo permesso a Rosmontis di partecipare alla missione, è davvero perché è l'operatrice più adatta a questo campo di battaglia, e perché anche lei si considera la più adatta a questa battaglia.
+[name="Kal'tsit"]  Le sue Arti bastano anche ad aiutare me e Amiya ad affrontare il capo della guerriglia nemica…
+[name="Kal'tsit"]  “Patriot di Reunion”.
+[Decision(options="Yelena… il suo…", values="1")]
+[Predicate(references="1")]
+[Dialog]
+[Character]
+[PlaySound(key="$d_gen_transmissionget", volume=1)]
+[name="Rosmontis"]  Dottoressa Kal'tsit! Stazione del tram abbandonata, dietro l'insegna caduta della trattoria dello stufato, davanti alla Scuola secondaria n. 4, secondo piano della torre dell'orologio dell'auditorium!
+[Dialog]
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  Ricevuto.
+[PlaySound(key="$d_gen_transmissionget", volume=1)]
+[Character]
+[name="Amiya"]  Ricevuto! Dottoressa Kal'tsit, io vado all'auditorium!
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  Allora noi andiamo alla Scuola secondaria n. 4. Dottore, andiamo.
+[Decision(options="Dottoressa Kal'tsit, posso aiutarti a dirigere.", values="1")]
+[Predicate(references="1")]
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  ——
+[name="Kal'tsit"]  Era proprio quello che intendevo.
+[name="Kal'tsit"]  Io, Rosmontis e Amiya ci occuperemo di paralizzare le staffette. E tu…
+[name="Kal'tsit"]  Dr. {@nickname}, dirigerai gli elementi liberi di ogni squadra per rallentare l'avanzata dei guerriglieri.
+[name="Kal'tsit"]  Ricorda: prendiamo di mira solo i nemici che siamo in grado di affrontare.
+[name="Kal'tsit"]  Appena i guerriglieri inizieranno a radunarsi, ci ritireremo immediatamente: siamo qui per raggiungere l'obiettivo. Non abbiamo la forza di affrontarli a viso aperto, e non metterti in testa fantasie del genere.
+[name="Kal'tsit"]  Sarà una battaglia lunghissima: le nostre squadre potrebbero subire perdite, o perfino essere sconfitte del tutto.
+[name="Kal'tsit"]  In quel caso, per gli infetti potrebbe cominciare una nuova era buia.
+[name="Kal'tsit"]  Se il reparto di comando si rifiutasse di uscire allo scoperto, forse sarebbe il risultato più favorevole per noi.
+[name="Kal'tsit"]  Andremmo dritti alla torre di comando e al settore energetico, ce li lasceremmo alle spalle e permetteremmo agli infetti di Reunion di risolvere da sé i problemi tra infetti.
+[name="Kal'tsit"]  Ma lui non lo farà: il comandante di questa guerriglia non può farlo.
+[name="Kal'tsit"]  Non permetterà che la situazione precipiti, e tanto meno resterà a guardare mentre la sua formazione va in pezzi. Non la tiene unita solo con la convinzione: la forza che dimostra è all'altezza del suo nome.
+[name="Kal'tsit"]  Finita questa battaglia, se tutto andrà bene… affronteremo il loro reparto di comando con tutte le nostre forze.
+[name="Kal'tsit"]  Affronteremo Buldrokkas'tee faccia a faccia.
+[Dialog]
+[Blocker(fadetime=3,block=true)]
+[Image]

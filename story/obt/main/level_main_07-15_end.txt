@@ -1,0 +1,310 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 
+[stopmusic]
+[Dialog]
+[Character]
+[playMusic(intro="$exciting_intro", key="$exciting_loop", volume=0.4)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_chercen_1",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Dialog]
+[Character]
+[PlaySound(key="$d_gen_transmissionget", volume=1)]
+[name="Amiya"]  Staffetta tre, neutralizzata!
+[Dialog]
+[Character]
+[PlaySound(key="$d_gen_transmissionget", volume=1)]
+[name="Rosmontis"]  Staffetta sette, distrutta!
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  Staffetta otto, intercettata.
+[name="Kal'tsit"]  Raidian, lancia subito l'attacco diversivo! Usa le tue Arti per allargare il raggio d'azione, puoi anche piantarglielo direttamente nel sistema nervoso!
+[name="Kal'tsit"]  Attira fuori tutti i nemici!
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[PlaySound(key="$d_gen_soldiersrun",volume=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]  Haa, haa… che fatica. State tutti bene?
+[Character(name="char_002_amiya_1",name2="avg_npc_012",focus=2)]
+[name="Operatore di Rhodes Island"]  Per ora regge… ma… è davvero durissima. Non mi sono mai trovato in una battaglia di questa portata…
+[name="Operatore di Rhodes Island"]  Se stavolta riusciamo a tornare, voglio le ferie!
+[Character(name="char_002_amiya_1",name2="avg_npc_012",focus=1)]
+[name="Amiya"]  D'accordo. Te le approvo di sicuro.
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  Ma prima… mettiamo fuori gioco questa squadra! Dopo, aumento, ferie lunghe, incarichi speciali: tutto quello che vuoi!
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[PlaySound(key="$d_gen_soldiersrun",volume=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="avg_npc_058",fadetime=1,block=true)]
+[delay(time=1)]
+[PlaySound(key="$d_gen_transmissionget", volume=1)]
+[name="Guerrigliero"]  Nemici!
+[name="Guerrigliero"]  Non fatevi scompaginare! Riformate i ranghi!
+[name="Guerrigliero"]  Scontro a fuoco intenso all'uscita est? Niente mosse avventate. Avanziamo piano, senza dare al nemico nessuna occasione!
+[name="Guerrigliero"]  Questa tattica non è di Ursus, e nemmeno di Yan. Che succede? Chi sono stavolta?
+[name="Guerrigliero"]  Per anni abbiamo teso imboscate all'esercito di Ursus, e adesso tocca a noi finire in trappola?
+[name="Guerrigliero"]  Nessuno scontro vero? …Vigliacchi! Sottovalutare la guerriglia vi costerà caro!
+[name="Guerrigliero"]  Attenti all'altare! La protezione che il capitano ci ha spalmato addosso ne attenua solo gli effetti. Ce l'ha raccomandato mille volte: se non è necessario, non passate di lì!
+[name="Guerrigliero"]  Staffetta, avverti subito le altre squadre.
+[name="Guerrigliero"]  …Nessuna risposta?
+[name="Guerrigliero"]  E i mortaisti? E i demoni?
+[name="Guerrigliero"]  ……
+[name="Guerrigliero"]  Aspettate. Qui c'è qualcosa che non va.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Dialog]
+[Character]
+[PlaySound(key="$d_gen_transmissionget", volume=1)]
+[name="Rosmontis"]  Dodicesimo gruppo di staffette, distrutto!
+[PlaySound(key="$d_gen_transmissionget", volume=1)]
+[name="Operatore di Rhodes Island"]  I guerriglieri stanno stringendo i ranghi! È il momento migliore per passare!
+[Dialog]
+[Decision(options="No! Potrebbe essere una trappola!", values="1")]
+[Predicate(references="1")]
+[Dialog]
+[Character]
+[PlaySound(key="$d_gen_transmissionget", volume=1)]
+[name="Amiya"]  …Mh…
+[name="Amiya"]  Ricevuto. Rosmontis, perlustriamo i dintorni con le nostre Arti!
+[PlaySound(key="$d_gen_transmissionget", volume=1)]
+[name="Rosmontis"]  Non ci arrivo. Il nemico… c'è qualcosa che mi blocca.
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  Incantatori sarkaz. Solo loro hanno contromisure per Arti come quelle di Rosmontis.
+[Character]
+[name="Amiya"]  Allora lasciate fare a me…!
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  Raidian, quanto puoi resistere ancora?
+[name="Kal'tsit"]  …Acceleriamo.
+[Dialog]
+[Character]
+[PlaySound(key="$d_gen_transmissionget", volume=1)]
+[name="Amiya"]  Io… li ho trovati. Sì. Dentro gli edifici in cui si sono asserragliati ci sono molti cecchini e incantatori nascosti.
+[name="Amiya"]  Sono calmi… un po' accesi. Ma per niente fanatici. Stanno… difendendo la posizione.
+[name="Amiya"]  …Il dovere.
+[name="Amiya"]  Il Dottore aveva ragione: è proprio una trappola.
+[PlaySound(key="$d_gen_transmissionget", volume=1)]
+[name="Rosmontis"]  Sono vicina alla tua posizione. Ci penso io.
+[name="Amiya"]  Ce la fai?
+[name="Rosmontis"]  Sì. Non abbatto tutto il palazzo: distruggo solo il piano in cui si trovano, altrimenti ci daranno fastidio.
+[name="Rosmontis"]  Amiya, ce la posso fare.
+[name="Amiya"]  Sì, Rosmontis… lo so che ce la fai. Sicuramente.
+[name="Rosmontis"]  …Amiya proverà “peifu” per me?
+[name="Amiya"]  Ehm, cosa?
+[name="Rosmontis"]  Ho sentito Blaze dire che sono in pochissimi a far provare “peifu” ad Amiya.
+[name="Amiya"]  “Peifu”? Ah… vuol dire qualcosa come “rispetto”? No, non conosco ancora bene la lingua di Yan. Dovrebbe voler dire quello, no?
+[name="Rosmontis"]  Non lo so, Amiya…
+[name="Amiya"]  …Non importa. Perché io provo “peifu” per Rosmontis fin dal primo giorno.
+[name="Amiya"]  Rosmontis è davvero bravissima. Io non riuscirei a trattenermi…
+[name="Amiya"]  La perdita e la solitudine.
+[name="Amiya"]  Non potrei mai sopportarle come fa Rosmontis. Non ce la farei.
+[name="Rosmontis"]  Amiya dice le bugie.
+[name="Amiya"]  ……
+[name="Rosmontis"]  Ma per me non fa niente. Anche se dice le bugie, Amiya resta Amiya.
+[name="Rosmontis"]  Provare “peifu” per me… per una come me, si può?
+[name="Amiya"]  È come hai detto tu, Rosmontis. Proprio perché Rosmontis è Rosmontis, io ti rispetto tanto. Sia come operatrice d'élite, sia come amica.
+[name="Amiya"]  Forza, Rosmontis.
+[name="Rosmontis"]  Mh, forza.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="avg_npc_058",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Guerrigliero"]  Ancora niente? Cosa stanno aspettando?
+[name="Guerrigliero"]  No, no! Non dobbiamo lasciare questa zona per nessun motivo! Appena si fanno vedere, contrattacchiamo subito! Non possiamo perdere altri uomini di collegamento!
+[name="Guerrigliero"]  Aspetta. Quello in cima all'edificio di fronte… è un nemico?
+[Dialog]
+[Character]
+[Character(name="avg_npc_042",fadetime=1,block=true)]
+[delay(time=2)]
+[Character(name="avg_npc_058")]
+[name="Guerrigliero"]  …Una gatta? È solo una piccola Feline…?!
+[PlaySound(key="$d_gen_transmissionget", volume=1)]
+[name="Guerrigliero"]  Staffetta! Avverti subito gli incantatori! Il nemico ha piazzato un incantatore sull'edificio dall'altra parte della strada!
+[name="Guerrigliero"]  Dobbiamo distruggerla a tutti i costi!
+[name="Guerrigliero"]  —Spade? Armi? Lei, dal cielo…
+[name="Guerrigliero"]  Eh? Armi che fluttuano nell'aria?
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[name="Rosmontis"]  Da qui, fino a lì.
+[name="Rosmontis"]  Con la mano… afferro. Con la spada, taglio.
+[name="Rosmontis"]  …Come tagliare a metà una patata.
+Come tagliare a metà una patata.
+[Dialog]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[PlaySound(key="$e_skill_skulsrsword", volume=0.9)]
+[Blocker(a=0, fadetime=2, block=false)]
+[CameraShake(duration=0.5, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[PlaySound(key="$smallearthquake", volume=1)]
+[Delay(time=3)]
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  Dottore! Vieni vicino a me!
+[Decision(options="L'intero palazzo… tagliato a metà?", values="1")]
+[Predicate(references="1")]
+[name="Kal'tsit"]  Rosmontis sta distruggendo il punto d'imboscata dei guerriglieri. Attenzione ai detriti!
+[Decision(options="…Ma cos'era quello?", values="1")]
+[Predicate(references="1")]
+[name="Kal'tsit"]  Suppongo che tu ti riferisca alle Arti di Rosmontis. Le hai viste tante volte: forse adesso è più facile spiegartele.
+[name="Kal'tsit"]  È uno stato mentale che lei stessa ha modellato. Puoi pensarla così: Rosmontis possiede un “corpo enorme, che non si può osservare e su cui non si può agire”.
+[name="Kal'tsit"]  Un'estensione invisibile del suo tatto. Può afferrare, stringere, prendere con delicatezza e scagliare via.
+[name="Kal'tsit"]  Ma rispetto alla soggettività della sua mente, queste Arti mancano in realtà di una manifestazione oggettiva.
+[name="Kal'tsit"]  Quella forza può agire su di noi, ma noi non possiamo agire su di essa; e possiamo dimostrare “che esiste davvero” solo con Arti dell'Originium particolari.
+[name="Kal'tsit"]  Se è difficile da capire, poco importa: forse non è il tuo campo.
+[name="Kal'tsit"]  Prima che le venissero affidate delle armi, Rosmontis provocava distruzioni ancora maggiori. Uno scenario come dopo il passaggio di una città mobile: soltanto macerie, e tra le macerie una bambina in ginocchio che piangeva disperata.
+[name="Kal'tsit"]  Una cosa del genere non deve ripetersi, in nessun caso.
+[name="Kal'tsit"]  …Dottore. Andiamo.
+[name="Kal'tsit"]  L'ho visto. Il reparto di comando sta per comparire…
+[name="Kal'tsit"]  La fontana nelle rovine del parco. Sotto dovrebbe esserci un canale.
+[name="Kal'tsit"]  Nascondersi in un posto così anonimo…
+[name="Kal'tsit"]  …Quell'imboscata sul Picco Criniera Grigia, sette giorni e sette notti di appostamento, con cui ingannò perfino i cavalieri da guerra al culmine della loro potenza… forse è una storia vera anche quella.
+[name="Kal'tsit"]  È il momento, andiamo. Dr. {@nickname}, non c'è tempo da perdere.
+[name="Kal'tsit"]  Raidian, cessa il fuoco. Trova un riparo: adesso ho bisogno che tu ti concentri sulle comunicazioni.
+[name="Kal'tsit"]  Mantra-2, registrate ogni nostra parola. Senza tralasciarne nessuna.
+[Dialog]
+[Character]
+[PlaySound(key="$d_gen_transmissionget", volume=1)]
+[name="Rosmontis"]  Quattordicesimo gruppo di staffette, intercettato.
+[name="Rosmontis"]  Amiya, dottoressa Kal'tsit. Sono pronta.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)] 
+[Character(name="avg_npc_058",name2="avg_npc_058",focus=1)]
+[name="Guerrigliero"]  (Stai bene…? Parla! Guardami!)
+[Character(name="avg_npc_058",name2="avg_npc_058",focus=2)]
+[name="Guerrigliero"]  (Bene, sei sveglio. Io sto bene. Non fa niente. Tu nasconditi, non farti trovare… dobbiamo contare su di te per riorganizzare la squadra.)
+[Character(name="avg_npc_058",name2="avg_npc_058",focus=1)]
+[name="Guerrigliero"]  (Lo so. Al nemico ci pensiamo noi. Tu non fiatare!)
+[Character(name="avg_npc_058",name2="avg_npc_058",focus=2)]
+[name="Guerrigliero"]  (Tranquillo, non sono ferito. Questi sassolini, rispetto alle lance sfondamura di quelli di Ursus, sono niente.)
+[name="Guerrigliero"]  (Niente panico! Io lo trattengo, tu cerca un'occasione!)
+[Character(name="avg_npc_058",name2="avg_npc_058",focus=1)]
+[name="Guerrigliero"]  ——
+[Character(name="avg_npc_058")]
+[name="Guerrigliero"]  Voi! Cosa state guardando?! Non avete il coraggio di attaccare?
+[name="Guerrigliero"]  Chiunque voi siate, perché adesso non osate più attaccare? Avete paura del sangue di Patriot e della sua stregoneria?
+[name="Guerrigliero"]  Vi ricorda quando combattevate contro i Sarkaz? Eravate molti più di loro, avreste potuto vincere, eppure alla fine contavate morti e feriti a non finire!
+[name="Guerrigliero"]  Ma noi abbiamo ben altra forza! Non riuscite a sfondare nemmeno i nostri scudi, le nostre corazze! Davanti a Patriot, che non cade mai, non siete niente!
+[name="Guerrigliero"]  Il più grande guerriero di Ursus… non ha bisogno né di lancia né di scudo: gli basta calpestarvi per ridurvi in briciole.
+[name="Guerrigliero"]  Voi… non valete niente!
+[name="Guerrigliero"]  I nostri guerrieri torneranno presto a radunarsi qui! Nessuno di voi scapperà. Reunion ve la farà pagare cara!
+[name="Guerrigliero"]  Voi oppressori… voi che riducete in schiavitù noi infetti! Reunion vi inghiottirà, ne sono certo!
+[name="Guerrigliero"]  Reunion—
+[Dialog]
+[Character]
+[PlaySound(key="$d_gen_walk_n")]
+[Character(name="char_002_amiya_1#7",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Amiya"]  …Forse Reunion vi ha già voltato le spalle, signore.
+[Character(name="avg_npc_058")]
+[name="Guerrigliero"]  —Una ragazzina?
+[Character(name="avg_npc_042")]
+[name="Rosmontis"]  ……
+[Character(name="avg_npc_058")]
+[name="Guerrigliero"]  …Due… ragazzine infette?
+[name="Guerrigliero"]  Cosa volete?! Che razza di trucco è questo?!
+[Character(name="avg_npc_042",name2="avg_npc_058",focus=1)]
+[name="Rosmontis"]  Spostati.
+[name="Rosmontis"]  Quello dietro di te: devo distruggere il congegno che ha alle spalle.
+[Character(name="avg_npc_042",name2="avg_npc_058",focus=2)]
+[name="Guerrigliero"]  ……
+[name="Guerrigliero"]  Credi che solo perché hai quell'aspetto ti risparmierò?
+[name="Guerrigliero"]  Non sottovalutare le guardie scudate di Patriot! Noi siamo lo Scudo degli infetti… sono qui apposta per fermare i tuoi attacchi.
+[name="Guerrigliero"]  Se osi attaccare degli infetti, ti strangolo con le mie mani!
+[Character(name="avg_npc_042",name2="avg_npc_058",focus=1)]
+[name="Rosmontis"]  Allora dovrò parlare con le armi.
+[Character(name="avg_npc_042",name2="avg_npc_058",focus=2)]
+[name="Guerrigliero"]  Tu… tu sei la gatta di prima.
+[name="Guerrigliero"]  La tua spada…
+[Dialog]
+[Character]
+[PlaySound(key="$d_gen_transmissionget", volume=1)]
+[name="Staffetta"]  (Guardia, vattene! Va' ad avvertire gli altri! Io me la cavo!)
+[Character(name="avg_npc_058")]
+[name="Guerrigliero"]  (Quello è compito tuo, non mio!! Tu devi sopravvivere!!)
+[name="Guerrigliero"]  Avanti, riesci a sfondare questo scudo? Riesci a trapassare la mia corazza?!
+[Character(name="avg_npc_042")]
+[name="Rosmontis"]  Amiya. Non ho scelta.
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]  Però…
+[Character(name="avg_npc_042")]
+[name="Rosmontis"]  Non lo farò morire. Ma forse non si rialzerà mai più.
+[Decision(options="Aspet—", values="1")]
+[Predicate(references="1")]
+[name="Rosmontis"]  Vai. Trapassalo…
+[Character]
+[Dialog]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[PlaySound(key="$e_skill_skulsrsword", volume=0.9)]
+[Blocker(a=0, fadetime=2, block=false)]
+[CameraShake(duration=0.5, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[delay(time=1)]
+[Character(name="avg_npc_025_1#2")]
+[name="？？？"]  Tu, non puoi.
+[Dialog]
+[playsound(key="$p_imp_blunt_h")]
+[PlaySound(key="$d_sp_ballista")]
+[Blocker(a=1, r=0.95, g=0.95, b=0.95, fadetime=0.2, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.25, block=true)]
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[delay(time=2)]
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  ？！
+[Character(name="avg_npc_042")]
+[name="Rosmontis"]  Come… hai deviato la mia spada a mani nude?
+[name="Rosmontis"]  Mh… la mano… è tutta intorpidita…
+[name="Rosmontis"]  Quando sei arrivato qui? Non ti ho sentito…
+[name="Rosmontis"]  No. Eh… o forse… quella che credevo fosse la sensazione di un palazzo che crollava, eri solo tu che ti avvicinavi?
+[name="Rosmontis"]  Tu da solo, no, tu e la tua squadra… insieme formate una…
+[name="Rosmontis"]  …montagna.
+[Character(name="avg_npc_025_1#2")]
+[name="？？？"]  ……
+[Character]
+[Dialog]
+[PlaySound(key="$d_gen_transmissionget", volume=1)]
+[name="Kal'tsit"]  Rosmontis, ritirati.
+[Character(name="avg_npc_042")]
+[name="Rosmontis"]  Ma io…
+[Character]
+[Dialog]
+[PlaySound(key="$d_gen_transmissionget", volume=1)]
+[name="Kal'tsit"]  Rosmontis, è un ordine.
+[name="Kal'tsit"]  Un ordine.
+[Character(name="avg_npc_058")]
+[name="Guerrigliero"]  Capitano…!
+[Character]
+[Dialog]
+[PlaySound(key="$d_gen_walk_n")]
+[Character(name="avg_npc_025_1",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Patriot"]  Hai fatto, bene. Va', torna nei ranghi.
+[name="Patriot"]  Quanto a, voi…
+[name="Patriot"]  Siete Rhodes Island.
+[name="Patriot"]  Ora, non m'importa, chi siate.
+[name="Patriot"]  Avete, attaccato i miei guerrieri. Voi, morirete.
+[Character]
+[Dialog]
+[PlaySound(key="$d_gen_soldiersrun",volume=0.5)]
+[Character(name="char_003_kalts_1",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Kal'tsit"]  Chi siamo non importa, d'accordo. Ma da che parte stiamo?
+[Character(name="avg_npc_025_1")]
+[name="Patriot"]  Questo, non c'entra—
+[name="Patriot"]  Un momento… un momento.
+[name="Patriot"]  Lei è…
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  …Buldrokkas'tee.
+[Character(name="avg_npc_025_1")]
+[name="Patriot"]  Lei… come può…
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  È passato tanto tempo.
+[Character(name="avg_npc_025_1")]
+[name="Patriot"]  Lei… Kal'tsit, mia signora?
+[Dialog]
+[Blocker(fadetime=2,block=true)]
+[Image]

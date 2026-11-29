@@ -1,0 +1,191 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 
+[stopmusic]
+[Dialog]
+[playMusic(intro="$dignified_intro", key="$dignified_loop", volume=0.4)]
+[Delay(time=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_corridor",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+6:30 p.m. 
+[Dialog]
+[PlaySound(key="$dooropenquite", volume=0.6)]
+[delay(time=2)]
+[PlaySound(key="$d_gen_walk_n")]
+[delay(time=2)]
+[Character]
+[name="PRTS"]  Matricola 00000-00002, livello di accesso 8.
+[name="PRTS"]  Dr. {@nickname}, le diamo il benvenuto nella Sala di trattamento biologico integrato di Rhodes Island. In base ai dati biologici, le sue intenzioni sono state valutate.
+[name="PRTS"]  Inoltre, il sistema rileva che il suo umore non è dei migliori.
+[Decision(options="Lasciami in pace.;……;E cosa vorrebbe dire essere di buon umore?", values="1;2;3")]
+[Predicate(references="1")]
+[Character]
+[name="PRTS"]  Dr. {@nickname} manifesta una certa aggressività.
+[name="PRTS"]  Non si preoccupi: il sistema non le darà la scossa per questo. Non deve farsi troppi problemi per i rilevamenti del sistema.
+[Predicate(references="2")]
+[Character]
+[name="PRTS"]  Dr. {@nickname} si chiude nel silenzio.
+[name="PRTS"]  Che si tratti di una protesta muta o di un rifiuto di comunicare, ritengo che sia la manifestazione di un disturbo psichico di tipo autistico.
+[name="PRTS"]  Certo, faccia pure. Il sistema tratta tutti allo stesso modo.
+[Predicate(references="3")]
+[Character]
+[name="PRTS"]  Buono e cattivo sono giudizi soggettivi.
+[name="PRTS"]  Tuttavia, questo sistema integra quasi tutti gli stati di attività mentale documentati, oltre ai parametri ormonali di ogni tipo di eccitazione nervosa.
+[name="PRTS"]  Perciò può considerare il giudizio soggettivo di questo sistema infinitamente vicino ai fatti oggettivi.
+[name="PRTS"]  Di conseguenza, qualunque azione Dr. {@nickname} decida di compiere, il sistema è in grado di simularla fino a un certo punto.
+[name="PRTS"]  Quindi faccia pure ciò che vuole.
+[name="PRTS"]  PRTS dispone di un'apposita funzione di contenimento non lesiva.
+[name="PRTS"]  Se dovesse compiere azioni eccessive, perderà immediatamente i sensi e si risveglierà dopo 3,55 ore lavorative: in questo modo il suo comportamento resterà vicino agli standard di normalità.
+[Predicate(references="1;2;3")]
+[Character]
+[name="PRTS"]  Welcome home, Doctor。
+[Decision(options="…Questo posto si può davvero chiamare casa?", values="1")]
+[Predicate(references="1")]
+[Dialog]
+[PlaySound(key="$d_gen_walk_n")]
+[Character(name="avg_npc_042",fadetime=1,block=true)]
+[delay(time=1)]
+[name="？？？"]  Tu sei… Dr. {@nickname}?
+[Decision(options="Eh?;……？;Ciao?", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Character(name="avg_npc_042")]
+[name="？？？"]  …Sei tu, non c'è dubbio.
+[name="？？？"]  Lo sento… anche se qualcosa in te è cambiato.
+[name="？？？"]  Però… la persona che tieni in braccio, quell'uniforme…
+[name="？？？"]  Posso chiederti chi è, la persona che stringi?
+[Decision(options="Una guerriera.;Una di noi.;Un'amica.", values="1;2;3")]
+[Predicate(references="1")]
+[Character(name="avg_npc_042")]
+[name="？？？"]  Una guerriera?
+[name="？？？"]  Ah… ti ha lasciato una ferita. È una nemica?
+[name="？？？"]  No, non è così… Questa ferita non è una di quelle che uccidono.
+[Predicate(references="2")]
+[Character(name="avg_npc_042")]
+[name="？？？"]  Anche lei è un'infetta…?
+[name="？？？"]  No, non intendevi questo.
+[name="？？？"]  Dr. {@nickname}, sembra che tu abbia perso qualcosa.
+[Predicate(references="3")]
+[Character(name="avg_npc_042")]
+[name="？？？"]  È tua amica?
+[name="？？？"]  Però… amica… il legame tra voi due dura da così, così poco tempo.
+[name="？？？"]  Non so… non so se sparirà presto.
+[Predicate(references="1;2;3")]
+[Decision(options="Tu… cosa riesci a sentire?", values="1")]
+[Predicate(references="1")]
+[Character(name="avg_npc_042")]
+[name="？？？"]  Le tracce che le persone si lasciano a vicenda. Odore, calore, forma
+[name="？？？"]  Non lo so bene neanch'io, ma lei…
+[Character]
+[Dialog]
+La ragazzina tende la mano verso FrostNova.
+[Decision(options="(Lasciarla fare);(Dirle di fermarsi)", values="1;2")]
+[Predicate(references="1")]
+[Character(name="avg_npc_042")]
+[name="？？？"]  Mh.
+[name="？？？"]  No.
+[name="？？？"]  Non vuoi che lo faccia, vero?
+[name="？？？"]  No, non è così. Io sono un'estranea. Tra me e lei non c'è nessun legame.
+[name="？？？"]  Non è una cosa che posso fare io, vero?
+[name="？？？"]  Scusa.
+[Decision(options="Anche tu leggi nel pensiero, come Amiya?;……;Non riesco a starti dietro così in fretta.", values="4;5;6")]
+[Predicate(references="4")]
+[Character(name="avg_npc_042")]
+[name="？？？"]  No, no, non ci riesco…
+[name="？？？"]  Amiya è speciale. Conosco le Arti di Amiya… e penso che per lei sia tanto faticoso.
+[Predicate(references="5")]
+[Character(name="avg_npc_042")]
+[name="？？？"]  Io… io penso di non poterla toccare. E non posso nemmeno sentirla.
+[name="？？？"]  I legami che ha con questa terra non hanno niente a che fare con me.
+[name="？？？"]  Non ho… non ho nessun motivo per toccarla.
+[Predicate(references="6")]
+[Character(name="avg_npc_042")]
+[name="？？？"]  Anche gli altri operatori me lo dicono.
+[name="？？？"]  A Rhodes Island hanno tutti un bel caratterino… ma io forse sono un po' più strana.
+[Predicate(references="2")]
+[Character(name="avg_npc_042")]
+[name="？？？"]  Ah…
+[name="？？？"]  S-scusa, scusa, scusami…
+[name="？？？"]  Io…
+[Decision(options="Scusami.;……;Scusami, piccola.", values="7;8;9")]
+[Predicate(references="7")]
+[Character(name="avg_npc_042")]
+[name="？？？"]  Non fa niente, non fa niente. Ci sono abituata.
+[Predicate(references="8")]
+[Character(name="avg_npc_042")]
+[name="？？？"]  Per… per favore, non arrabbiarti…
+[name="？？？"]  Se non parli, io… non so bene cosa fare.
+[Predicate(references="9")]
+[Character(name="avg_npc_042")]
+[name="？？？"]  Va tutto bene.
+[name="？？？"]  Preferisco che la gente mi parli sul serio, piuttosto che avere paura di me. Quindi va bene così.
+[Predicate(references="4;5;6;7;8;9")]
+[Character(name="avg_npc_042")]
+[name="？？？"]  Vuoi… usare questa macchina, vero?
+[Decision(options="Se questo è davvero l'ultimo approdo degli infetti.",values="1")]
+[Predicate(references="1")]
+[Character(name="avg_npc_042")]
+[name="？？？"]  …Sì.
+[name="？？？"]  Ti aiuto io. Prima fammi controllare il registro.
+[name="？？？"]  Sì, va bene, questa camera è già stata pulita. Mettila su questa piattaforma. Piano… ecco.
+[name="？？？"]  Poi la piattaforma rientra, e… quando il portello si chiude, basta premere questo tasto.
+[Decision(options="Conosci bene la procedura.",values="1")]
+[Predicate(references="1")]
+[Character(name="avg_npc_042")]
+[name="？？？"]  Ah, è perché l'ho fatta tante volte.
+[Decision(options="Perché…",values="1")]
+[Predicate(references="1")]
+[Character(name="avg_npc_042")]
+[name="？？？"]  Gli infetti di Rhodes Island, alla fine, vengono tutti qui.
+[name="？？？"]  Se è qualcuno che conoscevo, qualcuno che ho sentito, qualcuno della mia squadra, me ne occupo sempre io.
+[name="？？？"]  Il manuale originale era complicatissimo, così i comandi più semplici me li sono segnati tutti sul terminale. Basta che ci dia un'occhiata e il corpo si ricorda quella sensazione.
+[Decision(options="Quale sensazione?", values="1")]
+[Predicate(references="1")]
+[Character(name="avg_npc_042")]
+[name="？？？"]  Ah… è un po' come una catena.
+[Decision(options="Una catena…?", values="1")]
+[Predicate(references="1")]
+[name="？？？"]  Si può dire anche un filo teso tra due persone.
+[name="？？？"]  Lasciare andare qualcuno con cui hai un legame vuol dire sciogliere i fili che gli si sono avvolti intorno. L'altro capo resta legato a noi, ma anche quando non lega più nessuno, il filo non ricade giù.
+[name="？？？"]  È come sentire che dentro di te è sparito qualcosa. Non sai più cosa ci fosse lì, eppure sai che c'erano, e che non torneranno più. 
+[Decision(options="Perché vuoi abituarti a una sensazione del genere?", values="1")]
+[Predicate(references="1")]
+[Character(name="avg_npc_042")]
+[name="？？？"]  Perché solo se la conosci bene poi non ti fa male all'improvviso… no?
+[Decision(options="…Ma tu chi sei, esattamente…?", values="1")]
+[Character]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[Predicate(references="1")]
+[Character]
+[name="PRTS"]  Scusate l'interruzione.
+[name="PRTS"]  Operatrice d'élite Rosmontis, presente nella Sala integrata di trattamento delle infezioni biologiche di Rhodes Island: il suo codice identificativo scadrà tra 15min.
+[name="PRTS"]  Procederò ora al suo aggiornamento. Resti dov'è per circa quindici secondi.
+[name="PRTS"]  Inoltre, nella zona d'attracco è scoppiato uno scontro armato di piccola entità. Se possibile, dopo l'aggiornamento del codice presti supporto, così da limitare il consumo delle nostre risorse.
+[Character(name="avg_npc_042")]
+[name="Rosmontis"]  Ah, sì. Ho capito, vado subito.
+[name="Rosmontis"]  Me lo segno sul terminale.
+[Character]
+[name="PRTS"]  Glielo ricordo per la sesta volta: se concedesse l'accesso a questo sistema, il sistema potrebbe inviare le informazioni direttamente al…
+[Character(name="avg_npc_042")]
+[name="Rosmontis"]  No.
+[name="Rosmontis"]  Queste sono cose che posso scrivere solo io… soltanto io.
+[Character]
+[name="PRTS"]  Ricevuto. Prego.
+[Decision(options="Operatrice d'élite…?", values="1")]
+[Predicate(references="1")]
+[Character(name="avg_npc_042")]
+[name="Rosmontis"]  PRTS parlava di me.
+[Decision(options="Devo chiamarti Rosmontis?", values="1")]
+[Predicate(references="1")]
+[Character(name="avg_npc_042")]
+[name="Rosmontis"]  Puoi chiamarmi… Rosmontis.
+[name="Rosmontis"]  …E lei, come si chiama?
+[name="Rosmontis"]  Vorrei… vorrei almeno sapere il suo nome.
+[Decision(options="FrostNova.", values="1")]
+[Predicate(references="1")]
+[Character(name="avg_npc_042")]
+[name="Rosmontis"]  FrostNova…
+[name="Rosmontis"]  Che bel nome.
+[name="Rosmontis"]  Ciao, FrostNova.
+[name="Rosmontis"]  …Ciao ciao.
+[Dialog]
+[Blocker(fadetime=3,block=true)]
+[Image]

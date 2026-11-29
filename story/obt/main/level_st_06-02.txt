@@ -1,0 +1,410 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第六关（后）
+[stopmusic]
+[delay(time=2)]
+[Decision(options="Svegliati!", values="1")]
+[Predicate(references="1")]
+[name="？？？"]  Svegliati!!
+……？
+[name="？？？"]  Svegliati… svegliati!
+[name="？？？"]  Vieni qui, Adam! Porta dell'acqua tiepida!
+Pa'…
+[name="？？？"]  Ah…
+[name="？？？"]  È viva! Meno male, è ancora viva, è ancora viva, siano ringraziati gli antenati!
+[name="？？？"]  Adam! Sbrigati!
+Pa'… papà…?
+[name="？？？"]  Papà?
+[name="？？？"]  …Io… sì! Sono papà!
+[name="？？？"]  Sì, sì! Sono papà, proprio così!
+[name="？？？"]  Non dormire, non dormire! Stringi la mano di papà, non lasciarla!
+Papà… ho tanto… freddo…
+[name="？？？"]  Non dormire, figlia mia, figlia mia! Vivi!
+[name="？？？"]  La sua temperatura continua a scendere! Mishka, fa' qualcosa!
+[name="？？？"]  Non c'è modo di deviare il flusso?
+Che freddo…! Papà! Ho tanto freddo!
+[name="？？？"]  …Figlia… figlia mia! Resisti!
+Papà, non… non lasciarmi più…
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=3, block=true)]
+[Background(image="bg_undergroud_u_2", width=1, height=1,screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+10:48 A.M.
+Rovine del “Distretto 14”, città satellite di Chernobog
+Livello delle fondamenta, settore superiore
+[name="FrostNova"]  ……
+[Dialog]
+[Character]
+[Decision(options="Svegliati!;……;Potresti, per favore…", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Character(name="char_1505_frstar_1",fadetime=2,block=true)]
+[delay(time=2)]
+[name="FrostNova"]  Sono già sveglia.
+[name="FrostNova"]  Non mi hai uccisa mentre ero svenuta: per eccesso di sicurezza, o per qualche altro motivo?
+[Dialog]
+[Character]
+[Decision(options="Mi sembra che sia già successo qualcosa del genere…", values="1")]
+[Predicate(references="1")]
+[Dialog]
+[Character]
+[Decision(options="Non avevo scelta.;……;Avrei potuto farlo?", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Character(name="char_1505_frstar_1")]
+[name="FrostNova"]  Comunque sia, non l'hai fatto.
+[Dialog]
+[Character]
+[Decision(options="Forse perché non hai fatto che parlare nel sonno.;……;Posso chiederti qualcosa sul tuo passato?", values="1;2;3")]
+[Predicate(references="1")]
+[Character(name="char_1505_frstar_1#7")]
+[name="FrostNova"]  ……
+[name="FrostNova"]  Facciamo che prima mi hai risparmiata. Se adesso io non uccido te, siamo pari: una vita per una vita.
+[Predicate(references="2")]
+[Character(name="char_1505_frstar_1")]
+[name="FrostNova"]  Perché fai quella faccia così combattuta?
+[name="FrostNova"]  È perché… ho raccontato ad alta voce tutto quello che sognavo?
+[Predicate(references="3")]
+[Character(name="char_1505_frstar_1")]
+[name="FrostNova"]  A quanto pare, mentre ero svenuta, ho davvero rivelato cose non proprio piacevoli.
+[name="FrostNova"]  I ricordi sono proprio cose di cui non ci si riesce a liberare, nemmeno volendo.
+[Predicate(references="1;2;3")]
+[name="FrostNova"]  Hai controllato qui intorno?
+[name="FrostNova"]  Non hai trovato un'uscita, vero?
+[name="FrostNova"]  A quanto pare, per un po' non potremo andarcene da qui.
+[Character(name="char_1505_frstar_1")]
+[name="FrostNova"]  ……
+[PlayMusic(intro="$loneliness_intro", key="$loneliness_loop", volume=0.8, crossfade=1.5)]
+[Character(name="char_1505_frstar_1#7")]
+[name="FrostNova"]  Quello che chiamo padre si chiama Buldrokkas'tee, ed è stato un ufficiale di Ursus.
+[name="FrostNova"]  Ma il mio vero padre è morto molto tempo fa.
+[name="FrostNova"]  Da piccola ricordo vagamente un uomo che si parò davanti ai dardi per proteggere una donna; e la donna, stringendomi tra le braccia, fermò con la schiena la seconda raffica.
+[Decision(options="L'hai visto con i tuoi occhi…", values="1")]
+[Predicate(references="1")]
+[Character(name="char_1505_frstar_1")]
+[name="FrostNova"]  Allora non ero affatto in grado di capire cosa stesse succedendo davanti a me: quel ricordo, semplicemente, per caso non è sbiadito.
+[name="FrostNova"]  Quello che era successo davvero me l'ha raccontato mia nonna, più tardi.
+[name="FrostNova"]  Quando la tempestai di domande su cosa significasse quella scena, e lei non riuscì più a svicolare, mia nonna me lo disse.
+[name="FrostNova"]  “Erano i tuoi veri genitori… prima di morire ti hanno protetta.”
+[name="FrostNova"]  La cosa ridicola è che io non li conosco affatto. A parte quella scena, nella mia testa non c'è nessun ricordo di loro.
+[name="FrostNova"]  I miei genitori li ho dimenticati così. Faccio persino fatica a dire di provare qualcosa per loro.
+[name="FrostNova"]  ……
+[Decision(options="Quindi ti ha cresciuta tua nonna.", values="1")]
+[Predicate(references="1")]
+[name="FrostNova"]  Per metà. L'altra metà l'ha fatta il sangue degli infetti di Ursus.
+[Decision(options="…Cosa?", values="1")]
+[Predicate(references="1")]
+[name="FrostNova"]  Heh…
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background(image="bg_snow_2", width=1, height=1,screenadapt="coverall",block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[name="FrostNova"]  Sono nata in una miniera nella tundra del nord-ovest.
+[name="FrostNova"]  La miniera era isolata e piccola, non apparteneva a nessuna città, e nei dintorni non c'erano insediamenti. Tutto l'anno, a parte la neve, non si vedeva niente.
+[name="FrostNova"]  Quella miniera era né più né meno che un luogo di esecuzione: era stata costruita solo per diffondere morte e schiavitù. Di miniere così, nelle distese innevate, ce ne sono a non finire.
+[name="FrostNova"]  I miei genitori erano minatori proprio di quella miniera.
+[name="FrostNova"]  Mia nonna mi è stata accanto negli anni in cui imparavo a parlare, ma non mi ha mai detto quale crimine avessero commesso i miei genitori per essere condannati a scontare la pena lì.
+[name="FrostNova"]  Più tardi, quando fui un po' più grande, chiesi in giro per la miniera e scoprii che i miei genitori si erano opposti alla strategia di guerra dell'Imperatore di Ursus.
+[name="FrostNova"]  Anche il loro arresto fu un caso. Le ultime due righe della lista degli arresti erano vuote, e il sottufficiale incaricato della perquisizione ci ricopiò a caso i nomi sulla targhetta di una porta.
+[name="FrostNova"]  Senza processo, i miei genitori persero il loro nome e furono trasferiti da una piccola città dal clima mite alle fredde terre del nord, a scontare lavori forzati che sarebbero durati centinaia di anni.
+[name="FrostNova"]  Naturalmente nessuno poteva vivere tanto, figuriamoci uscirne vivo.
+[name="FrostNova"]  E mia nonna, in quanto “favoreggiatrice”, fu condannata con loro ai lavori in miniera e trasferita lì.
+[name="FrostNova"]  In realtà, tutti i minatori di quella miniera avevano storie molto simili.
+[name="FrostNova"]  Come c'era da aspettarsi, i miei genitori contrassero l'oripatia scavando. Tutti i minatori la contraevano.
+[name="FrostNova"]  Ormai, anche se fuggissi dalla miniera, nessuno crederebbe a quello che dici. Sei soltanto un infetto, il più terribile, il più velenoso e il più fanatico dei malati di oripatia.
+[name="FrostNova"]  Eppure i sorveglianti della miniera, un presidio dell'esercito di Ursus, ritenevano che gli infetti morissero di morte naturale ancora troppo lentamente.
+[name="FrostNova"]  Tiravano a sorte il destino dei malati di oripatia. Uccidevano per divertimento.
+[name="FrostNova"]  Forse il candore della neve non aveva fatto impazzire i minatori, ma loro sì; forse, ai loro occhi, gli infetti non erano nemmeno persone.
+[name="FrostNova"]  Quando avevo cinque anni, ai miei genitori toccò il bastoncino nero.
+[name="FrostNova"]  Quando avevo dieci anni, a mia nonna toccò il bastoncino nero.
+[name="FrostNova"]  A undici anni toccò a me, ma non aveva importanza: ormai il sorteggio non interessava più a nessuno. Volevano solo sbarazzarsi dell'intera miniera.
+[name="FrostNova"]  A quel punto tutti i malati adulti della miniera erano morti, e i nuovi metodi di trattamento voluti dall'Imperatore avevano lasciato la miniera senza manodopera.
+[name="FrostNova"]  Secondo gli ordini, i sorveglianti di Ursus si preparavano a giustiziare l'ultimo gruppo di infetti… alcuni bambini infetti.
+[name="FrostNova"]  Poi avrebbero fatto saltare la miniera, trasformandola nella tomba degli infetti per nascondere i loro crimini.
+[name="FrostNova"]  Negli anni passati a marciare ho scoperto che fanno sempre così.
+[name="FrostNova"]  Non riuscivo a rassegnarmi. Soffrivo.
+[name="FrostNova"]  Avevo spaccato tanti minerali, vivevo con gli altri bambini della miniera, eravamo come fratelli, e adesso saremmo morti tutti come cani.
+[name="FrostNova"]  Nel mio petto stava covando un sentimento più forte, e la morte dei miei genitori e di mia nonna mi tornava davanti agli occhi, nitida.
+[name="FrostNova"]  Quando iniziarono l'esecuzione, le mie Arti esplosero dal mio corpo e uccisero sul colpo i quattro sottufficiali che dovevano eseguirla.
+[name="FrostNova"]  Naturalmente, non avevo la forza di ribaltare la situazione.
+[name="FrostNova"]  Agli occhi dei sorveglianti i bambini erano solo bestiame: loro erano soldati, con lame affilate in pugno e armature robuste addosso, e noi eravamo come insetti appena riusciti a pungerli con il pungiglione.
+[name="FrostNova"]  Proprio mentre mi gettavano a terra, quando la strage finale stava per cominciare e mi arrivavano alle orecchie le grida dei miei fratelli e delle mie sorelle…
+[name="FrostNova"]  arrivò una formazione di guerriglieri.
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.6, block=true)]
+[Image(image="avg_6_20",x=0, y=0, xScale=1.1, yScale=1.1, fadetime=0)]
+[Blocker(a=0, fadetime=1.5, block=false)]
+[Character]
+[ImageTween(xScaleFrom=1.1, yScaleFrom=1.1, xScaleTo=1, yScaleTo=1, duration=15, block=false)]
+[name="FrostNova"]  Era la squadra di Buldrokkas'tee.
+[name="FrostNova"]  Tutti i soldati di Ursus che sorvegliano gli infetti nella tundra del nord-ovest fanno dei sogni, e quella squadra è il loro incubo peggiore.
+[Dialog]
+[Decision(options="Sembri… orgogliosa di loro.", values="1")]
+[Predicate(references="1")]
+[name="FrostNova"]  Se potessi, lo sarei.
+[name="FrostNova"]  Annientarono fino all'ultimo i carnefici che avevamo davanti, e i bambini infetti della miniera scamparono alla morte.
+[name="FrostNova"]  Solo che…
+[name="FrostNova"]  Su quella terra bianca e disumana, il sangue caldo dei miei compagni meno fortunati e quello rosso scuro dei soldati di Ursus scorsero insieme e si congelarono.
+[name="FrostNova"]  All'improvviso mi resi conto di una cosa…
+[name="FrostNova"]  All'inizio quei soldati di Ursus non facevano che obbedire agli ordini. Nelle loro vene scorreva il nostro stesso sangue.
+[name="FrostNova"]  Discorsi martellanti da ogni parte, fatti gonfiati ad arte, un'ostilità fabbricata apposta: così la crudeltà e l'indifferenza avevano messo radici e germogliato dentro di loro.
+[name="FrostNova"]  Ed è stata Ursus a renderli così.
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[Image(fadetime=0)]
+[Blocker(a=0, fadetime=0.6, block=false)]
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_undergroud_u_2", width=1, height=1,screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=1)]
+[Character(name="char_1505_frstar_1")]
+[name="FrostNova"]  Sss, mh…
+[name="FrostNova"]  Potresti… farmi un favore?
+[name="FrostNova"]  Nella tasca sinistra del mio cappotto ci sono delle caramelle. Prendine una.
+[name="FrostNova"]  …Se vuoi assaggiarla, puoi prenderne una anche per te.
+[Dialog]
+[Character]
+[hideitem(fadetime=1,block=true)]
+[Decision(options="Prendere una caramella;Prendere due caramelle", values="1;2")]
+[Predicate(references="1")]
+[Character(name="char_1505_frstar_1")]
+[name="FrostNova"]  …Hai paura che le caramelle siano avvelenate?
+[name="FrostNova"]  Forse le caramelle non ti piacciono, ma puoi provare. Queste a Lungmen non si trovano.
+[name="FrostNova"]  Sono caramelle tipiche di Ursus: ogni volta che ne mangio una, ne resta una in meno.
+[name="FrostNova"]  Prendila come ricompensa per avermele prese. Assaggiala, tutto qui.
+[Predicate(references="2")]
+[Character(name="char_1505_frstar_1")]
+[name="FrostNova"]  Oh? A quanto pare anche a te piacciono i dolci.
+[name="FrostNova"]  Ti avverto: questa caramella potrebbe essere completamente diversa da quelle che hai mangiato finora.
+[name="FrostNova"]  Però la vita è breve, bisogna pur provare cose nuove, no?
+[Predicate(references="1;2")]
+[Decision(options="E poi?", values="1")]
+[Predicate(references="1")]
+[name="FrostNova"]  Per favore, mettimi la caramella in bocca. Fa' attenzione a non toccarmi la pelle.
+[Decision(options="Non mi sembra il caso…;……;Va bene così?", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[name="FrostNova"]  Dalla punta delle dita al collo, il mio corpo è tutto paralizzato. Ora riesco a muovere solo quello che c'è dal collo in su.
+[name="FrostNova"]  Però mi basta muovere appena la lingua per congelarti all'istante.
+[name="FrostNova"]  Quindi non preoccuparti d'altro. Se mi mancassi davvero di rispetto, moriresti molto presto.
+[Decision(options="(Dare la caramella a FrostNova)", values="1")]
+[Predicate(references="1")]
+[name="FrostNova"]  Grazie.
+[Decision(options="(Mangiare la caramella);(Mangiare la caramella);(Mangiare la caramella)", values="1;2;3")]
+[Predicate(references="1")]
+È molto piccante.
+[Predicate(references="2")]
+È piccantissima.
+[Predicate(references="3")]
+È di un piccante spaventoso.
+[Predicate(references="1;2;3")]
+[name="FrostNova"]  ……
+[Decision(options="……", values="1")]
+[Predicate(references="1")]
+[Character(name="char_1505_frstar_1#8")]
+[name="FrostNova"]  La tua faccia…
+[name="FrostNova"]  Ehehe…
+[name="FrostNova"]  Scusa, non ho resistito alla tentazione di farti uno scherzo.
+[name="FrostNova"]  Questo scherzo l'ho fatto così tante volte a chi mi sta intorno che ormai non ci casca più nessuno.
+[name="FrostNova"]  E adesso, finalmente… ho trovato un'altra occasione. Scusami, è che proprio… non ho resistito.
+[Decision(options="Perché mangi caramelle del genere?", values="1")]
+[Predicate(references="1")]
+[Character(name="char_1505_frstar_1#7")]
+[name="FrostNova"]  ……
+[Character(name="char_1505_frstar_1")]
+[name="FrostNova"]  Perché ho freddo.
+[name="FrostNova"]  Anche prima ti ho detto di fare attenzione perché, se ti capitasse di toccare anche solo un pezzettino della mia pelle, ti procureresti un grave congelamento.
+[name="FrostNova"]  Se mi avessi toccata prima, me ne sarei accorta dalla tua reazione. Non l'hai fatto: non hai mai avuto intenzione di uccidermi.
+[Decision(options="Questo fenomeno va oltre quanto descritto nella letteratura scientifica esistente.", values="1")]
+[Predicate(references="1")]
+[name="FrostNova"]  Il mio freddo supera persino l'inverno stesso.
+[name="FrostNova"]  Il calore del mondo esterno non riesce a penetrare il gelo che ormai mi pervade tutto il corpo. Adoro le bevande calde, perché quando il liquido caldo mi scivola giù per l'esofago fino allo stomaco, ne sento la temperatura…
+[name="FrostNova"]  Il guaio è che le bevande calde mi ustionano gli organi interni.
+[name="FrostNova"]  L'unico piacere che mi resta è questo miscuglio di alcol e spezie piccanti, con un pizzico di zucchero: a fatica lo si può chiamare caramella.
+[name="FrostNova"]  Questa sensazione di calore, anche se è solo un'illusione passeggera, mi dà un po' di sollievo.
+[name="FrostNova"]  Scusami per lo scherzo di prima.
+[Decision(options="Quindi, se prima hai detto di avere freddo, è perché…", values="1")]
+[Predicate(references="1")]
+[name="FrostNova"]  …È l'oripatia ad avermi dato questo corpo spaventoso.
+[name="FrostNova"]  Eppure, in quel momento, Buldrokkas'tee strinse forte a sé questo mio corpo gelido, che non sapeva cosa fosse il calore.
+[name="FrostNova"]  Senza curarsi minimamente delle braccia, liberate dall'armatura, che gli stavo congelando fino a farle quasi andare in necrosi.
+[name="FrostNova"]  Non so nemmeno io se fu perché i sentimenti che provava allora mi contagiarono… ma rimasi cosciente, e alla fine sopravvissi.
+[Decision(options="Quindi Buldrokkas'tee…", values="1")]
+[Predicate(references="1")]
+[name="FrostNova"]  È un po' la mia famiglia. Da piccola lo consideravo la persona più cara che avessi.
+[name="FrostNova"]  Te l'ho detto, del mio vero padre non ricordo granché… inconsciamente, credo davvero di aver visto in quella bestia enorme un parente. Non saprei dirlo.
+[name="FrostNova"]  Solo che, al contrario di come appare, è molto sentimentale, eppure su certe cose è testardo come un mulo: e un uomo così, un tempo, era una macchina di morte al servizio di Ursus. Non è ridicolo?
+[name="FrostNova"]  Non fa ridere, vero? Nemmeno a me.
+[name="FrostNova"]  Un tempo era un eroe di guerra di Ursus; da vecchio si era ritirato a presidiare una città-stato.
+[Decision(options="Un soldato di Ursus che combatte per gli infetti?", values="1")]
+[Predicate(references="1")]
+[name="FrostNova"]  Se non dai retta solo alla versione di Ursus, vedrai che gente così, in realtà, non è poca. Anche se quello che gli infetti chiamano “Patriot” è uno solo.
+[name="FrostNova"]  Sua moglie morì giovane, e lui rimase solo con il figlio.
+[name="FrostNova"]  A proposito, è un Sarkaz, e tra i Sarkaz è uno dei più feroci. Eppure suo figlio era diventato uno studioso, uno studioso Wendigo… forse il primo nella storia di Ursus.
+[name="FrostNova"]  Buldrokkas'tee contrasse l'oripatia nell'ultima campagna a cui prese parte.
+[name="FrostNova"]  I suoi soldati lo aiutarono a nascondere la malattia, e lui nascose tutto anche a suo figlio. Non voleva essergli di peso: voleva solo trascinarsi dietro il suo corpo malato e morire in qualche angolo buio.
+[name="FrostNova"]  Ma durante la “Grande Ribellione” suo figlio si batteva in lungo e in largo per i diritti degli infetti. Padre e figlio non si sentivano da tempo, e il figlio continuava a considerare il padre un servo di Ursus.
+[name="FrostNova"]  E lo era davvero. Gli fu ordinato di mantenere l'ordine con i suoi uomini a qualunque prezzo. Autorizzò i soldati a usare le armi, scoppiarono gli scontri, e sotto la neve la gente continuava a cadere.
+[name="FrostNova"]  Era quel genere di uomo, un tempo.
+[name="FrostNova"]  Poi, per strada, vide suo figlio: il suo corpo era ormai freddo.
+[name="FrostNova"]  Chissà se, quando mi strinse a sé, pensava a suo figlio?
+[name="FrostNova"]  Suo figlio si batteva a modo suo per gli infetti come lui, e lui era convinto di averlo ucciso con le sue mani.
+[name="FrostNova"]  La sua squadra se ne andò con lui. Da allora, nella tundra del nord-ovest, c'è una formazione di guerriglieri che fa tremare di paura la gente di Ursus che maltratta gli infetti.
+[name="FrostNova"]  ……
+[name="FrostNova"]  Di tutto questo, quella vecchia bestia non mi ha mai detto una parola.
+[name="FrostNova"]  Forse mi considera davvero sua figlia. Ma io vorrei che queste cose me le raccontasse lui, parola per parola.
+[name="FrostNova"]  Tutto quello che so me l'hanno raccontato i suoi uomini. Buldrokkas'tee in persona non direbbe a nessuno nemmeno una parola.
+[name="FrostNova"]  Quel vecchio testardo, che sembra un mostro, ha un cuore fragile e pieno di crepe.
+[name="FrostNova"]  Prima di salvare noi bambini infetti, la sua squadra aveva già attraversato quattro miniere.
+[name="FrostNova"]  Gli infetti di quelle miniere non erano stati fortunati come noi: i loro corpi erano sepolti sotto le gallerie crollate, e delle compagnie di Ursus che li avevano giustiziati non c'era più traccia.
+[name="FrostNova"]  Cosa ha trovato in me? Una famiglia? La redenzione? O solo un po' di conforto? Non lo so.
+[name="FrostNova"]  …Coff, coff.
+[Decision(options="Anche la tosse e le emorragie interne sono… sintomi della tua infezione?", values="1")]
+[Predicate(references="1")]
+[name="FrostNova"]  Credo di sì, non è niente. Forse sono solo i postumi di un uso eccessivo delle Arti.
+[name="FrostNova"]  Oggi è stata più violenta del solito. Una cosa del genere mi era successa solo un'altra volta.
+[name="FrostNova"]  Perdere i sensi, la paralisi di tutto il corpo, non riuscire a muovermi liberamente anche dopo aver ripreso conoscenza: mi è già capitato tutto. Le mie condizioni le conosco meglio di chiunque altro.
+[Decision(options="Non puoi più usare le Arti dell'Originium.", values="1")]
+[Predicate(references="1")]
+[name="FrostNova"]  Se non le uso io, dovresti combattere tu al posto mio?
+[name="FrostNova"]  Tu di Rhodes Island… come dovrei chiamarti?
+[Decision(options="Puoi chiamarmi come mi chiamano gli operatori di Rhodes Island.", values="1")]
+[Predicate(references="1")]
+[name="FrostNova"]  Dr.{@nickname}？
+[name="FrostNova"]  Dr.{@nickname}。
+[name="FrostNova"]  …Ammetto che voi di Rhodes Island siete buoni combattenti. Ma non riesco ancora a fidarmi di voi. Senza contare che, in origine, eravate solo un'azienda farmaceutica.
+[Decision(options="Rhodes Island ha molte cose da fare.", values="1")]
+[Predicate(references="1")]
+[name="FrostNova"]  Quello che va oltre il combattimento non mi riguarda.
+[name="FrostNova"]  A Chernobog ho osservato le vostre battaglie. Avete una posizione ben salda, l'ho constatato con i miei occhi, ma non riesco a giudicare se siate buoni o cattivi.
+[name="FrostNova"]  …Ho sentito che Alex è morto per mano vostra. Questo mi ha fatto dubitare di voi.
+[name="FrostNova"]  Ora non posso lasciarvi uscire da queste rovine della città satellite di Chernobog e permettervi di fare del male ad altri infetti di Reunion.
+[name="FrostNova"]  Ma visto che hai la pazienza di ascoltare tutte queste mie chiacchiere…
+[name="FrostNova"]  …voglio credere che non siate del tutto come vi descrivono gli altri infetti.
+[Decision(options="Quegli infetti hanno solo molta paura.", values="1")]
+[Predicate(references="1")]
+[name="FrostNova"]  Chi non avrebbe paura di chi porta la morte?
+[name="FrostNova"]  Dr. {@nickname}, adesso hai paura?
+[Decision(options="Sì.;Non lo so.;No.", values="1;2;3")]
+[Predicate(references="1")]
+[name="FrostNova"]  Avere paura è più che naturale.
+[name="FrostNova"]  Significa che questa terra ti sta ancora a cuore, che hai ancora tante cose da fare.
+[Predicate(references="2")]
+[name="FrostNova"]  Davvero provi un sentimento come la paura?
+[name="FrostNova"]  Ne dubito.
+[name="FrostNova"]  Se tutti, davanti alla morte, fossero calmi come te, penserei che forse davvero non desideri più nulla.
+[Predicate(references="3")]
+[name="FrostNova"]  Interessante. Non hai paura?
+[name="FrostNova"]  Credo che chi non teme la morte non provi più molto affetto per questa terra.
+[Predicate(references="1;2;3")]
+[name="FrostNova"]  C'è una domanda a cui penso continuamente…
+[name="FrostNova"]  “Ho paura della morte?”
+[name="FrostNova"]  Ho sentito che le guarnigioni di Ursus mi chiamano la principessa degli Yeti, la Morte dell'inverno…
+[name="FrostNova"]  In realtà eravamo solo qualche squadra male in arnese, che vagava per la tundra tirando avanti a stento.
+[name="FrostNova"]  Le mie Arti erano potenti, e sia i nemici sia i compagni l'hanno visto con i loro occhi.
+[name="FrostNova"]  Il mio corpo, naturalmente, come vedi, è soltanto il corpo che ci si aspetta da una malata di oripatia.
+[name="FrostNova"]  Sentivo di essere speciale, non per la mia malattia, ma per le sensazioni che mi dava il mio gelo.
+[name="FrostNova"]  Io consideravo il mio potere una benedizione, mentre quel vecchio testardo di Buldrokkas'tee lo considerava una maledizione.
+[name="FrostNova"]  Attraversavamo paludi di fango profondo, l'acqua gelida mi arrivava alle gambe, e io non sentivo freddo.
+[name="FrostNova"]  Il vecchio continuava a non permetterci di andare in battaglia, ma i suoi soldati avevano già subito parecchie perdite.
+[name="FrostNova"]  Accendeva la lampada a olio e restava seduto al tavolo da solo, in silenzio. Credo che piangesse, ma non potevo esserne certa, e non sapevo se dovessi consolarlo.
+[name="FrostNova"]  Il quinto anno, per la prima volta, evocai un'ondata di gelo davanti al nemico.
+[name="FrostNova"]  Un soldato rimase congelato in un blocco di ghiaccio, un altro ci inciampò sopra, e andarono in frantumi tutti e due.
+[name="FrostNova"]  Mi unii ai combattimenti, i soldati mi guardavano con timore reverenziale, e i miei fratelli e le mie sorelle, fieri di me, dicevano agli altri infetti—
+[name="FrostNova"]  “Questa è la nostra sorellona, ci ha salvato la vita a tutti.”
+[name="FrostNova"]  Le mie Arti hanno davvero salvato qualcuno?
+[name="FrostNova"]  I bambini usciti dalla miniera si caricarono sulle spalle l'Originium creato da me, e diventammo la “Squadra Yeti”.
+[name="FrostNova"]  Quell'Originium emanava il mio freddo, e noi portavamo gelo e vendetta ai nemici degli infetti.
+[name="FrostNova"]  Ma alla fine… era solo freddo. Il freddo dell'inverno, da cui non nasce nessuna nuova vita.
+[name="FrostNova"]  Anche così, mi sento fortunata. Perché i miei fratelli e le mie sorelle possono sopravvivere.
+[name="FrostNova"]  Sopravvivere su questa terra.
+[Decision(options="Hai mai pensato di convivere con le persone comuni?", values="1")]
+[Predicate(references="1")]
+[name="FrostNova"]  Le persone comuni…
+[name="FrostNova"]  Che cosa vuol dire, persone comuni?
+[name="FrostNova"]  I cittadini disarmati di Chernobog che assistono impassibili alle esecuzioni degli infetti, o le reclute di Ursus nelle miniere che si divertono a sparare agli infetti?
+[name="FrostNova"]  Ogni volta che penso alle facce di quei sorveglianti, digrigno i denti e vorrei tagliar loro la gola e berne il sangue…
+[name="FrostNova"]  ……
+[name="FrostNova"]  Ma non odio la gente di Ursus.
+[name="FrostNova"]  Quando i nostri guerriglieri arrancavano nella neve, quando ripiegavano dalle valli, persino quando l'esercito di Ursus ci inseguiva…
+[name="FrostNova"]  a lasciare sul davanzale qualche tazza di birra di pane era sempre gente di Ursus.
+[name="FrostNova"]  Quelli di Ursus non sono mai stati creature a sangue freddo. Il mio unico nemico è l'Impero di Ursus, che ha messo gli infetti con le spalle al muro.
+[name="FrostNova"]  Non considererò mai le persone comuni come nemiche. Anche la gente di Ursus a cui è stato insegnato a odiare gli infetti, prima di essere accecata dall'odio, era solo gente comune.
+[name="FrostNova"]  È solo perché “i nemici si uccidono a vicenda” che siamo arrivati a combatterci fino a questo punto, tutto qui.
+[name="FrostNova"]  Sono un'infetta, è vero… ma prima di questo ero una persona normale.
+[Decision(options="E quello che sta facendo Reunion adesso?", values="1")]
+[Predicate(references="1")]
+[name="FrostNova"]  …Il mio più grande disaccordo con Buldrokkas'tee nasce dal suo ostinarsi a proteggere a ogni costo l'organizzazione degli infetti.
+[name="FrostNova"]  “Reunion, è il primo nome, che gli infetti, possono sentire, e a cui, affidarsi.”
+[name="FrostNova"]  “Ovunque vada, Reunion, non possiamo, distruggerla noi, se Reunion crolla, gli infetti perdono, la fiducia, nella lotta.”
+[name="FrostNova"]  —Questo è quello che dice quel vecchio, e ci crede ciecamente.
+[Decision(options="Perché parli a scatti?", values="1")]
+[Predicate(references="1")]
+[name="FrostNova"]  Perché adesso lui parla così. Io ho solo, coff coff, imitato il suo modo di parlare.
+[name="FrostNova"]  Dr. {@nickname}, lo sai perché Rhodes Island è un'azienda farmaceutica di cui nessuno sa niente?
+[name="FrostNova"]  Perché non potete uscire allo scoperto. Appena salirete sul palcoscenico, diventerete come Reunion è adesso.
+[name="FrostNova"]  Prenderete anche voi questa strada.
+[Decision(options="Forse.;……;Davvero finiremo così?", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[name="FrostNova"]  Hmph.
+[name="FrostNova"]  Dopo più di dieci anni passati a vagare per la tundra, un'infetta ci tese la mano. Disse: “Venite con me, spezziamo tutte le catene.”
+[name="FrostNova"]  Immagina: ci incontrammo tra le rovine di una vecchia città diventata un campo di battaglia. Era sola, e a parte un registro di nomi e un quaderno di numeri non aveva niente con sé.
+[name="FrostNova"]  Persino le cose che diceva mi sembravano irrealistiche fino al ridicolo.
+[name="FrostNova"]  Eppure ci disse: “Venite con me”.
+[name="FrostNova"]  Combatté con noi, e con le sue idee e la sua forza diventò nostra amica. Insieme lasciammo le distese innevate e ci dirigemmo verso le città di Ursus.
+[name="FrostNova"]  Che fossero le parole che pronunciava dopo averci riflettuto, o i fendenti del suo spadone quando si allenava con me, la forza che portava con sé era sincera, e anche ben solida.
+[name="FrostNova"]  Quando c'era da curare i combattenti feriti, lei c'era. Quando spiegava agli infetti le sue strategie e le sue dottrine, lei c'era. E quando combattevamo contro le squadre di sterminio di Ursus, lei c'era ancora.
+[name="FrostNova"]  …Riuscivamo persino a mangiare insieme ad alcune persone comuni. A lei non importava chi fosse chi, e il suo sguardo non poteva mentire.
+[name="FrostNova"]  La nostra formazione cresceva, e la nostra amicizia anche. Le persone che contattava erano tutte in gamba, e anche brave persone.
+[name="FrostNova"]  Allora la consideravo un'amica. Mi aiutava in silenzio a fare queste caramelle, anche se era negata e le venivano bruttissime.
+[name="FrostNova"]  Quando le mangiava faceva una faccia stranissima. E si sforzava di farmi un sorriso.
+[name="FrostNova"]  Quell'espressione era davvero troppo buffa. Si stava sforzando, lo sapevo, e persino io scoppiavo a ridere.
+[name="FrostNova"]  Ora è cambiato tutto.
+[name="FrostNova"]  Come vedi, Chernobog è stata distrutta da una Catastrofe, e la maggior parte delle persone comuni o è morta o è diventata infetta.
+[name="FrostNova"]  Nei loro occhi non riesco a vedere nemmeno un briciolo di voglia di vivere.
+[name="FrostNova"]  Se fosse stato questo che voleva, fin dall'inizio non l'avremmo mai seguita.
+[name="FrostNova"]  Se non lo sai, ti rivelo un segreto…
+[name="FrostNova"]  Adesso sta preparando la conquista di Lungmen. Dice che questa volta l'esito sarà diverso da quello di Chernobog: gli infetti avranno una loro città, e non un'enorme distesa di rovine.
+[name="FrostNova"]  Ti fideresti di una persona così?
+[name="FrostNova"]  Se è una recita, è una recita capace di ingannare chiunque su questa terra.
+[name="FrostNova"]  C'è un pensiero che non mi ha mai lasciata.
+[name="FrostNova"]  “Se la affrontassi apertamente, quante possibilità avrei di vincere?”
+[name="FrostNova"]  Se dovessimo rompere, se scoprissi che ha ingannato gli infetti o che trama nell'ombra qualcosa contro di loro…
+[name="FrostNova"]  combatterò contro di lei. Deve conoscere il prezzo del tradimento.
+[name="FrostNova"]  Innumerevoli battaglie all'ultimo sangue contro Ursus mi hanno schiarito la mente e affinato le capacità.
+[name="FrostNova"]  Posso dirlo con certezza: anche se non riuscissi a sconfiggerla, posso fare in modo che la morte porti via da questa terra lei insieme a me.
+[name="FrostNova"]  Il vecchio testardo non sarebbe d'accordo. Ha combattuto troppo a lungo, e la vecchiaia lo sta spingendo su una strada fatta solo di sacrificio.
+[Decision(options="Non sei d'accordo con il modo di fare di tuo padre.", values="1")]
+[Predicate(references="1")]
+[name="FrostNova"]  Con i nemici è inflessibile, con gli amici è leale. Ma quando si convince di doverli proteggere, deve fare i conti con quello che quegli amici sono davvero, e questo lo rende debole.
+[name="FrostNova"]  Un vecchio che ha creduto negli altri per tutta la vita… quel vecchio testardo non pensa mai a cosa fare dopo essere stato tradito.
+[name="FrostNova"]  Forse ha ingoiato quei bocconi amari stringendo i denti. Ha sopportato più e più volte il dolore del tradimento, senza dire niente.
+[name="FrostNova"]  Che siano infetti che si sono uniti a noi dopo aver sentito delle imprese di Reunion, o infetti convinti che a loro sia concesso tutto…
+[name="FrostNova"]  Reunion si sta spaccando dall'interno, e la nostra Leader non fa niente, anzi, lascia tacitamente che accada.
+[name="FrostNova"]  Quando la faccenda di Lungmen sarà finita, tornerò di sicuro a Chernobog. Questa volta dovrò affrontarla.
+[name="FrostNova"]  Perché il tempo che mi resta… non è molto.
+[name="FrostNova"]  …Ho promesso ai miei fratelli che avrei trovato una casa per tutti. Prima di cadere, devo mantenere la mia promessa.
+[Decision(options="Perché mi racconti tutto questo?", values="1")]
+[Predicate(references="1")]
+[Character(name="char_1505_frstar_1#7")]
+[name="FrostNova"]  Perché il tuo sguardo mi ha detto che non hai niente del carnefice.
+[Decision(options="Può darsi. E con questo?;……;Non so nemmeno io se lo sono.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Character(name="char_1505_frstar_1")]
+[name="FrostNova"]  Dubitare di sé è la cosa migliore. Solo così non andrai avanti a testa bassa, per la tua strada, solo perché credi ciecamente in qualcosa.
+[name="FrostNova"]  …Senti i rumori qua fuori?
+[name="FrostNova"]  Sembra che stiano scavando tra le macerie qui sopra.
+[name="FrostNova"]  Anche il mio corpo ormai…
+[name="FrostNova"]  Ecco… riesco già a muovere le dita.
+[name="FrostNova"]  Grazie.
+[Decision(options="Per cosa?;……;Ho fatto qualcosa?", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[name="FrostNova"]  Grazie per avermi aiutata a far passare il tempo.
+[name="FrostNova"]  Dr. {@nickname}, voglio fare una scommessa con te.
+[name="FrostNova"]  ……
+[name="FrostNova"]  Se sarà la tua squadra a scavare fin qui per prima—
+[name="FrostNova"]  vi ucciderò tutti in un istante.
+[name="FrostNova"]  Se invece saranno i miei fratelli e le mie sorelle ad arrivare per primi, la tua vita finirà qui.
+[name="FrostNova"]  Scommettiamo?
+[Dialog]
+[Blocker(fadetime=2,block=true)]
+[Image]

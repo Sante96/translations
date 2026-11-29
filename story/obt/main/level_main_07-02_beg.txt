@@ -1,0 +1,345 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_turf",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[playMusic(intro="$frontline_intro", key="$frontline_loop", volume=0.4)]
+Lungmen, città alta 19:00 Comincia a fare buio
+[PlaySound(key="$d_gen_transmissionget", volume=1)]
+[Character(name="char_015_lmg")]
+[name="Agente dell'L.G.D."]  Un mandato d'arresto segreto? Per la comandante Ch'en?!
+[name="Agente dell'L.G.D."]  Ci sarà un errore, no? Com'è possibile…
+[name="Agente dell'L.G.D."]  Ehi! Torna qui! Ti ho chiesto se c'è un errore!!
+[name="Agente dell'L.G.D."]  Maledizione, comandante Ch'en, com'è possibile… chi diavolo c'è dietro?!
+[name="Agente dell'L.G.D."]  Devo trovare la comandante Ch'en e sentirlo dalla sua bocca!
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_lungmen_d",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="avg_npc_034",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Re dei Ratti"]  …Bene. Ho capito.
+[Character]
+[name="Greytail"]  Padrone, ha altri ordini?
+[Character(name="avg_npc_034")]
+[name="Re dei Ratti"]  No. Sistema per bene tutto quello che ti avevo detto. Quando hai finito, va' subito a metterti al riparo.
+[Character]
+[name="Greytail"]  Sì.
+[Character(name="avg_npc_034")]
+[name="Re dei Ratti"]  Va'. Sbrigati.
+[name="Re dei Ratti"]  Ah.
+[name="Re dei Ratti"]  —Ahimè. C'è davvero qualcuno capace di farla in barba a Wei Yenwu.
+[name="Re dei Ratti"]  Talulah, Talulah… che sia davvero il destino?
+[name="Re dei Ratti"]  Signorino, se potessi vedere dall'aldilà, nemmeno tu vorresti assistere a una scena del genere, vero?
+[name="Re dei Ratti"]  Pazienza, pazienza. Alla fine Lungmen è arrivata a questo punto.
+[name="Re dei Ratti"]  Ma Hui-chieh… Hui-chieh! Sta' attenta, Hui-chieh… non farti ammazzare, mi raccomando!
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_lungmenbridge",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+Lungmen, zona d'attracco 19:20
+[Character(name="avg_npc_015",name2="avg_npc_015")]
+[CameraShake(duration=0.7, xstrength=0, ystrength=8, vibrato=30, randomness=30, fadeout=true, block=false)]
+[name="Gregge"]  Ah… ah! Ngh, ugh…
+[Character(name="avg_npc_012")]
+[name="Operatore di Rhodes Island"]  Accidenti, sono davvero un'infinità… l'L.G.D. non ha ancora ripulito questa zona?
+[name="Operatore di Rhodes Island"]  Ieri Reunion, oggi questi infetti speciali: nemmeno noi riusciamo a reggere, e in città non possiamo usare armi di grosso calibro…
+[Dialog]
+[Character]
+[PlaySound(key="$d_gen_walk_n")]
+[Character(name="avg_npc_042",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Rosmontis"]  Ciao, operatore. Sono loro i nemici, stavolta?
+[Character(name="avg_npc_042", name2="avg_npc_012", focus=2)]
+[name="Operatore di Rhodes Island"]  Rosmontis! Meno male, siamo salvi, siamo salvi.
+[Character(name="avg_npc_042", name2="avg_npc_012", focus=1)]
+[name="Rosmontis"]  Sono infetti trasformati dalle Arti dell'Originium…? Non c'è modo di bloccarli?
+[Character(name="avg_npc_012")]
+[name="Operatore di Rhodes Island"]  Esatto. Abbiamo quasi solo equipaggiamento difensivo, e non pensavamo che persino i cavi d'acciaio e le reti in fibra ad alta resistenza servissero a così poco. Contro questi infetti ci vorrebbero armi da guerra.
+[name="Operatore di Rhodes Island"]  La linea di difesa è sotto troppa pressione, non avevamo scelta: abbiamo chiesto rinforzi alla nave madre. Per fortuna sei arrivata tu, adesso possiamo farcela.
+[name="Operatore di Rhodes Island"]  La struttura di Originium che hanno in corpo li rende resistentissimi: dobbiamo usare fuoco pesante controllato per limitarne i movimenti. E poi… non rileviamo alcun segno di attività cerebrale.
+[name="Operatore di Rhodes Island"]  Dalle osservazioni e dai confronti, sembra che siano… in sostanza, già morti. Si muovono solo perché li comanda una qualche Arte di controllo. Accidenti, è una cosa disumana.
+[Character(name="avg_npc_042")]
+[name="Rosmontis"]  Chi ha fatto una cosa del genere… deve pagare.
+[name="Rosmontis"]  Ah, ma la vostra sicurezza è più importante.
+[name="Rosmontis"]  Aiutami a fare un piano. Io… li farò smettere di agitarsi.
+[Decision(options="Combatterai anche tu?", values="1")]
+[Predicate(references="1")]
+[Character(name="avg_npc_042")]
+[name="Rosmontis"]  Sì.
+[Decision(options="Però sembri…", values="1")]
+[Predicate(references="1")]
+[Character(name="avg_npc_012")]
+[name="Operatore di Rhodes Island"]  …Dottore… non hai mai visto Rosmontis all'opera, vero?
+[Character(name="avg_npc_042")]
+[name="Rosmontis"]  Dottore, spostati un attimo, per favore.
+[Character(name="avg_npc_012")]
+[name="Operatore di Rhodes Island"]  Allora fai attenzione, mettiti un po' più in là. Di sicuro è la prima volta che vedi una cosa del genere.
+[Dialog]
+[Character]
+[CameraShake(duration=2, xstrength=0, ystrength=8, vibrato=30, randomness=30, fadeout=true, block=true)]
+[Decision(options="La cassa di metallo nel portello si è messa a volare?!;……？;Quegli attrezzi che fluttuano a mezz'aria sono il tuo equipaggiamento?", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Dialog]
+[Character]
+[Character(name="avg_npc_042")]
+[name="Rosmontis"]  Sono miei.
+[name="Rosmontis"]  Operatore, per favore, descrivimi che sensazione ti dà il bersaglio.
+[Character(name="avg_npc_012")]
+[name="Operatore di Rhodes Island"]  Ricevuto, controllo il manuale di comunicazione… Allora, il bersaglio è, ehm, un gran numero di individui inquieti con manifestazioni attive?
+[name="Operatore di Rhodes Island"]  Movimento di gruppo, nessun obiettivo preciso, tendenza evidente, percorso stabilito sconosciuto. Più o meno è tutto!
+[Character(name="avg_npc_042")]
+[name="Rosmontis"]  —Ho capito. Lascia fare a me.
+[name="Rosmontis"]  La dottoressa Kal'tsit si è raccomandata: appena finito, la nave madre di Rhodes Island deve lasciare subito Lungmen…!
+[Dialog]
+[Character]
+[stopmusic(fadetime=3)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background(image="bg_turf",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[PlaySound(key="$rungeneral", volume=0.9)]
+[Character(name="char_010_chen_1#4",fadetime=1,block=true)]
+[delay(time=3)]
+[Character]
+[name="Hoshiguma"]  Buonasera, vecchia Ch'en.
+[Dialog]
+[Character]
+[PlaySound(key="$d_gen_walk_n")]
+[Character(name="char_136_hsguma",fadetime=1,block=true)]
+[delay(time=3)]
+[Character(name="char_010_chen_1#3")]
+[name="Ch'en"]  Hoshiguma…? Che ci fai qui? Come vanno le tue ferite?
+[Character(name="char_136_hsguma")]
+[name="Hoshiguma"]  Sono un'Oni, io. Quei graffi sono guariti da un pezzo.
+[playMusic(intro="$drift_intro", key="$drift_loop", volume=0.4)]
+[Character(name="char_136_hsguma",name2="char_010_chen_1",focus=2)]
+[name="Ch'en"]  Allora io—
+[name="Ch'en"]  Aspetta, mi stavi aspettando qui?
+[Character(name="char_136_hsguma",name2="char_010_chen_1",focus=1)]
+[name="Hoshiguma"]  Questo buggy da deserto che stai spingendo è l'ultimo modello di Rim Billiton, vero?
+[name="Hoshiguma"]  “Fuoristrada, salite, antipolvere, grande autonomia e bassi consumi, minimo impatto ambientale e massimo piacere di guida”?
+[Character(name="char_136_hsguma",name2="char_010_chen_1#5",focus=2)]
+[name="Ch'en"]  ……
+[Character(name="char_136_hsguma",name2="char_010_chen_1#5",focus=1)]
+[name="Hoshiguma"]  Ah, scusa. L'ho visto così tante volte sul terminale che, senza volerlo, ho imparato lo slogan a memoria.
+[name="Hoshiguma"]  È davvero un bel mezzo. Il fuoristrada non mi interessa, eppure ho pensato di comprarmene uno.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#5",focus=2)]
+[name="Ch'en"]  Dove vuoi arrivare?
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Image(image="avg_7_3",x=0, y=0, xScale=1, yScale=1, fadetime=0)]
+[ImageTween(xScaleFrom=1, yScaleFrom=1, xScaleTo=0.87, yScaleTo=0.87, duration=20, block=false)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=false)]
+[name="Hoshiguma"]  Tutta impolverata e pronta al viaggio, vecchia Ch'en… dove pensi di andare?
+[name="Ch'en"]  Come facevi a sapere che ero qui…?
+[name="Hoshiguma"]  Quando esci di nascosto dalla città passi sempre di qui. Dove sono le brecce, quali passaggi non conosce nessuno: lo sappiamo tutte e due.
+[name="Hoshiguma"]  —L'L.G.D. ha già emesso un mandato di cattura.
+[name="Ch'en"]  Tu non ci credi, vero?
+[name="Hoshiguma"]  Certo che no. So benissimo che tipo di persona sei.
+[name="Ch'en"]  Solo da questa strada si può uscire da Lungmen.
+[name="Ch'en"]  Mi sono nascosta per tutto il tragitto. Se all'L.G.D. fossero tutti ragionevoli come te…
+[name="Hoshiguma"]  Allora non riusciresti mai a uscire da Lungmen.
+[name="Ch'en"]  …Cosa?
+[name="Ch'en"]  Che stai dicendo?
+[name="Hoshiguma"]  Loro, come me, non vogliono che tu vada.
+[name="Ch'en"]  Hoshiguma… vuoi fermarmi?
+[name="Ch'en"]  Come, anche tu vuoi fermarmi, Hoshiguma?!
+[name="Hoshiguma"]  Certo che voglio fermarti, vecchia Ch'en. Sono un'ispettrice dell'L.G.D. di Lungmen, e soprattutto sono tua amica.
+[name="Hoshiguma"]  Volevi forse lanciarti nella grande avventura dell'eroina solitaria che cavalca per mille leghe? Non posso lasciarti uscire dalla città, ed è solo per questo motivo.
+[name="Ch'en"]  Tu sei di Lungmen, Hoshiguma!
+[name="Ch'en"]  Non abbiamo altre possibilità! Se lasciamo che Wei Yenwu risolva la faccenda a modo suo, si sacrificheranno solo altre vite!
+[name="Hoshiguma"]  E con il tuo metodo, invece, si risolve?
+[name="Ch'en"]  ……
+[name="Ch'en"]  Ti chiamano sorellona Oni, credono che tu sappia proteggere la Lungmen che amano. Hoshiguma, lasciami andare.
+[name="Hoshiguma"]  …Ah.
+[name="Hoshiguma"]  Vecchia Ch'en, la amano davvero, Lungmen?
+[name="Ch'en"]  Tu—
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6,block=true)]
+[Image(image="avg_7_3",x=350, y=-400, xScale=2, yScale=2, fadetime=0)]
+[ImageTween(xFrom=350, y=-400, xTo=100, xScale=2, yScale=2, duration=60, block=false)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.6, block=false)]
+[name="Hoshiguma"]  Io, vedi, sono una all'antica.
+[name="Hoshiguma"]  Fumetti, film, alcol, strade sotto la pioggia, gente che passa di corsa senza ombrello. A parte le moto, mi piacciono le cose all'antica.
+[name="Hoshiguma"]  Certe cose, agli occhi degli altri, passano di moda in fretta. Ma vecchia Ch'en, riusciamo davvero a stare al passo col tempo?
+[name="Hoshiguma"]  Io no. Non ci riesco. Corre troppo veloce, e ha calpestato fino a farle a pezzi tante delle cose a cui tenevo.
+[name="Hoshiguma"]  Quello che resta è solo questo. Un graffio, un angolo piegato, una macchia ingiallita: per ognuno saprei dirti un nome.
+[name="Hoshiguma"]  Lo odio. Odio il tempo che si porta via le persone che ho accanto.
+[name="Hoshiguma"]  Hanno dato anima e corpo, tutti quanti, per avere un posto dove stare. E io?
+[name="Hoshiguma"]  Li ho visti sparire uno dopo l'altro, ridotti in polvere; a volte sono stata io a farlo, ho fracassato i loro sogni con le mie mani.
+[name="Hoshiguma"]  Non è che amassero Lungmen. È che non avevano un posto dove stare. E alla fine dei conti, sono stata io a lasciarli senza un posto.
+[name="Hoshiguma"]  Non puoi andartene, vecchia Ch'en.
+[name="Ch'en"]  ……
+[name="Ch'en"]  Persino la morte di Ah Faat, persino tutte quelle persone morte per Lungmen… puoi far finta di non averle viste?
+[name="Hoshiguma"]  Non credere di saperla lunga.
+[name="Hoshiguma"]  Ho passato con loro molto più tempo di te, e li capisco molto meglio di te.
+[name="Ch'en"]  Ma proteggere Lungmen è il mio dovere. Chiunque si metta sulla mia strada, il mio dovere non è mai cambiato.
+[name="Hoshiguma"]  Ti credi ancora la sovrintendente Ch'en? E chi te l'ha dato, questo dovere?
+[name="Ch'en"]  Io stessa.
+[name="Hoshiguma"]  …Non capisco se lo stai dicendo a me o a te stessa.
+[name="Hoshiguma"]  Ma guardati: da sola salvi Lungmen? Da sola fai fuori tutta Reunion? C'è un limite anche ai capricci.
+[name="Hoshiguma"]  È buffo. Prima eri tu a eseguire gli ordini del signor Wei, perché lo capivi. Adesso le cose sono cambiate: sono io a eseguire gli ordini del signor Wei, solo perché ora lo capisco un po' meglio io.
+[name="Hoshiguma"]  Credo di intuire il piano del signor Wei. Se qualcuno deve morire, il signor Wei vorrà andarci di persona. Tu hai il sangue dei Ch'en: dopo questa storia, non verrai coinvolta.
+[name="Ch'en"]  Vuoi dire che lui—
+[name="Hoshiguma"]  Il signor Wei preferirebbe morire lui piuttosto che vedere morire te.
+[name="Ch'en"]  Lo credi migliore di quel che è.
+[name="Hoshiguma"]  E tu forse lo credi peggiore di quel che è, vecchia Ch'en.
+[name="Ch'en"]  Se vuole morire, che muoia pure. Ma a cosa servirebbe la sua morte? Che utilità avrebbe? Forse la guerra non scoppierebbe più? Forse Lungmen non sarebbe più la prima a pagarne le conseguenze?
+[name="Hoshiguma"]  Se muore lui, nessuno se la prenderà con Lungmen. Credo che tutte le responsabilità svaniranno nel nulla insieme a lui.
+[name="Ch'en"]  E come potrebbe filare tutto così liscio?
+[name="Hoshiguma"]  Certo che non filerà così liscio. Per questo vuole che sia tu a prendere il suo posto all'L.G.D.
+[name="Hoshiguma"]  Prenderai il suo posto. Prima o poi la carica di direttrice dell'L.G.D. sarà tua, e dopo diventerai la padrona di questa città.
+[name="Hoshiguma"]  Dovrai essere tu a sciogliere tutti i nodi, dal primo all'ultimo, e a ripulire il veleno rimasto a ogni livello.
+[name="Hoshiguma"]  So bene cosa vuole fare il signor Wei. Ha sempre aspettato il momento giusto; il suo sguardo e i suoi metodi non sono cambiati dal giorno in cui l'ho conosciuto.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Image(image="avg_7_3",x=-400, y=-250, xScale=1.5, yScale=1.5, fadetime=0)]
+[ImageTween(xFrom=-400, yFrom=-250, xTo=-200, yTo=-250, xScale=2, yScale=2, duration=60, block=false)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.6, block=false)]
+[name="Ch'en"]  ……
+[name="Hoshiguma"]  Lungmen ha ancora bisogno di te, e Lungmen non vuole che tu corra questo rischio.
+[name="Ch'en"]  Mi viene solo la nausea.
+[name="Hoshiguma"]  La morte del signor Wei forse non ti commuoverà, ma dopo potrai cambiare Lungmen.
+[name="Ch'en"]  Lascia che ti dica come stanno le cose, Hoshiguma. È uno dei motivi per cui non appartengo a questa città.
+[name="Hoshiguma"]  Non raccontarmi storie, vecchia Ch'en. Nessuno è più adatto di te a questa città.
+[name="Ch'en"]  Sono un'infetta.
+[name="Hoshiguma"]  …Cosa?
+[name="Hoshiguma"]  ……
+[name="Hoshiguma"]  …Da quando…?
+[name="Ch'en"]  Da tre anni.
+[name="Hoshiguma"]  Me l'hai tenuto nascosto?
+[name="Ch'en"]  Non l'ho fatto apposta…
+[name="Hoshiguma"]  Perché nemmeno io potevo saperlo…?
+[name="Ch'en"]  Wei Yenwu non voleva che lo sapesse nessuno. Nell'L.G.D. non possono esserci infetti, quindi io non potevo esserlo.
+[name="Ch'en"]  Hoshiguma, in questa città non c'è posto per gli infetti. E nemmeno su questa terra.
+[name="Ch'en"]  Ne ho abbastanza di Wei Yenwu che ci manovra. Non gli lascerò più darmi ordini.
+[name="Hoshiguma"]  No. Ho capito.
+[name="Hoshiguma"]  Finalmente… finalmente ho capito fino in fondo perché tu, vecchia Ch'en, perché proprio tu non puoi lasciare Lungmen.
+[name="Ch'en"]  …Hoshiguma?
+[name="Hoshiguma"]  Se te ne vai, se vai nella città nucleo, il signor Wei sarà costretto a bollarti come nemica: e non solo nemica, dovrai per forza essere un'infetta, un'infetta pericolosa ostile a Lungmen…
+[name="Hoshiguma"]  Tutta la città saprà che sei un'infetta, e penseranno addirittura che tu sia complice di Reunion.
+[name="Hoshiguma"]  A quel punto non si torna più indietro: non potrai mai più rientrare in questa città.
+[name="Ch'en"]  Non m'importa.
+[name="Hoshiguma"]  Questa frase dovrei dirla io.
+[name="Hoshiguma"]  “Sei un'infetta? Non m'importa.”
+[name="Hoshiguma"]  Non importa a me, non importa a Missy, non importa a Nine, non importa all'L.G.D.
+[name="Hoshiguma"]  Non importa nemmeno al signor Wei. Vuole che sia tu a cambiare questo posto, non cacciarti via.
+[name="Ch'en"]  Tu non hai visto quanto è spietato con gli infetti. Io sì.
+[name="Ch'en"]  E quanto a Nine, se n'è già andata. Ha lasciato l'L.G.D. perché anche lei si era infettata.
+[name="Hoshiguma"]  …Anche Nine…
+[name="Ch'en"]  Ora che ci penso, forse io e Nine ci siamo prese l'oripatia durante la stessa missione.
+[name="Ch'en"]  In seguito è diventata una mia informatrice ed è entrata in Reunion sotto copertura… e poi, per Reunion, ha abbandonato Lungmen.
+[name="Ch'en"]  Perché ha visto la verità su questa città.
+[name="Hoshiguma"]  Ma tu non hai affatto tradito Lungmen. Non ti lascerò addossarti una colpa che non hai commesso.
+[name="Ch'en"]  Hoshiguma, secondo te… secondo te perché voglio andare nella città nucleo?
+[name="Hoshiguma"]  Con gli indovinelli non ci so fare. Parla chiaro.
+[name="Ch'en"]  Heh…
+[name="Ch'en"]  Sai chi è a capo di Reunion?
+[name="Hoshiguma"]  Il suo nome non me lo ricordo.
+[name="Ch'en"]  Talulah.
+[name="Ch'en"]  Missy non te l'ha detto?
+[name="Hoshiguma"]  Detto cosa?
+[name="Ch'en"]  Talulah è mia sorella.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[image]
+[stopmusic(fadetime=3)]
+[Background(image="bg_turf",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="char_136_hsguma",name2="char_010_chen_1",focus=1)]
+[name="Hoshiguma"]  Ah. Ah… ah. Ho capito.
+[name="Hoshiguma"]  Vecchia Ch'en, oggi non puoi passare.
+[playMusic(intro="$nervous_intro", key="$nervous_loop", volume=0.4)]
+[Character(name="char_136_hsguma",name2="char_010_chen_1#4",focus=2)]
+[name="Ch'en"]  …Perché dici una cosa del genere…? I miei cari, la mia famiglia… non sono abbastanza importanti?!
+[Character(name="char_136_hsguma",name2="char_010_chen_1#4",focus=1)]
+[name="Hoshiguma"]  Proprio per questo…
+[name="Hoshiguma"]  Proprio per questo non posso lasciarti passare.
+[name="Hoshiguma"]  Anche se oggi dovessi morire qui, non ti lascerò andare.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#5",focus=2)]
+[name="Ch'en"]  ……
+[name="Ch'en"]  Non sta a te deciderlo, Hoshiguma.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#5",focus=1)]
+[name="Hoshiguma"]  Hannya sì che può deciderlo.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#2",focus=2)]
+[name="Ch'en"]  —Chiunque oggi si metta sulla mia strada, fosse anche una Catastrofe, non mi arrenderò docilmente: figurarsi uno scudo e un'Oni!
+[Character(name="char_136_hsguma",name2="char_010_chen_1#2",focus=1)]
+[name="Hoshiguma"]  All'artigiano che ha forgiato questo scudo, una banda di Oni vagabondi ha sterminato tutta la famiglia. Il suo rancore è molto più velenoso di qualsiasi Catastrofe.
+[name="Hoshiguma"]  E il sangue che ha macchiato questo scudo, le tragedie che ha causato… sono molto più malvagi di qualsiasi Catastrofe.
+[name="Hoshiguma"]  Vecchia Ch'en, il signor Wei non è una brava persona: possiamo andare a suonargliele insieme.
+[name="Hoshiguma"]  Qualunque cosa tu voglia fare, vengo con te, qualunque cosa. Non ti piaceva la mia Big Single 70vv di Columbia? Te la regalo.
+[name="Hoshiguma"]  Vecchia Ch'en, non adesso. Non andare. Non costringermi. È l'ultima piccola cosa che voglio che tu mi prometta.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#4",focus=2)]
+[name="Ch'en"]  Costringerti? Perché parli come Wei Yenwu? …Non parlare così.
+[name="Ch'en"]  Quando Wei Yenwu ha fatto la sua mossa… no.
+[name="Ch'en"]  Fin da quando ha tradito suo fratello, ha deluso mia madre e ha lasciato che questa città dormisse nella sua grigia malvagità, avevo già deciso.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#4",focus=1)]
+[name="Hoshiguma"]  Quello che fa Wei Yenwu, tu forse pensi che ti riguardi, ma io penso che non ti riguardi per niente.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#5",focus=2)]
+[name="Ch'en"]  Che stai dicendo…
+[Character(name="char_136_hsguma",name2="char_010_chen_1#5",focus=1)]
+[name="Hoshiguma"]  Quello che ha fatto, quello che ha fatto per te, e quello che devi fare tu sono sempre state due cose diverse.
+[name="Hoshiguma"]  È anche quello che spera il signor Wei. Non vuole essere il cattivo, non è il potere che desidera…
+[name="Hoshiguma"]  Ha dato la spada a te.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#4",focus=2)]
+[name="Ch'en"]  …Tu non capisci niente.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#4",focus=1)]
+[name="Hoshiguma"]  —Capire cosa?
+[name="Hoshiguma"]  Non una volta, ma una, e un'altra, e un'altra ancora… ho distrutto la mia casa, ho distrutto la mia famiglia.
+[name="Hoshiguma"]  Ogni volta mi sono coperta di sangue, ogni volta ho combattuto fino alla fine, finché non sono rimasta in piedi soltanto io.
+[name="Hoshiguma"]  Solo perché pensavo che fosse giusto. Solo perché ero convinta che quello fosse sbagliato.
+[name="Hoshiguma"]  Mi chiedo spesso: merito di essere viva?
+[name="Hoshiguma"]  Non lo merito. Ma sono sopravvissuta lo stesso. E non posso più vivere solo per me stessa.
+[name="Hoshiguma"]  Convincersi di cosa è giusto e cosa è sbagliato e buttarsi avanti… è la cosa più stupida che una persona possa fare nella vita.
+[name="Hoshiguma"]  Il sapore del rimpianto mi è sempre rimasto in bocca.
+[name="Hoshiguma"]  Credi di essere l'unica che si porta tanti pesi sulle spalle, madamigella Ch'en?
+[Character(name="char_136_hsguma",name2="char_010_chen_1#2",focus=2)]
+[name="Ch'en"]  Non parlarmi così!
+[Character(name="char_136_hsguma",name2="char_010_chen_1#2",focus=1)]
+[name="Hoshiguma"]  …E allora perché non riesci a capirmi almeno un po'?
+[name="Hoshiguma"]  Abbiamo diviso gioie e dolori per tanti anni: cosa c'è che non possiamo dirci apertamente?
+[Character(name="char_136_hsguma",name2="char_010_chen_1#4",focus=2)]
+[name="Ch'en"]  Io ho le mie ragioni, tu hai le tue, lo sappiamo tutte e due, eppure, pur sapendolo…
+[name="Ch'en"]  Perché ancora non capisci? Non ho trascinato dentro nessuno di voi: cos'è che non avrei capito di voi?!
+[Character(name="char_136_hsguma",name2="char_010_chen_1#4",focus=1)]
+[name="Hoshiguma"]  Perché ho visto troppe persone morire per niente.
+[name="Hoshiguma"]  Non m'importa cosa sei, ma m'importa dove vai.
+[name="Hoshiguma"]  Non ti lascerò andare. Il capo dei nemici è arrivato fino a questo punto: qualunque cosa tu faccia, non cambierà la situazione. Moriresti per niente.
+[name="Hoshiguma"]  Vederti morire per niente: nessuno lo vuole. Nessuno in tutto l'L.G.D., nessuno in tutta Lungmen.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#5",focus=2)]
+[name="Ch'en"]  —Grazie, Hoshiguma.
+[name="Ch'en"]  Ma io devo andare.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#5",focus=1)]
+[name="Hoshiguma"]  Sul serio?
+[Character(name="char_136_hsguma",name2="char_010_chen_1#4",focus=2)]
+[name="Ch'en"]  Se si arriva alla spada, non ho paura di te.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#4",focus=1)]
+[name="Hoshiguma"]  Devi proprio passare, eh? Ti senti il cuore duro come il ferro, adesso?
+[name="Hoshiguma"]  Te l'avevo già detto: ti chiudi nei tuoi pensieri e non vedi più niente intorno a te, non vedi quanto si fanno in quattro gli altri per te.
+[name="Hoshiguma"]  Fare di testa tua ti porterà solo guai.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#5",focus=2)]
+[name="Ch'en"]  Hmph.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#5",focus=1)]
+[name="Hoshiguma"]  Pazienza. Solo dopo esserti presa una bella batosta capirai, come me un tempo, che le tue ridicole ostinazioni non sono altro che impulsi.
+[name="Hoshiguma"]  Visto che vuoi combattere, vecchia Ch'en… fammi vedere quanto sei cresciuta rispetto a due anni fa.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#4",focus=2)]
+[name="Ch'en"]  Non. Parlarmi. Così.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=3, block=true)]
+[name="Rosmontis"]  EX-42, dispositivo a controllo remoto per le Arti dell'Originium, utilizzatrice Rosmontis. Chiedo l'autorizzazione.
+[name="PRTS"]  Utilizzo consentito nel combattimento difensivo. Prelievo autorizzato.
+[name="PRTS"]  Utilizzatrice: specialista delle operazioni di annientamento, operatrice d'élite di Rhodes Island Rosmontis. Attivazione autorizzata.
+[name="Rosmontis"]  Mh, allora vado.
+[name="Rosmontis"]  Per l'avvio della nave di Rhodes Island… per favore, avvisate voi Closure.
+[name="Operatore di Rhodes Island"]  Dottore, presto, presto, torna dentro il portello. Non stare a guardare.
+[name="Operatore di Rhodes Island"]  Se ti colpisce una delle schegge che schizzano via mentre Rosmontis combatte, è facile che ci rimani, eh.
+[Dialog]
+[Blocker(fadetime=1,block=true)]
+[Image]

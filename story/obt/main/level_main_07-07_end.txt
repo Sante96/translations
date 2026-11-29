@@ -1,0 +1,129 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[Character]
+[Blocker(fadetime=1,block=true)]
+[Dialog(fadetime=2,block=true)]
+Magazzini di Chernobog  00:40
+[Dialog]
+[Character]
+[PlaySound(key="$d_gen_soldiersrun",volume=0.5)]
+[playMusic(intro="$darkness02_intro", key="$darkness02_loop", volume=0.4)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_warehouse",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]  Tanti magazzini e depositi… questa dev'essere la zona dei magazzini.
+[name="Amiya"]  Seguendo questa strada possiamo arrivare dritti al distretto centrale.
+[Character(name="avg_npc_012")]
+[name="Operatore di Rhodes Island"]  Amiya! Vieni a vedere. Dentro il magazzino.
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  Questo è… ah.
+[Character(name="avg_npc_012")]
+[name="Operatore di Rhodes Island"]  Arti affilate a forma di lama e segni di lotta. Ha sistemato in fretta due o tre di Reunion, e li ha mollati tutti qui.
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]  …Respirano ancora.
+[name="Amiya"]  Dottoressa Kal'tsit!
+[name="Amiya"]  Mh, li affido a te e agli operatori medici. Questi membri di Reunion potrebbero avere informazioni che ci servono.
+[name="Amiya"]  Anche qui si vedono le tracce della comandante Ch'en…
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character]
+[Image(image="avg_7_11",x=0, y=0, xScale=0.86, yScale=0.86, fadetime=0)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[name="Amiya"]  È sangue. È ferita.
+[name="Amiya"]  Qui il sangue si è accumulato, ma finisce qui. Ha fermato l'emorragia da sola.
+[name="Amiya"]  Dalla scena se n'è andata una persona sola: può essere solo la comandante Ch'en.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[image]
+[Background(image="bg_warehouse",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]  …Resisti finché non arriviamo, comandante Ch'en…
+[Decision(options="Ci tocca farlo di nuovo?;……;Perché ho l'impressione che sia già successo?", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]  Ahah… a Chernobog, sì, è andata così anche allora.
+[name="Amiya"]  Solo che allora la comandante Ch'en poteva tener testa da sola a una squadra sbandata di Reunion…
+[name="Amiya"]  Ma adesso la situazione è completamente diversa.
+[name="Amiya"]  Allora tra noi c'era solo un semplice rapporto di collaborazione. Avevo appena cominciato a capire che tipo di persona fosse la comandante Ch'en…
+[name="Amiya"]  Ma qui siamo già…
+[stopmusic(fadetime=2)]
+[Dialog]
+[Character]
+[Character(name="avg_npc_057",fadetime=1,block=true)]
+[delay(time=2)]
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]  Quella è… una civile?
+[playMusic(intro="$plot_intro", key="$plot_loop", volume=0.4)]
+[Character(name="avg_npc_012")]
+[name="Operatore di Rhodes Island"]  …Da dove è sbucata? E noi non avevamo nemmeno trovato il loro nascondiglio…
+[Character(name="avg_npc_057")]
+[name="？？？"]  Questo è il cimitero della gente di Ursus!
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  ！
+[name="Amiya"]  (State in guardia… ma non attaccate!)
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]  Siamo un'organizzazione neutrale che si occupa di infetti! Signora, siamo entrati in questa città con il solo scopo di portarvi soccorso!
+[name="Amiya"]  Lei è una comune infetta, non abbiamo nessuna ostilità nei suoi confronti—
+[Character(name="char_002_amiya_1",name2="avg_npc_057",focus=2)]
+[name="？？？"]  Infetta? Pfui, io sono una cittadina di Ursus!
+[name="Infetto di Ursus"]  Soccorrere gli infetti…?! Ah, che barzelletta… Quello che voi infetti avete fatto a noi, non lo sapete forse?
+[Character(name="char_002_amiya_1#4",name2="avg_npc_057",focus=1)]
+[name="Amiya"]  ……
+[name="Amiya"]  Signora, se non si sente al sicuro, restiamo a questa distanza. Venti metri. Non ci muoveremo più.
+[Character(name="char_002_amiya_1#4",name2="avg_npc_057",focus=2)]
+[name="Infetto di Ursus"]  No, no, aspetta, adesso sono infetta anch'io. Non posso più insultarti, vero?
+[name="Infetto di Ursus"]  E voi soccorrete gli infetti?! Ahah, ahahah… Tutti gli infetti meritano di morire!
+[name="Infetto di Ursus"]  Anch'io merito di morire. Anch'io! Se non ci fossero gli infetti, non mi sarei mai ammalata!
+[name="Infetto di Ursus"]  Pensare solo a fare del male, a vendicarsi… gli infetti sono così?! Dovrei diventare così anch'io?!
+[Character(name="avg_npc_042",name2="char_002_amiya_1#4",focus=1)]
+[name="Rosmontis"]  ……
+[name="Rosmontis"]  (Amiya, calmala, va bene?)
+[Character(name="avg_npc_042",name2="char_002_amiya_1#4",focus=2)]
+[name="Amiya"]  (No, adesso non è il momento.)
+[name="Amiya"]  (…Lasciamola sfogare. Tutti i ricordi atroci di quest'ultimo mese le stanno trafiggendo la mente.)
+[name="Amiya"]  (Ed è anche la sua occasione… per affrontare queste cose, per strapparsele di dosso una per una.)
+[Character(name="avg_npc_057")]
+[name="Infetto di Ursus"]  ……
+[name="Infetto di Ursus"]  Lo sai cosa c'è qui, infetta?
+[name="Infetto di Ursus"]  Infetti come te, infetti vivi e infetti morti.
+[name="Infetto di Ursus"]  Infetti che, per colpa di Reunion, qui riescono a malapena a sopravvivere, e infetti a non finire che, per colpa di Reunion, qui ci sono morti…
+[name="Infetto di Ursus"]  Ma prima nessuno di noi era infetto.
+[name="Infetto di Ursus"]  I cittadini di Chernobog: li hanno cacciati da ogni parte, li hanno stanati ovunque! Prima i massacri, poi le torture, e alla fine dei sopravvissuti si sono sbarazzati come fossero spazzatura!
+[name="Infetto di Ursus"]  Non so quanti siano morti qui, senza vestiti e senza cibo…
+[name="Infetto di Ursus"]  E chi è sopravvissuto, a forza di stare a contatto con l'Originium, si è infettato! Ormai non vedo più nessuno che non sia infetto!
+[name="Infetto di Ursus"]  Voi infetti…
+[name="Infetto di Ursus"]  Voi infetti!!
+[Character(name="char_002_amiya_1#4",name2="avg_npc_057",focus=1)]
+[name="Amiya"]  Si fidi di noi… non serve che ci porti dagli altri da curare. Vi lasceremo l'assistenza medica indispensabile, e poi ce ne andremo subito.
+[Character(name="char_002_amiya_1#4",name2="avg_npc_057",focus=2)]
+[name="Infetto di Ursus"]  ……
+[name="Infetto di Ursus"]  Non ci credo.
+[name="Infetto di Ursus"]  Vi manda Ursus, o vi manda Lungmen?
+[Character]
+[Dialog]
+[name="？？？"]  Se fossero davvero loro, a quest'ora saremmo già tutti morti.
+[Character(name="char_002_amiya_1#6")]
+[name="Amiya"]  ——
+[name="Amiya"]  Tu sei…!
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  Amiya. Scansiona il suo codice identificativo.
+[Character(name="char_002_amiya_1#6")]
+[name="Amiya"]  Dottoressa…?!
+[image]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[PlaySound(key="$d_gen_walk_n")]
+[Image(image="avg_7_12",x=0, y=-50, xScale=1, yScale=1, fadetime=0)]
+[ImageTween(x=0, yFrom=-50,yTo=0,xScaleFrom=1, yScaleFrom=1, xScaleTo=0.87, yScaleTo=0.87, duration=20, block=false)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[name="？？？"]  ……
+[name="Kal'tsit"]  Guard, spiegati.
+[name="Operatore Guardia di Rhodes Island?"]  È passato tanto tempo, Amiya, dottoressa Kal'tsit.
+[name="Operatore Guardia di Rhodes Island?"]  E poi… Dr. {@nickname}.
+[Dialog]
+[Blocker(fadetime=3,block=true)]
+[Image]

@@ -1,0 +1,296 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第一关（前）
+[Dialog]
+[Character]
+[stopmusic]
+[Background(screenadapt="coverall", image="bg_outcity_1",fadetime=2,block=true)]
+[Delay(time=1)]
+[PlayMusic(intro="$darkness02_loop", key="$darkness02_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Character(name="char_002_amiya_1#1")]
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[name="Amiya"]  GreyThroat! Dove sei?
+[Character]
+[name="GreyThroat"]  Amiya, mi sono unita all'L.G.D. e ora sto dando supporto a una delle loro squadre.
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  Arriviamo subito sul campo!
+[name="Amiya"]  Operatori d'élite, ascoltatemi: questa potrebbe essere la nostra unica, e ultima, grande battaglia a Lungmen.
+[name="Amiya"]  Date la priorità al vostro obiettivo principale.
+[name="Amiya"]  Io e la mia squadra ci impegneremo a fondo nell'accerchiamento del comandante nemico.
+[name="Amiya"]  Ricordate una cosa: il nostro primo obiettivo è rispettare il contratto e garantire, insieme all'L.G.D., la sicurezza di Lungmen.
+[name="Amiya"]  Ma il compito di Rhodes Island in questa battaglia è ridurre l'attrito tra infetti e cittadini comuni, ridurre gli scontri tra loro!
+[name="Amiya"]  Qualunque sia lo stato d'animo con cui combattiamo, prima di tutto siamo membri di Rhodes Island!
+[name="Amiya"]  Sempre, e ovunque!
+[name="Amiya"]  Naturalmente, se le nostre azioni dovessero violare nei fatti i nostri principi, smetteremo subito di combattere!
+[name="Amiya"]  Per questo, di questa battaglia dobbiamo comunque rispondere noi.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="char_017_homura_3#4")]
+[name="Blaze"]  Sembra proprio detto per me.
+[name="Blaze"]  Anche lei si preoccupa per troppe cose…
+[Dialog]
+[Decision(options="Se non ci sbrighiamo, non arriveremo in tempo.", values="1")]
+[Predicate(references="1")]
+[Character(name="char_017_homura_3#5")]
+[name="Blaze"]  Che ci vuoi fare, hai visto anche tu quanto erano ostici quegli infetti. Per numero e forza, non è roba che un singolo operatore o una sola squadra possa gestire.
+[name="Blaze"]  Lo sapevo, quella volta sul tetto dovevo sistemare quel ragazzino una volta per tutte.
+[name="Blaze"]  Ah, una chiamata.
+[Character]
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[name="Amiya"]  Se non arrivi subito al punto dell'imboscata per prepararti, consegno alla dottoressa Kal'tsit tutti i tuoi rapporti disciplinari dell'ultimo anno!
+[Character(name="char_017_homura_3#6")]
+[name="Blaze"]  ……
+[name="Blaze"]  Sono puntualissima! Niente panico! Arrivo subito!
+[Dialog]
+[Character]
+[Decision(options="Amiya! Mi sta graffiando il cappotto!;……;Scusa, potresti mettermi giù prima di rispondere?", values="1;2;3")]
+[Predicate(references="1")]
+[name="Amiya"]  Blaze!
+[Character(name="char_017_homura_3#5")]
+[name="Blaze"]  Che ci posso fare, dobbiamo andare di corsa, no…
+[name="Blaze"]  (Tu ricordatelo bene, dopo me la paghi!)
+[Predicate(references="2")]
+[name="Amiya"]  Perché il Dottore non dice più niente?
+[name="Amiya"]  …Blaze!
+[Character(name="char_017_homura_3#4")]
+[name="Blaze"]  Non ho fatto niente! È questa persona che non apre bocca!
+[name="Blaze"]  Dille qualcosa, dai!
+[name="Blaze"]  Parla, dai, perché non dici niente…!
+[Predicate(references="3")]
+[name="Amiya"]  Ah…
+[name="Amiya"]  Scusa, Dottore, avevo dimenticato che con Blaze va sempre a finire così…
+[Character(name="char_017_homura_3#7")]
+[name="Blaze"]  Ci si adatta al terreno, no?
+[Character]
+[name="Amiya"]  Cos'hai da gongolare tanto? E chi sarebbe il terreno, scusa…
+[Predicate(references="1;2;3")]
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[Character]
+[name="Amiya"]  Va bene, mi basta sapere dove siete e cosa state facendo.
+[name="Amiya"]  Tra voi due c'è proprio un bel rapporto, ormai.
+[Character(name="char_017_homura_3#7")]
+[name="Blaze"]  Eh già!
+[Character]
+[name="Amiya"]  …Ah sì?
+[Character(name="char_017_homura_3#9")]
+[name="Blaze"]  ……
+[name="Blaze"]  (Aspetta, che succede? Cosa devo rispondere?)
+[Decision(options="(Non lo so);(Restare in silenzio);(Non ne ho idea)", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[name="Blaze"]  (È pericoloso! Adesso è pericolosissimo! Il mio morale è a pezzi, ho urgente bisogno di consigli!)
+[Character]
+[name="Amiya"]  Forza, voi due.
+[Dialog]
+[playsound(key="$transmission", volume=0.4)]
+[delay(time=1)]
+[Character(name="char_017_homura_3#5")]
+[name="Blaze"]  Ha riattaccato!
+[name="Blaze"]  È finita. Sono finita anch'io.
+[name="Blaze"]  Tanto ormai siamo arrivati, sediamoci un attimo.
+[Dialog]
+[Character]
+[delay(time=1)]
+[Decision(options="Ma questo è il punto più alto della zona?", values="1")]
+[Predicate(references="1")]
+[Character(name="char_017_homura_3#4")]
+[name="Blaze"]  Ah~ che guaio.
+[name="Blaze"]  A me piacciono i posti alti. Tanto la linea retta è la distanza più breve tra due punti: tra poco saltiamo giù e basta.
+[Decision(options="Da quassù? Saltare giù?", values="1")]
+[Predicate(references="1")]
+[name="Blaze"]  Già. Uaaah.
+[Character(name="char_017_homura_3#5")]
+[name="Blaze"]  Aspetta. Se non mi sbaglio… quella che si sta spostando verso la zona dell'imboscata, a est, è la squadra guidata da Mephisto.
+[name="Blaze"]  E dall'altra parte… il ragazzino squamato?
+[name="Blaze"]  Sta ancora guidando la sua squadra contro qualcosa. Cos'è quella massa nera?
+[Character(name="char_017_homura_3#6")]
+[name="Blaze"]  …È il gregge? Ma che numeri sono questi?!
+[Character(name="char_017_homura_3#9")]
+[name="Blaze"]  A quanto pare non possiamo restare qui con le mani in mano. Andiamo, Dottore, questa è la battaglia finale!
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[name="Blaze"]  Ehi, Amiya, ehi!
+[name="Blaze"]  Arrivo subito sul campo insieme al Dottore!
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(screenadapt="coverall", image="bg_indoor_n", width=1, height=1)]
+[Blocker(a=0, r=0, g=0, b=0,  fadetime=1, block=true)]
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#1",focus=1)]
+[name="Swire"]  Che intenzioni hai?
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  ……
+[name="Ch'en"]  Lascerò scappare un piccolo gruppo di Reunion, poi entreremo nei bassifondi seguendo le loro tracce.
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#1",focus=1)]
+[name="Swire"]  Così non dai un pretesto a quelle forze speciali?
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Ma possiamo anche approfittarne per rientrare nei bassifondi e operare lì.
+[name="Ch'en"]  Ho già controllato la situazione una volta, e una cosa è chiara: finché ci siamo noi, le forze speciali non possono agire allo scoperto.
+[name="Ch'en"]  Se resistiamo fino alla fine dei combattimenti, poi alle forze speciali sarà difficile tornare a colpire.
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#1",focus=1)]
+[name="Swire"]  Non hai paura che i superiori ti diano ordini?
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Chi avrà il coraggio di farsi avanti e dire “quella squadra è mia”?
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#1",focus=1)]
+[name="Swire"]  Bene, i tuoi conti li hai fatti proprio bene. Com'è la situazione nei bassifondi?
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  I miei informatori indagano da tempo. A parte poche zone con cui abbiamo perso i contatti, abbiamo molte più informazioni di chiunque altro.
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#1",focus=1)]
+[name="Swire"]  La posta è un po' alta, ma dobbiamo per forza giocarcela.
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  In questo momento, l'unico che può costringere le forze speciali a farsi da parte è l'L.G.D.
+[name="Ch'en"]  Amiya, mi senti?
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[Character]
+[name="Amiya"]  Comandante Ch'en, siamo in posizione!
+[Character(name="char_010_chen_1#1")]
+[name="Ch'en"]  …Mh.
+[name="Ch'en"]  Per quello che è successo prima, quando Reunion ha portato via gli infetti, ti chiedo scusa. Se fossimo stati più accorti, non sarebbe successo.
+[Character]
+[name="Amiya"]  …È proprio grazie alle prime operazioni dell'L.G.D. nei bassifondi che Lungmen ha potuto pianificare in anticipo come contrastare le infiltrazioni di Reunion.
+[name="Amiya"]  Sul piano strategico, comandante Ch'en, non credo che tu abbia colpe. Quanto alle questioni personali…
+[name="Amiya"]  Comandante Ch'en, Misha non può tornare in vita.
+[Character(name="char_010_chen_1#1")]
+[name="Ch'en"]  ……
+[Character]
+[name="Amiya"]  E poi, non sarò mai d'accordo con quello che pensi degli infetti, comandante Ch'en. E lo sai bene anche tu…
+[name="Amiya"]  A Lungmen, chi ama Lungmen combatte per Lungmen, chiunque sia.
+[Character(name="char_308_swire_1#3")]
+[name="Swire"]  Ehi, questa coniglietta è proprio in gamba.
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[Character]
+[name="Amiya"]  È la voce della signorina Swire?
+[Character(name="char_010_chen_1#1")]
+[name="Ch'en"]  Lasciala perdere.
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#1",focus=1)]
+[name="Swire"]  Ehi!
+[Character(name="char_010_chen_1#1")]
+[name="Ch'en"]  Sono d'accordo con te, Amiya: combattere per Lungmen può davvero unire ogni genere di persone, tranne quelli che sono passati a Reunion.
+[name="Ch'en"]  Ma vivere a Lungmen è un'altra cosa. Non credo che il tempo possa cambiare tutto.
+[Character]
+[name="Amiya"]  Certo che no. Siamo noi a dover cambiare tutto.
+[Character(name="char_010_chen_1#1")]
+[name="Ch'en"]  È un'idea troppo ingenua. Tra infetti e persone comuni c'è un abisso.
+[Character]
+[name="Amiya"]  Dopo la morte di Misha, dopo la morte di innumerevoli infetti, non posso più permettermi di essere ingenua, comandante Ch'en.
+[name="Amiya"]  È proprio questo abisso che li ha spinti verso la morte. Vogliamo lasciare che sia l'abisso stesso a darci un motivo per non colmarlo?
+[Character(name="char_010_chen_1#1")]
+[name="Ch'en"]  ……
+[Character]
+[name="Amiya"]  Spero che tu possa capire davvero, comandante Ch'en… perché gli infetti e i non infetti di Rhodes Island combattono per Lungmen.
+[name="Amiya"]  Arrivano. Comandante Ch'en.
+[Character(name="char_010_chen_1#5")]
+[name="Ch'en"]  Pronti a combattere.
+[stopmusic(fadetime=3)]
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0,  fadetime=1, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[PlayMusic(intro="$mist_intro", key="$mist_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Character(name="avg_npc_016")]
+[name="Balestriere fantasma"]  Un'imboscata! L'L.G.D. sta stringendo l'accerchiamento!
+[Character(name="char_1508_Faust_1#1",name2="avg_npc_016",focus=1)]
+[name="Faust"]  Sfondate verso i bassifondi. Anche se non abbiamo notizie di Crownslayer… i bassifondi restano la nostra unica via d'uscita.
+[name="Faust"]  Portatelo via.
+[Character(name="char_1508_Faust_1#1",name2="avg_npc_016",focus=2)]
+[name="Balestriere fantasma"]  E tu?
+[Character(name="char_1508_Faust_1#1",name2="avg_npc_016",focus=1)]
+[name="Faust"]  Io e alcune squadre abbiamo già attirato… il “gregge”… fin qui.
+[name="Faust"]  Non mi attaccano. Sfruttando questo, posso combattere al loro fianco.
+[Character]
+[name="Agente dell'L.G.D."]  Bombardate la loro linea!
+[name="Membro di Reunion"]  Non resisteremo a lungo!
+[CameraShake(duration=1, xstrength=8, ystrength=6, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Gregge"]  Ugh… uaargh!!
+[name="Agente dell'L.G.D."]  Ci sono infetti speciali! Attenzione!
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Character(name="char_1508_Faust_1#1",name2="avg_npc_016",focus=2)]
+[name="Balestriere fantasma"]  …Vuoi coprire la ritirata?
+[name="Balestriere fantasma"]  Non tornerai più.
+[Character(name="char_1508_Faust_1#1",name2="avg_npc_016",focus=1)]
+[name="Faust"]  ……
+[Character]
+[name="Mephisto"]  Mmh mmh, mmh!!
+[Character(name="avg_npc_016")]
+[name="Balestriere fantasma"]  ……
+[Character(name="char_1508_Faust_1#1",name2="avg_npc_016",focus=1)]
+[name="Faust"]  Lasciatelo parlare. Ridotto così, non può usare le Arti.
+[Character(name="char_1507_Mephisto_1#2",name2="char_1508_Faust_1#1",focus=1)]
+[name="Mephisto"]  Cosa vuoi fare!
+[Character(name="char_1507_Mephisto_1#2",name2="char_1508_Faust_1#1",focus=2)]
+[name="Faust"]  Mephisto…
+[Character(name="char_1507_Mephisto_1#4",name2="char_1508_Faust_1#1",focus=1)]
+[name="Mephisto"]  Cosa vuoi fare! Cosa vuoi fare!! Torna qui! No, no! Torna subito!
+[Character(name="char_1507_Mephisto_1#4",name2="char_1508_Faust_1#1",focus=2)]
+[name="Faust"]  Avevi detto che, qualunque cosa ti chiedessi, l'avresti fatta.
+[Character(name="char_1507_Mephisto_1#2",name2="char_1508_Faust_1#1",focus=1)]
+[name="Mephisto"]  Sasha!
+[Character(name="char_1507_Mephisto_1#2",name2="char_1508_Faust_1#1",focus=2)]
+[name="Faust"]  Avevi anche detto che non volevi fare delle scelte tue.
+[name="Faust"]  Solo che, se davvero avessi delle idee tue, se volessi seguire qualcosa, io… non ti rimprovererei, qualunque cosa tu scegliessi.
+[name="Faust"]  Se fosse così… Mephisto, sarebbe bellissimo.
+[name="Faust"]  Però…
+[name="Faust"]  Io non ho più scelta.
+[name="Faust"]  Quello che sto per dirti sarà il mio ultimo desiderio.
+[Character(name="char_1507_Mephisto_1#4",name2="char_1508_Faust_1#1",focus=1)]
+[name="Mephisto"]  …Sasha? Ma cosa dici, non capisco!
+[Character]
+[name="Agente dell'L.G.D."]  Non lasciateli scappare! Eliminate il loro nucleo di comando!
+[Character(name="char_367_swllow_1")]
+[name="GreyThroat"]  Ah…!
+[Character(name="char_1508_Faust_1#1")]
+[name="Faust"]  …La rondine di Rhodes Island?
+[name="Faust"]  (Con le labbra: dovresti premere il grilletto.)
+[Character]
+[name="Agente dell'L.G.D."]  Attenzione, a terra! Il fuoco è troppo intenso, siamo presi tra due fuochi!
+[name="GreyThroat"]  ——！
+[name="Agente dell'L.G.D."]  Balestriera di Rhodes Island, ripiega per prima! Questo passaggio l'abbiamo preparato proprio per un momento come questo!
+[Character(name="char_1508_Faust_1#1",name2="avg_npc_016",focus=2)]
+[name="Balestriere fantasma"]  Faust! Indietro!
+[Character(name="char_1508_Faust_1#1")]
+[name="Faust"]  No.
+[name="Faust"]  Balestrieri, sono sicuro che FrostNova sta arrivando. E anche se di Crownslayer non si sa più niente, i suoi uomini potrebbero essere ancora nei bassifondi di Lungmen.
+[name="Faust"]  Se arriva FrostNova, il comando completo su di voi passerà automaticamente a lei.
+[name="Faust"]  Io mi fido di FrostNova. Se arriva, sopravviverete tutti.
+[name="Faust"]  E poi, le mie Arti dell'Originium possono rendervi invisibili anche mentre vi muovete.
+[Character(name="char_1508_Faust_1#1",name2="avg_npc_016",focus=2)]
+[name="Balestriere fantasma"]  Faust! Lo sappiamo, non farlo! I tuoi organi infetti si romperanno!
+[Character(name="char_1508_Faust_1#1")]
+[name="Faust"]  Non importa. Non ho più motivi per non farlo.
+[name="Faust"]  Ordine: ritirata.
+[name="Faust"]  …Portatelo con voi. Non andate a Chernobog.
+[Character(name="char_1508_Faust_1#1",name2="avg_npc_016",focus=2)]
+[name="Balestriere fantasma"]  …Faust…
+[Character(name="char_1507_Mephisto_1#3",name2="char_1508_Faust_1#1",focus=1)]
+[name="Mephisto"]  Non puoi farlo!
+[Character(name="char_1508_Faust_1#1")]
+[name="Faust"]  ……
+[name="Faust"]  Spero che tu sopravviva, anche se dovessi restare solo.
+[name="Faust"]  Non morire.
+[name="Faust"]  —Questo è il mio ultimo desiderio.
+[Character(name="char_1507_Mephisto_1#4")]
+[name="Mephisto"]  Sasha!! Sasha!!!
+[Character(name="char_1508_Faust_1#1")]
+[name="Faust"]  …Non voglio fare del male agli altri. E non voglio che gli altri facciano del male a me. Non voglio né l'una né l'altra cosa.
+[name="Faust"]  Se avessimo potuto, saremmo dovuti scappare allora.
+[name="Faust"]  Avremmo… potuto scappare.
+[Character(name="char_1507_Mephisto_1#4")]
+[name="Mephisto"]  Sasha, me l'avevi promesso, ce l'eravamo promesso! Avevi detto che saremmo sopravvissuti insieme!
+[Character(name="char_1508_Faust_1#1")]
+[name="Faust"]  È troppo tardi. Io…
+[name="Faust"]  …sono troppo stanco.
+[Character(name="char_1507_Mephisto_1#4")]
+[name="Mephisto"]  Sasha!!!
+[Character(name="char_1508_Faust_1#1")]
+[name="Faust"]  Addio, Eno.
+[Dialog]
+[Character]
+[background(fadetime=2,block=true)]
+[Delay(time=2)]
+Incocca il dardo sulla balestra e tende la corda.
+Prende la mira, per l'ultima volta.
+[Dialog]
+[Delay(time=0.5)]
+[Blocker(a=1,r=0, g=0, b=0, fadetime=2, block=true)]
+[Blocker(block=true, fadetime=0.5)]

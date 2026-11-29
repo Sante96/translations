@@ -1,0 +1,249 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第一关（前）
+[Dialog]
+[Character]
+[stopmusic]
+[Delay(time=1)]
+Anno 937
+Lord Erik e il professor Lierland D. dell'Università Parlamentare di Piesberg hanno pubblicato un articolo a quattro mani sulla Rivista di storia delle città-stato (“Da dove veniamo?”, n. 44).
+L'articolo si basa sull'esame di numerosi resti umani ormai consunti dal tempo.
+Lo studio della fossa comune n. 4 di Sargon ha portato a una conclusione decisiva: l'isolamento e l'esecuzione degli infetti hanno senza dubbio la stessa origine del diritto positivo.
+……
+In conclusione, la storia delle sofferenze degli infetti è cominciata nel momento stesso in cui è nata la legge.
+[Dialog]
+[Delay(time=2)]
+[Background(image="bg_undergroud_f",screenadapt="coverall",fadetime=2,block=true)]
+[delay(time=1)]
+[PlayMusic(intro="$frostnovadie_intro", key="$frostnovadie_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+Lungmen, livello delle strutture portanti, uscita
+[Dialog]
+[Decision(options="FrostNova!", values="1")]
+[Predicate(references="1")]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.6, block=true)]
+[Background]
+[Image(image="avg_6_1",x=0, y=0, xScale=1.1, yScale=1.1, fadetime=0)]
+[Blocker(a=0, fadetime=1, block=false)]
+[Character]
+[ImageTween(xFrom=0, yFrom=0, xTo=-30, yTo=0, xScale=1.1, yScale=1.1, duration=10, block=false)]
+[delay(time=1.5)]
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.6, block=true)]
+[Image(fadetime=0)]
+[Blocker(a=0, fadetime=0.6, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.6, block=true)]
+[Background]
+[Image(image="avg_6_2",x=0, y=0, xScale=1.1, yScale=1.1, fadetime=0)]
+[Blocker(a=0, fadetime=1, block=false)]
+[Character]
+[ImageTween(xFrom=0, yFrom=0, xTo=30, yTo=0, xScale=1.1, yScale=1.1, duration=10, block=false)]
+[delay(time=1.5)]
+[name="FrostNova"]  Ora dovete combattere contro di me.
+[name="FrostNova"]  Se mi sconfiggerete, e qualcuno avrà la fortuna di restare vivo—
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Image(fadetime=0)]
+[Blocker(a=0, fadetime=1, block=true)]
+[name="FrostNova"]  accetterò di entrare a Rhodes Island e, a modo vostro, di combattere il nemico comune degli infetti.
+[name="FrostNova"]  È una responsabilità che devo assumermi.
+[Dialog]
+[stopmusic(fadetime=3)]
+[Blocker(a=0, fadetime=3, block=true)]
+08:50  4 ore dopo la riconquista del palazzo dell'L.G.D. da parte di Lungmen, nei pressi dell'uscita di Causeway Bell
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Image(image="avg_6_4",x=0, y=0, xScale=1.1, yScale=1.1, fadetime=0)]
+[Blocker(a=0, fadetime=2, block=false)]
+[Character]
+[ImageTween(xFrom=0, yFrom=0, xTo=20, yTo=0, xScale=1.1, yScale=1.1, duration=15, block=false)]
+L.G.D. di Lungmen e Rhodes Island Pharmaceuticals
+Operazione di rastrellamento a Lungmen: fase finale
+1: Circoscrivere il raggio d'azione di Reunion a Lungmen. Sotto la guida dell'L.G.D. di Lungmen.
+2: Eliminare le squadre di Reunion rimaste a Lungmen. Sotto la guida dell'L.G.D. di Lungmen.
+3: Garantire l'eliminazione del comandante operativo di Reunion, o privarlo di ogni influenza. Sotto la guida dell'L.G.D. di Lungmen.
+4: Eliminare Reunion prima che si ritiri nei bassifondi. In collaborazione tra l'L.G.D. di Lungmen e Rhodes Island.
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.6, block=true)]
+[Image(fadetime=0)]
+[Blocker(a=0, fadetime=0.6, block=false)]
+[Dialog]
+[delay(time=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_uptown_2", width=1, height=1,screenadapt="coverall")]
+[PlayMusic(intro="$escape_intro", key="$escape_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Blocker(a=0, fadetime=1, block=true)]
+“…Si avvisano tutti i cittadini… è in corso un'esercitazione di evacuazione…”
+“…I cittadini che non hanno seguito le indicazioni per l'evacuazione sono pregati di chiudere bene porte e finestre, tirare le tende e non uscire di casa…”
+[name="？？？"]  Che baccano.
+[name="？？？"]  Abbattete quel drone!
+[Dialog]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$e_atk_arrow_h")]
+[CameraShake(duration=1, xstrength=15, ystrength=10, vibrato=30, randomness=90, fadeout=true)]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0.25, block=true)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$e_atk_arrow_h")]
+[CameraShake(duration=1, xstrength=15, ystrength=10, vibrato=30, randomness=90, fadeout=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.25, block=true)]
+[delay(time=1)]
+[Character(name="char_1507_Mephisto_1#2",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Mephisto"]  Saremmo solo i figuranti di un'esercitazione? Osano usare un trucchetto del genere, una scusa del genere, per coprire del tutto il terrore che ho creato con tanta fatica?
+[Character(name="char_1507_Mephisto_1#3")]
+[name="Mephisto"]  E hanno pure il coraggio di trasmetterlo una volta in lingua di Lungmen, una volta in lingua di Ursus, e poi di nuovo!
+[name="Mephisto"]  Non fatevi distrarre dai droni, via, andate tutti! Presto, evitate le strade principali!
+[Character(name="avg_npc_016")]
+[name="Balestriere fantasma"]  Nessuna notizia nemmeno dalla squadra di ricognizione numero tre!
+[Character(name="char_1002_nsabr_1")]
+[name="Membro di Reunion"]  I s-segnali degli assaltatori sono spariti…
+[name="Membro di Reunion"]  I canali di collegamento con le squadre di copertura esterna stanno cadendo uno dopo l'altro!
+[Character(name="char_1507_Mephisto_1#3")]
+[name="Mephisto"]  Infami, maledetti!
+[name="Mephisto"]  Un affronto del genere… è un'umiliazione per Reunion!
+[name="Mephisto"]  Com'è possibile, com'è possibile? Maledetta Lungmen, maledetta gente di Lungmen! Maledetti non infetti!
+[Character(name="char_1508_Faust_1#1",name2="avg_npc_016",focus=2)]
+[name="Balestriere fantasma"]  (Non l'ho mai visto così, sembra molto agitato.)
+[name="Balestriere fantasma"]  (Faust, abbiamo ancora una possibilità di ritirarci?)
+[Character(name="char_1508_Faust_1#1",name2="avg_npc_016",focus=1)]
+[name="Faust"] ……
+[name="Faust"]  (Vi apro io un varco.)
+[name="Faust"]  (Se contro di noi ci fossero solo la polizia ordinaria, l'L.G.D. e Rhodes Island, riusciremmo di certo a ritirarci sani e salvi.)
+[Character(name="char_1508_Faust_1#1",name2="avg_npc_016",focus=2)]
+[name="Balestriere fantasma"]  (Che vuoi dire? Che oltre a loro c'è dell'altro?)
+[Character]
+[name="Mephisto"]  Che strazio… che strazio! Non si riesce a comunicare!!
+[name="Mephisto"]  Con squadre che non riescono a seguire i miei ordini, come dovrei vincere?
+[Character(name="char_1508_Faust_1#1",name2="avg_npc_016",focus=1)]
+[name="Faust"]  (Qualcuno ci sta osservando. In questa città c'è qualcos'altro.)
+[name="Faust"]  (Preparatevi. Per sopravvivere.)
+[Character(name="char_1508_Faust_1#1",name2="avg_npc_016",focus=2)]
+[name="Balestriere fantasma"]  (Ricevuto.)
+[name="Balestriere fantasma"]  (…Faust.)
+[Character(name="char_1508_Faust_1#1",name2="avg_npc_016",focus=1)]
+[name="Faust"]  (Mh?)
+[Character(name="char_1508_Faust_1#1",name2="avg_npc_016",focus=2)]
+[name="Balestriere fantasma"]  (Ci fidiamo di te.)
+[Character(name="char_1508_Faust_1#1")]
+[name="Faust"]  （……）
+[Dialog]
+[stopmusic(fadetime=3)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Background(image="bg_rooftop",screenadapt="coverall")]
+[delay(time=0.1)]
+[Blocker(a=0,fadetime=2,block=true)]
+09:20  Da qualche parte vicino all'L.G.D. di Lungmen, punto di pattuglia previsto per la squadra operativa di Rhodes Island
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Image(image="avg_6_5",x=0, y=0, xScale=1.2, yScale=1.2, fadetime=0)]
+[PlayMusic(intro="$darkness02_intro", key="$darkness02_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Blocker(a=0, fadetime=1, block=false)]
+[Character]
+[ImageTween(xFrom=0, yFrom=0, xTo=20, yTo=0, xScaleFrom=1.2, yScaleFrom=1.2, duration=15, block=false)]
+[Delay(time=0.6)]
+[name="Blaze"]  Anche una cosa del genere devono farla fare agli infetti? Stavolta Rhodes Island si è proprio presa un incarico infame.
+[name="Blaze"]  Lungmen. Hmph, Lungmen: com'è possibile che una città così grande non abbia i mezzi per difendersi da sola dagli invasori?
+[name="Blaze"]  Mandare degli infetti ad aiutare la gente comune contro altri infetti…
+[name="Blaze"]  Lasciamo stare, tanto non è la prima volta.
+[Dialog]
+[PlaySound(key="$rungeneral", volume=0.9)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Image(fadetime=0)]
+[Blocker(a=0, fadetime=1, block=false)]
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Character]
+[Background(image="bg_building_3",screenadapt="coverall")]
+[Blocker(a=0,fadetime=2,block=true)]
+[Character(name="char_1002_nsabr_1")]
+[name="Membro di Reunion"]  Fate fuori chi ci sbarra la strada, presto! Lasciate perdere chi sta dietro, basta sfondare la loro difesa!
+[name="Membro di Reunion"]  Se riusciamo ad attraversare questa strada, possiamo ricongiungerci con il secondo battaglione!
+[name="Membro di Reunion"]  Non date loro modo di contrattaccare, siamo rimasti in pochi—
+[Character]
+[name="？？？"]  Adesso siete rimasti in pochi, tra un attimo non ne resterà nemmeno uno.
+[Character(name="char_1002_nsabr_1")]
+[name="Membro di Reunion"]  Eh?!
+[Dialog]
+[Character]
+[CameraShake(duration=3, xstrength=8, ystrength=6, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$d_sp_ballista")]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0.25, block=true)]
+[delay(time=2)]
+[PlaySound(key="$d_gen_walk_n")]
+[Character(name="char_017_homura_3#4",fadetime=1,block=true)]
+[delay(time=2)]
+[Character(name="char_1002_nsabr_1")]
+[name="Membro di Reunion"]  Chi… chi è?! È caduta dal cielo?!
+[name="Membro di Reunion"]  Indietro, tutti indietro! Lei… lei forse sa volare!
+[Character(name="char_017_homura_3#7")]
+[name="Blaze"]  …Quello proprio non lo so fare!
+[Character(name="char_015_lmg")]
+[name="Agente"]  Codice identificativo!
+[Character(name="char_017_homura_3#4",name2="char_015_lmg",focus=1)]
+[name="Blaze"]  Passami sopra lo scanner!
+[Character(name="char_017_homura_3#4")]
+[name="Blaze"]  (Scusate, prima devo dire due parole a loro!)
+[Character(name="char_1002_nsabr_1")]
+[name="Membro di Reunion"]  Eh?
+[Character(name="char_017_homura_3#4",name2="char_015_lmg",focus=1)]
+[name="Blaze"]  Agenti di Lungmen, ascoltate! Sono di Rhodes Island.
+[name="Blaze"]  Non sparate: non ho voglia di combattere e intanto schivare i colpi vaganti.
+[name="Blaze"]  Qui me la cavo da sola, voi correte al prossimo posto di blocco.
+[Character(name="char_017_homura_3#4")]
+[name="Blaze"]  Bene, adesso sistemiamo le nostre faccende.
+[Character(name="char_1002_nsabr_1")]
+[name="Membro di Reunion"]  Che vuole dire questa?
+[Character(name="char_017_homura_3#4")]
+[name="Blaze"]  Ve lo spiego, così dovreste capire. Credo.
+[name="Blaze"]  (Respiro profondo)
+[Character(name="char_017_homura_3#6")]
+[name="Blaze"]  Sono Blaze, operatrice d'élite di Rhodes Island. Il mio obiettivo operativo è rendervi incapaci di combattere.
+[name="Blaze"]  Qualunque sia lo spirito con cui avete invaso la città-stato di un altro paese, il nostro scopo primario resta quello di disarmarvi.
+[name="Blaze"]  Fatti salvi i danni alle persone e alle cose che avete causato, e le pene che ne conseguiranno, la vostra resistenza attuale è del tutto priva di senso. Deponete le armi: avete ancora una possibilità.
+[Character(name="char_1002_nsabr_1")]
+[name="Membro di Reunion"]  Eh? Cosa? Tu…
+[Character(name="char_017_homura_3#4")]
+[name="Blaze"]  Siamo infetti come voi, quindi vi lascio scegliere.
+[name="Blaze"]  Se vi arrendete subito, ho l'autorità per portarvi a Rhodes Island e poi spedirvi in qualche posto abbastanza tollerante con gli infetti.
+[Dialog]
+[Character(name="char_1002_nsabr_1")]
+[PlaySound(key="$e_skill_skulsrsword", volume=0.9)]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[Blocker(a=0, fadetime=1.5, block=false)]
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[delay(time=0.2)]
+[Character(name="char_017_homura_3#4")]
+[playsound(key="$sheildimpact")]
+[Blocker(a=1, r=0.95, g=0.95, b=0.95, fadetime=0.2, block=true)]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0.25, block=true)]
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[delay(time=0.7)]
+[Character(name="char_1002_nsabr_1")]
+[name="Membro di Reunion"]  L'ha parato a mani nude?!
+[Character(name="char_017_homura_3#4")]
+[name="Blaze"]  Visto che avete opposto resistenza, non ho altro da dire.
+[Character(name="char_1002_nsabr_1")]
+[name="Membro di Reunion"]  Dovremmo forse farci prendere da te senza fiatare? Ma sei fuori di testa?
+[Character(name="char_017_homura_3#4")]
+[name="Blaze"]  No! Resistere è legittimo, e anche scappare: su questo sono d'accordissimo.
+[name="Blaze"]  Solo che, se cominciate a resistere, devo rispondervi con la forza.
+[name="Blaze"]  Facciamo così: niente motosega.
+[Character(name="char_017_homura_3#4")]
+[name="Blaze"]  Scusate, non volevo proprio alzare le mani su altri infetti come me.
+[name="Blaze"]  …Che umidità che c'è a Lungmen.
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[name="Membro di Reunion"]  Questa gatta scema… sta usando le Arti! Le esce vapore dal corpo!
+[Image(image="avg_6_6",x=0, y=0, xScale=1, yScale=1, fadetime=0)]
+[Blocker(a=0, fadetime=1.5, block=false)]
+[Character]
+[ImageTween(xFrom=0, yFrom=0,xTo=-30,yT=0, duration=20, block=false)]
+[name="Blaze"]  Mi esce vapore dal corpo? Sbagliato. Riprova: è più calda l'aria intorno a me, o quella intorno a te?
+[name="Blaze"]  Facciamoci una bella sauna alla Sami, tutti insieme. Offro io.
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.6, block=true)]
+[Image(fadetime=0)]
+[Blocker(a=0, fadetime=0.6, block=false)]
+[Dialog]
+[Delay(time=0.5)]
+[Blocker(a=1,r=0, g=0, b=0, fadetime=2, block=true)]
+[Blocker(block=true, fadetime=0.5)]

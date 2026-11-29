@@ -1,0 +1,328 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[Character]
+[Blocker(fadetime=1,block=true)]
+[PlaySound(key="$e_skill_skulsrsword", volume=0.9)]
+[delay(time=1)]
+Sangue. Trafitture. Squarci. 
+[Dialog]
+[delay(time=1)]
+[Decision(options="Non è giusto.", values="1")]
+[Predicate(references="1")]
+[PlaySound(key="$e_skill_skulsrsword", volume=0.9)]
+[delay(time=0.6)]
+Noi. I nemici. Persone.
+Lamenti, urla, gemiti.
+[Dialog]
+[Character]
+[Background(image="bg_cherunder",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[playMusic(intro="$plot_intro", key="$plot_loop", volume=0.4)]
+[Decision(options="Non è giusto!;……！;Non posso accettarlo.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  ……
+[name="Kal'tsit"]  Hai una domanda da fare. Puoi farla.
+[Character(name="avg_npc_012")]
+[name="Operatore di Rhodes Island"]  Dottore… è la prima volta che vedi combattere Rosmontis?
+[name="Operatore di Rhodes Island"]  Lo so che non è facile, ma—
+[Character(name="char_003_kalts_1",name2="avg_npc_012",focus=1)]
+[name="Kal'tsit"]  Lascia fare a me. Tu vai a occuparti dei feriti nemici che non sono più in grado di combattere. Tra loro ci sono anche le staffette, quelle che diffondono le notizie e ricevono gli ordini.
+[name="Kal'tsit"]  Se riuscissero a fuggire, sarebbero una minaccia enorme per la nostra operazione.
+[Character(name="char_003_kalts_1",name2="avg_npc_012",focus=2)]
+[name="Operatore di Rhodes Island"]  …Ricevuto.
+[Dialog]
+[Character]
+[Decision(options="Quanti anni ha?", values="1")]
+[Predicate(references="1")]
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  14 anni. 
+[Decision(options="E tu le permetti di…?!", values="1")]
+[Predicate(references="1")]
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]  Operatori… fatemi passare, per favore!
+[name="Amiya"]  …Cos'è successo qui? Ho appena finito di sistemare le cose sul posto…
+[name="Amiya"]  Dottore?
+[Character(name="avg_npc_042")]
+[name="Rosmontis"]  …Cosa c'è?
+[name="Rosmontis"]  Dottore, mi hai chiamata?
+[Decision(options="Chi ti ha spinta sul campo di battaglia?", values="1")]
+[Predicate(references="1")]
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]  ……
+[Dialog]
+[Character]
+[Decision(options="Chi ti ha spinta sul campo di battaglia!", values="1")]
+[Predicate(references="1")]
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]  Dottore!
+[Dialog]
+[Character]
+[Character(name="avg_npc_042")]
+[Decision(options="Una cosa così crudele!;…Terribile…;Non è un peso che dovresti portare tu.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Decision(options="…Perché devi essere tu a farlo?", values="1")]
+[Predicate(references="1")]
+[Decision(options="Kal'tsit!;……！;Non dovrebbe andare così.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Character]
+[Dialog]
+[Character(name="avg_npc_042")]
+[name="Rosmontis"]  Sono stata io.
+[Decision(options="Cosa stai dicendo?!;……;In che senso, tu…?", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[name="Rosmontis"]  Ho scelto io di combattere. Voglio combattere.
+[name="Rosmontis"]  Certe sensazioni le trovo solo sul campo di battaglia.
+[name="Rosmontis"]  Mi sento appagata solo quando ho protetto gli amici e la famiglia.
+[name="Rosmontis"]  …Rhodes Island ha bisogno di me.
+[name="Rosmontis"]  Perché non nascano altre persone come me, questa terra chiama il mio nome.
+[Decision(options="Anche se è così, tu non…", values="1")]
+[Predicate(references="1")]
+[Decision(options="Non puoi—", values="1")]
+[Predicate(references="1")]
+[name="Rosmontis"]  …La morte ha mai trattato qualcuno da bambino?
+[name="Rosmontis"]  La guerra e l'infezione lasciano vivere qualcuno solo perché vedono che è un bambino?
+[name="Rosmontis"]  Quando io e Amiya siamo sul campo di battaglia… chi è che, guardandoci, pensa prima di tutto “sono bambine”?
+[name="Rosmontis"]  Dottore, noi siamo dei “mostri”, vero?
+[Decision(options="No!!;……;È solo il tuo modo di vederla.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[name="Rosmontis"]  No, Dottore.
+[name="Rosmontis"]  No, Dr. {@nickname}.
+[name="Rosmontis"]  Cosa sono io non ha importanza.
+[name="Rosmontis"]  Voglio solo fare qualcosa che abbia un senso, insieme alla mia famiglia.
+[name="Rosmontis"]  Conosci Scout?
+[Decision(options="Chi è…?", values="1")]
+[Predicate(references="1")]
+[name="Rosmontis"]  …Conosci Ace?
+[Decision(options="Sì.", values="1")]
+[Predicate(references="1")]
+[name="Rosmontis"]  …Sono già un po' di giorni che non riguardo le cose su di loro.
+[name="Rosmontis"]  Ho dimenticato tante cose.
+[name="Rosmontis"]  Però io dimentico e basta. Non sono come il Dottore, che ha buttato via tutto quanto.
+[Character(name="avg_npc_042",name2="char_002_amiya_1#4",focus=2)]
+[name="Amiya"]  Rosmontis.
+[Character(name="avg_npc_042",name2="char_002_amiya_1#4",focus=1)]
+[name="Rosmontis"]  …No, non volevo dire questo. Ma tu mi capisci, Amiya.
+[Character(name="avg_npc_042",name2="char_002_amiya_1#4",focus=2)]
+[name="Amiya"]  …Ti capisco. Però… non dirlo così, per favore.
+[Character(name="avg_npc_042",name2="char_002_amiya_1#4",focus=1)]
+[name="Rosmontis"]  Mm… va bene.
+[Character(name="avg_npc_042")]
+[name="Rosmontis"]  Quello che ho perso sono solo frammenti sparsi: tante cose viste, tante frasi.
+[name="Rosmontis"]  Quelle emozioni, quelle… che non so dire, che solo Amiya riesce a capire…
+[name="Rosmontis"]  …non mi hanno mai lasciata.
+[Decision(options="……", values="1")]
+[Predicate(references="1")]
+[name="Rosmontis"]  Dottore… secondo me tu sei una persona molto complicata.
+[name="Rosmontis"]  Ancora di più di quanto dicono tutti.
+[name="Rosmontis"]  C'è chi dice che anche io sono complicata. C'è chi ha paura appena mi vede. C'è chi dice che non dovrei essere così.
+[name="Rosmontis"]  Ma non sanno perché sono così, non sanno cosa provo.
+[name="Rosmontis"]  Perché all'improvviso mi fa male il cuore, proprio adesso? Perché proprio adesso mi viene da piangere?
+[name="Rosmontis"]  Non mi ricordo niente… eppure perché mi bruciano ancora gli occhi, perché mi si seccano le labbra?
+[name="Rosmontis"]  Chi ha lasciato quella macchia nel corridoio, e perché nessuno l'ha pulita? Perché quando rompo un vaso di porcellana sono preoccupata, ma anche un po' contenta?
+[name="Rosmontis"]  E perché quando vedo i fiori provo fastidio, mentre quando vedo gli insetti sono curiosa?
+[name="Rosmontis"]  Cos'è successo, in tutte quelle cose che non ricordo? Perché tutte queste emozioni mi salgono dentro?
+[name="Rosmontis"]  Negli operatori sento tantissime differenze, una diversa per ognuno.
+[name="Rosmontis"]  Quando li perdo, quelle sensazioni spariscono tutte, è ovvio.
+[name="Rosmontis"]  Ma perché… perché esistono le emozioni?
+[name="Rosmontis"]  Perché non le sento più, eppure le lacrime continuano a scendere, e non si fermano?
+[name="Rosmontis"]  Non avevo già… dimenticato tutto?
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]  ……
+[name="Amiya"]  Ma Rosmontis non ha mai voluto che le togliessi queste emozioni.
+[name="Amiya"]  Queste emozioni che la avvolgono all'improvviso, qualunque forma abbiano, appartengono a Rosmontis.
+[name="Amiya"]  …E solo a Rosmontis.
+[name="Amiya"]  Non posso interferire. Finché nella mente di Rosmontis ci sarà ancora una bella speranza… non lo farò.
+[name="Amiya"]  Perché è Rosmontis a decidere cosa fare, e se deve dimenticare, deve essere lei a dimenticare.
+[name="Amiya"]  A dimenticare davvero.
+[Decision(options="Cos'è successo a Rosmontis?;……;Non la conosco ancora così bene.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]  Dr. {@nickname}… Rhodes Island seleziona ogni operatore con estremo rigore.
+[name="Amiya"]  Molti operatori chiedono di andare al fronte, e noi diciamo di no. Rhodes Island valuta da molti punti di vista se un operatore sia adatto alle missioni di combattimento.
+[name="Amiya"]  Capacità di combattimento, criteri tattici, disciplina e forma fisica sono tutti elementi di valutazione, ma restano requisiti superficiali.
+[name="Amiya"]  Nelle missioni vere, molti non sanno come fidarsi gli uni degli altri.
+[name="Amiya"]  Rosmontis è qui perché crede nei nostri ordini e nei nostri obiettivi, e noi crediamo nelle sue capacità e nel suo giudizio.
+[name="Amiya"]  Ti prego, fidati di me, Dottore. Anzi, fidati di noi…
+[name="Amiya"]  A poco a poco vedrai… il colore delle sue emozioni.
+[Character(name="avg_npc_042")]
+[name="Rosmontis"]  ……
+[name="Rosmontis"]  Dottore. Grazie per aver combattuto insieme a Blaze.
+[Decision(options="Perché?;……;Non c'è niente da ringraziare.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[name="Rosmontis"]  Blaze ha bisogno di più persone che combattano con lei. E io voglio vederla sorridere.
+[name="Rosmontis"]  E voglio vedere anche te. Voglio vedere com'è davvero il Dottore di cui Ace e Scout parlavano sempre.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Background(image="bg_cherunder",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  Eccoti.
+[Decision(options="Stavolta è toccato a te cercarmi.", values="1")]
+[Predicate(references="1")]
+[name="Kal'tsit"]  …Distrugge i nemici in modo rapido e potente con grossi macchinari pesanti, e al tempo stesso dimostra un autocontrollo sorprendente e una grande capacità di adattamento.
+[name="Kal'tsit"]  Rosmontis è una delle migliori specialiste di Rhodes Island nelle battaglie di annientamento.
+[name="Kal'tsit"]  Per contro, il suo modo di trattare le persone e il suo tono potrebbero preoccuparti, e il suo modo di combattere, se paragonato al suo aspetto, è davvero crudele.
+[name="Kal'tsit"]  Blaze che si scatena brandendo una motosega forse è ancora accettabile, ma i frammenti che volano quando combatte Rosmontis mettono davvero a disagio parecchie persone.
+[name="Kal'tsit"]  Se può aiutarti a ritrovare un po' di calma, posso offrirti una piccola garanzia come consolazione. Sempre che tu possa davvero lasciarti convincere.
+[name="Kal'tsit"]  —Rosmontis uccide di rado. Per quanto sembri brutale, la sua tattica mira a togliere al nemico la capacità di combattere.
+[name="Kal'tsit"]  Per esempio, nello scontro di poco fa tutti i nemici sono stati disarmati, e nessuno è morto per gli attacchi di Rosmontis.
+[name="Kal'tsit"]  Rispetto al passato, il controllo che ha sulle sue armi è migliorato molto.
+[name="Kal'tsit"]  Naturalmente, che i nemici catturati possano salvarsi dipende dalla nostra capacità di abbattere in tempo il nucleo di comando di Reunion. Solo allora potremo mandare squadre di soccorso nella città nucleo.
+[name="Kal'tsit"]  E quando dovremo colpire per uccidere, per raggiungere un obiettivo tattico, le perdite saranno inevitabili.
+[name="Kal'tsit"]  …Hai ancora la fronte aggrottata. Queste apparenze vanno ancora oltre quello che riesci a immaginare?
+[Decision(options="Non posso accettarlo.;……;Non riesco a capirlo.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  Anche la verità potrebbe andare oltre la tua immaginazione.
+[name="Kal'tsit"]  Le sue terrificanti Arti dell'Originium e la sua sorprendente capacità di percezione non sono il motivo per cui Rosmontis è diventata un'operatrice d'élite.
+[name="Kal'tsit"]  —È proprio perché è diventata un'operatrice d'élite che Rosmontis ha mostrato queste qualità.
+[name="Kal'tsit"]  Non abbiamo giudicato che “dovevamo mandarla in battaglia”, ma che “se non le avessimo permesso di diventare una combattente così, le conseguenze sarebbero state inimmaginabili”.
+[Decision(options="Quali conseguenze?", values="1")]
+[Predicate(references="1")]
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  Diciamola in modo crudo. Le Arti dell'Originium che trapelano dal suo corpo potrebbero fare strage di vite, consapevolmente o no.
+[name="Kal'tsit"]  Che gli esseri umani si distruggano a vicenda è diventata la normalità; eppure, per quanto ormai succeda di continuo su questa terra, la maggior parte delle persone impugna ancora armi e bastoni con le proprie mani.
+[name="Kal'tsit"]  Non mi interessa discutere se chi ha perso la coscienza di sé sia ancora una persona. Ma il problema che l'umanità ha davanti è proprio un'estensione pratica di questa domanda.
+[name="Kal'tsit"]  “Quando si toglie a un individuo la coscienza di sé, cosa resta? E cosa nasce?”
+[name="Kal'tsit"]  “Quando ciò che nasce ci toglie la vita, chi è davvero il colpevole?”
+[name="Kal'tsit"]  Chi ha costruito l'arma, chi la usa, o chi viene trattato come un'arma?
+[Decision(options="Un altro indovinello?;……;Lo scoprirò da me.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  Man mano che andremo avanti a combattere, forse potrò spiegarti qualcosa di più. 
+[name="Kal'tsit"]  A proposito, la questione dell'età.
+[name="Kal'tsit"]  La finta maturità di Amiya potrebbe averti dato un'impressione sbagliata. Naturalmente, forse sì, forse no.
+[name="Kal'tsit"]  Una giovane vita temuta come un'arma non può essere considerata una bambina qualunque solo perché si comporta in modo infantile.
+[name="Kal'tsit"]  —Tanto più che ne hanno già passate fin troppe.
+[name="Kal'tsit"]  …Prepara il necessario. Stiamo per risalire in superficie.
+[Decision(options="E Amiya? Anche lei è un'arma?", values="1")]
+[Predicate(references="1")]
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  …Puoi chiederlo a lei.
+[name="Kal'tsit"]  E poi, è giusto che sia lei a dirtelo.
+[stopmusic(fadetime=3)]
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[cameraEffect(effect="Grayscale", keep=true, amount=1, fadetime=0)]
+[Background(image="bg_corridor",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[playMusic(intro="$darkness02_intro", key="$darkness02_loop", volume=0.4)]
+[Character(name="char_171_bldsk_1",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Warfarin"]  Kal'tsit! Fermati!
+[Character(name="char_171_bldsk_1",name2="char_003_kalts_1",focus=2)]
+[name="Kal'tsit"]  Warfarin. Sto per partire: qualunque cosa tu abbia da dire, vieni subito al punto.
+[Character(name="char_171_bldsk_1",name2="char_003_kalts_1",focus=1)]
+[name="Warfarin"]  La conosci, quella profezia, vero? Ma che dico, non c'è niente che tu non sappia: la conosci di sicuro.
+[Character(name="char_171_bldsk_1",name2="char_003_kalts_1",focus=2)]
+[name="Kal'tsit"]  Profezia?
+[Character(name="char_171_bldsk_1",name2="char_003_kalts_1",focus=1)]
+[name="Warfarin"]  È per questo che hai lasciato andare Amiya?
+[Character(name="char_171_bldsk_1",name2="char_003_kalts_1",focus=2)]
+[name="Kal'tsit"]  …È Amiya a dirigere questa operazione, ed è stata lei a proporla.
+[Character(name="char_171_bldsk_1",name2="char_003_kalts_1",focus=1)]
+[name="Warfarin"]  Ma Amiya è ancora così piccola, come fa a dirigere tutto—
+[Character(name="char_171_bldsk_1",name2="char_003_kalts_1",focus=2)]
+[name="Kal'tsit"]  Warfarin, da quanto tempo abbiamo lasciato Kazdel?
+[Character(name="char_171_bldsk_1",name2="char_003_kalts_1",focus=1)]
+[name="Warfarin"]  ……
+[Character(name="char_171_bldsk_1",name2="char_003_kalts_1",focus=2)]
+[name="Kal'tsit"]  Dammi una risposta precisa, o me ne vado.
+[Character(name="char_171_bldsk_1",name2="char_003_kalts_1",focus=1)]
+[name="Warfarin"]  …Due mesi?
+[Character(name="char_171_bldsk_1",name2="char_003_kalts_1",focus=2)]
+[name="Kal'tsit"]  Warfarin… non scherzare.
+[Character(name="char_171_bldsk_1",name2="char_003_kalts_1",focus=1)]
+[name="Warfarin"]  Ho capito cosa intendi. È cresciuta.
+[Character(name="char_171_bldsk_1",name2="char_003_kalts_1",focus=2)]
+[name="Kal'tsit"]  Sì, Warfarin. Il tempo vola.
+[name="Kal'tsit"]  Tra lo sviluppo fisiologico dei Cautus e quello dei Vampiri c'è una differenza incalcolabile. Ormai sono tre anni che abbiamo lasciato Kazdel.
+[name="Kal'tsit"]  Per te forse è passato solo un attimo, ma Amiya è cresciuta molto.
+[Character(name="char_171_bldsk_1",name2="char_003_kalts_1",focus=1)]
+[name="Warfarin"]  Prima rispondi alla mia domanda. La profezia.
+[Character(name="char_171_bldsk_1",name2="char_003_kalts_1",focus=2)]
+[name="Kal'tsit"]  …“L'ultimo Wendigo morirà per mano del Re dei Sarkaz”?
+[Character(name="char_171_bldsk_1",name2="char_003_kalts_1",focus=1)]
+[name="Warfarin"]  Proprio quella. Conosco quella guerriglia, e anche il suo capo. È lui, non ci sono dubbi.
+[Character(name="char_171_bldsk_1",name2="char_003_kalts_1",focus=2)]
+[name="Kal'tsit"]  La formulazione originale della profezia era: “Il figlio di Hor-Tekrz, traditore dei Sarkaz e ultimo disonorato della sua stirpe, sarà giustiziato per mano del sovrano dei Sarkaz.”
+[name="Kal'tsit"]  Non è nemmeno una vera profezia. Che la loro cosiddetta “stirpe” sia proseguita o no, ancora oggi ci sono molti Wendigo che vivono in Ursus e in Columbia.
+[name="Kal'tsit"]  …Sempre che tu mi conceda di chiamare “molti” qualche decina.
+[name="Kal'tsit"]  E poi, considerato il contesto di allora, dovresti leggerla come una minaccia. Molti non volevano che i Wendigo lasciassero Kazdel.
+[Character(name="char_171_bldsk_1",name2="char_003_kalts_1",focus=1)]
+[name="Warfarin"]  Non siamo state né tu né io a dirla per prime, e se te la ricordi anche tu, vuol dire che anche per te è importante. Giusto?
+[Character(name="char_171_bldsk_1",name2="char_003_kalts_1",focus=2)]
+[name="Kal'tsit"]  Stai invecchiando? Da quando credi alle “profezie”, a queste ciarle da stregoneria sarkaz?
+[Character(name="char_171_bldsk_1",name2="char_003_kalts_1",focus=1)]
+[name="Warfarin"]  —Invecchiando? Tu… proprio tu hai il coraggio di dirlo a me?!
+[Character(name="char_171_bldsk_1",name2="char_003_kalts_1",focus=2)]
+[name="Kal'tsit"]  Ho contratto l'oripatia: la morte mi sta sempre accanto, e aspetta solo il momento giusto. Warfarin, la mia vita sarà di sicuro più breve di quanto immagini.
+[Character(name="char_171_bldsk_1",name2="char_003_kalts_1",focus=1)]
+[name="Warfarin"]  Ehi!
+[name="Warfarin"]  Dobbiamo proprio metterla su un tono così serio? Non sono quella mocciosa di Closure: certe cose non te le lascio liquidare con due parole.
+[Character(name="char_171_bldsk_1",name2="char_003_kalts_1",focus=2)]
+[name="Kal'tsit"]  La questione che hai sollevato è piuttosto seria.
+[Character(name="char_171_bldsk_1",name2="char_003_kalts_1",focus=1)]
+[name="Warfarin"]  …Lasciamo perdere.
+[name="Warfarin"]  Kal'tsit, ascoltami bene: gli altri molto probabilmente non te lo diranno, ma io sì.
+[name="Warfarin"]  È uno degli ultimi rimasti tra noi. Non sono una filantropa, e nemmeno un'anima buona, ma… noi siamo Sarkaz.
+[name="Warfarin"]  Anche se io sono una Vampira e quel vecchio è un Wendigo, non cambia niente.
+[name="Warfarin"]  …Su questa terra i Sarkaz se la passano già abbastanza male. Se possibile, vorrei che tornasse a Kazdel. O che venisse da noi, andrebbe bene lo stesso.
+[Character(name="char_171_bldsk_1",name2="char_003_kalts_1",focus=2)]
+[name="Kal'tsit"]  ——
+[name="Kal'tsit"]  Io no. Warfarin, io non sono Sarkaz.
+[Character(name="char_171_bldsk_1",name2="char_003_kalts_1",focus=1)]
+[name="Warfarin"]  Quindi non accetti?
+[Character(name="char_171_bldsk_1",name2="char_003_kalts_1",focus=2)]
+[name="Kal'tsit"]  No…
+[name="Kal'tsit"]  Farò il possibile.
+[name="Kal'tsit"]  …Perfino io mi ricordo di lui, Warfarin.
+[Character(name="char_171_bldsk_1",name2="char_003_kalts_1",focus=1)]
+[name="Warfarin"]  Una tua promessa vale più di qualunque cosa.
+[Character(name="char_171_bldsk_1",name2="char_003_kalts_1",focus=2)]
+[name="Kal'tsit"]  Non aspettarti che vada tutto liscio.
+[Character(name="char_171_bldsk_1",name2="char_003_kalts_1",focus=1)]
+[name="Warfarin"]  Ma stavolta ci provi tu. Basta che ci provi la dottoressa Kal'tsit, e qualunque risultato mi andrà bene.
+[Character(name="char_171_bldsk_1",name2="char_003_kalts_1",focus=2)]
+[name="Kal'tsit"]  Forse non ti è ancora arrivata la notizia, ma il tuo consiglio arriva troppo tardi. Alcune cose sono già successe, purtroppo.
+[name="Kal'tsit"]  Tempo fa la clinica per infetti di Chernobog, “Azazel”, ha scambiato informazioni con noi. E non ho saputo soltanto che è al servizio di Reunion.
+[name="Kal'tsit"]  E poi dovresti saperlo: se ti scontrassi con lui, potresti perfino sentire se la lama di Ursus, nei suoi giorni più feroci, sapeva di sale o di ruggine.
+[name="Kal'tsit"]  Nessuno dovrebbe mettere consapevolmente in pericolo gli operatori di Rhodes Island.
+[Character(name="char_171_bldsk_1",name2="char_003_kalts_1",focus=1)]
+[name="Warfarin"]  Alcuni pazienti hanno i giorni contati, ma quanti siano dipende dal medico che li ha in cura. Tutto dipende da noi.
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  …Tutto dipende da noi.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[cameraEffect(effect="Grayscale", keep=true, amount=0, fadetime=0)]
+[name="Kal'tsit"]  E poi te l'ho già ricordato… forse te ne sei di nuovo dimenticata.
+[name="Kal'tsit"]  Non ti punirò per questo, ma potrei fare qualcosa per chiudere la questione una volta per tutte.
+[name="Kal'tsit"]  Non dire che faccio paura, Warfarin. Eravamo d'accordo.
+[name="Kal'tsit"]  “Mai, in nessuna occasione, nemmeno a Rhodes Island, pronunciare di nuovo le parole ‘Re dei Sarkaz’.”
+[name="Kal'tsit"]  Mai.
+[Dialog]
+[Character]
+[Background(image="bg_cherunder",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  Aspettate.
+[playMusic(intro="$plot_intro", key="$plot_loop", volume=0.4)]
+[name="Amiya"]  Tutti quanti, riposo!
+[name="Amiya"]  Rosmontis… è solo una mia impressione?
+[Character(name="avg_npc_042")]
+[name="Rosmontis"]  Mh, no. L'ho sentito anch'io.
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  Dr. {@nickname}, c'è un imprevisto.
+[Decision(options="Cos'è successo?", values="1")]
+[Predicate(references="1")]
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  Non ne sono sicurissima, però…
+[name="Amiya"]  La città nucleo sembra… aver rallentato?
+[Dialog]
+[Blocker(fadetime=3,block=true)]
+[Image]

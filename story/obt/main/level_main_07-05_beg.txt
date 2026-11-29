@@ -1,0 +1,185 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 
+[stopmusic]
+[Delay(time=1)]
+[Character]
+[Blocker(fadetime=1,block=true)]
+Infrastrutture sotterranee di Chernobog
+10:30 a.m.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_cherunder",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[playMusic(intro="$darkness02_intro", key="$darkness02_loop", volume=0.4)]
+[Character(name="char_003_kalts_1",fadetime=1,block=true)]
+[delay(time=1)]
+[Decision(options="Sei qui ad aspettarmi?", values="1")]
+[Predicate(references="1")]
+[name="Kal'tsit"]  Sì.
+[Decision(options="Mi ci è voluto un sacco di tempo per trovarti.", values="1")]
+[Predicate(references="1")]
+[name="Kal'tsit"]  Cominceremo l'operazione quando avremo finito di raccogliere i dati sull'ambiente. Nel frattempo, ti sarà utile sapere qualcosa di più sulla situazione all'interno della città nucleo.
+[name="Kal'tsit"]  Amiya deve ancora sistemare le cose sul posto, quindi a questa discussione non parteciperà.
+[name="Kal'tsit"]  Il briefing della missione l'hai già letto. Ma per una mente come la tua quelle informazioni non bastano.
+[Decision(options="Finalmente ti sei resa conto di avere bisogno di me?;……;Credevo che per te sapessi soltanto dirigere le battaglie sul campo.", values="1;2;3")]
+[Predicate(references="1")]
+[name="Kal'tsit"]  Se dovesse accadere il peggio, non voglio che tu ti sacrifichi senza nemmeno sapere per cosa.
+[Predicate(references="2")]
+[name="Kal'tsit"]  Se c'è qualche tratto del mio viso che ti interessa tanto, puoi dirmelo apertamente. Non c'è bisogno di fissarmi così.
+[Predicate(references="3")]
+[name="Kal'tsit"]  Tu forse l'hai dimenticato, ma io lo ricordo. Ricordo che alle quattro del mattino eri piuttosto abile a scaldarti i cibi pronti direttamente in bocca, con l'acqua bollente.
+[name="Kal'tsit"]  Se sia vero o no, puoi sempre provare.
+[Predicate(references="1;2;3")]
+[name="Kal'tsit"]  Basta chiacchiere. Non abbiamo poi così tanto tempo.
+[name="Kal'tsit"]  A Lungmen, Rhodes Island e l'L.G.D. hanno sconfitto insieme Reunion, sbaragliando le forze guidate da “Mephisto” e da “Crownslayer”.
+[name="Kal'tsit"]  Da allora, tutto lo schieramento di Reunion a Lungmen è andato in fumo.
+[name="Kal'tsit"]  Amiya mi ha riferito che, sul fondo della città-stato di Lungmen, avete combattuto all'ultimo sangue contro la comandante di una squadra speciale di Reunion, un'infetta chiamata “FrostNova”.
+[name="Kal'tsit"]  Lo scontro si è concluso con la vostra vittoria.
+[Decision(options="Non ha vinto nessuno.;No.;Quella non è stata una vittoria.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[name="Kal'tsit"]  Comprensibile. Secondo i dati registrati da PRTS, la salma dell'infetta nemica l'hai composta proprio tu, a Rhodes Island, con l'aiuto degli operatori.
+[Decision(options="Non la considero una nemica.", values="1")]
+[Predicate(references="1")]
+[name="Kal'tsit"]  Dr. {@nickname}: “distinguere gli amici dai nemici”.
+[name="Kal'tsit"]  …No. Potresti fraintendermi: ascoltami fino in fondo.
+[Decision(options="……？", values="1")]
+[Predicate(references="1")]
+[name="Kal'tsit"]  Non ti sto accusando, Dr. {@nickname}.
+[name="Kal'tsit"]  Dal racconto di Amiya so com'è andata con la comandante nemica. Il giudizio sul campo spettava a voi: come considerarli, potevate deciderlo solo voi che eravate lì.
+[name="Kal'tsit"]  Non ho l'autorità per uscire dal mio ruolo e giudicare la vostra posizione.
+[name="Kal'tsit"]  Hai cercato di capire cosa spingesse gli infetti ad agire, e hai accettato di farti carico di tutte le conseguenze di ciò che lei, FrostNova, ha fatto.
+[name="Kal'tsit"]  E l'hai fatto davvero.
+[name="Kal'tsit"]  Se intendi conoscere questa terra con onestà, Dottore, non ho motivo di rimproverarti.
+[name="Kal'tsit"]  Posso perfino garantire per te davanti agli operatori di Rhodes Island. Vai avanti così, Dr. {@nickname}: prendi le tue decisioni, e io cercherò di non interferire.
+[name="Kal'tsit"]  Delle conseguenze, poi, mi occuperò io per la parte che spetta a Rhodes Island.
+[name="Kal'tsit"]  Per te responsabilità e potere vanno di pari passo. “Distinguere gli amici dai nemici” è un giudizio tuo, non mio.
+[name="Kal'tsit"]  ……
+[name="Kal'tsit"]  (Sottovoce) Se respiri davvero insieme a loro.
+[Decision(options="Quindi… in realtà approvi in pieno quello che faccio?", values="1")]
+[Predicate(references="1")]
+[name="Kal'tsit"]  Non l'ho mai detto.
+[name="Kal'tsit"]  Torniamo a noi. FrostNova e la squadra che guidava, cioè la “Squadra Yeti”, appartenevano a una guerriglia di infetti. 
+[name="Kal'tsit"]  Al momento, Reunion può contare solo su due forze armate d'élite. La guerriglia degli infetti è una delle due.
+[name="Kal'tsit"]  L'altra sono i mercenari sarkaz al comando di “W”, una mercenaria sarkaz anche lei.
+[name="Kal'tsit"]  Per quanto ne so, W si è impadronita del comando dei mercenari sarkaz di Reunion ricorrendo a una serie di espedienti.
+[name="Kal'tsit"]  Non abbiamo tempo per ripassare la storia, quindi te lo dico senza giri di parole: i mercenari sarkaz non sono affidabili. Né per W, né per Reunion.
+[name="Kal'tsit"]  I mercenari sarkaz non sono un'organizzazione di mercenari qualunque. Sono la forza militare che Kazdel non riesce più a contenere e che trabocca in ogni angolo di questa terra.
+[name="Kal'tsit"]  Chi pretende di controllarla non fa che attirare chi tira i fili alle sue spalle.
+[Decision(options="Sembri conoscere molto bene i Sarkaz.", values="1")]
+[Predicate(references="1")]
+[name="Kal'tsit"]  Non è questo il punto.
+[name="Kal'tsit"]  Il punto è che la guerriglia di infetti a cui apparteneva la Squadra Yeti è tutt'altra cosa rispetto ai mercenari.
+[name="Kal'tsit"]  Forma, organizzazione, modo di agire e principi: tra guerriglieri e mercenari non c'è la minima somiglianza.
+[name="Kal'tsit"]  Prima di diventare il braccio armato di Reunion, era una guerriglia indipendente di infetti, e tra gli infetti di certe regioni il suo nome risuonava più forte di quello di Reunion, l'ultima arrivata.
+[name="Kal'tsit"]  …E prima ancora di diventare guerriglieri, erano parte della potente macchina militare di Ursus.
+[Decision(options="È la guerriglia della tundra del nord-ovest?", values="1")]
+[Predicate(references="1")]
+[name="Kal'tsit"]  ——
+[name="Kal'tsit"]  Qualunque sia la fonte di questa informazione, Dottore, devo fartene i complimenti.
+[name="Kal'tsit"]  Per quanto sia un'informazione elementare, mi rassicura vedere che hai preso l'iniziativa di procurartela.
+[Decision(options="Se vuoi farmi un complimento, non serve girarci intorno.;……;Ho il sospetto che tu mi stia prendendo in giro.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[name="Kal'tsit"]  Non aggiungo altro.
+[name="Kal'tsit"]  Ci troviamo nelle strutture industriali di base della città nucleo di Chernobog.
+[name="Kal'tsit"]  Adesso, con le tre squadre che guidiamo, attraverseremo un intrico di passaggi sotterranei, condotte fognarie e livelli industriali fino al distretto centrale della città nucleo.
+[name="Kal'tsit"]  Attenzione: anche i nemici che dovessimo incrociare di pattuglia da queste parti non saranno i soliti facinorosi di Reunion.
+[name="Kal'tsit"]  Incontreremo dei “soldati” rigorosamente addestrati… “soldati” di Reunion che la guerriglia ha addestrato con i metodi dell'esercito regolare di Ursus.
+[name="Kal'tsit"]  Gli operatori di ricognizione hanno scoperto che le comunicazioni nella città nucleo sono state interrotte di proposito. O meglio, Reunion non ha nemmeno provato a mantenerle in funzione.
+[name="Kal'tsit"]  Per le squadre moderne, che comunicano con i mezzi convenzionali, è un limite molto pesante.
+[name="Kal'tsit"]  Ma significa anche che Reunion dispone di mezzi di comunicazione particolari, oppure che non è affatto pronta a combattere.
+[name="Kal'tsit"]  Visti i fatti di Chernobog di un mese fa, la seconda ipotesi è quasi da escludere. Però, con le comunicazioni interrotte, i membri di Reunion di basso rango non riceveranno alcun ordine diretto.
+[name="Kal'tsit"]  Per la maggior parte del tempo agiranno di testa loro.
+[name="Kal'tsit"]  Temo che non sappiano ancora che quel segnale che i loro canali non captano, un segnale che solo le nazioni e le città-stato sanno riconoscere, sta tracciando i confini di Ursus.
+[name="Kal'tsit"]  È una città in cui si sta addensando una tempesta. Il caos, voluto o no, si spanderà ovunque come un fumo denso.
+[name="Kal'tsit"]  Qualcuno mi ha preceduto: i semi del crollo sono già stati sparsi.
+[Decision(options="Conclusione?", values="1")]
+[Predicate(references="1")]
+[name="Kal'tsit"]  All'interno di Reunion sta maturando un conflitto.
+[Decision(options="Ne sei sicura?", values="1")]
+[Predicate(references="1")]
+[name="Kal'tsit"]  Su questa terra cose del genere sono già successe innumerevoli volte.
+[Decision(options="C'è qualcos'altro che non mi hai detto?", values="1")]
+[Predicate(references="1")]
+[name="Kal'tsit"]  Quello che posso dire è più o meno tutto qui. Il resto lo discuteremo quando sarà il momento.
+[name="Kal'tsit"]  Anche se stiamo solo facendo i preparativi prima della battaglia, dobbiamo badare all'efficienza.
+[name="Kal'tsit"]  Per favore, avvisa i membri della Squadra R-4, Dottore. Di' loro di venire a prendere questi dispositivi.
+[Decision(options="…Aspetta un attimo…?", values="1")]
+[Predicate(references="1")]
+[name="Kal'tsit"]  Qualche problema?
+[Decision(options="Questi dispositivi sembrano di Rosmontis.", values="1")]
+[Predicate(references="1")]
+[name="Kal'tsit"]  Sì.
+[name="Kal'tsit"]  Dunque i tuoi contatti con l'operatrice Rosmontis non si sono limitati alla conversazione nella sala di trattamento biologico.
+[Decision(options="L'ho vista mentre si preparava a combattere.", values="1")]
+[Predicate(references="1")]
+[Decision(options="Faccio fatica a credere che abbia la forza di usare un dispositivo del genere.", values="1")]
+[Predicate(references="1")]
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  In realtà, ogni operatore d'élite possiede una forza notevole. Devono saper cavarsela da soli. 
+[name="Kal'tsit"]  …Quindi non hai ancora avuto modo di vedere come combatte Rosmontis.
+[name="Kal'tsit"]  Mettiamo subito in chiaro una cosa: certi pesi non dovrebbero portarli solo loro. Chi comanda sul campo per Rhodes Island ricopre molte funzioni, e aiutare gli operatori a reggere la pressione che grava su di loro ne è una parte essenziale.
+[name="Kal'tsit"]  Nelle battaglie che verranno, alcune verità potrebbero sconvolgerti.
+[Decision(options="Eh…?", values="1")]
+[Predicate(references="1")]
+[name="Kal'tsit"]  Sono in pochi a non restare scossi dal modo in cui combatte Rosmontis.
+[name="Kal'tsit"]  Preparati psicologicamente.
+[Dialog]
+[Character]
+[stopmusic(fadetime=2)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background(image="bg_cherunder",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[playMusic(intro="$batmeeting_intro", key="$batmeeting_loop", volume=0.4)]
+[Character(name="avg_npc_012")]
+[name="Operatore di Rhodes Island"]  Dr. {@nickname}, eccoti!
+[name="Operatore di Rhodes Island"]  Abbiamo intercettato una pattuglia nemica, la stiamo gestendo senza problemi.
+[Decision(options="Lo scontro è già cominciato?", values="1")]
+[Predicate(references="1")]
+[name="Operatore di Rhodes Island"]  Dottore, la tua posizione è un po' pericolosa…
+[name="Operatore di Rhodes Island"]  Ti consiglio di non restare lì.
+[Decision(options="Ho appena preso posizione.", values="1")]
+[Predicate(references="1")]
+[name="Operatore di Rhodes Island"]  Lì dove sei, lì c'è…
+[name="Operatore di Rhodes Island"]  Dottore, accanto a lei è davvero pericoloso!
+[Character]
+[name="？？？"]  …Nemici.
+[Decision(options="Non dirmi che…", values="1")]
+[Predicate(references="1")]
+[Decision(options="…Rosmontis?", values="1")]
+[Predicate(references="1")]
+[PlaySound(key="$d_gen_walk_n")]
+[Character(name="avg_npc_042",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Rosmontis"]  Nemici.
+[name="Rosmontis"]  Dottore, quelli sono i nemici che… hanno ucciso la mia famiglia!
+[Decision(options="Perché sei così feroce?;……？;Rosmontis? Cosa succede…", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[name="Rosmontis"]  ……
+[name="Rosmontis"]  Dottore, spostati. Non restare in questo corridoio.
+[name="Rosmontis"]  Io non sono come Amiya. Le Arti di Amiya sanno evitare la famiglia e punire con precisione solo gli altri…
+[name="Rosmontis"]  Io no. Io non ci riesco.
+[name="Rosmontis"]  Perciò non metterti tra Rosmontis e il campo di battaglia.
+[Decision(options="……", values="1")]
+[Predicate(references="1")]
+[name="Membro di Reunion"]  Iih!!
+[CameraShake(duration=0.4, xstrength=0, ystrength=8, vibrato=30, randomness=30, fadeout=true, block=false)]
+[name="Membro di Reunion"]  Quella ragazzina con la cassa sulle spalle, co… co… cosa…
+[name="Membro di Reunion"]  Non vedo più niente, i miei occhi, la mia testa!! Che male! Che male!!
+[name="Membro di Reunion"]  Qualcosa mi sta schiacciando!
+[name="Rosmontis"]  ……
+[name="Rosmontis"]  No.
+[name="Rosmontis"]  È da tanto che non schiaccio a morte qualcuno.
+[name="Membro di Reunion"]  Quelle spade, quelle spade—
+[Dialog]
+[Character]
+[Decision(options="Rosmontis?!", values="1")]
+[Predicate(references="1")]
+[name="Rosmontis"]  Reunion… 
+[name="Rosmontis"]  Non vi voglio nei miei ricordi.
+[name="Rosmontis"]  Non vi voglio.
+[Dialog]
+[Blocker(fadetime=2,block=true)]
+[Image]

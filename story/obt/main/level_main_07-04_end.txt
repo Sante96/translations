@@ -1,0 +1,400 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[Character]
+[Blocker(fadetime=1,block=true)]
+[Dialog(fadetime=2,block=true)]
+6:00am 
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_laccolith",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[playMusic(intro="$frontline_intro", key="$frontline_loop", volume=0.4)]
+[Decision(options="Una volta eliminata la squadra di ricognizione, non ci resterà molto tempo.", values="1")]
+[Predicate(references="1")]
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  Esatto. Il tempo stringe.
+[Decision(options="Gli operatori non si arrampicheranno mica sulla città partendo dalla sabbia.", values="1")]
+[Predicate(references="1")]
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]  Ehm… a volte lo facciamo davvero, eh.
+[name="Amiya"]  Però la città nucleo è in movimento: entrare nelle strutture di base dei livelli inferiori non sarà affatto facile.
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  Se gli operatori aspettassero sulla sabbia che la città-stato mobile passasse loro sopra, sia la velocità relativa sia la differenza di altezza ne limiterebbero i movimenti.
+[name="Kal'tsit"]  E se non riusciamo ad aprire i portelli di manutenzione e gli scarichi dei rifiuti sul fondo della città, le esche e le coperture che abbiamo preparato non serviranno a nulla.
+[name="Kal'tsit"]  Per questo le nostre cinque squadre si avvicineranno alla città nucleo a bordo di veicoli, coperte dalla sabbia sollevata, e con l'attrezzatura saliranno infine sulle strutture industriali del livello più basso.
+[Decision(options="Rhodes Island ha mandato solo cinque squadre?", values="1")]
+[Predicate(references="1")]
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  Non abbiamo nessuna fretta di dare ai generali locali di Ursus un appiglio contro di noi.
+[name="Kal'tsit"]  E ancor meno vogliamo che mandino una nave da guerra veloce a distruggere la nostra nave in mezzo alle lande desolate e a uccidere i nostri dipendenti.
+[name="Kal'tsit"]  Anche se succedesse, non ne troveresti traccia su nessun giornale. Banchieri e assicuratori si limiterebbero a depennare il tuo nome e a chiudere nei loro forzieri tutto ciò che hai messo da parte.
+[name="Kal'tsit"]  Nessuno parlerebbe, perché Ursus non vuole che qualcuno parli.
+[name="Kal'tsit"]  Essere neutrali ci lascia ancora un minimo di libertà negli spiragli tra le potenze; in cambio, Rhodes Island non può avere alle spalle alcuna forza politica.
+[name="Kal'tsit"]  Agire nell'ombra è il principio che ci tiene in vita. È stato così anche quando abbiamo mandato le squadre a salvarti.
+[name="Kal'tsit"]  Cinque squadre. Lasciare tracce, cancellare tracce; obiettivo raggiunto, obiettivo fallito. Qualunque cosa accada, Rhodes Island può schierare al massimo cinque squadre.
+[Decision(options="Ma più squadre vogliono dire più forze armate!;……;Anche se non bastano a risolvere il problema?", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  
+[name="Kal'tsit"]  Perfino una città-stato come Lungmen potrebbe spazzarci via senza il minimo sforzo.
+[name="Kal'tsit"]  L'hai visto anche tu: un L.G.D. perfettamente organizzato e reparti speciali che non hanno nulla da invidiare alle forze d'élite di qualunque nazione. Una casa farmaceutica non può nemmeno avvicinarsi alla loro forza.
+[Decision(options="E allora perché dobbiamo intervenire noi?", values="1")]
+[Predicate(references="1")]
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  Perché in questo complotto sono già stati trascinati gli infetti.
+[name="Kal'tsit"]  In questo momento Rhodes Island ha lasciato Lungmen e procede a quindici chilometri orari verso la prossima città-stato commerciale.
+[name="Kal'tsit"]  Prima di arrivarci, potremmo restare nelle terre selvagge per diverse settimane.
+[name="Kal'tsit"]  A parte gli addetti alle comunicazioni di Rhodes Island che ci sono vicini e le navi fidate, nessuno riceverà i nostri segnali: in base alle rotte previste delle varie città-stato, sceglieremo un percorso che le eviti tutte.
+[name="Kal'tsit"]  Anche se, a cose fatte, Lungmen decidesse di rimangiarsi la parola, non riuscirebbe più a trovarci.
+[Decision(options="Ma non basta, vero?", values="1")]
+[Predicate(references="1")]
+[Decision(options="Questo pugno non colpisce abbastanza forte!;Serve qualcosa di più affilato.;La nostra posta in gioco non può essere solo questa.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  Esatto. Sul piatto della bilancia ci serve un altro peso. Un peso letale.
+[Character(name="char_002_amiya_1", name2="char_003_kalts_1", focus=1)]
+[name="Amiya"]  ……
+[name="Amiya"]  Il Dottore e Kal'tsit… che facce cupe e spaventose.
+[name="Amiya"]  Lo so che è necessario, ma non c'è bisogno di… fare quel sorriso, no?
+[Character(name="char_002_amiya_1", name2="char_003_kalts_1", focus=2)]
+[name="Kal'tsit"]  Amiya… ho sorriso?
+[Character(name="char_002_amiya_1", name2="char_003_kalts_1", focus=1)]
+[name="Amiya"]  Lo so che la dottoressa Kal'tsit ha sorriso. Anche se le tue labbra non si muovono, io il sorriso lo sento.
+[Character(name="char_002_amiya_1", name2="char_003_kalts_1", focus=2)]
+[name="Kal'tsit"]  Sorprendente.
+[Character(name="char_002_amiya_1", name2="char_003_kalts_1", focus=1)]
+[name="Amiya"]  …Che bello!
+[Character(name="char_002_amiya_1", name2="char_003_kalts_1", focus=2)]
+[name="Kal'tsit"]  No, sia chiaro: non ho alcuna intenzione di ricucire i rapporti con questa persona.
+[Decision(options="Heh, nemmeno io.;……;Se serva o no dipende dalla libera volontà di entrambe le parti.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Character(name="char_002_amiya_1#6")]
+[name="Amiya"]  Eh…
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  Le cinque squadre saranno guidate da me, da Amiya e da altri tre operatori d'élite.
+[name="Kal'tsit"]  Tre squadre di combattimento, una squadra di ricognizione e una squadra per operazioni speciali.
+[name="Kal'tsit"]  E una delle squadre di combattimento ha una caposquadra che forse dovresti conoscere prima di partire.
+[stopmusic(fadetime=3)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[cameraEffect(effect="Grayscale", keep=true, amount=1, fadetime=0)]
+[Background(image="bg_bridge",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="char_017_homura_3#5")]
+[name="Blaze"]  Rosmontis! Aspetta!
+[playMusic(intro="$dignified_intro", key="$dignified_loop", volume=0.4)]
+[Character(name="char_017_homura_3#5", name2="avg_npc_042", focus=2)]
+[name="Rosmontis"]  Ah… Blaze.
+[name="Rosmontis"]  Sei ferita così gravemente, perché sei uscita? Torna dentro. Torna subito dentro.
+[Character(name="char_017_homura_3#9", name2="avg_npc_042", focus=1)]
+[name="Blaze"]  Stavolta vai in missione?
+[Character(name="char_017_homura_3#9", name2="avg_npc_042", focus=2)]
+[name="Rosmontis"]  Mh.
+[Character(name="char_017_homura_3#5", name2="avg_npc_042", focus=1)]
+[name="Blaze"]  Ti trovo un sostituto. Mandiamo Misery. Negli assalti è più bravo di te.
+[name="Blaze"]  Quello che lui sistema con un gesto della mano, lascialo fare a lui.
+[Character(name="char_017_homura_3#5", name2="avg_npc_042", focus=2)]
+[name="Rosmontis"]  Non vuoi che vada?
+[Character(name="char_017_homura_3#5", name2="avg_npc_042", focus=1)]
+[name="Blaze"]  No. Non dovresti andarci.
+[Character(name="char_017_homura_3#5", name2="avg_npc_042", focus=2)]
+[name="Rosmontis"]  Blaze fa una strana impressione.
+[Character(name="char_017_homura_3#5", name2="avg_npc_042", focus=1)]
+[name="Blaze"]  Questa non è come le missioni che hai fatto finora!
+[Character(name="char_017_homura_3#5", name2="avg_npc_042", focus=2)]
+[name="Rosmontis"]  Perché potrei morire?
+[Character(name="char_017_homura_3#6", name2="avg_npc_042", focus=1)]
+[name="Blaze"]  Ma che dici!
+[name="Blaze"]  Come puoi, come… come fai a dirlo così, come se niente fosse!
+[name="Blaze"]  Sei troppo piccola, una missione così pericolosa non dovresti farla!
+[Character(name="char_017_homura_3#6", name2="avg_npc_042", focus=2)]
+[name="Rosmontis"]  Ma ci va anche Amiya.
+[Character(name="char_017_homura_3#5", name2="avg_npc_042", focus=1)]
+[name="Blaze"]  Perché lei…! Lei è…!
+[name="Blaze"]  Lei è…
+[name="Blaze"]  Amiya…
+[Character(name="char_017_homura_3#5", name2="avg_npc_042", focus=2)]
+[name="Rosmontis"]  Lei è come me. È un'infetta, ed è un'operatrice.
+[name="Rosmontis"]  E poi ho controllato i registri. Ace e Scout erano tutti e due a Chernobog, e non sono tornati.
+[name="Rosmontis"]  Vuol dire che non ci sono più, vero?
+[name="Rosmontis"]  Voglio andare a vedere. Voglio capire cos'è successo. Voglio vedere chi comanda Reunion, voglio sapere chi ha fatto cosa.
+[name="Rosmontis"]  Voglio sapere cos'è successo ad Ace e a Scout.
+[Character(name="char_017_homura_3#10", name2="avg_npc_042", focus=1)]
+[name="Blaze"]  Rosmontis? Queste cose tu… non sei obbligata a ricordartele.
+[Character(name="char_017_homura_3#10", name2="avg_npc_042", focus=2)]
+[name="Rosmontis"]  …Blaze?
+[Character(name="char_017_homura_3#5", name2="avg_npc_042", focus=1)]
+[name="Blaze"]  (Parolaccia), ma che diavolo sto dicendo…
+[name="Blaze"]  No, scusa, non dovevo dirlo. Non dovevo proprio. **, questa mia boccaccia!
+[name="Blaze"]  Però, la loro morte… loro…
+[Character(name="char_017_homura_3#5", name2="avg_npc_042", focus=2)]
+[name="Rosmontis"]  Blaze.
+[Character(name="char_017_homura_3#5", name2="avg_npc_042", focus=1)]
+[name="Blaze"]  Ho sbagliato io. Anche la gioia è memoria, anche il dolore è memoria. Colpa mia. Non puoi non ricordare.
+[Character(name="char_017_homura_3#5", name2="avg_npc_042", focus=2)]
+[name="Rosmontis"]  Blaze è diventata strana. Anche quello che dice è tutto spezzettato.
+[Character(name="char_017_homura_3#5", name2="avg_npc_042", focus=1)]
+[name="Blaze"]  …Non voglio che tu soffra così. Perché devi per forza voltarti a guardarli? Tu… tu i ricordi puoi lasciarli andare.
+[name="Blaze"]  Puoi lasciarli lì. Lasciali lì dove sono, e non voltarti.
+[Character(name="char_017_homura_3#5", name2="avg_npc_042", focus=2)]
+[name="Rosmontis"]  Se non li guardo… a cosa servono i ricordi?
+[name="Rosmontis"]  Se non li guardo… vuol dire dimenticare.
+[name="Rosmontis"]  Io non dimenticherò. Non dimenticherò mai la morte di nessuno. 
+[Character(name="char_017_homura_3#5", name2="avg_npc_042", focus=1)]
+[name="Blaze"]  Ah. Già. Sei come me. Anche tu sei un'operatrice d'élite di Rhodes Island.
+[name="Blaze"]  Non posso andarci al posto tuo, davvero, io…
+[name="Blaze"]  Ngh, ugh…
+[Character(name="char_017_homura_3#5", name2="avg_npc_042", focus=2)]
+[name="Rosmontis"]  Perdi di nuovo sangue?
+[Character(name="char_017_homura_3#5", name2="avg_npc_042", focus=1)]
+[name="Blaze"]  Roba da niente.
+[Character(name="char_017_homura_3#5", name2="avg_npc_042", focus=2)]
+[name="Rosmontis"]  Ti accompagno.
+[Character(name="char_017_homura_3#5", name2="avg_npc_042", focus=1)]
+[name="Blaze"]  Ahia.
+[name="Blaze"]  Rosmontis… tu e Amiya, abbiate cura l'una dell'altra.
+[Character(name="char_017_homura_3#5", name2="avg_npc_042", focus=2)]
+[name="Rosmontis"]  Mh. Lo farò.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[cameraEffect(effect="Grayscale", keep=true, amount=0, fadetime=0)]
+[Background(image="bg_laccolith",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Decision(options="È proprio necessario? Incontrarla…?", values="1")]
+[Predicate(references="1")]
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]  Dr.{@nickname}……
+[name="Amiya"]  Gli operatori d'élite che lavorano per Rhodes Island, ognuno per le sue ragioni, hanno messo le proprie energie e il proprio talento al servizio di Rhodes Island.
+[name="Amiya"]  Le squadre che guidano li sostengono con tutto il cuore, perché in una certa misura sono proprio gli operatori d'élite a decidere come applicare una tattica.
+[name="Amiya"]  Ma non tutti sono… come ce li immaginiamo.
+[name="Amiya"]  L'operatrice d'élite Blaze, Dottore, l'hai già conosciuta. Su di lei girano un sacco di voci che forse non hai mai sentito, e che in realtà gli operatori hanno gonfiato parecchio.
+[name="Amiya"]  Ma su quest'altra operatrice d'élite, ognuno ha un'impressione diversa.
+[name="Amiya"]  Credo che tu, Dottore, riusciresti… a poco a poco a capire lei e le sue scelte.
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  ——
+[name="Kal'tsit"]  A giudicare dalla tua reazione, forse l'hai già incontrata.
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]  Eh? Uh…
+[name="Amiya"]  Al… allora va bene così?
+[Decision(options="C'è altro a cui devo fare attenzione?", values="1")]
+[Predicate(references="1")]
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]  A grandi linee il piano è questo. A dire il vero, ehm… siamo realisti: il piano è una cosa, l'operazione un'altra.
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  Conta solo l'operazione. Il piano non è che un abbozzo dell'operazione, e gli imprevisti sul campo mandano all'aria qualunque piano.
+[Decision(options="Speriamo che tra noi non ci sia nessun uccello del malaugurio.", values="1")]
+[Predicate(references="1")]
+[stopmusic(fadetime=3)]
+[Character]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background(image="bg_laccolith",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[playMusic(intro="$exciting_intro", key="$exciting_loop", volume=0.4)]
+[Character(name="avg_npc_012")]
+[name="Operatore ingegnere"]  Accidenti… male, malissimo! C'è qualcosa che non va!
+[name="Operatore ingegnere"]  …La sabbia è ancora troppo rada, e con l'angolazione della luce di adesso non funziona!
+[name="Operatore ingegnere"]  Non siamo all'ombra! Se ci osservano dal ponte di comando, rischiamo di farci scoprire prima ancora di essere a pieno regime!!
+[Character(name="avg_npc_012", name2="char_016_medic", focus=2)]
+[name="Operatore di Rhodes Island"]  Ma non possiamo coprire la macchina più di così: se ostacoliamo il flusso d'aria dei filtri antipolvere, la corrente ascensionale potrebbe non bastare a tenere sollevata la sabbia!
+[Character(name="avg_npc_012", name2="char_016_medic", focus=1)]
+[name="Operatore ingegnere"]  Che facciamo, ci spostiamo ancora più indietro…? Potremmo non fare in tempo!
+[Character]
+[Dialog]
+[Character(name="char_148_nearl_1#3",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Nearl"]  …Lasciate fare a me.
+[name="Nearl"]  Firewatch, per favore, controlla l'effetto e dimmi in che direzione devo correggere.
+[Character(name="char_158_milu")]
+[name="Firewatch"]  Cavaliere? Cosa… vuoi fare?
+[Character(name="char_148_nearl_1#3")]
+[name="Nearl"]  Cambiare l'angolazione della luce.
+[name="Nearl"]  Se serve ad alleviare le sofferenze di questa terra… credo che perfino la luce del sole sarà disposta, per un istante, a chinare il capo per me.
+[Dialog]
+[PlaySound(key="$b_char_defboost", volume=0.5, Delay=0.4)]
+[PlaySound(key="$flashback", volume=0.2, Delay=0.7)]
+[Blocker(a=1, r=1, g=1, b=1, fadetime=1, block=true)]
+[Character]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="char_401_elysm",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Elysium"]  Mh? Chi c'è su quella duna? Nearl? Non salgono sui veicoli e nemmeno si ritirano?
+[name="Elysium"]  Cosa sta facendo, medita? Si mette in posa… proprio qui?
+[name="Elysium"]  …Aspetta, che luce. Ha cominciato a brillare tutta quanta… No, aspetta, accidenti! Che bagliore accecante!
+[Character]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.4, block=true)]
+[Character(name="char_401_elysm")]
+[name="Elysium"]  Ah, grazie, caposquadra…
+[name="Elysium"]  Ti sarei molto grato di avermi coperto gli occhi, caposquadra, se solo le tue dita non mi stringessero la testa come se volessero spaccarmela.
+[name="Elysium"]  Ma cosa sta facendo Nearl?
+[name="Elysium"]  Nearl sta bene? Ma… anche se lo dici tu, caposquadra, questa luce è molto più intensa di quella del sole. Che intenzioni ha?
+[Dialog]
+[Blocker(a=0.8, r=1, g=1, b=1, fadetime=0.2, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[Character(name="char_401_elysm")]
+[name="Elysium"]  Mh? Com'è possibile… sembra che Nearl stia assorbendo a poco a poco tutta la luce qui intorno?
+[name="Elysium"]  …Wow.
+[name="Elysium"]  Caposquadra, la luce di tutta la zona si sta pian piano accordando su un'unica tonalità.
+[name="Elysium"]  Lo so, lo so. Volevo solo dire: guarda, a parte il Cavaliere Radioso, chi altro saprebbe fare una cosa del genere?
+[name="Elysium"]  Caposquadra, guarda da che parte cadono le ombre delle dune: secondo te adesso è pomeriggio o mattina?
+[name="Elysium"]  Uff, io… volevo solo alleggerire l'atmosfera. E poi tra poco si alza la sabbia, e le ombre non si vedranno più, no?
+[name="Elysium"]  Sto zitto. Scusate.
+[Character]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background(image="bg_aircraft",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  Più in alto! Ci sono già delle sfere di un colore strano che sfiorano la fusoliera!
+[Character(name="avg_npc_012", name2="char_130_doberm_ex", focus=1)]
+[name="Pilota"]  Istruttrice, niente paura: gli incantatori di Reunion non sono in grado di abbatterci.
+[Character(name="avg_npc_012", name2="char_130_doberm_ex", focus=2)]
+[name="Dobermann"]  Siamo solo l'esca, non dobbiamo offrire a Reunion uno spettacolo di acrobazie aeree!
+[Character(name="avg_npc_012", name2="char_130_doberm_ex", focus=1)]
+[name="Pilota"]  …Se ce la caviamo bene, magari quelli di Reunion si arrendono di buon grado, no?
+[name="Pilota"]  Come si chiama… dimostrazione di forza?
+[Character(name="avg_npc_012", name2="char_130_doberm_ex", focus=2)]
+[name="Dobermann"]  Una dimostrazione di forza non vuol dire fare le acrobazie…!
+[CameraShake(duration=0.4, xstrength=0, ystrength=8, vibrato=30, randomness=30, fadeout=true, block=false)]
+[Character(name="avg_npc_012", name2="char_130_doberm_ex", focus=1)]
+[name="Pilota"]  Istruttrice, si tenga forte!
+[Character(name="avg_npc_012", name2="char_130_doberm_ex", focus=2)]
+[CameraShake(duration=0.4, xstrength=0, ystrength=8, vibrato=30, randomness=30, fadeout=true, block=false)]
+[name="Dobermann"]  —Dov'è il sacchetto per il vomito?!
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_laccolith",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[name="Nearl"]  Il dispositivo è pienamente operativo! Amiya, il convoglio può muoversi!
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  Ricevuto!
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  A tutti i conducenti: mantenete una velocità costante! Seguite lo schema e avvicinatevi alla città nucleo coperti dalla sabbia, fino alla distanza utile per l'attrezzatura d'abbordaggio! Muoversi, subito!
+[Dialog]
+[Image(image="avg_7_9",x=-100, y=0, xScale=1, yScale=1, fadetime=0)]
+[ImageTween(xFrom=-100,xTo=0,xScale=1, yScale=1, duration=60, block=false)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[playsound(key="$sportscarstart", volume=1)]
+[CameraShake(duration=0.4, xstrength=0, ystrength=8, vibrato=30, randomness=30, fadeout=true, block=false)]
+[playsound(key="$sportscarstart", volume=1)]
+[CameraShake(duration=1, xstrength=0, ystrength=8, vibrato=30, randomness=30, fadeout=true, block=false)]
+[playsound(key="$drift", volume=1)]
+[CameraShake(duration=0.2, xstrength=0, ystrength=8, vibrato=30, randomness=30, fadeout=true, block=false)]
+[playsound(key="$drift", volume=1)]
+[CameraShake(duration=0.8, xstrength=0, ystrength=8, vibrato=30, randomness=30, fadeout=true, block=false)]
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]  La sabbia copre le tracce dei nostri veicoli. Ricordatevi di indossare le protezioni, e non fate entrare la sabbia negli strumenti di precisione!
+[name="Amiya"]  Però… che luce limpida. Come fa il sole a passare attraverso tutta questa sabbia?
+[name="Amiya"]  La visibilità sotto la città nucleo sembra aumentata, è quasi… opera delle Arti.
+[name="Amiya"]  Non era… non era previsto, vero? È luce naturale, no?
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[Character(name="char_002_amiya_1", name2="char_148_nearl_1", focus=2)]
+[name="Nearl"]  …Per ora non pensarci!
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  Ricevuto! Rampini, pronti al lancio! Operatori, la priorità è verificare che i cavi siano ben fissati alla parete inferiore della città nucleo!
+[name="Amiya"]  Appena tutti gli operatori avranno completato il trasferimento, i veicoli ripartiranno subito! Non lo dico quasi mai, ma, operatori, credo che questa luce sia il segno che la fortuna è dalla nostra parte!
+[Character(name="char_148_nearl_1")]
+[name="Nearl"]  …Sicuramente!
+[name="Nearl"]  (Come faccio a confessare che per sbaglio ho reso la luce troppo intensa e che ho dovuto riversarla a terra…)
+[name="Nearl"]  Aspettate, la città nucleo sta accelerando?
+[name="Nearl"]  Anche sfruttando il vento, il dispositivo riesce a spargere la sabbia solo entro un raggio di un chilometro! Se usciamo da quel raggio, ci scopriranno di sicuro!
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]  Tutti quanti, presto!
+[Character]
+[Dialog]
+[playsound(key="$drift", volume=1)]
+[CameraShake(duration=0.2, xstrength=0, ystrength=8, vibrato=30, randomness=30, fadeout=true, block=false)]
+[playsound(key="$drift", volume=1)]
+[CameraShake(duration=0.8, xstrength=0, ystrength=8, vibrato=30, randomness=30, fadeout=true, block=false)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[image]
+[Background(image="bg_laccolith",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[playsound(key="$drift", volume=1)]
+[CameraShake(duration=0.2, xstrength=0, ystrength=8, vibrato=30, randomness=30, fadeout=true, block=false)]
+[playsound(key="$drift", volume=1)]
+[CameraShake(duration=0.8, xstrength=0, ystrength=8, vibrato=30, randomness=30, fadeout=true, block=false)]
+[Character(name="avg_npc_012")]
+[name="Pilota"]  Non c'è più tempo! Dobbiamo rallentare subito!
+[name="Pilota"]  Se usciamo dalla nube di sabbia, i sistemi di osservazione ottica della città nucleo di Chernobog potrebbero individuarci all'istante, e l'infiltrazione fallirebbe!
+[name="Pilota"]  Non importa quanti ne restino della vostra squadra, sbrigatevi…
+[Decision(options="Della squadra non è rimasto più nessuno.", values="1")]
+[Predicate(references="1")]
+[Character(name="avg_npc_012")]
+[name="Pilota"]  Eh?
+[Decision(options="Ci penso io!;(Indossare in silenzio la maschera antipolvere);Dammi il moschettone, per favore. Salgo per conto mio.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Character(name="avg_npc_012")]
+[name="Pilota"]  …È troppo pericoloso, Dottore!
+[name="Pilota"]  Salire sulla città senza nessuno, e senza l'addestramento da operatore, è una follia!
+[name="Pilota"]  La dottoressa Kal'tsit non ti ha assegnato nemmeno un supporto sul campo?
+[Decision(options="Se non c'è, non c'è. Che ci vuoi fare?;……;Forse ha deciso apposta di non assegnarmelo, per farmi fare un po' di esercizio.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  Un supporto c'è.
+[Decision(options="？！", values="1")]
+[Predicate(references="1")]
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  Io.
+[Dialog]
+[Character]
+Kal'tsit ti cinge la vita con un braccio e ti tira su lungo il cavo.
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  Dr. {@nickname}, la prossima volta prendi in mano il tuo destino da te. 
+[Dialog]
+[Character]
+[Background]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Image(image="avg_7_9",x=0, y=0, xScale=0.9, yScale=0.9, fadetime=0)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+Il vento e la sabbia sferzano forte, e quella “mano” è durissima: ti viene il dubbio che appartenga davvero a Kal'tsit.
+[Background]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Image(image="avg_7_8",x=0, y=0, xScale=0.9, yScale=0.9, fadetime=0)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[name="Amiya"]  Tutte le squadre, ai vostri posti!
+[name="Amiya"]  Nell'operazione che ci aspetta non possiamo permetterci il minimo errore!
+[stopmusic(fadetime=3)]
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=3, block=true)]
+[image]
+[Background(image="bg_cherunder",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+10:30 a.m. 
+Infrastrutture sotterranee della città nucleo
+[Dialog]
+[PlaySound(key="$d_gen_walk_n")]
+[delay(time=2)]
+[Character(name="avg_npc_012")]
+[name="Operatore di Rhodes Island"]  Esatto, anche questi sono segni di un'intrusione.
+[name="Operatore di Rhodes Island"]  Possiamo confermare che l'intruso è uno solo.
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  Il sangue più avanti… non si capisce se sia di Reunion o di qualcun altro. Non si è ancora rappreso del tutto.
+[name="Amiya"]  Potrebbe essere proprio della sovrintendente Ch'en…! Dobbiamo sbrigarci.
+[Character(name="char_002_amiya_1#6")]
+[name="Amiya"]  Ah, Dottore!
+[name="Amiya"]  Meno male, ce l'hai fatta in tutta sicurezza.
+[Decision(options="E quella la chiami sicurezza…!;…C'è mancato poco.;Grazie a una certa persona, per poco non mi rivedevi più.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]  …Mh? Eh?!
+[name="Amiya"]  È… è stato così pericoloso? Dr. {@nickname}, hai qualche ferita?!
+[Decision(options="Tutto a posto, andiamo. È solo un trauma psicologico.", values="1")]
+[Predicate(references="1")]
+[Dialog]
+[Blocker(fadetime=2,block=true)]
+[Image]

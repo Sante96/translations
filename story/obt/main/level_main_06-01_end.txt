@@ -1,0 +1,313 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第一关（后）
+[Dialog]
+[Character]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Character]
+[Background(image="bg_building_3",screenadapt="coverall")]
+[PlayMusic(intro="$darkness02_intro", key="$darkness02_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Blocker(a=0,fadetime=2,block=true)]
+[Delay(time=1)]
+[Character(name="char_017_homura_3#4")]
+[name="Blaze"]  Hah…
+[name="Blaze"]  Meno male che nella città in rovina mi ero fatta un bel riscaldamento. Voi quattro gatti non valete neanche le briciole, figuriamoci un antipasto.
+[Character(name="char_1002_nsabr_1")]
+[CameraShake(duration=0.5, xstrength=8, ystrength=6, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Membro di Reunion"]  Tu! Rinnegata di Rhodes Island, vergogna degli infetti, aiuti Lungmen a fregare i tuoi stessi fratelli?!
+[name="Membro di Reunion"]  Lasciarci in mano a Lungmen, così non ti sporchi le mani, eh? Ipocrita! Sei la vergogna degli infetti!
+[Character(name="char_017_homura_3#9",name2="char_1002_nsabr_1",focus=1)]
+[name="Blaze"]  Eh?
+[name="Blaze"]  Due pugni con la faccia schiacciata a terra e hai ancora fiato per fare lo spaccone. Complimenti.
+[name="Blaze"]  Però ti sbagli di nuovo.
+[Character(name="char_017_homura_3#9",name2="char_1002_nsabr_1",focus=2)]
+[CameraShake(duration=0.5, xstrength=8, ystrength=6, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Membro di Reunion"]  Mmh!
+[Character(name="char_017_homura_3#9",name2="char_1002_nsabr_1",focus=1)]
+[name="Blaze"]  Non riesci a respirare? Ti sembra che ti stiano andando a fuoco pure i polmoni?
+[Character(name="char_017_homura_3#9",name2="char_1002_nsabr_1",focus=2)]
+[name="Membro di Reunion"]  Ugh, ugh…
+[Character(name="char_017_homura_3#9",name2="char_1002_nsabr_1",focus=1)]
+[name="Blaze"]  Prima il naso, poi la trachea, e alla fine il petto. Basta che muova appena questo dito…
+[name="Blaze"]  …e l'aria rovente ti entra subito in corpo, si espande, ti incendia gli organi e ti esce a fiotti dai pori.
+[name="Blaze"]  A dirla tutta, Lungmen potrebbe anche risparmiarvi. Ma se mi ci metto io sul serio—
+[Character(name="char_017_homura_3#9",name2="char_1002_nsabr_1",focus=2)]
+[CameraShake(duration=0.5, xstrength=8, ystrength=6, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Membro di Reunion"]  Ah, ah… mmh! Ugh!
+[Character(name="char_017_homura_3#9",name2="char_1002_nsabr_1",focus=1)]
+[name="Blaze"]  —non ne resta vivo neanche uno.
+[Character(name="char_017_homura_3#9",name2="char_1002_nsabr_1",focus=2)]
+[name="Membro di Reunion"]  No no no no! La-lasciami! Aiuto!!
+[Character(name="char_017_homura_3#8",name2="char_1002_nsabr_1",focus=1)]
+[name="Blaze"]  Dai, calmati, non arriverò a tanto.
+[Character(name="char_017_homura_3#8")]
+[name="Blaze"]  Agente! Vieni qui. Lo lascio a te.
+[name="Blaze"]  Ah, già, tu di Ursus: quella di prima non era fare sul serio. Era tanto per gradire.
+[Character(name="char_017_homura_3#7")]
+[name="Blaze"]  Ah, finalmente siete arrivati.
+[name="Blaze"]  Dr. {@nickname}, di qua!
+[Dialog]
+[Character]
+[Delay(time=1)]
+[Decision(options="Che mossa spettacolare!;……;Hai fatto proprio un bel macello.",values="1;2;3")]
+[Predicate(references="1")]
+[Character(name="char_017_homura_3#8")]
+[name="Blaze"]  Hah, roba da niente.
+[name="Blaze"]  La prossima volta ti faccio vedere qualcosa di meglio: che ne dici di “piegare un braccio al contrario di novanta gradi senza rompere l'osso”?
+[Predicate(references="2")]
+[Character(name="char_017_homura_3#4")]
+[name="Blaze"]  Ehi, cos'è quella faccia…
+[name="Blaze"]  Sei a Rhodes Island da un pezzo, no? Non dirmi che non hai mai visto nessuno che sa menare le mani.
+[name="Blaze"]  In confronto a loro, io sono una tenerona.
+[Predicate(references="3")]
+[Character(name="char_017_homura_3#4")]
+[name="Blaze"]  Ovvio, ti sembro il tipo che lavora in sordina?
+[name="Blaze"]  Se riesco a terrorizzarli per bene, in poco tempo anche gli altri crolleranno da soli.
+[name="Blaze"]  E poi, se non faccio un po' di scena, non ti sembra uno spreco di tutto il sudore che ho versato?
+[Predicate(references="1;2;3")]
+[Dialog]
+[Character]
+[PlaySound(key="$d_gen_walk_n")]
+[Character(name="char_002_amiya_1#3",fadetime=1,block=true)]
+[Delay(time=1)]
+[name="Amiya"]  Non mettere strane idee in testa al Dottore…
+[Character(name="char_002_amiya_1#3",name2="char_017_homura_3#7",focus=2)]
+[CameraShake(duration=0.5, xstrength=8, ystrength=6, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Blaze"]  Coniglietta!!
+[Character(name="char_002_amiya_1#5",name2="char_017_homura_3#7",focus=1)]
+[name="Amiya"]  E non prendermi in braccio appena mi vedi!!
+[Character(name="char_002_amiya_1#5",name2="char_017_homura_3#7",focus=2)]
+[name="Blaze"]  Come fanno delle guance a essere così morbide… com'è possibile! Dai, non dimenarti, fammele toccare ancora un po', mica si consumano!
+[Character(name="char_002_amiya_1#5",name2="char_017_homura_3#7",focus=1)]
+[name="Amiya"]  Blaze… smettila di stvizzavmi… fevmati!
+[Character(name="char_002_amiya_1#5",name2="char_017_homura_3#7",focus=2)]
+[name="Blaze"]  Uff.
+[Dialog]
+[Character]
+[Character(name="char_002_amiya_1#5")]
+[name="Amiya"]  È passata neanche un'ora da quando abbiamo preso strade diverse, che razza di reazione è questa! Un po' di serietà!
+[Character(name="char_002_amiya_1#5",name2="char_017_homura_3#7",focus=2)]
+[name="Blaze"]  Che bambina antipatica.
+[Character(name="char_002_amiya_1#7",name2="char_017_homura_3#7",focus=1)]
+[name="Amiya"]  ……
+[name="Amiya"]  Adesso basta…!
+[CameraShake(duration=0.5, xstrength=8, ystrength=6, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Character(name="char_002_amiya_1#7",name2="char_017_homura_3#10",focus=2)]
+[name="Blaze"]  No, aspetta, scherzavo! Non ficcarmi di nuovo in testa qualche emozione strana, quella punizione una volta è già troppo!
+[Character(name="char_002_amiya_1#7",name2="char_017_homura_3#5",focus=2)]
+[name="Blaze"]  Aspetta.
+[name="Blaze"]  E quella lì accanto a te?
+[Dialog]
+[Character]
+[PlaySound(key="$d_gen_walk_n")]
+[Character(name="char_367_swllow_1",fadetime=1,block=true)]
+[Delay(time=1)]
+[name="GreyThroat"]  Piacere, io sono…
+[Character(name="char_017_homura_3#5",name2="char_367_swllow_1",focus=1)]
+[name="Blaze"]  So chi sei.
+[name="Blaze"]  Se dici di nuovo quelle cose ai nostri fratelli infetti, ti strappo mezza faccia.
+[Character(name="char_002_amiya_1#4",name2="char_017_homura_3#5",focus=1)]
+[name="Amiya"]  Blaze!
+[Character(name="char_002_amiya_1#4",name2="char_017_homura_3#5",focus=2)]
+[name="Blaze"]  Scusa, Amiya.
+[name="Blaze"]  Ma dovevo avvertirla, e non me lo rimangio.
+[Character(name="char_367_swllow_1#3")]
+[name="GreyThroat"]  ……
+[Character(name="char_002_amiya_1#4",name2="char_017_homura_3#5",focus=2)]
+[name="Blaze"]  Io vado. Ci ritroviamo al prossimo obiettivo.
+[Character]
+[Dialog]
+[PlaySound(key="$rungeneral", volume=0.9)]
+[Delay(time=3)]
+[Character(name="char_002_amiya_1#1",name2="char_367_swllow_1",focus=1)]
+[name="Amiya"]  GreyThroat, forse Blaze ti ha fraintesa.
+[Character(name="char_002_amiya_1#1",name2="char_367_swllow_1#3",focus=2)]
+[name="GreyThroat"]  Non importa. Dopotutto, quelle cose le ho dette davvero.
+[Character(name="char_002_amiya_1#1",name2="char_367_swllow_1#3",focus=1)]
+[name="Amiya"]  Non ha motivo di usare quello che è successo allora per criticare la persona che sei adesso.
+[Character(name="char_002_amiya_1#1",name2="char_367_swllow_1",focus=2)]
+[name="GreyThroat"]  Chi lo sa. Ho cambiato idea davvero? Non lo so nemmeno io.
+[Character(name="char_002_amiya_1#4",name2="char_367_swllow_1",focus=1)]
+[name="Amiya"]  ……
+[Decision(options="Allora a maggior ragione devi fare qualcosa.;……;Allora sei sicura di voler partecipare alla missione adesso?", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Character(name="char_367_swllow_1")]
+[name="GreyThroat"]  Sono venuta proprio perché voglio fare qualcosa, qualunque cosa dica o faccia quell'operatrice Blaze.
+[Character(name="char_002_amiya_1#4",name2="char_367_swllow_1",focus=1)]
+[name="Amiya"]  Ah…
+[Dialog]
+[Character]
+[Decision(options="(Amiya…)", values="1")]
+[Predicate(references="1")]
+[Character(name="char_002_amiya_1#1")]
+[name="Amiya"]  (Mh… GreyThroat non è infetta, e la situazione in cui si trova adesso Rhodes Island potrebbe confonderla.)
+[name="Amiya"]  (Forse questa missione la aiuterà a decidere… se andarsene o restare.)
+[name="Amiya"]  (Ma è abituata a obbedire agli ordini, dice di rado quello che pensa, e ogni tanto se ne esce con frasi spiazzanti…)
+[name="Amiya"]  (Però nei suoi sentimenti non c'è cattiveria. Ha solo bisogno di un'occasione per capire chi è.)
+[name="Amiya"]  (Comunque è davvero affidabile, Dottore, di lei puoi fidarti. Noi magari non riusciremo ad aiutarla, ma lei di sicuro aiuterà te.)
+[Character(name="char_002_amiya_1#6")]
+[name="Amiya"]  Eh… dov'è finita Gavial?
+[Decision(options="Non ha resistito ed è andata a pestare i nemici?;……;Forse voleva fare qualche danno inutile.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Character(name="char_002_amiya_1#5")]
+[name="Amiya"]  Oh no, è un guaio!
+[name="Amiya"]  Anzi, aspetta, chi ti ha parlato di lei in questo modo, Dottore? È un po' esagerato, anche se in effetti è proprio così…
+[name="Amiya"]  Ma adesso non possiamo proprio permetterci errori. Corriamo al prossimo punto di pattuglia e mandiamole un segnale.
+[name="Amiya"]  Anche se tutto quello che fa rientra nei piani, senza qualcuno che la tenga d'occhio può combinare disastri…
+[Decision(options="E le altre squadre?", values="1")]
+[Predicate(references="1")]
+[Character(name="char_002_amiya_1#1")]
+[name="Amiya"]  Le altre squadre le guidano gli operatori d'élite, e ci terranno aggiornati sui combattimenti. Non preoccuparti.
+[name="Amiya"]  Ora siamo nella fase più cruciale dell'operazione congiunta. Sarà la battaglia decisiva per Lungmen.
+[Decision(options="E la sovrintendente Ch'en?", values="1")]
+[Predicate(references="1")]
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.6, block=true)]
+[Image(image="avg_6_21",x=0, y=0, xScale=1.1, yScale=1.1, fadetime=0)]
+[Blocker(a=0, fadetime=0.6, block=false)]
+[Character]
+[name="Amiya"]  Ha il suo comando da gestire.
+[name="Amiya"]  Secondo il piano concordato con l'L.G.D., la sovrintendente Ch'en, a capo dell'Unità d'ispezione speciale, guiderà le forze scelte dell'L.G.D. per contenere il più possibile le forze d'attacco di Reunion.
+[name="Amiya"]  Da una parte deve “indirizzare” i movimenti del grosso di Reunion e costringerlo a dirigersi verso il punto stabilito; dall'altra deve fare di tutto per impedire alle altre squadre di Reunion di entrare nei bassifondi.
+[Image(image="avg_6_22",x=0, y=0, xScale=1.1, yScale=1.1, fadetime=1)]
+[name="Amiya"]  Rhodes Island, invece, avanzerà da un punto di pattuglia all'altro, aiutando strada facendo le altre squadre dell'L.G.D. a eliminare quel che resta di Reunion e a spingerlo ad abbandonare la lotta.
+[name="Amiya"]  Alla fine raggiungeremo il punto stabilito, nei bassifondi, e insieme all'L.G.D. schiacceremo il grosso di Reunion.
+[name="Amiya"]  In un'operazione di queste dimensioni Rhodes Island può fare poco, ma ci impegneremo per rispettare il contratto.
+[name="Amiya"]  Quanto ad alcuni problemi nella collaborazione con l'L.G.D.… Dr. {@nickname}, ti prometto che darò una risposta a tutti a Rhodes Island.
+[name="Amiya"]  Però, Dottore, c'è una cosa che forse puoi fare solo tu.
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.6, block=true)]
+[Image(fadetime=0)]
+[Blocker(a=0, fadetime=0.6, block=false)]
+[Decision(options="Lascia fare a me!;……;Dovrei prendere la cosa più sul serio?", values="1;2;3")]
+[Predicate(references="1")]
+[Character(name="char_002_amiya_1#2")]
+[name="Amiya"]  Ehehe, bene,
+[name="Amiya"]  Mh… però non è il genere di cosa in cui devi sforzarti di fare bella figura.
+[Predicate(references="2")]
+[Character(name="char_002_amiya_1#1")]
+[name="Amiya"]  Eh… dì qualcosa!
+[name="Amiya"]  Allora… allora lo dico?
+[name="Amiya"]  Almeno fammi capire cosa ne pensi, Dottore…!
+[Predicate(references="3")]
+[Character(name="char_002_amiya_1#5")]
+[name="Amiya"]  No, no, non serve!
+[name="Amiya"]  Forse non bisogna nemmeno prenderla troppo sul serio!
+[Predicate(references="1;2;3")]
+[Character(name="char_002_amiya_1#1")]
+[name="Amiya"]  …Contatterò Blaze e le chiederò di proteggerti. E per quel poco tempo che manca prima di ritrovarci, ti chiedo di tenere d'occhio Blaze.
+[Decision(options="Io tenere d'occhio lei? Non è che ti sei fatta un'idea sbagliata su di me?;……;È la prima volta che scopro di poter proteggere un'operatrice d'élite.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Character(name="char_002_amiya_1#3")]
+[name="Amiya"] Ah… non intendevo in battaglia! Intendevo badare al suo stato d'animo.
+[name="Amiya"]  A volte Rhodes Island deve combattere contro degli infetti.
+[name="Amiya"]  Soprattutto adesso. Nella collaborazione con Lungmen sono già nate delle incomprensioni.
+[name="Amiya"]  Blaze è una delle operatrici d'élite su cui si regge la sopravvivenza di Rhodes Island, ma anche il suo stato d'animo, in parte, influisce su come combatte.
+[name="Amiya"]  Proprio perché sta dalla nostra parte con tanta convinzione, quello che subiscono gli infetti rischia di sconvolgerla di più.
+[name="Amiya"]  Approfittane per conoscerla meglio, Dottore.
+[name="Amiya"]  Dille qualche parola di ringraziamento, tipo “grazie per averci salvati nella città in rovina”: le farà un piacere enorme!
+[Decision(options="Ho capito!;……;È proprio necessario?", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Character(name="char_002_amiya_1#2")]
+[name="Amiya"]  Ho piena fiducia in te, Dottore! Dai, vai, sbrigati!
+[Dialog]
+[Character]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Character]
+[Background(image="bg_uptown_2",screenadapt="coverall")]
+[Blocker(a=0,fadetime=2,block=true)]
+[Delay(time=1)]
+[Character(name="char_308_swire_1#5",fadetime=1,block=true)]
+[Delay(time=1)]
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[name="Swire"]  Il loro grosso si sta scontrando con le nostre altre squadre!
+[name="Swire"]  Arriveremo al punto stabilito prima di Reunion e chiuderemo l'accerchiamento!
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Digli così: “Ma ora, prima di tutto, dobbiamo eliminare le unità di Reunion che non si sono ancora ricongiunte con il grosso.”
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#1",focus=1)]
+[name="Swire"]  Va bene, ricevuto!
+[name="Swire"]  Fate come ha appena detto la sovrintendente Ch'en via radio! Passo e chiudo!
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[Dialog]
+[Character]
+[Delay(time=1)]
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#1",focus=1)]
+[name="Swire"]  Da quanto tempo non combattevamo fianco a fianco?
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Questo non si chiama “combattere fianco a fianco”. Si chiama “collaborare per forza”. Come sei tornata dalla città in rovina?
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#1",focus=1)]
+[name="Swire"]  Coi miei mezzi, ovvio, se no come avrei fatto a salvare Rhodes Island? Ma che hai, fai l'offesa? Hai un muso lungo così.
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Mh, fammi pensare.
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#1",focus=1)]
+[name="Swire"]  Devi pure scervellarti per trovare un motivo? Allora è chiaro che cerchi rogne…
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Ah, giusto. Del fatto che sei andata a salvare Rhodes Island alle mie spalle, potevi informarmi in privato.
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#1",focus=1)]
+[name="Swire"]  Ti senti umiliata, o ti brucia essere stata tenuta all'oscuro?
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Tutte e due.
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#1",focus=1)]
+[name="Swire"]  …Che succede, da quando sei diventata così sincera? La sovrintendente Ch'en che conoscevo io ci girava intorno un bel po' prima di dire le cose—
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Arrivano!
+[Dialog]
+[Character]
+[PlaySound(key="$d_gen_soldiersrun",volume=0.5)]
+[Character(name="char_1002_nsabr_1",name2="char_1002_nsabr_1",fadetime=1,block=true)]
+[Delay(time=2)]
+[Character(name="char_308_swire_1#6")]
+[name="Swire"]  Squadra difensiva dell'L.G.D., scudi alzati! Niente paura, come in tutte le battaglie di prima: alle vostre spalle ci saranno sempre i compagni a reggervi! Tenete duro!
+[Character(name="char_010_chen_1#2")]
+[name="Ch'en"]  Dieci passi!
+[Character(name="char_308_swire_1#6")]
+[name="Swire"]  Balestrieri, caricate!
+[Character(name="char_1002_nsabr_1",name2="char_1002_nsabr_1")]
+[name="Membro di Reunion"]  Bloccata anche questa strada? No… non abbiamo più vie di fuga! Possiamo passare solo da qui!
+[name="Membro di Reunion"]  Niente paura, sfondiamo! Seguitemi!
+[Character(name="char_010_chen_1#2")]
+[name="Ch'en"]  Cinque passi!
+[Character(name="char_308_swire_1#6")]
+[name="Swire"]  Squadra d'attacco, in posizione!
+[Character]
+[name="Membro di Reunion"]  Sfondate le loro linee!
+[Character(name="char_010_chen_1#2")]
+[name="Ch'en"]  —Ora!
+[Character(name="char_308_swire_1#6")]
+[name="Swire"]  Prima fila di balestrieri, fuoco!
+[Character(name="char_010_chen_1#2")]
+[name="Ch'en"]  Lancieri, alzate le lance!
+[name="Ch'en"]  Non lasciate scappare da Lungmen neanche uno di Reunion!
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=3, block=true)]
+[Character]
+[stopmusic(fadetime=2)]
+[Background(image="bg_lungmen_o", width=1, height=1, screenadapt="coverall")]
+[Blocker(a=0, fadetime=3, block=true)]
+[Dialog]
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[Character(name="char_2005_weiyw_1")]
+[name="Wei Yenwu"]  Siete già in posizione?
+[name="Wei Yenwu"]  Sì, esatto.
+[name="Wei Yenwu"]  Lo so. Ma l'L.G.D. ha i suoi compiti e voi avete i vostri: non state invadendo il campo di nessuno.
+[name="Wei Yenwu"]  In effetti. Lin Kojui è decisamente contrario.
+[name="Wei Yenwu"]  Ma su questo non ha voce in capitolo!
+[name="Wei Yenwu"]  ……
+[name="Wei Yenwu"]  Ho ascoltato il parere di tutte le parti. Non abbiamo scelta: è l'unica cosa da fare.
+[name="Wei Yenwu"]  Sarà la figlia di Kojui a contattarvi. Per le prossime tre settimane non cercatemi per nessun motivo: ogni informazione la custodirà lei.
+[name="Wei Yenwu"]  Conto su di voi. Non preoccupatevi di cosa avete alle spalle: io vi terrò sempre d'occhio.
+[name="Wei Yenwu"]  …Non serve più chiamarmi così. Il passato è passato, e io col passato non ho più niente a che fare.
+[name="Wei Yenwu"]  Mh. Che Lungmen abbia pace e stabilità, oggi e sempre.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Background]
+[Blocker(a=0, fadetime=3, block=true)]
+[name="？？？"]  Vecchio Wei, noi due siamo… come dite voi, fratelli giurati?
+[name="？？？"]  Quindi lei e mia figlia le affido a te.
+[name="？？？"]  Ah, mi sembra quasi superfluo dirtelo. Non potrai mica non prenderti cura di tua sorella, no?
+[name="？？？"]  Il nome di mia figlia l'ho già scelto, si chiamerà…
+[name="？？？"]  …Talulah.
+[name="？？？"]  Non prendertela troppo. Ho capito tutto.
+[name="？？？"]  Ho capito proprio tutto.
+[Dialog]
+[Delay(time=0.5)]
+[Blocker(a=1,r=0, g=0, b=0, fadetime=2, block=true)]

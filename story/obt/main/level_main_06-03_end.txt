@@ -1,0 +1,176 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第三关（后）
+[Delay(time=1)]
+[Background]
+Quante persone ti sono morte davanti?
+[Dialog]
+[Background(screenadapt="coverall", image="bg_uptown_2",fadetime=2,block=true)]
+[Delay(time=1)]
+[PlayMusic(intro="$darkness02_intro", key="$darkness02_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Character(name="char_1508_Faust_1#1")]
+[name="Faust"]  ……
+[Character]
+[name="Membro di Reunion"]  (Parla nella lingua di Ursus)
+[Character(name="char_1508_Faust_1#1")]
+[name="Faust"]  Lo farò. Lo riporterò indietro.
+[Character]
+[name="Membro di Reunion"]  …(Parla nella lingua di Ursus)…?
+[Character(name="char_1508_Faust_1#1")]
+[name="Faust"]  Mh. Io a Chernobog non ci vado.
+[name="Faust"]  Non preoccuparti.
+[Character]
+[name="Membro di Reunion"]  ……
+[Character(name="char_1508_Faust_1#1")]
+[name="Faust"]  Qui sei al sicuro.
+[name="Faust"]  Dormi.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+Quante persone mi sono morte davanti?
+[Dialog]
+[Blocker(a=0,fadetime=1, block=true)]
+[Character]
+[stopmusic(fadetime=1)]
+[PlaySound(key="$d_gen_walk_n")]
+[Character(name="char_367_swllow_1#2")]
+[name="？？？"]  Getta l'arma!
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.6, block=true)]
+[Image(image="avg_6_8",x=0, y=0, xScale=1.1, yScale=1.1, fadetime=0)]
+[Blocker(a=0, fadetime=0.6, block=false)]
+[PlayMusic(intro="$mist_intro", key="$mist_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Character]
+[ImageTween(xFrom=0, yFrom=0, xTo=-20, yTo=0, xScale=1.1, yScale=1.1,  duration=10, block=false)]
+[name="GreyThroat"]  …Sei da solo?
+[Character(name="char_1508_Faust_1#1")]
+[name="Faust"]  ……
+[Character(name="char_367_swllow_1#4",name2="char_1508_Faust_1#1",focus=1)]
+[name="GreyThroat"]  Non girarti. Se ti muovi ancora, sparo!
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.6, block=true)]
+[Image(fadetime=0)]
+[Blocker(a=0, fadetime=0.6, block=false)]
+[Delay(time=1)]
+[Character(name="char_367_swllow_1#4",name2="char_1508_Faust_1#1",focus=2)]
+[name="Faust"]  Un balestriere prima spara, poi parla.
+[Dialog]
+[Character(name="char_1508_Faust_1#1")]
+[Delay(time=0.7)]
+[Character(fadetime=1,block=true)]
+[Delay(time=1)]
+[Character(name="char_367_swllow_1")]
+[name="GreyThroat"]  Cosa? Il corpo… è sparito?
+[name="GreyThroat"]  No… è scritto nei fascicoli: sei uno dei loro comandanti, Faust. Le tue Arti non possono ingannarmi!
+[name="GreyThroat"]  Lo so, lo so che le tue Arti agiscono solo sulla vista. Se sparo, il dardo ti trafiggerà lo stesso.
+[Character]
+[name="Faust"]  No.
+[Character(name="char_367_swllow_1#4")]
+[name="GreyThroat"]  ——！
+[Dialog]
+[CameraShake(duration=0.2, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$e_atk_arrow_h")]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0.25, block=true)]
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$e_atk_arrow_h")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.25, block=true)]
+[Delay(time=1)]
+[Character]
+[name="Faust"]  Riesci a prevedere i miei movimenti?
+[Character(name="char_367_swllow_1#4")]
+[name="GreyThroat"]  ……
+[Character]
+[name="Faust"]  Noi, due balestrieri rimasti soli. Se premiamo il grilletto nello stesso istante, moriamo tutti e due.
+[name="Faust"]  Il tuo nome?
+[Character(name="char_367_swllow_1")]
+[name="GreyThroat"]  Nome in codice GreyThroat. Quando mi sei finito alle spalle?
+[Dialog]
+[Character]
+[Character(name="char_1508_Faust_1#1",name2="char_367_swllow_1",fadetime=1,block=true)]
+[Delay(time=2)]
+[Character(name="char_1508_Faust_1#1",name2="char_367_swllow_1",focus=1)]
+[name="Faust"]  Al tuo terzo battito di ciglia.
+[name="Faust"]  …Sei schietta.
+[Character(name="char_1508_Faust_1#1",name2="char_367_swllow_1",focus=2)]
+[name="GreyThroat"]  Anche tu sei rimasto separato dalla tua squadra. Non voglio ferire chi non ha voglia di combattere.
+[Character(name="char_1508_Faust_1#1",name2="char_367_swllow_1",focus=1)]
+[name="Faust"]  Siamo nemici.
+[Character(name="char_1508_Faust_1#1",name2="char_367_swllow_1",focus=2)]
+[name="GreyThroat"]  Rhodes Island vuole aiutare gli infetti. E io ti ho visto aiutare degli infetti.
+[Character(name="char_1508_Faust_1#1",name2="char_367_swllow_1",focus=1)]
+[name="Faust"]  …Quelli erano i miei compagni. Tu sei mia nemica.
+[name="Faust"]  Come fa Rhodes Island ad avere gente così ingenua?
+[Character(name="char_1508_Faust_1#1",name2="char_367_swllow_1",focus=2)]
+[name="GreyThroat"]  Sì, sono ingenua. So solo eseguire gli ordini. Quando devo decidere da sola, non riesco a fare niente.
+[Character(name="char_1508_Faust_1#1",name2="char_367_swllow_1",focus=1)]
+[name="Faust"]  Stai attenta.
+[Character(name="char_1508_Faust_1#1",name2="char_367_swllow_1#4",focus=2)]
+[name="GreyThroat"]  Togli il dito!
+[name="GreyThroat"]  La tua balestra non spara a ripetizione. Se schivo il tuo primo colpo, sei morto. Non premere il grilletto.
+[Character(name="char_1508_Faust_1#1",name2="char_367_swllow_1#4",focus=1)]
+[name="Faust"]  Chi si limita a obbedire, chi agisce solo seguendo le idee degli altri, alla fine diventa qualcosa di spaventoso.
+[Character(name="char_1508_Faust_1#1",name2="char_367_swllow_1#4",focus=2)]
+[name="GreyThroat"]  Perché?
+[Character(name="char_1508_Faust_1#1",name2="char_367_swllow_1#4",focus=1)]
+[name="Faust"]  Quasi tutti obbediscono alla cieca: si tirano indietro, tremano. Non dipendono davvero da qualcuno, semplicemente non hanno ancora cominciato a pensare.
+[name="Faust"]  …E chi non ha una direzione propria è solo una macchina che va in cerca di desideri per sentirsi realizzata, per sentire di esistere.
+[name="Faust"]  Si accende, gira senza sosta, gli dai un desiderio e lo realizza, divora tutto ciò che ha intorno, e divora anche chi ha espresso il desiderio.
+[Character(name="char_1508_Faust_1#1",name2="char_367_swllow_1",focus=2)]
+[name="GreyThroat"]  Io no.
+[Character(name="char_1508_Faust_1#1",name2="char_367_swllow_1",focus=1)]
+[name="Faust"]  Non hai visto abbastanza.
+[Character(name="char_1508_Faust_1#1",name2="char_367_swllow_1",focus=2)]
+[name="GreyThroat"]  Ho visto le ultime parole che hai scambiato con quell'infetto. Stai facendo la cosa giusta.
+[Character(name="char_1508_Faust_1#1",name2="char_367_swllow_1",focus=1)]
+[name="Faust"]  Quello che per te è giusto o sbagliato non mi riguarda.
+[Character(name="char_1508_Faust_1#1",name2="char_367_swllow_1",focus=2)]
+[name="GreyThroat"]  Faust, hai sempre evitato l'L.G.D.: anche quando gli agenti di Lungmen erano rimasti soli, non gli hai sparato. Ho visto tutto.
+[Character(name="char_1508_Faust_1#1",name2="char_367_swllow_1",focus=1)]
+[name="Faust"]  …Non scambiare la mia pazienza per debolezza. Se a tendere l'imboscata fossi stato io, a quest'ora saresti morta.
+[Character(name="char_1508_Faust_1#1",name2="char_367_swllow_1",focus=2)]
+[name="GreyThroat"]  Ma non l'hai fatto.
+[name="GreyThroat"]  Sei molto stanco. Chiunque usi una balestra lo vedrebbe. Hai la corda troppo tesa: di questo passo si spezzerà, di sicuro.
+[Character(name="char_1508_Faust_1#1",name2="char_367_swllow_1",focus=1)]
+[name="Faust"]  …Per essere una balestriera, parli davvero troppo.
+[Character(name="char_1508_Faust_1#1",name2="char_367_swllow_1",focus=2)]
+[name="GreyThroat"]  Anche tu hai incontrato quegli infetti speciali. Possiamo trovare una soluzione.
+[Character(name="char_1508_Faust_1#1",name2="char_367_swllow_1",focus=1)]
+[name="Faust"]  Forse hai ragione.
+[Character(name="char_1508_Faust_1#1",name2="char_367_swllow_1#4",focus=2)]
+[name="GreyThroat"]  Aspetta!
+[Dialog]
+[Character(name="char_1508_Faust_1#1")]
+[Delay(time=0.7)]
+[Character(fadetime=1,block=true)]
+[Delay(time=1)]
+[name="Faust"]  Ma io non ho soluzioni.
+[Character(name="char_367_swllow_1#4")]
+[name="GreyThroat"]  (È sparito nell'istante in cui ha cominciato a muoversi? …Non riesco a capire dov'è!)
+[name="GreyThroat"]  ……
+[Character(name="char_367_swllow_1")]
+[name="GreyThroat"]  …Mh?
+[name="GreyThroat"]  Perché non mi uccidi?
+[Character]
+[name="Faust"]  Tu non mi hai sparato, e io nemmeno.
+[name="Faust"]  La prossima volta non andrà così. Se non mi abbatti tu, ti abbatterò io.
+[Character(name="char_367_swllow_1")]
+[name="GreyThroat"]  Non ho cattive intenzioni!
+[Character]
+[name="Faust"]  È questo che fa più pena.
+[name="Faust"]  …Forse hai bisogno che qualcuno risponda alle tue domande. Senza una risposta, non capisci.
+[name="Faust"]  Non fartene un peso: uccidere, essere uccisi, succede ogni giorno. Nemmeno voi di Rhodes Island potete evitarlo.
+[Character(name="char_367_swllow_1")]
+[name="GreyThroat"]  …Perché non possiamo aiutarli insieme?
+[Character]
+[name="Faust"]  —Vorrei tanto accettare la tua proposta, ma so che è impossibile.
+[name="Faust"]  Smetti di seguirmi.
+[name="Faust"]  Li hai frequentati troppo poco: hai la testa piena di illusioni e malintesi.
+[name="Faust"]  …E io, ormai, non ho più nessuna via d'uscita.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+Quante persone sono morte per quello che ho fatto, e quante per quello che non ho fatto?
+[Background]
+[Dialog]
+[Blocker(fadetime=2,block=true)]
+[Image]
