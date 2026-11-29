@@ -1,0 +1,126 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第三关（前）
+[PlaySound(key="$d_gen_soldiersrun",volume=0.5)]
+[Background(screenadapt="coverall", image="bg_cher_5",fadetime=1,screenadapt="coverall")]
+[PlayMusic(intro="$escape_intro", key="$escape_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Delay(time=1)]
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  Ace！
+[Character(fadetime=0.5)]
+[Character(name="char_014_riope" ,fadetime=0.6)]
+[delay=0.65]
+[Character(name="char_014_riope" )]
+[name="Ace"]  A quanto pare state tutti bene.
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  Non siamo ancora al punto di raccolta… Perché sei qui da solo?
+[Character]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.3, block=true)]
+[Dialog]
+[Blocker(a=0, fadetime=0.3, block=true)]
+[Character(name="char_1002_nsabr_2")]
+[name="Membro di Reunion"]   Sono quelli scappati dalla zona centrale! Non lasciateli andare!
+[Character]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.3, block=true)]
+[Dialog]
+[Blocker(a=0, fadetime=0.3, block=true)]
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  Tsk, non mollano!
+[name="Dobermann"]  Squadra E2, intercettateli—
+[Character(name="char_014_riope")]
+[name="Ace"]   Dobermann, non lasciarti trascinare nello scontro: la priorità è ritirarsi!
+[name="Ace"]   Amiya, Dr. {@nickname}! Presto!
+[Character]
+[PlaySound(key="$d_gen_soldiersrun",volume=0.5)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.6, block=true)]
+[Dialog]
+[Blocker(a=0, fadetime=0.6, block=true)]
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  Neanche qui è sicuro.
+[Character(name="char_014_riope")]
+[name="Ace"]  Già. Dobbiamo proseguire verso il prossimo punto di raccolta.
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  E la tua squadra?
+[Character]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.3, block=true)]
+[Dialog]
+[Blocker(a=0, fadetime=0.3, block=true)]
+[Character(name="char_1002_nsabr_2")]
+[name="Membro di Reunion"]   Dove si sono cacciati? Stanateli!
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  Eccoli di nuovo!
+[Character(name="char_014_riope")]
+[name="Ace"]  Dr. {@nickname}, a te gli ordini.
+[name="Ace"]  Come ai vecchi tempi.
+[Decision(options="……？", values="1")]
+[Predicate(references="1")]
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]   Ah, Ace…
+[name="Amiya"]   In realtà c'è stato un piccolo… imprevisto.
+[name="Amiya"]   Il Dottore… ha perso la memoria, all'improvviso.
+[Character(name="char_002_amiya_1#4",name2="char_014_riope",focus=2)]
+[name="Ace"]   …Capisco.
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]   Scusa, Ace… rispetto a prima, le cose sono cambiate parecchio.
+[Character(name="char_002_amiya_1#4",name2="char_014_riope",focus=2)]
+[name="Ace"]   Davvero? Non devi scusarti con me.
+[name="Ace"]   Le capacità di comando del Dottore hanno risentito della perdita di memoria?
+[Character(name="char_002_amiya_1",name2="char_014_riope",focus=1)]
+[name="Amiya"]   …Sono quelle di sempre.
+[name="Amiya"]   Le decisioni del Dottore sono affidabili come prima, te lo garantisco.
+[Character(name="char_002_amiya_1",name2="char_014_riope",focus=2)]
+[name="Ace"]   Bene. Allora seguirò gli ordini del Dottore.
+[name="Ace"]   Ciò che si è perso si può ritrovare.
+[name="Ace"]   In questo momento ci aspettano problemi ben più spinosi.
+[Character]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.3, block=true)]
+[Dialog]
+[Blocker(a=0, fadetime=0.3, block=true)]
+[Character(name="char_1002_nsabr_2")]
+[name="Membro di Reunion"]   Sono qui! Presto, all'attacco!!
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  Non avete ancora finito di chiacchierare? Io ho già cominciato a combattere!
+[Character(name="char_014_riope" )]
+[name="Ace"]   Dr. {@nickname}, a te gli ordini.
+[Character(name="char_1002_nsabr_2")]
+[name="Membro di Reunion"]   Liberate, liberate quelle bestie, fategli assaggiare cosa vuol dire essere sbranati!
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  Dottore! Ace! Il nemico è proprio davanti a noi!
+[Character(name="char_014_riope" )]
+[name="Ace"]   ——
+[Decision(options="Si parte, subito!;…Va bene.;Approfittiamone per mandare all'aria i piani del nemico.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Character(name="char_014_riope" )]
+[name="Ace"]   Ricevuto.
+[name="Ace"]   Squadra E3! Supporto a Dobermann!
+[PlayMusic(intro="$calamity_intro", key="$calamity_loop", volume=1, crossfade=1.5)]
+[character(fadetime=0)]
+[Dialog(fadetime=0)]
+[PlaySound(key="$d_sp_ballista",volume=0.7)]
+[Blocker(a=1, r=100, g=100, b=100, fadetime=0.1,block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.3, block=true)]
+[CameraShake(duration=1.5, xstrength=7, ystrength=5, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Delay(time=1)]
+[name="Membro di Reunion"]   Un'imboscata?!!
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]   La Squadra E3… è rimasta nascosta per tutto questo tempo solo per aspettarci e prendere il nemico tra due fuochi?
+[Character(name="char_014_riope" )]
+[name="Ace"]   Con le comunicazioni disturbate, le squadre devono operare vicino al punto di raccolta: così, anche se succedesse qualcosa a me o agli esploratori…
+[name="Ace"]   …il piano di ritirata generale potrebbe comunque procedere regolarmente. Questa è stata la mia valutazione.
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  In altre parole, Ace, hai lasciato la squadra al punto di raccolta e sei venuto qui da solo…
+[Character(name="char_014_riope" )]
+[name="Ace"]   Dopotutto, la cosa più importante è eliminare le minacce attorno al punto di raccolta.
+[name="Ace"]   Venire prima a controllare come stavate era un azzardo. Non potevo trascinarmi dietro l'intera squadra.
+[name="Ace"]   Una squadra esiste proprio per rendere più efficace la tattica, non per chiudersi a riccio e diventare un peso.
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  Ha. Allora prima sistemiamo Reunion sul campo, poi ne riparliamo!
+[Character(name="char_014_riope" )]
+[name="Ace"]   Amiya, conto su di te.
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   Ricevuto! Affiancherò il Dottore e vi darò supporto con le mie Arti!
+[Character(name="char_014_riope" )]
+[name="Ace"]   Finalmente…
+[name="Ace"]   Dr. {@nickname}, ti prego: guida Rhodes Island.
+[Delay(time=0.6)]
+[Dialog]
+[Blocker(block=true)]
+[Image]

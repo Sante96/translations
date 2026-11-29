@@ -1,0 +1,230 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第六关（后）
+[Background(image="bg_rooftop", width=1, height=1,screenadapt="coverall",  fadetime=1)]
+[PlayMusic(intro="$darkness02_intro", key="$darkness02_loop", volume=0.6, crossfade=3, delay=0.5)]
+[name=""]04:45  Meteo/Sereno
+[name=""]Lungmen, città alta, rovine del tetto del palazzo dell'L.G.D.
+[Delay(time=1)]
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[CharacterCutin(widgetID="1", name="char_2005_weiyw_1", style="cutin", fadestyle= "horiz_expand_center", fadetime=0.5, offsetx=-300, width=200, block=true)]
+[name="Wei Yenwu"]Sovrintendente Ch'en, la signorina Amiya lì accanto a te riesce a sentirmi?
+[Character(name="char_empty",name2="char_002_amiya_1#1",focus=2)]
+[name="Amiya"]Sì, governatore Wei.
+[Character(name="char_empty",name2="char_002_amiya_1#1",focus=1)]
+[name="Wei Yenwu"]Bene.
+[name="Wei Yenwu"]Chiedo scusa, leader di Rhodes Island. Potevo rischiare di mandare l'L.G.D. nel cuore del territorio nemico, ma non potevo rischiare che altri giocatori entrassero in partita.
+[Decision(options="Altri giocatori, cioè?;…Che cosa intende?;La situazione è già abbastanza caotica.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Character(name="char_empty",name2="char_002_amiya_1#1",focus=1)]
+[name="Wei Yenwu"]  Dr.{@nickname}——
+[name="Wei Yenwu"]Su tutta questa terra si stende un'immensa rete invisibile, fitta e intricata.
+[name="Wei Yenwu"]Nessuna città-stato può tirarsi fuori dalle vicende di questa terra e restare immune da intrighi e cospirazioni, tanto meno una città come questa, stretta fra diversi colossi.
+[name="Wei Yenwu"]Forse ne è già consapevole, forse no. Ma almeno io sono quello che deve tenere conto di queste cose.
+[Character(name="char_empty",name2="char_002_amiya_1#7",focus=2)]
+[name="Amiya"]Se il governatore Wei voleva che la missione andasse più liscia, avrebbe dovuto condividere le informazioni con noi.
+[name="Amiya"]Almeno quelle necessarie, avevo il diritto di conoscerle.
+[Character(name="char_empty",name2="char_002_amiya_1#7",focus=1)]
+[name="Wei Yenwu"]Le chiedo scusa ancora una volta, signorina Amiya. La mia posizione mi impedisce di rivelare tutte le informazioni.
+[name="Wei Yenwu"]Se fosse al mio posto, farebbe la stessa scelta.
+[name="Wei Yenwu"]L'operazione nella città in rovina di Chernobog non è andata come sperato, ma almeno avete ottenuto dei risultati.
+[Character(name="char_empty",name2="char_017_homura_3#1",focus=2)]
+[name="Blaze"]Hai usato noi per attirare l'attenzione di Reunion.
+[Character(name="char_empty",name2="char_017_homura_3#1",focus=1)]
+[name="Wei Yenwu"]Sbagliato. Con voi c'era anche l'L.G.D. di Lungmen.
+[Decision(options="Ha usato tutti noi come esca.", values="1")]
+[Predicate(references="1")]
+[name="Wei Yenwu"]Oh?
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[CharacterCutin(widgetID="1",block=true)]
+[Dialog]
+[Background]
+[Blocker(a=0, fadetime=0.5, block=true)]
+[name="Kal'tsit"]Aveva pianificato ogni cosa da tempo.
+[name="Kal'tsit"]Più passava il tempo, più l'infiltrazione diventava profonda: doveva decidere senza esitare.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Background(image="bg_rooftop", width=1, height=1,screenadapt="coverall")]
+[Blocker(a=0, fadetime=0.5, block=true)]
+[Decision(options="Nel momento più critico, quando Reunion era più in fermento—", values="1")]
+[Predicate(references="1")]
+[Decision(options="Mandare Rhodes Island ad attirare la loro attenzione.", values="1")]
+[Predicate(references="1")]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[Background]
+[Blocker(a=0, fadetime=0.5, block=true)]
+[name="Kal'tsit"]E intanto far credere a Reunion che l'L.G.D. fosse rimasto isolato fuori città—
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Background(image="bg_rooftop", width=1, height=1,screenadapt="coverall")]
+[Blocker(a=0, fadetime=0.5, block=true)]
+[Decision(options="—e far credere alla loro Leader che Lungmen fosse sguarnita.", values="1")]
+[Predicate(references="1")]
+[CharacterCutin(widgetID="1", name="char_2005_weiyw_1", style="cutin", fadestyle= "horiz_expand_center", fadetime=0.5, offsetx=-300, width=200, block=true)]
+[Character(name="char_empty",name2="char_017_homura_3#1",focus=2)]
+[name="Blaze"]Ah, ben detto, Dr. {@nickname}! Capo, ovvio che ti servivamo per tenere impegnata Reunion, e più ce n'erano meglio era, giusto?
+[name="Blaze"]Vedendo Lungmen ridotta così, quelli di Reunion in agguato avranno pensato di sicuro di avere una possibilità.
+[name="Blaze"]E quando Reunion è uscita in massa dai suoi nascondigli, ad aspettarla, tsk tsk, c'erano truppe scelte che Lungmen ha tirato fuori chissà da dove.
+[name="Blaze"]Da quando voi di Lungmen nascondete le vostre forze? Stavi preparando tutto questo già dal giorno dei fatti di Chernobog?
+[Character(name="char_empty",name2="char_017_homura_3#1",focus=1)]  
+[name="Wei Yenwu"]Lungmen ha garantito la vostra sicurezza, e vi ha anche permesso di tornare nella posizione in cui potete dare il meglio.
+[Character(name="char_empty",name2="char_017_homura_3#1",focus=2)]
+[name="Blaze"]Abbandonare Amiya nella città in rovina e lasciare che tutta quella gente di Reunion assediasse noi di Rhodes Island: anche questa è la tua famosa posizione?
+[Character(name="char_empty",name2="char_017_homura_3#1",focus=1)]  
+[name="Wei Yenwu"]Spero soltanto che Rhodes Island possa comprendere la difficile situazione che dobbiamo affrontare insieme.
+[Character(name="char_empty",name2="char_002_amiya_1#1",focus=2)]
+[name="Amiya"]Signorina Blaze, Dr. {@nickname}, non serve.
+[name="Amiya"]La signorina Swire ha respinto insieme a noi gli inseguitori di Reunion. Lungmen non ci ha voltato le spalle.
+[name="Amiya"](Non abbiamo prove.)
+[Character(name="char_empty",name2="char_017_homura_3#1",focus=2)]
+[name="Blaze"]Tsk.
+[Character(name="char_empty",name2="char_002_amiya_1#1",focus=1)]
+[name="Wei Yenwu"]Il nostro contratto resta valido. Qualunque cosa sia successa nel frattempo, solo il risultato può soddisfarmi.
+[name="Wei Yenwu"]Qualunque cosa sia successa.
+[name="Wei Yenwu"]Dr. {@nickname} di Rhodes Island, l'ultima volta che ci siamo visti ho espresso lo stesso concetto, nello stesso modo.
+[name="Wei Yenwu"]Non ha molta scelta. Ma almeno può scegliere il modo in cui eliminare i nemici.
+[Decision(options="Non credo né a lei né alle sue frottole.;……;Dopo una presa in giro, nessuno risponde ancora col sorriso.", values="1;2;3")]
+[Predicate(references="1")]
+[name="Wei Yenwu"]Benissimo, allora.
+[name="Wei Yenwu"]Dobbiamo restare tutti vigili. Con un grande nemico alle porte, nessuno deve abbassare la guardia.
+[name="Wei Yenwu"]La sua diffidenza la aiuterà a evitare le trappole.
+[name="Wei Yenwu"]Mi ascolti, Dr. {@nickname}—
+[name="Wei Yenwu"]—noi non siamo ancora amici, ma almeno non siamo ancora nemici.
+[Predicate(references="2")]
+[name="Wei Yenwu"]Risponde col silenzio, dunque.
+[name="Wei Yenwu"]Scelta eccellente. Nasconde i suoi punti deboli e mette a frutto i suoi punti di forza.
+[name="Wei Yenwu"]Rhodes Island è un partner potente: in questa vicenda l'ho riconosciuto.
+[name="Wei Yenwu"]A patto, s'intende, che il nostro resti un rapporto tra partner, e non tra infetti illegali e autorità locali.
+[Predicate(references="3")]
+[name="Wei Yenwu"]Non ho alcuna intenzione di prendere in giro nessuno.
+[name="Wei Yenwu"]Ah, a giudicare dai risultati, forse in effetti ho preso in giro Reunion.
+[name="Wei Yenwu"]Ma niente di tutto questo si può dimostrare. Anche Reunion potrebbe avere in mano qualcosa contro di noi.
+[name="Wei Yenwu"]Possiamo solo stroncarli prima che siano in grado di capire la nostra strategia.
+[name="Wei Yenwu"]Questo obiettivo le dà un po' di motivazione?
+[Predicate]
+[name="Wei Yenwu"]Signorina Amiya, Dr. {@nickname}, la vostra collaborazione con Lungmen non è finita.
+[name="Wei Yenwu"]Il corno della riscossa ha suonato: Reunion conoscerà la grandezza, l'ingegno e l'unità di Lungmen.
+[name="Wei Yenwu"]Se possibile, vorrei vedere anche la professionalità, la risolutezza e il valore di Rhodes Island.
+[name="Wei Yenwu"]Fra un quarto d'ora, la sovrintendente Ch'en tornerà a combattere al vostro fianco.
+[Character(name="char_empty",name2="char_002_amiya_1#7",focus=2)]
+[name="Amiya"]Signor Wei, non dimentichi quello che ha detto.
+[name="Amiya"]Rhodes Island non lo dimenticherà.
+[Character(name="char_empty",name2="char_002_amiya_1#7",focus=1)]
+[name="Wei Yenwu"]Naturalmente.
+[Dialog]
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[CharacterCutin(widgetID="1",fadetime=0.5,block=true)]
+[Character(name="char_002_amiya_1#1")]
+[name="Amiya"]Blaze, Dr. {@nickname}, andiamo.
+[name="Amiya"]Ah, a proposito, comandante Ch'en, e l'ispettrice Hoshiguma? Come mai non la vedo qui? Sta… sta bene?
+[Character(name="char_002_amiya_1#1",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]Hoshiguma è rimasta un po' ferita, ma niente di grave.
+[Character(name="char_002_amiya_1#2",name2="char_010_chen_1#1",focus=1)]
+[name="Amiya"]Ah… capisco.
+[name="Amiya"]Comandante Ch'en, anche Rhodes Island può darti un'occhiata alle ferite e prestarti un primo soccorso.
+[Character(name="char_002_amiya_1#2",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]Non serve.
+[Character(name="char_002_amiya_1#2",name2="char_010_chen_1#1",focus=1)]
+[name="Amiya"]Non farti problemi: le visite mediche di Rhodes Island sono strettamente riservate.
+[Character(name="char_002_amiya_1#1",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]Mi basta una medicazione veloce.
+[Character(name="char_002_amiya_1#1",name2="char_010_chen_1#1",focus=1)]
+[name="Amiya"]Mh… allora non insisto, comandante Ch'en, se ci tieni così tanto.
+[name="Amiya"]Allora, comandante Ch'en, a dopo.
+[Character(name="char_010_chen_1#1")]
+[name="Ch'en"]  ……
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=3, block=true)]
+[Character]
+[Background(image="bg_lungmen_o", width=1, height=1, screenadapt="coverall")]
+[Blocker(a=0, fadetime=3, block=true)]
+[name=""]05:00  Meteo/Sereno
+[name=""]Lungmen, città alta, ufficio del governatore
+[Dialog]
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[CharacterCutin(widgetID="1", name="char_308_swire_1#5", style="cutin", fadestyle= "horiz_expand_center", fadetime=0.5, offsetx=-300, width=200, block=true)]
+[name="Swire"]Signor governatore, sul suo fronte procede tutto bene?
+[Character(name="char_empty",name2="char_2005_weiyw_1",focus=2)]
+[name="Wei Yenwu"]Naturalmente, altrimenti non avrei il tempo di chiacchierare qui con voi.
+[Character(name="char_empty",name2="char_2005_weiyw_1",focus=1)]
+[name="Swire"]Hanno accettato di rallentare le operazioni?
+[Character(name="char_empty",name2="char_2005_weiyw_1",focus=2)]
+[name="Wei Yenwu"]Certo, ma con una scadenza.
+[name="Wei Yenwu"]Oggi e domani. Fra due giorni, se Reunion imperverserà ancora a Lungmen, sapete cosa succederà.
+[Character(name="char_empty",name2="char_2005_weiyw_1",focus=1)]
+[name="Swire"]Solo due giorni?! È troppo poco, non posso—
+[Character(name="char_empty",name2="char_2005_weiyw_1",focus=2)]
+[name="Wei Yenwu"]Due albe e due tramonti sono già una concessione generosa. In confronto, io a voi do soltanto un giorno.
+[Character(name="char_empty",name2="char_2005_weiyw_1",focus=1)]
+[name="Swire"]Un giorno?
+[Character(name="char_empty",name2="char_2005_weiyw_1",focus=2)]
+[name="Wei Yenwu"]Voglio che risolviate tutto entro un giorno.
+[Character(name="char_empty",name2="char_2005_weiyw_1",focus=1)]
+[name="Swire"]Signor governatore, con il loro aiuto non potremmo sbarazzarci di Reunion in poche ore e ridurre al minimo le perdite?
+[Character(name="char_empty",name2="char_2005_weiyw_1",focus=2)]
+[name="Wei Yenwu"]Questo non conta. I problemi di Lungmen deve poterli risolvere Lungmen da sola, una volta per tutte: è questo il nostro principio primo.
+[name="Wei Yenwu"]È questo che dobbiamo far vedere loro. Quindi, tutti al lavoro.
+[name="Wei Yenwu"]Vai, sovrintendente Ch'en: è ora che Reunion impari come Lungmen tratta i suoi ospiti.
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[CharacterCutin(widgetID="1", name="char_010_chen_1#1", style="cutin", fadestyle= "horiz_expand_center", fadetime=0.5, offsetx=-300, width=200, block=true)]
+[Character(name="char_empty",name2="char_2005_weiyw_1",focus=1)]
+[name="Ch'en"]Ricevuto.
+[name="Ch'en"]Governatore Wei, ho una domanda. Anche se adesso non può rispondermi, spero che a cose finite mi offrirà almeno un'ipotesi ragionevole.
+[Character(name="char_empty",name2="char_2005_weiyw_1",focus=2)]
+[name="Wei Yenwu"]Chiedi pure.
+[Character(name="char_empty",name2="char_2005_weiyw_1",focus=1)]
+[name="Ch'en"]Questo è l'attacco in forze di Reunion: perché allora la loro Leader, Talulah, non si è fatta vedere a Lungmen?
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[CharacterCutin(widgetID="1",fadetime=0.5,block=true)]
+[Blocker(a=0, fadetime=2, block=true)]
+[Character(name="char_2005_weiyw_1",fadetime=1,block=true)]
+[name="Wei Yenwu"]Mh…
+[PlaySound(key="$d_gen_walk_n")]
+[Character(name="char_2006_weiywfmzuki_1",name2="char_2005_weiyw_1",focus=1)]
+[name="Fumizuki"]Le cose non stanno andando a gonfie vele? Perché te ne stai qui con quel muso lungo?
+[Character(name="char_2006_weiywfmzuki_1",name2="char_2005_weiyw_1",focus=2)]
+[name="Wei Yenwu"]Ancora nessuna risposta da Ursus?
+[Character(name="char_2006_weiywfmzuki_1",name2="char_2005_weiyw_1",focus=1)]
+[name="Fumizuki"]Ancora niente.
+[Character(name="char_2006_weiywfmzuki_1",name2="char_2005_weiyw_1",focus=2)]
+[name="Wei Yenwu"]E ancora non si riesce a contattare il presidente Witte?
+[Character(name="char_2006_weiywfmzuki_1",name2="char_2005_weiyw_1",focus=1)]
+[name="Fumizuki"]Purtroppo il nostro messaggero non è ancora riuscito a incontrarlo.
+[Character(name="char_2006_weiywfmzuki_1",name2="char_2005_weiyw_1",focus=2)]
+[name="Wei Yenwu"]A quanto pare, anche l'intero Impero di Ursus è avvolto da una nube di sospetti.
+[name="Wei Yenwu"]Fumizuki, ho una sensazione. Tutto questo potrebbe essere solo l'inizio.
+[Character(name="char_2006_weiywfmzuki_1",name2="char_2005_weiyw_1",focus=1)]
+[name="Fumizuki"]L'ultima volta che l'hai detto è stato tanti anni fa.
+[Character(name="char_2006_weiywfmzuki_1",name2="char_2005_weiyw_1",focus=2)]
+[name="Wei Yenwu"]Quando è stato? Ho completamente dimenticato perché l'avessi detto.
+[Character(name="char_2006_weiywfmzuki_1",name2="char_2005_weiyw_1",focus=1)]
+[name="Fumizuki"]Ci conoscevamo da poco, allora. Vuoi forse dirmi che hai dimenticato tutto il nostro passato?
+[Character(name="char_2006_weiywfmzuki_1",name2="char_2005_weiyw_1",focus=2)]
+[name="Wei Yenwu"]No, no. Non oserei mai. È solo che, a parte il giorno in cui ti ho conosciuta, il resto non lo ricordo granché.
+[Character(name="char_2006_weiywfmzuki_1",name2="char_2005_weiyw_1",focus=1)]
+[name="Fumizuki"]Sempre con la risposta pronta, eh. Peccato che questa non potrai dimenticarla.
+[name="Fumizuki"]Dopotutto me l'hai detto tu, con la tua bocca: se vent'anni fa avessimo perso, questa città avrebbe cambiato nome e sarebbe diventata l'ennesima nota a piè di pagina nella storia delle conquiste di Ursus.
+[name="Fumizuki"]Se avessimo perso, al posto tuo adesso non ci saresti tu, ma lui.
+[Character(name="char_2006_weiywfmzuki_1",name2="char_2005_weiyw_1",focus=2)]
+[name="Wei Yenwu"]  ……
+[name="Wei Yenwu"]Il duca Kashchey.
+[Character(name="char_2006_weiywfmzuki_1",name2="char_2005_weiyw_1",focus=1)]
+[name="Fumizuki"]Ah, povera piccola Tal. Puoi forse dire che in Tal non ci sia la sua ombra?
+[Character(name="char_2006_weiywfmzuki_1",name2="char_2005_weiyw_1",focus=2)]
+[name="Wei Yenwu"]Ma lui è morto.
+[name="Wei Yenwu"]Ucciso da Talulah con le sue stesse mani.
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=3, block=true)]
+[Background]
+[Character(fadetime=0)]
+[Image(image="avg_ep05",x=0, y=0, xScale=1, yScale=1, fadetime=0, screenadapt="coverall")]
+[Blocker(a=0, fadetime=3, block=false)]
+[delay(time=5)]
+[Image(fadetime=2)]
+[Dialog]
+[Blocker(fadetime=2,block=true)]
+[Image]

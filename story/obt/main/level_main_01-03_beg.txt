@@ -1,0 +1,74 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第八关（前）
+[name=""]   Ora sconosciuta \ Meteo sconosciuto \ Visibilità scarsa 
+[name=""]   Chernobog, posizione della Squadra operativa E0
+[name=""]   Operazione di salvataggio di Dr. {@nickname}, fase 3 
+[dialog]
+[Background(image="bg_cher_1", width=1, height=1, fadetime=1)]
+[PlayMusic(intro="$chernormal_intro", key="$chernormal_loop", volume=0.8, crossfade=1, delay=0.5)]
+[Delay(time=1)]
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  Manca meno di un'ora, non c'è tempo per aggirare la zona passando da altre parti…
+[name="Dobermann"]  Più tempo perdiamo, più è probabile che la Catastrofe ci colga proprio qui sopra le nostre teste.
+[name="Dobermann"]  Dobbiamo attraversare direttamente questa zona.
+[name="Dobermann"]  Con le dimensioni che abbiamo adesso, è inevitabile che i nostri movimenti vengano notati.
+[name="Dobermann"]  Muoverci tra strade e vicoli stretti ci espone a imboscate da più lati…
+[Character(name="char_148_nearl_1", name2="char_130_doberm_ex", focus=1)]
+[name="Nearl"]   Che facciamo?
+[Character(name="char_148_nearl_1", name2="char_130_doberm_ex", focus=2)]
+[name="Dobermann"]   Non abbiamo molte scelte…
+[name="Dobermann"]  Dr. {@nickname}, tu che ne pensi?
+[Decision(options="Basta travolgerli frontalmente!;…Probabilmente non riusciranno a fermarci…;Al nemico serve tempo per organizzare un contrattacco.", values="1;2;3")]
+[Predicate(references="1")]
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  Presi singolarmente, quelli di Reunion non sono al nostro livello.
+[name="Dobermann"]  Il più delle volte si limitano ad attaccarci contando sulla forza del numero.
+[Character(name="char_148_nearl_1")]
+[name="Nearl"]   Se sfruttiamo la velocità, avanzando senza sosta e riducendo al minimo i nemici da affrontare in ogni scontro—
+[Predicate(references="2")]
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]   Non hanno costruito fortificazioni.
+[Character(name="char_148_nearl_1")]
+[name="Nearl"]   Se piombiamo di sorpresa sul loro sbarramento…
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]   Sembrano tanti, ma uno schieramento sparpagliato come quello di Reunion non può fermarci.
+[Predicate(references="3")]
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]   A giudicare dagli scontri passati, i mezzi di comunicazione di Reunion sono molto rudimentali.
+[Character(name="char_148_nearl_1")]
+[name="Nearl"]   Quando avremo sfondato i loro blocchi e loro cominceranno a organizzarsi per intercettarci…
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]   …quando Reunion avrà finalmente finito di radunarsi, noi saremo già arrivati nella zona successiva.
+[Predicate]
+[Character(name="char_148_nearl_1")]
+[name="Nearl"]   Bene.
+[name="Nearl"]   Colpire con violenza, scompaginare le file, distruggere le postazioni di fuoco, ritirarsi in fretta.
+[name="Nearl"]   …Dobermann, stai mettendo alla prova me, oppure—
+[Character(name="char_002_amiya_1#1", name2="char_130_doberm_ex", focus=2)]
+[name="Dobermann"]  Una minaccia che si vede a occhio nudo è molto più facile da gestire che trovarsi tra l'incudine e il martello.
+[name="Dobermann"]  Posso considerarlo un ordine di Dr. {@nickname}, Amiya?
+[Character(name="char_002_amiya_1#1", name2="char_130_doberm_ex", focus=1)]
+[name="Amiya"]  La situazione è chiara. Mi fido della scelta del Dottore…
+[Character(name="char_002_amiya_1#1", name2="char_130_doberm_ex", focus=2)]
+[name="Dobermann"]   —La fiducia non si costruisce così facilmente con una sola battaglia.
+[name="Dobermann"]   Ho una buona opinione di Dr. {@nickname}, ma, Amiya…
+[name="Dobermann"]   Non abbassare la guardia. Puoi certo avvalerti della saggezza del Dottore, ma non devi dipenderne del tutto.
+[Character(name="char_002_amiya_1#7", name2="char_130_doberm_ex", focus=1)]
+[name="Amiya"]  —Lo so.
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  Non prenderla male, Dottore, non voglio metterti in difficoltà.
+[name="Dobermann"]   Spero solo che tu capisca: Amiya ha ancora bisogno di imparare e di crescere.
+[name="Dobermann"]   Al mio posto, nemmeno tu le permetteresti di appoggiarsi troppo agli altri.
+[name="Dobermann"]   Comunque, le tue capacità di comando ormai le ho riconosciute.
+[Decision(options="Grazie…", values="1")]
+[Predicate(references="1")]
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]   E non essere così formale: ormai siamo commilitoni, abbiamo affrontato il pericolo insieme.
+[name="Dobermann"]   Almeno sul campo di battaglia, la mia vita l'ho già messa nelle tue mani.
+[name="Dobermann"]   Basta chiacchiere, sbrighiamoci.
+[Character(name="char_148_nearl_1#1", name2="char_130_doberm_ex", focus=1)]
+[name="Nearl"]   Esatto.
+[name="Nearl"]   In Kazimierz c'è un proverbio: “Quando ti fermi a prendere fiato, la morte ti raggiunge.”
+[Delay(time=0.6)]
+[Dialog]
+[Blocker(block=true)]
+[Image]

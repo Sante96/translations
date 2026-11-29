@@ -1,0 +1,159 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第三十二关（前）
+[Background(screenadapt="coverall", image="bg_cher_2", width=1, height=1, fadetime=1)]
+[PlayMusic(intro="$cherimp_intro", key="$cherimp_loop", volume=0.8, crossfade=1, delay=0.5)]
+[Delay(time=1)]
+[Character(name="char_002_amiya_1", name2="char_219_meteo_1", focus=1)]
+[name="Amiya"]   Meteorite…
+[name="Amiya"]   Cos'ha visto esattamente Jessica…? Eravate con lei anche voi?
+[Character(name="char_002_amiya_1", name2="char_219_meteo_1", focus=2)]
+[name="Meteorite"]   …È meglio che tu non lo sappia.
+[name="Meteorite"]   Non è una questione strategica… per ora lasciala perdere.
+[Character(name="char_002_amiya_1#6", name2="char_219_meteo_1", focus=1)]
+[name="Amiya"]   ……？
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.3, block=true)]
+[Character(fadetime=0)]
+[Background(fadetime=0)]
+[Blocker(a=0, fadetime=0.3, block=true)]
+[Character(name="char_1507_Mephisto_1#6")]
+[name="？？？"]   Fino a quando pensate di restare nascosti, insetti di Rhodes Island?
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(fadetime=0)]
+[Background(screenadapt="coverall", image="bg_cher_2", width=1, height=1, fadetime=0)]
+[Blocker(a=0, fadetime=0.6, block=true)]
+[Character(name="char_002_amiya_1#7", name2="char_193_frostl_1", focus=1)]
+[name="Amiya"]   (—! Mephisto! Ha scoperto le nostre tracce?)
+[Character(name="char_002_amiya_1#7", name2="char_193_frostl_1", focus=2)]
+[name="Frostleaf"]   (Zitta. Non ancora, è uno dei suoi soliti trucchi.)
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(fadetime=0)]
+[Blocker(a=0, fadetime=0.6, block=true)]
+[Character(name="char_1507_Mephisto_1")]
+[name="Mephisto"]   Ah, ah, non volete uscire?
+[name="Mephisto"]   Non crediate che non abbia visto i vostri rinforzi.
+[name="Mephisto"]   Pazienza. Lasciamo stare: ho qualcosa da mostrarvi. Vi piacerà.
+[name="Mephisto"]   A proposito… fin dall'inizio, il nostro obiettivo era prendere il controllo di tutta Chernobog…
+[name="Mephisto"]   Abbiamo aspettato, aspettato, aspettato così a lungo… e finalmente è arrivato questo momento—
+[name="Mephisto"]   il momento di vendicarci di Ursus, di chi perseguita noi infetti!
+[name="Mephisto"]   E invece, i tizi di questa città satellite?
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Image(image="bg_0_guard", fadetime=0, xScale=1, yScale=1)]
+[ImageTween(image="bg_0_guard", xScaleTo=1.3, yScaleTo=1.3, duration=20)]
+[Blocker(a=0, fadetime=0.6, block=true)]
+[name="Mephisto"]   Sono scappati.
+[name="Mephisto"]   Sono stati rapidi. Sono scappati prima che passassimo all'azione.
+[name="Mephisto"]   Hanno sganciato i blocchi di collegamento, hanno spinto i motori al massimo, hanno usato ogni mezzo per spostarsi—
+[name="Mephisto"]   Ma dove potevano mai scappare?
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Image(fadetime=0)]
+[Blocker(a=0, fadetime=0.6, block=true)]
+[name="Mephisto"]   I nostri fratelli erano nascosti da tempo in ogni distretto della città, in attesa dell'occasione giusta.
+[name="Mephisto"]   Alla fine li abbiamo raggiunti, e hanno avuto la punizione che si meritavano.
+[name="Mephisto"]   Questi codardi, questi aguzzini: cosa dovevamo farne?
+[Character(name="char_1507_Mephisto_1#5")]
+[name="Mephisto"]   Ma è ovvio: farne un simbolo!
+[name="Mephisto"]   Un simbolo che proclami che ogni ingiustizia subita dagli infetti verrà infine distrutta—
+[name="Mephisto"]   —proprio così: il simbolo di Reunion—
+[name="Mephisto"]   Che diventino tutti, uno per uno, emblemi del terrore!
+[name="Mephisto"]   Voi, date fuoco a quel simbolo! Illuminate i dintorni!
+[Character(name="char_1002_nsabr_2")]
+[name="Membro di Reunion"]   Sì!
+[Character(name="char_1507_Mephisto_1#5")]
+[name="Mephisto"]   Su, illuminate questa città! Che Rhodes Island veda la fine che fanno i deboli oppressori!
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.2, block=true)]
+[Character(fadetime=0)]
+[Blocker(a=0, fadetime=0.2, block=true)]
+[Background(fadetime=2, block=false)]
+[Character(name="char_219_meteo_1#3")]
+[name="Meteorite"]   (—No!)
+[Dialog]
+[Character(fadetime=0)]
+[Decision(options="(Coprire subito gli occhi di Amiya)", values="1")]
+[Predicate(references="1")]
+[Dialog]
+[Blocker(a=1, initr=2, r=0, g=0, b=0, fadetime=0.8, block=true)]
+[Image(fadetime=0)]
+[Blocker(a=0, fadetime=0.8, block=true)]
+[Character(name="char_002_amiya_1#6")]
+[name="Amiya"]   Dottore—?!
+[Character(name="char_002_amiya_1#6", focus=-1)]
+[Decision(options="Non guardare!;……", values="1;2")]
+[Predicate(references="1;2")]
+[Character(name="char_193_frostl_1")]
+[name="Frostleaf"]   ……
+[name="Frostleaf"]   Quello è… un rogo fatto di cattiveria e follia.
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   ……
+[name="Amiya"]   Dottore. Togli la mano, per favore.
+[name="Amiya"]   Ce la faccio.
+[name="Amiya"]   —No, devi lasciarmi guardare.
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   Prima o poi dovrò fare i conti con quello che fa. E poi, anche in passato…
+[Character(name="char_002_amiya_1#7", focus=-1)]
+[Decision(options="(Togliere la mano)", values="1")]
+[Predicate(references="1")]
+[Dialog(fadetime=0)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Image(image="avg_40_1",y=-50, fadetime=0, xScale=1.1, yScale=1.1)]
+[ImageTween(image="bg_0_guard",yto=0, xScaleTo=1, yScaleTo=1, duration=10)]
+[Blocker(a=0, fadetime=0.6, block=true)]
+[name="Jessica"]   Perché… perché…
+[name="Meteorite"]   Jessica, calmati.
+[name="Meteorite"]   —Maledetto!
+[name="Frostleaf"]   …Che scempio…
+[Delay(time=1)]
+[Blocker(a=1, initr=2, r=0, g=0, b=0, fadetime=0.8, block=true)]
+[Image(fadetime=0)]
+[Background(screenadapt="coverall", image="bg_cher_2", width=1, height=1, fadetime=0)]
+[Blocker(a=0, fadetime=0.8, block=true)]
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   Quell'odore di bruciato…
+[name="Amiya"]   …………
+[Dialog]
+[Blocker(a=1, initr=2, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(fadetime=0)]
+[Blocker(a=0, fadetime=0.6, block=true)]
+[Character(name="char_1507_Mephisto_1")]
+[name="Mephisto"]   Per quanto ancora pensate di nascondervi, coniglia di Chernobog?
+[name="Mephisto"]   Poco fa ve ne andavate in giro di soppiatto, e pensavo che steste tramando qualcosa.
+[name="Mephisto"]   E invece potete solo stare a guardare in silenzio… che noia.
+[name="Mephisto"]   A quanto pare, ti sei portata dietro parecchia gente?
+[Dialog]
+[Blocker(a=1, initr=2, r=0, g=0, b=0, fadetime=0.3, block=true)]
+[Character(fadetime=0)]
+[Character(name="char_002_amiya_1#7")]
+[Blocker(a=0, fadetime=0.3, block=true)]
+[name="Amiya"]   Tutto questo… l'hai fatto tu?
+[Character(name="char_1507_Mephisto_1")]
+[name="Mephisto"]   Ma certo—
+[name="Mephisto"]   Senza ricorrere al terrore, come si fa a ridurre le perdite?
+[name="Mephisto"]   Basta la morte di un decimo della gente—
+[name="Mephisto"]   per terrorizzare i restanti nove decimi.
+[name="Mephisto"]   È il modo più efficace per ridurre le vittime, sai?
+[Dialog]
+[Blocker(a=1, initr=2, r=0, g=0, b=0, fadetime=0.2, block=true)]
+[Character(fadetime=0)]
+[Blocker(a=0, fadetime=0.2, block=true)]
+[Character(name="char_002_amiya_1#9")]
+[name="Amiya"]   ……
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   ——————
+[name="Amiya"]   —Dottore.
+[name="Amiya"]   Non sono più quella di allora.
+[name="Amiya"]   Anche se tu non te lo ricordi—
+[name="Amiya"]   sì, allora ero timida e fragile, mi spaventavo per niente… riuscivo ad andare avanti solo appoggiandomi a te—
+[name="Amiya"]   Forse, a vedermi, sembro ancora la stessa.
+[name="Amiya"]   Ma ormai di tragedie ne ho viste abbastanza.
+[name="Amiya"]   Certo che non voglio più vedere cose del genere…
+[name="Amiya"]   …ma non posso evitare di affrontarle!
+[Blocker(a=1, initr=2, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[name="Amiya"]   ……
+[name="Amiya"]   Perché devo ricordarlo a me stessa.
+[name="Amiya"]   Non posso ancora tirarmi indietro—
+[name="Amiya"]   Devo continuare a combattere!
+[Dialog]
+[Blocker(a=1, initr=2, r=0, g=0, b=0, fadetime=0.3, block=true)]
+[Character(fadetime=0)]

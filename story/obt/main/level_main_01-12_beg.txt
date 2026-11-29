@@ -1,0 +1,99 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第十二关（前）
+[name=""]   Ora sconosciuta \ Meteo sconosciuto \ Visibilità scarsa 
+[name=""]   Chernobog, posizione della Squadra operativa E0
+[name=""]   Operazione di salvataggio di Dr. {@nickname}, fase finale della ritirata 
+[dialog]
+[Background(image="bg_cher_3", width=1, height=1, fadetime=1, screenadapt="coverall")]
+[stopmusic(fadetime=1)]
+[Delay(time=1)]
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]   Maledizione!
+[name="Dobermann"]   Eravamo già all'uscita!
+[Character(name="char_1504_cqbw#2")]
+[name="？？？"]  Pensavate di lasciare Chernobog così, senza la minima fatica…
+[name="？？？"]  Prima o poi qualcuno doveva svegliarvi da questo bel sogno, no?
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]   Le comunicazioni sono ripristinate e ho contattato la squadra di riserva incaricata di recuperarci: si stanno preparando a raggiungerci!
+[name="Dobermann"]   Ma questa qui…
+[Character(name="char_148_nearl_1#3")]
+[name="Nearl"]  Attenti agli esplosivi che ha in mano!
+[PlayMusic(intro="$calamity_intro", key="$calamity_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[character(fadetime=0)]
+[Dialog(fadetime=0)]
+[PlaySound(key="$d_sp_ballista",volume=0.7)]
+[Blocker(a=1, r=100, g=100, b=100, fadetime=0.1,block=true)]
+[CameraShake(duration=1, xstrength=3, ystrength=5, vibrato=30, randomness=90, fadeout=false)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.3, block=true)]
+[Delay(time=1)]
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]   E non riesco ancora a mettermi in contatto con la squadra di ricognizione!
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  —Chi sei, tu?
+[Dialog]
+[Character]
+[Character(name="char_1504_cqbw",fadetime=1)]
+[Delay(time=1)]
+[name="？？？"]  È normale che tu non mi conosca—
+[name="？？？"]  Però io conosco la persona che hai accanto.
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  Reunion… vuole continuare a combattere?
+[Character(name="char_002_amiya_1#7", name2="char_1504_cqbw", focus=2)]
+[name="？？？"]  Su, su, non fare così.
+[name="？？？"]  Io e quella dragonessa di Talulah non andiamo per niente d'accordo. E poi non faccio mica la guardiana di professione. Correre fin qui dopo aver finito il mio lavoro è una bella fatica, sai!
+[name="？？？"]  Per rompere il ghiaccio, che ne dite di presentarci?
+[name="？？？"]  Potete chiamarmi— W.
+[name="W"]  Pur di vedere la persona che hai accanto, ho aspettato qui un bel pezzo, sai.
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  —Dottore?
+[Character(name="char_002_amiya_1#7", name2="char_1504_cqbw", focus=2)]
+[name="W"]  Dr.{@Nickname}……
+[name="W"]  Avrei qualche domandina da fare a {@Nickname}. Sareste così gentili da… consegnarmi quella persona e basta?
+[stopmusic(fadetime=1)]
+[Character(name="char_148_nearl_1#1")]
+[name="Nearl"]  Stai solo sprecando il tuo tempo.
+[Character(name="char_148_nearl_1#8", name2="char_1504_cqbw", focus=2)]
+[name="W"]  —Non avere fretta. Ho anche qualche informazione che potrebbe interessarvi.
+[name="W"]  Poco fa abbiamo incontrato parecchi tipetti molto agili… vestiti più o meno come voi.
+[name="W"]  Erano travestiti, certo, ma giusto quanto basta per ingannare la gente di Ursus. Con me questi giochetti non attaccano~
+[Character(name="char_002_amiya_1#2", name2="char_1504_cqbw", focus=1)]
+[name="Amiya"]  Quelli della squadra di ricognizione…?
+[name="Amiya"]  Meno male… sono sani e sal—
+[Character(name="char_002_amiya_1#2", name2="char_1504_cqbw", focus=2)]
+[name="W"]  Coniglietta, sei tu quella che li guida, vero?
+[Character(name="char_002_amiya_1#1")]
+[name="Amiya"]  ？！
+[Character(name="char_002_amiya_1#1", name2="char_1504_cqbw", focus=2)]
+[name="W"]  Sono proprio curiosa: che razza di fascino hai… per spingerli a crepare per te, di loro spontanea volontà e per niente?
+[Character(name="char_002_amiya_1#7", name2="char_1504_cqbw", focus=1)]
+[name="Amiya"]  Cosa… cosa vuoi dire?
+[Character(name="char_1504_cqbw")]
+[name="W"]  Proprio così: nessuno di loro tornerà a casa con te.
+[name="W"]  Tu…
+[name="W"]  Tu… meriti davvero che qualcuno si sacrifichi per te?
+[PlayMusic(intro="$m_bat_game02_intro", key="$m_bat_game02_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  ————
+[Decision(options="Lasciala perdere, l'uscita è proprio davanti a noi!;Amiya…;Che senso ha quello che fai, W?", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Character(name="char_1504_cqbw")]
+[name="W"]  Non è ancora il tuo turno.
+[name="W"]  Amiya…
+[name="W"]  —Tu. Ti sei arrabbiata?
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  …Non dovresti dire certe cose.
+[Character(name="char_1504_cqbw")]
+[name="W"]  Brava, brava… così mi piaci.
+[name="W"]  Fatti sotto.
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  W di Reunion, non dovresti dire certe cose!
+[name="Amiya"]  La vita di ognuno ha un valore…
+[name="Amiya"]  Non è qualcosa che tu possa infangare!
+[name="Amiya"]  Dottore!!
+[Decision(options="Rhodes Island, pronti al combattimento!", values="1")]
+[Predicate(references="1")]
+[Character(name="char_1504_cqbw")]
+[name="W"]  Hmhm…
+[Delay(time=0.6)]
+[Dialog]
+[Blocker(block=true)]
+[Image]

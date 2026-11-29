@@ -1,0 +1,154 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第三十一（后）
+[stopmusic]
+[PlayMusic(intro="$escape_intro", key="$escape_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Delay(time=1)]
+[name=""]   18:03 \ Nuvoloso \ Visibilità 19km 
+[name=""]   Deserto fuori Lungmen \ Struttura n. 14
+[dialog]
+[delay(time=1)]   
+[Background(screenadapt="coverall", image="bg_cher_3", width=1, height=1, fadetime=1)]
+[Character(name="char_219_meteo_1#1")]
+[name="Meteorite"]   …Abbiamo raggiunto il punto designato.
+[name="Meteorite"]   Nessun'altra anomalia rilevata.
+[name="Meteorite"]   Fine del rapporto.
+[Character(name="char_219_meteo_1")]
+[name="Meteorite"]   Frostleaf… come mai sei rimasta accigliata per tutta la strada?
+[Character(name="char_193_frostl_1")]
+[name="Frostleaf"]   È solo che sono un po' in pensiero per Amiya e gli altri.
+[Character(name="char_219_meteo_1" )]
+[name="Meteorite"]   Amiya e gli altri sono già tornati sani e salvi a Rhodes Island.
+[name="Meteorite"]   Nearl e Dobermann sono partite già una settimana fa per altre zone fuori Lungmen.
+[name="Meteorite"]   Se hanno mandato tutte e due insieme, dev'essere una missione bella tosta.
+[name="Meteorite"]   Anche la Blacksteel e la Penguin Logistics hanno le loro faccende da sbrigare.
+[Character(name="char_259_Jessica_1")]
+[name="Jessica"]   Ah, Liskarm e Franka…
+[name="Jessica"]   Basta… basta che stiano bene…
+[Character(name="char_259_Jessica_1", name2="char_219_meteo_1", focus=2)]
+[name="Meteorite"]   Anche tu, però, dovrai metterci tutto il tuo impegno.
+[name="Meteorite"]   Quando Franka ti ha affidata a me, mi ha detto che crede molto in te.
+[Character(name="char_259_Jessica_1", name2="char_219_meteo_1", focus=1)]
+[name="Jessica"]   D-davvero…?
+[Character(name="char_259_Jessica_1", name2="char_219_meteo_1", focus=2)]
+[name="Meteorite"]   A patto, ha detto, che tu la smetta di essere così timida.
+[Character(name="char_259_Jessica_1#4", name2="char_219_meteo_1", focus=1)]
+[name="Jessica"]   Uuh…
+[Character(name="char_259_Jessica_1#4", name2="char_219_meteo_1", focus=2)]
+[name="Meteorite"]   …Non fare subito quella faccia da pianto!
+[name="Meteorite"]   Non sei della Blacksteel, tu…?
+[Character(name="char_259_Jessica_1#5", name2="char_219_meteo_1", focus=1)]
+[name="Jessica"]   I-io non… non sto piangendo…
+[Character(name="char_219_meteo_1")]
+[name="Meteorite"]   ……
+[name="Meteorite"]   …Comunque sia, andiamo avanti con la missione.
+[name="Meteorite"]   Il nostro prossimo compito è perlustrare tutte le zone di questa città in rovina, insieme alle altre squadre di ricognizione.
+[name="Meteorite"]   Oltre a cercare eventuali sopravvissuti, dobbiamo farci un quadro della situazione.
+[name="Meteorite"]   Se ci imbattiamo in qualche problema con degli infetti, dovremo chiuderla in fretta.
+[name="Meteorite"]   Non è una missione particolarmente pericolosa, ma la prudenza non è mai troppa.
+[name="Meteorite"]   Se dovesse esserci di mezzo Reunion, passiamo le informazioni essenziali alla dottoressa Kal'tsit e ci ritiriamo.
+[Character(name="char_259_Jessica_1")]
+[name="Jessica"]   Mh, mh.
+[Character(name="char_193_frostl_1")]
+[name="Frostleaf"]   Ricevuto.
+[Character(name="char_219_meteo_1")]
+[name="Meteorite"]   E adesso… è ora di metterci al lavoro sul serio.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[Character(fadetime=0)]
+[PlayMusic(intro="$m_dia_street_intro", key="$m_dia_street_loop", volume=0.8, crossfade=1, delay=0.5)]
+[name=""]   18:12 \ Nuvoloso \ Visibilità 19km 
+[name=""]   Rhodes Island
+[name=""]   Blocco abbandonato di una città mobile – 2° giorno dalla scoperta della “Struttura n. 14” 
+[Background(screenadapt="coverall", image="bg_bridge", width=1, height=1, fadetime=0)]
+[Blocker(a=0, fadetime=1.5, block=true)]
+[Delay(time=0.8)]
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   Ah… Dottore, eccoti qui.
+[Character(name="char_102_texas_1", name2="char_103_angel_1", focus=1)]
+[name="Texas"]   Arrivi al momento giusto, Dr. {@nickname}.
+[Character(name="char_102_texas_1", name2="char_103_angel_1", focus=2)]
+[name="Exusiai"]   Anche il nostro lavoro qui è più o meno finito, ci tocca sparire per un po'~
+[Character(name="char_102_texas_1", name2="char_103_angel_1", focus=-1)]
+[Decision(options="Ve ne andate già?;…Capito.;Mi mancherete.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Character(name="char_106_franka_1", name2="char_107_liskam_1", focus=2)]
+[name="Liskarm"]   Ci rivedremo presto.
+[Character(name="char_106_franka_1", name2="char_107_liskam_1", focus=1)]
+[name="Franka"]   Basterà poco, e saremo di nuovo a Rhodes Island, pronte a ricevere ordini.
+[name="Franka"]   Però non sentire troppo la mia mancanza, eh.
+[Character(name="char_106_franka_1", name2="char_103_angel_1", focus=2)]
+[name="Exusiai"]   Eh, eh, peccato, peccato: noi una scusa così seria non ce l'abbiamo, vero, Texas?
+[Character(name="char_102_texas_1", name2="char_103_angel_1", focus=1)]
+[name="Texas"]   Aspetta un attimo, tu…
+[Character(name="char_102_texas_1", name2="char_103_angel_1", focus=2)]
+[name="Exusiai"]   La Penguin Logistics se ne torna a casa in ferie!
+[name="Exusiai"]   È solo un giorno, un giorno preziosissimo, però! Però—
+[Character(name="char_102_texas_1", name2="char_103_angel_1", focus=1)]
+[name="Texas"]   …Scusate. Non è il genere di cose da dire in un momento come questo.
+[Delay(time=0.5)]
+[Character(name="char_002_amiya_1#2")]
+[name="Amiya"]   Ma no… anche riposarsi è necessario.
+[Character(name="char_102_texas_1", name2="char_002_amiya_1", focus=1)]
+[name="Texas"]   …Questa frase, semmai, dovrei dirla io a te.
+[Character(name="char_102_texas_1", name2="char_002_amiya_1#6", focus=2)]
+[name="Amiya"]   ……?
+[Character(name="char_103_angel_1", name2="char_002_amiya_1#6", focus=1)]
+[name="Exusiai"]   Esatto, esatto. Amiya, anche tu dovresti proprio staccare un po'.
+[Character(name="char_103_angel_1", name2="char_002_amiya_1", focus=2)]
+[name="Amiya"]   A Rhodes Island ci sono ancora cose di cui devo occuparmi…
+[Character(name="char_107_liskam_1", name2="char_002_amiya_1", focus=1)]
+[name="Liskarm"]   Ti capisco, ma Amiya, non devi caricarti di troppa pressione.
+[Character(name="char_106_franka_1", name2="char_002_amiya_1", focus=1)]
+[name="Franka"]   Puoi avere tutta la determinazione del mondo, ma se non smetti mai di strapazzarti, prima o poi il corpo cede.
+[name="Franka"]   Non puoi ammalarti, contano tutti su di te.
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   Io… sono sempre stata circondata dalle premure di tutti voi.
+[Character(name="char_102_texas_1")]
+[name="Texas"]   Ma anche vederti combattere ha dato coraggio a tutti.
+[name="Texas"]   Comunque sia, questo basta.
+[Character(name="char_103_angel_1")]
+[name="Exusiai"]   Già che ci sono, approfitto per farmi un check-up gratis a Rhodes Island, poi torno a casa.
+[Character(name="char_106_franka_1")]
+[name="Franka"]   Anche la nostra missione è praticamente conclusa. E adesso…
+[name="Franka"]   Amiya, Dr. {@nickname}.
+[Character(name="char_106_franka_1", focus=-1)]
+[Decision(options="——？;……", values="1;2")]
+[Predicate(references="1;2")]
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   Vi ascolto.
+[Character(name="char_106_franka_1", name2="char_103_angel_1", focus=0)]
+[name="Franka ed Exusiai"]   ——
+[name="Franka ed Exusiai"]   Forza~&Cheer up!
+[Character(name="char_002_amiya_1#6")]
+[name="Amiya"]   Eh… eh?
+[Character(name="char_107_liskam_1", name2="char_102_texas_1", focus=1)]
+[name="Liskarm"]   Appena consegnato il rapporto, torneremo subito.
+[Character(name="char_107_liskam_1", name2="char_102_texas_1", focus=2)]
+[name="Texas"]   Comunque vada, la vita deve andare avanti.
+[name="Texas"]   Amiya, abbi cura di te.
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   Voi… io…
+[Character(name="char_002_amiya_1#2")]
+[name="Amiya"]   …Sì. Abbiate cura di voi.
+[name="Amiya"]   Alla prossima.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(fadetime=0)]
+[Blocker(a=0, fadetime=1, block=true)]
+[Delay(time=0.6)]
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   ……
+[name="Amiya"]   Dottore.
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   Devo tornare a dare un'occhiata ai bassifondi alla periferia di Lungmen. Credo di poter essere d'aiuto.
+[Character(name="char_002_amiya_1#7", focus=-1)]
+[Decision(options="Te la senti di andarci da sola?;Non sarà pericoloso…?;Amiya, vuoi che venga con te?", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Character(name="char_002_amiya_1#3")]
+[name="Amiya"]   Non preoccuparti, Dottore.
+[name="Amiya"]   Projekt Red, un'operatrice di Rhodes Island, si trova a Lungmen per un'altra missione.
+[name="Amiya"]   È bravissima!
+[name="Amiya"]   Con lei al mio fianco, non c'è niente di cui preoccuparsi.
+[Delay(time=0.6)]
+[Dialog]
+[Blocker(block=true)]
+[Image]

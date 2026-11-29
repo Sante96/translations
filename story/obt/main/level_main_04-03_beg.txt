@@ -1,0 +1,92 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第三十二关（前）
+[Background(screenadapt="coverall", image="bg_ri_1", width=1, height=1, fadetime=1)]
+[PlayMusic(intro="$m_dia_street_intro", key="$m_dia_street_loop", volume=0.8, crossfade=1, delay=0.5)]
+[Delay(time=1)]
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]   Capito.
+[name="Kal'tsit"]   Bene, restiamo in contatto. Appena fiuti qualcosa, avvisami subito.
+[name="Kal'tsit"]   Basta premere il terzo tasto. Mh.
+[name="Kal'tsit"]   —Mh? Dr. {@nickname}?
+[name="Kal'tsit"]   E Amiya?
+[Character(name="char_003_kalts_1", focus=-1)]
+[Decision(options="Amiya è andata nei bassifondi.", values="1")]
+[Predicate(references="1")]
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]   —E tu l'hai lasciata andare da sola.
+[name="Kal'tsit"]   …Pazienza, almeno c'è qualcuno a proteggerla.
+[name="Kal'tsit"]   Anche seguendola, con ogni probabilità le avresti fatto solo da zavorra. Per questa volta non te ne faccio una colpa.
+[name="Kal'tsit"]   E tu? Hai fatto il viaggio di ritorno senza nessuno?
+[name="Kal'tsit"]   Ah, la Penguin Logistics.
+[name="Kal'tsit"]   Anche tu devi badare di più alla tua incolumità. Non sempre riusciremo a ingaggiare guide locali affidabili.
+[name="Kal'tsit"]   Dr.{@nickname}——
+[name="Kal'tsit"]   Amiya non resterà a Lungmen a lungo: dopo ha altre missioni.
+[name="Kal'tsit"]   Ti ritroverai di nuovo faccia a faccia con lei.
+[name="Kal'tsit"]   —Al posto tuo, le direi le parole che allora sono rimaste non dette.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(fadetime=0)]
+[Background(screenadapt="coverall", image="bg_lungmen_m", fadetime=0)]
+[Blocker(a=0, fadetime=0.6, block=true)]
+[Delay(time=0.6)]
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   Ah, Dottore?
+[name="Amiya"]   Mi hai aspettata per tutto questo tempo…
+[name="Amiya"]   Scusami se ti ho fatto aspettare tanto.
+[name="Amiya"]   Mh? Ho un'espressione diversa da quando sono uscita?
+[Character(name="char_002_amiya_1#3")]
+[name="Amiya"]   ……
+[name="Amiya"]   Sono successe alcune cose.
+[name="Amiya"]   Credo che…
+[name="Amiya"]   forse anche la comandante Ch'en abbia un suo modo di vedere le cose.
+[name="Amiya"]   Anche se ha parole dure, anche se ha fatto cose che faccio fatica ad accettare…
+[name="Amiya"]   forse la distanza tra noi non è poi così grande.
+[name="Amiya"]   Lei ha le sue responsabilità.
+[Character(name="char_002_amiya_1#2")]
+[name="Amiya"]   …Ah… ecco come stanno le cose.
+[name="Amiya"]   Anche lei si porta addosso tanti pesi.
+[name="Amiya"]   Forse anch'io…
+[Character(name="char_002_amiya_1#2", focus=-1)]
+[Decision(options="Amiya, anche tu ti porti addosso tanti pesi.;……", values="1;2")]
+[Predicate(references="1;2")]
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   Dici…?
+[name="Amiya"]   Io… è solo che non avevo altra scelta.
+[Character(name="char_002_amiya_1", focus=-1)]
+[Decision(options="Almeno tu, Amiya, sei rimasta fedele alla tua scelta.;……", values="1;2")]
+[Predicate(references="1;2")]
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   …Se arrivare a conseguenze del genere si può chiamare restare fedeli.
+[name="Amiya"]   Dottore, non c'è bisogno… di consolarmi così.
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   In realtà, lo so bene.
+[name="Amiya"]   Non so…
+[name="Amiya"]   non so fino a quando dovremo camminare prima che questa terra cambi…
+[Character(name="char_002_amiya_1#3")]
+[name="Amiya"]   Ma una cosa la so.
+[name="Amiya"]   Non mi arrenderò.
+[name="Amiya"]   Mi assumerò qualsiasi conseguenza, perché… questa strada l'ho scelta io.
+[Character(name="char_002_amiya_1#3")]
+[name="Amiya"]   Dottore…
+[name="Amiya"]   Tu… resterai al mio fianco?
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   Anche se… questo senso di colpa non se ne andrà mai…
+[name="Amiya"]   il rimpianto di non essere riuscita a tenere stretti tutti, il rimpianto di non aver potuto salvare i miei amici…
+[Character(name="char_002_amiya_1#3")]
+[name="Amiya"]   Ma devo affrontarlo a testa alta.
+[name="Amiya"]   Insieme a tutti quelli di Rhodes Island—
+[Delay(time=0.6)]
+[Dialog]
+[PlaySound(key="$phone")]
+[Delay(time=3)]
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   Mh? È una chiamata della dottoressa Kal'tsit…
+[name="Amiya"]   Dottoressa Kal'tsit? È successo qualcosa?
+[Character(fadetime=0)]
+[name="Kal'tsit"]   Amiya, sono arrivati messaggi da alcune squadre di ricognizione.
+[name="Kal'tsit"]   La situazione si è fatta urgente: non c'è tempo da perdere.
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   D'accordo, arrivo subito.
+[Delay(time=0.6)]
+[Dialog]
+[Blocker(block=true)]
+[Image]

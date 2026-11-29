@@ -1,0 +1,74 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第十三关（前）
+[stopmusic]
+[name=""]   5:57 \ Nuvoloso \ Visibilità 17km 
+[name=""]   Deserto a 4km dall'anello esterno di Lungmen 
+[name=""]   4 giorni dopo la fine dell'operazione di salvataggio a Chernobog 
+[dialog]
+[delay(time=1)]   
+[PlaySound(key="$d_gen_transmissionget",volume=0.6)]
+[image(image="bg_2_call", fadetime=2)]
+[name="PRTS"]   Buongiorno, Dr. {@nickname}. Ha riposato per 99999999—
+[name="PRTS"]   —ore.
+[name="PRTS"]   So bene che non ha alcuna voglia di alzarsi, ma qualcuno richiede la sua presenza immediata nella sala riunioni operativa.
+[name="PRTS"]   Inoltre, la dottoressa Kal'tsit le raccomanda di aprire spesso le finestre per far circolare l'aria, e di uscire sul ponte a prendere il sole per mantenere equilibrati i livelli di vitamina D.
+[dialog]
+[PlaySound(key="$d_gen_transmissionget",volume=0.6)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0, block=true)]
+[Image(fadetime=0)]
+[PlaySound(key="$d_gen_walk_n",volume=0.6)]
+[delay(time=1.5)]
+[Background(image="bg_bridge", width=1, height=1, fadetime=1, screenadapt="coverall")]
+[PlaySound(key="$d_gen_soldiersrun",volume=0.4)]
+[delay(time=1.4)]
+[delay(time=2)]
+[PlayMusic(intro="$m_dia_street_intro", key="$m_dia_street_loop", volume=0.8, crossfade=1, delay=0.5)]
+[Blocker(a=0, fadetime=2, block=true)]
+[Delay(time=1.4)]
+[Character(name="char_002_amiya_1#2")]
+[name="Amiya"]   Ah, è il Dottore! Buongiorno.
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  Dr. {@nickname}, eccoti.
+[Character(name="char_002_amiya_1#2")]
+[name="Amiya"]   Dottore, ti senti meglio?
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]   Ieri sembrava che avessi ancora qualche dolore, e ti muovevi a fatica.
+[Decision(options="Ho recuperato completamente. E tu?", values="1")]
+[Predicate(references="1")]
+[Character(name="char_002_amiya_1#2")]
+[name="Amiya"]   Oggi mi sento piena di energia, ormai sto benissimo!
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]   Del resto, ci aspettano altre missioni…
+[Character(name="char_002_amiya_1#2")]
+[name="Amiya"]   …e bisogna prepararsi per tempo. Anche tu, Dottore, devi abituarti a rimetterti in sesto in fretta, eh.
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  Dottore.
+[name="Dobermann"]  La nostra operazione a Chernobog ci è costata perdite pesanti, ma ci ha fruttato parecchie informazioni su Reunion, e soprattutto ci ha permesso di salvare proprio te, Dottore.
+[name="Dobermann"]  In seguito ai colloqui di ieri, la città mobile più vicina, “Lungmen”, ci ha inviato un accordo quadro di cooperazione e ha accettato di scambiare informazioni con noi.
+[name="Dobermann"]  Ci sono indizi che “Lungmen” sia diventata il prossimo obiettivo di Reunion.
+[name="Dobermann"]  Il resto potrà essere definito solo dopo l'approvazione della dottoressa Kal'tsit, che si trova ancora dentro Lungmen.
+[Character(name="char_002_amiya_1#2")]
+[name="Amiya"]   Per ora Lungmen ci ha permesso di sostare nei pressi della città, e si è offerta di rimborsarci una parte del materiale perso durante l'operazione e delle provviste consumate.
+[name="Amiya"]   In cambio, Rhodes Island dovrà aiutare Lungmen in alcuni compiti temporanei di difesa dell'anello esterno della città.
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]   Ma se oggi ci vediamo così presto è perché…
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  Lascia, Amiya, spiego io.
+[name="Dobermann"]  Da ieri sera è stato avvistato nelle terre selvagge un altro gruppo di sopravvissuti di Chernobog. Si stanno dirigendo verso Lungmen e dovrebbero arrivare nel pomeriggio.
+[name="Dobermann"]  Come nei giorni scorsi, dobbiamo occuparci della difesa della periferia del Distretto 5 di Lungmen, solo che stavolta potrebbero infiltrarsi più membri di Reunion.
+[name="Dobermann"]  La situazione è un po' diversa, quindi prima di partire dobbiamo illustrarti una nuova strategia.
+[Character(name="char_002_amiya_1#2")]
+[name="Amiya"]  Allora, Dottore, oggi conto sui tuoi consigli…
+[name="Amiya"]  Forza!
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  Bene…
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Character(fadetime=0)]
+[Background(image="bg_0_rhodes3", fadetime=0, screenadapt="coverall", screenadapt="coverall")]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=1, block=true)]
+[name="Dobermann"]  Completate ciascuno i vostri preparativi per la partenza. Dottore, la formazione delle squadre già decisa va comunicata agli altri operatori, così potranno prepararsi.
+[name="Dobermann"]  Si parte 15 minuti dopo la fine dell'esercitazione.
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[dialog]
+[image(fadetime=0)]
+[Delay(time=0.4)]
+[name="Dobermann"]  E stavolta, mi raccomando, niente ritardi.

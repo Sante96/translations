@@ -1,0 +1,127 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第十四关（前）
+[name="Ch'en"]   Entrate.
+[Delay(time=0.3)]
+[PlaySound(key="$d_gen_dooropen", volume=0.7)]
+[character]
+[Dialog]
+[Background(image="bg_lungmen_o", width=1, height=1, fadetime=2)]
+[PlayMusic(intro="$mist_loop", key="$mist_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Character(name="char_003_kalts_1",name2="char_2005_weiyw_1")]
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   …Dottoressa Kal'tsit!
+[Character(name="char_003_kalts_1")]
+[Delay(time=0.6)]
+[name="Kal'tsit"]   —Amiya…
+[Character(name="char_003_kalts_1#3")]
+[name="Kal'tsit"]   ……{@nickname}。
+[name="Kal'tsit"]   Sei arrivata.
+[PlaySound(key="$d_gen_doorclose", volume=0.5)]
+[Delay(time=1)]
+[Character(name="char_003_kalts_1#3", focus=-1)]
+[Decision(options="……", values="1")]
+[Predicate(references="1")]
+[Character(name="char_010_chen_1")]
+[name="Ch'en"]   Ehm, ehm.
+[name="Ch'en"]   Governatore Wei, sono arrivati anche gli altri due rappresentanti di Rhodes Island.
+[Character]
+[Dialog]
+[Character(name="char_2005_weiyw_1")]
+[Delay(time=1)]
+[name="Wei Yenwu"]   Oh, giusto in tempo.
+[name="Wei Yenwu"]   Accomodatevi. La signorina Kal'tsit mi stava illustrando la situazione.
+[Character(name="char_003_kalts_1", name2="char_2005_weiyw_1", focus=1)]
+[name="Kal'tsit"]   Allora proseguo. Quanto alla situazione attuale, credo che anche lei, signor Wei, ne abbia già un quadro molto chiaro.
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Image(image="bg_0_tv",x=0, y=-20, xScale=1.1, yScale=1.1, fadetime=0)]
+[ImageTween(xFrom=0, yFrom=-20, xTo=0, yTo=0, xScaleFrom=1.1, yScaleFrom=1.1, xScaleTo=1, yScaleTo=1, duration=7, block=false)]
+[Blocker(a=0, fadetime=0.6, block=true)]
+[PlaySound(key="$slideshow", volume=0.2,channel="2", loop=true)]
+[Blocker(a=0, fadetime=1.5, block=false)]
+[name="Kal'tsit"]   La rete d'informazioni di Lungmen raccoglie ogni giorno una gran mole di notizie su Reunion: immagino che la città dia grande importanza alla questione.
+[name="Kal'tsit"]   Eppure, con questo soltanto, a Lungmen mancano ancora alcune informazioni cruciali.
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[image]
+[Blocker(a=0, fadetime=0.6, block=true)]
+[Character(name="char_003_kalts_1", name2="char_010_chen_1", focus=2)]
+[name="Ch'en"]   ……
+[Character(name="char_003_kalts_1", name2="char_010_chen_1", focus=1)]
+[name="Kal'tsit"]   I semplici controlli sanitari sugli infetti non bastano a contrastare Reunion: l'L.G.D. di Lungmen dovrebbe saperlo meglio di chiunque altro.
+[name="Kal'tsit"]   Reunion non si sottoporrà docilmente ai controlli, né aspetterà che le autorità abbiano il tempo di reagire. Perciò—
+[name="Kal'tsit"]   Senza l'aiuto di Rhodes Island, se Lungmen continuerà con l'attuale politica verso gli infetti, respingere i prossimi attacchi di Reunion le costerà perdite enormi.
+[Character(name="char_003_kalts_1", name2="char_010_chen_1", focus=2)]
+[name="Ch'en"]   Mi scusi, devo intervenire.
+[name="Ch'en"]   Sulle difese di Lungmen, l'L.G.D. è informato molto meglio di Rhodes Island. E contro le infiltrazioni di Reunion abbiamo già preso le misure necessarie.
+[name="Ch'en"]   Solo che, al momento, Lungmen non ha alcun obbligo di mettere Rhodes Island al corrente delle direttive delle sue operazioni riservate.
+[Character(name="char_003_kalts_1", name2="char_2005_weiyw_1", focus=2)]
+[name="Wei Yenwu"]    ……
+[name="Wei Yenwu"]    Signorina Kal'tsit, prosegua pure.
+[Character(name="char_003_kalts_1", name2="char_2005_weiyw_1", focus=1)]
+[name="Kal'tsit"]   Lungmen ha certamente esperienza con gli infetti disarmati, ma temo che non ne abbia ancora con bande organizzate di infetti violenti, e questo potrebbe costarle perdite inutili.
+[name="Kal'tsit"]   Per quel che Rhodes Island ha visto finora, solo gli infetti sono davvero in grado di contrastare gli infetti.
+[Character(name="char_2005_weiyw_1")]
+[name="Wei Yenwu"]   Dunque, Rhodes Island ha già maturato un'esperienza concreta nelle operazioni contro Reunion?
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Image(image="bg_0_rhodes2",x=0, y=0, xScale=1.2, yScale=1.2, fadetime=0)]
+[ImageTween(xFrom=0, yFrom=-0, xTo=0, yTo=0, xScaleFrom=1.2, yScaleFrom=1.2, xScaleTo=1, yScaleTo=1, duration=27, block=false)]
+[Blocker(a=0, fadetime=0.6, block=true)]
+[Character(name="char_003_kalts_1", name2="char_2005_weiyw_1", focus=1)]
+[name="Kal'tsit"]   Un po' di esperienza, sì. Ma non oserei definirci esperti.
+[Character(name="char_003_kalts_1", name2="char_2005_weiyw_1", focus=2)]
+[CharacterCutin(widgetID="1", name="char_2005_weiyw_1", style="cutin", fadestyle= "horiz_expand_center", fadetime=0.5, offsetx=300, width=200, block=true)]
+[name="Wei Yenwu"]   Oh—?
+[name="Wei Yenwu"]   Ho sentito dire che Rhodes Island è rimasta coinvolta nei fatti di Chernobog, e che ne ha ricavato parecchie altre informazioni su Reunion.
+[CharacterCutin(widgetID="1", fadetime=0.5, block=true)]
+[Character(name="char_003_kalts_1", name2="char_2005_weiyw_1", focus=1)]
+[CharacterCutin(widgetID="1", name="char_003_kalts_1", style="cutin", fadestyle= "horiz_expand_center", fadetime=0.5, offsetx=-300, width=200, block=true)]
+[name="Kal'tsit"]   Da qualunque fonte lei l'abbia saputo, signor Wei—
+[name="Kal'tsit"]   non si tratta di informazioni che possiamo scambiare con Lungmen in questa fase. È solo il nostro curriculum: il titolo che ci permette di stare qui a parlare con lei, signor Wei.
+[CharacterCutin(widgetID="1", fadetime=0.5, block=true)]
+[name="Wei Yenwu"]   Sta a Lungmen decidere se fare o meno uno scambio di interessi con voi. Se Rhodes Island non è in grado di fornire nemmeno informazioni di questo livello—
+[name="Wei Yenwu"]   Heh.
+[name="Wei Yenwu"]   Lungmen non potrà fidarsi delle vostre reali capacità.
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[character]
+[image]
+[Blocker(a=0, fadetime=0.6, block=true)]
+[Character(name="char_003_kalts_1", name2="char_2005_weiyw_1", focus=1)]
+[name="Kal'tsit"]   Signor Wei, forse non sono stata abbastanza chiara.
+[name="Kal'tsit"]   Ma ci tengo a sottolinearlo: le informazioni che Rhodes Island offre se l'è conquistate proprio con le sue capacità.
+[Character(name="char_003_kalts_1", name2="char_010_chen_1", focus=2)]
+[name="Ch'en"]   Comunque sia, Lungmen non può fidarsi di Rhodes Island, che è a sua volta un gruppo di infetti.
+[Character(name="char_003_kalts_1", name2="char_010_chen_1", focus=1)]
+[name="Kal'tsit"]   Se la signorina Ch'en ritiene che la sicurezza di Lungmen conti meno di una punizione cieca degli infetti—
+[name="Kal'tsit"]   allora mi sottometterò subito alle leggi locali e lascerò che la signorina Ch'en mi arresti. Poi, dalla mia cella, guarderò Reunion ridurre Lungmen in cenere, rammaricandomene in silenzio.
+[name="Kal'tsit"]   Stavolta, Lungmen non ha scelta.
+[Character(name="char_003_kalts_1", name2="char_010_chen_1#5", focus=2)]
+[Blocker(a=0.6, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[Blocker(a=0, fadetime=0.1, block=true)]
+[CameraShake(duration=0.5, xstrength=10, ystrength=12, vibrato=15, randomness=90, fadeout=true, block=false)]
+[name="Ch'en"]   —Lungmen non è una città che rifiuta la buona volontà solo perché qualcuno parla con insolenza—
+[name="Ch'en"]   ma non è nemmeno un ente di beneficenza che accoglie lobbisti inutili.
+[Character(name="char_2005_weiyw_1", name2="char_010_chen_1#5", focus=1)]
+[name="Wei Yenwu"]   Sovrintendente Ch'en.
+[Character(name="char_2005_weiyw_1", name2="char_010_chen_1#5", focus=2)]
+[name="Ch'en"]   Governatore Wei, non ritengo opportuno coinvolgere infetti venuti da fuori negli affari riservati di Lungmen.
+[Character(name="char_2005_weiyw_1", name2="char_010_chen_1#5", focus=1)]
+[name="Wei Yenwu"]   Calma, sovrintendente Ch'en, sono nostri ospiti.
+[name="Wei Yenwu"]   —Miei ospiti.
+[Character(name="char_2005_weiyw_1", name2="char_010_chen_1#5", focus=2)]
+[name="Ch'en"]   ……
+[name="Ch'en"]   Sissignore.
+[Character(name="char_2005_weiyw_1", name2="char_010_chen_1", focus=2)]
+[name="Ch'en"]   Finché non violeranno le leggi di Lungmen, li tollererò, signore.
+[Character(name="char_2005_weiyw_1", name2="char_003_kalts_1", focus=1)]
+[name="Wei Yenwu"]   Ah, perdonatemi. Mi è tornato in mente un detto—
+[name="Wei Yenwu"]   —Sì, mh…
+[name="Wei Yenwu"]   C'è una sola cosa a cui do importanza.
+[name="Wei Yenwu"]   La forza.
+[name="Wei Yenwu"]   A quanto mi risulta, anche Rhodes Island ha partecipato al rastrellamento degli infetti qui intorno, vero?
+[name="Wei Yenwu"]   Sovrintendente Ch'en, in base alle informazioni accertate finora, come valuti la forza militare di Rhodes Island?
+[Character(name="char_010_chen_1")]
+[name="Ch'en"]   …Se mi è concesso, descriverò brevemente le operazioni di Rhodes Island a cui ho assistito.
+[name="Ch'en"]   —Ecco i dettagli—
+[stopSound(channel="2", fadetime=1)]
+[Delay(time=0.6)]
+[Dialog]
+[Blocker(block=true)]
+[Image]

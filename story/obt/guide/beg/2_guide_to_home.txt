@@ -1,0 +1,171 @@
+[HEADER(is_tutorial=true, is_skippable=true, is_autoable=true, fit_mode="BLACK_MASK", deny_auto_switch_scene=true)] 引导2到主界面
+[stopmusic(fadetime=1)]
+[Background(image="bg_indoor_1", width=1, height=1, fadetime=1)]
+[Delay(time=1)]
+[Character(name="char_013_riop")]
+[name="Operatore Guardia"]   L'ultimo!
+[CameraShake(duration=1.5, xstrength=7, ystrength=5, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Character(name="char_1002_nsabr_2")]
+[Blocker(a=1, r=255, g=255, b=255, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[PlaySound(key="$d_sp_ballista")]
+[Blocker(a=0, fadetime=1.5, block=false)]
+[name="Membro di Reunion"]   Ugh!
+[Character(name="char_013_riop")]
+[Dialog]
+[Character(fadetime=0)]
+[Delay(time=0.5)]
+[PlayMusic(intro="$escape_intro", key="$escape_loop", volume=0.8, crossfade=1.5)]
+[Character(name="char_013_riop")]
+[name="Operatore Guardia"]   Obiettivi rimanenti eliminati. La squadra nemica è in rotta!
+[name="Operatore Guardia"]   …Le direttive di Dr. {@nickname} sono proprio come diceva Amiya: ti fanno sentire al sicuro.
+[Character(name="char_002_amiya_1#10")]
+[name="Amiya"]   Visto? Liscio come l'olio, no?
+[name="Amiya"]   Il Dottore ha affrontato ben altro che scontri di questo livello.
+[Character(fatetime=0.5, block=true)]
+[delay=1]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.8, block=true)]
+[Character(name="char_1002_nsabr_2")]
+[name="Membro di Reunion"]   Coff… Com'è possibile… qualcuno che ci ostacola… e non è di Ursus…
+[name="Membro di Reunion"]   Non vi lasceremo… intralciare la nostra causa!
+[dialog]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$p_imp_whip_h")]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0.25, block=true)]
+[CameraShake(duration=0.6, xstrength=5, ystrength=8, vibrato=30, randomness=90, block=true)]
+[Character(name="char_1002_nsabr_2")]
+[PlaySound(key="$d_gen_walk_n")]
+[Character(name="char_130_doberm_ex")]
+[name="？？？"]   Non ci provare!
+[Character(name="char_013_riop")]
+[name="Operatore Guardia"]   I-istruttrice Dobermann!
+[Character(name="char_013_riop", name2="char_130_doberm_ex", focus=2)]
+[name="Dobermann"]   Ma che fai, ti incanti?! Ancora un attimo e ti riducevano a un colabrodo!
+[Character(name="char_013_riop", name2="char_130_doberm_ex", focus=1)]
+[name="Operatore Guardia"]   M-mi scusi!
+[Character(name="char_013_riop", name2="char_130_doberm_ex", focus=2)]
+[name="Dobermann"]   Svelti! Ricomponete la formazione!
+[Character(name="char_013_riop", name2="char_130_doberm_ex", focus=1)]
+[name="Operatore Guardia"]   Signorsì!
+[Character(name="char_002_amiya_1#2")]
+[name="Amiya"]   Dobermann! Sei arrivata!
+[Character(name="char_002_amiya_1#2", name2="char_130_doberm_ex", focus=2)]
+[name="Dobermann"]   È un'emergenza. Anche la mia squadra è stata attaccata, e sempre da Reunion.
+[name="Dobermann"]   Per questo sono corsa subito a raggiungervi.
+[Character(name="char_002_amiya_1#2", name2="char_130_doberm_ex", focus=1)]
+[name="Amiya"]   Perché mai Reunion dovrebbe attaccarci…?
+[Character(name="char_002_amiya_1#2", name2="char_130_doberm_ex", focus=2)]
+[name="Dobermann"]   Un'organizzazione per i diritti degli infetti… Li ho sempre considerati solo un po' estremisti, radicali alla cieca—
+[name="Dobermann"]   —e adesso passano alla violenza, per giunta in una città di Ursus? Si stanno scavando la fossa da soli.
+[name="Dobermann"]   D'ora in poi, qui la situazione non potrà che farsi ancora più caotica.
+[name="Dobermann"]   Amiya, dobbiamo lasciare Chernobog immediatamente.
+[Character(name="char_002_amiya_1#1", name2="char_130_doberm_ex", focus=1)]
+[name="Amiya"]   D'accordo. Il Dottore ormai è in salvo: adesso basta ritirarci come previsto dal piano.
+[Delay(time=0.5)]
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]    —È Dr. {@nickname}, dunque?
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   S-sì, esatto.
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]    Dr. {@nickname}, forse non conosci me, ma conosci Amiya. Per la tua sicurezza—
+[Character(name="char_002_amiya_1", name2="char_130_doberm_ex", focus=1)]
+[name="Amiya"]   No, no…
+[name="Amiya"]   Ehm, Dobermann, il Dottore al momento non sta molto bene.
+[name="Amiya"]   In poche parole, il Dottore… ha perso la memoria.
+[Character(name="char_002_amiya_1", name2="char_130_doberm_ex", focus=2)]
+[name="Dobermann"]    Ha perso la memoria?
+[name="Dobermann"]    …E adesso come si fa? Vuoi ancora affidare il comando a una persona che…
+[Character(name="char_002_amiya_1", name2="char_130_doberm_ex", focus=1)]
+[name="Amiya"]   Il Dottore è ancora in grado di guidare la squadra.
+[name="Amiya"]   …Almeno, nella battaglia di poco fa, ho potuto verificarlo.
+[Character(name="char_002_amiya_1", name2="char_130_doberm_ex", focus=2)]
+[name="Dobermann"]   ……
+[name="Dobermann"]   Io però non riesco a fidarmi così alla leggera di una persona che non conosco.
+[name="Dobermann"]   Ma di te mi fido, Amiya.
+[Character(name="char_002_amiya_1", name2="char_130_doberm_ex", focus=1)]
+[name="Amiya"]   …Ho capito.
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]   Dr. {@nickname}, sono Dobermann, caposquadra della Squadra operativa E1.
+[name="Dobermann"]   Ti scorteremo da questa città di Ursus, Chernobog, fino a Rhodes Island.
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[image(image="avg_map_1")]
+[ImageTween(image="avg_map_1", tiled=true, xScaleTo=1.3, yScaleTo=1.3, xTo=-200, duration=75, block=false)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.8, block=true)]
+[name="Dobermann"]   Siamo in una struttura abbandonata della zona centrale di Chernobog: a questo punto dovremmo ripiegare verso ovest.
+[Character(name="char_002_amiya_1", name2="char_130_doberm_ex", focus=1)]
+[ImageTween(image="avg_map_1", tiled=true, xScaleTo=1.8, yScaleTo=1.8, xTo=-200, duration=75, block=false)]
+[name="Amiya"]   Però… se si interrompevano le comunicazioni con la dottoressa Kal'tsit, io e l'istruttrice Dobermann dovevamo prima guidare ciascuna la propria squadra fino al punto di raccolta a ovest, ricongiungerci e solo allora confermare il segnale di ritirata.
+[name="Amiya"]   Almeno, questo era il piano…
+[name="Dobermann"]    Magari filasse tutto così liscio.
+[name="Dobermann"]    Oggi è la nostra ultima occasione per portarti via dal Sarcofago, Dr. {@nickname}.
+[name="Dobermann"]    Solo che… ho un brutto presentimento.
+[character]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[image]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.8, block=true)]
+[Character(name="char_016_medic", name2="char_002_amiya_1", focus=1)]
+[name="Medico"]   A-Amiya!
+[Character(name="char_016_medic", name2="char_002_amiya_1#6", focus=2)]
+[name="Amiya"]   Che succede?
+[Character(name="char_016_medic", name2="char_002_amiya_1#6", focus=1)]
+[name="Medico"]   È… è una richiesta di comunicazione da Rhodes Island!
+[Character(name="char_002_amiya_1#6", focus=-1)]
+[name="Amiya"]   Le comunicazioni sono tornate?! Non sarà la dottoressa Kal'ts…
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Character(name="char_002_amiya_1#6", focus=-1)]
+[name="？？？"]   Spiacente, non è lei.
+[image(image="bg_2_call")]
+[PlaySound(key="$d_gen_transmissionget",volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.8, block=true)]
+[Character(name="char_002_amiya_1#1", focus=1)]
+[name="Amiya"]   PRTS……？
+[Character(name="char_002_amiya_1#1", focus=-1)]
+[name="PRTS"]   La richiesta di connessione neurale d'emergenza è stata attivata accidentalmente.
+[name="PRTS"]   Anche la Rhodes Island è soggetta a interferenze: soltanto la connessione neurale riesce a funzionare, e a fatica.
+[name="PRTS"]   Impossibile raggiungere via radio Kal'tsit, che non ha ancora fatto ritorno a Rhodes Island.
+[name="PRTS"]   Ho verificato che è al sicuro, Amiya: il mio compito è dunque concluso.
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]   Questo coso…
+[name="Dobermann"]   Ti pare il momento?
+[Character(name="char_002_amiya_1#1", focus=-1)]
+[name="PRTS"]   Se non ha bisogno di usare la sua connessione neurale per operare su Rhodes Island, mi disconnetterò a breve.
+[name="PRTS"]   Se ho disturbato la sua festa, me ne scuso infinitamente.
+[Character(name="char_002_amiya_1#5", focus=1)]
+[name="Amiya"]   No, no! Non chiudere… ho bisogno che tu mi dia una mano.
+[name="Amiya"]   Dobermann, il Dottore ha bisogno di questo aiuto.
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]   Ricevuto. Ma fai in fretta.
+[Character(name="char_002_amiya_1#5", focus=1)]
+[name="Amiya"]   Dottore, anche PRTS è uno dei nostri… compagni. Ti guiderà nei prossimi passi.
+[name="Amiya"]   Abbiamo poco tempo, ma adesso ti ricollego al sistema logistico di Rhodes Island.
+[name="Amiya"]   Così, mentre combattiamo, potrai sfruttarlo per darci un vantaggio. 
+[name="Amiya"]   All'inizio forse sarà difficile abituarsi, non è come dare ordini a voce, ma se lo usi bene l'intera operazione di salvataggio filerà molto più liscia. Quindi, ti prego…
+[name="Amiya"]   …fidati di me. Fai come vuoi tu, nel modo che ti è familiare…
+[name="Amiya"]   PRTS… cominciamo.
+[Character(name="char_002_amiya_1#1", focus=-1)]
+[name="PRTS"]   È necessario verificare l'identità dell'amministratore. Selezionare il metodo di identificazione.
+[Character(name="char_002_amiya_1#2", focus=1)]
+[name="Amiya"]   Ah, Dottore… di' qualcosa, per favore.
+[Decision(options="(Parla)", values="1")]
+[Predicate(references="1")]
+[PlaySound(key="$d_gen_transmissionget",volume=0.4)]
+[Character(name="char_002_amiya_1#3", focus=-1)]
+[name="PRTS"]   Non so perché, invece di parlare, lei abbia toccato il centro dello schermo—
+[name="PRTS"]   —ma ho comunque trovato un'impronta digitale corrispondente. Identità confermata. Livello di autorizzazione: 8.
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.6, block=true)]
+[Background]
+[Character(fadetime=0)]
+[Image(image="avg_ep00",x=0, y=0, xScale=1, yScale=1, fadetime=0)]
+[Blocker(a=0, fadetime=0.6, block=false)]
+[ImageTween(xFrom=0, yFrom=0, xTo=0, yTo=-20, xScaleFrom=1, yScaleFrom=1, xScaleTo=1.1, yScaleTo=1.1, duration=15, block=false)]
+[name="PRTS"]   —Le do il bentornato a casa, Dr. {@nickname}.
+[Delay(time=0.6)]
+[Background]
+[character]
+[Dialog]
+[Blocker(block=true)]
+[Image]
+[Blocker(afrom=0, a=1, fadetime=1, block=true)]
+[SkipToThis]
+[GotoPage(dest="home")]

@@ -1,0 +1,333 @@
+[HEADER(is_tutorial=true, is_skippable=true, is_autoable=true, fit_mode="BLACK_MASK", deny_auto_switch_scene=true)] 初始引导
+[PlayMusic(key="$babel_loop", volume=0.8, delay=0.2)]
+[name=""]Oh, sei tu.
+[Dialog]
+[Image(image="bg_0_babel", fadetime=1, block=true)]
+[ImageTween(image="bg_0_babel", tiled=true, xScaleTo=1.05, yScaleTo=1.05, duration=3, block=false)]
+[ImageTween(image="bg_0_babel", tiled=true, xScaleTo=1.5, yScaleTo=1.5, duration=75, block=false)]
+[name=""]È passato molto tempo dal nostro ultimo incontro.
+[name=""]In tutto questo tempo… hai camminato sull'orlo del precipizio.
+[Dialog]
+[Delay(time=1.3)]
+[name=""]Forse hai dimenticato chi sei, ma quel nome lo ricordi ancora. E questo basta.
+[Dialog]
+[name=""]—Bene, non trattenerti qui troppo a lungo.
+[name=""]Dopotutto non sei mio ospite, e non dovresti nemmeno trovarti qui.
+[name=""]Lei ha bisogno di te.
+[Dialog]
+[Delay(time=1)]
+[name=""]23 dicembre.
+[name=""]Forse non ricordi bene che cosa significhi questo giorno per te.
+[name=""]E questo potrebbe metterti in una situazione molto pericolosa.
+[name=""]   ……
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Image]
+[name=""]No.
+[name=""]Devi ricordare.
+[Dialog]
+[PlayMusic(intro="$ekg_loop", key="$ekg_loop", volume=0.8, delay=0)]
+[Blocker(a=1, r=255, g=255, b=255, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[CameraEffect(effect="Grayscale", fadetime=0, keep=true, initamount=0, amount=1)]
+[Image(image="bg_0_am", tiled=true, fadetime=0, block=false)]
+[Blocker(a=0, fadetime=0.3, block=true)]
+[CameraEffect(effect="Grayscale", fadetime=18, amount=0, block=false)]
+[Delay(time=2)]
+[name="Voce lontana"]…Percezione…
+[name="Voce lontana"]Avvio circolazione……clampaggio dell'aorta ascendente…infusione di cardioplegia completata…
+[Dialog]
+[Delay(time=2)]
+[CameraEffect(effect="Grayscale", fadetime=8, amount=1, block=false)]
+[name="Voce lontana"]…Temperatura corporea troppo bassa……esametasone 20cc, in bolo endovena.
+[Dialog]
+[CameraEffect(effect="Grayscale", fadetime=8, amount=0, block=false)]
+[Delay(time=1)]
+[name="Voce lontana"]Pinza emostatica!
+[name="Voce lontana"]…Parametri nella norma…inizio resezione…attenzione alla fibrillazione ventricolare…
+[Dialog]
+[Delay(time=1)]
+[name="Voce lontana"]…Scusa…
+[name="Voce lontana"]Ti ho fatto soffrire di nuovo.
+[Delay(time=0.5)]
+[StopMusic(fadetime=1)]
+[Background(fadetime=1, block=false)]
+[PlaySound(key="$flashback", volume=0.3)]
+[PlaySound(key="$e_atk_arrow_h", volume=0.2, Delay=0.4)]
+[PlaySound(key="$flashback", volume=0.1, Delay=0.3)]
+[PlaySound(key="$flashback", volume=0.2, Delay=0.7)]
+[Blocker(a=1, r=255, g=255, b=255, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[Blocker(a=1, r=159, g=254, b=255, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=255, g=96, b=15, afrom=1, rfrom=14, gfrom=0, bfrom=15, fadetime=0.2, block=true)]
+[Blocker(a=0.8, r=0, g=0, b=0, afrom=0.8, rfrom=255, gfrom=96, bfrom=15, fadetime=0.3, block=true)]
+[delay=0.5]
+[Blocker(a=1, r=0, g=0, b=0, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.3, block=true)]
+[delay=1]
+[Blocker(a=1, r=225, g=225, b=225, afrom=1, rfrom=0, gfrom=0, bfrom=0, fadetime=2, block=true)]
+[Image(fadetime=0)]
+[Image(image="avg_0_2",x=-100, y=-50,xScale=1.3, yScale=1.3, fadetime=0)]
+[name="？？？"]   ……
+[name="？？？"]Dottore…
+[Blocker(a=0, fadetime=10, block=false)]
+[name="？？？"]…la mano!
+[name="？？？"]Stringi… forte!
+[name="？？？"]Stringi forte la mia mano!!
+[Dialog(time=1)]
+[Delay(time=1)]
+[Blocker(a=0, fadetime=2, block=false)]
+[Delay(time=3)]
+[PlayMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.8, crossfade=1, delay=0.5)]
+[Image(image="avg_0_1",x=-100, y=-50,xScale=1.3, yScale=1.3, fadetime=2)]
+[ImageTween(xFrom=-100, yFrom=-50, xTo=0, yTo=0, xScaleFrom=1.3, yScaleFrom=1.3, xScaleTo=1, yScaleTo=1, duration=35, block=false)]
+[name="？？？"]   ……
+[name="？？？"]Emergenza…
+[name="？？？"]…aiu…
+[name="？？？"]…finita…!
+[Dialog]
+[Image(fadetime=2)]
+[Delay(time=2)]
+[Delay(time=1)]
+[Dialog]
+[Character(name="char_002_amiya_1#1")]
+[name="？？？"]Dottore, Dottore!
+[Delay(time=1)]
+[Dialog]
+[name="？？？"]Allora? Come sta il Dottore?
+[name="？？？"]Poco fa… poco fa il Dottore mi aveva stretto la mano, ne sono sicura.
+[name="？？？"]Eppure il Dottore non ha ancora ripreso conoscenza… Che cosa facciamo…
+[Character(name="char_016_medic")]
+[name="Medico"]Amiya! Non agitarti così, cerca di calmarti un po'!
+[Character(name="char_016_medic",name2="char_002_amiya_1#4",focus=2)]
+[name="Amiya"]Ah… s-scusa.
+[Character(name="char_016_medic",name2="char_002_amiya_1#4",focus=1)]
+[name="Medico"]Appena si tratta del Dottore, vai subito nel panico.
+[name="Medico"]Però, Amiya, se il Dottore alla fine… che cosa farai?
+[Character(name="char_016_medic",name2="char_002_amiya_1#4",focus=2)]
+[name="Amiya"]—Sono pronta. Faremo come avevamo detto.
+[Character(name="char_016_medic",name2="char_002_amiya_1#4",focus=1)]
+[name="Medico"]…Ho capito. Faremo come dici tu.
+[Character(name="char_016_medic",name2="char_002_amiya_1#1",focus=2)]
+[name="Amiya"]Allora… conto su di te.
+[Character(name="char_016_medic",name2="char_002_amiya_1#4",focus=2)]
+[name="Amiya"]E il Dottore…
+[Character(name="char_016_medic",name2="char_002_amiya_1#4",focus=1)]
+[name="Medico"]Stai tranquilla, Amiya, le condizioni del Dottore si sono stabilizzate.
+[name="Medico"]Faccio un altro controllo, lascia fare a me.
+[Character(name="char_016_medic",name2="char_002_amiya_1#4",focus=2)]
+[name="Amiya"]Allora… conto su di te!
+[Delay(time=1)]
+[Dialog]
+[Character(name="char_016_medic")]
+[name="Medico"]Mh. Respiro piuttosto debole, pressione nella norma. Non dovrebbe essere niente di grave.
+[Blocker(a=0.6, r=255, g=150, b=13, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[PlaySound(key="$e_atk_blunt_n")]
+[CameraShake(duration=0.5, xstrength=3, ystrength=4, vibrato=30, randomness=90, block=true)]
+[Blocker(a=0, fadetime=0.2, block=true)]
+[Background(image="bg_indoor_1", width=1, height=1, fadetime=0.5, block=true)]
+[Character(name="char_002_amiya_1#6")]
+[name="Amiya"]   ——！
+[Character(name="char_016_medic")]
+[name="Medico"]   ……
+[name="Medico"]Hai aperto gli occhi?
+[name="Medico"]Amiya, ce l'abbiamo fatta, il Dottore ha ripreso conoscenza!
+[Character(name="char_002_amiya_1#3")]
+[name="Amiya"]Dottore…?
+[name="Amiya"]Che bello, che bello… Dottore…
+[Character(name="char_016_medic")]
+[name="Medico"]Ah, attenzione! Adesso non puoi ancora…
+[Blocker(a=0.5, r=1, g=0.5, b=0.5, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[Blocker(a=0,fadetime=0.1, block=true)]
+[CameraShake(duration=0.5, xstrength=10, ystrength=12, vibrato=15, randomness=90, fadeout=true, block=false)]
+[Character(name="char_016_medic")]
+[name="Medico"]Non muoverti per ora, il tuo corpo non si è ancora riabituato del tutto.
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]Dottore…?
+[Delay(time=1)]
+[Dialog]
+[Character(name="char_002_amiya_1#3", focus=-1)]
+[Decision(options="Voi… chi siete?", values="1")]
+[Predicate(references="1")]
+[Character(name="char_002_amiya_1#6")]
+[name="Amiya"]Ah— Dottore— io…
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]   ……
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]Mi chiamo Amiya.
+[name="Amiya"]Siamo venuti a salvarti.
+[Decision(options="…Io sono…?", values="1")]
+[Predicate(references="1")]
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]Tu…
+[name="Amiya"]Tu, come noi, fai parte dell'organizzazione “Rhodes Island”.
+[name="Amiya"]…E cammini al mio fianco.
+[name="Amiya"]   ——Dr.{@nickname}。
+[name="Amiya"]Anzi, sei… la persona più importante che ho.
+[name="Amiya"]Dottore… non ti ricordi?
+[Decision(options="…Posso davvero fidarmi di te?;……;Capisco… Piacere di conoscerti, Amiya.", values="1;2;3")]
+[Predicate(references="1")]
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]   ……
+[name="Amiya"]Lo so. So che per te, Dottore, è difficile da accettare.
+[name="Amiya"]Non pretendo che tu ricordi subito il passato, e non ti chiederò di fidarti di me fin da ora.
+[Predicate(references="2")]
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]Possibile che Dr. {@nickname} non si ricordi nemmeno di me…
+[name="Amiya"]   ……
+[name="Amiya"]Anche se fosse così… non mi arrenderò.
+[name="Amiya"]Per trovarti abbiamo sacrificato tanto, tantissimo…
+[Predicate(references="3")]
+[Character(name="char_002_amiya_1#6")]
+[name="Amiya"]Ah, c-ciao.
+[name="Amiya"]   ……
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]No, non sono… non so come dirlo… Molte cose non sono più come prima.
+[name="Amiya"]Anch'io, di sicuro, sono cambiata rispetto a prima…
+[Predicate(references="1;2;3")]
+[Character(name="char_002_amiya_1#1")]
+[name="Amiya"]Ma almeno per me, Dottore, tu resti sempre la persona più importante. Qualunque cosa succeda, questo non cambierà.
+[name="Amiya"]Quindi, ti prego… ti prego, dammi ancora un po' di tempo.
+[name="Amiya"]Anche solo un pochino…
+[Decision(options="……", values="1")]
+[Predicate(references="1")]
+[Character(name="char_002_amiya_1#1",name2="char_016_medic",focus=2)]
+[name="Medico"]Il Dottore ha davvero… perso la memoria?
+[Character(name="char_002_amiya_1#1",name2="char_016_medic",focus=1)]
+[name="Amiya"]   ……
+[name="Amiya"]Non importa. Se questo può lasciare un po' di spazio al Dottore…
+[Decision(options="Ma dove siamo, esattamente…", values="1")]
+[Predicate(references="1")]
+[name="Amiya"]Qui—
+[character(fadetime=0.5)]
+[CameraShake(duration=0.5, xstrength=8, ystrength=10, vibrato=30, randomness=90, block=false)]
+[PlaySound(key="$b_char_rockexplo")]
+[StopMusic(fadetime=0.8)]
+[delay=0.6]
+[Character(name="char_002_amiya_1#6")]
+[name="Amiya"]Eh? Che cosa succe——
+[character(name="char_002_amiya_1#6", name2="char_013_riop",focus=2)]
+[name="Uomo armato fino ai denti"]Amiya, abbiamo un problema!
+[character(name="char_002_amiya_1#6", name2="char_013_riop",focus=2)]
+[name="Uomo armato fino ai denti"]Qualcuno ha fatto irruzione nella struttura!
+[Blocker(a=1, r=0, g=0, b=0, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.6, block=true)]
+[delay=0.5]
+[Dialog]
+[PlayMusic(intro="$escape_intro", key="$escape_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[CameraShake(duration=0.5, xstrength=8, ystrength=10, vibrato=30, randomness=90, block=false)]
+[Character(name="char_1002_nsabr_1")]
+[Blocker(a=1, r=255, g=255, b=255, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[PlaySound(key="$b_char_rockexplo")]
+[Blocker(a=0, fadetime=1.5, block=true)]
+[Delay(time=0.7)]
+[character(name="char_002_amiya_1#6", name2="char_013_riop",focus=2)]
+[name="Uomo armato fino ai denti"]Da come sono vestiti… non sono soldati di Ursus!
+[character(name="char_1002_nsabr_1")]
+[CameraShake(duration=1, xstrength=4, ystrength=4, vibrato=30, randomness=90, block=false)]
+[PlaySound(key="$d_gen_soldiersrun")]
+[name="Membro di Reunion"]   ——————
+[Dialog]
+[character(name="char_013_riop")]
+[name="Uomo armato fino ai denti"]Che cosa volete?!
+[Dialog]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$d_sp_ballista")]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0.25, block=true)]
+[CameraShake(duration=0.6, xstrength=5, ystrength=8, vibrato=30, randomness=90, block=true)]
+[character(name="char_013_riop")]
+[name="Uomo armato fino ai denti"]Attacco nemico! Amiya, il nemico ha armi pesanti!
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$e_atk_arrow_h")]
+[PlaySound(key="$e_atk_arrow_h")]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0.25, block=true)]
+[CameraShake(duration=0.6, xstrength=5, ystrength=8, vibrato=30, randomness=90, block=true)]
+[character(name="char_016_medic")]
+[name="Medico"]Mmmmh!
+[character(name="char_002_amiya_1#7")]
+[name="Amiya"]Attenzione, tutti! Mettetevi al riparo, proteggete il Dottore!
+[name="Amiya"]Quelle divise… non sarà Reunion? Ma come…
+[name="Amiya"]Squadra di protezione… prepararsi al combattimento!
+[character(name="char_013_riop")]
+[name="Operatore Guardia"]Ricevuto!
+[character]
+[CameraShake(duration=0.5, xstrength=8, ystrength=10, vibrato=30, randomness=90, block=false)]
+[Blocker(a=1, r=255, g=255, b=255, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[PlaySound(key="$d_sp_ballista")]
+[Blocker(a=0, fadetime=1.5, block=true)]
+[character(name="char_013_riop")]
+[name="Operatore Guardia"]Maledizione, ce l'hanno con il Dottore?!
+[character(name="char_002_amiya_1",name2="char_013_riop",focus=1)]
+[name="Amiya"]No… nessun altro dovrebbe sapere dell'esistenza del Dottore.
+[character(name="char_002_amiya_1#7",name2="char_013_riop",focus=1)]
+[name="Amiya"]E il collegamento a distanza con la dottoressa Kal'tsit?
+[character(name="char_002_amiya_1",name2="char_013_riop",focus=2)]
+[name="Operatore Guardia"]Non so perché, ma gli apparecchi hanno smesso di funzionare!
+[character(name="char_002_amiya_1")]
+[name="Amiya"]…Qualcosa ha interrotto le nostre comunicazioni.
+[name="Amiya"]Che il governo di Ursus abbia scoperto le nostre tracce?
+[character(name="char_002_amiya_1",name2="char_013_riop",focus=2)]
+[name="Operatore Guardia"]E adesso che facciamo?
+[character(name="char_002_amiya_1")]
+[name="Amiya"]La dottoressa Kal'tsit, che doveva dirigere questa operazione, adesso non può darci ordini…
+[name="Amiya"]   ……
+[character(name="char_002_amiya_1#7")]
+[name="Amiya"]   ————Dr.{@nickname}。
+[name="Amiya"]——Vorrei che fosse il Dottore a guidarci.
+[Character(name="char_016_medic",name2="char_002_amiya_1",focus=1)]
+[name="Medico"]Ma… non è troppo rischioso? Il Dottore si è appena…
+[Character(name="char_016_medic",name2="char_002_amiya_1",focus=2)]
+[name="Amiya"]…Voglio… provarci.
+[character(name="char_002_amiya_1")]
+[name="Amiya"]Anche se ha perso la memoria, il Dottore ha davvero…
+[name="Amiya"]…combattuto insieme a noi.
+[Blocker(a=1, r=255, g=255, b=255, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[PlaySound(key="$flashback", volume=0.4)]
+[Background(image="bg_wild_a")]
+[CameraEffect(effect="Grayscale", amount=0.8, keep=true)]
+[Character(name="char_002_amiya_1#8")]
+[Blocker(a=0, fadetime=0.2, block=true)]
+[name="？？？"]Grazie per avermi insegnato così tante cose…
+[Blocker(a=1, r=255, g=255, b=255, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[PlaySound(key="$flashback", volume=0.1)]
+[CameraEffect(effect="Grayscale", amount=0)]
+[Background(image="bg_indoor_1")]
+[character(name="char_002_amiya_1#4")]
+[Blocker(a=0, fadetime=0.1, block=true)]
+[name="Amiya"]   ……
+[character(name="char_002_amiya_1")]
+[name="Amiya"]Ne abbiamo passate tante, tantissime insieme…
+[name="Amiya"]Lo so… Dottore, tu puoi portarci alla vittoria.
+[Blocker(a=1, r=255, g=255, b=255, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[PlaySound(key="$flashback", volume=0.4)]
+[Background(image="bg_wild_a")]
+[CameraEffect(effect="Grayscale", amount=0.8, keep=true)]
+[Character(name="char_002_amiya_1#8")]
+[Blocker(a=0, fadetime=0.2, block=true)]
+[name="？？？"]Tu puoi portarci alla vittoria.
+[Blocker(a=1, r=255, g=255, b=255, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[PlaySound(key="$flashback", volume=0.1)]
+[CameraEffect(effect="Grayscale", amount=0)]
+[Background(image="bg_indoor_1")]
+[Character(name="char_002_amiya_1")]
+[Blocker(a=0, fadetime=0.1, block=true)]
+[name="Amiya"]…So che è scortese chiedertelo così all'improvviso. 
+[name="Amiya"]Ma, ma… ti prego, aiutaci.
+[Character(name="char_002_amiya_1#2")]
+[name="Amiya"]Anch'io ti darò supporto!
+[Decision(options="Prima respingiamoli!;……;Non ci resta che contrattaccare, vero?", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]Mh… Nemmeno io vorrei trascinarti di nuovo in questi conflitti, Dottore.
+[name="Amiya"]Ma in questo momento abbiamo un disperato bisogno della tua saggezza, Dr. {@nickname}.
+[name="Amiya"]Spero che in battaglia il Dottore possa ritrovare le sensazioni di un tempo.
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]——Forse nemmeno tu ci credi ancora fino in fondo…
+[Character]
+[Background]
+[name="Amiya"]Ma io credo in te.
+[Image(image="avg_0_3", fadetime=0.8)]
+[name="Amiya"]—Io credo in te. Sono sicura che ce la farai.
+[name="Amiya"]Ti prego, guida——Rhodes Island!
+[Delay(time=0.6)]
+[Dialog]
+[Blocker(block=true)]
+[Image]
+[SkipToThis]
+[StartBattle(stageId="guide_01")]
+[Tutorial(waitForSignal="battle_start")]

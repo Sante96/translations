@@ -1,0 +1,105 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第七关（后）
+[name=""]   Ora sconosciuta \ Meteo sconosciuto \ Visibilità scarsa 
+[name=""]   Chernobog, posizione della Squadra operativa E0
+[name=""]   Operazione di salvataggio di Dr. {@nickname}, fase 3 
+[Background(image="bg_cher_1", width=1, height=1, fadetime=1)]
+[Delay(time=1)]
+[PlayMusic(intro="$mist_loop", key="$mist_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Character(name="char_016_medic")]
+[name="Medico"]  Ah!
+[name="Medico"]  Questo ambulatorio…
+[name="Medico"]  Amiya, non ci eravamo già stati, qui?
+[Character(name="char_016_medic",name2="char_002_amiya_1#1",focus=2)]
+[name="Amiya"]  …È vero…
+[name="Amiya"]  Ma come mai… è ridotto così?
+[Character(name="char_016_medic",name2="char_002_amiya_1#1",focus=1)]
+[name="Medico"]  Non c'è più nessuno… sembra che sia stato attaccato da Reunion…
+[Character(name="char_016_medic",name2="char_002_amiya_1#4",focus=2)]
+[name="Amiya"]  ……
+[Character(name="char_002_amiya_1#4",name2="char_013_riop",focus=2)]
+[name="Operatore Guardia"]  Ma questo non è quell'ambulatorio per infetti, Azazel?
+[Character(name="char_002_amiya_1#4",name2="char_013_riop",focus=1)]
+[name="Amiya"]  …Sì.
+[Character(name="char_002_amiya_1#4",name2="char_013_riop",focus=2)]
+[name="Operatore Guardia"]  Avevano in mano l'intera rete d'informazioni clandestina di Chernobog, eppure si sono rifiutati di collaborare con noi…
+[name="Operatore Guardia"]  E all'epoca anche i loro rapporti con Reunion erano parecchio ambigui…
+[name="Operatore Guardia"]  Se almeno allora avessero accettato di condividere le informazioni con noi, o anche solo di darci un indizio…
+[name="Operatore Guardia"]  …forse saremmo riusciti ad andarcene di qui prima.
+[name="Operatore Guardia"]  Se la sono cercata!
+[Character(name="char_002_amiya_1", name2="char_013_riop", focus=1)]
+[name="Amiya"]  Non è del tutto così…
+[Character(name="char_002_amiya_1", name2="char_013_riop", focus=2)]
+[name="Operatore Guardia"]  Amiya, anche tu eri presente quando abbiamo trattato con loro, giusto?
+[name="Operatore Guardia"]  Quell'atteggiamento arrogante e freddo, io davvero…
+[Character(name="char_014_riope" )]
+[name="Ace"]  Non possiamo fargliene una colpa.
+[Character(name="char_013_riop")]
+[name="Operatore Guardia"]  Capo…
+[Blocker(a=1, r=0, g=0, b=0, block=true)]
+[Character(fadetime=0)]
+[Background(fadetime=0)]
+[Blocker(a=0, r=0, g=0, b=0, block=true)]
+[Image(image="bg_0_ori",x=-100, y=0, xScale=1.2, yScale=1.2, fadetime=1)]
+[ImageTween(xFrom=-100, yFrom=0, xTo=0, yTo=0, xScaleFrom=1.2, yScaleFrom=1.2, xScaleTo=1.2, yScaleTo=1.2, duration=10, block=false)]
+[name="Ace"]  Gli infetti fanno già fatica a fidarsi degli altri.
+[name="Ace"]  Dopo tante sofferenze, è naturale diventare diffidenti e ostinati.
+[name="Amiya"]  Almeno, quello che hanno fatto… lo capisco, e sono disposta a perdonarli. Se non ti guardi dagli altri, finisci per farti ferire dagli altri.
+[name="Amiya"]  E poi, nemmeno tra infetti è facile fidarsi gli uni degli altri. E non tutti sono disposti a rischiare come facciamo noi…
+[Blocker(a=1, r=0, g=0, b=0, block=true)]
+[Image]
+[Blocker(a=0, r=0, g=0, b=0, block=true)]
+[Background(image="bg_cher_1", width=1, height=1, fadetime=1)]
+[Decision(options="Ambulatorio per infetti?", values="1")]
+[Predicate(references="1")]
+[Character(name="char_002_amiya_1#1")]
+[name="Amiya"]  Ah… era un ambulatorio clandestino che curava solo gli infetti.
+[name="Amiya"]  Vista la condizione sociale degli infetti, nessuno di loro può farsi vedere per strada a viso scoperto.
+[name="Amiya"]  Alcuni infetti che non vogliono essere rinchiusi nelle zone di quarantena restano comunque in città, nascondendosi con mille cautele e tirando avanti come possono…
+[name="Amiya"]  Azazel offriva i suoi servizi proprio a questi infetti.
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]  …Devono aver rifiutato le richieste di collaborazione di Reunion.
+[name="Amiya"]  Dottore, prima ti ho detto che siamo malati, ricordi?
+[Character(name="char_002_amiya_1#1")]
+[name="Amiya"]  …Questa malattia non solo ci uccide, ma ci dona anche poteri diversi da quelli delle persone comuni.
+[name="Amiya"]  Io, per esempio, riesco a usare le Arti dell'Originium anche senza bastone.
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]  Ma questa malattia non consuma la nostra vita soltanto nel corpo…
+[name="Amiya"]  Ci impedisce anche di vivere come le persone normali. La società delle persone normali ti strappa via tutto.
+[name="Amiya"]  Questa città, Chernobog, è ormai il simbolo di tutte quelle regole.
+[name="Amiya"]  Scacciare gli infetti, sterminare gli infetti, disprezzare gli infetti, temere gli infetti…
+[Character(name="char_148_nearl_1#2")]
+[name="Nearl"]  ……
+[name="Nearl"]  E alla fine, ecco come si è ridotta.
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]  Eppure, quanti infetti hanno davvero la possibilità di scegliere Reunion, o un'altra organizzazione di infetti, o Rhodes Island?
+[name="Amiya"]  La maggior parte degli infetti ha semplicemente perso tutto.
+[name="Amiya"]  Forse questo ambulatorio era stato anche una casa accogliente per quegli ultimi, pochi infetti…
+[name="Amiya"]  Per l'oripatia non c'è cura. Almeno per ora, gli infetti possono solo perdere la vita nella disperazione… e nel dolore.
+[name="Amiya"]  E poi i loro corpi… diventano nuove fonti di contagio.
+[name="Amiya"]  Poteri speciali diversi da quelli delle persone comuni, una terribile malattia contagiosa che, una volta contratta, porta inevitabilmente alla morte—
+[name="Amiya"]  Gli infetti… sono temuti dalla maggior parte della gente di questa terra.
+[name="Amiya"]  ——
+[name="Amiya"]  Con due o tre frasi, probabilmente non riesci a capirlo fino in fondo, Dottore.
+[name="Amiya"]  Ma quando ti troverai davanti alle conseguenze di questi problemi… capirai.
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]  Capirai quanto sia concreta la condizione degli infetti.
+[Character(name="char_002_amiya_1#4", name2="char_130_doberm_ex", focus=2)]
+[name="Dobermann"]  Le organizzazioni di infetti come Rhodes Island, che non fa distinzioni, o come Reunion, che con fanatismo respinge gli estranei e protegge solo i suoi, sono rare.
+[name="Dobermann"]  Capisco la tua rabbia, ma capisco anche le ragioni di quel piccolo ambulatorio.
+[Character(name="char_013_riop")]
+[name="Operatore Guardia"]  …Ho capito.
+[name="Operatore Guardia"]  Forse si sono davvero trovati di fronte a qualche problema…
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  Almeno adesso, il nostro rancore dovrebbe ridursi in polvere, come ciò che è stato questo ambulatorio.
+[Character(name="char_002_amiya_1#1")]
+[name="Amiya"]  A Rhodes Island sono tutti brave persone. Forse la paura e l'ostilità creano tante distanze tra le persone…
+[name="Amiya"]  Ma a Rhodes Island, sono sicura che tutti riusciranno a chiarire i malintesi.
+[name="Amiya"]  Azazel… In fondo, anche Rhodes Island non è forse un'altra Azazel?
+[Character(name="char_013_riop")]
+[name="Operatore Guardia"]  …Amiya…
+[Character(name="char_002_amiya_1#1")]
+[name="Amiya"]  Andiamo, Dottore.
+[Delay(time=0.6)]
+[Dialog]
+[Blocker(block=true)]
+[Image]

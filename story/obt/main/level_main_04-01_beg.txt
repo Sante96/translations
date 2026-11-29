@@ -1,0 +1,182 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第三十一关（前）
+[stopmusic]
+[name=""]   20:36 \ Pioggia \ Visibilità 12km 
+[name=""]   Rhodes Island 
+[dialog]
+[delay(time=1)]   
+[PlayMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Background(screenadapt="coverall", image="bg_ri_1", width=1, height=1, fadetime=2, block=true)]
+[Delay(time=0.5)]
+[Character(name="char_003_kalts_1",fadetime=0.2,block=true)]
+[name="Kal'tsit"]   Eccovi di nuovo qui.
+[Character(name="char_003_kalts_1", name2="char_002_amiya_1", focus=2)]
+[name="Amiya"]   …Mh.
+[Character(name="char_003_kalts_1", name2="char_002_amiya_1", focus=1)]
+[name="Kal'tsit"]   ——
+[name="Kal'tsit"]   I dettagli me li ha già riferiti la squadra di ricognizione.
+[name="Kal'tsit"]   Amiya, fammi controllare le mani.
+[Character(name="char_003_kalts_1", name2="char_002_amiya_1", focus=2)]
+[name="Amiya"]   Non serve, dottoressa Kal'tsit…
+[Character(name="char_003_kalts_1", name2="char_002_amiya_1", focus=1)]
+[name="Kal'tsit"]   Amiya.
+[Character(name="char_003_kalts_1", name2="char_002_amiya_1", focus=2)]
+[name="Amiya"]   Io, io…
+[name="Amiya"]   …Va bene.
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[Blocker(a=0, fadetime=0.6, block=false)]
+[Character(name="char_003_kalts_1", name2="char_002_amiya_1", focus=1)]
+[name="Kal'tsit"]   ——
+[name="Kal'tsit"]   Tutto a posto. Gli anelli non hanno crepe e non hanno cambiato colore.
+[name="Kal'tsit"]   La prossima volta non è detto.
+[name="Kal'tsit"]   Ascoltami, Amiya—
+[name="Kal'tsit"]   fai un po' più attenzione.
+[Character(name="char_003_kalts_1", name2="char_002_amiya_1#2", focus=2)]
+[name="Amiya"]   Dottoressa Kal'tsit, io…
+[name="Amiya"]   …Vorrei riposare un po'.
+[Character(name="char_003_kalts_1", name2="char_002_amiya_1#2", focus=1)]
+[name="Kal'tsit"]   Vai pure.
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   Mh…
+[Dialog(fadetime=0.6)]
+[Character(fadetime=0.6)]
+[Delay(time=0.6)]
+[Character(name="char_003_kalts_1#2")]
+[name="Kal'tsit"]   ——
+[name="Kal'tsit"]   Non esporre mai più Amiya a un pericolo del genere.
+[name="Kal'tsit"]   La responsabilità è anche tua.
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]   Al tuo ritorno a Rhodes Island, l'aria era più o meno questa,
+[name="Kal'tsit"]   e questo stato d'animo non ha mai abbandonato Amiya.
+[name="Kal'tsit"]   Così non va.
+[name="Kal'tsit"]   …Dr. {@nickname}, vai a starle un po' vicino.
+[name="Kal'tsit"]   E vedi di non combinare guai.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(fadetime=0)]
+[Background(fadetime=0)]
+[PlaySound(key="$d_gen_walk_n")]
+[Delay(time=0.6)]
+[Decision(options="(Bussare alla porta)", values="1")]
+[Predicate(references="1")]
+[name="Amiya"]   È aperto.
+[Blocker(a=0, fadetime=0.6, block=true)]
+[Background(screenadapt="coverall", image="bg_rhodesroom", width=1, height=1, fadetime=2, block=true)]
+[name="Amiya"]   ……
+[Character(name="char_002_amiya_1#2")]
+[name="Amiya"]   Dr. {@nickname}…?
+[name="Amiya"]   Un peso sul cuore? Io?
+[Character(name="char_002_amiya_1#10")]
+[name="Amiya"]   …Mi hai scoperta, eh… ahah…
+[Character(name="char_002_amiya_1#2")]
+[name="Amiya"]   Pensavo di averlo nascosto bene.
+[name="Amiya"]   Sì, qualche pensiero ce l'ho… solo un pochino.
+[name="Amiya"]   Ormai ci sono abituata.
+[name="Amiya"]   Dopotutto non posso aggiungere altro peso sulle spalle di tutti.
+[name="Amiya"]   Non è vero, Dottore?
+[name="Amiya"]   ……
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   …Non capisco.
+[name="Amiya"]   Dottore… non capisco.
+[Character(name="char_002_amiya_1", focus=-1)]
+[Decision(options="(Restare in silenzio)", values="1")]
+[Predicate(references="1")]
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   No, io… io so cosa stiamo facendo. E so anche che i sacrifici sono inevitabili.
+[name="Amiya"]   Ma io… non capisco…
+[name="Amiya"]   perché devo restare a guardare, una dopo l'altra, persone che si potevano salvare… mentre svaniscono davanti ai miei occhi.
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]   Erano a portata di mano… a volte forse mancava davvero poco…
+[name="Amiya"]   So qual è la mia responsabilità… e continuerò ad andare avanti…
+[name="Amiya"]   Ma adesso… sono davvero stanchissima.
+[name="Amiya"]   ……
+[Character(name="char_002_amiya_1#4", focus=-1)]
+[Decision(options="……;Amiya…", values="1;2")]
+[Predicate(references="1;2")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[Character(fadetime=0)]
+[name="Amiya"]   Lasciami un po' da sola, Dr. {@nickname}.
+[name="Amiya"]   Grazie.
+[dialog]
+[Delay(time=1)]
+[Blocker(a=1, r=1, g=1, b=1, fadetime=2, block=true)]
+[Delay(time=0.8)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[Background(screenadapt="coverall", image="bg_ri_1", width=1, height=1, fadetime=0, block=true)]
+[PlayMusic(intro="$tech_intro", key="$tech_loop", volume=0.6, crossfade=1, delay=0.5)]
+[Blocker(a=0,fadetime=1.5, block=true)]
+[Delay(time=0.5)]
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   Buongiorno, Dr. {@nickname}.
+[name="Amiya"]   Eh, c'è anche la dottoressa Kal'tsit?
+[Character(name="char_003_kalts_1", name2="char_002_amiya_1", focus=1)]
+[name="Kal'tsit"]   Amiya.
+[name="Kal'tsit"]   Ho una missione piuttosto urgente, e mi servono un po' di persone.
+[name="Kal'tsit"]   Fuori da Lungmen è stato trovato un settore urbano abbandonato.
+[name="Kal'tsit"]   Presumo che sia uno dei settori riusciti a staccarsi e a fuggire durante i fatti di Chernobog.
+[name="Kal'tsit"]   Bisogna esplorarlo, scoprire altre informazioni e cercare eventuali sopravvissuti.
+[name="Kal'tsit"]   Se la situazione fosse più grave, per esempio se nel settore si nascondesse Reunion, anche i nostri piani futuri ne risentirebbero molto di più.
+[name="Kal'tsit"]   Qui c'è il piano dettagliato: prendilo e dagli un'occhiata quando hai tempo.
+[Character(name="char_003_kalts_1", name2="char_002_amiya_1", focus=2)]
+[name="Amiya"]   Ricevuto.
+[Character(name="char_003_kalts_1", name2="char_002_amiya_1", focus=1)]
+[name="Kal'tsit"]   Ah, un'altra cosa.
+[name="Kal'tsit"]   Franka mi ha consegnato un rapporto: dice che lei e Liskarm devono rientrare alla Blacksteel per riferire.
+[name="Kal'tsit"]   Quanto alla situazione nei bassifondi di Lungmen, la Penguin Logistics ritiene opportuno confrontarsi con te lì, sul posto.
+[name="Kal'tsit"]   Per certi dettagli è meglio che tu vada a vedere di persona.
+[Character(name="char_003_kalts_1", name2="char_002_amiya_1#2", focus=2)]
+[name="Amiya"]   Va bene, vado subito.
+[name="Amiya"]   Dottore, vieni anche tu—
+[Character(name="char_003_kalts_1", name2="char_002_amiya_1#2", focus=1)]
+[name="Kal'tsit"]   Io e Dr. {@nickname} dobbiamo ancora parlare di alcune cose.
+[Character(name="char_003_kalts_1", name2="char_002_amiya_1", focus=2)]
+[name="Amiya"]   ——
+[Character(name="char_003_kalts_1", name2="char_002_amiya_1#2", focus=2)]
+[name="Amiya"]   Posso ascoltare anch'io?
+[Character(name="char_003_kalts_1", name2="char_002_amiya_1#2", focus=1)]
+[name="Kal'tsit"]   No.
+[Character(name="char_003_kalts_1", name2="char_002_amiya_1#3", focus=2)]
+[name="Amiya"]   Posso tapparmi le orecchie—
+[Character(name="char_003_kalts_1", name2="char_002_amiya_1#3", focus=1)]
+[name="Kal'tsit"]   No. Vai.
+[Character(name="char_003_kalts_1", name2="char_002_amiya_1#5", focus=2)]
+[name="Amiya"]   Uuh…
+[Character(name="char_003_kalts_1", name2="char_002_amiya_1#4", focus=2)]
+[name="Amiya"]   Dottoressa Kal'tsit, non fare la cattiva con Dr. {@nickname}, eh.
+[Character(name="char_003_kalts_1", name2="char_002_amiya_1#4", focus=1)]
+[name="Kal'tsit"]   Lo so.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.3, block=true)]
+[Character(fadetime=0)]
+[Blocker(a=0, fadetime=0.3, block=true)]
+[Character(name="char_003_kalts_1#3")]
+[name="Kal'tsit"]   …Tu.
+[name="Kal'tsit"]   Neanche una cosa così semplice ti riesce.
+[Character(name="char_003_kalts_1#2")]
+[name="Kal'tsit"]   Lascia stare, me l'aspettavo che finisse così.
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]   Amiya è una bambina molto forte.
+[name="Kal'tsit"]   Ma un guscio troppo duro, un giorno o l'altro, sotto una pressione eccessiva finirà ridotto in polvere.
+[name="Kal'tsit"]   Non lasciare che succeda.
+[name="Kal'tsit"]   Se ci sarà una prossima volta, spero che saprai renderti un po' più utile.
+[name="Kal'tsit"]   ——？
+[name="Kal'tsit"]   Cos'è quella faccia?
+[Character(name="char_003_kalts_1", focus=-1)]
+[Decision(options="Scusa, ma cosa sono gli anelli di Amiya?;……", values="1;2")]
+[Predicate(references="1")]
+[Character(name="char_003_kalts_1#2")]
+[name="Kal'tsit"]   Riguardano le sue condizioni fisiche.
+[name="Kal'tsit"]   Se Amiya prende parte a una battaglia intensa—
+[name="Kal'tsit"]   —dopo lo scontro devi controllare subito i suoi anelli.
+[name="Kal'tsit"]   Qualunque cambiamento abbiano subito, devi riferirmelo.
+[Blocker(fadetime=1.2, block=true)]
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]   Il resto, per ora, non è il caso che tu lo sappia.
+[name="Kal'tsit"]   Ah, giusto: tra due giorni devi anche passare al centro analisi per una visita medica. Non dimenticarlo.
+[Dialog]
+[name="Kal'tsit"]   —Vai. Liskarm ti aspetta fuori per scortarti.
+[Delay(time=0.6)]
+[Dialog]
+[Blocker(block=true)]
+[Image]

@@ -1,0 +1,72 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第三十二关（前）
+[Background(screenadapt="coverall", image="bg_cher_2", width=1, height=1, fadetime=1)]
+[PlayMusic(intro="$cherimp_intro", key="$cherimp_loop", volume=0.8, crossfade=1, delay=0.5)]
+[Delay(time=1)]
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   Qui… a terra ci sono solo membri di Reunion.
+[name="Amiya"]   …Questo qui: il sangue uscito dalle ferite si è ghiacciato in schegge, ma il resto del corpo è intatto.
+[name="Amiya"]   È proprio la tecnica di Frostleaf.
+[name="Amiya"]   —Quelle rovine laggiù dovrebbero essere opera di un'esplosione.
+[name="Amiya"]   Dev'essere stata Meteorite, non c'è dubbio.
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   (Frostleaf… Jessica… Meteorite… sono sicuramente ancora…)
+[Character(fadetime=0.6)]
+[CharacterCutin(widgetID="1", name="char_003_kalts_1", style="cutin", fadestyle= "horiz_expand_center", fadetime=0.5, offsetx=0, width=200, block=true)]
+[name="Kal'tsit"]   Amiya, tutte le squadre di soccorso sono rientrate a Rhodes Island.
+[name="Kal'tsit"]   Abbiamo tratto in salvo tutte le squadre di ricognizione tranne quella di Meteorite.
+[name="Kal'tsit"]   Nessun operatore è caduto durante la missione. In compenso—
+[name="Kal'tsit"]   tutti hanno riportato congelamenti di diversa gravità.
+[name="Kal'tsit"]   È un dettaglio a cui devi dare peso.
+[CharacterCutin(widgetID="1", fadetime=0.5, block=true)]
+[Character(name="char_002_amiya_1#6")]
+[name="Amiya"]   …Congelamenti?
+[Character(name="char_002_amiya_1#6", focus=-1)]
+[name="Kal'tsit"]   Tutte le squadre di ricognizione riferiscono che nella città satellite si aggirano dei membri di Reunion particolari.
+[name="Kal'tsit"]   Hanno un modo di combattere tutto loro, per niente cieco come quello dei soliti membri di Reunion.
+[name="Kal'tsit"]   Fate molta attenzione.
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   Ho… ho capito.
+[Character(name="char_002_amiya_1", focus=-1)]
+[name="Kal'tsit"]   Dr. {@nickname}, hai capito anche tu?
+[Decision(options="Capito.", values="1")]
+[Predicate(references="1")]
+[name="Kal'tsit"]   Bene.
+[name="Kal'tsit"]   Anch'io devo andare a sbrigare alcune cose.
+[name="Kal'tsit"]   Amiya, per quanto ti sia utile, non dipendere troppo da una sola persona, nemmeno da Dr. {@nickname}.
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   ……
+[Character(name="char_002_amiya_1", focus=-1)]
+[name="Kal'tsit"]   E poi, bada agli anelli.
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]   Lo so.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.2, block=true)]
+[Character(fadetime=0)]
+[Blocker(a=0, fadetime=0.2, block=true)]
+[Character(name="char_002_amiya_1", focus=-1)]
+[name="Amiya"]   In realtà anche la dottoressa Kal'tsit è molto in pensiero per te.
+[name="Amiya"]   Senza che ce ne accorgessimo—
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   le bestie pericolose hanno sfoderato gli artigli.
+[Decision(options="Reunion ci sta alle spalle.;La nostra via di fuga… è stata tagliata.;Questi facinorosi infetti sembrano avercela proprio con noi.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Character(name="char_002_amiya_1#3")]
+[name="Amiya"]   Mh… vogliono impedirci a tutti i costi di ritirarci.
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]   Ma noi non siamo mai venuti qui per scappare.
+[name="Amiya"]   Rhodes Island, sfondiamo le loro linee.
+[name="Amiya"]   Riportiamo a casa Meteorite e le altre!
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(fadetime=0)]
+[Background(fadetime=0)]
+[name="Kal'tsit"]   Projekt Red, mi senti?
+[name="Kal'tsit"]   Ah, sì.
+[name="Kal'tsit"]   Esatto. Ci vediamo all'ingresso est dei bassifondi.
+[name="Kal'tsit"]   Mh. Solo noi due.
+[name="Kal'tsit"]   Nessun problema.
+[name="Kal'tsit"]   Per vedercela con Reunion, noi due bastiamo e avanziamo.
+[Delay(time=0.6)]
+[Dialog]
+[Blocker(block=true)]
+[Image]

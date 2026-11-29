@@ -1,0 +1,147 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第五关（前）
+[Background(image="bg_emporium", width=1, height=1,screenadapt="coverall",  fadetime=1)]
+[PlayMusic(intro="$mist_intro", key="$mist_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Delay(time=1)]
+[PlaySound(key="$d_gen_walk_n")]
+[Character(name="char_1011_wizard_1",fadetime=1,block=true)]
+[Delay(time=1)]
+[name="Incantatore di Reunion"]Qualcosa non quadra.
+[Character(name="char_1011_wizard_1",name2="char_1002_nsabr_1",focus=2)]
+[name="Membro di Reunion"]Che ti prende adesso, ti è venuto un attacco?
+[Character(name="char_1011_wizard_1",name2="char_1002_nsabr_1",focus=1)]
+[name="Incantatore di Reunion"]Qui è tutto diverso da Chernobog.
+[name="Incantatore di Reunion"]Abbiamo avuto perdite pesanti, è vero, ma mentre sconfiggevamo la gente di Chernobog li vedevamo dibattersi, i nostri nemici, e vedevamo scappare i loro complici.
+[Character(name="char_1011_wizard_1",name2="char_1002_nsabr_1",focus=2)]
+[name="Membro di Reunion"]E invece Lungmen sembra una città fantasma?
+[Character(name="char_1011_wizard_1",name2="char_1002_nsabr_1",focus=1)]
+[name="Incantatore di Reunion"]E non è così?
+[name="Incantatore di Reunion"]Paci Plaza, un palazzo così grande, tutti questi negozi, e non c'è nessuno.
+[name="Incantatore di Reunion"]E poi ho fatto un giro: della merce costosa sono rimasti solo i cartellini! Hanno portato via tutto!
+[Character(name="char_1011_wizard_1",name2="char_1002_nsabr_1",focus=2)]
+[name="Membro di Reunion"]Patriot non aveva detto che è vietato…
+[Character(name="char_1011_wizard_1",name2="char_1002_nsabr_1",focus=1)]
+[name="Incantatore di Reunion"]Non intendevo quello. Lo sai, a Mephisto non importa cosa facciamo, ma non è questo il punto.
+[name="Incantatore di Reunion"]Dico che sembra che qualcuno abbia messo via tutto in anticipo.
+[Character(name="char_1011_wizard_1",name2="char_1002_nsabr_1",focus=2)]
+[name="Membro di Reunion"]Ti stai facendo di nuovo i film. Lungmen non sa che pesci pigliare!
+[name="Membro di Reunion"]Siamo sbucati all'improvviso da ogni parte, siamo dappertutto, *parolaccia di Ursus*, proprio come a Chernobog.
+[name="Membro di Reunion"]Stavolta non la distruggiamo: la conquistiamo e ne facciamo la nostra città!
+[Character(name="char_1011_wizard_1",name2="char_1002_nsabr_1",focus=1)]
+[name="Incantatore di Reunion"]Non lo sai?
+[Character(name="char_1011_wizard_1",name2="char_1002_nsabr_1",focus=2)]
+[name="Membro di Reunion"]Cosa?
+[Character(name="char_1011_wizard_1",name2="char_1002_nsabr_1",focus=1)]
+[name="Incantatore di Reunion"]Paci Plaza è la base più vicina all'L.G.D.: da qui si arriva al quartier generale in un attimo, ed è comodo per mandare rinforzi.
+[Character(name="char_1011_wizard_1",name2="char_1002_nsabr_1",focus=2)]
+[name="Membro di Reunion"]L'hanno detto nell'ultimo comunicato, l'ho sentito. E poi?
+[Character(name="char_1011_wizard_1",name2="char_1002_nsabr_1",focus=1)]
+[name="Incantatore di Reunion"]Tutti i gruppi di Reunion dovrebbero radunarsi vicino all'L.G.D. e poi espandersi verso l'esterno per prendere il controllo di tutta la città.
+[name="Incantatore di Reunion"]Noi sappiamo bene come sono distribuite le squadre qui intorno…
+[name="Incantatore di Reunion"]Ma quelle delle altre zone? So che molte si stanno spostando verso l'L.G.D., ma molte di più sono sparite, svanite nel nulla.
+[Character(name="char_1011_wizard_1",name2="char_1002_nsabr_1",focus=2)]
+[name="Membro di Reunion"]Sparite… in che senso?
+[Character(name="char_1011_wizard_1",name2="char_1002_nsabr_1",focus=1)]
+[name="Incantatore di Reunion"]È un mistero. Le loro radio sono accese, ma non ne esce un suono. Non riusciamo più a contattarle.
+[Dialog]
+[Delay(time=0.5)]
+[stopmusic(fadetime=1)]
+[Character]
+[name="？？？"]E fra poco nessuno riuscirà più a contattare nemmeno te.
+[Character(name="char_1011_wizard_1")]
+[name="Incantatore di Reunion"]Cosa? Chi è là?!
+[Character(name="char_1002_nsabr_1")]
+[name="Membro di Reunion"]La finestra! Fuori dalla finestra!
+[Dialog]
+[Character]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[PlaySound(key="$d_sp_ballista")]
+[Blocker(a=0, fadetime=1.5, block=false)]
+[CameraShake(duration=2, xstrength=5, ystrength=3, vibrato=30, randomness=90, fadeout=true, block=true)]
+[PlaySound(key="$d_gen_soldiersrun",volume=0.5)]
+[Character(name="char_1002_nsabr_1")]
+[name="Membro di Reunion"]Nemici! Ci attaccano! L'L.G.D., è l'L.G.D.!
+[Character(name="char_136_hsguma")]
+[name="Hoshiguma"]Ah, è proprio l'L.G.D.!
+[PlayMusic(intro="$escapebattle_intro", key="$escapebattle_loop", volume=0.5, crossfade=1.5, delay=0.5)]
+[playsound(key="$p_imp_blunt_h")]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[Blocker(a=0, fadetime=1.5, block=false)]
+[playsound(key="$p_imp_blunt_h")]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[Blocker(a=0, fadetime=1.5, block=false)]
+[CameraShake(duration=1, xstrength=12, ystrength=18, vibrato=30, randomness=90, fadeout=false)]
+[Delay(time=1)]
+[Character(name="char_1011_wizard_1")]
+[name="Incantatore di Reunion"]Maledizione! Si sono calati con le funi dal tetto e sono saltati dentro dalle finestre?!
+[name="Incantatore di Reunion"]Combattete! Muovetevi! Siamo molti più di loro, basta farli fuori!
+[Character(name="char_010_chen_1#5")]
+[name="Ch'en"]La radio, dammela.
+[Character(name="char_010_chen_1#1",name2="char_015_lmg",focus=2)]
+[name="Agente dell'L.G.D."]  Yes sir！
+[Character(name="char_010_chen_1#5")]
+[name="Ch'en"]Agenti dell'L.G.D., ascoltate! Riducete in polvere Reunion e i suoi ripari, tutto quanto!
+[Dialog]
+[Character]
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[CharacterCutin(widgetID="1", name="char_308_swire_1#5", style="cutin", fadestyle= "horiz_expand_center", fadetime=0.5, offsetx=-300, width=200, block=true)]
+[name="Swire"](Parolaccia di Lungmen), che vuoi fare?! Paci Plaza è proprietà della mia famiglia! Con che diritto—
+[Character(name="char_empty",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]Spiacente, “Missy”. Reunion resiste con le unghie e con i denti: la priorità assoluta è annientare la sua capacità di combattere…
+[Character(name="char_empty",name2="char_010_chen_1#1",focus=1)]
+[name="Swire"]Ma che stai dicendo!!! Brutta dragonessa bastarda!! Tu!!
+[Dialog]
+[Character]
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[CharacterCutin(widgetID="1",fadetime=0.5,block=true)]
+[Character(name="char_010_chen_1#1")]
+[name="Ch'en"]L.G.D.! All'attacco!
+[Character(name="char_136_hsguma")]
+[name="Hoshiguma"]Ahi, santo cielo. Ahi ahi.
+[name="Hoshiguma"]Fate un po' di attenzione, voi: in fondo è pur sempre proprietà dei cittadini.
+[name="Hoshiguma"]Quel pianoforte non se lo sono portato via, probabilmente era troppo pesante. Ma vale un milione e ottocentomila dollari di Lungmen, “Missy” se n'è vantata con me. Occhio.
+[Character(name="char_1011_wizard_1")]
+[name="Incantatore di Reunion"]Non avete scampo!
+[Character(name="char_015_lmg")]
+[name="Agente dell'L.G.D."]Al riparo! Presto! Dietro quel pianoforte!
+[Character(name="char_136_hsguma")]
+[name="Hoshiguma"]Ah.
+[Dialog]
+[Character]
+[Blocker(a=1, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[PlaySound(key="$d_sp_ballista")]
+[Blocker(a=0, fadetime=0.2, block=true)]
+[CameraShake(duration=1, xstrength=15, ystrength=10, vibrato=30, randomness=90, fadeout=true)]
+[Delay(time=1)]
+[Character(name="char_015_lmg")]
+[name="Agente dell'L.G.D."]Ha sfondato il nostro riparo! Spostiamoci!
+[Character(name="char_136_hsguma")]
+[name="Hoshiguma"]Un milione e ottocentomila… saltati in aria.
+[Character(name="char_1002_nsabr_1")]
+[name="Membro di Reunion"]Fratelli, fratelli! Ascoltate!
+[name="Membro di Reunion"]Abbiamo occupato Paci Plaza di Lungmen come base e preparato le difese, ma l'L.G.D. ci ha attaccati dai piani alti! Ci stanno decimando!
+[name="Membro di Reunion"]Allarme!! Il grosso dell'L.G.D. è a Paci Plaza! A Paci Plaza!
+[Character(name="char_010_chen_1#1")]
+[name="Ch'en"]Finito il rapporto?
+[Character(name="char_1002_nsabr_1")]
+[name="Membro di Reunion"]Ma quando sei—
+[Character(name="char_010_chen_1#1")]
+[name="Ch'en"]Se hai finito di riferire, la tua missione è compiuta.
+[Dialog]
+[Character(name="char_1002_nsabr_1")]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[PlaySound(key="$e_skill_skulsrsword", volume=0.9)]
+[Blocker(a=0, fadetime=1.5, block=false)]
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[PlaySound(key="$e_skill_skulsrsword", volume=0.9)]
+[Blocker(a=0, fadetime=1.5, block=false)]
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[delay(time=1)]
+[Character(name="char_010_chen_1#2")]
+[name="Ch'en"]Che tutta la Reunion di Lungmen sappia che siamo qui.
+[name="Ch'en"]Li aspetteremo, aspetteremo che ci inseguano, aspetteremo di affrontarli all'L.G.D. in uno scontro all'ultimo sangue.
+[name="Ch'en"]L.G.D.! Continuate l'attacco! Non cessate il fuoco!
+[Delay(time=0.3)]
+[Dialog]
+[Blocker(fadetime=2,block=true)]
+[Image]
