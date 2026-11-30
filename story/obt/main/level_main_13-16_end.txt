@@ -1,0 +1,607 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[Background(image="bg_black",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[stopmusic]
+[Dialog]
+[delay(time=2)]
+[PlayMusic(intro="$loneliness_intro", key="$loneliness_loop", volume=0.6)]
+[interlude(maskid = "ui_cutin_mask_vertical", style = 1, size = "450, 720",offset = "-100,0", channel = 2)]
+[interlude(channel = 2, type = 2, name = "bg_ltroom", afrom = 0, ato = 1, aduration = 3, sfrom = "1.3,1.3", sto = "1.3,1.3", sduration = 0)]
+[delay(time=2)]
+[interlude(channel = 2, type = 1, slot = "m", offset = "-100,-20", name = "cutin_char_16",sfrom = "0.9,0.9", sto = "0.9,0.9",  aduration = 2,block=false)]
+[interlude(channel = 2, type = 1, slot = "m", pfrom = "-100,-20", pto = "-140,-20", duration = 40)]
+[delay(time=2)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Nel mio armadio c'è un cassetto riservato alle medaglie.", x=300,y=270, alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="La medaglia commemorativa ricevuta al diploma dell'Accademia militare di Cyr, quella per i quindici anni di servizio nella guarnigione cittadina, e la Medaglia della Libertà di Londinium, che il consiglio cittadino mi conferì quattro anni fa, quando i disordini in città furono sedati.", x=300,y=270, alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="In fondo al cassetto ci sono i cimeli di un'epoca passata, tramandati nella mia famiglia. Il fregio da berretto della Vecchia Guardia, un frammento di mattone di Lingones, una coppa d'oro donata per ordine di Sua Maestà Corsica I in persona.",x=300,y=270, alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nOggi quella coppa d'oro è spezzata in due e le sue decorazioni sono tutte consumate, eppure ricordo ancora l'andamento di ogni motivo, l'espressione di ogni figura in rilievo.",block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="Era il pensiero fisso dei miei genitori, dei miei zii e delle mie zie: la gloria di Gaul. Una gloria che nessuno poteva toglierci e che non si sarebbe mai offuscata.", x=300,y=270, alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1")]
+[Delay(time=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[interlude(channel = 2,clear = true,duration=2)]
+[delay(time=1)]
+[charslot]
+[Background(image="bg_offce", screenadapt="coverall", block=true)]
+[charslot(slot="m",name="avg_npc_649_1#8$1")]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[Delay(time=1)]
+[charslot(slot="m",name="avg_npc_649_1#8$1",focus="m")]
+[name="Tenente colonnello Lettou"]…Quella coppa d'oro pesa parecchio. Dovresti riuscire a venderla a buon prezzo: le opere d'arte di Gaul sono sempre state molto richieste.
+[name="Tenente colonnello Lettou"]Anche solo fondendola e vendendola come oro, ne ricaveresti abbastanza da scegliere una città qualsiasi e comprarti un appartamento nella zona migliore.
+[Dialog]
+[playsound(key="$d_avg_key")]
+[Delay(time=1)]
+[charslot(slot="m",name="avg_npc_649_1#6$1",focus="m")]
+[name="Tenente colonnello Lettou"]Questa è la chiave di casa mia. Tienila bene, la roba è nell'armadio.
+[name="Tenente colonnello Lettou"]Scegliti un altro posto e ricomincia da capo. Quello che è successo quest'anno, puoi considerarlo soltanto un brutto sogno capitato per caso.
+[charslot(slot="m",name="avg_npc_399_1#1$1",focus="m")]
+[name="Ex soldato della guarnigione cittadina"]Comandante, è stato lei ad aiutarmi quando quei Sarkaz mi davano la caccia. È stato lei a nascondermi nell'ufficio della guarnigione cittadina.
+[name="Ex soldato della guarnigione cittadina"]Sono io che dovrei ringraziarla. Non faccio più parte della guarnigione da un pezzo, e non sono nemmeno un suo compatriota di Gaul…
+[name="Ex soldato della guarnigione cittadina"]Non c'è bisogno che lei—
+[charslot(slot="m",name="avg_npc_649_1#1$1",focus="m")]
+[name="Tenente colonnello Lettou"]Prendila.
+[name="Tenente colonnello Lettou"]Se in casa ti piace qualcos'altro, puoi portare via anche quello. Quei cimeli per me non significano più niente.
+[name="Tenente colonnello Lettou"]Finché la situazione non torna stabile, ti conviene restare nascosto qui.
+[name="Tenente colonnello Lettou"]La Commissione Militare ha disarmato la guarnigione cittadina: agli occhi dei Sarkaz, adesso non sei diverso da un civile di Victoria.
+[charslot(slot="m",name="avg_npc_399_1#1$1",focus="m")]
+[name="Ex soldato della guarnigione cittadina"]Ma i nostri commilitoni sono ancora là fuori. Alcuni di loro sono, ehm, un po' irrequieti. Vorrei salvarli tutti…
+[charslot(slot="m",name="avg_npc_649_1#8$1",focus="m")]
+[name="Tenente colonnello Lettou"]Sono stati tutti arrestati.
+[charslot(slot="m",name="avg_npc_399_1#1$1",focus="m")]
+[name="Ex soldato della guarnigione cittadina"]……
+[charslot(slot="m",name="avg_npc_649_1#8$1",focus="m")]
+[name="Tenente colonnello Lettou"]Li ho catturati io stesso e consegnati alla Commissione Militare.
+[charslot(slot="m",name="avg_npc_399_1#1$1",focus="m")]
+[name="Ex soldato della guarnigione cittadina"]Tu…
+[charslot]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="La rabbia nei suoi occhi si sgonfia prima ancora di raggiungere il culmine.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nÈ proprio come l'ho sempre giudicato: un codardo. Forse in battaglia ha un briciolo di coraggio, ma resta un codardo.",block = true)]
+[Sticker(id="st1", multi = true, text="\nSe ne sta qui con me a tirare a campare nella vergogna. Non sarà mai all'altezza di quei combattenti che resistono ai Sarkaz.",block = true)]
+[Sticker(id="st1", multi = true, text="\nMai.",block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="……", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nE io, lo sono?",block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="Ah ah.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nA me… non importa.",block = true)]
+[Sticker(id="st1", multi = true, text="\nHa smesso di importarmi da tempo.",block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[charslot(slot="m",name="avg_npc_399_1#1$1",focus="m")]
+[name="Ex soldato della guarnigione cittadina"]Comandante, e adesso… dove andrà?
+[charslot(slot="m",name="avg_npc_649_1#1$1",focus="m")]
+[name="Tenente colonnello Lettou"]Io?
+[name="Tenente colonnello Lettou"]Il Sovrano dei Vampiri mi aspetta da parecchio.
+[name="Tenente colonnello Lettou"]Resta qui. Vattene solo quando sarà tutto finito.
+[name="Tenente colonnello Lettou"]Se vuoi sopravvivere, faresti meglio a pregare che, quando aprirai la porta, a festeggiare là fuori ci sia la gente di Victoria e non quei Sarkaz da strapazzo.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="bg_black", screenadapt="coverall", block=true)]
+[delay(time=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=0.5)]
+[Sticker(id="st1", multi = true, text="……", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nLa gente di Victoria che festeggia…",block = true)]
+[Sticker(id="st1", multi = true, text="\nLa prima cosa che mi viene in mente è, incredibilmente, che vincerà Victoria.",block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="No, forse è solo l'abitudine. Certo che spero che vinca Theresis: è la condizione perché ricostruisca Gaul, come ha promesso.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nOgni mio sacrificio, ogni mio tradimento, ogni mio peccato che non potrà mai essere perdonato, li ho commessi per Gaul.",block = true)]
+[Sticker(id="st1", multi = true, text="\nGià. È tutto per… Gaul.",block = true)]
+[Sticker(id="st1", multi = true, text="\nSperiamo.",block = true)]
+[Sticker(id="st1")]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Background(image="32_g1_lentiavenue", screenadapt="coverall", block=true)]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[PlaySound(key="$d_avg_soldiersstep",volume=0.5)]
+[PlaySound(key="$d_avg_autocannon", volume=0.9)]
+[PlaySound(key="$d_avg_wellwheel",volume=0.4)]
+[delay(time=1)]
+[charslot]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="File di persone vengono scortate dalle truppe sarkaz verso le mura in lontananza.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nI Sarkaz vogliono rinforzare Londinium per farne la loro fortezza: temo che la battaglia finale sia ormai alle porte.",block = true)]
+[Sticker(id="st1", multi = true, text="\nHanno intenzione di difendere a oltranza la capitale di Victoria? Forse.",block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="Qualcuno, nella fila, mi lancia occhiate piene d'odio. Li conosco. Un tempo noi… brindavamo insieme.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nNessuno mi ferma: ai Sarkaz non importa dove vado.",block = true)]
+[Sticker(id="st1", multi = true, text="\nUna bestia piumata cresciuta in gabbia, anche se le apri la porta, dove potrebbe mai volare?",block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="25_mini02_victoria_street_n", screenadapt="coverall", block=true)]
+[delay(time=1)]
+[playMusic(intro="$darkness02_intro", key="$darkness02_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=0.5)]
+[charslot(slot="m",name="avg_npc_401_1#1$1",bstart=0.2,bend=0.7,duration=0.7)]
+[Delay(time=1)]
+[charslot(slot="m",name="avg_npc_401_1#1$1",bstart=0.2,bend=0.7,focus="m")]
+[name="？？？"]René Lettou?
+[name="？？？"]Non pensavo di riuscire a incontrarti così.
+[Dialog]
+[charslot(slot = "m", name = "avg_npc_401_1#1$1",bstart=0.2,bend=0.7,focus="m")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=false)]
+[delay(time=1)]
+[charslot(slot = "l", name = "avg_npc_401_1#1$1",posfrom = "0,0", posto = "200,0",focus="n")]
+[charslot(slot = "m", name = "avg_npc_401_1#1$1",bstart=0,bend=0,duration=2,focus="m")]
+[delay(time=2)]
+[name="Clovisia"]Forse è un buon segno. Almeno i Sarkaz non ti hanno ancora giustiziato.
+[name="Clovisia"]Hai tempo per scambiare due parole?
+[Dialog]
+[charslot(duration=0.2)]
+[delay(time=0.3)]
+[charslot(slot = "l", name = "avg_npc_401_1#1$1",focus="r")]
+[charslot(slot="r",name="avg_npc_649_1#1$1",focus="r")]
+[name="Tenente colonnello Lettou"]……
+[name="Tenente colonnello Lettou"]Mh, ti ho riconosciuta… Sei quella ragazzina a capo del Corpo di Autosalvezza, Clovisia?
+[charslot(slot="r",name="avg_npc_649_1#5$1",focus="r")]
+[name="Tenente colonnello Lettou"]Abbiamo ripulito tutte le basi del Corpo di Autosalvezza, e quelli che sono rimasti dovrebbero aver lasciato Londinium. Perché sei ancora qui?
+[charslot(slot = "l", name = "avg_npc_401_1#1$1",focus="l")]
+[name="Clovisia"]Grazie alla clemenza della guarnigione cittadina, e grazie alla duchessa di Caster, che ha mantenuto la promessa.
+[name="Clovisia"]I suoi “Cappelli Grigi” hanno davvero fatto in modo che il Corpo di Autosalvezza lasciasse senza intoppi questa città moribonda.
+[charslot(slot="r",name="avg_npc_649_1#8$1",focus="r")]
+[name="Tenente colonnello Lettou"]La duchessa di Caster…
+[charslot(slot="r",name="avg_npc_649_1#1$1",focus="r")]
+[name="Tenente colonnello Lettou"]…Avevo già qualche sospetto su chi fossi. Ma ormai non mi interessa più di quale nobile signore tu sia vassalla o burattino.
+[name="Tenente colonnello Lettou"]Non so fin dove arrivino le tue capacità, ma la Londinium di oggi non è un posto dove una ragazzina ribelle possa andarsene in giro.
+[name="Tenente colonnello Lettou"]Torna dove ti nascondevi prima, finché i Sarkaz non ti hanno presa. Farò finta di non averti vista.
+[charslot(slot = "l", name = "avg_npc_401_1#9$1",focus="l")]
+[name="Clovisia"]…Lettou.
+[name="Clovisia"]Ti sei nascosto a Londinium abbastanza a lungo.
+[charslot(slot="r",name="avg_npc_649_1#8$1",focus="r")]
+[name="Tenente colonnello Lettou"]……
+[charslot(slot = "l", name = "avg_npc_401_1#1$1",focus="l")]
+[name="Clovisia"]Dopo aver perso i contatti con il Corpo di Autosalvezza, ho trovato il prima possibile nuovi obiettivi da perseguire dentro Londinium.
+[name="Clovisia"]Anche noi… siamo stati traditi. Non so nemmeno con precisione chi siano i traditori.
+[name="Clovisia"]Ma non ho tempo di pensarci. La situazione in città va ben oltre quello che intendevamo per “occupazione di una città mobile”.
+[name="Clovisia"]Quello che sta succedendo adesso non lo troverai in nessun libro di storia.
+[charslot(slot="r",name="avg_npc_649_1#1$1",focus="r")]
+[name="Tenente colonnello Lettou"]Lo so meglio di chiunque altro.
+[charslot(slot = "l", name = "avg_npc_401_1#6$1",focus="l")]
+[name="Clovisia"]Ma hai visto cosa succede fuori dalla città?
+[name="Clovisia"]Ho visto i cerchi rituali dei Sarkaz, luci rosse che si levano verso il cielo. Ho visto macchine da guerra di ogni forma, che nessun equipaggiamento regolamentare di un esercito normale può eguagliare.
+[name="Clovisia"]Ho visto stregoni sospesi a mezz'aria, padroni dei cieli, che rendono inutili droni e Arti dell'Originium di ogni genere.
+[name="Clovisia"]Credevo che le leggende sull'esercito sarkaz e su quei cosiddetti “Nachzehrer” fossero in buona parte abbellimenti letterari, esagerati per mettere più paura.
+[name="Clovisia"]Non lo penso più.
+[name="Clovisia"]Quando la morte stessa spalanca le porte, quale inferno in terra ci aspetta?
+[charslot(slot="r",name="avg_npc_649_1#1$1",focus="r")]
+[name="Tenente colonnello Lettou"]E i duchi?
+[charslot(slot = "l", name = "avg_npc_401_1#6$1",focus="l")]
+[name="Clovisia"]…Le truppe ducali. Solide, imponenti, ma…
+[charslot(slot = "l", name = "avg_npc_401_1#8$1",focus="l")]
+[name="Clovisia"]Sono laggiù, all'orizzonte. Irraggiungibili.
+[charslot(slot="r",name="avg_npc_649_1#8$1",focus="r")]
+[name="Tenente colonnello Lettou"]……
+[charslot(slot = "l", name = "avg_npc_401_1#9$1",focus="l")]
+[name="Clovisia"]Mi chiedo se in questo momento tu non provi rimorso e tristezza, mescolati a un pizzico d'orgoglio.
+[name="Clovisia"]Pensi di aver fatto molte scelte crudeli, ma che ormai la tua missione sia compiuta.
+[charslot(slot="r",name="avg_npc_649_1#8$1",focus="r")]
+[name="Tenente colonnello Lettou"]……
+[charslot(slot = "l", name = "avg_npc_401_1#9$1",focus="l")]
+[name="Clovisia"]Immagino che tu abbia proposto un accordo a Theresis, e che lui abbia accettato. Un accordo che riguarda le città mobili che un tempo appartenevano a Gaul.
+[name="Clovisia"]Londinium è troppo piccola per contenere l'ambizione dei Sarkaz: lui la sta solo usando per stuzzicare le mire delle nazioni di Terra, che già fremono.
+[charslot(slot = "l", name = "avg_npc_401_1#6$1",focus="l")]
+[name="Clovisia"]Credi davvero che gli importi qualcosa di te e della tua Gaul?
+[name="Clovisia"]Londinium ormai è caduta del tutto, ma tu non sei uno stupido: lo vedi anche tu.
+[name="Clovisia"]La Commissione Militare di Kazdel non ha mai avuto intenzione di occupare Victoria.
+[charslot(slot="r",name="avg_npc_649_1#8$1",focus="r")]
+[name="Tenente colonnello Lettou"]Non sono uno stupido. Fin dall'inizio non ho mai riposto le mie speranze nelle promesse di Theresis.
+[charslot(slot = "l", name = "avg_npc_401_1#6$1",focus="l")]
+[name="Clovisia"]Eppure hai preso parte a tante tragedie fratricide.
+[name="Clovisia"]Volevi creare un'occasione? Come stanno facendo i Sarkaz per Kazdel.
+[name="Clovisia"]Forse questa guerra, che sta prosciugando le forze di tutti i duchi, sarà l'occasione perché il fantasma di Gaul torni nel mondo dei vivi.
+[name="Clovisia"]Ma il punto è—
+[charslot(slot = "l", name = "avg_npc_401_1#1$1",focus="l")]
+[name="Clovisia"]—tu ci credi davvero, René Lettou?
+[charslot(slot="r",name="avg_npc_649_1#8$1",focus="r")]
+[name="Tenente colonnello Lettou"]……
+[charslot(slot="r",name="avg_npc_649_1#5$1",focus="r")]
+[name="Tenente colonnello Lettou"]In che altro potrei credere?
+[name="Tenente colonnello Lettou"]Ho già ammesso la mia vigliaccheria. Vuoi che ammetta anche la mia stupidità, la mia disperazione, la mia totale inutilità?
+[name="Tenente colonnello Lettou"]Cosa vuoi da me?
+[charslot(slot = "l", name = "avg_npc_401_1#1$1",focus="l")]
+[name="Clovisia"]Collaborare.
+[name="Clovisia"]Il Corpo di Autosalvezza, chi resiste ai Sarkaz, chi lotta per sopravvivere tra i ridicoli nobili di Victoria: tutti hanno ancora un barlume di speranza.
+[name="Clovisia"]E quella cosiddetta “Gaul” che tanto desideri potrebbe trovarsi proprio dentro quel barlume.
+[charslot(slot="r",name="avg_npc_649_1#6$1",focus="r")]
+[name="Tenente colonnello Lettou"]…Gaul, ah, Gaul.
+[charslot(slot="r",name="avg_npc_649_1#1$1",focus="r")]
+[name="Tenente colonnello Lettou"]A quanto pare, sei una che ha ancora voglia di lottare.
+[name="Tenente colonnello Lettou"]Per gente come voi, perfino le rovine nella polvere possono diventare le fondamenta del prossimo baluardo.
+[name="Tenente colonnello Lettou"]Siete tutti così: tu, la Commissione Militare…
+[charslot(slot="r",name="avg_npc_649_1#6$1",focus="r")]
+[name="Tenente colonnello Lettou"]Siete così forti da poter rovesciare nazioni e manipolare la storia, figuriamoci… il destino di uno o due come me.
+[charslot(slot = "l", name = "avg_npc_401_1#1$1",focus="l")]
+[name="Clovisia"]Smettila di piangerti addosso. Prima che arrivi l'inferno, possiamo fare ancora molte cose.
+[name="Clovisia"]Che tu lo consideri un'espiazione o l'inizio di un'altra lotta, per me è uguale.
+[name="Clovisia"]Lettou, spero che potremo—
+[charslot(slot="r",name="avg_npc_649_1#9$1",focus="r")]
+[name="Tenente colonnello Lettou"]E allora, tu che sei così straordinaria, sapresti dirmi—
+[name="Tenente colonnello Lettou"]—come posso salvare me stesso?
+[charslot(slot = "l", name = "avg_npc_401_1#5$1",focus="l")]
+[name="Clovisia"]……
+[charslot(slot="r",name="avg_npc_649_1#9$1",focus="r")]
+[name="Tenente colonnello Lettou"]Visto? Non lo sai nemmeno tu.
+[charslot(slot="r",name="avg_npc_649_1#1$1",focus="r")]
+[name="Tenente colonnello Lettou"]Lasciami passare.
+[charslot(slot = "l", name = "avg_npc_401_1#7$1",focus="l")]
+[name="Clovisia"]Non hai davvero intenzione di tornare indietro?
+[charslot(slot="r",name="avg_npc_649_1#1$1",focus="r")]
+[name="Tenente colonnello Lettou"]No.
+[charslot(slot = "l", name = "avg_npc_401_1#6$1",focus="l")]
+[name="Clovisia"]…Allora non ti augurerò buona fortuna.
+[name="Clovisia"]Porti sulle spalle la morte di tante persone, la morte dei miei compagni, eppure hai preso una decisione vergognosa.
+[charslot(slot = "l", name = "avg_npc_401_1#3$1",focus="l")]
+[name="Clovisia"]René Lettou!
+[charslot(slot="r",name="avg_npc_649_1#5$1",focus="r")]
+[name="Tenente colonnello Lettou"]Basta così. Scappa, presto, i Sarkaz stanno arrivando.
+[charslot(slot="r",name="avg_npc_649_1#8$1",focus="r")]
+[name="Tenente colonnello Lettou"]Io devo ancora… andare a dire addio.
+[Dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="32_g11_victoriaroom_n", screenadapt="coverall", block=true)]
+[delay(time=1)]
+[PlayMusic(intro="$loneliness_intro", key="$loneliness_loop", volume=0.6)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=0.5)]
+[Sticker(id="st1", multi = true, text="Lingones è intrisa del nostro pianto♪", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nSul campo, fatica e pena patiremo♪",block = true)]
+[Sticker(id="st1", multi = true, text="\nMa quel giorno verrà, verrà di certo♪",block = true)]
+[Sticker(id="st1", multi = true, text="\nE l'invasore a morte condanneremo♪",block = true)]
+[Sticker(id="st1", multi = true, text="\nE l'invasore a morte condanneremo♪",block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Dialog]
+[PlaySound(key="$doorknockquite", volume=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=1)]
+[PlaySound(key="$dooropenquite")]
+[delay(time=1)]
+[charslot(slot="m",name="avg_npc_649_1#1$1",duration=0.7)]
+[delay(time=1)]
+[charslot(slot="m",name="avg_npc_649_1#1$1",focus="m")]
+[name="Tenente colonnello Lettou"]……
+[Dialog]
+[Charslot]
+[charslot]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Un uomo della “Vecchia Guardia” che vive in città.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nPerché, in un momento come questo, è lui il primo a venirmi in mente?",block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Dialog]
+[musicvolume(volume=0, fadetime=1)]
+[charslot(slot="m",name="avg_npc_649_1#5$1",focus="m")]
+[delay(time=0.3)]
+[PlaySound(key="$d_avg_punchsp1",volume=0.8)]
+[CameraShake(duration=0.7, xstrength=15, ystrength=15, vibrato=30, randomness=90, fadeout=true, block=false)]
+[charslot(slot="r",name="avg_npc_081", posfrom = "-60,0", posto = "-60,0",bstart=0.2,bend=0.7,afrom=0,ato=0,duration=0,focus="m")]
+[charslot(slot="r",name="avg_npc_081",action="zoom",poszoom="0.5,0.5",scale=0.95,duration=0,focus="m",bstart=0.2,bend=0.7,isblock=true)]
+[charslot(slot="r",afrom=0,ato=1,duration=1,focus="m",bstart=0.2,bend=0.7,isblock=true)]
+[charslot(slot="m",name="avg_npc_649_1#5$1",focus="n")]
+[name="？？？"]…Il tuo, repar, to!
+[charslot(slot="m",name="avg_npc_649_1#5$1",focus="m")]
+[name="Tenente colonnello Lettou"]Il bastone che mi punta al fianco ha ancora una gran forza, comandante.
+[charslot(slot="m",name="avg_npc_649_1#5$1",focus="n")]
+[name="？？？"]Zit, to! Di… chiara il tuo reparto! Soldato!
+[charslot(slot="m",name="avg_npc_649_1#2$1",focus="m")]
+[name="Tenente colonnello Lettou"]……
+[charslot(slot="m",name="avg_npc_649_1#1$1",focus="m")]
+[name="Tenente colonnello Lettou"]Giovane Guardia di Lingones, 2° reggimento Volteggiatori della Guardia, caporale Lettou!
+[Dialog]
+[PlaySound(key="$d_avg_runstop", volume=0.4)]
+[charslot(slot="r", posfrom = "-60,0", posto = "60,0",afrom=1,ato=1,duration=0.5,focus="m")]
+[charslot(slot="r",afrom=1,ato=1,action="zoom",poszoom="0.5,0.5",scale=1,focus="m",duration=0.5)]
+[delay(time=1)]
+[charslot(slot = "r", name = "avg_npc_081",bstart=0.2,bend=0.7,focus="m")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=false)]
+[delay(time=0.2)]
+[charslot(slot = "l", name = "avg_npc_081",posfrom = "0,0", posto = "460,0",focus="n")]
+[charslot(slot = "r", name = "avg_npc_081",bstart=0,bend=0,duration=1,focus="r")]
+[delay(time=1.5)]
+[charslot(slot="r",name="avg_npc_081",focus="r")]
+[name="Vecchio rimbambito"]Il mio, reparto?
+[Dialog]
+[charslot(slot="r",name="avg_npc_081",focus="all")]
+[delay(time=0.2)]
+[PlaySound(key="$d_avg_cloakmovement", volume=0.7)]
+[charslot(slot="m", posfrom = "0,0", posto = "-200,0",afrom=1,ato=1,duration=1.5)]
+[delay(time=2)]
+[musicvolume(volume=0.6, fadetime=2)]
+[charslot(slot="m",name="avg_npc_649_1#9$1",focus="m")]
+[name="Tenente colonnello Lettou"]Sì, comandante. Il suo reparto.
+[charslot(slot="r",name="avg_npc_081",focus="r")]
+[name="Vecchio rimbambito"]Non ti ho, mai visto.
+[charslot(slot="m",name="avg_npc_649_1#9$1",focus="m")]
+[name="Tenente colonnello Lettou"]Mi ha visto, comandante. Solo che se n'è dimenticato.
+[charslot(slot="r",name="avg_npc_081",focus="r")]
+[name="Vecchio rimbambito"]Davvero…
+[name="Vecchio rimbambito"]Sua Maestà l'Imperatore, mi ha, ordinato di restare qui a curarmi le ferite. Ma io, vorrei sapere, come va, al fronte.
+[name="Vecchio rimbambito"]Il malvagio, Re Stregone, è stato distrutto, dalla nostra flotta?
+[name="Vecchio rimbambito"]Alla televisione, ho visto, le truppe del duca di Victoria, quello con la barba lunga, lunga, lunghissima!
+[name="Vecchio rimbambito"]Anche, loro vogliono approfittarne per ribellarsi, a Sua Maestà l'Imperatore?!
+[charslot(slot="m",name="avg_npc_649_1#8$1",focus="m")]
+[name="Tenente colonnello Lettou"]Comandante, Londinium è caduta.
+[charslot(slot="r",name="avg_npc_081",focus="r")]
+[name="Vecchio rimbambito"]Bene!
+[name="Vecchio rimbambito"]Mi promuoveranno… nella Vecchia, Guardia! Tu, non è ancora, il tuo turno! Tu, devi ancora, dimostrare, quanto vali!
+[charslot]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Ha quasi novant'anni. Da tempo è così confuso da aver dimenticato quasi tutto.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nDa decenni la sua memoria è rimasta ferma all'età dell'oro in cui la gente di Gaul seguiva Corsica I nella campagna contro Leithanien.",block = true)]
+[Sticker(id="st1", multi = true, text="\nLe infermiere dicevano sempre che sarebbe morto entro l'anno, eppure ha resistito fino a oggi.",block = true)]
+[Sticker(id="st1", multi = true, text="\nHa resistito finché Gaul non è diventata storia.",block = true)]
+[Sticker(id="st1", multi = true, text="\nHa resistito finché Londinium non è arrivata sull'orlo della tomba.",block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="……", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nL'ultimo ordine che ho dato prima di lasciare il mio posto nella guarnigione cittadina è stato garantire la sicurezza di questa casa di cura.",block = true)]
+[Sticker(id="st1", multi = true, text="\nÈ l'unica cosa che ho fatto per me stesso in tutti i miei lunghi anni di servizio nella guarnigione.",block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Dialog]
+[charslot(slot="m",name="avg_npc_649_1#9$1",focus="m")]
+[name="Tenente colonnello Lettou"]Le ho portato uno champagne di Reims, da Lingones. Il suo preferito. Si sieda, la prego.
+[Dialog]
+[charslot(slot="m",name="avg_npc_081",focus="m")]
+[delay(time=0.2)]
+[PlaySound(key="$d_avg_chairrub")]
+[charslot(duration=1)]
+[delay(time=1.5)]
+[name="Vecchio rimbambito"]Mh…
+[name="Vecchio rimbambito"]Ottimo vino, caporale, mh…
+[name="Vecchio rimbambito"]Lingones è intrisa del nostro pianto♪
+[name="Vecchio rimbambito"]Sul campo, fatica e pena patiremo♪
+[name="Vecchio rimbambito"]…E l'invasore a morte condanneremo…♪
+[charslot(slot="m",name="avg_npc_649_1#9$1",focus="m")]
+[name="Tenente colonnello Lettou"]Quando canta questa canzone, è come se il dolore e la vecchiaia non fossero mai esistiti.
+[Dialog]
+[charslot]
+[name="Vecchio rimbambito"]…Gloriosa in eterno sarà la nostra bandiera♪
+[Dialog]
+[charslot(slot="m",name="avg_npc_649_1#1$1",focus="m")]
+[name="Tenente colonnello Lettou"]Io non ho mai visto Lingones.
+[name="Tenente colonnello Lettou"]Mi ha parlato tantissime volte di quei saloni maestosi, di quella rete stradale così moderna…
+[charslot(slot="m",name="avg_npc_649_1#8$1",focus="m")]
+[name="Tenente colonnello Lettou"]…Si ricorda di Golding? Quella ragazza che tanti anni fa era venuta a trovarla con me.
+[name="Tenente colonnello Lettou"]È morta.
+[name="Tenente colonnello Lettou"]È morta per quest'epoca crudele, incrollabile, intrisa di sangue.
+[charslot(slot="m",name="avg_npc_649_1#6$1",focus="m")]
+[name="Tenente colonnello Lettou"]E io sono uno degli assassini che l'hanno resa tale.
+[name="Tenente colonnello Lettou"]Per lei io… non lo so.
+[name="Tenente colonnello Lettou"]Ma ormai se n'è andata. Non è più davanti ai miei occhi, non guarda più verso di me.
+[name="Tenente colonnello Lettou"]Ho… tanta paura, signore.
+[charslot(slot="m",name="avg_npc_649_1#1$1",focus="m")]
+[name="Tenente colonnello Lettou"]Una ragazzina di nome Amiya mi ha detto che tutto quello che ho fatto l'ho fatto per vigliaccheria.
+[name="Tenente colonnello Lettou"]Una volta ho confessato a Golding che volevo soltanto sopravvivere alla rovina che incalzava.
+[charslot(slot="m",name="avg_npc_649_1#8$1",focus="m")]
+[name="Tenente colonnello Lettou"]Ma spero ancora…
+[name="Tenente colonnello Lettou"]Anche se è solo una scusa, spero ancora—
+[name="Tenente colonnello Lettou"]—che da quelle rovine si rialzino nuovi figli di Gaul…
+[charslot(slot="m",name="avg_npc_649_1#6$1",focus="m")]
+[name="Tenente colonnello Lettou"]No, non è così.
+[name="Tenente colonnello Lettou"]Spero che Golding possa continuare a insegnare a quei bambini, nel sole e nel profumo dei fiori.
+[name="Tenente colonnello Lettou"]La sua tenacia era davvero bellissima.
+[name="Tenente colonnello Lettou"]Ma io, io invece sono quello che… io…
+[charslot(slot="m",name="avg_npc_649_1#1$1",focus="m")]
+[name="Tenente colonnello Lettou"]Ho fatto tutto quello che potevo. È sfiancante, signore.
+[name="Tenente colonnello Lettou"]Secondo lei, abbiamo ancora un futuro?
+[Dialog]
+[charslot]
+[delay(time=1)]
+[charslot]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="……", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\n……",block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="A quanto pare si era addormentato da un pezzo.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nMeglio così.",block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Dialog]
+[PlaySound(key="$d_avg_drawsword")]
+[PlaySound(key="$d_avg_exsheath",delay=0.3)]
+[delay(time=1)]
+[charslot]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Estraggo la mia sciabola. Una spada che un tempo era di un uomo di Gaul.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nPenso… che forse sarebbe meglio lasciarlo nel suo sogno, prima che i Sarkaz facciano irruzione qui.",block = true)]
+[Sticker(id="st1", multi = true, text="\nAlmeno sarebbe un sogno splendido.",block = true)]
+[Sticker(id="st1", multi = true, text="\n…Ma come può un essere spregevole come me osare allungare la mano e sporcare—",block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[stopmusic(fadetime=1.5)]
+[charslot]
+[Background(image="bg_black", screenadapt="coverall", block=true)]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=0.5)]
+[playsound(key="$d_avg_broadswordblood",volume=0.7)]
+[delay(time=1.5)]
+[charslot]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="……", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nIl sangue di quella Giovane Guardia ormai invecchiata mi schizza su tutte e due le mani.",block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="bg_victoria", screenadapt="coverall", block=true)]
+[delay(time=1)]
+[playMusic(intro="$plot_intro", key="$plot_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[charslot]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Il signore che domina il sangue, il Sovrano dei Vampiri, contempla in silenzio le sontuose decorazioni del palazzo reale di Victoria.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nL'espressione sul suo volto si potrebbe perfino definire… serena.",block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Dialog]
+[charslot(slot="m",name="avg_npc_410_1#1$1",focus="m")]
+[name="Sovrano dei Vampiri"]Sei venuto, Lettou.
+[name="Sovrano dei Vampiri"]Credevo che saresti andato a nasconderti da qualche parte.
+[Dialog]
+[charslot]
+[Delay(time=0.2)]
+[PlaySound(key="$d_gen_walk_n",volume=0.6)]
+[charslot(slot="m",name="avg_npc_649_1#1$1",duration=1)]
+[Delay(time=2.5)]
+[charslot(slot="m",name="avg_npc_649_1#1$1",focus="m")]
+[name="Tenente colonnello Lettou"]No, certo che no.
+[name="Tenente colonnello Lettou"]Sarei venuto da lei in ogni caso, Eccellenza.
+[charslot(slot="m",name="avg_npc_410_1#1$1",focus="m")]
+[name="Sovrano dei Vampiri"]Oggi sei proprio elegante, bene. Da quando è morta quella maestra di Gaul che conoscevi, avevi sempre l'aria abbattuta.
+[name="Sovrano dei Vampiri"]Avevo scommesso con i miei figli: loro dicevano che saresti morto a breve.
+[name="Sovrano dei Vampiri"]Ma io ho avuto fiducia in te, Lettou.
+[name="Sovrano dei Vampiri"]Bevi un bicchiere con me, per festeggiare la morte della tua nemica, questa nazione chiamata Victoria.
+[name="Sovrano dei Vampiri"]Darò inizio al rito con le mie mani, e le donerò la maledizione più antica, la fine più triste.
+[name="Sovrano dei Vampiri"]Partirò presto. Nemmeno i miei consanguinei godono di un simile onore: dovresti ritenerti fortunato.
+[charslot(slot="m",name="avg_npc_649_1#8$1",focus="m")]
+[name="Tenente colonnello Lettou"]……
+[charslot(slot="m",name="avg_npc_649_1#1$1",focus="m")]
+[name="Tenente colonnello Lettou"]Sa, Eccellenza…
+[name="Tenente colonnello Lettou"]Quando sono nato, la capitale di Gaul era già stata distrutta completamente dal duca di Wellington e dai suoi spregevoli complici.
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Una città distrutta, come un sospiro.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[charslot(slot="m",name="avg_npc_649_1#1$1",focus="m")]
+[name="Tenente colonnello Lettou"]Ora, a quanto pare, lei sta per fare la stessa cosa a Londinium.
+[charslot(slot="m",name="avg_npc_410_1#7$1",focus="m")]
+[name="Sovrano dei Vampiri"]La cosa ti rattrista?
+[charslot(slot="m",name="avg_npc_649_1#8$1",focus="m")]
+[name="Tenente colonnello Lettou"]È solo che… non me l'aspettavo.
+[charslot(slot="m",name="avg_npc_410_1#1$1",focus="m")]
+[name="Sovrano dei Vampiri"]Il duca di Wellington smantellò Lingones e si spartì le sue piattaforme mobili. Heh, che gente ridicola e noiosa, quella di Victoria.
+[name="Sovrano dei Vampiri"]Vuoi regolare con le tue mani la tua faida di sangue? Apprezzo la tua ostinazione.
+[name="Sovrano dei Vampiri"]In effetti, potrei concederti questa possibilità.
+[charslot(slot="m",name="avg_npc_649_1#1$1",focus="m")]
+[name="Tenente colonnello Lettou"]La ringrazio, Eccellenza.
+[charslot]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Chino profondamente il capo. Ma sento il suo sguardo indugiare su di me.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[charslot(slot="m",name="avg_npc_410_1#5$1",focus="m")]
+[name="Sovrano dei Vampiri"]Ah… che pena.
+[name="Sovrano dei Vampiri"]Meschino, volubile, vigliacco, presuntuoso.
+[name="Sovrano dei Vampiri"]Capace di implorare pietà per paura, e di correre verso la propria rovina per disperazione.
+[name="Sovrano dei Vampiri"]Eppure sono ancora curioso di te, sì, proprio di te.
+[name="Sovrano dei Vampiri"]Nella tua vita insignificante, il tempo che abbiamo passato insieme non è stato breve.
+[charslot(slot="m",name="avg_npc_410_1#9$1",focus="m")]
+[name="Sovrano dei Vampiri"]—Credi davvero di potermi uccidere, Lettou?
+[name="Sovrano dei Vampiri"]No, non ci riuscirai.
+[charslot]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Il mio stesso sangue mi stringe il cuore in una morsa.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[charslot(slot="m",name="avg_npc_649_1#7$1",focus="m")]
+[name="Tenente colonnello Lettou"]——
+[charslot(slot="m",name="avg_npc_410_1#7$1",focus="m")]
+[name="Sovrano dei Vampiri"]Forse starai pensando: quanto è arrogante questo Sarkaz, con quanto disprezzo mi tratta.
+[name="Sovrano dei Vampiri"]Tutt'altro… Lettou.
+[name="Sovrano dei Vampiri"]Per ciò che sto per vedere, provo per te… un'immensa… tenerezza.
+[name="Sovrano dei Vampiri"]Sei stupido e spregevole, è vero. Dovresti avere più cura del tuo sangue.
+[name="Sovrano dei Vampiri"]Pensavo che potesse servire a qualcosa di più divertente.
+[charslot(slot="m",name="avg_npc_410_1#5$1",focus="m")]
+[name="Sovrano dei Vampiri"]Ah, che addio frettoloso, il nostro.
+[charslot]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="La spada di un uomo di Gaul… cerco di raggiungerla con tutte le mie forze.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nLa spada di un uomo spregevole.",block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[charslot(slot="m",name="avg_npc_410_1#5$1",focus="m")]
+[name="Sovrano dei Vampiri"]Poveretto. Ancora uno sforzo, divincolati ancora un po': ti manca pochissimo all'elsa.
+[charslot(slot="m",name="avg_npc_649_1#7$1",focus="m")]
+[name="Tenente colonnello Lettou"]…Io…
+[name="Tenente colonnello Lettou"]Io… concedo…
+[charslot(slot="m",name="avg_npc_410_1#1$1",focus="m")]
+[name="Sovrano dei Vampiri"]Cosa vuoi dire?
+[charslot(slot="m",name="avg_npc_649_1#7$1",focus="m")]
+[name="Tenente colonnello Lettou"]Dico—
+[stopmusic(fadetime=1)]
+[Dialog]
+[delay(time=1)]
+[CameraShake(duration=1, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, r=1,g=0.2, b=0.2, fadetime=0, block=true)]
+[Blocker(a=0.3, r=1,g=0.2, b=0.2, fadetime=0.03, block=true)]
+[PlaySound(key="$d_avg_bldwhoosh", volume=1)]
+[PlaySound(key="$d_avg_tear", volume=1,delay=0.2)]
+[Blocker(a=0, r=1,g=0.2, b=0.2, fadetime=1, block=true)]
+[delay(time=0.5)]
+[charslot]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="La lama mi passa sulla gola, fredda, gelida.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nVedo il mio sangue sudicio sgorgare dal collo.",block = true)]
+[Sticker(id="st1", multi = true, text="\nQuel liquido scarlatto gli inzuppa le vesti e gli schizza in faccia.",block = true)]
+[Sticker(id="st1", multi = true, text="\nAh.",block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Dialog]
+[charslot(slot="m",name="avg_npc_649_1#3$1",focus="m")]
+[CameraShake(duration=0.5, xstrength=12, ystrength=15, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Tenente colonnello Lettou"]Ho detto: ti “concedo” il mio sangue, lurida sanguisuga!
+[name="Tenente colonnello Lettou"]Non potrai più vantarti della purezza del tuo sangue!
+[charslot(slot="m",name="avg_npc_649_1#3$1",focus="m")]
+[name="Tenente colonnello Lettou"]Perché lo spregevole René Lettou l'ha contaminato!
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=2)]
+[charslot]
+[Image]

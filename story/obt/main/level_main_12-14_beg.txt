@@ -1,0 +1,493 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[stopmusic]
+[Dialog]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(fadetime=0)]
+[Background(image="37_g7_airshipdock",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[playMusic(intro="$ponder_intro", key="$ponder_loop", volume=0.6)]
+[charslot(slot="m",name="avg_npc_394_1#5$1",focus="m")]
+[name="Amiya"]Questa è… l'aeronave.
+[charslot(slot="m",name="avg_npc_867_1#1$1",focus="m")]
+[name="‘Cappello Grigio’"]Tutti i nostri tentativi di infiltrarci sono falliti. Chi si avvicinava spariva nel nulla.
+[charslot(slot="m",name="avg_npc_867_1#1$1",focus="m")]
+[name="‘Cappello Grigio’"]È una specie di stregoneria sarkaz, Re dei Sarkaz? Tu dovresti sapere come spezzarla.
+[charslot(slot="m",name="avg_npc_394_1#5$1",focus="m")]
+[name="Amiya"]Io…
+[charslot(slot="m",name="avg_npc_394_1#14$1",focus="m")]
+[name="Amiya"]La signorina Theresa… è qui anche lei?
+[charslot(slot="m",name="avg_npc_394_1#14$1",focus="m")]
+[name="Amiya"]Ma non riesco a sentire—
+[charslot(slot="m",name="avg_npc_394_1#5$1",focus="m")]
+[name="Amiya"]Ngh!
+[dialog]
+[charslot]
+[stopmusic(fadetime=1)]
+Una pressione schiacciante la investe.
+Indescrivibile, indicibile, così densa, così crudele.
+Amiya riesce a malapena a reggersi in piedi.
+[playMusic(intro="$plot_intro", key="$plot_loop", volume=0.6)]
+[charslot(slot="m",name="avg_npc_394_1#13$1",focus="m")]
+[name="Amiya"]Che cos'è… questo…
+[charslot(slot="m",name="avg_npc_867_1#1$1",focus="m")]
+[name="‘Cappello Grigio’"]Che stai facendo, Re dei Sarkaz? Non provare a fare scherzi!
+[charslot(slot="m",name="avg_npc_867_1#1$1",focus="m")]
+[name="‘Cappello Grigio’"]Usa la tua stregoneria e spezzala per noi! Altrimenti—
+[dialog]
+[charslot]
+[charslot(slot="m",name="avg_npc_395_1#6$1",focus="m",duration=0.4)]
+[playsound(key="$d_avg_knife",volume=0.7)]
+[playsound(key="$knifegore",volume=0.7,delay=0.1)]
+[Blocker(a=0.5, r=1, g=1, b=1, fadetime=0.03, block=true)]
+[playsound(key="$swordtsing5",delay=0.2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.01, block=true)]
+[CameraShake(duration=1.5, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[delay(time=0.7)]
+[charslot(slot="m",name="avg_npc_867_1#1$1",focus="m")]
+[name="‘Cappello Grigio’"]Ngh—
+[dialog]
+[charslot(duration=0.5)]
+[CameraShake(duration=0.3, xstrength=20, ystrength=10, vibrato=10, randomness=90, fadeout=true, block=false)]
+[playsound(key="$bodyfalldown2")]
+[delay(time=1)]
+[Decision(options="Sei arrivata, Ascalon.", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_npc_395_1#1$1",focus="m")]
+[name="Ascalon"]Dottore, sono in ritardo.
+[charslot(slot="m",name="avg_npc_867_1#1$1",focus="m")]
+[name="‘Cappello Grigio’"]Ascalon, si calmi.
+[charslot(slot="m",name="avg_npc_867_1#1$1",focus="m")]
+[name="‘Cappello Grigio’"]Quello che ha fatto il mio collega non c'entra niente con me! Ho cercato di dissuaderlo, ma non ha voluto ascoltarmi!
+[charslot(slot="m",name="avg_npc_867_1#1$1",focus="m")]
+[name="‘Cappello Grigio’"]Non ho alcuna intenzione di fare del male al vostro Dottore. Stiamo solo portando a termine un accordo, e quando l'abbiamo stretto c'era anche lei come testimone.
+[charslot(slot="m",name="avg_npc_395_1#3$1",focus="m")]
+[name="Ascalon"]Allora levati dai piedi.
+[charslot(slot="m",name="avg_npc_395_1#3$1",focus="m")]
+[name="Ascalon"]——
+[dialog]
+[charslot(slot="m",name="avg_npc_395_1#3$1",focus="r")]
+[Decision(options="Che succede?;……;Hai una faccia terribile.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[charslot(slot="m",name="avg_npc_395_1#10$1",focus="m")]
+[name="Ascalon"]Tu non puoi sentirlo: non hai sangue sarkaz.
+[charslot(slot="m",name="avg_npc_395_1#10$1",focus="m")]
+[name="Ascalon"]Noi… ci troviamo di fronte alla nostra storia. Di fronte a millenni e millenni di sofferenze dei Sarkaz.
+[charslot(slot="m",name="avg_npc_395_1#2$1",focus="m")]
+[name="Ascalon"]Parla, infuria, e costringe ognuno di noi ad ascoltare i suoi lamenti.
+[charslot(slot="m",name="avg_npc_395_1#3$1",focus="m")]
+[name="Ascalon"]…Ecco perché.
+[name="Ascalon"]Hmph, i granduchi resteranno delusi. Questa non è una tecnologia industriale che si possa copiare.
+[name="Ascalon"]Questa nave è un'Anima morta.
+[Dialog]
+[Character(fadetime=0)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[Subtitle(text="Come vivevano i Sarkaz?", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[Subtitle(text="In principio, come vivevano i Sarkaz?", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[Subtitle(text="Allora i Divini e gli Antichi non avevano ancora invaso questa terra, e ogni cosa era ancora come doveva essere.", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[Subtitle(text="Poi arrivarono loro.", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[Subtitle(text="Cominciarono a combattere, cominciarono a massacrare, portarono nella nostra terra la barbarie e la furia, e rivolsero zanne e artigli non solo gli uni contro gli altri, ma anche contro di noi.", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[Subtitle(text="Come potevano i fieri Sarkaz piegarsi a loro? Dovevamo rispondere.", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[Subtitle(text="Li ripagammo con una furia ancora più grande: dovevano ingoiare i frutti dell'odio!", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[Subtitle(text="Ma allora perché, in quello che parve un batter d'occhio, Kazdel fu distrutta?", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[Subtitle(text="Quegli infami!", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[Subtitle(text="Tentarono ogni mezzo, escogitarono ogni stratagemma! Erano meschini e scaltri, spudorati e crudeli!", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[Subtitle(text="Con quale diritto calpestarono la pura Kazdel?", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[Subtitle(text="Quale diritto avevano!", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[subtitle]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Delay(time=1)]
+[charslot(slot="m",name="avg_npc_394_1#11$1",focus="m")]
+[name="Amiya"]Ngh—
+[charslot(slot="m",name="avg_npc_394_1#11$1",focus="m")]
+[name="Amiya"]Io… queste voci…
+[charslot(slot="m",name="avg_npc_395_1#3$1",focus="m")]
+[name="Ascalon"]Amiya, non lasciarti influenzare!
+[charslot(slot="m",name="avg_npc_395_1#3$1",focus="m")]
+[name="Ascalon"]Resisti, è solo un'illusione!
+[charslot(slot="m",name="avg_npc_394_1#15$1",focus="m")]
+[name="Amiya"]Lo so, ci sto provando…
+[charslot(slot="m",name="avg_npc_394_1#11$1",focus="m")]
+[name="Amiya"]Ngh— Aah—
+[Dialog]
+[Character(fadetime=0)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Subtitle(text="Kazdel fu distrutta.", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[Subtitle(text="Il Re dei Sarkaz e le Corti ci guidarono a combattere quella feccia: i Sarkaz non avrebbero accettato una sconfitta così vergognosa.", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[Subtitle(text="Ma i Sarkaz codardi che si facevano chiamare Sankta si sottrassero al loro dovere: tradirono la loro stirpe, tradirono la loro missione!", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[Subtitle(text="Le alte mura appena ricostruite crollarono di nuovo, e il nostro sogno morì ancora una volta.", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[Subtitle(text="Non importa. I traditori la pagheranno, e Kazdel tornerà a ergersi.", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[Subtitle(text="Finché il Re dei Sarkaz resterà davanti a noi, non saremo sconfitti.", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[subtitle]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Delay(time=1)]
+[charslot(slot="m",name="avg_npc_867_1#1$1",focus="m")]
+[name="‘Cappello Grigio’"]Queste ombre…
+[name="‘Cappello Grigio’"]No, non sono Arti per manipolare le ombre come quelle della signorina Ines. Che cos'è?
+[charslot(slot="m",name="avg_npc_395_1#3$1",focus="m")]
+[name="Ascalon"]Dottore, esci dall'ombra dell'aeronave!
+[dialog]
+[charslot]
+L'ombra dell'aeronave si contorce e si allarga, e l'altro “Cappello Grigio”, quello che Ascalon ha messo a terra, viene inghiottito all'istante da un mare di tenebra.
+[name="‘Cappello Grigio’"]Ma stiamo scherzando? Che diavolo è questo…
+Un nero profondo, una disperazione profonda, una furia profonda.
+[Dialog]
+[Character(fadetime=0)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Subtitle(text="Il Re dei Sarkaz ci guiderà. Finché c'è il Re dei Sarkaz…", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[Subtitle(text="Kazdel fu distrutta trentaquattro volte.", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[Subtitle(text="Kazdel fu distrutta seicentosettantacinque volte.", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[Subtitle(text="Kazdel fu distrutta tremilaquattrocentoventuno volte.", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[Subtitle(text="La volta più breve, le mura di Kazdel erano state ricostruite da appena tre giorni quando gli zoccoli ferrati dei Pegasi la ridussero di nuovo in polvere.", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[Subtitle(text="Kazdel fu distrutta più e più volte, e più e più volte fu ricostruita.", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[Subtitle(text="Il tempo cambiò il nostro aspetto e deformò i loro volti, ma la guerra non finì mai, e noi non smettemmo mai di resistere.", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[Subtitle(text="Ma ricostruire Kazdel ci costava ogni volta più tempo.", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[Subtitle(text="La nostra civiltà fu devastata, la nostra arte dimenticata.", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[Subtitle(text="Ma ci restava l'odio: il Re dei Sarkaz faceva dell'odio un'arma per abbattere i nostri nemici!", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[Subtitle(text="È il mio orgoglio. Il nostro non piegarci mai è il mio orgoglio.", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[Subtitle(text="E oggi, guarda un po' che cosa vedo?", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[subtitle]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background]
+[Image(image="37_i10",screenadapt="coverall", fadetime=0)]
+[ImageTween(xFrom=0, yFrom=30, xTo=0, yTo=0,xScaleFrom=1.1, yScaleFrom=1.1, xScaleTo=1, yScaleTo=1, duration=8, block=false)]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=4)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=1, block=true)]
+[Subtitle(text="Una Chimera deforme…", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[Subtitle(text="Un Re dei Sarkaz di sangue straniero?!", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[Subtitle(text="Ah ah ah ah! Davanti a me c'è un Re dei Sarkaz di sangue straniero?!!", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[Subtitle(text="Con quale diritto porti questa corona? Con quale diritto ti schieri accanto a questo dolore?", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[Subtitle(text="Con quale diritto pretendi di portare la furia dei Sarkaz!", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[Subtitle(text="Rispondimi, usurpatrice! Rispondimi, impostora!", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[Subtitle(text="Rispondi alla domanda dell'Anima morta!", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[subtitle]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[name="Amiya"]Un'Anima morta…
+[dialog]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Subtitle(text="Guarda! Spalanca gli occhi e guarda, falso Re dei Sarkaz!", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[Subtitle(text="Che cosa vedi?", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[subtitle]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[charslot(slot="m",name="avg_npc_394_1#18$1",focus="m")]
+[name="Amiya"]Vedo…
+[charslot(slot="m",name="avg_npc_395_1#3$1",focus="m")]
+[name="Ascalon"]Non guardare, Amiya! È la stregoneria dell'Anima morta!
+[charslot(slot="m",name="avg_npc_394_1#18$1",focus="m")]
+[name="Amiya"]……
+[charslot(slot="m",name="avg_npc_394_1#18$1",focus="m")]
+[name="Amiya"]Vedo delle lacrime.
+[charslot(slot="m",name="avg_npc_394_1#18$1",focus="m")]
+[name="Amiya"]Anima morta, vedo una tristezza così profonda.
+[charslot(slot="m",name="avg_npc_394_1#18$1",focus="m")]
+[name="Amiya"]Lei ha sempre portato con sé questa tristezza?
+[dialog]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Subtitle(text="Tristezza? Questa non è tristezza.", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[Subtitle(text="La tristezza non la conosco più da tanto tempo.", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[subtitle]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[charslot(slot="m",name="avg_npc_394_1#18$1",focus="m")]
+[name="Amiya"]Lei brucia le sue ferite con le fiamme della rabbia.
+[charslot(slot="m",name="avg_npc_394_1#18$1",focus="m")]
+[name="Amiya"]Questo… fa molto male.
+[dialog]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Subtitle(text="So distinguere benissimo il vero dal falso!", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[Subtitle(text="Tu devi solo rispondere alla mia domanda!", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[Subtitle(text="Con quale— diritto—", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[Subtitle(text="Tu— una maledetta straniera deforme—", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[Subtitle(text="Con— quale— diritto—", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[Subtitle(text="porti il peso di tutto ciò che sono i Sarkaz!!!!", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[subtitle]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Image]
+[delay(time=1)]
+[charslot]
+[Background(image="37_g7_airshipdock",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+Ascalon barcolla per qualche passo.
+[dialog]
+[Decision(options="Stai bene, Ascalon?", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_npc_395_1#10$1",focus="m")]
+[name="Ascalon"]Io… sto bene…
+[charslot(slot="m",name="avg_npc_395_1#10$1",focus="m")]
+[name="Ascalon"]Amiya, lei—
+[dialog]
+[charslot]
+Nell'enorme ombra dell'Anima morta, Amiya tiene ancora la testa alta.
+Da quest'angolazione non si vede la sua espressione. L'unica cosa certa è che tiene ancora la testa alta.
+[charslot(slot="m",name="avg_npc_394_1#1$1",focus="m")]
+[name="Amiya"]Ha ragione, Anima morta. Dovevo guardare, e ho visto.
+[charslot(slot="m",name="avg_npc_394_1#1$1",focus="m")]
+[name="Amiya"]Ho visto tutto.
+[charslot(slot="m",name="avg_npc_394_1#1$1",focus="m")]
+[name="Amiya"]Ho visto quelle tremilaquattrocentoventuno distruzioni, ho visto ogni mattone, ogni tegola ridursi in cenere.
+[charslot(slot="m",name="avg_npc_394_1#1$1",focus="m")]
+[name="Amiya"]Ho visto la resistenza di ogni Re dei Sarkaz, ho visto il cuore di ognuno di loro.
+[charslot(slot="m",name="avg_npc_394_1#1$1",focus="m")]
+[name="Amiya"]Ho visto le lacrime e il sangue ingoiati in silenzio, ho visto la polvere e i detriti sollevarsi in alto.
+[charslot(slot="m",name="avg_npc_394_1#1$1",focus="m")]
+[name="Amiya"]…Figure così simili che cadono l'una sull'altra, scene così simili che si ripetono all'infinito.
+[charslot(slot="m",name="avg_npc_394_1#1$1",focus="m")]
+[name="Amiya"]Ho visto, scelgo ancora di guardare, e continuerò a guardare.
+[charslot(slot="m",name="avg_npc_394_1#1$1",focus="m")]
+[name="Amiya"]Anima morta, non ho distolto lo sguardo nemmeno per un istante.
+[charslot(slot="m",name="avg_npc_394_1#1$1",focus="m")]
+[name="Amiya"]Me ne ricorderò per sempre.
+[charslot(slot="m",name="avg_npc_394_1#1$1",focus="m")]
+[name="Amiya"]Ricorderò ogni scelta difficile, ogni morte e ogni sacrificio, ogni distruzione, ogni speranza.
+[charslot]
+[dialog]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Subtitle(text="—Sono io che te l'ho fatto vedere, Chimera.", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[Subtitle(text="Sono io che ti ho costretta a guardare!!", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[Subtitle(text="Usurpatrice, io lo vivo sulla mia pelle in ogni istante, in ogni istante brucio in questo fuoco!", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[Subtitle(text="E tu?", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[Subtitle(text="Certo, tu puoi guardare. Come si guarda una mappa, come si guarda uno spettacolo, come uno spettatore appollaiato in cima a una rupe che ci osserva con indifferenza.", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[Subtitle(text="Falso Re dei Sarkaz, io ti condanno, io ti detesto, e non per la tua stupidità, non per la tua arroganza, non per la tua presunzione.", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[Subtitle(text="Ma perché non potrai mai stare davvero dalla nostra parte.", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[subtitle]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[charslot(slot="m",name="avg_npc_394_1#15$1",focus="m")]
+[name="Amiya"]Ma io mi sto già impegnando—
+[charslot]
+[dialog]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Subtitle(text="Impegnarti?", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[Subtitle(text="Puoi impegnarti a non distogliere lo sguardo—", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[Subtitle(text="ma puoi sempre voltarti e andartene quando vuoi.", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[subtitle]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[charslot(slot="m",name="avg_npc_394_1#14$1",focus="m")]
+[name="Amiya"]Io…
+[charslot]
+[dialog]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Subtitle(text="Tu non sei una Sarkaz, e non lo sarai mai.", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[Subtitle(text="Le anime dei Sarkaz non ti accoglieranno.", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[Subtitle(text="Chiami dolore la nostra condizione? Dici di poterti sforzare di sopportarla—", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[Subtitle(text="ma il nostro destino è esserne sommersi per l'eternità.", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[Subtitle(text="Dici di avere coraggio, ma se un giorno non riuscissi più a ingoiare queste sofferenze…", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[Subtitle(text="potresti sempre abbandonarci.", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[subtitle]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[charslot(slot="m",name="avg_npc_394_1#15$1",focus="m")]
+[name="Amiya"]Ma io non lo farò mai—
+[charslot]
+[dialog]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Subtitle(text="Quanti anni hai vissuto, per osare dire “mai”?!", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[Subtitle(text="No, lo farai. Perché ne hai la possibilità, e quindi lo farai di sicuro.", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[Subtitle(text="Come potrebbero i Sarkaz scegliere un Re dei Sarkaz come te? Come potrebbero accettarne uno così?", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[subtitle]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[charslot(slot="m",name="avg_npc_394_1#7$1",focus="m")]
+[name="Amiya"]La signorina Theresa sperava che io potessi diventare…! Diceva che, anche con un sangue diverso, possiamo comunque sentire ciò che sentono gli altri!
+[charslot]
+[dialog]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Subtitle(text="Ecco dov'era la sua stupidità!", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[Subtitle(text="E allora, se davvero senti ciò che sentiamo… dopo aver visto tutto questo…", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[Subtitle(text="perché sei ancora qui, davanti a me?", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[Subtitle(text="Perché cerchi ancora di fermare questa guerra?", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[subtitle]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[charslot(slot="m",name="avg_npc_394_1#14$1",focus="m")]
+[name="Amiya"]Io…
+[dialog]
+[charslot]
+Amiya si accorge all'improvviso di non riuscire a dire una sola parola.
+Perché vuole fermare questa guerra?
+Dopo aver visto tutto quel rancore, tutto quel dolore, tutto quel desiderio.
+Perché vuole fermare questa guerra?
+Questa… questa guerra, per i Sarkaz, è davvero l'unica via.
+Qualunque Sarkaz, dopo essersi trovato di fronte a tutto questo, non potrebbe arrivare a un'altra risposta.
+[charslot(slot="m",name="avg_npc_394_1#11$1",focus="m")]
+[name="Amiya"]Però…
+[dialog]
+[charslot]
+Amiya si rende conto che, per un istante, ha capito la scelta che Theresa ha fatto ora.
+Annegare le lacrime nelle lacrime, seppellire la sofferenza sotto altra sofferenza.
+Solo una terra bruciata può dare ai Sarkaz una nuova vita.
+[charslot(slot="m",name="avg_npc_394_1#11$1",focus="m")]
+[name="Amiya"]Però…
+[charslot(slot="m",name="avg_npc_394_1#11$1",focus="m")]
+[name="Amiya"]…Io rifiuto comunque questa strada.
+[dialog]
+[charslot]
+Quindi l'Anima morta ha ragione.
+Proprio perché la rifiuta, non potrà mai stare davvero dalla loro parte.
+Lei può tirarsi fuori.
+[charslot]
+[dialog]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Subtitle(text="Fuori di qui!", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[Subtitle(text="Fuori dalla nostra stirpe!", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[subtitle]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[dialog]
+[charslot]
+[stopmusic(fadetime=1.5)]
+L'ombra freme e si spacca furiosamente, sul punto di prendere corpo.
+La proiezione caotica dell'Anima morta sta prendendo forma nell'hangar deserto.
+[Dialog]
+[PlaySound(key="$e_skill_ignite_cast", volume=0.6)]
+[PlaySound(key="$d_avg_deathfire", volume=1,delay=0.5)]
+[delay(time=0.3)]
+[bgeffect(name="$eb_eblana_attack",layer = 1)]
+[delay(time=1)]
+[PlayMusic(intro="$m_bat_essenceofevolution_intro", key="$m_bat_essenceofevolution_loop", volume=0.6)]
+[charslot(slot="m",name="avg_npc_722_1#1$1",focus="m",duration=1)]
+[delay(time=1)]
+[name="Eblana"]Che bestione.
+[dialog]
+[charslot]
+Fiamme viola si abbattono sull'ombra nera.
+[charslot(slot="m",name="avg_npc_722_1#1$1",focus="m")]
+[name="Eblana"]Le creature come voi mi incuriosiscono molto, Anima morta.
+[charslot(slot="m",name="avg_npc_722_1#1$1",focus="m")]
+[name="Eblana"]Se ti brucio, che genere di braci lascerai?
+[charslot(slot="m",name="avg_npc_867_1#1$1",focus="m")]
+[name="‘Cappello Grigio’"]——
+[charslot(slot="m",name="avg_npc_867_1#1$1",focus="m")]
+[name="‘Cappello Grigio’"]Quella Draco… Eblana.
+[charslot(slot="m",name="avg_npc_867_1#1$1",focus="m")]
+[name="‘Cappello Grigio’"]Nel briefing della missione non c'era scritto che sarebbe venuta qui di persona!
+[charslot(slot="m",name="avg_npc_867_1#1$1",focus="m")]
+[name="‘Cappello Grigio’"]Via! Presto, via!
+[dialog]
+[character]
+[Decision(options="Amiya!", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_npc_394_1#11$1",focus="m")]
+[name="Amiya"]Io… sto bene…
+[dialog]
+[charslot(slot="m",name="avg_npc_394_1#11$1",focus="r")]
+[Decision(options="Vieni, appoggiati a me.", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_npc_394_1#11$1",focus="m")]
+[name="Amiya"]Dottore, io…
+[charslot(slot="m",name="avg_npc_394_1#11$1",focus="m")]
+[name="Amiya"]Davvero non posso… stare veramente dalla loro parte…
+[dialog]
+[charslot(slot="m",name="avg_npc_394_1#11$1",focus="r")]
+[Decision(options="Forse proprio per questo devi essere tu.", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_npc_394_1#5$1",focus="m")]
+[name="Amiya"]…Eh?
+[charslot(slot="m",name="avg_npc_395_1#3$1",focus="m")]
+[name="Ascalon"]Il fuoco di quella Draco sta arrivando qui!
+[charslot(slot="m",name="avg_npc_395_1#3$1",focus="m")]
+[name="Ascalon"]È… molto forte. Non c'è motivo di affrontarla qui!
+[charslot(slot="m",name="avg_npc_722_1#2$1",focus="m")]
+[name="Eblana"]……
+[charslot(slot="m",name="avg_npc_722_1#6$1",focus="m")]
+[name="Eblana"]Hmm… interessante.
+[charslot(slot="m",name="avg_npc_722_1#6$1",focus="m")]
+[name="Eblana"]Rhodes Island…
+[charslot(slot="m",name="avg_npc_722_1#6$1",focus="m")]
+[name="Eblana"]Non è un nome che sento spesso, ultimamente?
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[bgEffect(layer = 1)]
+[bgEffect(layer = 2)]
+[Background(image="37_g9_airshipdockcorridor",screenadapt="coverall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[charslot(slot="m",name="avg_npc_419_1#1$1",focus="m")]
+[name="Soldato delle Corti"]Ge… generale, quella Draco…
+[charslot(slot="m",name="avg_npc_404_1#6$1",focus="m")]
+[name="Manfred"]Ignoratela.
+[name="Manfred"]Le sue fiamme non possono incendiare nient'altro che la sua meschina ambizione.
+[charslot(slot="m",name="avg_npc_404_1#1$1",focus="m")]
+[name="Manfred"]Venerabile Anima morta, la prego di condurci via di qui. Questo angusto hangar non può contenere la sua collera, e questi stranieri chiassosi non meritano che lei sprechi il suo tempo.
+[charslot(slot="m",name="avg_npc_404_1#1$1",focus="m")]
+[name="Manfred"]Ho ricevuto un messaggio dal Reggente: è pronto.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(fadetime=0)]
+[Background(image="37_g8_airshipdock_ex",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[charslot(slot="m",name="avg_npc_722_1#6$1",focus="m")]
+[name="Eblana"]……
+[charslot(slot="m",name="avg_npc_723_1$1",focus="m")]
+[name="‘L’Ufficiale’"]Altezza.
+[charslot(slot="m",name="avg_npc_723_1$1",focus="m")]
+[name="‘L’Ufficiale’"]L'aeronave sarkaz si è alzata in volo e sta virando lentamente in direzione di Londinium.
+[charslot(slot="m",name="avg_npc_723_1$1",focus="m")]
+[name="‘L’Ufficiale’"]Le nostre formazioni di navi da guerra veloci sono pronte a intercettarla dal perimetro esterno.
+[charslot(slot="m",name="avg_npc_723_1$1",focus="m")]
+[name="‘L’Ufficiale’"]…Ci sono anche altre truppe che si stanno radunando.
+[charslot(slot="m",name="avg_npc_722_1#2$1",focus="m")]
+[name="Eblana"]Oh?
+[charslot(slot="m",name="avg_npc_723_1$1",focus="m")]
+[name="‘L’Ufficiale’"]La flotta della duchessa di Windermere si è avvicinata alla piattaforma già da un po', e anche le navi della duchessa di Caster sono in fermento: temo che arriveranno presto.
+[charslot(slot="m",name="avg_npc_722_1#1$1",focus="m")]
+[name="Eblana"]A quanto pare, questo posto sta a cuore a tutti.
+[dialog]
+[charslot]
+[name="？？？"]Sta davvero a cuore a qualcuno?
+[dialog]
+[charslot(slot="m",name="avg_npc_865_1#1$1",focus="m",duration=1)]
+[delay(time=1.5)]
+[name="Colbert"]Non vi pare che i signori duchi arrivino un po' troppo tardi?
+[charslot(slot="m",name="avg_npc_723_1$1",focus="m")]
+[name="‘L’Ufficiale’"]Lei è… il direttore di quell'albergo?
+[charslot(slot="m",name="avg_npc_723_1$1",focus="m")]
+[name="‘L’Ufficiale’"]Che ci fa qui?
+[charslot(slot="m",name="avg_npc_723_1$1",focus="m")]
+[name="‘L’Ufficiale’"]…È una spia che i Sarkaz avevano infiltrato a Londinium da tempo?
+[charslot(slot="m",name="avg_npc_865_1#1$1",focus="m")]
+[name="Colbert"]No, Colbert è soltanto un comunissimo addetto alle pulizie sarkaz convinto di essere uno di Victoria.
+[charslot(slot="m",name="avg_npc_722_1#1$1",focus="m")]
+[name="Eblana"]E tu?
+[dialog]
+[charslot]
+[PlaySound(key="$d_avg_deathfire", volume=1)]
+[bgeffect(name="$eb_eblana_attack",layer = 1)]
+[delay(time=1)]
+[PlaySound(key="$burningloop1", volume=0.7, loop=true, channel="fire")]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background]
+[bgEffect(layer = 1)]
+[Image(image="37_i06",screenadapt="coverall",xScale=1.7, yScale=1.7,fadetime=0,block=true)]
+[ImageTween(xFrom=200, yFrom=130, xTo=-300, yTo=130,duration=60, block=false)]
+[bgeffect(name="$eb_deathburning",layer = 1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[name="Sciame di Damazti"]Noi…?
+[dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Image(image="37_i06",screenadapt="coverall",fadetime=1,block=true)]
+[ImageTween(xFrom=-50, yFrom=30, xTo=0, yTo=0,xScaleFrom=1.1, yScaleFrom=1.1, xScaleTo=1, yScaleTo=1, duration=20, block=false)]
+[bgeffect(name="$eb_deathburning",layer = 1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=false)]
+[delay(time=2)]
+[name="Sciame di Damazti"]Solo dei poveretti che stavano chiacchierando di gusto con un amico e sono stati mandati a lavorare.
+[name="Sciame di Damazti"]Draco, sei proprio una guastafeste.
+[name="Eblana"]Allora che ne diresti di chiacchierare con me?
+[name="Sciame di Damazti"]…Risparmiaci.
+[name="Sciame di Damazti"]Piuttosto, chiudiamo questa faccenda il prima possibile.
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[bgEffect(layer = 1)]
+[Dialog]
+[stopmusic(fadetime=2)]
+[Character]
+[Image]

@@ -1,0 +1,581 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_indoor_u",screenadapt="showall")]
+[Delay(time=1)]
+[playMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[charslot(slot="l",name="avg_npc_416_1#1$1",duration=0.5)]
+[charslot(slot="r",name="avg_npc_242",duration=0.5)]
+[Delay(time=0.6)]
+[PlaySound(key="$d_avg_punch",volume=0.6)]
+[CameraShake(duration=0.8, xstrength=20, ystrength=20, vibrato=30, randomness=90, fadeout=true, block=false)]
+[charslot(slot = "l",posfrom="0,0",posto="100,0",afrom=1,ato=1,duration=0.2)]
+[charslot(slot = "r", action="jump",posfrom="0,0",posto="200,0",power=2,times=2,afrom=1,ato=1,duration=0.4,isblock=true)]
+[delay(time=0.2)]
+[PlaySound(key="$bodyfalldown1", volume=1)]
+[CameraShake(duration=0.3, xstrength=20, ystrength=20, vibrato=30, randomness=90, fadeout=true, block=false)]
+[delay(time=0.2)]
+[charslot(slot="r",name="avg_npc_242",focus="r")]
+[name="Infetto"]Ugh… ah…
+[name="Infetto"]Qui da me… non c'è davvero più niente.
+[charslot(slot="l",name="avg_npc_416_1#1$1",focus="l")]
+[name="Teppista affamato"]Non fare il finto tonto! Ti abbiamo visto benissimo: hai acceso il fornello. Dove l'hai presa, la roba da mangiare?
+[name="Teppista affamato"]Com'è che tu riesci a trovare da mangiare tutti i giorni?!
+[charslot(slot="r",name="avg_npc_242",focus="r")]
+[name="Infetto"]Io… l'ho solo trovata per caso…
+[charslot(slot="l",name="avg_npc_416_1#1$1",focus="l")]
+[name="Teppista affamato"]Trovata?
+[Dialog]
+[Blocker(a=0, r=255,g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255,g=255, b=255, fadetime=0.03, block=true)]
+[CameraShake(duration=0.5, xstrength=40, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$fightgeneral", volume=0.6)]
+[PlaySound(key="$d_avg_runstop", volume=0.5,delay=0.2)]
+[charslot(slot = "l", action="jump",posfrom="100,0",posto="130,0",power=2,times=1,afrom=1,ato=1,duration=0.1)]
+[Blocker(a=0, r=255,g=255, b=255, fadetime=0.3, block=true)]
+[delay(time=1.5)]
+[charslot]
+[charslot(slot = "l", afrom=1,ato=0,duration=0.3)]
+[charslot(slot = "r", afrom=1,ato=0,duration=0.3)]
+[delay(time=0.5)]
+[charslot]
+[charslot(slot="m",name="avg_npc_417_1#1$1",focus="m")]
+[name="Teppista calmo"]Non esagerare, che se a questo qui viene un attacco acuto di oripatia ci lasciamo la pelle tutti quanti.
+[Dialog]
+[charslot]
+[charslot(slot="l",name="avg_npc_416_1#1$1",posfrom="130,0",posto="130,0",afrom=1,ato=1,duration=0)]
+[charslot(slot="r",name="avg_npc_242",posfrom="95,0",posto="95,0",afrom=1,ato=1,duration=0)]
+[charslot(slot="l",name="avg_npc_416_1#1$1",focus="l")]
+[name="Teppista affamato"]Dov'è il tuo magazzino, eh? Parla!
+[charslot(slot="r",name="avg_npc_242",focus="r")]
+[name="Infetto"]Davvero… l'ho solo trovata… qualcuno mi lascia la roba sul davanzale…
+[charslot(slot="l",name="avg_npc_416_1#1$1",focus="l")]
+[name="Teppista affamato"]Ancora con le bugie—
+[Dialog]
+[charslot]
+[charslot(slot="m",bstart=0.2,bend=0.7,name="avg_npc_334",duration=0.7)]
+[Delay(time=1)]
+[name="？？？"]Davvero non vi fidate per niente di quello che dice?
+[name="？？？"]Anche a un infetto ogni tanto capita un colpo di fortuna, e trova qualcosa da mangiare. Che c'è di strano?
+[charslot(slot="m",name="avg_npc_416_1#1$1",focus="m")]
+[name="Teppista affamato"]E tu chi saresti? Sei qui per rubare anche tu?
+[charslot(slot="m",name="avg_npc_334",focus="m")]
+[name="？？？"]Salve, mi chiamo Red.
+[name="Red"]Quando stavo in Ursus, mi chiamavano anche “Lama Rossa”.
+[Dialog]
+[stopmusic(fadetime=1.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="27_g15_customs", screenadapt="coverall", block=true)]
+[charslot(slot="l",name="avg_npc_419_1#1$1")]
+[charslot(slot="r",name="avg_npc_419_1#1$1")]
+[delay(time=0.5)]
+[PlayMusic(intro="$warchaos_intro", key="$warchaos_loop", volume=0.6)]
+[PlaySound(key="$d_avg_battlefield_environment", volume=0.4, loop=true, channel="war")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=0.5)]
+[CameraShake(duration=0.5, xstrength=20, ystrength=20, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_avg_daggerexsheath", volume=0.6)]
+[PlaySound(key="$d_avg_knife",delay=0.2,channel="left",volume=1,block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.05, block=true)]
+[delay(time=0.2)]
+[PlaySound(key="$d_avg_knife",delay=0.4,channel="right",volume=1,block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.05, block=true)]
+[Delay(time=1)]
+[PlaySound(key="$bodyfalldown1", volume=1)]
+[charslot(slot="l",name="avg_npc_419_1#1$1",posfrom="0,0",posto="0,-150",duration=0.5,isblock=false)]
+[charslot(slot="l",name="avg_npc_419_1#1$1",afrom=1,ato=0,duration=0.5)]
+[charslot(slot="r",name="avg_npc_419_1#1$1",posfrom="0,0",posto="0,-50",duration=1.5,isblock=false)]
+[charslot(slot="r",name="avg_npc_419_1#1$1",afrom=1,ato=0,duration=0.5)]
+[Delay(time=2)]
+[playsound(key="$d_gen_soldiersrun", volume=0.7)]
+[charslot(slot="m",name="avg_npc_235",duration=0.7)]
+[Delay(time=1)]
+[charslot(slot="m",name="avg_npc_235",focus="m")]
+[name="Misery"]Più veloci, stateci dietro.
+[charslot(slot="m",name="avg_npc_229_1#7",focus="m")]
+[name="Horn"]Resistete ancora un po'! Siamo quasi arrivati!
+[charslot(slot="m",name="avg_npc_398_1#1$1",focus="m")]
+[name="Combattente del Corpo di Autosalvezza"]Maledizione, sono sempre di più.
+[name="Combattente del Corpo di Autosalvezza"]Lupo Bianco, ho sentito parlare di te e della tua famiglia.
+[name="Combattente del Corpo di Autosalvezza"]Sono felice di poter combattere al tuo fianco, oggi.
+[name="Combattente del Corpo di Autosalvezza"]Per la nostra Londinium, per la nostra Victoria.
+[charslot(slot="m",name="avg_npc_229_1#7",focus="m")]
+[name="Horn"]Che cosa vuoi fare—
+[Dialog]
+[charslot]
+[PlaySound(key="$rungeneral", volume=0.6)]
+[PlaySound(key="$d_avg_runstop", volume=1,delay=1.5)]
+[Delay(time=0.8)]
+[charslot(slot="r",name="avg_npc_419_1#1$1",focus="all")]
+[Delay(time=0.2)]
+[CameraShake(duration=1, ystrength=20, vibrato=30, randomness=90, fadeout=true, block=false)]
+[charslot(slot="l",name="avg_npc_398_1#1$1",posfrom="-200,0",posto="150,0",afrom=0,ato=1,duration=0.4,isblock=true)]
+[Delay(time=0.2)]
+[PlaySound(key="$d_avg_ftrub")]
+[PlaySound(key="$d_avg_clothmovement", volume=0.6,delay=0.2)]
+[Delay(time=0.5)]
+[CameraShake(duration=1,xstrength=40,ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[playsound(key="$d_avg_explosion", volume=0.8)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[charslot]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.7, block=true)]
+[delay(time=1)]
+[charslot(slot="m",name="avg_npc_229_1#8",focus="m")]
+[name="Horn"]……
+[charslot(slot="m",name="avg_npc_235",focus="m")]
+[name="Misery"]Non fermatevi, continuate a correre!
+[charslot(slot="m",name="avg_npc_419_1#1$1",focus="m")]
+[name="Soldato sarkaz"]Traditore sarkaz e vermi di Victoria, questo inseguimento senza fine è durato anche troppo.
+[name="Soldato sarkaz"]Dove pensate di scappare? Credete di sfuggire alla vostra morte?
+[name="Soldato sarkaz"]Voi, e quei vostri amici che si nascondono nell'ombra, verrete tutti fatti a pezzi: è il debito che avete con noi!
+[name="Soldato sarkaz"]È il debito che Londinium, che Victoria, che ogni singola persona di questa terra ha con noi!
+[name="Soldato sarkaz"]Correte, correte! Non sfuggirete alla tempesta, non sfuggirete alla guerra!
+[charslot(slot="m",name="avg_npc_229_1#8",focus="m")]
+[name="Horn"]Chiudi quella bocca!
+[charslot(slot="m",name="avg_npc_229_1#2",focus="m")]
+[name="Horn"](Tsk, sono troppi. Devo trovare il modo di sfondare qui!)
+[name="Horn"](Mi resta solo un'ultima granata…)
+[charslot(slot="m",name="avg_npc_229_1#7",focus="m")]
+[name="Horn"]Robben, prendi questa granata. Scendi e fai saltare il ponte più basso del livello dei motori.
+[name="Horn"]Misery, li protegga lei. Voi dovete continuare ad andare avanti.
+[charslot(slot="m",name="avg_npc_235",focus="m")]
+[name="Misery"]Tu—
+[name="Misery"]…Ho capito. Stai tranquilla.
+[charslot(slot="m",name="avg_npc_229_1#1",focus="m")]
+[name="Horn"]Per il resto, lasciamo fare alla fortuna.
+[charslot(slot="m",name="avg_npc_414_1#1$1",focus="m")]
+[name="Robben"]Horn, non vorrà mica—
+[charslot(slot="m",name="avg_npc_229_1#7",focus="m")]
+[name="Horn"]Chiudi il becco, non ho tempo di darti un altro pugno.
+[CameraShake(duration=0.3, xstrength=12, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Horn"]Muoviti!
+[Dialog]
+[charslot(slot="m",name="avg_npc_229_1#7",afrom=1,ato=0,duration=0.7)]
+[delay(time=1)]
+[charslot]
+Horn si volta e affronta i nemici che si riversano su di lei come una marea.
+Le labbra le si piegano appena in un sorriso: è ora che tutto questo finisca.
+Queste fughe, queste battaglie, queste notti passate in bianco.
+Un soldato è fatto per morire in guerra.
+[Dialog]
+[charslot(slot="m",name="avg_npc_229_1#6",focus="m")]
+[name="Horn"]Chissà… come se la passa Bagpipe adesso.
+[Dialog]
+[charslot]
+Stringe l'arma, pronta a caricare.
+Sotto il cielo coperto di nubi scure arriva uno strano suono, da lontano, sempre più vicino.
+[Dialog]
+[musicvolume(volume=0.3, fadetime=2)]
+[SoundVolume(volume=0.2, fadetime=2,channel="war")]
+[delay(time=1)]
+[PlaySound(key="$d_avg_steamrelease", volume=0.3)]
+[delay(time=2)]
+[PlaySound(key="$d_avg_steamrelease", volume=0.5, loop=false, channel="knight1")]
+[PlaySound(key="$d_avg_steamrelease", volume=0.8, loop=false, channel="knight2",delay=1.5)]
+[delay(time=1.5)]
+[CameraShake(duration=3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=true)]
+Un suono molto familiare, che però da tanto tempo non si sentiva più dentro Londinium.
+Solo nei ricordi lontani e nelle voci confuse la gente può ritrovarne l'origine—
+[Dialog]
+[CameraShake(duration=0.5, xstrength=20, ystrength=20, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$e_atk_stmwpn_n", volume=1)]
+[PlaySound(key="$e_atk_stmwpn_n", volume=1, loop=false, channel="atkstm",delay=0.3)]
+[Blocker(a=0,r=0.9, g=0.25, b=0.2, fadetime=0, block=true)]
+[Blocker(a=0.7,r=0.9, g=0.25, b=0.2, fadetime=0.1, block=true)]
+[Blocker(a=0,r=0.9, g=0.25, b=0.2, fadetime=0.2, block=true)]
+[Blocker(a=0.7,r=0.9, g=0.25, b=0.2, fadetime=0.1, block=true)]
+[Blocker(a=0,r=0.9, g=0.25, b=0.2, fadetime=0.5, block=true)]
+[CameraShake(duration=1, xstrength=50, ystrength=50, vibrato=30, randomness=90, fadeout=true, block=false)]
+[playsound(key="$d_avg_explosion_stone", volume=1)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=1, block=true)]
+[delay(time=1)]
+[musicvolume(volume=0.6, fadetime=2)]
+[SoundVolume(volume=0.4, fadetime=2,channel="war")]
+[charslot(slot="m",name="avg_npc_414_1#1$1",focus="m")]
+[name="Robben"]Quello è—
+[charslot(slot="m",name="avg_npc_229_1#4",focus="m")]
+[name="Horn"]！
+[charslot(slot="m",name="avg_npc_235",focus="m")]
+[name="Misery"]Horn, vai, approfittane!
+[Dialog]
+[playsound(key="$d_gen_soldiersrun", volume=0.7)]
+[charslot(slot="m",name="avg_npc_235",afrom=1,ato=0,duration=1)]
+[delay(time=3)]
+[charslot(slot="l",name="avg_npc_419_1#1$1",focus="all")]
+[charslot(slot="r",name="avg_npc_419_1#1$1",focus="all")]
+[name="Soldato sarkaz"]——
+[name="Soldato sarkaz"]Tu sei…
+[Dialog]
+[charslot]
+[CameraShake(duration=0.3, xstrength=8, ystrength=6, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_avg_mechawalk",channel="a", loop=true)]
+[Delay(time=0.8)]
+[stopsound(channel="a", fadetime=0.5)]
+[Delay(time=0.01)]
+[charslot(slot="m",name="avg_npc_651_1#1$1",duration=1.5)]
+[CameraShake(duration=0.3, xstrength=8, ystrength=6, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_avg_mechawalk",channel="b", loop=true)]
+[Delay(time=0.8)]
+[stopsound(channel="b", fadetime=0.5)]
+[Delay(time=0.01)]
+[CameraShake(duration=0.3, xstrength=8, ystrength=6, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_avg_mechawalk",channel="c", loop=true)]
+[Delay(time=0.8)]
+[stopsound(channel="c", fadetime=0.5)]
+[Delay(time=1)]
+[bgeffect(name="$eb_steamrelease",layer=2)]
+[PlaySound(key="$d_avg_steamrelease")]
+[bgeffect(layer=2)]
+[Delay(time=2.5)]
+[name="‘L’ultimo Cavaliere a vapore’"](Un cupo sbuffo di vapore)
+[name="‘L’ultimo Cavaliere a vapore’"]“Victoria.”
+[Dialog]
+[stopmusic(fadetime=2)]
+[StopSound(channel="war", fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="27_g7_subway", screenadapt="coverall", block=true)]
+[delay(time=0.5)]
+[playMusic(intro="$escape_intro", key="$escape_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=0.5)]
+[playsound(key="$d_gen_soldiersrun", volume=0.7)]
+[delay(time=2)]
+[PlaySound(key="$d_gen_doorclose", volume=0.6)]
+[CameraShake(duration=0.5, xstrength=20, ystrength=20, vibrato=30, randomness=90, fadeout=true, block=false)]
+[delay(time=1)]
+[charslot(slot="m",name="avg_4040_rockr_1#10$1",focus="m")]
+[name="Rockrock"]Maledizione, queste porte—
+[name="Rockrock"]Sono troppo spesse, dall'altra parte non ci sentono!
+[name="Rockrock"]Tsk, hanno portato via Clovisia e Catherine. Vogliono usarle come merce di scambio con i Sarkaz?
+[charslot(slot="m",name="avg_4040_rockr_1#3$1",focus="m")]
+[name="Rockrock"]Questa gente, questi schifosi traditori—
+[charslot(slot="m",name="avg_4072_ironmn_1#1$1",focus="m")]
+[name="Feist"]Signorina Shining, riesce ad aprire qui?
+[charslot(slot="m",name="avg_4072_ironmn_1#10$1",focus="m")]
+[name="Feist"]Non possiamo perdere altro tempo, non sappiamo quando arriveranno i Sarkaz.
+[Dialog]
+[charslot]
+[charslot(slot="m",name="char_147_shining_1",duration=0.7)]
+[Delay(time=1)]
+[charslot(slot="m",name="char_147_shining_1",focus="m")]
+[name="Shining"]Posso provarci.
+[charslot(slot="m",name="avg_npc_411_1#11$1",focus="m")]
+[name="Closure"]No! Fermi! Non fate tutto quel baccano! Così attirerete i nemici ancora prima!
+[name="Closure"]Qui ci sono solo feriti gravi e gente che non combatte. Se ci mettiamo davvero a lottare con quelli delle Corti, noi magari riusciamo a scappare, ma loro?
+[charslot(slot="m",name="avg_4072_ironmn_1#10$1",focus="m")]
+[name="Feist"]Ma anche aspettare qui vuol dire morire. Non so cosa abbiano in mente i miei amici, ma immagino che non si limiteranno a lasciarci qui.
+[charslot(slot="m",name="avg_npc_411_1#8$1",focus="m")]
+[name="Closure"]Il mio drone ha un piccolo dispositivo di taglio laser. Queste lastre d'acciaio sono spesse, ma se mi date un altro po' di tempo…
+[charslot(slot="m",name="avg_4072_ironmn_1#8$1",focus="m")]
+[name="Feist"]Quanto tempo?
+[charslot(slot="m",name="avg_npc_411_1#11$1",focus="m")]
+[name="Closure"]Calma! Prima devo testare la potenza…
+[Dialog]
+[charslot]
+[charslot(slot="l",name="avg_4040_rockr_1#1$1",focus="l")]
+[charslot(slot="r",name="avg_4072_ironmn_1#1$1",focus="l")]
+[name="Rockrock"]Feist, ti ricordi cos'è successo al vecchio Bill?
+[charslot(slot="l",name="avg_4040_rockr_1#10$1",focus="l")]
+[name="Rockrock"]Dev'essere… dev'essere uno di quei mostri che si è infiltrato di nuovo tra noi, e ci ha ingannati un'altra volta!
+[name="Rockrock"]Siamo stati troppo imprudenti, dovevamo accorgercene prima!
+[charslot(slot="l",name="avg_4040_rockr_1#4$1",focus="l")]
+[name="Rockrock"]Quei Sarkaz che sanno cambiare aspetto… Feist, possibile che ce ne siano anche qui?
+[name="Rockrock"]Se esistono cose del genere, di chi… di chi dovremmo fidarci?
+[charslot(slot="r",name="avg_4072_ironmn_1#1$1",focus="r")]
+[name="Feist"]……
+[charslot(slot="r",name="avg_4072_ironmn_1#9$1",focus="r")]
+[name="Feist"]E se… non fosse così?
+[charslot(slot="l",name="avg_4040_rockr_1#8$1",focus="l")]
+[name="Rockrock"]Ma quelli sono nostri compagni di lotta! Anche loro sono operai di Londinium!
+[charslot(slot="r",name="avg_4072_ironmn_1#1$1",focus="r")]
+[name="Feist"]Lo so, sono cresciuto con loro.
+[charslot(slot="r",name="avg_4072_ironmn_1#9$1",focus="r")]
+[name="Feist"]Ma se…
+[name="Feist"]E se fosse stata una loro scelta? Se Tommy, Patto e Day avessero preso questa decisione insieme agli altri?
+[charslot(slot="l",name="avg_4040_rockr_1#8$1",focus="l")]
+[name="Rockrock"]Ma perché… sono nostri compagni!
+[charslot(slot="r",name="avg_4072_ironmn_1#3$1",focus="r")]
+[name="Feist"]Accettare che un compagno sia stato sostituito è sempre più facile che ammettere che ci abbia traditi.
+[charslot(slot="r",name="avg_4072_ironmn_1#1$1",focus="r")]
+[name="Feist"]Ma è successo lo stesso.
+[name="Feist"]Un po' riesco a immaginare cosa pensassero. Quando il sangue caldo della rabbia si raffredda, continuare a scegliere di combattere non è facile.
+[name="Feist"]Clovisia l'ha detto: in fondo, siamo solo persone comuni.
+[charslot(slot="r",name="avg_4072_ironmn_1#9$1",focus="r")]
+[name="Feist"]Devo ammetterlo… perfino io ho paura di andarmene.
+[name="Feist"]Scappare e tirarsi indietro è la scelta più istintiva… che ognuno di noi, gente comune, fa davanti a una guerra.
+[charslot(slot="l",name="avg_4040_rockr_1#10$1",focus="l")]
+[name="Rockrock"]Allora resta pure qui! Insieme a quei tuoi amici!
+[charslot(slot="r",name="avg_4072_ironmn_1#4$1",focus="r")]
+[name="Feist"]Non lo farò, Rockrock.
+[charslot(slot="r",name="avg_4072_ironmn_1#1$1",focus="r")]
+[name="Feist"]Devo guardare in faccia la paura, per ricordare a me stesso… quanto vale il coraggio.
+[name="Feist"]Voglio credere che non siano arrivati davvero a oltrepassare quel limite. Voglio credere che si siano solo lasciati trascinare dalla paura.
+[name="Feist"]Ma ormai tutto questo non ha importanza.
+[charslot(slot="r",name="avg_4072_ironmn_1#4$1",focus="r")]
+[name="Feist"]Salverò la nonna e Clovisia, come l'altra volta.
+[charslot(slot="r",name="avg_4072_ironmn_1#1$1",focus="r")]
+[name="Feist"]Ma questi feriti non possono aspettare.
+[Dialog]
+[charslot]
+[playsound(key="$d_avg_drone")]
+[delay(time=1)]
+[charslot(slot="m",name="avg_npc_411_1#1$1",focus="m")]
+[name="Closure"]Il taglio laser del drone è già al lavoro! Ci vorranno… ehm, venti minuti?
+[charslot(slot="m",name="avg_4040_rockr_1#12$1",focus="m")]
+[name="Rockrock"]Do una mano anch'io, ho con me qualche attrezzo!
+[charslot(slot="m",name="avg_npc_411_1#8$1",focus="m")]
+[name="Closure"]Martello e chiave inglese qui non ti servono a niente.
+[name="Closure"]Pazienza, aspettiamo ancora un po' e potremo andarcene da qui in tutta tranquillità…
+[Dialog]
+[charslot(slot="m",name="avg_npc_411_1#8$1",focus="none")]
+[PlaySound(key="$d_sp_ballista")]
+[CameraShake(duration=1, xstrength=50, ystrength=50, vibrato=30, randomness=90, fadeout=true, block=false)]
+[playsound(key="$d_avg_explosion_stone", volume=1)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=1, block=true)]
+[delay(time=1)]
+[charslot(slot="m",name="avg_npc_411_1#5$1",focus="m")]
+[name="Closure"]C-che succede? Non ho intercettato nessun movimento dei Sarkaz!
+[charslot(slot="m",name="avg_4072_ironmn_1#7$1",focus="m")]
+[name="Feist"]Signorina Shining—
+[Dialog]
+[charslot]
+[stopmusic(fadetime=1)]
+[charslot(slot="l",name="char_147_shining_1",posfrom="-100,0",posto="0,0",afrom=0,ato=1,duration=0.5)]
+[delay(time=0.5)]
+[PlaySound(key="$d_avg_swordexsheath")]
+[delay(time=1)]
+[PlaySound(key="$d_gen_walk_n",volume=0.6)]
+[charslot(slot="r",name="avg_npc_412_1#10$1",bstart=0.2,bend=0.7,posfrom="200,0",posto="0,0",afrom=0,ato=1,duration=1)]
+[delay(time=2)]
+[charslot(slot="r",name="avg_npc_412_1#10$1",bstart=0.2,bend=0.7,focus="r")]
+[name="？？？"]Ah, Shining, quanto tempo. Ho sentito che sei andata a una riunione di famiglia?
+[charslot(slot="l",name="char_147_shining_1",focus="l")]
+[name="Shining"]…W, sei arrivata.
+[Dialog]
+[charslot]
+[PlayMusic(intro="$m_dia_street_intro", key="$m_dia_street_loop", volume=0.6)]
+[charslot(slot="m",name="avg_npc_411_1#11$1",focus="m")]
+[name="Closure"]W! Adesso mezza Londinium ha sentito il botto!
+[Dialog]
+[charslot]
+[charslot(slot="l",name="char_147_shining_1",focus="r")]
+[charslot(slot="r",name="avg_npc_412_1#1$1",focus="r")]
+[name="W"]Che ingresso in grande stile, eh? Con le dosi di esplosivo non sbaglio mai.
+[charslot(slot="r",name="avg_npc_412_1#10$1",focus="r")]
+[name="W"]Ho sentito che Kal'tsit le ha prese di brutto, così mi sono ritagliata un attimo tra i mille impegni per venire a dare un'occhiata.
+[Dialog]
+[delay(time=1)]
+[charslot(slot="r",name="avg_npc_412_1#12$1",focus="r")]
+[name="W"]Uuh, è proprio messa male. Theresis non ci è andato leggero, eh.
+[name="W"]E io che pensavo che quell'uomo sarebbe stato un po' più gentile con la sua “vecchia amica”.
+[charslot(slot="l",name="char_147_shining_1",focus="l")]
+[name="Shining"]Non si è ancora svegliata.
+[charslot(slot="r",name="avg_npc_412_1#1$1",focus="r")]
+[name="W"]Che peccato. Dovrei spremere qualche lacrima per lei?
+[charslot(slot="r",name="avg_npc_412_1#10$1",focus="r")]
+[name="W"]Oppure approfittarne per fare in modo che quella vecchiaccia non osi mai più mettersi contro di me?
+[Dialog]
+[charslot]
+[playsound(key="$Mon3tr_n")]
+[charslot(slot="m",name="npc_10002",focus="m")]
+[name="Mon3tr"](Uno stridio rauco)
+[Dialog]
+[charslot]
+[charslot(slot="l",name="char_147_shining_1",focus="r")]
+[charslot(slot="r",name="avg_npc_412_1#2$1",focus="r")]
+[name="W"]Uh, e questo coso è ancora vivo, pensa un po'.
+[Dialog]
+[PlaySound(key="$d_avg_walk_stage",channel="n",loop=false)]
+[stopsound(channel="n",fadetime=4)]
+[charslot(slot="r",posfrom="0,0",posto="300,0",afrom=1,ato=0,duration=0.7)]
+[delay(time=1.5)]
+[Dialog]
+[charslot]
+[charslot(slot="l",name="avg_npc_412_1#10$1",posfrom="-200,0",posto="150,0",afrom=0,ato=1,duration=1)]
+[charslot(slot="r",name="npc_10002",posfrom="200,0",posto="0,0",afrom=0,ato=1,duration=0.3)]
+[delay(time=1.5)]
+[PlaySound(key="$p_skill_Mon3trburst", volume=0.4)]
+[charslot(slot="r",name="npc_10002",focus="r")]
+[name="Mon3tr"](Un ringhio minaccioso)
+[Dialog]
+[charslot(slot="r",name="npc_10002",focus="all")]
+[delay(time=0.2)]
+[PlaySound(key="$d_avg_runstop")]
+[charslot(slot="l",name="avg_npc_412_1#10$1",posfrom="150,0",posto="0,0",afrom=1,ato=1,duration=0.6)]
+[delay(time=1)]
+[charslot(slot="l",name="avg_npc_412_1#8$1",focus="l")]
+[name="W"]Tsk, sempre così aggressivo.
+[Dialog]
+[charslot]
+[charslot(slot="m",name="char_147_shining_1",focus="m")]
+[name="Shining"]Mon3tr è stato danneggiato gravemente, ha recuperato le funzioni motorie solo due ore fa. Comunque ti sconsiglio di provocarlo, W.
+[Dialog]
+[charslot]
+[charslot(slot="l",name="avg_npc_412_1#1$1",focus="l")]
+[charslot(slot="r",name="npc_10002",focus="l")]
+[name="W"]Guarda che sto salvando la vita alla sua padrona: come minimo dovrebbe imparare a portarmi un po' più di rispetto.
+[name="W"]Altrimenti, eh eh—
+[charslot(slot="r",name="npc_10002",focus="r")]
+[name="Mon3tr"]……
+[playsound(key="$Mon3tr_n")]
+[name="Mon3tr"](Un brontolio arrendevole)
+[charslot(slot="l",name="avg_npc_412_1#10$1",focus="l")]
+[name="W"]Ecco, così va meglio.
+[Dialog]
+[charslot]
+[charslot(slot="m",name="avg_npc_411_1#4$1",focus="m")]
+[name="Closure"]Le truppe delle Corti stanno arrivando! Svelti, dobbiamo andarcene prima che…
+[charslot(slot="m",name="avg_npc_412_1#8$1",focus="m")]
+[name="W"]Non strillare, Closure, mi fanno male le orecchie.
+[charslot(slot="m",name="avg_npc_411_1#4$1",focus="m")]
+[name="Closure"]E di chi credi che sia la colpa?!
+[charslot(slot="m",name="avg_npc_412_1#1$1",focus="m")]
+[name="W"]Allora fai muovere le gambe ai tuoi, e alla svelta.
+[name="W"]Fuori Londinium conosco un paio di posticini niente male. Volete venire a dare un'occhiata?
+[Dialog]
+[musicvolume(volume=0.3, fadetime=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="37_g1_glasgowboxinggym", screenadapt="coverall", block=true)]
+[delay(time=0.5)]
+[musicvolume(volume=0.6, fadetime=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=0.5)]
+[charslot(slot="l",name="avg_npc_866_1#1$1",duration=0.7)]
+[charslot(slot="r",name="avg_npc_863_1#1$1",duration=0.7)]
+[delay(time=1)]
+[charslot(slot="l",name="avg_npc_866_1#1$1",focus="l")]
+[name="Delphine"]Con le provviste che abbiamo, nel migliore dei casi, possiamo resistere ancora una settimana.
+[charslot(slot="r",name="avg_npc_863_1#6$1",focus="r")]
+[name="Baird"]E nel peggiore?
+[charslot(slot="l",name="avg_npc_866_1#8$1",focus="l")]
+[name="Delphine"]……
+[charslot(slot="r",name="avg_npc_863_1#6$1",focus="r")]
+[name="Baird"]Va bene, ho capito.
+[charslot(slot="r",name="avg_npc_863_1#1$1",focus="r")]
+[name="Baird"]Io e Cador continueremo a cercare una soluzione.
+[charslot(slot="l",name="avg_npc_866_1#5$1",focus="l")]
+[name="Delphine"]Com'è la situazione là fuori?
+[charslot(slot="r",name="avg_npc_863_1#9$1",focus="r")]
+[name="Baird"]Un quartiere dove di solito vivono meno di diecimila persone adesso ne contiene parecchie volte tanto. Niente rifornimenti in più, niente polizia, niente legge.
+[name="Baird"]Se dopo tutti questi giorni siamo ancora vivi, dobbiamo già ringraziare quel poco di senso morale che resta alla gente.
+[charslot(slot="l",name="avg_npc_866_1#10$1",focus="l")]
+[name="Delphine"]Forse è solo che i pugni di Cador sono abbastanza duri.
+[charslot(slot="r",name="avg_npc_863_1#9$1",focus="r")]
+[name="Baird"]Non lo nego.
+[charslot(slot="l",name="avg_npc_866_1#5$1",focus="l")]
+[name="Delphine"]Si sa niente delle mosse dei granduchi? Ho sentito dire… che gli accampamenti delle truppe della duchessa di Windermere non dovrebbero essere lontani da qui.
+[name="Delphine"]Non credo… che resteranno a guardare senza fare niente.
+[charslot(slot="r",name="avg_npc_863_1#1$1",focus="r")]
+[name="Baird"]Gira qualche voce… c'è chi dice di aver visto lampi di fuoco attraversare il cielo, di notte.
+[charslot(slot="r",name="avg_npc_863_1#8$1",focus="r")]
+[name="Baird"]Abbiamo visto tutti quel coso volante dei Sarkaz… il giorno in cui ci hanno buttati fuori da Londinium, la sua ombra è passata sopra l'intera piattaforma.
+[name="Baird"]Secondo me i granduchi ne hanno paura, e per ora si limitano ad attacchi per tastare il terreno.
+[charslot(slot="r",name="avg_npc_863_1#1$1",focus="r")]
+[name="Baird"]Certo, può anche darsi che là fuori si combatta senza tregua e che Londinium sia stata ridotta in briciole dalle bombe. Chi lo sa.
+[charslot(slot="l",name="avg_npc_866_1#6$1",focus="l")]
+[name="Delphine"]E se i granduchi non sapessero che sulla piattaforma c'è ancora gente viva?
+[name="Delphine"]Lei… loro pensano… che siamo già tutti morti.
+[charslot(slot="l",name="avg_npc_866_1#8$1",focus="l")]
+[name="Delphine"]Se riuscissimo a far arrivare un messaggio fuori…
+[charslot(slot="r",name="avg_npc_863_1#6$1",focus="r")]
+[name="Baird"]E come? La rete di comunicazioni tra le città è fuori uso da un pezzo.
+[name="Baird"]Noi poveracci intrappolati nella zona di isolamento faremmo meglio a preoccuparci di cosa mangeremo domani.
+[charslot(slot="l",name="avg_npc_866_1#1$1",focus="l")]
+[name="Delphine"]…Non riesco a crederci: sembra solo pochi giorni fa che guardavamo quei filmacci di Wrankwood nella sala video.
+[name="Delphine"]Come si chiamava quel film? “La grande baraonda dei mutanti”?
+[name="Delphine"]Il finale, in realtà, era piuttosto commovente.
+[charslot(slot="r",name="avg_npc_863_1#1$1",focus="r")]
+[name="Baird"]Non lo so, mi ero addormentata. Ho visto solo l'esplosione finale che faceva saltare in aria quella città mobile.
+[charslot(slot="r",name="avg_npc_863_1#9$1",focus="r")]
+[name="Baird"]Mi ricordo solo che il signor McClaren pagava parecchio bene. Del resto, gli abbiamo risolto un sacco di grane alla sala video.
+[name="Baird"]Spero che stia bene. Con quello che succede là fuori, per i suoi nervi a pezzi non dev'essere il massimo.
+[charslot(slot="l",name="avg_npc_866_1#1$1",focus="l")]
+[name="Delphine"]Sono passata dalla sala video: ha sbarrato la porta per bene.
+[charslot(slot="l",name="avg_npc_866_1#5$1",focus="l")]
+[name="Delphine"]Ma perché ti è sempre piaciuto dormire nella sala video? Anche la prima volta che ci siamo conosciute è stato perché…
+[charslot(slot="r",name="avg_npc_863_1#1$1",focus="r")]
+[name="Baird"]Perché la tua risata mi ha svegliata.
+[charslot(slot="l",name="avg_npc_866_1#10$1",focus="l")]
+[name="Delphine"]Scusa, ma quel film era davvero divertentissimo.
+[charslot(slot="l",name="avg_npc_866_1#1$1",focus="l")]
+[name="Delphine"]E comunque, la colpa era tua che dormivi nella sala video.
+[charslot(slot="r",name="avg_npc_863_1#9$1",focus="r")]
+[name="Baird"]Lì si dorme benissimo.
+[charslot(slot="l",name="avg_npc_866_1#1$1",focus="l")]
+[name="Delphine"]Quella regista di commedie è famosissima, io ho tutti i suoi—
+[Dialog]
+[playsound(key="$d_avg_hungry", volume=1)]
+[delay(time=1)]
+Un brontolio di stomaco affamato risuona nel momento meno opportuno, spezzando l'atmosfera un po' più leggera che erano riuscite a creare a fatica.
+[charslot(slot="l",name="avg_npc_866_1#6$1",focus="l")]
+[name="Delphine"]…Scusa.
+[charslot(slot="r",name="avg_npc_863_1#1$1",focus="r")]
+[name="Baird"]Mangi troppo poco, così non riuscirai a tenerti in forze.
+[charslot(slot="l",name="avg_npc_866_1#6$1",focus="l")]
+[name="Delphine"]Non importa, dobbiamo tenere duro.
+[charslot(slot="r",name="avg_npc_863_1#6$1",focus="r")]
+[name="Baird"]…La nostra vita di prima è finita così. In un attimo, tutto è diventato quello che vediamo adesso.
+[name="Baird"]Pazzi dappertutto, cadaveri dappertutto, e poi il muro di isolamento costruito dai Sarkaz… In questi giorni c'è chi ha provato a sfondarlo: le loro teste sono ancora appese lì accanto.
+[name="Baird"]Ancora non riesco a capire come abbia fatto a—
+[charslot(slot="l",name="avg_npc_866_1#1$1",focus="l")]
+[name="Delphine"]È scoppiata la guerra, Baird.
+[charslot(slot="r",name="avg_npc_863_1#7$1",focus="r")]
+[name="Baird"]Lo so, lo so! Ma è bastato quel “è scoppiata la guerra”, quattro parole leggere come piume…
+[name="Baird"]…e tutto il passato è andato in fumo in un istante.
+[charslot(slot="r",name="avg_npc_863_1#10$1",focus="r")]
+[name="Baird"]Di chi è questa guerra?
+[charslot(slot="l",name="avg_npc_866_1#8$1",focus="l")]
+[name="Delphine"]I duchi vogliono proteggere Victoria…
+[charslot(slot="r",name="avg_npc_863_1#1$1",focus="r")]
+[name="Baird"]So solo che non è la mia.
+[Dialog]
+[charslot]
+[PlaySound(key="$d_avg_cardboard", volume=1)]
+[delay(time=1)]
+Dal buio arriva un leggero fruscio, e il tintinnio sommesso di barattoli che urtano tra loro.
+[Dialog]
+[charslot(slot="m",name="avg_npc_863_1#10$1",focus="m")]
+[name="Baird"]…Che stai facendo?
+[Dialog]
+[charslot]
+[stopmusic(fadetime=2)]
+[charslot(slot="m",name="avg_npc_177",duration=0.5)]
+[delay(time=0.7)]
+[charslot(slot="m",name="avg_npc_177",focus="m")]
+[name="Cittadino timoroso"]Io… io…
+[charslot(slot="m",name="avg_npc_863_1#10$1",focus="m")]
+[name="Baird"]Stanotte non è il tuo turno di guardia.
+[charslot(slot="m",name="avg_npc_866_1#7$1",focus="m")]
+[name="Delphine"]Che cos'hai nascosto sotto il cappotto?
+[charslot(slot="m",name="avg_npc_177",focus="m")]
+[charslot(slot = "m", action="shake",random=true, power=5, times=60,duration=0.3)]
+[name="Cittadino timoroso"]Non… non avvicinatevi!
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Image]

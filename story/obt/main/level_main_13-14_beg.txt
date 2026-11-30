@@ -1,0 +1,892 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[stopmusic]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_black",screenadapt="showall")]
+[Delay(time=1)]
+[playMusic(intro="$loneliness_intro", key="$loneliness_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[interlude(maskid = "ui_cutin_mask_vertical", style = 1, size = "400, 720",offset = "-120,0", channel = 2)]
+[interlude(channel = 2, type = 2, name = "bg_barracks", afrom = 0, ato = 1, aduration = 3, sfrom = "1.4,1.4", sto = "1.4,1.4",pfrom = "0,-200", pto = "0,-200", duration = 0,sduration = 0)]
+[delay(time=3)]
+[interlude(channel = 2, type = 1, slot = "m", offset = "-100,-20", name = "cutin_char_14",sfrom = "1,1", sto = "1,1",  aduration = 2,block=false)]
+[interlude(channel = 2, type = 1, slot = "m", pfrom = "-100,-20", pto = "-140,-20", duration = 40)]
+[delay(time=3)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="A volte penso che, se questa terra ha davvero un creatore, dev'essere proprio crudele.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="Ha inventato una malattia miserabile fino in fondo: senti il tuo corpo che viene divorato, sostituito, riempito e rimpiazzato poco a poco da questi cristalli, e non puoi farci niente.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nSenti che il tuo “io”, ogni giorno, viene scacciato da questo corpo.",block = true)]
+[Sticker(id="st1", multi = true, text="\nPuoi solo accettarlo.",block = true)]
+[Sticker(id="st1", multi = true, text="\nPossiamo solo accettarlo.",block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="E l'idea dell'“oripatia” è forse, su questa terra, una delle più gentili.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\n“Infetti” e “non infetti”: Nine mi ha detto che la persecuzione contro di noi è vecchia quanto la storia della civiltà.",block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="E allora… i “poveri” e i “ricchi”? Gli “schiavi” e i “nobili”?", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nGli “stranieri” e i “nativi”, i “disabili” e i “sani”, perfino gli “strambi” e i “normali”…",block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="Una malattia che si annida nel corpo fa davvero paura, ma di malattie spietate ce ne sono tante, e l'oripatia è solo la più evidente.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nLe sue invenzioni davvero infami sono la povertà, la guerra, i desideri della gente che non si possono mai saziare, la cattiveria e l'ipocrisia che prosperano sulle sofferenze, i muri tra noi che non riusciremo mai a scavalcare.",block = true)]
+[Sticker(id="st1", multi = true, text="\nMa in realtà lo sappiamo: queste cose non le ha inventate nessun creatore.",block = true)]
+[Sticker(id="st1", multi = true, text="\nSono le persone ad averle inventate.",block = true)]
+[Sticker(id="st1")]
+[Dialog]
+[Delay(time=1)]
+[Sticker(id="st1", multi = true, text="Tu e io. Le abbiamo inventate noi.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1")]
+[Dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=3, block=true)]
+[charslot]
+[interlude(channel = 2,clear = true)]
+[Background(image="bg_coldforest", screenadapt="coverall", block=true)]
+[charslot(slot="m",name="avg_npc_1065_1#10$1")]
+[delay(time=1)]
+[playMusic(intro="$mist_intro", key="$mist_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=0.5)]
+[charslot(slot="m",name="avg_npc_1065_1#10$1",focus="m")]
+[name="Guard"]Buone notizie o cattive notizie?
+[charslot(slot="m",name="avg_npc_334",focus="m")]
+[name="Red"]La buona notizia è che il laboratorio è ancora intatto: è nascosto nel bosco, e né i Sarkaz né i granduchi se lo sono preso per farne un avamposto.
+[name="Red"]La cattiva è che ci vive qualcuno: abbiamo visto delle luci. Mi sono avvicinato e ho detto chi ero, ma le luci si sono spente.
+[charslot(slot="m",name="avg_npc_1065_1#10$1",focus="m")]
+[name="Guard"]Potrebbero essere profughi, o disertori.
+[name="Guard"]Hanno spento le luci… Diffidano parecchio di noi.
+[charslot(slot="m",name="avg_npc_080",focus="m")]
+[name="Guerriero di Reunion"]Siamo pronti. I nostri combattenti possono far fronte quasi a tutto.
+[charslot(slot="m",name="avg_npc_043_1#2",focus="m")]
+[name="Nine"]No, non abbiamo fretta. Potrebbero aver spento le luci solo per prudenza, o per paura.
+[name="Nine"]Non tiriamo conclusioni affrettate.
+[charslot(slot="m",name="avg_npc_1065_1#1$1",focus="m")]
+[name="Guard"]E poi, con quella lama lunghissima che Red si porta sulla schiena, chiunque starebbe in guardia.
+[name="Guard"]Ci vado io. Vado a parlarci io.
+[charslot(slot="m",name="avg_npc_043_1#2",focus="m")]
+[name="Nine"]Da solo?
+[charslot(slot="m",name="avg_npc_1065_1#1$1",focus="m")]
+[name="Guard"]Basto io. Più siamo, più si agitano. E poi, se hanno davvero cattive intenzioni, non è portando qualcuno in più che cambierà qualcosa.
+[charslot(slot="m",name="avg_npc_1065_1#10$1",focus="m")]
+[name="Guard"]Da qualche giorno il cielo a sud è sempre rosso cupo, e Percival e gli altri hanno anche trovato uno strano cerchio rituale…
+[charslot(slot="m",name="avg_npc_1065_1#1$1",focus="m")]
+[name="Guard"]Dobbiamo sbrigarci.
+[charslot(slot="m",name="avg_npc_043_1#2",focus="m")]
+[name="Nine"]…È rischioso.
+[charslot(slot="m",name="avg_npc_1065_1#8$1",focus="m")]
+[name="Guard"]Lo so.
+[name="Guard"]Ma siamo usciti vivi da Chernobog.
+[charslot(slot="m",name="avg_npc_043_1#2",focus="m")]
+[name="Nine"]D'accordo.
+[name="Nine"]Noi resteremo qui intorno, pronti a coprirti e ad aprirti una via d'uscita in qualsiasi momento.
+[charslot(slot="m",name="avg_npc_1065_1#1$1",focus="m")]
+[name="Guard"]Prima che lo occupasse la Reunion di Victoria, quel posto era una distilleria clandestina, giusto?
+[charslot(slot="m",name="avg_npc_1065_1#8$1",focus="m")]
+[name="Guard"]Sento già odore d'alcol. A Romanich piacerebbe un sacco.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="43_g10_breweryinforest", screenadapt="coverall", block=true)]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[charslot]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Un tempo era davvero una distilleria.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nIn Victoria, distillerie clandestine come questa, nate per sfuggire alle pesanti tasse dei signori, non sono poi così rare, e queste attrezzature si possono usare in parte per preparare i medicinali più rozzi per gli infetti.",block = true)]
+[Sticker(id="st1", multi = true, text="\nSi tratta solo di mettere a bagno qualche erba, mescolare, distillare. Quanto a purificare… scordatelo.",block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="Comincio ad ammirare quelli della Reunion di Victoria. Hanno trovato questo posto e per un periodo l'hanno trasformato in un centro di smistamento di medicinali.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nCos'avevano sentito per cominciare a chiamarsi Reunion, e quando avevano messo in piedi tutto questo? Non lo so con certezza.",block = true)]
+[Sticker(id="st1", multi = true, text="\nSo solo che ora questo edificio è soltanto una vecchia casa coperta di rampicanti.",block = true)]
+[Sticker(id="st1", multi = true, text="\nIntorno non si muove niente, e in casa non c'è nessuna luce accesa.",block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="Un'ombra passa veloce davanti a una finestra. Red aveva ragione: qui c'è davvero qualcuno, e mi ha già visto.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nMi do una spolverata ai vestiti e mi sistemo i capelli, per sembrare un po' più presentabile.",block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Dialog]
+[PlaySound(key="$doorknockquite", volume=0.6)]
+[delay(time=1.5)]
+[charslot(slot="m",name="avg_npc_1065_1#1$1",focus="m")]
+[name="Guard"]Salve, c'è nessuno?
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Nessuna risposta.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[charslot(slot="m",name="avg_npc_1065_1#1$1",focus="m")]
+[name="Guard"]Salve, mi chiamo Guard. Il nostro gruppo è qui vicino: l'avete già notato, vero?
+[name="Guard"]State tranquilli, non abbiamo cattive intenzioni.
+[name="Guard"]Questo posto un tempo era il laboratorio farmaceutico della Reunion di Victoria.
+[name="Guard"]Ha dato speranza a tanti infetti nei dintorni di Londinium: le sue medicine giravano perfino tra gli operai nelle fogne dei distretti industriali di Londinium.
+[name="Guard"]Chiunque voi siate, lo sapete anche voi: questa guerra sta producendo infetti a non finire, molti più di prima.
+[name="Guard"]Vorremmo rimettere in funzione questo posto. Potrebbe aiutare un sacco di gente.
+[multiline(name="Guard")]E visto che adesso ci state voi…
+[charslot(slot="m",name="avg_npc_1065_1#8$1",focus="m")]
+[multiline(name="Guard")]Ci serve la vostra collaborazione.
+[name="Guard"]Possiamo darvi medicine o altre provviste. È uno scambio equo.
+[charslot]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Ancora nessuna risposta.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Dialog]
+[stopmusic(fadetime=2)]
+[PlaySound(key="$d_avg_doorknob")]
+[playsound(key="$d_avg_scabbard",volume=0.6,delay=0.9)]
+[Delay(time=1)]
+[charslot]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="La maniglia gira. Stringo l'elsa della spada.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nPer quel che ci è capitato finora, è molto probabile che adesso mi venga puntato contro un forcone, o un'ascia. Ormai non riesco nemmeno più ad arrabbiarmi per cose del genere.",block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Dialog]
+[PlaySound(key="$dooropenquite", volume=1)]
+[Delay(time=1)]
+[charslot]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="La porta si apre.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Dialog]
+[charslot(slot="m",name="char_1011_wizard_1",duration=1)]
+[Delay(time=1.5)]
+[playMusic(intro="$darkness02_intro", key="$darkness02_loop", volume=0.6)]
+[charslot(slot="m",name="char_1011_wizard_1",focus="m")]
+[name="Reunion?"]Reunion, eh?
+[charslot(slot="m",name="avg_npc_1065_1#4$1",focus="m")]
+[name="Guard"]Quei vestiti… Tu chi sei?
+[charslot(slot="m",name="char_1011_wizard_1",focus="m")]
+[name="Reunion?"]Mays.
+[name="Mays"]Entra.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Background(image="43_g12_breweryinforest_inside", screenadapt="coverall", block=true)]
+[delay(time=1)]
+[PlaySound(key="$d_avg_crwddiscuss_inside",loop=true, channel="crwd1", volume=0.4)]
+[stopSound(channel="crwd1", fadetime=4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[charslot(slot="l",name="avg_npc_416_1#1$1",duration=0.7)]
+[charslot(slot="r",name="avg_npc_418_1#1$1",duration=0.7)]
+[Delay(time=1.5)]
+[charslot]
+[charslot(slot="l",name="avg_npc_002",duration=1)]
+[charslot(slot="r",name="avg_npc_659_1#1$1",duration=1)]
+[Delay(time=2)]
+[charslot]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Qui dentro c'è nascosta più gente di quanto immaginassi, e di ogni tipo.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nSi vede bene che alcuni, raccolti in gruppo, sono infetti; altri, appoggiati alle pareti, sono probabilmente profughi qualunque scappati dalla città.",block = true)]
+[Sticker(id="st1", multi = true, text="\nTutti guardano da questa parte in silenzio: guardano me e la donna con l'uniforme di Reunion che mi cammina davanti.",block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Dialog]
+[charslot(slot="m",name="char_1011_wizard_1",focus="m")]
+[name="Mays"]Cosa guardate? Fate largo.
+[charslot]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="La gente si fa indietro, e Mays mi guida tra i loro sguardi.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nQuesta gente… ha molta paura.",block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[charslot(slot="m",name="avg_npc_1065_1#1$1",focus="m")]
+[name="Guard"]Sei tu la responsabile qui?
+[charslot(slot="m",name="char_1011_wizard_1",focus="m")]
+[name="Mays"]Qui comando io.
+[name="Mays"]Andiamo in un posto dove non c'è nessuno.
+[Dialog]
+[PlaySound(key="$d_avg_walk_stage")]
+[charslot(duration=1)]
+[Delay(time=2)]
+[charslot]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="…La Reunion di Victoria. Anche Percival viene dalla Reunion di Victoria.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nLa nostra organizzazione non ha certo delle “procedure di approvazione”: quando il nostro nome si è diffuso, la bandiera di Reunion è stata alzata in più di un posto.",block = true)]
+[Sticker(id="st1", multi = true, text="\nE questo significa anche che, qua e là, ci sono state violenze compiute solo per vendetta, in nome di Reunion.",block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="Come quello che è successo a Chernobog. Comincio a osservare questa… Mays.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nSembra un po' tesa: cammina in modo innaturale.",block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Background(image="43_g12_breweryinforest_inside", screenadapt="coverall", block=true)]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=0.5)]
+[charslot]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Siamo nel punto più interno del laboratorio.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[charslot(slot="l",name="avg_npc_1065_1#1$1",focus="r")]
+[charslot(slot="r",name="char_1011_wizard_1",focus="r")]
+[name="Mays"]Qui va bene. Di solito qui non viene nessuno.
+[name="Mays"]Allora, sei di Reunion, la Reunion vera, quella autentica. Venite dal nord?
+[name="Mays"]…Da Ursus?
+[charslot(slot="l",name="avg_npc_1065_1#1$1",focus="l")]
+[name="Guard"]Sì. Ursus, Columbia, e adesso siamo arrivati in Victoria.
+[charslot(slot="r",name="char_1011_wizard_1",focus="r")]
+[name="Mays"]Bella strada.
+[charslot(slot="l",name="avg_npc_1065_1#10$1",focus="l")]
+[name="Guard"]Questi tuoi vestiti sono…
+[charslot(slot="r",name="char_1011_wizard_1",focus="r")]
+[name="Mays"]Li… ho fatti io, da un lenzuolo.
+[name="Mays"]Tempo fa ho incontrato un gruppo di gente di Ursus, e mi hanno detto che vi vestite così. Il simbolo dovrebbe essere giusto.
+[charslot(slot="l",name="avg_npc_1065_1#8$1",focus="l")]
+[name="Guard"]Mi sembra un po' grande.
+[charslot(slot="r",name="char_1011_wizard_1",focus="r")]
+[name="Mays"]…Sei venuto a prendere in giro il mio lavoro di cucito?
+[charslot(slot="l",name="avg_npc_1065_1#1$1",focus="l")]
+[name="Guard"]Quindi è così che tieni in pugno questo posto: indossi i vestiti di “Reunion”, che ha una brutta fama.
+[charslot(slot="r",name="char_1011_wizard_1",focus="r")]
+[name="Mays"]Veniamo al punto, non ho molto tempo.
+[name="Mays"]Volete rimettere in funzione il laboratorio? Volete usare queste vasche per fare medicine?
+[charslot(slot="l",name="avg_npc_1065_1#1$1",focus="l")]
+[name="Guard"]Sì. Se si spargesse la voce che questo posto è di nuovo in mano a Reunion…
+[charslot(slot="r",name="char_1011_wizard_1",focus="r")]
+[name="Mays"]No.
+[name="Mays"]Qui la situazione è più complicata di quanto pensiate. C'è gente di ogni tipo.
+[name="Mays"]Le risse quotidiane tra infetti e non infetti mi sfiniscono già abbastanza. Fare medicine per gli infetti? Tanto vale far saltare in aria tutto.
+[name="Mays"]Tenerli in equilibrio è difficile.
+[charslot(slot="l",name="avg_npc_1065_1#5$1",focus="l")]
+[name="Guard"]……
+[charslot(slot="l",name="avg_npc_1065_1#1$1",focus="l")]
+[name="Guard"]Tu sei di Reunion, no? O almeno dici di esserlo.
+[charslot(slot="r",name="char_1011_wizard_1",focus="r")]
+[name="Mays"]Più o meno.
+[charslot(slot="l",name="avg_npc_1065_1#10$1",focus="l")]
+[name="Guard"]Che vi è successo?
+[charslot(slot="r",name="char_1011_wizard_1",focus="r")]
+[name="Mays"]Che vuoi che sia? Infetti senza casa, profughi di guerra, gente che ha perso tutto. Un tetto sopra la testa ci serve, no?
+[name="Mays"]Io e qualche altro infetto siamo stati i primi ad arrivare. Abbiamo trovato questa casa in rovina.
+[name="Mays"]Poi è arrivata sempre più gente, e anche qualche… tipo poco raccomandabile. Adesso non accogliamo più nessuno da fuori.
+[name="Mays"]Sono contenta di vedervi, compagni di Reunion. Ma non voglio che la gente qui cominci a sospettare.
+[charslot(slot="l",name="avg_npc_1065_1#10$1",focus="l")]
+[name="Guard"]Sospettare?
+[charslot(slot="r",name="char_1011_wizard_1",focus="r")]
+[name="Mays"]Che io e te stiamo complottando per far fuori i non infetti che stanno tra noi.
+[name="Mays"]Che sia o no una scusa per farci aprire la porta, possiamo scambiarci delle provviste. Ma qualsiasi cosa in più… scordatela.
+[charslot(slot="l",name="avg_npc_1065_1#1$1",focus="l")]
+[name="Guard"]…Qui ci sono parecchi non infetti, quindi capisco il tuo punto di vista.
+[name="Guard"]Però ti consiglio comunque di parlarne con la gente di qui prima di decidere. Basterebbe far ripartire la produzione di medicine e potremmo arrivare a un accordo a lungo—
+[charslot(slot="r",name="char_1011_wizard_1",focus="r")]
+[name="Mays"]No, non serve.
+[name="Mays"]Adesso vattene. È stato un piacere conoscerti.
+[name="Mays"]Se volete prendervi questo posto con la forza, fate pure. Sempre che ci riusciate.
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Non riesco a vedere l'espressione dietro la sua maschera.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nForse sta solo bluffando.",block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[charslot(slot="l",name="avg_npc_1065_1#5$1",focus="l")]
+[name="Guard"]Ho capito.
+[charslot]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Ma mi volto comunque, pronto ad andarmene, per ora.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[charslot(slot="m",name="char_1011_wizard_1",focus="m")]
+[name="Mays"]Ehi, Reunion!
+[Dialog]
+[charslot]
+[PlaySound(key="$d_avg_runstop", volume=1)]
+[charslot(slot="m",name="avg_npc_1065_1#1$1",duration=0.5)]
+[Delay(time=0.7)]
+[charslot(slot="m",name="avg_npc_1065_1#1$1",focus="m")]
+[name="Guard"]Che c'è?
+[charslot(slot="m",name="char_1011_wizard_1",focus="m")]
+[name="Mays"]Talulah è nel vostro gruppo?
+[charslot(slot="m",name="avg_npc_1065_1#1$1",focus="m")]
+[name="Guard"]…Sì.
+[charslot]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Un'altra ammiratrice di Talulah?", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nÈ vero, lei è la nostra bandiera, e ormai questa è anche la sua prigione.",block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[charslot(slot="m",name="char_1011_wizard_1",focus="m")]
+[name="Mays"]Ho sentito dire che ha una città mobile.
+[name="Mays"]Nella sua città mobile accettano solo gli infetti?
+[name="Mays"]……
+[name="Mays"]Chi non è infetto può andarci?
+[name="Mays"]L'ho sentito dire da Reu… dalle carovane che passavano di qui un tempo: dicono che è un bel posto.
+[name="Mays"]Io… cioè, qui da noi c'è gente messa piuttosto male: vagabondi venuti dalle terre selvagge, orfani rimasti senza nessuno. Quando si parla della città di Reunion, a tutti si illuminano gli occhi.
+[name="Mays"]…Però voi state solo dalla parte degli infetti, vero?
+[charslot(slot="m",name="avg_npc_1065_1#10$1",focus="m")]
+[name="Guard"]…Una città?
+[name="Guard"]Forse c'è un malinteso—
+[Dialog]
+[stopmusic(fadetime=2)]
+[charslot]
+[Delay(time=0.2)]
+[PlaySound(key="$rungeneral", volume=0.9)]
+[charslot(slot="m",name="avg_npc_416_1#1$1",duration=1)]
+[Delay(time=1.5)]
+[charslot(slot="m",name="avg_npc_416_1#1$1",focus="m")]
+[name="Profugo spaventato"]Mays! Ma lo sai cos'hanno fatto?
+[name="Profugo spaventato"]Sei stata tu a dirgli di farlo?! Sei impazzita?!
+[charslot(slot="m",name="char_1011_wizard_1",focus="m")]
+[name="Mays"]Di che parli?
+[charslot(slot="m",name="avg_npc_416_1#1$1",focus="m")]
+[name="Profugo spaventato"]Loro… quegli idioti!
+[name="Profugo spaventato"]Quello magari era un soldato che combatte da queste parti! O un pezzo grosso che ci tirerà addosso un mare di guai!
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Profugo spaventato"]Magari, tra un paio d'ore, arriverà un esercito di Sarkaz armati fino ai denti ad ammazzarci tutti!
+[charslot(slot="m",name="avg_npc_1065_1#10$1",focus="m")]
+[playMusic(key="$formal_loop", volume=0.6)]
+[name="Guard"]Ma che succede?
+[charslot(slot="m",name="avg_npc_416_1#1$1",focus="m")]
+[name="Profugo spaventato"]Tu… anche tu sei di Reunion come Mays?
+[name="Profugo spaventato"]È tutta colpa tua, della tua gente—
+[name="Profugo spaventato"]Quegli infetti hanno ammazzato di botte un Sarkaz nel magazzino!
+[charslot(slot="m",name="char_1011_wizard_1",focus="m")]
+[name="Mays"]——
+[name="Mays"]Maledizione!
+[charslot(slot="m",name="avg_npc_416_1#1$1",focus="m")]
+[name="Profugo spaventato"]Lui… era infetto anche lui, esploderà, vero?!
+[name="Profugo spaventato"]Dobbiamo sbarazzarci di quel tizio!
+[charslot(slot="m",name="avg_npc_1065_1#10$1",focus="m")]
+[name="Guard"]……
+[charslot(slot="m",name="avg_npc_1065_1#10$1",focus="m")]
+[name="Guard"]Devo andare a vedere.
+[charslot(slot="m",name="char_1011_wizard_1",focus="m")]
+[name="Mays"]Allora sbrigati! Tu dovresti poter dare una mano!
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Background(image="bg_towerinside", screenadapt="coverall", block=true)]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=0.5)]
+[charslot]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="A terra giace il cadavere di un Sarkaz.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\n…Questo tizio lo conosco.",block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="Il Sarkaz che andava in giro in moto, il vagabondo che rivendeva la roba dei morti.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nL'hanno ammazzato di botte: ha gli arti piegati in modo innaturale.",block = true)]
+[Sticker(id="st1", multi = true, text="\nHa le mani legate strette con il fil di ferro; deve aver provato a divincolarsi, perché ha i polsi grondanti di sangue.",block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="La gente intorno non è esaltata, anzi, è quasi silenziosa.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nMi sento avvolgere da un gelo che per un attimo mi toglie la voce.",block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[charslot(slot="m",name="avg_npc_421_1#1$1",focus="m")]
+[name="Infetto indifferente"]È… è morto. I Sarkaz non sono poi così forti.
+[name="Infetto indifferente"]Tieni… le medicine che aveva addosso, e del pane secco.
+[charslot]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="L'infetto che l'ha ucciso non sta bene, lo vedo. Spezza con indifferenza un pezzo di pane e lo passa a chi gli sta accanto.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[charslot(slot="m",name="avg_npc_002",focus="m")]
+[name="Infetto furioso"]Se l'è meritato.
+[charslot]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Qualcuno sputa per terra.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nQualcun altro si accorge di me e mi viene incontro, con la bocca ancora piena del pane preso al morto.",block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[charslot(slot="m",name="avg_npc_002",focus="m")]
+[name="Infetto furioso"]Tu! Tu sei di Reunion, vero?
+[name="Infetto furioso"]Mays non ci ha mai voluto dire come si fa a unirsi a voi!
+[charslot]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Resto in silenzio a lungo, prima di riuscire finalmente a riprendermi. Gli abbasso la mano che agita tutto eccitato: ci sono dei cristalli di Originium.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[charslot(slot="m",name="avg_npc_1065_1#10$1",focus="m")]
+[name="Guard"]Perché l'avete picchiato?
+[name="Guard"]Vi ha minacciato? Ha cercato di aggredirvi?
+[charslot(slot="m",name="avg_npc_002",focus="m")]
+[name="Infetto furioso"]Ah, perché.
+[Dialog]
+[playsound(key="$d_avg_chairrub",volume=0.8)]
+[charslot(duration=0.5)]
+[Delay(time=1)]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="All'improvviso sembra aver perso ogni interesse: barcolla fino a una cassa di legno lì accanto e ci si siede.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[charslot(slot="m",name="avg_npc_002",focus="m")]
+[name="Infetto furioso"]Quando i Sarkaz ci hanno bruciato la fattoria e hanno abusato di mia figlia, qualcuno ha chiesto perché?
+[charslot(slot="m",name="avg_npc_1065_1#10$1",focus="m")]
+[name="Guard"]…Non era un soldato. Non era un assassino venuto da Kazdel. Era solo un vagabondo che vendeva roba su questi campi di battaglia.
+[name="Guard"]Voi… vi ha perfino aiutato.
+[charslot(slot="m",name="avg_npc_421_1#1$1",focus="m")]
+[name="Infetto indifferente"]Ehi, che succede? Anche lui era di Reunion?
+[charslot(slot="m",name="avg_npc_1065_1#1$1",focus="m")]
+[name="Guard"]Io “sono” Reunion.
+[name="Guard"]…E allora dovreste sapere per cosa combatte Reunion.
+[charslot(slot="m",name="avg_npc_421_1#1$1",focus="m")]
+[name="Infetto indifferente"]Certo, voi di Reunion combattete per aiutare tutti gli infetti!
+[charslot(slot="m",name="avg_npc_1065_1#5$1",focus="m")]
+[name="Guard"]Quest'uomo che avete torturato a morte, che non ha fatto nemmeno in tempo a darsi un nome…
+[name="Guard"]Non era forse un infetto?
+[charslot(slot="m",name="avg_npc_002",focus="m")]
+[name="Infetto furioso"]Ma era un Sarkaz.
+[charslot(slot="m",name="avg_npc_1065_1#5$1",focus="m")]
+[name="Guard"]……
+[Dialog]
+[charslot]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]	
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=1, block=true)]
+[Subtitle(text="“Le medicine e la compassione non possono aiutare davvero gli infetti, ma l'unità e la forza sì.”", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[subtitle]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]	
+[delay(time=1)]
+[charslot]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Unità… unità.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nGli infetti non hanno patria: tu e io condividiamo lo stesso destino, lo stesso dolore.",block = true)]
+[Sticker(id="st1", multi = true, text="\nQuesta gente non capisce, questa gente… non ci ha mai pensato.",block = true)]
+[Sticker(id="st1", multi = true, text="\nE noi, allora?",block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="I veterani di Ursus del nostro gruppo tratteranno con gentilezza gli infetti di Kazimierz? Un infetto Sankta può convivere con un Sarkaz?", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nPerfino a Rhodes Island, io…",block = true)]
+[Sticker(id="st1", multi = true, text="\n……",block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="E dopo? Mettiamo che un giorno ce la facciamo: l'imperatore di Ursus promette di smettere di massacrare gli infetti, e accetta di darci terre e città.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nIn quel futuro così bello da essere irrealizzabile…",block = true)]
+[Sticker(id="st1")]
+[stopmusic(fadetime=1)]
+[Sticker(id="st1", multi = true, text="Reunion, gli infetti… cominceranno anche loro a scannarsi a vicenda?", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nPer poi dividersi, poi distruggersi, e dare ancora una volta agli altri l'occasione di schiacciarci?",block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Dialog]
+[PlayMusic(intro="$tense_intro", key="$tense_loop", volume=0.6)]
+[charslot(slot="m",name="char_1011_wizard_1",focus="m")]
+[name="Mays"]Ehi, Guard, il suo cadavere… brilla, sta per disgregarsi!
+[charslot(slot="m",name="avg_npc_1065_1#10$1",focus="m")]
+[name="Guard"]——
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Non pensavo che la sua malattia fosse già così grave.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nO forse non si era davvero tenuto nemmeno un po' di medicine, solo per mettere da parte qualche soldo in più, per un futuro che non gli sarebbe mai appartenuto?",block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[charslot(slot="m",name="avg_npc_1065_1#3$1",focus="m")]
+[name="Guard"]Via di qui! Subito!
+[charslot(slot="m",name="avg_npc_421_1#1$1",focus="m")]
+[name="Infetto indifferente"]Scappate— scappate!
+[Dialog]
+[PlaySound(key="$d_avg_crowdrun",volume=0.8)] 
+[charslot(duration=1)]
+[delay(time=2.5)]
+[charslot(slot="m",name="avg_npc_1065_1#6$1",focus="m")]
+[name="Guard"]Mays! Qui come vi occupate dei corpi degli infetti?!
+[charslot(slot="m",name="char_1011_wizard_1",focus="m")]
+[name="Mays"]Quella stanza, quella in fondo!
+[name="Mays"]Presto, dobbiamo buttarlo lì dentro!
+[name="Mays"]Maledizione, maledizione… Devo stare un po' indietro, proteggermi… proteggermi, naso e bocca, e le ferite—
+[Dialog]
+[PlaySound(key="$d_gen_dooropen",volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Background(image="bg_black", screenadapt="coverall", block=true)]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Delay(time=0.5)]
+[Sticker(id="st1", multi = true, text="Io e Mays solleviamo il cadavere del Sarkaz e sfondiamo a calci la porta in fondo.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1")]
+[Dialog]
+[PlaySound(key="$d_avg_medicalbeep", channel="a", loop=true)]
+[Sticker(id="st1", multi = true, text="Appena apriamo la porta, il rilevatore ambientale di Originium che porto con me si mette a suonare all'impazzata: non ho mai sentito un allarme così fitto.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nQui…",block = true)]
+[Sticker(id="st1", multi = true, text="\nQuanti infetti avranno smaltito, qui dentro?",block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="Ogni angolo della stanza è ricoperto da uno spesso strato di polvere di Originium, e negli angoli si sono già formati dei grappoli di cristalli.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\n“Pericoloso” non basta più a descrivere quanto sia grave la situazione.",block = true)]
+[Sticker(id="st1", multi = true, text="\nNon so quando questo posto arriverà al limite, ma… ficcarci dentro un altro infetto che si sta disgregando non è di certo una buona idea.",block = true)]
+[Sticker(id="st1")]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[stopsound(channel="a", fadetime=0.5)]
+[charslot]
+[Background(image="bg_towerinside", screenadapt="coverall", block=true)]
+[delay(time=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=0.5)]
+[charslot(slot="m",name="avg_npc_1065_1#3$1",focus="m")]
+[name="Guard"]No, via, via!
+[charslot(slot="m",name="char_1011_wizard_1",focus="m")]
+[name="Mays"]Che fai?! Perché il cadavere—
+[charslot(slot="m",name="avg_npc_1065_1#3$1",focus="m")]
+[name="Guard"]Qui c'è troppo Originium depositato. Quanti infetti avete smaltito qui dentro?
+[charslot(slot="m",name="char_1011_wizard_1",focus="m")]
+[name="Mays"]Io… prima— in tutti quegli anni è sempre stata questa la stanza!
+[charslot(slot="m",name="avg_npc_1065_1#3$1",focus="m")]
+[name="Guard"]La polvere di Originium si è già sollevata, questo posto non può reggere un'altra disgregazione così violenta!
+[name="Guard"]Fai uscire subito tutti, subito!
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Background(image="43_g12_breweryinforest_inside", screenadapt="coverall", block=true)]
+[charslot(slot="m",name="avg_npc_416_1#1$1")]
+[delay(time=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=0.5)]
+[charslot(slot="m",name="avg_npc_416_1#1$1",focus="m")]
+[name="Profugo spaventato"]…C-cosa?
+[charslot(slot="m",name="avg_npc_1065_1#3$1",focus="m")]
+[name="Guard"]Non capisci? Qui l'Originium ha reso l'ambiente instabilissimo, può esplodere tutto da un momento all'altro!
+[charslot(slot="m",name="avg_npc_416_1#1$1",focus="m")]
+[name="Profugo spaventato"]Andarcene? E dove?
+[name="Profugo spaventato"]Fuori ci sono solo—
+[charslot(slot="m",name="char_1011_wizard_1",focus="m")]
+[name="Mays"]Basta chiacchiere!
+[name="Mays"]Questi sono quelli di Reunion, quella vera! Hanno una *parolaccia di Victoria* di città mobile!
+[charslot(slot="m",name="avg_npc_1065_1#3$1",focus="m")]
+[name="Guard"]Correte, fate correre tutti!
+[name="Guard"]Ho già avvisato il nostro gruppo qui fuori, accoglieranno la gente di qui!
+[charslot(slot="m",name="char_1011_wizard_1",focus="m")]
+[name="Mays"]Tsk, negli alambicchi c'è ancora del liquore. Se esplode, qui brucia tutto fino all'ultimo!
+[name="Mays"]Quella roba—
+[Dialog]
+[PlaySound(key="$rungeneral", volume=0.7)]
+[charslot(duration=1)]
+[delay(time=2)]
+[charslot(slot="m",name="avg_npc_1065_1#10$1",focus="m")]
+[name="Guard"]Ehi, Mays, dove vai?
+[Dialog]
+[PlaySound(key="$rungeneral", volume=0.9)]
+[charslot(duration=1)]
+[delay(time=2)]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Background(image="43_g12_breweryinforest_inside", screenadapt="coverall", block=true)]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=2)]
+[charslot]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="La donna vestita da Reunion sta armeggiando a fatica con un macchinario in fondo al laboratorio.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[charslot(slot="m",name="char_1011_wizard_1",focus="m")]
+[name="Mays"]Che ci fai qui?
+[name="Mays"]Sto— ngh— aiutami a tirare quella leva—
+[charslot(slot="m",name="avg_npc_1065_1#6$1",focus="m")]
+[name="Guard"]Tu lavoravi in questo laboratorio? Ma tu non sei infetta!
+[charslot(slot="m",name="char_1011_wizard_1",focus="m")]
+[name="Mays"]Grazie per non avermi smascherata! Ngh— più forte!
+[charslot(slot="m",name="avg_npc_1065_1#6$1",focus="m")]
+[name="Guard"]Dove l'hai presa questa divisa di Reunion?
+[name="Guard"]Questa era una base di Reunion, qui è morta tanta gente— la mia pazienza ha un limite!
+[charslot(slot="m",name="char_1011_wizard_1",focus="m")]
+[name="Mays"]Io— io non ho fatto niente!
+[charslot(slot="m",name="avg_npc_1065_1#6$1",focus="m")]
+[name="Guard"]Dicono tutti così.
+[stopmusic(fadetime=2)]
+[charslot(slot="m",name="char_1011_wizard_1",focus="m")]
+[name="Mays"]Io prima ero… un'operaia di qui. Quelli di Reunion avevano occupato la distilleria e gli serviva qualcuno che facesse andare i macchinari!
+[name="Mays"]Io… è solo che i mercenari assoldati dal signore del posto hanno fatto irruzione qui, e io sono scappata… Io non sono infetta, perché avrei dovuto morire qui insieme a quelli di Reunion?!
+[charslot(slot="m",name="avg_npc_1065_1#6$1",focus="m")]
+[name="Guard"]E allora perché sei tornata?
+[charslot(slot="m",name="char_1011_wizard_1",focus="m")]
+[name="Mays"]……
+[name="Mays"]Perché sono tornata?
+[playMusic(intro="$drift_intro", key="$drift_loop", volume=0.6)]
+[CameraShake(duration=0.5, xstrength=10, ystrength=15, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Mays"]Perché non avevo nessun altro posto dove andare! Maledizione, che altro motivo vuoi che ci sia? Una che si è ridotta a spaccarsi la schiena in una distilleria clandestina, dove vuoi che vada?!
+[name="Mays"]Non sono infetta, ma certe volte vorrei essere una di Reunion! Loro… loro almeno hanno qualcosa contro cui ribellarsi, loro almeno hanno uno scopo!
+[name="Mays"]Più forte— questa leva è bloccata!
+[name="Mays"]Prima bisogna aprire questo coso— la bocca di scarico! Quelli di Reunion che stavano qui hanno lasciato un bel po' di materie prime!
+[name="Mays"]Il loro medico me l'aveva detto: è la formula di antidolorifico più economica, ci hanno lavorato a lungo. Toglie solo il dolore, ma basta, no?
+[name="Mays"]Con questa… posso entrare davvero in Reunion?
+[name="Mays"]Magari… potrei avere una casa nella vostra città mobile?
+[charslot(slot="m",name="avg_npc_1065_1#5$1",focus="m")]
+[name="Guard"]……
+[charslot]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Una città mobile.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Dialog]
+[PlaySound(key="$d_avg_flapradio", volume=1)]
+[PlaySound(key="$d_avg_drone", volume=1,delay=1)]
+[CameraShake(duration=1, xstrength=25, ystrength=25, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Delay(time=1.5)]
+[charslot]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Sospiro e tiro un calcio con tutte le mie forze. Il contraccolpo mi fa un male cane.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="La leva finalmente si sblocca.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nSi sente il macchinario mettersi in moto. L'enorme tramoggia si inclina da un lato, e quello che ne piove giù, volteggiando, sono innumerevoli… petali.",block = true)]
+[Sticker(id="st1", multi = true, text="\nLei si affretta a raccogliere le erbe sparse a terra e se le stringe al petto con cura.",block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="Se non fosse per il posto in cui mi trovo, forse sarebbe una scena… bellissima.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nCome quella città.",block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Dialog]
+[charslot(slot="m",name="avg_npc_1065_1#1$1",focus="m")]
+[name="Guard"]Noi non abbiamo nessuna città mobile.
+[charslot(slot="m",name="char_1011_wizard_1",focus="m")]
+[name="Mays"]Ma quelli di Reunion dicevano tutti—
+[name="Mays"]Ma voi… ma…
+[name="Mays"]…Ahah… già…
+[name="Mays"]Era pur sempre… una città mobile, una città intera, noi…
+[charslot]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Gente senza casa, gente senza un posto dove andare: su questa terra gli infetti sono sempre di più.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nNon è la malattia a farsi più aggressiva: è questa terra a farsi sempre più crudele.",block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="I pezzi grossi non si stancano mai di decantare i “tempi moderni” in cui viviamo, un'epoca senza precedenti: navi da guerra veloci, città mobili, reti tra le città, distretti industriali—", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nChe epoca splendida, la nostra—",block = true)]
+[Sticker(id="st1", multi = true, text="\nChe epoca miserabile, la nostra.",block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="“Stare uniti”.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nGli infetti possono stare uniti così, per natura?",block = true)]
+[Sticker(id="st1", multi = true, text="\nE noi, con chi stiamo? Solo con gli infetti?",block = true)]
+[Sticker(id="st1", multi = true, text="\nIn quella… città mobile che sogniamo, c'è posto per loro?",block = true)]
+[Sticker(id="st1", multi = true, text="\nUna città mobile basta a contenere tutto quanto?",block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Dialog]
+[delay(time=1)]
+[PlaySound(key="$d_avg_clothmovementsp",volume=0.8)]
+[delay(time=1)]
+[charslot(slot="m",name="avg_npc_1065_1#1$1",focus="m")]
+[name="Guard"]Tieniti strette queste erbe, ce ne andiamo subito.
+[name="Guard"]Non c'è bisogno di fare domanda per entrare in Reunion. Se sei disposta a combattere al nostro fianco, ne fai già parte.
+[charslot(slot="m",name="char_1011_wizard_1",focus="m")]
+[name="Mays"]Ma… io non sono infetta.
+[charslot(slot="m",name="avg_npc_1065_1#1$1",focus="m")]
+[name="Guard"]Non sono solo gli infetti a voler ribellarsi.
+[name="Guard"]E poi mi serve che tu mi aiuti a riconoscere chi ha ucciso quel Sarkaz.
+[charslot(slot="m",name="avg_npc_1065_1#6$1",focus="m")]
+[name="Guard"]Vanno puniti.
+[Dialog]
+[charslot]
+[PlaySound(key="$d_sp_ballista")]
+[playsound(key="$d_gen_explo_n",volume=0.8,delay=0.6)]
+[CameraShake(duration=1.5, xstrength=40,ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.5, block=true)]
+[delay(time=1)]
+[charslot(slot="m",name="avg_npc_1065_1#3$1",focus="m")]
+[name="Guard"]Corri, presto!
+[Dialog]
+[PlaySound(key="$rungeneral", volume=0.9)]
+[charslot(duration=1)]
+[delay(time=2)]
+[Dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="43_g12_breweryinforest_inside", screenadapt="coverall", block=true)]
+[delay(time=1)]
+[bgeffect(name="$eb_dust_01",layer=1)]
+[PlayMusic(intro="$calamity_intro", key="$calamity_loop", volume=0.6)]
+[PlaySound(key="$d_avg_erthshkng",loop=true,channel="bgs",volume=1)]
+[CameraShake(duration=-1, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=false, block=false)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[charslot]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Corriamo in mezzo alle enormi vasche; in alcuni punti è già cominciato il crollo, l'aria è impregnata di un odore pungente d'alcol, e da lontano arriva già del fumo.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nQuesto laboratorio, il luogo dove è nata la Reunion di Victoria, presto sarà avvolto dalle fiamme.",block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[charslot(slot="m",name="avg_npc_1065_1#3$1",focus="m")]
+[name="Guard"]L'uscita è lì davanti, più veloce.
+[charslot]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Ci investe un'ondata di calore violentissima: Mays perde l'equilibrio, e le erbe che stringeva vengono sollevate in alto dal vento rovente.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[charslot(slot="m",name="char_1011_wizard_1",focus="m")]
+[name="Mays"]Ah! Le mie—
+[Dialog]
+[charslot]
+[PlaySound(key="$d_avg_mechadown",volume=0.7)]
+[PlaySound(key="$d_avg_dropspanner",volume=0.9,delay=0.5)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.7, block=true)]
+[delay(time=0.5)]
+[Dialog]
+[bgeffect]
+[stopmusic(fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[StopSound(channel="bgs", fadetime=2)]
+[CameraShake(duration=0.1, xstrength=25, ystrength=25, vibrato=30, randomness=90, fadeout=true, block=false)]
+[charslot]
+[Background(image="bg_black", screenadapt="coverall", block=true)]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=0.5)]
+[charslot]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Sopra le nostre teste si sente il rumore di metallo che si spezza.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1")]
+[Dialog]
+[delay(time=1)]
+[Sticker(id="st1", multi = true, text="Uff, e va bene. La spingo via.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nPoi salto con tutte le mie forze e afferro quei petali.",block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Image(image="43_i02",screenadapt="coverall",fadetime=0,block=true)]
+[Background(image="bg_light",screenadapt="coverall")]
+[delay(time=1)]
+[PlaySound(key="$p_skill_explocar", volume=0.5)]
+[playMusic(intro="$distressed_intro", key="$distressed_loop", volume=0.6)]
+[CameraShake(duration=4, xstrength=40, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=3, block=true)]
+[delay(time=2)]
+[charslot]
+[dialog]
+[Sticker(id="st1", multi = true, text="Il crollo.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nChe caldo.",block = true)]
+[Sticker(id="st1", multi = true, text="\nIl sole brucia, io brucio.",block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="È lì l'uscita?", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nManca poco, solo qualche passo.",block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="Ma loro sono ancora lì, alle mie spalle, a guardarmi. Quegli sguardi… mi stanno giudicando? O stanno giudicando questa mia morte insignificante?", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nChe cosa si aspettavano da me, in fondo?",block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="Non riesco a pensarci… non riesco a non pensarci.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nForse non sono stato all'altezza della loro morte: avrebbero voluto per me una fine più sensata.",block = true)]
+[Sticker(id="st1", multi = true, text="\nTipo, che ne so, cadere sui gradini fuori dal palazzo imperiale di Grypherburg? Comunque non qui, a morire per una non infetta appena conosciuta, con in mano qualche petalo stropicciato.",block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="Se finisco qui, come faccio a guardarli in faccia?", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nEppure dovrò farlo comunque.",block = true)]
+[Sticker(id="st1")]
+[Dialog]
+[Blocker(a=1, r=0.8, g=0.8, b=0.8, fadetime=3, block=true)]
+[image]
+[delay(time=1)]
+[Blocker(a=0, r=0.8, g=0.8, b=0.8, fadetime=1, block=true)]
+[delay(time=1)]
+[name="Guard"]Prendi… tienili bene.
+[name="Guard"]L'uscita è lì davanti. Stavolta non farli cadere. Forse… qualche petalo l'ho schiacciato. Dalli a una che si chiama Nine, lei saprà cosa farne.
+[name="Guard"]Non perdere altro tempo, sbrigati.
+[Dialog]
+[Blocker(a=1, r=0.8, g=0.8, b=0.8, fadetime=1.5, block=true)]
+[charslot]
+[image]
+[Image(image="43_i02",screenadapt="coverall",fadetime=0,block=true)]
+[delay(time=0.5)]
+[Blocker(a=0, r=0.8, g=0.8, b=0.8, fadetime=3, block=true)]
+[delay(time=1)]
+[charslot]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Che caldo. Brucia.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nMi torna in mente il pomeriggio in cui ho scoperto di avere l'oripatia.",block = true)]
+[Sticker(id="st1", multi = true, text="\nCome mi sono infettato, di preciso? Ancora oggi non l'ho capito.",block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="Forse quella volta che sono caduto nel fiume: a tagliarmi la gamba non è stato un sasso, ma un cristallo di Originium attivo.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nForse la polvere che ho respirato quella volta in miniera.",block = true)]
+[Sticker(id="st1", multi = true, text="\nForse le scorie industriali della fabbrica. Forse.",block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[image]
+[delay(time=0.5)]
+[Background(image="bg_black",screenadapt="coverall")]
+[delay(time=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[delay(time=0.5)]
+[Sticker(id="st1", multi = true, text="Fatto sta che, quando sono tornato a casa, l'odore di fumo non era ancora sparito dalle stanze, e le mie cose erano già state impacchettate e messe sul tavolo dove di solito mangiavamo tutti insieme.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nHo trovato un lago salato, ma non ho avuto fortuna: forse avevo scelto il posto sbagliato, quella volta non c'erano barche.",block = true)]
+[Sticker(id="st1", multi = true, text="\nAncora oggi sono grato all'operatore di Rhodes Island che è venuto a parlarmi mentre ero seduto in riva al lago.",block = true)]
+[Sticker(id="st1")]
+[Dialog]
+[delay(time=2)]
+[PlaySound(key="$d_avg_devicebeep", volume=1)]
+[delay(time=1)]
+[name="Guard"]Nine, Red, Percival, Talulah… ugh…
+[name="Guard"]Non so se, quando mi troverete, sarò già ridotto in cenere. Spero almeno che questo registratore si salvi.
+[name="Guard"]Voi che dite—
+[name="Guard"]Combattiamo per tutti gli “infetti”?
+[name="Guard"]Anche se sono dei meschini, dei potenti, o perfino… degli imperatori?
+[name="Guard"]Oppure… le persone con cui ci uniamo, quelle con cui vogliamo farci strada fianco a fianco tra mille ostacoli—
+[name="Guard"]Sono solo gli infetti?
+[name="Guard"]Solo… loro?
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=2)]
+[charslot]
+[Image]

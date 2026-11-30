@@ -1,0 +1,540 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_black",screenadapt="showall")]
+[Delay(time=1)]
+[PlayMusic(intro="$mist_intro", key="$mist_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=0.5)]
+[charslot]
+[dialog]
+[interlude(maskid = "ui_cutin_mask_horizon", style = 1, size = "1500, 520",offset = "20,0", channel = 2)]
+[interlude(channel = 2, type = 2, name = "bg_battlefield", afrom = 0, ato = 1, aduration = 3, sfrom = "1.2,1.2", sto = "1.2,1.2", sduration = 0,block=true)]
+[interlude(channel = 2, type = 2, name = "bg_battlefield", pfrom="0,0",pto="-80,0", duration =30,block=false)]
+[delay(time=2)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="È assurdo: su questo campo di battaglia, un campo impastato di ossa, sangue, fumo e fango, stiamo inseguendo visioni inconsistenti.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nQuelle visioni sono il nostro unico indizio. Come ha detto la Lich, i frammenti di storia che affiorano e sprofondano sono i solchi che quella cosa si lascia dietro.",block = true)]
+[Sticker(id="st1", multi = true, text="\nAbbiamo attraversato una dopo l'altra rovine ormai cancellate, abbiamo calpestato crolli di cui nessuno conserva memoria.",block = true)]
+[Sticker(id="st1", multi = true, text="\nQueste scene svaniscono in fretta: più di una volta siamo arrivati appena in tempo per afferrarne gli ultimi resti.",block = true)]
+[Sticker(id="st1")]
+[interlude(channel = 2, type = 1, slot = "m", offset = "170,0", name = "cutin_char_3",sfrom = "0.7,0.7", sto = "0.7,0.7",  aduration = 2,block=false)]
+[interlude(channel = 2, type = 1, slot = "m", pfrom = "170,0", pto = "120,0", duration = 40)]
+[Sticker(id="st1", multi = true, text="Abbiamo trovato diciassette cerchi rituali di guerra dei Vampiri.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nQuelli che ci sono davvero su questo campo di battaglia sono probabilmente parecchie volte di più… se non decine di volte di più.",block = true)]
+[Sticker(id="st1", multi = true, text="\nSenza eccezione, sono comparsi tutti nell'ultima settimana. Un'efficienza che fa venire i brividi.",block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="Presso due di questi abbiamo trovato tracce del passaggio di una squadra, ma a giudicare dalla profondità delle impronte nel fango, con ogni probabilità erano solo uomini in giro d'ispezione o di manutenzione.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nDubito molto che abbia senso distruggerli: anche se ne abbattessimo qualcuno, a quanto pare a loro basterebbe “piazzarne” di nuovi.",block = true)]
+[Sticker(id="st1", multi = true, text="\nSono sempre più convinto che, qualunque cosa sia, dobbiamo prenderne il controllo al più presto.",block = true)]
+[Sticker(id="st1")]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[interlude(channel = 2,clear = true)]
+[Background(image="bg_cherunder_2", screenadapt="coverall", block=true)]
+[Delay(time=1)]
+[playsound(key="$d_avg_sewer",volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[PlaySound(key="$d_gen_walk_n")]
+[charslot(slot="m",name="avg_4088_hodrer_1#4$1",duration=0.7)]
+[Delay(time=1)]
+[charslot(slot="m",name="avg_4088_hodrer_1#4$1",focus="m")]
+[name="Hoederer"]…Qui è tutto distrutto.
+[charslot(slot="m",name="avg_4087_ines_1#1$1",focus="m")]
+[name="Ines"]Proprio come ipotizzava Rhodes Island: un'altra rete di percorsi segreti che dall'esterno porta dentro la città.
+[name="Ines"]È attraverso queste stazioni che Theresis ha fatto arrivare a Londinium enormi quantità di acciaio, unità cristalline e congegni di stregoneria, fino a riparare The Shard e a completare l'aeronave.
+[name="Ines"]Ma come sono arrivati questi materiali nei dintorni di Londinium? Nemmeno il più stupido dei duchi lascerebbe circolare per Victoria grossi carichi di merci fuori dal suo controllo.
+[name="Ines"]Quindi, probabilmente, anche quella roba è comparsa intorno alle stazioni così, “puf”, dal nulla, proprio come la legione del Re dei Nachzehrer.
+[name="Ines"]La cosiddetta “linea di rifornimento dei Sarkaz” che cerchiamo da tanto è probabilmente solo l'ultimo anello, il meno importante, del vero processo di trasporto.
+[charslot(slot="m",name="avg_4087_ines_1#14$1",focus="m")]
+[name="Ines"]…Ma che razza di tecnica è?
+[charslot(slot="m",name="avg_4088_hodrer_1#8$1",focus="m")]
+[name="Hoederer"]E c'è un'altra domanda. Se Theresis dispone di un potere del genere, perché non lo usa direttamente in battaglia?
+[name="Hoederer"]Potrebbe far comparire un esercito alle spalle delle linee nemiche, o un carico di esplosivi di Originium pronti a saltare proprio sopra le ammiraglie dei duchi.
+[charslot(slot="m",name="avg_4087_ines_1#14$1",focus="m")]
+[name="Ines"]O questa tecnica ha un sacco di limiti, oppure… in realtà è fragilissima.
+[name="Ines"]Quella Lich sosteneva che fosse una forma di Arti che va oltre il campo delle Arti dell'Originium. Ma proprio non riesco a immaginare…
+[charslot(slot="m",name="avg_4088_hodrer_1#1$1",focus="m")]
+[name="Hoederer"]W, lì da te—
+[Dialog]
+[charslot]
+[name="W"]……
+[name="W"]Eh?
+[name="W"]Ehm, nessuna traccia di scontri. Qui è crollato tutto.
+[Dialog]
+[Delay(time=1)]
+[dialog]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Dall'incontro di qualche giorno fa, W ha sempre la testa altrove.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nDurante il turno di guardia l'ho vista fissare il fuoco, assorta.",block = true)]
+[Sticker(id="st1", multi = true, text="\nNon posso aiutarla. Ci arriverà da sola.",block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[charslot(slot="m",name="avg_4088_hodrer_1#1$1",focus="m")]
+[name="Hoederer"]…Andiamo, qui non c'è nient'altro da vedere.
+[Dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="bg_labentrance", screenadapt="coverall", block=true)]
+[Delay(time=1)]
+[PlayMusic(intro="$ponder_intro", key="$ponder_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=0.5)]
+[charslot]
+[dialog]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Guardo la mappa che ho in mano: le posizioni dei cerchi rituali dei Vampiri sono già segnate, una manciata di puntini sparsi.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nAggiungo qualche segno: la stazione di trasporto di poco fa, e l'accampamento della legione del Re dei Nachzehrer.",block = true)]
+[Sticker(id="st1", multi = true, text="\nSono tutti posti in cui, con lo stesso sistema, è stato “piazzato” qualcosa.",block = true)]
+[Sticker(id="st1", multi = true, text="\nDeve esserci un legame tra loro.",block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="Scorro i nomi sulla mappa: colline, valli, boschetti e qualche stagno di modeste dimensioni.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nForse c'è qualcosa che li accomuna? Una qualche particolarità geografica?",block = true)]
+[Sticker(id="st1", multi = true, text="\nLo sguardo mi si ferma sul nome di un paese: “Brentwood”.",block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[charslot(slot="m",name="avg_4088_hodrer_1#1$1",focus="m")]
+[name="Hoederer"]Ines, hai detto che Rhodes Island ha analizzato le informazioni della torre di comando della guarnigione cittadina, e che ha puntato l'attenzione sui dintorni di un paese chiamato “Brentwood”.
+[charslot]
+[dialog]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Traccio un cerchio intorno a Brentwood.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[charslot(slot="m",name="avg_4087_ines_1#1$1",focus="m")]
+[name="Ines"]L'analisi l'ha fatta Closure. Ha rubato tutti i dati sui trasporti di merci da quando Theresis è entrato in città, nel 1094, e ne ha ricavato una mappa con tutti i percorsi sovrapposti.
+[name="Ines"]Su quella mappa, tutti i paesi intorno a Londinium erano coperti dai registri di transito delle merci.
+[name="Ines"]Dopotutto è la capitale di Victoria: prima della guerra, tutte le bistecche e tutto l'alcol che i cittadini consumavano ogni giorno non spuntavano mica da soli sugli scaffali.
+[charslot(slot="m",name="avg_4087_ines_1#14$1",focus="m")]
+[name="Ines"]Questo paese, invece… “Brentwood”, era un vuoto che saltava all'occhio. Pochissimi transiti registrati, e quei pochi concentrati quasi tutti tra il 1094 e il 1095.
+[name="Ines"]È strano. È come se quel paese fosse stato dimenticato. E parliamo del cuore di Victoria.
+[name="Ines"]Allora Rhodes Island aveva ipotizzato che Brentwood potesse essere il punto di partenza della ferrovia sotterranea dei Sarkaz, o lo snodo di una rete nascosta, e che per questo ci fosse una sorta di controllo segreto dei transiti.
+[name="Ines"]Abbiamo appena dimostrato che stazioni di trasporto del genere esistono davvero.
+[charslot(slot="m",name="avg_4087_ines_1#3$1",focus="m")]
+[name="Ines"]Però sappiamo anche che Theresis ha un paio di, hmph, “grandi mani invisibili”, capaci di piazzare le cose dal nulla dove vuole.
+[name="Ines"]Forse dobbiamo riconsiderare il ruolo di Brentwood.
+[charslot(slot="m",name="avg_4088_hodrer_1#1$1",focus="m")]
+[name="Hoederer"]…No.
+[name="Hoederer"]Più ci si avvicina a questo punto, più i cerchi rituali dei Vampiri si fanno fitti.
+[name="Hoederer"]E se uniamo a Brentwood i punti più lontani, le distanze sono più o meno uguali. Possiamo supporre che sia il raggio massimo entro cui riescono a piazzare le cose.
+[charslot(slot="m",name="avg_npc_412_1#8$1",focus="m")]
+[name="W"]Smettila di tirare a indovinare. Lo conosco quel paese, Brentwood: è povero in canna, non ci si può nascondere niente. Quando ci sono passata qualche mese fa, non c'erano nemmeno quattro Sarkaz a bighellonare.
+[name="W"]Magari le carovane non ci passano perché è un mortorio.
+[Dialog]
+[charslot]
+[PlaySound(key="$d_avg_throwstone",volume=1)]
+[PlaySound(key="$d_avg_vallyrck", volume=0.6,delay=0.5)]
+[Delay(time=1)]
+[charslot]
+[dialog]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Annoiata, W mi lancia un sasso.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nÈ proprio di cattivo umore: di solito mi avrebbe tirato l'anello di una granata.",block = true)]
+[Sticker(id="st1", multi = true, text="\nIl sasso rotola un po' sulla mappa e si ferma proprio sul punto che sto esaminando. Sto per spazzarlo via—",block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="Poco oltre Brentwood c'è un gruppetto di colline. Il sasso è caduto proprio in mezzo ai simboli che le rappresentano.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[charslot(slot="m",name="avg_4088_hodrer_1#6$1",focus="m")]
+[name="Hoederer"]…Ah.
+[charslot(slot="m",name="avg_4088_hodrer_1#1$1",focus="m")]
+[name="Hoederer"]Andiamo. Visto che non abbiamo altri indizi, affidarsi al caso non è una cattiva idea.
+[name="Hoederer"]Cominciamo da qui.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Background(image="40_g6_mountaincave", screenadapt="coverall", block=true)]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=0.5)]
+[charslot]
+[dialog]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Il ventre della collina è profondo e nerissimo.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nIn un libro di storia dei Victoriani ho letto una metafora: indagare la storia è come entrare in una grotta come questa e tastare al buio le venature della roccia.",block = true)]
+[Sticker(id="st1", multi = true, text="\nIn realtà non vedi niente: puoi solo affidarti a quelle minime sensazioni al tatto per mettere insieme una risposta approssimativa alla domanda “da dove veniamo”.",block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="Questa terra non è amica della storia.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nLe vene di Originium assimilano quasi tutta la materia organica negli strati del terreno, senza risparmiare nemmeno le ossa.",block = true)]
+[Sticker(id="st1", multi = true, text="\nSpesso gli archeologi riescono a riportare alla luce solo rovine ormai del tutto invase dall'Originium, e si scervellano su qualche frammento di metallo.",block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="Ma per noi è diverso. Noi siamo Sarkaz.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nAbbiamo tanti modi per guardarci indietro. Si dice che le Anime morte che dimorano nella fornace di Kazdel, di tanto in tanto, mormorino delle grandi imprese di qualche Re dei Sarkaz, o della tragica fine di qualche altro.",block = true)]
+[Sticker(id="st1", multi = true, text="\nQuand'ero piccolo, passavo giorno dopo giorno accanto a quella fornace che non si spegne mai, sperando di cogliere anche solo un'eco dal passato.",block = true)]
+[Sticker(id="st1", multi = true, text="\nMa ho sempre sentito soltanto silenzio.",block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Background(image="40_g6_mountaincave", screenadapt="coverall", block=true)]
+[charslot(slot="m",name="avg_4087_ines_1#14$1",focus="m")]
+[Delay(time=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=0.5)]
+[charslot(slot="m",name="avg_4087_ines_1#14$1",focus="m")]
+[name="Ines"]Forse ci hai davvero azzeccato per caso: qui le ombre sono strane.
+[name="Ines"]Dovrei dire caotiche? Eppure sembra che ci sia uno schema.
+[name="Ines"]È come se… una nave ci navigasse in mezzo, e le onde che solleva si sovrapponessero e si scontrassero tra loro, fino a rimescolare tutto.
+[name="Ines"]Più che navigare, sembra… andare alla deriva.
+[charslot(slot="m",name="avg_4088_hodrer_1#4$1",focus="m")]
+[name="Hoederer"]“Alla deriva”.
+[charslot(slot="m",name="avg_4088_hodrer_1#1$1",focus="m")]
+[name="Hoederer"]Una volta ho sentito un vecchio Diαblo al tramonto della vita raccontare una storia: tra i suoi vaneggiamenti spezzati c'era anche questa parola.
+[charslot(slot="m",name="avg_npc_412_1#3$1",focus="m")]
+[name="W"]Che storia?
+[charslot(slot="m",name="avg_4088_hodrer_1#1$1",focus="m")]
+[name="Hoederer"]Una storia di sciagure.
+[charslot(slot="m",name="avg_4088_hodrer_1#9$1",focus="m")]
+[name="Hoederer"]Speriamo che quello che fra poco ci troveremo davanti non sia la cosa di quella storia.
+[name="Hoederer"]Speriamo di non aver già esaurito la fortuna.
+[charslot(slot="m",name="avg_npc_412_1#1$1",focus="m")]
+[name="W"]I mercenari che si credono fortunati sono tutti morti.
+[charslot(slot="m",name="avg_4088_hodrer_1#1$1",focus="m")]
+[name="Hoederer"]E allora, W, tanto per non lasciare niente al caso, tu resti qui a coprirci.
+[name="Hoederer"]Stavolta non siamo qui per combattere: prima di tutto dobbiamo capire che cosa abbiamo davanti.
+[name="Hoederer"]Se le cose si mettono male e dobbiamo ritirarci, tu…
+[charslot(slot="m",name="avg_npc_412_1#7$1",focus="m")]
+[name="W"]Tranquillo, non vi lascerò la porta aperta.
+[name="W"]Studierò per bene l'angolo dell'esplosione, aspetterò che arriviate all'imboccatura con i Vampiri o i Nachzehrer alle calcagna, o magari Theresis in persona, con la luce ormai a un passo, e poi—
+[charslot(slot="m",name="avg_npc_412_1#10$1",focus="m")]
+[name="W"]Bum!
+[name="W"]E diventerai un personaggio di quelle storie che ti piacciono tanto, Hoederer!
+[charslot(slot="m",name="avg_4087_ines_1#2$1",focus="m")]
+[name="Ines"]Da sola contro Theresa non ce la fai, W.
+[charslot(slot="m",name="avg_npc_412_1#4$1",focus="m")]
+[name="W"]……
+[charslot(slot="m",name="avg_npc_412_1#13$1",focus="m")]
+[name="W"]Ines.
+[name="W"]Guarda che vi seppellisco qui sul serio.
+[charslot(slot="m",name="avg_4087_ines_1#1$1",focus="m")]
+[name="Ines"]…Hmph. Lo sai benissimo.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Background(image="bg_black", screenadapt="coverall", block=true)]
+[Delay(time=0.5)]
+[PlaySound(key="$d_gen_walk_n",loop=true, channel="hd",volume=0.8)]
+[PlaySound(key="$d_gen_walk_n",loop=true,channel="in",volume=0.4,delay=0.7)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=0.5)]
+[name="Hoederer"]W è capace di far crollare davvero tutta la collina.
+[name="Hoederer"]Sai bene quanto è pazza. Che bisogno c'era di provocarla tirando in ballo Theresa?
+[name="Ines"]Quella sceneggiata che sta facendo è patetica. Preferirei che sapesse cosa vuole davvero.
+[name="Ines"]Sei rimasto in città per tanto tempo. Se volesse solo sapere la verità, non farebbe prima a chiederla a te?
+[name="Ines"]Ti ha mai chiesto qualcosa tipo “quella Theresa è vera o falsa”?
+[name="Hoederer"]……
+[name="Ines"]Nemmeno a me l'ha mai chiesto. Visto? Non è cresciuta per niente.
+[name="Ines"]O va da quella “Theresa” a scodinzolare implorando perdono, oppure si prepara ad ammazzarla.
+[name="Ines"]Invece cosa vorrebbe dimostrare comportandosi così? Che sta bene, che è forte?
+[name="Ines"]O sta cercando di convincere sé stessa che non è successo niente, che le basta continuare ad ammazzare gente e piazzare mine come prima, e tutto passerà?
+[name="Ines"]Se W fosse davvero capace di non pensare a niente, andrebbe anche bene. Ma lei… è come una bambina in piedi sul ghiaccio.
+[name="Ines"]Tentenna senza sapere se allungare il piede, fa qualche passo avanti e poi torna indietro, e alla fine resta lì ferma a guardarsi intorno, persa in una malinconia inutile.
+[name="Hoederer"]Io tutto questo non l'ho notato.
+[name="Ines"]…Non raccontare balle. È che non vuoi grane.
+[name="Hoederer"]Non sapevo che ti stesse così a cuore.
+[name="Ines"]A cuore mi sto io. Non voglio che mi faccia ammazzare.
+[name="Hoederer"]Sul serio, Ines, hai mai pensato di tornare a Kazdel?
+[name="Ines"]Ah! Pensi che sia d'intralcio al vostro grande piano?
+[name="Hoederer"]No. È solo che ogni tanto penso che io e W abbiamo un motivo per restare su questo campo di battaglia.
+[name="Hoederer"]E tu?
+[name="Ines"]…Ce l'ho anch'io.
+[Dialog]
+[stopSound(channel="hd", fadetime=0.5)]
+[stopSound(channel="in", fadetime=0.5)]
+[Delay(time=0.5)]
+[PlaySound(key="$d_avg_runstop", volume=1)]
+[Delay(time=1)]
+[name="Ines"]Ci siamo.
+[Dialog]
+[stopmusic(fadetime=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Background(image="43_g5_spinestops", screenadapt="coverall", block=true)]
+[Delay(time=1)]
+[PlayMusic(intro="$mist_intro", key="$mist_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3.5, block=true)]
+[Delay(time=1)]
+[charslot(slot="l",name="avg_4088_hodrer_1#1$1",duration=0.7)]
+[charslot(slot="r",name="avg_4087_ines_1#7$1",duration=0.7)]
+[Delay(time=1)]
+[charslot(slot="r",name="avg_4087_ines_1#7$1",focus="r")]
+[name="Ines"]Siamo… dentro la collina.
+[name="Ines"]Hanno scavato tutta la collina?
+[charslot(slot="l",name="avg_4088_hodrer_1#1$1",focus="l")]
+[name="Hoederer"]Così il piano di W di farla saltare filerà ancora più liscio.
+[charslot(slot="r",name="avg_4087_ines_1#7$1",focus="r")]
+[name="Ines"]Questi binari, e un impianto di carico e scarico di queste dimensioni.
+[charslot(slot="r",name="avg_4087_ines_1#9$1",focus="r")]
+[name="Ines"]È roba grossa.
+[Dialog]
+[charslot(slot="r",name="avg_4087_ines_1#9$1",focus="n")]
+[PlaySound(key="$d_avg_walkfast", volume=0.3)]
+[Delay(time=1)]
+[charslot(slot="l",name="avg_4088_hodrer_1#7$1",focus="l")]
+[name="Hoederer"]Al riparo.
+[Dialog]
+[charslot(slot="l",name="avg_4088_hodrer_1#7$1",focus="all")]
+[Delay(time=0.2)]
+[charslot(duration=0.3)]
+[Delay(time=1)]
+[charslot(slot="l",name="avg_npc_053",duration=0.7)]
+[charslot(slot="r",name="avg_npc_054",duration=0.7)]
+[Delay(time=1)]
+[charslot(slot="l",name="avg_npc_053",focus="l")]
+[name="Operaio sarkaz stanco"]Quand'è il prossimo giro?
+[charslot(slot="r",name="avg_npc_054",focus="r")]
+[name="Operaio sarkaz taciturno"]Tra poco.
+[name="Operaio sarkaz taciturno"]È sempre puntuale.
+[charslot(slot="l",name="avg_npc_053",focus="l")]
+[name="Operaio sarkaz stanco"]Uff, dovevo chiedere il trasferimento al comandante. Preferirei andare là fuori ad ammazzare Victoriani.
+[charslot(slot="r",name="avg_npc_054",focus="r")]
+[name="Operaio sarkaz taciturno"]Tu non sai combattere.
+[charslot(slot="l",name="avg_npc_053",focus="l")]
+[name="Operaio sarkaz stanco"]Non c'è bisogno che me lo ricordi! È che qui… è troppo opprimente.
+[name="Operaio sarkaz stanco"]Tutti i giorni vedo quelle visioni, quella roba che non capisci se è vera o falsa.
+[name="Operaio sarkaz stanco"]Questo posto è come… un vortice che continua a sputare spazzatura da altri tempi e altri luoghi.
+[name="Operaio sarkaz stanco"]Meno male che Ulšulah è una brava persona: non ci rompe le scatole per ogni sciocchezza e non si inventa di tutto per farci vedere chi comanda.
+[name="Operaio sarkaz stanco"]Ho sentito dire che è la più giovane ad avere il grado di maggiore in tutta la Commissione Militare. È vero?
+[charslot(slot="r",name="avg_npc_054",focus="r")]
+[name="Operaio sarkaz taciturno"]Non fa parte delle Corti. Non andrà lontano.
+[charslot(slot="l",name="avg_npc_053",focus="l")]
+[name="Operaio sarkaz stanco"]Nemmeno Sua Altezza Theresa e il Reggente sono Sarkaz purosangue.
+[name="Operaio sarkaz stanco"]Tsk, le Corti, e allora? Forse Kazdel ce l'hanno conquistata quei vecchi patriarchi che fanno comunella per tenersi al caldo?
+[charslot(slot="r",name="avg_npc_054",focus="r")]
+[name="Operaio sarkaz taciturno"]Però sono i più forti.
+[charslot(slot="l",name="avg_npc_053",focus="l")]
+[name="Operaio sarkaz stanco"]Questo perché…
+[charslot(slot="r",name="avg_npc_054",focus="r")]
+[name="Operaio sarkaz taciturno"]Basta, è quasi ora.
+[name="Operaio sarkaz taciturno"]Vai ad aspettare vicino alla macchina e preparati a caricare.
+[Dialog]
+[PlaySound(key="$d_gen_soldiersrun",volume=0.8)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[charslot]
+[Background(image="43_g5_spinestops", screenadapt="coverall", block=true)]
+[Delay(time=2)]
+[PlayMusic(intro="$mist_intro", key="$mist_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=0.5)]
+[charslot(slot="l",name="avg_4088_hodrer_1#7$1",focus="r")]
+[charslot(slot="r",name="avg_4087_ines_1#7$1",focus="r")]
+[name="Ines"]…Hai sentito il nome che hanno detto?
+[charslot(slot="l",name="avg_4088_hodrer_1#7$1",focus="l")]
+[name="Hoederer"]Ulšulah.
+[charslot(slot="r",name="avg_4087_ines_1#7$1",focus="r")]
+[name="Ines"]Possibile che…
+[charslot(slot="l",name="avg_4088_hodrer_1#7$1",focus="l")]
+[name="Hoederer"]Non è detto che sia chi pensiamo. I nomi dei Sarkaz comuni o sono semplici nomi in codice, o sono presi da qualche storia di eroi.
+[name="Hoederer"]Ulšulah Rubatempo, Ulšulah della Serratura e della Chiave. È una leggenda sarkaz su un Feranmut: non c'è da stupirsi se qualcuno ne prende il nome.
+[charslot(slot="l",name="avg_4088_hodrer_1#4$1",focus="l")]
+[name="Hoederer"]…Aspetta. Ulšulah… Rubatempo?
+[charslot(slot="r",name="avg_4087_ines_1#14$1",focus="r")]
+[name="Ines"]E il tuo nome, “Hoederer”, da dove viene?
+[charslot(slot="l",name="avg_4088_hodrer_1#1$1",focus="l")]
+[name="Hoederer"]Da nessuna parte.
+[charslot(slot="r",name="avg_4087_ines_1#3$1",focus="r")]
+[name="Ines"]Heh.
+[Dialog]
+[charslot(slot="r",name="avg_4087_ines_1#3$1",focus="n")]
+[PlaySound(key="$bigbell", volume=1)]
+[delay(time=2)]
+[PlaySound(key="$bigbell", volume=1)]
+[delay(time=2)]
+[charslot(slot="l",name="avg_4088_hodrer_1#4$1",focus="l")]
+[name="Hoederer"]Sono campane.
+[charslot(slot="r",name="avg_4087_ines_1#6$1",focus="r")]
+[name="Ines"]Aspetta, guarda laggiù…
+[name="Ines"]Che cos'è, quello?
+[Dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Background(image="bg_black", screenadapt="coverall", block=true)]
+[Delay(time=0.5)]
+[PlaySound(key="$d_avg_erthshkng",loop=true,channel="sk",volume=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=0.5)]
+[charslot]
+[dialog]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Che cos'era?", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nLa collina trema…",block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Dialog]
+[StopSound(channel="sk", fadetime=3)]
+[Delay(time=1)]
+[charslot]
+[dialog]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="No, è lo spazio a tremare.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[skipnode(mode="nofirstskip")]
+[Sticker(id="st1")]
+[interlude(channel = 2,clear = true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Background(image="bg_black", screenadapt="coverall", block=true)]
+[Dialog]
+[Character]
+[theater(mode=true)]
+[Video(res="video/main_13/main_13_01.mp4")]
+[Dialog]
+[theater(mode=false)]
+[skipnode(mode="skip")]
+[Delay(time=2)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Background(image="bg_black", screenadapt="coverall", block=true)]
+[Image(image="43_i10", screenadapt="coverall",fadetime=0, xScale=1.8, yScale=1.8, x=-500, y=130)]
+[Delay(time=1)]
+[ImageTween(image="43_i10", fadetime=0.5, xScaleFrom=1.8, yScaleFrom=1.8, xScaleTo=1.8, yScaleTo=1.8, xTo=-400, yTo=50, duration=30)]
+[playMusic(intro="$stranger_intro", key="$stranger_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=4, block=true)]
+[bgeffect]
+[Delay(time=2)]
+[charslot]
+[dialog]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Per un istante, davanti ai miei occhi affiorano immagini innumerevoli.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="Imperatori obesi si sfaldano nei loro palazzi; antiche stirpi di sangue si tagliano i polsi per nutrire i neonati.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nLe fiamme dei Diαblo prosciugano l'ambra; ai piedi di un'immensa città di bronzo, demoni dalle corna di cervo strisciano a terra e offrono legno di salice coperto di tagli.",block = true)]
+[Sticker(id="st1", multi = true, text="\nUn unico nodo cade dal nulla e subito si divide in fili innumerevoli; un mostro dalla pelle rossa si spezza le corna aguzze e se le pianta nel petto.",block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Dialog]
+[Delay(time=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Image(image="43_i10", screenadapt="coverall",fadetime=0, xScale=1.8, yScale=1.8, x=-100, y=50)]
+[Delay(time=1)]
+[ImageTween(image="43_i10", fadetime=0.5, xScaleFrom=1.8, yScaleFrom=1.8, xScaleTo=1.8, yScaleTo=1.8, xTo=0, yTo=-30, duration=30)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[Delay(time=2)]
+[charslot]
+[dialog]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="I frammenti confusi si ricompongono, e vedo una città lontana.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nCalma, serena, non ancora montata su ruote, non ancora intrisa d'invidia e d'odio. È così bella che, perfino in una visione, sembra fuori posto, del tutto assurda.",block = true)]
+[Sticker(id="st1", multi = true, text="\nÈ Kazdel. Ne sono convinto senza alcuna ragione: quella è Kazdel. La mia casa, in un'epoca della storia, una casa che non esiste più.",block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="Vorrei andare laggiù, entrarci. Vorrei… vedere che vita facevamo un tempo.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Dialog]
+[Delay(time=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Image(image="43_i10", screenadapt="coverall",fadetime=0, xScale=1.8, yScale=1.8, x=400, y=-50)]
+[Delay(time=1)]
+[ImageTween(image="43_i10", fadetime=0.5, xScaleFrom=1.8, yScaleFrom=1.8, xScaleTo=1.8, yScaleTo=1.8, xTo=500, yTo=-130, duration=30)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[Delay(time=2)]
+[charslot]
+[dialog]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Alzo un piede, ma alla fine lo riappoggio dov'era. Resto solo a guardarla in silenzio.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nFinché tutto non torna al silenzio.",block = true)]
+[Sticker(id="st1", multi = true, text="\nFinché—",block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Image]
+[Delay(time=1)]
+[charslot]
+[Image(image="43_i10",screenadapt="coverall",fadetime=0,block=true)]
+[Delay(time=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]
+[charslot]
+[dialog]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Una creatura miserevole, ridotta a nude ossa, ondeggia piano il corpo.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nI suoi fasci nervosi si allungano e trascinano enormi container.",block = true)]
+[Sticker(id="st1", multi = true, text="\nVaga davvero per questi luoghi. Non è ancora morta.",block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Dialog]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[image]
+[charslot]
+[Delay(time=0.5)]
+[Background(image="43_g4_spinestops_ex", screenadapt="coverall", block=true)]
+[charslot(slot="l",name="avg_4088_hodrer_1#4$1")]
+[charslot(slot="r",name="avg_4087_ines_1#7$1")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=0.5)]
+[charslot(slot="r",name="avg_4087_ines_1#7$1",focus="r")]
+[name="Ines"]Questa è… la “nave da trasporto”?
+[name="Ines"]Con queste dimensioni… Theresis nascondeva una cosa del genere…
+[charslot(slot="l",name="avg_4088_hodrer_1#4$1",focus="l")]
+[name="Hoederer"]Allora è davvero così…?
+[name="Hoederer"]Ulšulah… Rubatempo.
+[stopmusic(fadetime=3)]
+[Dialog]
+[charslot]
+[Delay(time=0.2)]
+[PlaySound(key="$d_avg_walk_stage",channel="n",loop=false)]
+[stopsound(channel="n",fadetime=2)]
+[charslot(slot="m",name="avg_npc_1067_1#1$1",bstart=0.2,bend=0.7,duration=1)]
+[Delay(time=2)]
+[charslot(slot="m",name="avg_npc_1067_1#1$1",bstart=0.2,bend=0.7,focus="m")]
+[name="？？？"]Che coincidenza, eh?
+[name="？？？"]Nella leggenda di Ulšulah, Kazdel fu attaccata da un Feranmut capace di rallentare tutto ciò che si ha davanti agli occhi e di scrutare il passato attraverso la nebbia.
+[name="？？？"]Alla fine l'eroe Ulšulah attraversò innumerevoli passati e trasse in salvo la sua gente, smarrita nelle illusioni del tempo e dello spazio.
+[name="？？？"]Chi l'avrebbe detto che io, che ho preso questo nome a caso, un giorno avrei visto quella leggenda con i miei occhi?
+[Dialog]
+[playMusic(intro="$nervous_intro", key="$nervous_loop", volume=0.6)]
+[charslot(slot = "m", name = "avg_npc_1067_1#1$1",bstart=0.2,bend=0.7,focus="m")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=false)]
+[delay(time=1)]
+[charslot(slot = "l", name = "avg_npc_1067_1#1$1",posfrom = "0,0", posto = "200,0",focus="n")]
+[charslot(slot = "m", name = "avg_npc_1067_1#1$1",bstart=0,bend=0,duration=2,focus="m")]
+[delay(time=2)]
+[charslot(slot = "m", name = "avg_npc_1067_1#8$1",focus="m")]
+[name="？？？"]Le tue corna limate sono sempre più convincenti, Ines. Quasi ti scambierei per una Sarkaz fatta e finita.
+[charslot]
+[charslot(slot="m",name="avg_4088_hodrer_1#7$1",focus="m")]
+[name="Hoederer"]Ulšulah.
+[charslot(slot = "m", name = "avg_npc_1067_1#8$1",focus="m")]
+[name="Ulšulah"]Hoederer, hai davvero cuore di deludere il generale Manfred?
+[name="Ulšulah"]Quando ho sentito quelle voci, ho capito subito che non avresti torto un capello a Ines. Ma il mio lavoro è riservato, e non ho mai potuto venire di persona a Londinium a trovarvi.
+[charslot(slot="m",name="avg_4087_ines_1#3$1",focus="m")]
+[name="Ines"]Hmph, non eri l'erede designata dello Scar Market? E invece, a sentire loro, fai già da un pezzo l'autista di questo mucchio d'ossa?
+[name="Ines"]Recitare la parte dell'eroe della leggenda ti fa venire tutta questa voglia di rischiare la pelle?
+[charslot(slot = "m", name = "avg_npc_1067_1#8$1",focus="m")]
+[name="Ulšulah"]Le cose antiche non sono più così affascinanti.
+[name="Ulšulah"]Solo una sciocca nostalgica continuerebbe a usare questo nome.
+[charslot(slot="m",name="avg_4088_hodrer_1#7$1",focus="m")]
+[name="Hoederer"]Potresti cambiartelo un'altra volta.
+[charslot(slot = "m", name = "avg_npc_1067_1#8$1",focus="m")]
+[name="Ulšulah"]E allora i vecchi amici che si fanno tanta strada per rivedermi come farebbero a trovarmi?
+[name="Ulšulah"]Allora, beviamo qualcosa insieme?
+[Dialog]
+[charslot(slot="m",name="avg_4087_ines_1#1$1",focus="m")]
+[PlaySound(key="$d_avg_drawsword")]
+[PlaySound(key="$d_avg_exsheath",delay=0.5)]
+[delay(time=1)]
+[name="Ines"]Mi ricordo che una volta non toccavi una goccia d'alcol.
+[charslot(slot = "m", name = "avg_npc_1067_1#2$1",focus="m")]
+[name="Ulšulah"]Una volta, eh… una volta.
+[charslot(slot = "m", name = "avg_npc_1067_1#1$1",focus="m")]
+[name="Ulšulah"]E una volta tu non mi avresti agitato una lama in faccia, Ines.
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=2)]
+[charslot]
+[Image]

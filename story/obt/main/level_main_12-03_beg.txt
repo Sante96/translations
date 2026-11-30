@@ -1,0 +1,424 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="21_G7_decisivebattlealley_d",screenadapt="showall")]
+[Delay(time=1)]
+[PlayMusic(intro="$m_dia_street_intro", key="$m_dia_street_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[charslot(slot="m",name="avg_npc_867_1#1$1",duration=0.7)]
+[Delay(time=1)]
+[charslot(slot="m",name="avg_npc_867_1#1$1",focus="m")]
+[name="‘Cappello Grigio’"]Una risposta rapida, Dottore di Rhodes Island.
+[name="‘Cappello Grigio’"]La posizione di un luogo sicuro è stata inviata al terminale di Alexandrina: attendete lì. Non posso garantire la vostra sicurezza per qualsiasi iniziativa al di fuori di quanto stabilito.
+[charslot(slot="m",name="avg_npc_407_1#5$1",focus="m")]
+[name="Siege"]Il terminale? Quando…?!
+[charslot(slot="m",name="avg_npc_867_1#1$1",focus="m")]
+[name="‘Cappello Grigio’"]Tra voi ci sono dei tipi notevoli, ed è un bene: dovrebbero essere un aiuto per raggiungere il nostro obiettivo comune, non un ostacolo alla nostra collaborazione.
+[name="‘Cappello Grigio’"]Non è così?
+[Dialog]
+[charslot(slot="m",name="avg_npc_867_1#1$1",focus="none")]
+[Decision(options="Non dipende soltanto da noi.;……;Chiamare collaborazione un ricatto è una tradizione di Victoria?", values="1;2;3")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_npc_867_1#1$1",focus="m")]
+[name="‘Cappello Grigio’"]Naturalmente, la fiducia va costruita poco alla volta.
+[Predicate(references="2")]
+[charslot(slot="m",name="avg_npc_867_1#1$1",focus="m")]
+[name="‘Cappello Grigio’"]Un silenzio prudente. Lo apprezzo.
+[Predicate(references="3")]
+[charslot(slot="m",name="avg_npc_867_1#1$1",focus="m")]
+[name="‘Cappello Grigio’"]Purtroppo, sì.
+[Predicate(references="1;2;3")]
+[charslot(slot="m",name="avg_npc_867_1#1$1",focus="m")]
+[name="‘Cappello Grigio’"]Attendete il prossimo contatto.
+[Dialog]
+[PlaySound(key="$d_avg_walk_stage",channel="n",loop=false)]
+[stopsound(channel="n",fadetime=2.5)]
+[charslot(slot="m",name="avg_npc_867_1#1$1",afrom=1,ato=0,duration=1)]
+[Delay(time=1.5)]
+[charslot]
+[charslot(slot="m",name="avg_npc_395_1#1$1",focus="m")]
+[name="Ascalon"]……
+[name="Ascalon"]Dottore, devo mettermi in contatto con Closure: bisogna rivalutare la sicurezza delle comunicazioni di Rhodes Island. Nel frattempo, mantenete il silenzio radio.
+[charslot(slot="m",name="avg_npc_395_1#7$1",focus="m")]
+[name="Ascalon"]E naturalmente anche… sistemare le pratiche per la sosta della nave madre in territorio di Victoria.
+[Dialog]
+[charslot(slot="m",name="avg_npc_395_1#7$1",afrom=1,ato=0,duration=0.5)]
+[Delay(time=1)]
+[charslot]
+[charslot(slot="m",name="avg_npc_394_1#21$1",focus="m")]
+[name="Amiya"]Grazie, signorina Ines.
+[Dialog]
+[charslot]
+[Decision(options="Ciao, Ines. È la prima volta che ci incontriamo?", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_4087_ines_1#1$1",focus="m")]
+[name="Ines"]Temo di no.
+[Dialog]
+[charslot(slot="m",name="avg_4087_ines_1#1$1",focus="none")]
+[Decision(options="Ho perso un po'… di memoria.", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_4087_ines_1#1$1",focus="m")]
+[name="Ines"]…Lo so.
+[name="Ines"]Per questa versione di te, è il primo incontro.
+[charslot(slot="m",name="avg_4087_ines_1#14$1",focus="m")]
+[name="Ines"]Hai davvero… perso la memoria? O anche questo fa parte di un tuo piano?
+[Dialog]
+[charslot(slot="m",name="avg_4087_ines_1#14$1",focus="none")]
+[Decision(options="Ho dimenticato davvero molte cose.;……;Tu che ne pensi?", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[charslot(slot="m",name="avg_4087_ines_1#14$1",focus="m")]
+[name="Ines"]……
+[charslot(slot="m",name="avg_4087_ines_1#1$1",focus="m")]
+[name="Ines"]Non giudico mai alla leggera, Dr. {@nickname}. Sento che in te c'è stato davvero qualche… cambiamento.
+[name="Ines"]Avremo ancora molto tempo da passare insieme.
+[name="Ines"]Più che ascoltare le dichiarazioni a parole, preferisco vedere con i miei occhi.
+[charslot(slot="m",name="avg_npc_394_1#18$1",focus="m")]
+[name="Amiya"]Signorina Ines, nei confronti del Dottore…
+[charslot(slot="m",name="avg_4087_ines_1#11$1",focus="m")]
+[name="Ines"]Tranquilla, Amiya, terrò a bada i miei pregiudizi.
+[charslot(slot="m",name="avg_4087_ines_1#1$1",focus="m")]
+[name="Ines"]Per ora.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="27_g7_subway", screenadapt="coverall", block=true)]
+[charslot(slot="l",name="avg_npc_229_1#1")]
+[charslot(slot="r",name="avg_npc_398_1#1$1")]
+[delay(time=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=0.5)]
+[charslot(slot="r",name="avg_npc_398_1#1$1",focus="r")]
+[name="Combattente del Corpo di Autosalvezza"]L'evacuazione è quasi completata!
+[charslot(slot="l",name="avg_npc_229_1#6",focus="l")]
+[name="Horn"]Bene, dobbiamo andarcene anche noi.
+[Dialog]
+[charslot]
+[charslot(slot="m",name="avg_npc_650_1#3$1",focus="m")]
+[delay(time=0.2)]
+[PlaySound(key="$e_skill_ignite_cast", volume=0.6)]
+[PlaySound(key="$p_aoe_nmag_h", volume=1,delay=0.6)]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0.1, block=true)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.2, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.3, block=true)]
+[Delay(time=0.2)]
+[musicvolume(volume=0, fadetime=0.5)]
+[Dialog]
+[charslot]
+[charslot(slot="l",name="avg_npc_419_1#1$1",focus="all")]
+[charslot(slot="r",name="avg_npc_419_1#1$1",focus="all")]
+[delay(time=0.2)]
+[PlaySound(key="$bodyfalldown1", volume=1)]
+[CameraShake(duration=1, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[charslot(slot="l",name="avg_npc_419_1#1$1",afrom=1,ato=0,duration=0.5)]
+[charslot(slot="r",name="avg_npc_419_1#1$1",afrom=1,ato=0,duration=0.5)]
+[Delay(time=1.5)]
+[musicvolume(volume=0.6, fadetime=1)]
+[charslot]
+[charslot(slot="m",name="avg_npc_414_1#1$1",focus="m")]
+[name="Robben"]Quel Sarkaz di Rhodes Island… si chiama Logos?
+[charslot(slot="m",name="avg_npc_229_1#1",focus="m")]
+[name="Horn"]Pensavo che, dopo aver combattuto così a lungo al fianco del signor Misery, niente del modo di combattere di Rhodes Island potesse più stupirci.
+[charslot(slot="m",name="avg_npc_414_1#1$1",focus="m")]
+[name="Robben"]Già. Chiunque sia quel signor Logos, i suoi incantesimi ci hanno aiutato parecchio.
+[charslot(slot="m",name="avg_npc_398_1#1$1",focus="m")]
+[name="Combattente del Corpo di Autosalvezza"]…Ah, e poi è bravissimo a freccette.
+[name="Combattente del Corpo di Autosalvezza"]Ho avuto l'onore di sfidarlo qualche volta: la sua mira è spaventosa quasi quanto le sue Arti.
+[Dialog]
+[charslot]
+[PlaySound(key="$d_gen_walk_n", volume=0.6)]
+[charslot(slot="m",name="avg_npc_650_1#1$1",duration=1)]
+[delay(time=2.5)]
+[charslot(slot="m",name="avg_npc_650_1#1$1",focus="m")]
+[name="Logos"]…È solo qualche trucchetto che mi ha insegnato un amico.
+[name="Logos"]Quel tipo non mi batte nelle gare di scivolata sugli sgabelli, ma a freccette… non se la cava male.
+[name="Logos"]Signora Horn, per ora le truppe sarkaz si sono ritirate. Approfittiamone.
+[charslot(slot="m",name="avg_npc_229_1#1",focus="m")]
+[name="Horn"]Secondo il piano, Rhodes Island e il Corpo di Autosalvezza seguiranno la linea di rifornimento fino al punto di partenza di quella via di trasporto, vicino a una cittadina chiamata Brentwood, e cercheranno di allestire una nuova casa sicura.
+[name="Horn"]Li raggiungeremo lì.
+[name="Horn"]Suggerisco di sfondare in direzione delle mura. Il distretto di Norport è stato staccato, e anche se i Sarkaz hanno richiuso le mura, non hanno ancora fatto in tempo a costruire una nuova piattaforma per riempire il vuoto.
+[name="Horn"]Quelle strutture sotterranee rimaste allo scoperto ci torneranno utili.
+[Dialog]
+[charslot]
+[stopmusic(fadetime=1)]
+[PlaySound(key="$d_avg_runstop", volume=1)]
+[charslot(slot="m",name="avg_npc_657_1#1$1",posfrom="200,0",posto="0,0",afrom=0,ato=1,duration=1,isblock=true)]
+[Delay(time=0.5)]
+[charslot(slot="m",name="avg_npc_657_1#1$1",posfrom="0,0",posto="-300,0",duration=0.7)]
+[charslot(slot="m",name="avg_npc_657_1#1$1",afrom=1,ato=0,duration=0.4,isblock=true)]
+[Delay(time=1)]
+[Dialog]
+[charslot]
+[PlayMusic(intro="$mist_intro", key="$mist_loop", volume=0.6)]
+[charslot(slot="m",name="avg_npc_650_1#4$1",focus="m")]
+[name="Logos"]……
+[charslot(slot="m",name="avg_npc_650_1#3$1",focus="m")]
+[name="Logos"]A quanto pare, ho ritrovato un'altra vecchia conoscenza.
+[charslot(slot="m",name="avg_npc_398_1#1$1",focus="m")]
+[name="Combattente del Corpo di Autosalvezza"]È l'amico che ti ha insegnato le freccette?
+[charslot(slot="m",name="avg_npc_650_1#3$1",focus="m")]
+[name="Logos"]Purtroppo no.
+[name="Logos"]A differenza di questa vecchia conoscenza, i miei amici sono rimasti sé stessi fino alla morte.
+[name="Logos"]Signori, temo di avere ancora qualche faccenda da sbrigare in città. La signora Horn è in grado di portarvi fuori da Londinium, e il mio collega Misery vi darà man forte, se sarà necessario.
+[charslot(slot="m",name="avg_npc_229_1#1",focus="m")]
+[name="Horn"]…Ho capito.
+[name="Horn"]Tutti quanti, restate nascosti e seguitemi.
+[Dialog]
+[playsound(key="$d_gen_soldiersrun",volume=0.7)]
+[charslot(slot="m",name="avg_npc_229_1#1",afrom=1,ato=0,duration=1)]
+[Delay(time=1.5)]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Background(image="27_g7_subway", screenadapt="coverall", block=true)]
+[charslot(slot="l",name="avg_npc_650_1#1$1")]
+[charslot(slot="r",name="avg_npc_657_1#8$1")]
+[delay(time=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=0.5)]
+[charslot(slot="l",name="avg_npc_650_1#1$1",focus="l")]
+[name="Logos"]Le vette di un tempo meritano davvero tanto rimpianto? Non c'è niente, nel sangue e nelle lacrime, che debba affascinarti così.
+[charslot(slot="r",name="avg_npc_657_1#8$1",focus="r")]
+[name="‘Molly’"]Lo ammetto, non è che la cosa mi appassioni poi tanto.
+[name="‘Molly’"]Ma se le vette fossero l'unico rifugio rimasto, e la gloria l'unica cosa capace di scaldarci?
+[charslot(slot="l",name="avg_npc_650_1#1$1",focus="l")]
+[name="Logos"]……
+[name="Logos"]Credevo di aver già cacciato abbastanza copie di te.
+[charslot(slot="r",name="avg_npc_657_1#6$1",focus="r")]
+[name="‘Molly’"]Trentuno “Molly”: ti sei dato parecchio da fare, Banshee.
+[charslot(slot="l",name="avg_npc_650_1#2$1",focus="l")]
+[name="Logos"]Eppure ce l'hai fatta: hai aiutato Theresis a smantellare il Corpo di Autosalvezza.
+[charslot(slot="r",name="avg_npc_657_1#6$1",focus="r")]
+[name="‘Molly’"]Solo lavoro.
+[charslot(slot="l",name="avg_npc_650_1#2$1",focus="l")]
+[name="Logos"]…Scardinerò ogni tegola di Londinium per trovare ogni frammento di te nascosto nell'ombra, Damazti.
+[name="Logos"]Continui a rifiutare la possibilità di cambiare. È sempre stata una tua scelta.
+[Dialog]
+[charslot(slot="r",name="avg_npc_657_1#6$1",focus="all")]
+[delay(time=0.2)]
+[charslot(slot="r",name="avg_npc_657_1#6$1",afrom=1,ato=0,duration=0.5)]
+[delay(time=0.5)]
+[playsound(key="$d_avg_humanchange")]
+[charslot(slot="r",name="avg_npc_426_1#1$1",afrom=0,ato=1,duration=1)]
+[delay(time=1)]
+[charslot(slot="r",name="avg_npc_426_1#1$1",focus="r")]
+[name="Sciame di Damazti"]Non sei un po' troppo arrogante, giovane Banshee? Noi conosciamo il mutamento. Veniamo dal mutamento.
+[name="Sciame di Damazti"]Ma il mutamento non è che un mezzo per adattarsi: ogni cambiamento ha il suo fine ultimo.
+[name="Sciame di Damazti"]Prima ancora che i Sarkaz assumessero questo aspetto, noi camminavamo già su questa terra.
+[name="Sciame di Damazti"]Idee, fedi, princìpi, slogan: nulla sfugge all'erosione del tempo.
+[charslot(slot="r",name="avg_npc_426_1#10$1",focus="r")]
+[name="Sciame di Damazti"]Le idee che credi tanto nuove le ha già avute qualcun altro, le vie che credi tanto nobili le ha già percorse qualcun altro.
+[charslot(slot="r",name="avg_npc_426_1#1$1",focus="r")]
+[name="Sciame di Damazti"]E dove sono adesso?
+[name="Sciame di Damazti"]Noi, invece, siamo ancora qui davanti a te.
+[name="Sciame di Damazti"]Ed è questa la prova migliore.
+[Dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="37_g1_glasgowboxinggym", screenadapt="coverall", block=true)]
+[delay(time=0.5)]
+[PlayMusic(key="$normal_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=0.5)]
+[PlaySound(key="$d_avg_punchsp2")]
+[CameraShake(duration=0.3, xstrength=30, ystrength=20, vibrato=30, randomness=90, fadeout=true, block=true)]
+“Bam!”
+[Dialog]
+[PlaySound(key="$d_avg_punchsp1", volume=0.3)]
+[PlaySound(key="$d_avg_punch02", volume=0.4,delay=0.2)]
+[CameraShake(duration=0.6, xstrength=30, ystrength=20, vibrato=30, randomness=90, fadeout=true, block=true)]
+“Bam, bam!”
+[Dialog]
+[charslot(slot="l",name="avg_npc_862_1#11$1",duration=0.7)]
+[charslot(slot="r",name="avg_npc_863_1#1$1",duration=0.7)]
+[Delay(time=1)]
+[charslot(slot="l",name="avg_npc_862_1#11$1",focus="l")]
+[name="Cador"]Fiuuh—
+[charslot(slot="r",name="avg_npc_863_1#1$1",focus="r")]
+[name="Baird"]Dovresti risparmiare le forze, Cador. Hai già mangiato abbastanza.
+[name="Baird"]Delphine si è già lamentata più volte di quanto mangi. Adesso non è più come prima.
+[charslot(slot="l",name="avg_npc_862_1#1$1",focus="l")]
+[name="Cador"]Rilassati, Baird, la situazione non è ancora così tragica.
+[name="Cador"]Quei Sarkaz da strapazzo non sono forti come sembrano: ci hanno solo colti alla sprovvista.
+[name="Cador"]Marshall del sindacato dei trasporti è venuto a parlarmi: anche loro hanno radunato un bel po' di gente. Se riusciamo a tirare dentro altre persone, nemmeno quei Sarkaz sono imbattibili.
+[name="Cador"]Come quando le nostre bande si sono alleate per tenere testa agli sbirri.
+[name="Cador"]Un attacco alle spalle, rapido e pulito: “zac, zac”, “bam”!
+[charslot(slot="l",name="avg_npc_862_1#4$1",focus="l")]
+[name="Cador"]Qualche pugno e vanno giù, semplice così.
+[charslot(slot="r",name="avg_npc_863_1#1$1",focus="r")]
+[name="Baird"]L'esercito sarkaz non è fatto di sbirri.
+[charslot(slot="l",name="avg_npc_862_1#11$1",focus="l")]
+[name="Cador"]Lo so, sono forti.
+[name="Cador"]Ma noi non abbiamo paura di versare sangue, non abbiamo paura di sacrificarci! Passeremo sopra i compagni caduti e gli spaccheremo la faccia a pugni—
+[charslot(slot="l",name="avg_npc_862_1#1$1",focus="l")]
+[name="Cador"]Proprio come dice il nome della palestra: “Spaccamascelle”!
+[name="Cador"]Io e Marshall ci abbiamo ragionato su: vinceremo di sicuro!
+[charslot(slot="r",name="avg_npc_863_1#9$1",focus="r")]
+[name="Baird"]Come in quei filmacci di Lungmen che collezioni, eh?
+[charslot(slot="l",name="avg_npc_862_1#10$1",focus="l")]
+[name="Cador"]Dico sul serio. Mi sono fatto le ossa per le strade di Norport quasi quanto te.
+[name="Cador"]Dobbiamo trovarci una via d'uscita da soli, come abbiamo sempre fatto.
+[name="Cador"]Quella vostra Siege, allora, se n'è andata dalla banda Glasgow così, su due piedi, e i nostri territori sono finiti in mano ad altri. Siamo stati io e te a fare i salti mortali per rimetterci in piedi qui.
+[charslot(slot="l",name="avg_npc_862_1#1$1",focus="l")]
+[name="Cador"]Adesso non è diverso da allora: restiamo uniti, ci prepariamo e li stendiamo. È sempre andata così, per noi.
+[name="Cador"]Qualunque cosa succeda là fuori, la strada ha sempre i suoi metodi.
+[charslot(slot="l",name="avg_npc_862_1#11$1",focus="l")]
+[name="Cador"]Adesso basta solo trovare il momento giusto…
+[Dialog]
+[stopmusic(fadetime=1.5)]
+[charslot(slot="l",name="avg_npc_862_1#11$1",focus="none")]
+[PlaySound(key="$d_avg_knockdoorfast", volume=0.5)]
+[Delay(time=1.5)]
+[charslot(slot="r",name="avg_npc_863_1#9$1",focus="r")]
+[name="Baird"]Sembra che Delphine e gli altri siano tornati.
+[Dialog]
+[charslot]
+[PlaySound(key="$dooropenquite", volume=1)]
+[delay(time=1)]
+[charslot(slot="l",name="avg_npc_866_1#6$1",duration=0.7)]
+[charslot(slot="r",name="avg_npc_177",duration=0.7)]
+[Delay(time=1)]
+[charslot(slot="l",name="avg_npc_866_1#6$1",focus="l")]
+[name="Delphine"]……
+[Dialog]
+[charslot]
+[charslot(slot="m",name="avg_npc_862_1#1$1",focus="m")]
+[name="Cador"]Ol' Baldy Per si è convinto? Anche con la situazione che c'è, gli abbiamo offerto un prezzo bello alto, dovrebbe—
+[charslot(slot="m",name="avg_npc_862_1#5$1",focus="m")]
+[name="Cador"]Che succede? Questo è… sangue?
+[playMusic(intro="$calamity_intro", key="$calamity_loop", volume=0.6)]
+[charslot(slot="m",name="avg_npc_866_1#6$1",focus="m")]
+[name="Delphine"]Ol' Baldy Per è morto.
+[charslot(slot="m",name="avg_npc_862_1#5$1",focus="m")]
+[name="Cador"]！
+[charslot(slot="m",name="avg_npc_862_1#8$1",focus="m")]
+[name="Cador"]I Sarkaz—
+[charslot(slot="m",name="avg_npc_177",focus="m")]
+[name="Cittadino timoroso"]No, non i Sarkaz! Maledizione, non so chi fossero, quando siamo arrivati al negozio si stavano già azzuffando!
+[name="Cittadino timoroso"]Erano accecati dalla furia! Ho visto con i miei occhi un tizio con un piede di porco che teneva un altro inchiodato a terra, e quel tizio addirittura—
+[CameraShake(duration=0.3, xstrength=12, ystrength=15, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Cittadino timoroso"]Ugh— coff coff coff!
+[charslot(slot="m",name="avg_npc_866_1#6$1",focus="m")]
+[name="Delphine"]La situazione è brutta. Probabilmente qualche vagabondo impazzito dalla fame ha preso di mira il negozio di Per, e quell'idiota teneva ancora il pane in vetrina.
+[name="Delphine"]Il risultato è facile da immaginare.
+[name="Delphine"]Prova a indovinare quanti “vagabondi” del genere ci sono adesso in questo quartiere isolato.
+[charslot(slot="m",name="avg_npc_862_1#12$1",focus="m")]
+[name="Cador"]……
+[charslot(slot="m",name="avg_npc_862_1#8$1",focus="m")]
+[name="Cador"]Maledetti pazzi, qualche roba proibita gli avrà bruciato il cervello!
+[charslot(slot="m",name="avg_npc_866_1#7$1",focus="m")]
+[name="Delphine"]…Quello col piede di porco lo conosco: è un rappresentante di balsami per il pelo della coda, uno che aveva sempre il sorriso stampato in faccia.
+[name="Delphine"]Ho comprato i suoi prodotti qualche volta, mi faceva lo sconto, anche se non erano un granché.
+[charslot(slot="m",name="avg_npc_866_1#6$1",focus="m")]
+[name="Delphine"]Poco fa… l'ho visto con gli occhi iniettati di sangue, il sangue che gli colava dagli angoli della bocca, e quel piede di porco ormai deformato a forza di colpi. Quasi… non l'ho riconosciuto.
+[name="Delphine"]Il panico si sta diffondendo, Cador.
+[charslot(slot="m",name="avg_npc_862_1#12$1",focus="m")]
+[name="Cador"]—Quelli del sindacato dei trasporti me l'avevano detto, che qualche codardo poteva dare di matto, ma com'è possibile…
+[Dialog]
+[charslot]
+[PlaySound(key="$bottlebroken", volume=0.6)]
+[PlaySound(key="$d_avg_glass_break", volume=1,delay=0.4)]
+[PlaySound(key="$d_avg_windowbreak", volume=1,delay=0.9)]
+[CameraShake(duration=1.5, xstrength=15, ystrength=15, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Delay(time=1)]
+[PlaySound(key="$d_avg_knockdoorfast", volume=0.7)]
+[CameraShake(duration=0.5, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Delay(time=1.5)]
+[charslot(slot="m",name="avg_npc_866_1#3$1",focus="m")]
+[name="Delphine"]Bloccate la porta!
+[charslot(slot="m",name="avg_npc_177",focus="m")]
+[name="Cittadino timoroso"]Io, io…
+[charslot(slot="m",name="avg_npc_863_1#7$1",focus="m")]
+[name="Baird"]Che fai lì impalato? Vieni ad aiutare, presto! Cador, spingi qui il divano!
+[charslot(slot="m",name="avg_npc_862_1#7$1",focus="m")]
+[name="Cador"]Bastardi, volete morire? Che *parolaccia di Victoria* volete?
+[charslot(slot="m",name="avg_npc_862_1#7$1",focus="none")]
+[name="Voce dietro la porta"]……
+[charslot(slot="m",name="avg_npc_862_1#7$1",focus="m")]
+[name="Cador"]Sparite, qui dentro c'è ancora gente *parolaccia di Victoria* viva, questo è territorio della banda Glasgow!
+[charslot(slot="m",name="avg_npc_862_1#7$1",focus="none")]
+[name="Voce dietro la porta"]……
+[charslot(slot="m",name="avg_npc_862_1#7$1",focus="m")]
+[name="Cador"]Baird, attenta!
+[Dialog]
+[charslot]
+[PlaySound(key="$d_avg_axeimp", volume=1)]
+[PlaySound(key="$d_avg_doorbreak", volume=1,delay=0.4)]
+[Blocker(a=1, r=0.95, g=0.95, b=0.95, fadetime=0.1, block=true)]
+[CameraShake(duration=1, xstrength=40, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0.3, block=true)]
+[Delay(time=1.2)]
+Un'ascia antincendio apre una fessura nel pesante battente della palestra, e la lama affilata sfiora le punte dei capelli di Baird.
+Qualche capello scende fluttuando.
+[charslot(slot="m",name="avg_npc_862_1#7$1",focus="m")]
+[CameraShake(duration=0.5, xstrength=12, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Cador"]Ho detto che qui dentro c'è ancora gente *parolaccia di Victoria* viva!
+[Dialog]
+[PlaySound(key="$d_avg_woodenladder", volume=0.4)]
+[PlaySound(key="$d_gen_doorclose", volume=0.6,delay=0.3)]
+[CameraShake(duration=0.7, xstrength=20, ystrength=20, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Delay(time=1.2)]
+Cador si appoggia con tutto il peso alla porta e stringe con entrambe le mani la lama che ha trapassato il battente: l'uomo fuori ci prova più volte, ma non riesce a ritirare l'ascia.
+[charslot(slot="m",name="avg_npc_862_1#7$1",focus="m")]
+[name="Cador"]Non mi importa chi sei, sparisci! O questa ascia te la pianto nel cranio! Te lo giuro!
+[charslot(slot="m",name="avg_npc_862_1#7$1",focus="none")]
+[name="Voce dietro la porta"]……
+[Dialog]
+[charslot]
+[PlaySound(key="$gavel1",volume=0.5)]
+[PlaySound(key="$sheildimpact", volume=0.6,delay=0.3)]
+[PlaySound(key="$d_gen_doorclose", volume=0.6,delay=0.8)]
+[CameraShake(duration=1, xstrength=40, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=true)]
+L'ascia ondeggia ancora un po'; dopo qualche pesante calcio contro la porta, chi sta fuori rinuncia, e il rumore confuso dei passi si allontana.
+[Dialog]
+[charslot(slot="m",name="avg_npc_177",focus="m")]
+[name="Cittadino timoroso"]La tua mano… le tue dita…
+[charslot(slot="m",name="avg_npc_862_1#8$1",focus="m")]
+[name="Cador"]……
+[charslot(slot="m",name="avg_npc_862_1#3$1",focus="m")]
+[name="Cador"]Grazie al cielo, in una palestra di boxe le bende non mancano mai.
+[charslot(slot="m",name="avg_npc_862_1#8$1",focus="m")]
+[name="Cador"]Baird, Delphine, dobbiamo rifare l'inventario di tutte le scorte.
+[name="Cador"]Vado a staccare un paio di sacchi per rinforzare il portone.
+[charslot(slot="m",name="avg_npc_177",focus="m")]
+[name="Cittadino timoroso"]Ma… ma questa gente è impazzita?!
+[name="Cittadino timoroso"]Loro… quelli di Norport dovrebbero essere tutti cittadini perbene, più o meno… E la polizia? Di solito sono i più solerti a fare multe!
+[charslot(slot="m",name="avg_npc_862_1#8$1",focus="m")]
+[name="Cador"]Se fossi uno sbirro sfortunato che non ha fatto in tempo a scappare dalla piattaforma, adesso mi chiuderei in casa con l'arma a portata di mano.
+[charslot(slot="m",name="avg_npc_862_1#12$1",focus="m")]
+[name="Cador"]Io… dopo devo tornare al sindacato dei trasporti. La gente che vive qui ascolta ancora Marshall.
+[name="Cador"]Lui… di solito tutti gli danno retta, troverà una soluzione.
+[name="Cador"]Maledizione… maledizione! I Sarkaz sono ancora là fuori, e questa gente ha perso la testa, come possono—
+[Dialog]
+[PlaySound(key="$d_gen_walk_n",volume=0.6)]
+[charslot(slot="m",name="avg_npc_862_1#12$1",afrom=1,ato=0,duration=1)]
+[Delay(time=2)]
+[charslot]
+[charslot(slot="l",name="avg_npc_177",duration=0.5,focus="l")]
+[charslot(slot="r",name="avg_npc_863_1#7$1",duration=0.5,focus="l")]
+[Delay(time=0.6)]
+[charslot(slot="l",name="avg_npc_177",focus="l")]
+[name="Cittadino timoroso"]Noi… cosa facciamo adesso? Cador prima ha detto che bastava aspettare…
+[charslot(slot="r",name="avg_npc_863_1#7$1",focus="r")]
+[name="Baird"]Il momento giusto?
+[name="Baird"]Signor “prossimo accademico”, sai del grande incendio di Norport di quindici anni fa?
+[charslot(slot="l",name="avg_npc_177",focus="l")]
+[name="Cittadino timoroso"]Ah, ne ho sentito parlare, mi pare che fosse al porto…
+[charslot(slot="r",name="avg_npc_863_1#7$1",focus="r")]
+[name="Baird"]Bruciare un intero porto non è poi così difficile.
+[name="Baird"]Un caldo da morire, un magazzino pieno di trucioli e un mozzicone non spento bene bastano a provocare tutto quanto.
+[charslot(slot="r",name="avg_npc_863_1#8$1",focus="r")]
+[name="Baird"]Un incendio così non lo spegne nessuno.
+[name="Baird"]Possiamo solo guardare impotenti mentre tutto va in cenere.
+[Dialog]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=3, block=true)]
+[stopmusic(fadetime=3)]
+[charslot]
+[Image]

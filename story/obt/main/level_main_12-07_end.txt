@@ -1,0 +1,489 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="37_g4_fogblockadestreet_n",screenadapt="showall")]
+[Delay(time=1)]
+[playMusic(intro="$loneliness_intro", key="$loneliness_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[charslot(slot="m",name="avg_npc_407_1#9$1",duration=0.7)]
+[Delay(time=1)]
+[charslot(slot="m",name="avg_npc_407_1#9$1",focus="m")]
+[name="Siege"]……
+[name="Siege"]Qui è cambiato molto.
+[charslot(slot="m",name="avg_npc_867_1#1$1",focus="m")]
+[name="‘Cappello Grigio’"]Rovine, cadaveri, e la polvere di Originium che si alza dai morti.
+[name="‘Cappello Grigio’"]Immagino che Rhodes Island, esperta di oripatia com'è, non abbia bisogno che sia io a preoccuparmi della vostra protezione.
+[charslot(slot="m",name="avg_npc_394_1#11$1",focus="m")]
+[name="Amiya"]Questa guerra continua a generare nuovi infetti… e in una situazione del genere per loro sarà ancora più dura.
+[charslot(slot="m",name="avg_4087_ines_1#13$1",focus="m")]
+[name="Ines"]Sono stati gettati all'improvviso in questo caos, e non si rendono nemmeno conto di quanto sia crudele la caduta: né del dolore della malattia, né delle ferite della guerra…
+[name="Ines"]Ma presto lo capiranno. E lo capiranno il doppio.
+[name="Ines"]Riusciamo tutti a immaginare come si diffonderà il contagio, come marcirà la ferita: la gente morirà smarrita, oppure si unirà nell'odio.
+[charslot(slot="m",name="avg_4087_ines_1#1$1",focus="m")]
+[name="Ines"]Dove porta quell'odio, l'hai già visto, Dottore.
+[Dialog]
+[charslot(slot="m",name="avg_4087_ines_1#1$1",focus="none")]
+[Decision(options="Reunion.", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_4087_ines_1#1$1",focus="m")]
+[name="Ines"]La guerra dà alla gente il pretesto per fare eccezioni. Senza più il velo della vita di tutti i giorni, il risultato potrebbe essere ancora peggiore.
+[charslot(slot="m",name="avg_npc_394_1#7$1",focus="m")]
+[name="Amiya"]Qualunque sia il motivo, dobbiamo fermare Theresis.
+[charslot(slot="m",name="avg_npc_394_1#18$1",focus="m")]
+[name="Amiya"]…E anche Theresa.
+[Dialog]
+[charslot]
+[PlaySound(key="$d_gen_transmissionget",volume=0.6)]
+[delay(time=1)]
+[charslot(slot="m",name="avg_npc_867_1#1$1",focus="m")]
+[name="‘Cappello Grigio’"]…Ricevuto.
+[name="‘Cappello Grigio’"]A quanto pare il nostro viaggio insieme finisce qui, per ora. Il lavoro è così: c'è sempre una montagna di faccende di cui occuparsi.
+[name="‘Cappello Grigio’"]Allora, vi chiedo il permesso di assentarmi per un po'.
+[name="‘Cappello Grigio’"]Mi raccomando, niente pigrizia.
+[Dialog]
+[charslot(slot="m",name="avg_npc_867_1#1$1",afrom=1,ato=0,duration=0.7)]
+[Delay(time=1.5)]
+[charslot]
+[charslot(slot="l",name="avg_npc_405_1#5$1",focus="r")]
+[charslot(slot="r",name="avg_155_tiger_1#10$1",focus="r")]
+[name="Indra"]Quel tipo mi fa… venire la pelle d'oca.
+[name="Indra"]Nemmeno il sergente Whitman, ai suoi tempi, mi faceva venire tanto il voltastomaco.
+[charslot(slot="r",name="avg_155_tiger_1#1$1",focus="r")]
+[name="Indra"]Su, gente, un po' di allegria! Vi do il benvenuto nel territorio della banda Glasgow. O almeno, in quello che era il nostro territorio.
+[charslot(slot="r",name="avg_155_tiger_1#6$1",focus="r")]
+[name="Indra"]Chissà come se l'è cavata Baird con la palestra, da quando ce ne siamo andate…
+[charslot(slot="r",name="avg_155_tiger_1#8$1",focus="r")]
+[name="Indra"]……
+[name="Indra"]Siege, Morgan, perché non dite niente?
+[charslot(slot="l",name="avg_npc_405_1#5$1",focus="l")]
+[name="Morgan"]Io…
+[charslot(slot="l",name="avg_npc_405_1#6$1",focus="l")]
+[name="Morgan"]Indra… mi sa che ho pestato qualcosa…
+[charslot(slot="r",name="avg_155_tiger_1#6$1",focus="r")]
+[name="Indra"]Eh? Non sarà la bestiola di qualcuno che di nuovo, in mezzo alla strada…
+[charslot(slot="r",name="avg_155_tiger_1#5$1",focus="r")]
+[name="Indra"]——
+[name="Indra"]Ma quello cos'è… un…
+[Dialog]
+[charslot]
+[Decision(options="Amiya, non guardare.", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_npc_394_1#11$1",focus="m")]
+[name="Amiya"]……
+[name="Amiya"]L'ho già visto, Dottore. In quelle visioni del passato ho visto situazioni ancora più tragiche di questa.
+[name="Amiya"]Siamo qui proprio perché le cose non arrivino a quel punto.
+[charslot(slot="m",name="avg_npc_394_1#19$1",focus="m")]
+[name="Amiya"]Quel signore con il cappello ci ha portato fin qui e ci ha permesso di agire come vogliamo, al di fuori dell'accordo. Sappiamo bene qual è il suo scopo.
+[name="Amiya"]Sa che non resteremo a guardare, e spera che la gente di qui attribuisca quello che facciamo alla duchessa che serve.
+[charslot(slot="m",name="avg_npc_394_1#17$1",focus="m")]
+[name="Amiya"]Ma non m'importa.
+[name="Amiya"]Non m'importa come voglia usarci lei, non m'importa che tipo di prestigio speri di accumulare.
+[name="Amiya"]Non m'importa se questo influirà sulla gara degli altri duchi per conquistarsi il favore della gente, né cosa li costringerà a fare contro di noi.
+[charslot(slot="m",name="avg_npc_394_1#19$1",focus="m")]
+[name="Amiya"]Semplicemente, non posso restare a guardare.
+[name="Amiya"]Non è la catastrofe di un paese, di una città, di un quartiere qualunque che non ci riguarda.
+[name="Amiya"]Sta succedendo a ogni singola persona in carne e ossa.
+[name="Amiya"]La fiducia è sempre stata fragile, e una volta crollata ricostruirla è ancora più difficile.
+[charslot(slot="m",name="avg_npc_394_1#17$1",focus="m")]
+[name="Amiya"]Presto, Dottore. Ho con me un po' di medicine: non sono molte, ma dobbiamo comunque fare tutto quello che possiamo.
+[Dialog]
+[stopmusic(fadetime=1.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="37_g4_fogblockadestreet_n", screenadapt="coverall", block=true)]
+[charslot(slot="l",name="avg_npc_394_1#19$1")]
+[charslot(slot="r",name="avg_npc_729_1#1$1")]
+[delay(time=0.5)]
+[PlayMusic(intro="$m_dia_street_intro", key="$m_dia_street_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[charslot(slot="r",name="avg_npc_729_1#1$1",focus="r")]
+[name="Cittadino gravemente ferito"]……
+[charslot(slot="l",name="avg_npc_394_1#19$1",focus="l")]
+[name="Amiya"]Ecco, così dovrebbe andare.
+[charslot(slot="l",name="avg_npc_394_1#17$1",focus="l")]
+[name="Amiya"]Mi scusi, non sono un medico vero e proprio: queste sono solo le cure d'emergenza di base.
+[name="Amiya"]Abbiamo stabilizzato i sintomi della sua oripatia ed evitato che le ferite peggiorino. Per ora non possiamo fare altro.
+[name="Amiya"]Ha bisogno di riposo e di nutrirsi bene. Per il resto, dipende dalla fortuna.
+[charslot(slot="l",name="avg_npc_394_1#21$1",focus="l")]
+[name="Amiya"]Vuole che la accompagniamo a casa?
+[charslot(slot="r",name="avg_npc_729_1#1$1",focus="r")]
+[CameraShake(duration=0.5, xstrength=8, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Cittadino gravemente ferito"]No, no, non serve!
+[name="Cittadino gravemente ferito"]Ero solo svenuto per la fame, mi sono addormentato un attimo sul bordo della strada, tutto qui.
+[name="Cittadino gravemente ferito"]Voi… voi che cosa volete? Non ho nient'altro.
+[charslot(slot="l",name="avg_npc_394_1#18$1",focus="l")]
+[name="Amiya"]…Non vogliamo niente.
+[charslot(slot="r",name="avg_npc_729_1#1$1",focus="r")]
+[name="Cittadino gravemente ferito"]N… niente?
+[charslot(slot="l",name="avg_npc_394_1#21$1",focus="l")]
+[name="Amiya"]Torni a casa, signore.
+[Dialog]
+[charslot(slot="l",name="avg_npc_394_1#21$1",focus="all")]
+[delay(time=0.2)]
+[charslot(slot="l",name="avg_npc_394_1#21$1",posfrom="0,0",posto="100,0",afrom=1,ato=1,duration=1)]
+[delay(time=1)]
+[PlaySound(key="$d_avg_cloakmovement", volume=1)]
+[delay(time=1)]
+[charslot(slot="l",name="avg_npc_394_1#21$1",focus="l")]
+[name="Amiya"](Questo è un po' di cibo. Lo nasconda bene, che nessun altro lo veda.)
+[charslot(slot="r",name="avg_npc_729_1#1$1",focus="r")]
+[name="Cittadino gravemente ferito"]Voi, voi…
+[name="Cittadino gravemente ferito"]Va bene, va bene, devo andarmene di qui…
+[charslot(slot="l",name="avg_npc_394_1#21$1",focus="l")]
+[name="Amiya"](È rimasto digiuno troppo a lungo: non mangi troppo in fretta. Prima deve lasciare che il corpo si riprenda piano piano.)
+[charslot(slot="r",name="avg_npc_729_1#1$1",focus="r")]
+[name="Cittadino gravemente ferito"]Ho capito.
+[name="Cittadino gravemente ferito"]…Grazie.
+[Dialog]
+[charslot(slot="r",name="avg_npc_729_1#1$1",focus="all")]
+[delay(time=0.2)]
+[PlaySound(key="$rungeneral", volume=0.6)]
+[charslot(slot="r",name="avg_npc_729_1#1$1",afrom=1,ato=0,duration=1)]
+[delay(time=2)]
+[charslot]
+[charslot(slot="m",name="avg_4087_ines_1#1$1",focus="m")]
+[name="Ines"]Amiya, sono in tanti a tenerci d'occhio.
+[name="Ines"]E la maggior parte non ha buone intenzioni.
+[name="Ines"]Due gruppi stanno già organizzando una mossa: stanno preparando delle bottiglie incendiarie.
+[charslot(slot="m",name="avg_npc_394_1#19$1",focus="m")]
+[name="Amiya"]Lo so.
+[name="Amiya"]Ma allo stesso tempo si sono accorte di noi anche le persone disperate, quelle che si nascondono nel buio, malate e ormai in fin di vita.
+[name="Amiya"]Forse il solo fatto che siamo qui basta già a riaccendere in loro un briciolo di speranza.
+[Dialog]
+[charslot(slot="m",name="avg_npc_394_1#19$1",focus="none")]
+[Decision(options="Dopo un crollo violento, ogni ricostruzione va fatta con estrema cautela.", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_npc_394_1#21$1",focus="m")]
+[name="Amiya"]Sì, Dottore.
+[name="Amiya"]Non ci serve che la gente si fidi di noi: ci serve che… torni a fidarsi gli uni degli altri.
+[charslot(slot="m",name="avg_npc_394_1#19$1",focus="m")]
+[name="Amiya"]È questa la base perché una società torni a funzionare.
+[Dialog]
+[charslot]
+[stopmusic(fadetime=1.5)]
+[PlaySound(key="$rungeneral", volume=0.2)]
+[delay(time=2)]
+[charslot(slot="m",name="avg_4087_ines_1#9$1",focus="m")]
+[name="Ines"]Qualcuno si sta avvicinando.
+[charslot(slot="m",name="avg_npc_407_1#6$2",focus="m")]
+[name="Siege"]Non importa. Io sono qui, e starò davanti a voi.
+[name="Siege"]Questa è la nostra strada, e la strapperemo al caos e all'odio.
+[charslot(slot="m",name="avg_npc_396_1#1$1",focus="m")]
+[name="Dagda"]Chiunque sia, che si faccia avanti.
+[Dialog]
+[charslot]
+[PlaySound(key="$rungeneral", volume=0.6)]
+[delay(time=2)]
+[playMusic(intro="$tense_intro", key="$tense_loop", volume=0.6)]
+[charslot(slot="m",name="avg_npc_396_1#7$1",focus="m")]
+[name="Dagda"]Attenzione, arrivano.
+[Dialog]
+[charslot]
+[charslot(slot="l",name="avg_npc_396_1#1$1",action="jump",posfrom="-200,0",posto="100,0",afrom=0,ato=1,duration=0.2)]
+[charslot(slot="r",name="avg_npc_863_1#7$2",action="jump",posfrom="300,0",posto="-50,0",afrom=0,ato=1,duration=0.2,isblock=true)]
+[CameraShake(duration=0.5, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[PlaySound(key="$knifegore")]
+[PlaySound(key="$swordtsing5", volume=1,delay=0.2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[charslot(slot = "l", action="jump",posfrom="100,0",posto="-50,0",power=5, times=1,afrom=1,ato=1,duration=0.3)]
+[charslot(slot = "r", action="jump",posfrom="-50,0",posto="30,0",power=10, times=1,afrom=1,ato=1,duration=0.6,isblock=true)]
+[delay(time=1)]
+[charslot]
+[charslot(slot="m",name="avg_npc_405_1#11$1",focus="m")]
+[name="Morgan"]Aspetta!
+[charslot(slot="m",name="avg_155_tiger_1#5$1",focus="m")]
+[name="Indra"]Tu sei—
+[Dialog]
+[charslot]
+[charslot(slot="m",name="avg_npc_863_1#7$2",focus="m")]
+[name="Baird"](Non fare tante scene, Hannah, o te le suono sul serio.)
+[name="Baird"](Date troppo nell'occhio. Volete diventare il bersaglio di tutti?)
+[charslot(slot="m",name="avg_npc_863_1#1$2",focus="m")]
+[name="Baird"](Presto, seguitemi.)
+[Dialog]
+[charslot]
+[playsound(key="$d_avg_crowdrun",channel="run")]
+[StopSound(channel="run", fadetime=1.5)]
+[charslot(slot="l",name="avg_npc_416_1#1$1",posfrom="-300,0",posto="0,0",afrom=0,ato=1,duration=1)]
+[charslot(slot="r",name="avg_npc_417_1#1$1",posfrom="300,0",posto="0,0",afrom=0,ato=1,duration=1)]
+[Delay(time=2)]
+[charslot(slot="l",name="avg_npc_416_1#1$1",focus="l")]
+[name="Teppista affamato"]Stanno scappando!
+[charslot(slot="r",name="avg_npc_417_1#1$1",focus="r")]
+[name="Teppista furioso"]Maledizione, quelli della banda Glasgow ci hanno preceduti!
+[charslot(slot="l",name="avg_npc_416_1#1$1",focus="l")]
+[name="Teppista affamato"]Circondateli!
+[Dialog]
+[charslot]
+[PlaySound(key="$d_avg_exsheath",volume=0.6)]
+[charslot(slot="m",name="avg_4087_ines_1#9$1",focus="m")]
+[name="Ines"]Fuori dai piedi.
+[charslot(slot="m",name="avg_npc_407_1#1$1",focus="m")]
+[name="Siege"]Signora Ines, non li attacchi. Non per ora.
+[charslot(slot="m",name="avg_npc_407_1#9$1",focus="m")]
+[name="Siege"]Molti di loro… li conosco. Sono solo impazziti, tormentati dalla paura.
+[charslot(slot="m",name="avg_npc_407_1#1$1",focus="m")]
+[name="Siege"]Non è una ragione per fargliela pagare con la vita.
+[charslot(slot="m",name="avg_npc_863_1#1$1",focus="m")]
+[name="Baird"](Prendete la stradina da cui sgattaiolavamo a giocare a biliardo. La porta è sempre al solito posto.)
+[charslot(slot="m",name="avg_npc_407_1#1$1",focus="m")]
+[name="Siege"](D'accordo.)
+[charslot(slot="m",name="avg_npc_407_1#3$1",focus="m")]
+[name="Siege"](Baird, noi… ci vediamo a casa.)
+[charslot(slot="m",name="avg_npc_407_1#1$1",focus="m")]
+[name="Siege"]Seguitemi!
+[Dialog]
+[PlaySound(key="$rungeneral", volume=0.8)]
+[charslot(slot="m",name="avg_npc_407_1#1$1",afrom=1,ato=0,duration=1)]
+[Delay(time=2)]
+[charslot]
+[charslot(slot="l",name="avg_npc_416_1#1$1",focus="r")]
+[charslot(slot="r",name="avg_npc_417_1#1$1",focus="r")]
+[name="Teppista furioso"]Presto! Muovetevi, non perdeteli di vista!
+[charslot(slot="l",name="avg_npc_416_1#1$1",focus="l")]
+[name="Teppista affamato"]Io… sono giorni che non mangio, non ce la faccio a correre…
+[charslot(slot="r",name="avg_npc_417_1#1$1",focus="r")]
+[name="Teppista furioso"]E allora sparisci, *imprecazione di Victoria*! Se hai fegato vai a mangiarti la carne dei morti, ma non starmi tra i piedi!
+[Dialog]
+[charslot]
+[charslot(slot="m",name="avg_npc_334",duration=0.7)]
+[Delay(time=1)]
+[charslot(slot="m",name="avg_npc_334",focus="m")]
+[name="Red"]……
+[charslot(slot="m",name="avg_npc_417_1#1$1",focus="m")]
+[name="Teppista furioso"]Cerchi rogne?
+[charslot(slot="m",name="avg_npc_334",focus="m")]
+[name="Red"]Chi sono quelli?
+[charslot(slot="m",name="avg_npc_417_1#1$1",focus="m")]
+[name="Teppista furioso"]Eh? E chi vuoi che siano, quei bastardi della banda Glasgow!
+[charslot(slot="m",name="avg_npc_334",focus="m")]
+[name="Red"]La banda Glasgow.
+[charslot(slot="m",name="avg_npc_417_1#1$1",focus="m")]
+[name="Teppista furioso"]Allora, ti unisci a noi o devo farti fuori?
+[Dialog]
+[Blocker(a=0, r=255,g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255,g=255, b=255, fadetime=0.03, block=true)]
+[CameraShake(duration=0.5, xstrength=40, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$fightgeneral", volume=0.6)]
+[Blocker(a=0, r=255,g=255, b=255, fadetime=0.5, block=true)]
+[delay(time=0.2)]
+[PlaySound(key="$bodyfalldown2", volume=1)]
+[charslot(slot="m",name="avg_npc_417_1#1$1",posfrom="0,0",posto="0,-50",duration=1,isblock=false)]
+[charslot(slot="m",name="avg_npc_417_1#1$1",afrom=1,ato=0,duration=0.5)]
+[Delay(time=2)]
+[charslot(slot="m",name="avg_npc_334",focus="m")]
+[name="Red"]No, devo averli già visti. Quella persona in uniforme…
+[name="Red"]A quanto pare qui la situazione è più complicata di quanto pensassi.
+[name="Red"]Devo accelerare i tempi.
+[Dialog]
+[PlaySound(key="$d_gen_walk_n",volume=0.6)]
+[charslot(slot="m",name="avg_npc_334",afrom=1,ato=0,duration=1)]
+[Delay(time=2.5)]
+[Dialog]
+[stopmusic(fadetime=1.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Background(image="37_g5_blockadewall", screenadapt="coverall", block=true)]
+[delay(time=0.5)]
+[PlayMusic(intro="$mist_intro", key="$mist_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[charslot(slot="l",name="avg_4071_peper_1#12$1",duration=0.7)]
+[charslot(slot="r",name="avg_npc_053",duration=0.7)]
+[delay(time=1)]
+[charslot(slot="r",name="avg_npc_053",focus="r")]
+[name="Soldato sarkaz"]Oggi là dentro c'è più baccano del solito, o sbaglio? Ha preso fuoco qualcos'altro?
+[charslot(slot="l",name="avg_4071_peper_1#12$1",focus="l")]
+[name="Paprika"]Vuole che vada a dare un'occhiata, comandante?
+[name="Paprika"]Se l'incendio si propaga…
+[charslot(slot="r",name="avg_npc_053",focus="r")]
+[name="Soldato sarkaz"]Non sono affari tuoi, ragazzina.
+[name="Soldato sarkaz"]Fai il tuo lavoro, e non darmi motivi per prenderti in castagna.
+[name="Soldato sarkaz"]Qui nessuno ti protegge.
+[Dialog]
+[charslot]
+[playsound(key="$d_gen_walk_n")]
+[charslot(slot="m",name="avg_npc_404_1#1$1",duration=1)]
+[delay(time=2.5)]
+[charslot]
+[charslot(slot="l",name="avg_4071_peper_1#8$1",focus="l")]
+[charslot(slot="r",name="avg_npc_053",focus="l")]
+[name="Paprika"]G… generale!
+[charslot(slot="r",name="avg_npc_053",focus="r")]
+[name="Soldato sarkaz"]Generale! Come mai è venuto qui di persona?
+[name="Soldato sarkaz"]Non c'è niente di cui debba preoccuparsi, è tutto sotto controllo!
+[Dialog]
+[charslot(slot="r",name="avg_npc_053",focus="none")]
+[PlaySound(key="$d_avg_runstop", volume=1)]
+[delay(time=1)]
+Manfred ignora il rapporto del soldato sarkaz: si limita ad avvicinarsi all'alto muro della zona di isolamento e a guardare da lontano gli edifici al suo interno.
+[Dialog]
+[charslot(slot="r",name="avg_npc_053",focus="r")]
+[name="Soldato sarkaz"]C'è… c'è qualcosa che non va, generale?
+[Dialog]
+[charslot]
+[charslot(slot="m",name="avg_npc_404_1#1$1",focus="m")]
+[name="Manfred"]……
+[name="Manfred"]La guerra procede ancora senza intoppi.
+[name="Manfred"]Paprika, cos'hai visto in questi giorni?
+[charslot(slot="m",name="avg_4071_peper_1#11$1",focus="m")]
+[name="Paprika"]Io…
+[charslot(slot="m",name="avg_4071_peper_1#9$1",focus="m")]
+[name="Paprika"]Queste persone… non fanno che massacrarsi a vicenda.
+[name="Paprika"]No, non è proprio un massacro tra di loro… è solo che… hanno tanta paura.
+[charslot(slot="m",name="avg_npc_404_1#1$1",focus="m")]
+[name="Manfred"]La paura e il sospetto dividono le persone. Patti, usanze e morale, in condizioni estreme, si sgretolano in fretta.
+[charslot(slot="m",name="avg_npc_404_1#6$1",focus="m")]
+[name="Manfred"]Kazdel, un tempo, era proprio così.
+[charslot(slot="m",name="avg_4071_peper_1#9$1",focus="m")]
+[name="Paprika"]Kazdel…
+[charslot(slot="m",name="avg_npc_404_1#6$1",focus="m")]
+[name="Manfred"]Per questo quei due si sono fatti avanti.
+[charslot(slot="m",name="avg_4071_peper_1#12$1",focus="m")]
+[name="Paprika"]Intende dire…
+[charslot(slot="m",name="avg_npc_404_1#1$1",focus="m")]
+[name="Manfred"]E allora, secondo te, cosa può unire le persone?
+[charslot(slot="m",name="avg_4071_peper_1#4$1",focus="m")]
+[name="Paprika"]Forse… la pazienza? Potremmo provare a convincerle, oppure toccare il loro cuore con la nostra gentilezza…
+[charslot(slot="m",name="avg_4071_peper_1#12$1",focus="m")]
+[name="Paprika"]Credo che, se ci fosse abbastanza tempo…
+[charslot(slot="m",name="avg_npc_404_1#7$1",focus="m")]
+[name="Manfred"]Lei ha fallito.
+[name="Manfred"]I legami che si costruiscono con queste cose sono troppo fragili.
+[charslot(slot="m",name="avg_npc_404_1#1$1",focus="m")]
+[name="Manfred"]Lui, invece, mi ha detto che la cosa più efficace… è l'odio.
+[Dialog]
+[charslot]
+Manfred lancia un'occhiata distratta alla giovane mercenaria, così tesa da non osare nemmeno respirare, gli occhi fissi sulla punta dei piedi.
+[Dialog]
+[charslot(slot="m",name="avg_npc_404_1#1$1",focus="m")]
+[name="Manfred"]Hai continuato a dividere le tue provviste con la gente della zona di isolamento.
+[charslot(slot="m",name="avg_4071_peper_1#11$1",focus="m")]
+[name="Paprika"]No, non è così! Era un Sarkaz! Pensavo…
+[charslot(slot="m",name="avg_npc_053",focus="m")]
+[name="Soldato sarkaz"]Cosa?! Come osi—
+[name="Soldato sarkaz"]Un Sarkaz al servizio di Victoria merita di crepare ancora di più!
+[name="Soldato sarkaz"]Generale, stia tranquillo, adesso io…
+[charslot(slot="m",name="avg_npc_404_1#1$1",focus="m")]
+[name="Manfred"]Continua pure.
+[charslot(slot="m",name="avg_npc_053",focus="m")]
+[name="Soldato sarkaz"]…Generale?
+[charslot(slot="m",name="avg_npc_404_1#1$1",focus="m")]
+[name="Manfred"]Per ora non possiamo lasciar morire di fame tutti quelli che sono là dentro.
+[charslot(slot="m",name="avg_npc_404_1#6$1",focus="m")]
+[name="Manfred"]Loro… possono ancora tornare molto più utili alla Commissione Militare.
+[Dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[PlaySound(key="$dooropenquite", volume=1)]
+[Background(image="37_g1_glasgowboxinggym", screenadapt="coverall", block=true)]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=0.5)]
+[PlayMusic(key="$normal_loop", volume=0.6)]
+[charslot(slot="m",name="avg_npc_407_1#1$1",focus="m")]
+[name="Siege"]Qui… non è cambiato niente rispetto a prima.
+[charslot(slot="m",name="avg_npc_407_1#3$1",focus="m")]
+[name="Siege"]Ci sono ancora anche i graffiti di Morgan.
+[Dialog]
+[charslot]
+[charslot(slot="l",name="avg_npc_405_1#1$1",focus="l")]
+[charslot(slot="r",name="avg_155_tiger_1#1$1",focus="l")]
+[name="Morgan"]A guardarli adesso, ero proprio una frana, allora.
+[charslot(slot="r",name="avg_155_tiger_1#1$1",focus="r")]
+[name="Indra"]E perché, adesso sei tanto migliorata?
+[charslot(slot="l",name="avg_npc_405_1#4$1",focus="l")]
+[name="Morgan"]Hannah, vuoi fare a botte?!
+[Dialog]
+[charslot]
+Baird e Siege guardano le due che bisticciano, si scambiano un'occhiata e scuotono la testa ridendo.
+Se non si bada all'ingresso sbarrato, alle finestre inchiodate con assi di legno e alla stanchezza sui loro volti, tutto sembra quasi uguale ad allora.
+Eppure tutti sanno bene, in cuor loro, che “non siamo cambiate” è solo un modo per consolarsi, un'illusione.
+Ogni minuto, ogni secondo trascorso ha lasciato su di loro un segno indiscutibile.
+[Dialog]
+[charslot(slot="l",name="avg_npc_407_1#3$1",focus="l")]
+[charslot(slot="r",name="avg_npc_863_1#1$1",focus="l")]
+[name="Siege"]Baird, quanto tempo.
+[charslot(slot="r",name="avg_npc_863_1#1$1",focus="r")]
+[name="Baird"]Già, Vina. Quanto tempo.
+[charslot(slot="l",name="avg_npc_407_1#3$1",focus="l")]
+[name="Siege"]Sapere che sei ancora viva e vegeta è la notizia migliore che abbia ricevuto in tutto questo tempo.
+[charslot(slot="r",name="avg_npc_863_1#1$1",focus="r")]
+[name="Baird"]Ho la pelle dura, lo sai.
+[charslot(slot="l",name="avg_npc_407_1#3$1",focus="l")]
+[name="Siege"]Su questo non ci piove.
+[charslot(slot="r",name="avg_npc_863_1#5$1",focus="r")]
+[name="Baird"]Vina, anch'io sono… felice di vederti tornare qui. Molto più felice di quanto immagini.
+[name="Baird"]Ho sempre creduto che sareste tornate. In fondo, l'insegna della “Spaccamascelle” l'abbiamo appesa insieme.
+[charslot(slot="r",name="avg_npc_863_1#1$1",focus="r")]
+[name="Baird"]Solo che, con la situazione di adesso, mi riesce difficile sorridere.
+[charslot(slot="l",name="avg_npc_407_1#3$1",focus="l")]
+[name="Siege"]Lo so.
+[charslot(slot="r",name="avg_npc_863_1#1$1",focus="r")]
+[name="Baird"]E so anche che non sei tornata solo per noi.
+[name="Baird"]Cinque anni fa ve ne siete andate di corsa. Norport era diventata un terreno di caccia, e quei bastardi volevano la tua pelle a ogni costo.
+[charslot(slot="l",name="avg_npc_407_1#9$1",focus="l")]
+[name="Siege"]Allora… non ero ancora pronta.
+[name="Siege"]Non volevo trascinare nessun altro nei guai: potevo solo andarmene.
+[charslot(slot="r",name="avg_npc_863_1#1$1",focus="r")]
+[name="Baird"]E quindi, se adesso sei di nuovo qui, sulla nostra strada, vuol dire che sei pronta.
+[charslot(slot="l",name="avg_npc_407_1#9$1",focus="l")]
+[name="Siege"]…Lo spero.
+[charslot(slot="l",name="avg_npc_407_1#1$1",focus="l")]
+[name="Siege"]Quelli di Rhodes Island devono trovare qui l'aeronave dei Sarkaz, e io, come operatrice di Rhodes Island, li aiuterò.
+[charslot(slot="l",name="avg_npc_407_1#3$1",focus="l")]
+[name="Siege"]Ma resto comunque una della banda Glasgow.
+[name="Siege"]Vi tirerò fuori da questa situazione, come ho sempre fatto. È una mia responsabilità nei vostri confronti.
+[charslot(slot="r",name="avg_npc_863_1#5$1",focus="r")]
+[name="Baird"]Ah, sei proprio sempre la stessa, Vina. Non sei cambiata per niente.
+[charslot(slot="l",name="avg_npc_407_1#3$1",focus="l")]
+[name="Siege"]…Ah, come sempre, eh?
+[charslot(slot="r",name="avg_npc_863_1#6$1",focus="r")]
+[name="Baird"]Solo che non so…
+[name="Baird"]……
+[Dialog]
+[charslot]
+[musicvolume(volume=0.3, fadetime=1)]
+[charslot(slot="l",name="avg_npc_866_1#1$1",duration=0.7)]
+[charslot(slot="r",name="avg_npc_862_1#8$1",duration=0.7)]
+[delay(time=1)]
+[charslot(slot="r",name="avg_npc_862_1#8$1",focus="r")]
+[name="Cador"]Baird, le provviste non bastano già così. E tu ti porti dietro tutta questa gente in un colpo solo.
+[name="Cador"]Vuoi che dopo questo pasto ognuno vada per la sua strada? O ti aspetti che vada a svaligiare qualche fortino sorvegliato fino ai denti?
+[charslot(slot="l",name="avg_npc_866_1#1$1",focus="l")]
+[name="Delphine"]Non dire così, Cador.
+[charslot(slot="l",name="avg_npc_866_1#6$1",focus="l")]
+[name="Delphine"]Anche se le nostre scorte, effettivamente…
+[Dialog]
+[charslot]
+[charslot(slot="m",name="avg_npc_394_1#21$1",focus="m")]
+[name="Amiya"]State tranquilli, abbiamo portato una scorta di razioni, anzi, ne abbiamo perfino un po' in più.
+[Dialog]
+[PlaySound(key="$d_avg_cloakmovement", volume=1)]
+[Delay(time=1)]
+[musicvolume(volume=0.6, fadetime=1)]
+[charslot(slot="m",name="avg_npc_866_1#10$1",focus="m")]
+[name="Delphine"]Mh, questa quantità… non è molta, ma ci toglie dai guai per il momento.
+[charslot(slot="m",name="avg_npc_394_1#21$1",focus="m")]
+[name="Amiya"]Possiamo cambiare insieme la situazione di questo settore.
+[name="Amiya"]Basta che riusciamo a unire tutti quelli che vivono sulla piattaforma…
+[charslot(slot="m",name="avg_npc_862_1#6$1",focus="m")]
+[name="Cador"]Hmph, unire?
+[name="Cador"]Piccola Cautus, “unire” non è così semplice. Ma provateci pure.
+[charslot(slot="m",name="avg_npc_862_1#8$1",focus="m")]
+[name="Cador"]Speriamo… che siate davvero voi l'occasione giusta.
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=2)]
+[charslot]
+[Image]

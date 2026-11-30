@@ -1,0 +1,341 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_black",screenadapt="showall")]
+[Delay(time=1)]
+[playMusic(intro="$mist_intro", key="$mist_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Delay(time=0.5)]
+[PlaySound(key="$d_gen_transmissionget",volume=0.6)]
+[delay(time=1)]
+“Confermato: una nave da guerra veloce appartenente alla duchessa di Windermere è stata attaccata da un'arma sarkaz non identificata. Non ci sono sopravvissuti.”
+“Da una prima valutazione, l'arma sarebbe la struttura apparsa per breve tempo nei cieli di Londinium.”
+“Secondo la valutazione sul campo della squadra di osservazione a distanza, la notevole capacità di stazionamento in volo dell'arma e l'efficienza del suo generatore di Arti dell'Originium richiedono la massima attenzione.”
+“Con le informazioni attuali non è ancora possibile stabilire su quale base tecnologica i Sarkaz costruiscano grandi velivoli armati. Stiamo cercando di raccogliere altre informazioni.”
+“Tuttavia, finché non sarà dimostrato che la tecnologia dei Sarkaz consente di produrre in serie un'arma simile, si raccomanda di non classificare per ora l'obiettivo al massimo livello di minaccia. Le contromisure sono già state avviate.”
+[Dialog]
+[delay(time=0.1)]
+[PlaySound(key="$d_avg_devicebeep",volume=1)]
+[Image(image="37_i14", fadetime=0.3,block=false)]
+[ImageTween(image="37_i14", xScaleFrom=1.3, yScaleFrom=1.3, xScaleTo=0.8, yScaleTo=0.8,duration=20)]
+[delay(time=1)]
+“Va inoltre segnalato che il distretto di Norport, il vecchio distretto logistico di Londinium, si è staccato dal corpo principale della città un giorno fa.”
+“Ora la piattaforma è ferma da sola tra la città e il fronte che i vari duchi hanno schierato attorno a Londinium.”
+“Abbiamo motivo di sospettare che i Sarkaz stiano cercando di trasformarla in una base avanzata, a sostegno della serie di grandi operazioni militari che è prevedibile stiano preparando.”
+“È molto probabile che serva anche da punto d'attracco provvisorio per quella grande arma sarkaz.”
+“L'attuale comandante della guarnigione cittadina di Londinium, il tenente colonnello Lettou, ha diffuso una dichiarazione in cui afferma che il distretto di Norport si è staccato accidentalmente dal corpo principale di Londinium per ‘motivi tecnici’.”
+“Sulla piattaforma si trovano ancora moltissimi cittadini di Londinium, e la guarnigione cittadina sta preparando per loro un ‘piano di soccorso’.”
+“La squadra di osservazione a distanza ha fornito alcune fotografie scattate sul posto.”
+[Dialog]
+[PlaySound(key="$d_avg_devicebeep",volume=1)]
+[delay(time=0.1)]
+[image]
+[delay(time=0.7)]
+[PlaySound(key="$d_avg_devicebeep", volume=1, loop=false, channel="phone")]
+[Image(image="37_i02", screenadapt="coverall",x=0,fadetime=0,block=false)]
+[ImageTween(image="37_i14", xScaleFrom=1.1, yScaleFrom=1.1, xScaleTo=1, yScaleTo=1,duration=20)]
+[delay(time=0.4)]
+“Al momento non abbiamo avviato alcuna operazione su larga scala contro la piattaforma.”
+“Gli agenti di intelligence ritengono però che una serie di insoliti movimenti di personale, avvenuti nelle ultime otto ore sulla fortezza mobile della duchessa di Windermere, lo ‘Scudo di Ferro di Galava’, sia con ogni probabilità legata alla situazione di Norport.”
+“Diversi analisti fanno notare che le rivendicazioni militari della duchessa di Windermere sulla piattaforma sono più aggressive di quanto avessimo previsto. Le ragioni andrebbero indagate più a fondo.”
+“L'atteggiamento degli altri duchi verso questo attacco armato dei Sarkaz, e la direzione delle loro prossime mosse, restano sotto il nostro costante controllo. Questo rapporto di analisi periodico verrà inviato a intervalli più brevi.”
+“In attesa di sue ulteriori istruzioni.”
+[Dialog]
+[PlaySound(key="$d_avg_devicebeep",volume=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Image]
+[Background(image="bg_ltroom", screenadapt="coverall", block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=0.5)]
+[charslot(slot="m",name="avg_npc_726_1#7$1",focus="m",duration=0.5)]
+[delay(time=1)]
+[name="Duchessa di Caster"]…“Motivi tecnici”.
+[name="Duchessa di Caster"]Non molto raffinato, vero?
+[charslot(slot="m",name="avg_npc_726_1#2$1",focus="m")]
+[name="Duchessa di Caster"]Però funziona. Sanno benissimo che noi… teniamo tutti molto alla nostra reputazione. Soprattutto quando c'è di mezzo il futuro di Victoria.
+[charslot(slot="m",name="avg_npc_726_1#7$1",focus="m")]
+[name="Duchessa di Caster"]E hanno pure gettato una piccola esca… Hmph, una fortezza volante?
+[name="Duchessa di Caster"]Fa gola, lo ammetto. Ma finché il distretto di Norport resterà il loro scudo, la faccenda sarà parecchio complicata…
+[name="Duchessa di Caster"]Così nemmeno Wellington osa lanciarsi qui con la sua nave da guerra veloce, arare a cannonate il vecchio distretto logistico e portarsi via il suo nuovo giocattolo.
+[name="Duchessa di Caster"]Ma non saprà resistere.
+[dialog]
+[charslot(duration=0)]
+[charslot(slot="l",name="avg_npc_726_1#7$1",focus="r")]
+[charslot(slot="r",name="avg_npc_408_1#1$1",focus="r")]
+[name="Ufficiale di alto grado"]Sì. Il duca di Wellington ha accelerato la marcia: riteniamo che anche lui sia già al corrente dell'aeronave.
+[name="Ufficiale di alto grado"]Una nave così grande, che solca il cielo, ci ha colti di sorpresa, è vero: potrebbe cambiare il volto delle guerre future. Ma, come dicono le informazioni, siamo ben lontani dal perdere il controllo della situazione.
+[name="Ufficiale di alto grado"]Secondo le nostre stime, anche se i Sarkaz avessero canali segreti per far arrivare rifornimenti, non avrebbero né le risorse né il tempo per costruire più di un'aeronave.
+[name="Ufficiale di alto grado"]Quei Sarkaz da strapazzo non sono in grado di sfruttare davvero il valore di questa tecnologia. Noi, forse, sì.
+[charslot(slot="l",name="avg_npc_726_1#7$1",focus="l")]
+[name="Duchessa di Caster"]Sì, certo, è una cosa importante. Anche senza un mio ordine, me la procurereste comunque.
+[name="Duchessa di Caster"]Ma non dovremmo tenere lo sguardo fisso su una sola tecnologia.
+[charslot(slot="l",name="avg_npc_726_1#2$1",focus="l")]
+[name="Duchessa di Caster"]Quello che mi dà davvero il mal di testa è…
+[charslot(slot="l",name="avg_npc_726_1#5$1",focus="l")]
+[name="Duchessa di Caster"]Abbiamo lasciato quei Sarkaz dentro The Shard per troppo tempo. Ormai persino il più ottuso avrà capito che cosa c'è dietro quei pulsanti.
+[charslot(slot="l",name="avg_npc_726_1#7$1",focus="l")]
+[name="Duchessa di Caster"]Allerdale… Non gliene faccio una colpa. Non è mai stata abbastanza risoluta: è il suo pregio, e le ho concesso di conservarlo. Ma a quanto pare il nostro “piedistallo della Spada” non potrà entrare in funzione nei tempi previsti.
+[charslot(slot="r",name="avg_npc_408_1#1$1",focus="r")]
+[name="Ufficiale di alto grado"]Stia tranquilla: i duchi che la sostengono e i loro vassalli restano saldamente dalla sua parte.
+[charslot(slot="l",name="avg_npc_726_1#7$1",focus="l")]
+[name="Duchessa di Caster"]Ho promesso loro pace e sicurezza, e devo mantenere la promessa.
+[charslot(slot="l",name="avg_npc_726_1#7$1",focus="l")]
+[name="Duchessa di Caster"]Mantenere sempre la parola data: è il motto della casa Caster fin dai tempi antichi.
+[charslot(slot="r",name="avg_npc_408_1#1$1",focus="r")]
+[name="Ufficiale di alto grado"]“Cappello Grigio” se ne sta già occupando.
+[charslot(slot="l",name="avg_npc_726_1#7$1",focus="l")]
+[name="Duchessa di Caster"]Naturalmente. Ci riescono sempre.
+[charslot(slot="r",name="avg_npc_408_1#1$1",focus="r")]
+[name="Ufficiale di alto grado"]E allora, Vostra Grazia, i cittadini di Norport…
+[charslot(slot="l",name="avg_npc_726_1#7$1",focus="l")]
+[name="Duchessa di Caster"]Il tenente colonnello Lettou ha detto che sta preparando un “piano di soccorso”.
+[name="Duchessa di Caster"]Tanto vale fidarsi di questo comandante della guarnigione cittadina originario di Gaul. L'ho incontrato qualche volta: è un uomo interessante.
+[charslot(slot="l",name="avg_npc_726_1#9$1",focus="l")]
+[name="Duchessa di Caster"]I Sarkaz non hanno mai dichiarato pubblicamente di aver “occupato” Londinium: all'apparenza la città è sempre rimasta sotto il controllo della guarnigione cittadina.
+[name="Duchessa di Caster"]E questo tenente colonnello è riuscito a sopravvivere per quattro anni al comando della guarnigione senza combinare grossi guai…
+[charslot(slot="l",name="avg_npc_726_1#7$1",focus="l")]
+[name="Duchessa di Caster"]Sappiamo tutti come sono fatti quei demoni: c'è di che ammirarlo.
+[name="Duchessa di Caster"]Forse l'idea di diventare un “salvatore” interessa più a lui che a noi.
+[charslot(slot="r",name="avg_npc_408_1#1$1",focus="r")]
+[name="Ufficiale di alto grado"]Ho capito cosa intende.
+[charslot(slot="l",name="avg_npc_726_1#7$1",focus="l")]
+[name="Duchessa di Caster"]Mettere le persone giuste al posto giusto, fare degli amici preziosi dei veri alleati leali… è più difficile di quanto sperassimo all'inizio.
+[name="Duchessa di Caster"]Il vecchio Wellington sa cosa voglio io, e io so cosa vuole lui.
+[name="Duchessa di Caster"]Non ne abbiamo mai parlato apertamente, ma è ovvio che ci aiuteremo a vicenda, ed è altrettanto ovvio che ognuno terrà pronto un coltello in più per l'altro.
+[charslot(slot="l",name="avg_npc_726_1#7$1",focus="l")]
+[name="Duchessa di Caster"]Poverina. Windermere ha combattuto così a lungo con quelli di Leithanien che forse le ci vorrà un po' per ricordarsi quali sono le regole di Victoria.
+[charslot(slot="r",name="avg_npc_408_1#1$1",focus="r")]
+[name="Ufficiale di alto grado"]In effetti non abbiamo ancora capito perché anche la duchessa di Windermere abbia tanta fretta per la faccenda di Norport. Vuole anche lei la tecnologia dell'aeronave?
+[name="Ufficiale di alto grado"]O forse vuole avere qualche carta in più da giocare? Sa che in futuro si troverà in una posizione scomoda.
+[charslot(slot="l",name="avg_npc_726_1#7$1",focus="l")]
+[name="Duchessa di Caster"]L'occasione nasce sempre insieme al desiderio: sono dolci allo stesso modo, e allo stesso modo bravi a trascinare la gente nell'abisso.
+[charslot(slot="l",name="avg_npc_726_1#7$1",focus="l")]
+[name="Duchessa di Caster"]Quel mio cugino non lo capiva, ed è per questo che è morto da ventisei anni.
+[name="Duchessa di Caster"]Sai, a volte lo sogno.
+[name="Duchessa di Caster"]Non posso proprio dire che mi piacesse. Era un parolaio, un presuntuoso…
+[charslot(slot="l",name="avg_npc_726_1#7$1",focus="l")]
+[name="Duchessa di Caster"]Quando eravamo piccoli correva su e giù per i corridoi del palazzo reale, gridando le massime dei re del passato che aveva letto nei libri.
+[name="Duchessa di Caster"]E strillava sempre le più banali.
+[name="Duchessa di Caster"]“Esempio per il popolo”, “modello per la nobiltà”…
+[name="Duchessa di Caster"]Le considerava verità sacrosante, e magari non erano nemmeno uscite davvero dalla bocca dei re: con ogni probabilità erano solo abbellimenti adulatori degli archivisti reali.
+[name="Duchessa di Caster"]E lui ci credeva davvero. E ne ha pagato il prezzo.
+[charslot(slot="l",name="avg_npc_726_1#7$1",focus="l")]
+[name="Duchessa di Caster"]Eppure, a volte, mi manca…
+[name="Duchessa di Caster"]Finché c'era lui, potevamo ancora fingere che andasse tutto bene.
+[name="Duchessa di Caster"]Adesso, invece, anche il più tardo deve aprire gli occhi.
+[charslot(slot="l",name="avg_npc_726_1#7$1",focus="l")]
+[name="Duchessa di Caster"]Che li apra, e guardi: la nostra bruttezza, la nostra avidità, la nostra ambizione—
+[name="Duchessa di Caster"]La guerra è scoppiata, e con il suo arrivo ha finalmente esaudito i desideri di tutti.
+[charslot(slot="r",name="avg_npc_408_1#1$1",focus="r")]
+[name="Ufficiale di alto grado"]Vostra Grazia, è anche la sua occasione per unire Victoria.
+[charslot(slot="l",name="avg_npc_726_1#8$1",focus="l")]
+[name="Duchessa di Caster"]Ah, unire…
+[charslot(slot="r",name="avg_npc_408_1#1$1",focus="r")]
+[name="Ufficiale di alto grado"]Victoria è rimasta coperta di polvere troppo a lungo. Lei ha il diritto di restituirle la sua gloria.
+[name="Ufficiale di alto grado"]Questa è la guerra di Victoria.
+[charslot(slot="l",name="avg_npc_726_1#5$1",focus="l")]
+[name="Duchessa di Caster"]No, no, ragazzo mio. Questa guerra è di tutti, tranne che di Victoria.
+[name="Duchessa di Caster"]“Victoria”: ci piace tanto avere sempre in bocca il nome della patria—
+[charslot(slot="l",name="avg_npc_726_1#5$1",focus="l")]
+[name="Duchessa di Caster"]No, è solo uno straccio per coprire le piaghe purulente quando la gente ha bisogno di moralità, un guscio vuoto per spremere la speranza quando ha bisogno di dignità.
+[charslot(slot="l",name="avg_npc_726_1#9$1",focus="l")]
+[name="Duchessa di Caster"]Contadini, operai, soldati, nobili… gente che si guarda in cagnesco, che si odia a vicenda: perché mai, messi tutti insieme, dovrebbero diventare la grande Victoria?
+[name="Duchessa di Caster"]E che cosa intende ciascuno di loro, quando dice “Victoria”? I campi che ha arato per mezza vita, le fabbriche che ha nutrito col proprio sangue e le proprie lacrime…
+[name="Duchessa di Caster"]Le collezioni frutto di saccheggi, i saloni coperti di tappeti d'importazione? Oppure una macchia di colore e una riga di lettere su un atlante, le cifre dell'economia e i titoli dei notiziari alla televisione?
+[name="Duchessa di Caster"]O forse un impero immenso, glorioso e invincibile, costruito sull'immaginazione di ciascuno?
+[charslot(slot="l",name="avg_npc_726_1#7$1",focus="l")]
+[name="Duchessa di Caster"]Prepariamoci. Tratteniamo il fiato…
+[name="Duchessa di Caster"]E stiamo a guardare dove ci porterà… questa guerra.
+[Dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="37_g3_fogblockadestreet_d", screenadapt="coverall", block=true)]
+[delay(time=0.5)]
+[playMusic(intro="$escape_intro", key="$escape_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=0.5)]
+[charslot(slot="r",name="avg_npc_053",duration=0.3)]
+[Delay(time=2)]
+[charslot(slot="l",name="avg_npc_177",posfrom="-200,0",posto="0,0",afrom=0,ato=1,duration=2)]
+[Delay(time=2)]
+[charslot(slot="l",name="avg_npc_177",focus="l")]
+[name="Cittadino timoroso"]…Buongiorno, lei—
+[charslot(slot="r",name="avg_npc_053",focus="r")]
+[name="Soldato sarkaz"]Fammi indovinare: anche tu vuoi finire appeso alla recinzione?
+[name="Soldato sarkaz"]Sinceramente, è un lavoretto che non mi diverte granché. Ti consiglio di girarti e di tornartene a strisciare da dove sei venuto.
+[charslot(slot="l",name="avg_npc_177",focus="l")]
+[name="Cittadino timoroso"]No, no! Signore, eccellenza, comandante! Io volevo solo… gli altri volevano solo che venissi a parlare con lei…
+[name="Cittadino timoroso"]Cioè, non a parlare, è che abbiamo qualche piccolo problema da niente, e se lei avesse la bontà…
+[charslot(slot="r",name="avg_npc_053",focus="r")]
+[name="Soldato sarkaz"]Da quando in qua voi di Victoria pensate che noi Sarkaz da strapazzo abbiamo il cuore tenero?
+[charslot(slot="l",name="avg_npc_177",focus="l")]
+[name="Cittadino timoroso"]Vorremmo solo sapere qual è adesso la situazione del distretto di Norport…?
+[charslot(slot="r",name="avg_npc_053",focus="r")]
+[name="Soldato sarkaz"]Non c'è niente da dire.
+[charslot(slot="l",name="avg_npc_177",focus="l")]
+[name="Cittadino timoroso"]Forse… vede, potremmo ancora mettere insieme qualche ninnolo di valore. Avrà sentito parlare delle gemme di Sargon, io ne ho qualcuna…
+[charslot(slot="r",name="avg_npc_053",focus="r")]
+[name="Soldato sarkaz"]Sparisci.
+[charslot(slot="l",name="avg_npc_177",focus="l")]
+[name="Cittadino timoroso"]Capisco, non le interessano? Ho anche una collezione di dipinti a olio della vecchia Gaul, di valore inestimabile— va bene! Forse, forse non avrei dovuto dirlo, questo mi costerà la vita…
+[name="Cittadino timoroso"]Che ne dice di un fucile custode dei Sankta? Per una serie di circostanze fortunate, ne conservo uno a casa…
+[charslot(slot="r",name="avg_npc_053",focus="r")]
+[name="Soldato sarkaz"]Interessante… Hai un fucile custode dei Sankta?
+[charslot(slot="l",name="avg_npc_177",focus="l")]
+[name="Cittadino timoroso"]No, “avere” è una parola grossa! Lo tengo solo in custodia per un po'… Santo cielo, se lo scoprono gli angeli dell'Ufficio Notarile mi scuoiano vivo, ma se le piace—
+[name="Cittadino timoroso"]Ho solo sentito dire che lei… che i Sarkaz amano collezionare queste cose, quindi…
+[charslot(slot="r",name="avg_npc_053",focus="r")]
+[name="Soldato sarkaz"]Ascoltami bene: io preferisco collezionare roba d'angelo fresca, appena ripescata da un mucchio di cadaveri. E adesso sparisci.
+[Dialog]
+[charslot]
+[charslot(slot="m",name="avg_npc_242",focus="m")]
+[name="Cittadino furioso"]Sarkaz! Vogliamo solo sapere cosa è successo, è una richiesta legittima!
+[name="Cittadino furioso"]Avete trascinato fuori di casa tantissimi di noi, ci avete ammassati in un quartiere così stretto, senza un tetto, senza cibo, senza libertà, e adesso vogliamo solo una spiegazione!
+[charslot(slot="m",name="avg_npc_053",focus="m")]
+[name="Soldato sarkaz"]Non vi bastano tutte queste case? Bussate a una porta, o sfondatela, fate come vi pare, e ficcatevi dentro. Cos'altro volete? Una vasca con l'idromassaggio?
+[charslot(slot="m",name="avg_npc_242",focus="m")]
+[name="Cittadino furioso"]Non potete trattarci così! Dov'è la guarnigione cittadina? Io conosco Lettou, voglio parlare con lui! Non abbiamo violato nessuna regola!
+[Dialog]
+[charslot(slot="m",name="avg_npc_242",focus="all")]
+[Delay(time=0.2)]
+[charslot(slot="r",name="avg_npc_864_1#1$1",posfrom="200,0",posto="0,0",afrom=0,ato=1,duration=0.5)]
+[Delay(time=0.8)]
+[PlaySound(key="$d_avg_clothmovementsp",volume=1)]
+[CameraShake(duration=0.3, xstrength=5, ystrength=5, vibrato=30, randomness=90, fadeout=true, block=false)]
+[charslot(slot="r",name="avg_npc_864_1#1$1",posfrom="0,0",posto="60,0",afrom=1,ato=1,duration=0.6)]
+[charslot(slot="m",name="avg_npc_242",posfrom="0,0",posto="30,0",afrom=1,ato=1,duration=0.6)]
+[Delay(time=1)]
+[charslot(slot="r",name="avg_npc_864_1#1$1",focus="r")]
+[name="Donna Feline"]Basta così, signore, stia attento…
+[name="Donna Feline"]Sono armati!
+[Dialog]
+[charslot(slot="m",name="avg_npc_242",focus="all")]
+[Delay(time=0.2)]
+[PlaySound(key="$d_avg_clothmovement",volume=1)]
+[CameraShake(duration=0.3, xstrength=15, ystrength=15, vibrato=30, randomness=90, fadeout=true, block=false)]
+[charslot(slot="m",name="avg_npc_242",posfrom="30,0",posto="0,0",afrom=1,ato=1,duration=0.3)]
+[charslot(slot="r",posfrom="60,0",posto="100,0",afrom=1,ato=1,duration=0.6)]
+[Delay(time=0.7)]
+[charslot(slot="r",name="avg_npc_864_1#1$1",focus="m")]
+[charslot(slot="m",name="avg_npc_242",focus="m")]
+[name="Cittadino furioso"]Lasciatemi! Non devo stare attento a niente! Sentite bene, Sarkaz: vivo qui da trent'anni, questa è la mia città! Questo è il mio quartiere!
+[name="Cittadino furioso"]So che vi siete presi quelle fabbriche, so che bramate le ricchezze di Londinium: e allora prendetevele, cedere qualche fabbrica non intaccherà la gloria di Victoria…
+[name="Cittadino furioso"]Ma io sono un uomo di una certa posizione, nemmeno il re può portarmi via la casa!
+[name="Cittadino furioso"]Ditemi, perché nel giro di una notte il distretto di Norport si è staccato da Londinium? Che cosa significano questi muri fuori dal quartiere?!
+[charslot(slot="r",name="avg_npc_864_1#11$1",focus="r")]
+[name="Donna Feline"]Uff… ma lei vuole proprio farsi ammazzare?
+[Dialog]
+[charslot]
+[stopmusic(fadetime=1)]
+[charslot(slot="m",name="avg_npc_053",focus="m")]
+[PlaySound(key="$d_avg_unsheathe",volume=0.6)]
+[delay(time=1)]
+[name="Soldato sarkaz"]E cosa ti fa credere… che io non ne abbia l'autorità?
+[charslot(slot="m",name="avg_npc_177",focus="m")]
+[name="Cittadino timoroso"]No, aspetti, eccellenza, signore! Non intendeva dire questo!
+[Dialog]
+[charslot(slot="m",name="avg_npc_242",focus="m")]
+[Delay(time=0.2)]
+[Blocker(a=0, r=1,g=0.2, b=0.2, fadetime=0, block=true)]
+[Blocker(a=0.3, r=1,g=0.2, b=0.2, fadetime=0.03, block=true)]
+[CameraShake(duration=0.5, xstrength=40, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$e_skill_skulsrsword", volume=0.7)]
+[PlaySound(key="$d_avg_tear", volume=0.7,delay=0.3)]
+[Blocker(a=0, r=1,g=0.2, b=0.2, fadetime=0.5, block=true)]
+[delay(time=0.7)]
+[PlaySound(key="$bodyfalldown1", volume=1)]
+[CameraShake(duration=0.5, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[charslot(slot="m",name="avg_npc_242",posfrom="0,0",posto="0,-50",duration=1,isblock=false)]
+[charslot(slot="m",name="avg_npc_242",afrom=1,ato=0,duration=0.5)]
+[Delay(time=0.6)]
+[name="Cittadino furioso"]Ugh… ngh…
+[Dialog]
+[charslot]
+[playMusic(intro="$calamity_intro", key="$calamity_loop", volume=0.6)]
+[Delay(time=1)]
+[charslot(slot="m",name="avg_npc_053",focus="m")]
+[name="Soldato sarkaz"]Che noia, davvero.
+[name="Soldato sarkaz"]Sentite bene, poveri vermi: a dirla tutta, vi ammazzerei tutti anche subito, quelle vostre facce mi fanno schifo. Ma il capo ha detto che ci servite ancora.
+[name="Soldato sarkaz"]Quindi gli ho promesso di… trattenermi un po', per ora.
+[name="Soldato sarkaz"]È una grazia che vi concedo io. Ma una grazia, ricordatevelo, si può revocare in qualunque momento.
+[charslot(slot="m",name="avg_npc_864_1#4$1",focus="m")]
+[name="Donna Feline"]Presto! Scappate, andate via di qui!
+[Dialog]
+[charslot]
+[charslot(slot="l",name="avg_npc_416_1#1$1",focus="all")]
+[charslot(slot="r",name="avg_npc_418_1#1$1",focus="all")]
+[delay(time=0.2)]
+[playsound(key="$d_avg_broadswordblood",volume=0.7)]
+[CameraShake(duration=0.5, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, r=1,g=0.2, b=0.2, fadetime=0, block=true)]
+[Blocker(a=0.6, r=1,g=0.2, b=0.2, fadetime=0.03, block=true)]
+[Blocker(a=0, r=1,g=0.2, b=0.2, fadetime=0.5, block=true)]
+[Delay(time=0.6)]
+[PlaySound(key="$bodyfalldown1", volume=1)]
+[charslot(slot="l",name="avg_npc_416_1#1$1",posfrom="0,0",posto="0,-70",duration=0.7,isblock=false)]
+[charslot(slot="l",name="avg_npc_416_1#1$1",afrom=1,ato=0,duration=0.5)]
+[charslot(slot="r",name="avg_npc_418_1#1$1",posfrom="0,0",posto="0,-50",duration=1,isblock=false)]
+[charslot(slot="r",name="avg_npc_418_1#1$1",afrom=1,ato=0,duration=0.5)]
+[delay(time=2)]
+[Dialog]
+[charslot(duration=0)]
+[charslot(slot="m",name="avg_npc_177",focus="m")]
+[charslot(slot = "m", action="shake",random=true, power=5, times=60,duration=0.3)]
+[name="Cittadino timoroso"]A-aiuto!
+[Dialog]
+[charslot(slot="m",name="avg_npc_177",focus="m")]
+[delay(time=0.2)]
+[PlaySound(key="$rungeneral", volume=0.6)]
+[charslot(slot="m",name="avg_npc_177",posfrom="0,0",posto="300,0",duration=1.2)]
+[charslot(slot="m",name="avg_npc_177",afrom=1,ato=0,duration=0.5)]
+[Delay(time=2)]
+[charslot(duration=0)]
+[charslot(slot="m",name="avg_npc_053",focus="m")]
+[name="Soldato sarkaz"]Correte, correte, poveri Victoriani da strapazzo! Ve la siete goduta abbastanza! Adesso tocca a voi provare la vita che un tempo era la nostra!
+[name="Soldato sarkaz"]Nascondetevi tra le rovine, nascondetevi nell'ombra! Fate a pezzi la vostra morale, ingoiate la vostra dignità! È tutto quello che abbiamo passato noi Sarkaz! E ora, congratulazioni, è anche vostro!
+[name="Soldato sarkaz"]Chiamatela uguaglianza, l'uguaglianza che non avete mai conosciuto!
+[name="Soldato sarkaz"]Spiegazioni? Giustificazioni?
+[name="Soldato sarkaz"]È cominciata la guerra, branco di idioti!
+[name="Soldato sarkaz"]Imparatela, abbracciatela! Come abbiamo fatto noi per migliaia di anni!
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Background(image="21_G7_decisivebattlealley_d", screenadapt="coverall", block=true)]
+[delay(time=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=0.5)]
+[PlaySound(key="$rungeneral", volume=0.6)]
+[PlaySound(key="$d_avg_runstop", volume=1,delay=1.5)]
+[Delay(time=1.5)]
+[charslot(slot="m",name="avg_npc_177",posfrom="300,0",posto="0,0",afrom=0,ato=1,duration=1,isblock=true)]
+[Delay(time=0.5)]
+[name="Cittadino timoroso"]Hah… hah…
+[name="Cittadino timoroso"]Io… uuh… dove sono…
+[Dialog]
+[charslot]
+[charslot(slot="m",bstart=0.2,bend=0.7,name="avg_npc_863_1#1$1",duration=0.7)]
+[Delay(time=1)]
+[name="？？？"]Smettila di frignare.
+[name="？？？"]Credevi che ti avessero invitato in questo quartiere per un picnic? Prova a indovinare dove sono finiti quelli che non avevano tanta voglia di venirci.
+[charslot(slot="m",name="avg_npc_177",focus="m")]
+[name="Cittadino timoroso"]Tu sei…
+[dialog]
+[charslot(duration=0)]
+[delay(time=0.3)]
+[charslot(slot="m",name="avg_npc_863_1#1$1",duration=2)]
+[delay(time=2)]
+[name="Baird"]Sono Baird. Sei ferito, ti serve una fasciatura.
+[name="Baird"]Di qua.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=2)]
+[charslot]
+[Image]

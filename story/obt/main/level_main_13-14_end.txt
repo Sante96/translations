@@ -1,0 +1,509 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[stopmusic]
+[Dialog]
+[Background(image="bg_black",screenadapt="showall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=4, block=true)]
+[playMusic(intro="$drift_intro", key="$drift_loop", volume=0.6)]
+[Delay(time=2)]
+[charslot]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[interlude(maskid = "ui_cutin_mask_horizon", style = 1, size = "1500, 420",offset = "20,0", channel = 2)]
+[interlude(channel = 2, type = 2, name = "bg_lungmen_n", afrom = 0, ato = 1, aduration = 3, sfrom = "1.6,1.6", sto = "1.6,1.6", sduration = 0,block=true)]
+[interlude(channel = 2, type = 2, name = "bg_lungmen_n", pfrom="0,0",pto="-80,0", duration =30,block=false)]
+[delay(time=2)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Quando ero ancora nell'L.G.D. di Lungmen, a volte mi prendevo un intero pomeriggio per girare a piedi per la città.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nSapevo bene contro che cosa il mio dovere mi chiedeva di combattere.",block = true)]
+[Sticker(id="st1", multi = true, text="\nUsavamo l'ordine come arma: tenevamo a freno il caos, punivamo le liti, combattevamo il crimine, correggevamo gli errori.",block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="A quei tempi pensavo sempre che le persone… si guastassero troppo facilmente.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nNasciamo tutti puri e senza macchia, ma con gli anni il male si diffonde come una muffa e intacca ogni ramo, ogni foglia.",block = true)]
+[Sticker(id="st1")]
+[interlude(channel = 2, type = 1, slot = "m", offset = "-170,50", name = "cutin_char_15",sfrom = "1,1", sto = "1,1",  aduration = 2,block=false)]
+[interlude(channel = 2, type = 1, slot = "m", pfrom = "-170,50", pto = "-120,50", duration = 40)]
+[delay(time=1)]
+[Sticker(id="st1", multi = true, text="Un tempo credevo che, se fossimo stati abbastanza forti e abbastanza altruisti, su questa terra non ci sarebbe più stato posto per il male.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nFinché non sono diventata un'infetta, finché non sono finita nei bassifondi di Lungmen.",block = true)]
+[Sticker(id="st1", multi = true, text="\nSolo allora ho capito davvero che la parola “giustizia” è più fragile delle persone.",block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="Da un terreno sporco crescono piante deformi: i fiori di una serra hanno forse il diritto di rimproverarle di essere storte? Hanno forse il potere di potarne i rami?", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nChi non ha condiviso lo stesso terreno non può parlare della stessa giustizia.",block = true)]
+[Sticker(id="st1")]
+[Dialog]
+[stopmusic(fadetime=4)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=4, block=true)]
+[interlude(channel = 2,clear = true)]
+[Delay(time=2)]
+[Background(image="43_g11_breweryinforest_b",screenadapt="coverall")]
+[playMusic(intro="$tense_intro", key="$tense_loop", volume=0.8)]
+[playsound(key="$d_avg_churchfire", loop=true, channel="bgs",volume=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=4, block=true)]
+[Delay(time=2)]
+[PlaySound(key="$d_avg_labber")]
+[delay(time=2)]
+[PlaySound(key="$d_avg_statuecollapse",volume=0.9,delay=0.5)]
+[CameraShake(duration=2, xstrength=40, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Delay(time=3)]
+[PlaySound(key="$d_avg_riot",volume=0.9,delay=0.5)]
+[Delay(time=5)]
+[charslot(slot="m",name="avg_npc_043_1#2",focus="m",duration=1)]
+[delay(time=2)]
+[CameraShake(duration=0.5, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=false)]
+[name="Nine"]Presto, fate uscire tutti, il più lontano possibile dall'edificio!
+[charslot(slot="m",name="avg_npc_660_1#1$1",focus="m")]
+[name="Profugo disperato"]Le mie cose sono ancora lì dentro! Tutto quello che ho!
+[charslot(slot="m",name="avg_npc_043_1#2",focus="m")]
+[name="Nine"]Che cose?
+[charslot(slot="m",name="avg_npc_660_1#1$1",focus="m")]
+[name="Profugo disperato"]Un cuscino… e un materasso! È l'ultima roba che sono riuscito a portarmi via da casa!
+[charslot(slot="m",name="avg_npc_864_1#4$1",focus="m")]
+[CameraShake(duration=0.5, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=false)]
+[name="Percival"]Non fare follie! Vieni con me sul retro, al riparo!
+[charslot(slot="m",name="avg_npc_864_1#4$1",focus="m")]
+[name="Percival"]Non sei ancora infetto, vero? Allora tieniti cara la tua fortuna!
+[charslot(slot="m",name="avg_npc_1066_1#7$1",focus="m")]
+[name="Nowell"]C'è troppa confusione. Sono scappati in tanti, infetti e non infetti tutti mescolati, e magari anche qualche delinquente. Non sappiamo da dove venga la gente che si nascondeva qui.
+[charslot(slot="m",name="avg_npc_1066_1#7$1",focus="m")]
+[name="Nowell"]Questo incendio… non siamo lontani dal campo di battaglia. Chissà chi attireranno queste fiamme.
+[charslot(slot="m",name="avg_npc_1066_1#3$1",focus="m")]
+[name="Nowell"]Possiamo andarcene subito! Di questo incendio non siamo responsabili noi!
+[charslot(slot="m",name="avg_npc_1066_1#3$1",focus="m")]
+[name="Nowell"]Nine! Decidi!
+[charslot]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Urla, pianti, gente che cade nel fango e si rialza.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nAlle loro spalle, le fiamme bruciano di un rosso acceso.",block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[charslot(slot="m",name="avg_npc_660_1#1$1",focus="m")]
+[name="Profugo in preda al panico"]È… è stato un infetto ad appiccare il fuoco! È solo perché un infetto è esploso che la distilleria—
+[charslot(slot="m",name="avg_npc_329_1$1",focus="m")]
+[name="Infetto nervoso"]E noi che c'entriamo?!
+[charslot(slot="m",name="avg_npc_329_1$1",focus="m")]
+[name="Infetto nervoso"]Quel Sarkaz, non siete stati voi a portarlo qui?
+[charslot(slot="m",name="avg_npc_660_1#1$1",focus="m")]
+[name="Profugo in preda al panico"]Non è vero!
+[charslot(slot="m",name="avg_npc_660_1#1$1",focus="m")]
+[name="Profugo in preda al panico"]È tutta colpa di voi infetti! Se non fosse per voi, saremmo potuti restare nascosti qui molto più a lungo!
+[charslot(slot="m",name="avg_npc_329_1$1",focus="m")]
+[name="Infetto nervoso"]*Parolaccia di Victoria*, cos'hai detto?
+[charslot(slot="m",name="avg_npc_329_1$1",focus="m")]
+[PlaySound(key="$fightgeneral")]
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=false)]
+[name="Infetto nervoso"]Non dimenticare chi vi ha dato un tetto!
+[charslot(slot="m",name="avg_npc_660_1#1$1",focus="m")]
+[CameraShake(duration=0.5, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=false)]
+[name="Profugo in preda al panico"]Hai il coraggio di picchiarmi?!
+[charslot(slot="m",name="avg_npc_660_1#1$1",focus="m")]
+[name="Profugo in preda al panico"]Tu—
+[charslot(slot="m",name="avg_npc_043_1#2",focus="m")]
+[name="Nine"]Basta!
+[charslot]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Accuse reciproche, senza fine.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nInsulti reciproci, senza tregua.",block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[charslot(slot="m",name="avg_npc_043_1#2",focus="m")]
+[name="Nine"]Se non vuoi muoverti, posso rispedirti nel fuoco.
+[charslot(slot="m",name="avg_npc_660_1#1$1",focus="m")]
+[name="Profugo in preda al panico"]Re… Reunion, siete della stessa banda di Mays!
+[charslot(slot="m",name="avg_npc_660_1#1$1",focus="m")]
+[name="Profugo in preda al panico"]Se non fosse per gli infetti, se non fosse per gli infetti…
+[charslot(slot="m",name="avg_npc_043_1#2",focus="m")]
+[name="Nine"]Se non fosse per gli infetti, cosa?
+[charslot(slot="m",name="avg_npc_043_1#2",focus="m")]
+[name="Nine"]Apri gli occhi. Non sono stati gli infetti a ridurti così, non sono stati gli infetti a costringerti a rintanarti in una distilleria abbandonata, non sono stati gli infetti a toglierti tutto.
+[charslot(slot="m",name="avg_npc_043_1#2",focus="m")]
+[name="Nine"]A parte che non ti crescono pietre addosso, tra te e noi non c'è nessuna differenza.
+[charslot(slot="m",name="avg_npc_043_1#2",focus="m")]
+[name="Nine"]Noi abbiamo perso tutto per colpa di una malattia. E tu? Non hai nemmeno passato quello che abbiamo passato noi, eppure sei finito nella stessa miseria.
+[charslot(slot="m",name="avg_npc_043_1#2",focus="m")]
+[name="Nine"]Heh.
+[charslot(slot="m",name="avg_npc_660_1#1$1",focus="m")]
+[name="Profugo in preda al panico"]Tu… tu che ne sai?!
+[charslot(slot="m",name="avg_npc_660_1#1$1",focus="m")]
+[name="Profugo in preda al panico"]Ti è mai capitato che una macchina della catena di montaggio ti staccasse un dito? Ti hanno mai sbattuto fuori dai cancelli di una fabbrica? Un signorotto ti ha mai bruciato la casa?
+[charslot(slot="m",name="avg_npc_660_1#1$1",focus="m")]
+[name="Profugo in preda al panico"]Voi strillate per le ingiustizie che subite, ma non siete gli unici a subirne!
+[charslot(slot="m",name="avg_npc_660_1#1$1",focus="m")]
+[name="Profugo in preda al panico"]Il visconte che mi ha bruciato la casa… tutti dicono che in realtà suo figlio ha l'oripatia, e allora? Lui è un pezzo grosso, può mandare il figlio in Columbia, in un ospedale di lusso!
+[charslot(slot="m",name="avg_npc_660_1#1$1",focus="m")]
+[name="Profugo in preda al panico"]E noi? E io? Solo perché non riuscivo a pagare le tasse e gli ho risposto male, ha potuto bruciarmi la casa e bruciare vivi i miei due figli!
+[charslot(slot="m",name="avg_npc_660_1#1$1",focus="m")]
+[name="Profugo in preda al panico"]Nessuno osa fermarlo: lui è il signore del posto, e io sono un poveraccio storpio!
+[charslot(slot="m",name="avg_npc_660_1#1$1",focus="m")]
+[name="Profugo in preda al panico"]Non siete gli unici a essere schiavi! Con che diritto solo voi, a quanto pare, potete alzarvi a testa alta e ammazzare chi vi opprime?!
+[charslot(slot="m",name="avg_npc_043_1#2",focus="m")]
+[name="Nine"]……
+[charslot(slot="m",name="avg_npc_043_1#2",focus="m")]
+[name="Nine"]Con che diritto? Perché non vogliamo più essere schiavi.
+[charslot(slot="m",name="avg_npc_043_1#2",focus="m")]
+[name="Nine"]E nessuno ti ha mai detto che non puoi ribellarti.
+[charslot(slot="m",name="avg_npc_660_1#1$1",focus="m")]
+[name="Profugo in preda al panico"]Io… io—
+[charslot(slot="m",name="avg_npc_660_1#1$1",focus="m")]
+[name="Profugo in preda al panico"]Io… io non posso farci niente, non ho le vostre Arti dell'Originium.
+[charslot(slot="m",name="avg_npc_864_1#7$1",focus="m")]
+[name="Percival"]Non cercare scuse. Non tutti gli infetti hanno Arti potenti.
+[charslot(slot="m",name="avg_npc_864_1#7$1",focus="m")]
+[name="Percival"]Nine, ci stiamo già radunando. Ce ne andiamo?
+[charslot(slot="m",name="avg_npc_043_1#2",focus="m")]
+[name="Nine"]…Di' a Red di prendere qualche squadra e di sorvegliare con attenzione i dintorni. Visto che il fronte è in stallo, non è detto che le parti in guerra abbiano ancora uomini da mandare a controllare un incendio lontano.
+[charslot(slot="m",name="avg_npc_043_1#2",focus="m")]
+[name="Nine"]Percival, calma queste persone che sono scappate e organizza cure, visite e registrazione. Per sicurezza, ci fermiamo qui al massimo un giorno.
+[charslot(slot="m",name="avg_npc_864_1#4$1",focus="m")]
+[name="Percival"]Ricevuto!
+[charslot(slot="m",name="avg_npc_1066_1#5$1",focus="m")]
+[name="Nowell"]……
+[charslot(slot="m",name="avg_npc_1066_1#1$1",focus="m")]
+[name="Nowell"]Vi do una mano io. So come trattare le ustioni e le vie respiratorie intasate dalla polvere.
+[charslot(slot="m",name="avg_npc_864_1#7$1",focus="m")]
+[name="Percival"]E poi non riusciamo ancora a metterci in contatto con Guard!
+[charslot(slot="m",name="avg_npc_864_1#4$1",focus="m")]
+[name="Percival"]Non sappiamo se è riuscito a uscire!
+[charslot(slot="m",name="avg_npc_043_1#2",focus="m")]
+[name="Nine"]…Tranquilla, lo troverò.
+[charslot(slot="m",name="avg_npc_043_1#2",focus="m")]
+[name="Nine"]Dopotutto, noi siamo usciti vivi da Chernobog.
+[charslot(slot="m",name="avg_npc_1066_1#8$1",focus="m")]
+[name="Nowell"]Nine, la concentrazione di polvere di Originium—
+[charslot]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Mi sono già lanciata verso la distilleria in fiamme.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nA Lungmen sono entrata più di una volta in incendi come questo.",block = true)]
+[Sticker(id="st1", multi = true, text="\nDa agente dell'L.G.D. e da abitante dei bassifondi.",block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Dialog]
+[stopmusic(fadetime=3)]
+[stopsound(channel="bgs",fadetime=2)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(fadetime=0)]
+[Background(image="bg_lungmen_b",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[charslot]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Un incendio vuol dire perdere, vuol dire veder crollare tutto.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nDavanti ai resti carbonizzati vedevo sempre qualcuno piangere.",block = true)]
+[Sticker(id="st1", multi = true, text="\nA volte erano infetti, a volte semplici abitanti del quartiere.",block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="In momenti come quelli, tra la folla dei curiosi cominciavano a girare voci.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nSono morti bruciati degli infetti, sono morti bruciati dei non infetti. È un infetto che voleva vendicarsi dei vicini che lo maltrattavano, sono i vicini che non sopportavano più un palazzo pieno di malati.",block = true)]
+[Sticker(id="st1", multi = true, text="\nMa nessuno si è mai chiesto perché gli incendi della città alta venissero sempre spenti subito.",block = true)]
+[Sticker(id="st1", multi = true, text="\nMentre i grandi roghi che distruggevano interi palazzi, quelli di cui non si riusciva nemmeno a contare i morti, scoppiavano sempre nei bassifondi.",block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(fadetime=0)]
+[Background(image="43_g11_breweryinforest_b",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[charslot]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Irrompo dall'ingresso della distilleria. Non lontano dall'uscita vedo un crollo violento.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nDa un ammasso di metallo e macerie spunta una mano.",block = true)]
+[Sticker(id="st1", multi = true, text="\nStringe il registratore di Guard.",block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=4, block=true)]
+[Character(fadetime=0)]
+[Background(image="bg_coldforest",screenadapt="coverall")]
+[delay(time=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=4, block=true)]
+[Delay(time=2)]
+[playMusic(intro="$distressed_intro", key="$distressed_loop", volume=0.6)]
+[charslot]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="“O meglio… le persone con cui ci uniamo, quelle con cui speriamo di aprirci la strada tra i rovi, fianco a fianco—”", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\n“Sono soltanto gli infetti?”",block = true)]
+[Sticker(id="st1", multi = true, text="\n“Soltanto… loro?”",block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="“Gli infetti… sono sempre il punto d'arrivo di ogni caduta… Ci siamo riuniti perché abbiamo passato le stesse cose.”", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\n“Ma quello che ci fa combattere fianco a fianco… non è solo la malattia.”",block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="“Se incontrassimo un… nobile che usa il suo potere per spremere gli altri, cosa penseremmo di lui?”", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\n“E se… in realtà fosse un infetto?”",block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="“Non possiamo fare dell'infezione… l'unico criterio, l'unico slogan.”", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\n“I compagni al nostro fianco devono condividere la stessa fede… Non solo vendicare le umiliazioni subite, ma anche portare la liberazione a chi patisce le nostre stesse pene.”",block = true)]
+[Sticker(id="st1", multi = true, text="\n“Su questa terra non siamo gli unici schiavi… Dovremmo stare dalla loro parte.”",block = true)]
+[Sticker(id="st1", multi = true, text="\n“Dobbiamo fare in modo che loro… stiano dalla nostra.”",block = true)]
+[Sticker(id="st1", multi = true, text="\n“Non possiamo… combattere soltanto la malattia.”",block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="“Contro che cosa dobbiamo combattere, davvero?”", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\n“E che cosa… vogliamo costruire?”",block = true)]
+[Sticker(id="st1", multi = true, text="\n“Io—”",block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="*Fruscio*", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="“Tanti anni fa, quando mi ero appena infettato, mi piaceva… parecchio bere. Allora il caposquadra Ace mi avvertì che, se andavo avanti… così, prima o poi l'alcol mi avrebbe ammazzato.”", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\n“…Ah ah.”",block = true)]
+[Sticker(id="st1", multi = true, text="\n“E questa… è proprio una distilleria.”",block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="“——”", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[delay(time=2)]
+[charslot(slot="m",name="avg_npc_043_1#2",focus="m",duration=1)]
+[delay(time=1)]
+[name="Nine"]……
+[charslot(slot="m",name="char_011_talula_1#3",focus="m")]
+[name="Talulah"]Nine, l'hai già ascoltata tante volte.
+[charslot(slot="m",name="avg_npc_043_1#2",focus="m")]
+[name="Nine"]Lo so.
+[charslot(slot="m",name="avg_npc_043_1#2",focus="m")]
+[name="Nine"]Talulah… mi chiedevo: se costruissimo davvero una città degli infetti, come sarebbe?
+[charslot(slot="m",name="avg_npc_043_1#2",focus="m")]
+[name="Nine"]Non sarebbe soltanto… un centro di cure palliative?
+[charslot(slot="m",name="avg_npc_043_1#2",focus="m")]
+[name="Nine"]Staremmo in quella città ad aspettare che la polvere di Originium dei corpi disgregati ricopra ogni cosa, ad aspettare una morte dopo l'altra.
+[charslot(slot="m",name="char_011_talula_1#3",focus="m")]
+[name="Talulah"]……
+[charslot(slot="m",name="char_011_talula_1#3",focus="m")]
+[name="Talulah"]Già.
+[charslot(slot="m",name="avg_npc_043_1#2",focus="m")]
+[name="Nine"]Non possiamo… limitarci ad aspettare la fine.
+[dialog]
+[charslot]
+[PlaySound(key="$d_gen_walk_n",volume=1)]
+[charslot(slot="m",name="avg_npc_1066_1#1$1",focus="m",duration=1)]
+[delay(time=2)]
+[name="Nowell"]Nine, Talulah.
+[charslot(slot="m",name="avg_npc_043_1#2",focus="m")]
+[name="Nine"]Che c'è?
+[charslot(slot="m",name="avg_npc_1066_1#5$1",focus="m")]
+[name="Nowell"]Penso che… lascerò il vostro gruppo per un po'. Ieri, tra i profughi, ho incontrato alcune persone fuggite da Londinium.
+[charslot(slot="m",name="avg_npc_1066_1#5$1",focus="m")]
+[name="Nowell"]Mi hanno parlato di cose… che mi stanno molto a cuore. Forse là si nasconde la persona che cerco da sempre.
+[charslot(slot="m",name="avg_npc_1066_1#1$1",focus="m")]
+[name="Nowell"]Partirò per Londinium.
+[charslot(slot="m",name="avg_npc_043_1#2",focus="m")]
+[name="Nine"]Londinium è un posto pericoloso.
+[charslot(slot="m",name="avg_npc_1066_1#1$1",focus="m")]
+[name="Nowell"]Credo che Talulah ti abbia già detto chi sono.
+[charslot(slot="m",name="avg_npc_043_1#2",focus="m")]
+[name="Nine"]Un “longevo”.
+[charslot(slot="m",name="avg_npc_1066_1#5$1",focus="m")]
+[name="Nowell"]Già. Non posso morire.
+[charslot(slot="m",name="avg_npc_1066_1#5$1",focus="m")]
+[name="Nowell"]E questa verità… la sopporto sempre meno.
+[charslot(slot="m",name="char_011_talula_1#3",focus="m")]
+[name="Talulah"]…Vuoi ucciderti?
+[charslot(slot="m",name="char_011_talula_1#3",focus="m")]
+[name="Talulah"]Come hai ottenuto la tua “longevità”?
+[charslot(slot="m",name="avg_npc_1066_1#9$1",focus="m")]
+[name="Nowell"]…La “longevità”. Heh.
+[charslot(slot="m",name="avg_npc_1066_1#9$1",focus="m")]
+[name="Nowell"]All'inizio, come avrei potuto capire che razza di scherzo mi aveva giocato il destino?
+[charslot(slot="m",name="avg_npc_1066_1#5$1",focus="m")]
+[name="Nowell"]Anch'io ho avuto i miei giorni felici.
+[name="Nowell"]Conobbi colei che fu la mia unica moglie, ebbi dei figli e una famiglia, mi dedicai anima e corpo alla ricerca sulle Arti dell'Originium… Soprattutto su me stesso, naturalmente.
+[charslot(slot="m",name="avg_npc_1066_1#5$1",focus="m")]
+[name="Nowell"]I figli crescevano, noi invecchiavamo. Era tutto secondo natura.
+[charslot(slot="m",name="avg_npc_1066_1#6$1",focus="m")]
+[name="Nowell"]Poi mia moglie morì in un incidente, scoppiò la guerra e fui costretto a lasciare i miei figli. Negli anni da profugo, mi accorsi all'improvviso di non essere quasi cambiato.
+[charslot(slot="m",name="avg_npc_1066_1#6$1",focus="m")]
+[name="Nowell"]Gli imperatori scatenavano guerre, qualche anno dopo un re finiva impiccato, le trame dei duchi venivano a galla. E poi i Sarkaz…
+[charslot(slot="m",name="avg_npc_1066_1#6$1",focus="m")]
+[name="Nowell"]Io non sono più cambiato, fino a oggi.
+[charslot(slot="m",name="avg_npc_1066_1#6$1",focus="m")]
+[name="Nowell"]Ogni notte ho degli incubi. Nel sogno, una voce che non conosco… o forse tutte le voci che conosco, mi chiamano.
+[charslot(slot="m",name="avg_npc_1066_1#5$1",focus="m")]
+[name="Nowell"]“Il dolore ti rende immortale. Solo la felicità potrà ucciderti.”
+[charslot(slot="m",name="avg_npc_1066_1#5$1",focus="m")]
+[name="Nowell"]In realtà l'avevo capito da tempo. Ma come posso sentirmi felice, sentirmi in pace?
+[charslot(slot="m",name="avg_npc_1066_1#1$1",focus="m")]
+[name="Nowell"]Dopo aver assistito a una morte dopo l'altra, dopo aver vissuto una tragedia dopo l'altra, come posso sentirmi felice, sentirmi in pace?
+[charslot(slot="m",name="avg_npc_1066_1#1$1",focus="m")]
+[name="Nowell"]Visto che questa è un'epoca di dolore e disperazione… allora andrò a cercare chi si nasconde dietro le quinte di quest'epoca.
+[charslot(slot="m",name="avg_npc_043_1#2",focus="m")]
+[name="Nine"]……
+[charslot(slot="m",name="avg_npc_043_1#2",focus="m")]
+[name="Nine"]Non ho il diritto di trattenerti.
+[charslot(slot="m",name="avg_npc_043_1#2",focus="m")]
+[name="Nine"]Ma non c'è bisogno di affrettarsi a dirci addio. Se vuoi tornare nel cuore della guerra… forse le nostre strade non si dividono.
+[charslot(slot="m",name="avg_npc_1066_1#4$1",focus="m")]
+[name="Nowell"]Davvero? Pensavo che, una volta raccolti abbastanza membri, sareste tornati in Columbia…
+[charslot(slot="m",name="avg_npc_043_1#2",focus="m")]
+[name="Nine"]Fuggire in un altro posto vorrebbe dire non smettere mai di fuggire.
+[charslot(slot="m",name="avg_npc_1066_1#10$1",focus="m")]
+[name="Nowell"]…Hai ragione. Forse quello che dobbiamo combattere è proprio la stessa cosa.
+[charslot(slot="m",name="avg_npc_1066_1#10$1",focus="m")]
+[name="Nowell"]Porta anche… un mazzo di fiori a Guard da parte mia.
+[charslot(slot="m",name="avg_npc_043_1#2",focus="m")]
+[name="Nine"]Lo farò.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[charslot(slot="m",name="avg_npc_864_1#6$1",focus="m")]
+[name="Percival"]Nine…
+[charslot(slot="m",name="avg_npc_043_1#2",focus="m")]
+[name="Nine"]Percival, tu…
+[charslot(slot="m",name="avg_npc_864_1#3$1",focus="m")]
+[name="Percival"]Sto bene! Gli occhi… è solo il fumo.
+[charslot(slot="m",name="avg_npc_864_1#8$1",focus="m")]
+[name="Percival"]Abbiamo registrato il terzo gruppo di infetti arrivati: sette persone, tutte avevano già ricevuto medicine da questo laboratorio.
+[charslot(slot="m",name="avg_npc_864_1#3$1",focus="m")]
+[name="Percival"]Dicono che, grazie al laboratorio, un tempo in questa foresta c'erano parecchi villaggetti di infetti.
+[charslot(slot="m",name="avg_npc_864_1#3$1",focus="m")]
+[name="Percival"]Poi il laboratorio è stato distrutto, e quasi tutti se ne sono andati, o sono morti… Ma qualcuno è rimasto nei dintorni.
+[charslot(slot="m",name="avg_npc_864_1#3$1",focus="m")]
+[name="Percival"]Li ha attirati tutti questo incendio.
+[charslot(slot="m",name="avg_npc_043_1#2",focus="m")]
+[name="Nine"]Già. Li ha attirati tutti questo incendio.
+[charslot]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Guardo i petali che ho davanti. Me li ha dati una donna di nome Mays.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nIl medico di Reunion che stava qui ha dedicato tutta la vita a queste erbe e, da quanto mi ha raccontato Mays, anche Guard è morto per loro.",block = true)]
+[Sticker(id="st1", multi = true, text="\nConosco quasi tutte queste piante: prima che nascessero le moderne aziende farmaceutiche, gli infetti le masticavano per alleviare il dolore.",block = true)]
+[Sticker(id="st1", multi = true, text="\nForse, prendendole come riferimento, i nostri farmaci rudimentali potranno diventare un pochino più efficaci.",block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="Non possiamo limitarci ad aspettare, alla fine della strada, chi precipita.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nE quello che dobbiamo fare non si ferma qui.",block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[charslot(slot="m",name="avg_npc_043_1#2",focus="m")]
+[name="Nine"]Guard… la nostra discussione non è arrivata a una conclusione degna di questo nome. D'ora in poi dovrò decidere di testa mia.
+[charslot(slot="m",name="avg_npc_864_1#1$1",focus="m")]
+[name="Percival"]Ehm, Nine.
+[charslot(slot="m",name="avg_npc_864_1#6$1",focus="m")]
+[name="Percival"]Vorremmo fare una piccola cerimonia d'addio per Guard. Non ci vorrà molto.
+[charslot(slot="m",name="avg_npc_043_1#2",focus="m")]
+[name="Nine"]Mh.
+[charslot(slot="m",name="avg_npc_043_1#2",focus="m")]
+[name="Nine"]Farò sbocciare dei fiori, qui.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Dialog]
+[charslot]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[charslot]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="L'incendio è durato tutta la notte.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nAlla fine abbiamo rinunciato a recuperare il corpo di Guard.",block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="Red ha trovato un albero robusto, dritto, bellissimo, che punta verso il cielo.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nHa scavato una buca e ci ha sepolto quel grazioso asciugamano di Guard.",block = true)]
+[Sticker(id="st1", multi = true, text="\nAttorno alla terra appena smossa sono spuntati dei fiori.",block = true)]
+[Sticker(id="st1", multi = true, text="\nI fiorellini stampati su quell'asciugamano erano troppo rozzi. Un'aiuola come questa gli si addice di più.",block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[charslot(slot="m",name="avg_npc_334",focus="m")]
+[name="Red"]……
+[charslot(slot="m",name="avg_npc_334",focus="m")]
+[name="Red"]Ho finito gli interrogatori. Ho sentito tutti quelli che sono usciti dal laboratorio.
+[charslot(slot="m",name="avg_npc_334",focus="m")]
+[name="Red"]Quel Sarkaz morto nel magazzino sotterraneo… quello che andava in moto.
+[charslot(slot="m",name="avg_npc_334",focus="m")]
+[name="Red"]È stato ucciso di proposito. Gli assassini sono… alcuni infetti di Victoria.
+[charslot(slot="m",name="avg_npc_334",focus="m")]
+[name="Red"]I Sarkaz li hanno cacciati di casa, e qualcuno ha perso anche dei familiari. Erano fuori di sé dalla rabbia, e io, ehm, li ho fatti calmare un po'.
+[charslot(slot="m",name="avg_npc_334",focus="m")]
+[name="Red"]Che facciamo?
+[charslot(slot="m",name="avg_npc_043_1#2",focus="m")]
+[name="Nine"]……
+[charslot(slot="m",name="avg_npc_043_1#2",focus="m")]
+[name="Nine"]In Ursus, Reunion combatteva contro il Corpo di vigilanza, gli esattori delle tasse e le guardie delle miniere, e tutti credevano che quella fosse unità.
+[charslot(slot="m",name="avg_npc_043_1#2",focus="m")]
+[name="Nine"]Non era così. Era solo che non avevamo scelta: dovevamo spezzare la lama puntata alla nostra gola.
+[charslot(slot="m",name="avg_npc_043_1#2",focus="m")]
+[name="Nine"]Reunion agiva spinta dall'odio, ma i bersagli di quell'odio sono diventati sempre più vaghi e generici.
+[charslot(slot="m",name="avg_npc_043_1#2",focus="m")]
+[name="Nine"]Gli infetti non hanno patria… né identità, né sangue: non può più essere soltanto uno slogan per infiammare le folle.
+[charslot(slot="m",name="avg_npc_043_1#2",focus="m")]
+[name="Nine"]Ci servono principi più chiari, un programma più preciso.
+[charslot(slot="m",name="avg_npc_043_1#2",focus="m")]
+[name="Nine"]Guard… ne aveva parlato con me.
+[charslot(slot="m",name="avg_npc_043_1#2",focus="m")]
+[name="Nine"]Diceva che, se chi si crogiola nel rango e negli intrighi di potere è un infetto, lo abbandoneremo al suo destino. Perché continua a godere del potere di sfruttare gli altri, e usa la malattia come uno strumento.
+[charslot(slot="m",name="avg_npc_043_1#2",focus="m")]
+[name="Nine"]Diceva che, se tra gli oppressi non ci sono soltanto i nostri compagni malati, porteremo anche a loro la stessa liberazione. Perché possono combattere al nostro fianco, e per ribellarsi serve più forza.
+[charslot(slot="m",name="avg_npc_043_1#2",focus="m")]
+[name="Nine"]…La lezione di Chernobog è stata già abbastanza dura.
+[charslot(slot="m",name="avg_npc_334",focus="m")]
+[name="Red"]…Pensava sempre a così tante cose. Credevo…
+[charslot(slot="m",name="avg_npc_334",focus="m")]
+[name="Red"]Credevo che sarebbe riuscito davvero a farci fare qualcosa di grande.
+[charslot(slot="m",name="avg_npc_043_1#2",focus="m")]
+[name="Nine"]Ci riuscirà, anche se è morto. Solo che è morto quando era ancora un nessuno, disprezzato da tutti.
+[charslot(slot="m",name="avg_npc_334",focus="m")]
+[name="Red"]E gli assassini?
+[charslot(slot="m",name="avg_npc_043_1#2",focus="m")]
+[name="Nine"]Chi sfoga la violenza senza motivo non può unirsi a noi. Anche se sono gente di Victoria che questa guerra ha ridotto così.
+[charslot(slot="m",name="avg_npc_043_1#2",focus="m")]
+[name="Nine"]Ma se lasciassimo correre questa volta… cosa succederebbe nel nostro gruppo?
+[charslot(slot="m",name="avg_npc_043_1#2",focus="m")]
+[name="Nine"]Gente di Ursus, di Columbia, di Victoria, di Leithanien. Feline, Perro, Liberi, Caprinae, Sarkaz.
+[charslot(slot="m",name="avg_npc_043_1#2",focus="m")]
+[name="Nine"]La forza deve puntare chiaramente a un obiettivo comune, non trasformarsi in rancori e crepe che diano ad altri l'occasione di distruggerci dall'interno.
+[charslot(slot="m",name="avg_npc_043_1#2",focus="m")]
+[name="Nine"]Buldrokkas'tee e Ursus avrebbero dovuto insegnarcelo.
+[charslot(slot="m",name="char_011_talula_1#3",focus="m")]
+[name="Talulah"]……
+[charslot(slot="m",name="avg_npc_043_1#2",focus="m")]
+[name="Nine"]Saranno esiliati.
+[charslot(slot="m",name="avg_npc_043_1#2",focus="m")]
+[name="Nine"]La loro strada dovranno sceglierla da soli.
+[charslot(slot="m",name="avg_npc_043_1#2",focus="m")]
+[name="Nine"]Reunion fa quello che dice.
+[charslot(slot="m",name="avg_npc_334",focus="m")]
+[name="Red"]…Ho capito.
+[charslot(slot="m",name="avg_npc_334",focus="m")]
+[name="Red"]Riferirò a tutti quello che hai appena detto. E quegli assassini… me ne occupo io.
+[Dialog]
+[PlaySound(key="$d_gen_walk_n",volume=1)]
+[charslot(duration=1)]
+[delay(time=2)]
+[charslot(slot="m",name="char_011_talula_1#3",focus="m")]
+[name="Talulah"]……
+[charslot(slot="m",name="avg_npc_043_1#2",focus="m")]
+[name="Nine"]…Talulah. Conoscevo un'infetta di sangue illustre e dai titoli prestigiosi.
+[charslot(slot="m",name="avg_npc_043_1#2",focus="m")]
+[name="Nine"]Ma rinunciò a tutto, perché diceva di cercare l'“equità”.
+[charslot(slot="m",name="avg_npc_043_1#2",focus="m")]
+[name="Nine"]Tu la conosci.
+[charslot(slot="m",name="char_011_talula_1#3",focus="m")]
+[name="Talulah"]……
+[charslot(slot="m",name="avg_npc_043_1#2",focus="m")]
+[name="Nine"]Anche tanti di quelli che sono qui hanno sentito parlare delle tue idee, della visione originaria di Reunion, di come è stata gonfiata e travisata.
+[charslot(slot="m",name="avg_npc_043_1#2",focus="m")]
+[name="Nine"]Ma quello che vogliamo non è una città mobile degli infetti.
+[charslot(slot="m",name="avg_npc_043_1#2",focus="m")]
+[name="Nine"]Quello che vogliamo è far sapere a tutti i principi e i nobili, a tutti gli oppressori che stanno lassù, a tutti quelli che cercano di dividerci, di schiacciarci, di annientarci—
+[charslot(slot="m",name="avg_npc_043_1#2",focus="m")]
+[name="Nine"]—che la lama che tanto disprezzano pende sopra le loro teste.
+[charslot(slot="m",name="avg_npc_043_1#2",focus="m")]
+[name="Nine"]Gli addii… sono finiti. Non è il primo, e non sarà l'ultimo.
+[charslot(slot="m",name="avg_npc_043_1#2",focus="m")]
+[name="Nine"]Andiamo. Il nostro lavoro in Victoria non è ancora finito.
+[Dialog]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=2)]
+[Character]
+[Image]

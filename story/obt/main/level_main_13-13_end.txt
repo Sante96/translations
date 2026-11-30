@@ -1,0 +1,689 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[Background(image="bg_black",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[stopmusic]
+[delay(time=1)]
+[Dialog]
+[playMusic(intro="$loneliness_intro", key="$loneliness_loop", volume=0.6)]
+[delay(time=3)]
+[interlude(maskid = "ui_cutin_mask_vertical", style = 1, size = "400, 720",offset = "-170,0", channel = 2)]
+[interlude(channel = 2, type = 2, name = "bg_battlefield", afrom = 0, ato = 1, aduration = 3, sfrom = "1.7,1.7", sto = "1.7,1.7", pfrom="20,220",pto="20,220", sduration = 0,block=true)]
+[delay(time=1)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Vedo la ghiaia sollevata dalle ruote sbattere contro il vetro. ", x=300,y=270, alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nFuori dal finestrino scorrono all'indietro, senza sosta, scene sempre uguali: terra fangosa, strisce di sangue rappreso, crateri di granata che evitiamo con cura… La guerra dilaga senza freni, come una chiazza d'olio in fiamme.",block = true)]
+[Sticker(id="st1")]
+[interlude(channel = 2,clear = true,duration=3,block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[delay(time=1)]
+[interlude(maskid = "ui_cutin_mask_horizon", style = 1, size = "1500, 520",offset = "20,0", channel = 3)]
+[interlude(channel = 3, type = 2, name = "bg_battlefield", afrom = 0, ato = 1,  aduration = 3, sfrom = "1.4,1.4", sto = "1.4,1.4", sduration = 0,pfrom="20,130",pto="20,130",duration=0,block=false)]
+[delay(time=1)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Nel veicolo l'atmosfera è tesa, nessuno dice una parola. La signorina Autista guida concentrata; la signorina Paprika le siede accanto e ogni tanto si gira a lanciarci uno sguardo preoccupato. ",x=300,y=270, alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nNel cassone dietro, il signor Minatore olia distrattamente la sua arma e il bottegaio venuto da Kazdel fa lo stesso; a un tratto lancia un grido: sembra che si sia tagliato il palmo della mano.",block = true)]
+[Sticker(id="st1")]
+[interlude(channel = 3, type = 1, slot = "m", offset = "170,20", name = "cutin_char_13",sfrom = "0.9,0.9", sto = "0.9,0.9", aduration = 2,block=false)]
+[interlude(channel = 3, type = 1, slot = "m", pfrom = "170,20", pto = "120,20", duration = 40)]
+[Sticker(id="st1", multi = true, text="Anche a Kazdel ci sono botteghe di alimentari, bambini appoggiati al bancone che guardano le caramelle con l'acquolina in bocca, anziani che si lamentano di quanto cambia il prezzo del sale. È ovvio, eppure mi accorgo che… prima non avevo quasi mai immaginato scene del genere. ", x=300,y=270, alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nPer me Kazdel è solo un ricordo lontano: quando ero piccola, Babel si fermò per poco nei pressi di Kazdel.",block = true)]
+[Sticker(id="st1", multi = true, text="\nRicordo solo che, vista da lontano, sembrava un mostro d'acciaio acquattato nelle terre selvagge, che si lasciava dietro detriti e fumo denso. La signorina Theresa mi teneva per mano e mi disse che quella era casa sua.",block = true)]
+[Sticker(id="st1", multi = true, text="\nRicordo che… allora non capivo cosa volesse dire l'espressione della signorina Theresa.",block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="In seguito ho parlato di Kazdel con parecchi operatori. Nei racconti della signorina Mudrock era fatta di case ammassate una sull'altra e di terra arida; il signor Stormeye mi ha parlato anche delle fornaci sempre accese e dei grappoli di cristalli sulle mura. ", x=300,y=270, alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nW… lei mi ha detto con un sorriso gelido: “Se fossi una coniglietta come te, da lì starei alla larga a costo della vita.”",block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="Kazdel sembra solo un simbolo sfocato, che può rappresentare tante cose: dolore, odio, oppressione, massacri… So che sono cose reali, ma non sono tutta Kazdel. ", x=300,y=270, alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nAl di là di tutto questo, è il luogo per cui la signorina Theresa ha dato tutto.",block = true)]
+[Sticker(id="st1", multi = true, text="\nPerfino Theresis, il responsabile di questa guerra, è cresciuto lì. Che aspetto avrà la Kazdel che ognuno dei due aveva in mente?",block = true)]
+[Sticker(id="st1")]
+[Delay(time=1)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[interlude(channel = 3,clear = true)]
+[Background(image="bg_battlefield", screenadapt="coverall", block=true)]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[charslot]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Il signor Logos pulisce in silenzio la sua penna d'osso. Guardo dall'altra parte: il Dottore ha la testa girata verso il finestrino. Che cosa starà guardando?", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Dialog]
+[PlaySound(key="$d_avg_cloakmovement", volume=1)]
+[Delay(time=1)]
+[charslot]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Tiro la manica del Dottore.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Dialog]
+[Decision(options="Dr. {@nickname}, quando questa guerra sarà finita, vorrei tornare a Kazdel ancora una volta.", values="1")]
+[Predicate(references="1")]
+[Dialog]
+[Delay(time=1)]
+[stopmusic(fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=3, block=true)]
+[charslot]
+[Background(image="bg_battlefield", screenadapt="coverall", block=true)]
+[delay(time=1)]
+[PlayMusic(intro="$mist_intro", key="$mist_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[Delay(time=1)]
+[charslot(slot="m",name="avg_npc_1072_1#5$1",duration=0.7)]
+[Delay(time=1)]
+[charslot(slot="m",name="avg_npc_1072_1#5$1",focus="m")]
+[name="Logos"]Ferma il veicolo. Più avanti c'è qualcosa di strano.
+[name="Logos"]Tutti, preparatevi a combattere.
+[charslot(slot="m",name="avg_npc_394_1#13$1",focus="m")]
+[name="Amiya"]Quello è—
+[charslot]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="In lontananza si vede già il paese chiamato Brentwood.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nUna luce cremisi si leva dal centro del paese e si spande sulle terre intorno.",block = true)]
+[Sticker(id="st1", multi = true, text="\nUn velo color sangue avvolge dolcemente ogni essere vivente.",block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[charslot(slot = "m", name = "avg_npc_935_1#1$1",focus="m")]
+[name="‘Autista’"]Ngh—
+[name="‘Autista’"]—Questa sensazione… ogni tanto la provavamo anche quando facevamo la manutenzione di quei cerchi rituali.
+[name="‘Autista’"]Eccellenza, che cos'è…
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="m")]
+[name="Logos"]Quando è cominciata la guerra, nessuno immaginava che questa terra sarebbe stata irrigata così in fretta da tanto sangue.
+[name="Logos"]…La “guerra moderna”. Heh.
+[name="Logos"]Temo che il Vampiro abbia ormai tutto ciò che serve al rito.
+[name="Logos"]I cristalli che abbiamo visto sugli altri campi di battaglia erano solo nodi che risuonavano con il rito. Per tutto il viaggio ho cercato il suo centro.
+[name="Logos"]Brentwood, questo paese, deve avere un posto speciale nel tenebroso disegno del Vampiro.
+[charslot(slot="m",name="avg_npc_394_1#15$1",focus="m")]
+[name="Amiya"]Signor Logos, riesci a occupartene?
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="m")]
+[name="Logos"]È un'antica arte della Corte del Sangue, e si sono preparati con cura.
+[name="Logos"]Mi serve più tempo.
+[charslot(slot="m",name="avg_npc_394_1#15$1",focus="m")]
+[name="Amiya"]Non ci hanno ancora scoperti, forse possiamo guadagnare un po' di tempo, ma— aspettate—
+[charslot(slot="m",name="avg_npc_394_1#14$1",focus="m")]
+[name="Amiya"]Quello cos'è?
+[name="Amiya"]…Fuoco?
+[name="Amiya"]In paese si vedono i bagliori di uno scontro… Chi sarà?
+[charslot(slot="m",name="avg_doc_1#1",focus="m")]
+A quanto pare ci hanno preceduti.
+Un ricongiungimento un po' movimentato.
+[subtitle]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Il Dottore ha un'aria serena.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nGià: dopo tante difficoltà, finalmente torneremo fianco a fianco con i nostri compagni.",block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Dialog]
+[charslot(slot="m",name="avg_npc_054",focus="m")]
+[name="‘Minatore’"]Eccellenza, lei… cosa sta per fare? Si occuperà dei nostri nemici, vero?
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="m")]
+[name="Logos"]……
+[charslot(slot="m",name="avg_npc_054",focus="m")]
+[name="‘Minatore’"]Questo posto, questo potere… non è forse la benedizione che Sua Eccellenza il Vampiro concede a tutti i Sarkaz?
+[name="‘Minatore’"]Lui… ha benedetto il nostro sangue.
+[charslot]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Il minatore venuto da Ursus fa roteare la sua arma, e si sente un sibilo acuto che fende l'aria.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nSembra quasi spaventato dal suo stesso colpo, e per poco non gli sfugge l'arma di mano.",block = true)]
+[Sticker(id="st1", multi = true, text="\nAnche la signorina Autista e il signor Riccone gli si fanno intorno e si mettono a studiare la loro nuova forza.",block = true)]
+[Sticker(id="st1", multi = true, text="\nPaprika fa qualche passo verso di me.",block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Dialog]
+[PlaySound(key="$d_avg_runstop")]
+[charslot(slot = "m", name = "avg_4071_peper_1#4$1",duration=0.5)]
+[Delay(time=0.7)]
+[charslot(slot = "m", name = "avg_4071_peper_1#4$1",focus="m")]
+[name="Paprika"]Ehm… Eccellenza, anch'io mi sento… un pochino più forte.
+[name="Paprika"]La forza delle braccia? O il cervello? Non lo so nemmeno io, ma ho come la sensazione di…
+[charslot(slot="m",name="avg_npc_394_1#14$1",focus="m")]
+[name="Amiya"]…Un altare di stregoneria che potenzia la forza. Ne abbiamo già visti. Ma questo è tutt'altra cosa, per dimensioni e per la sensazione che dà.
+[name="Amiya"]Signor Logos, non è che ci siano effetti negativi…
+[Dialog]
+[charslot(slot="m",name="avg_npc_1072_1#2$1",focus="m")]
+[Delay(time=1)]
+[name="Logos"]……
+[charslot(slot="m",name="avg_npc_1072_1#5$1",focus="m")]
+[name="Logos"]Sorprendente.
+[name="Logos"]Non richiede un prezzo. O almeno, non è il nostro corpo a pagarlo.
+[charslot(slot = "m", name = "avg_4071_peper_1#4$1",focus="m")]
+[name="Paprika"]Allora perché lei—
+[name="Paprika"]……
+[charslot]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Il signor Logos lancia un'occhiata alla ragazza sarkaz di nome Paprika.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="m")]
+[name="Logos"]Paprika, giusto?
+[name="Logos"]Per cosa vorresti che venisse usato questo potere?
+[charslot(slot = "m", name = "avg_4071_peper_1#14$1",focus="m")]
+[name="Paprika"]Io…
+[charslot(slot="m",name="avg_doc_1#1",focus="m")]
+Più i guerrieri sarkaz sono abili in battaglia, più sangue versano sul campo, e più in fretta. Che sia quello dei nemici o il loro.
+E così il rito può andare avanti.
+Il Sovrano dei Vampiri si sta già preparando allo scontro finale. Ma loro… il piano di Theresis si riduce davvero a questo rito?
+[Dialog]
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="m")]
+[name="Logos"]Sembra che il cerchio rituale sia sotto attacco: le creature del Vampiro che ne sono nate stanno sfuggendo al controllo.
+[charslot]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="È vero: sciami di vermi scarlatti stanno uscendo dal terreno e si riversano in ogni direzione, alla cieca.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nE parecchi sembrano aver fiutato il nostro odore.",block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[charslot(slot="m",name="avg_npc_394_1#19$1",focus="m")]
+[name="Amiya"]Qui ci pensiamo noi, signor Logos.
+[name="Amiya"]Tu intanto vai a controllare il rito, per favore.
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="m")]
+[name="Logos"]Amiya, tu e il Dottore potreste venire con me.
+[charslot]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Guardo in lontananza la squadra di Paprika, quei Sarkaz che non sanno niente del pericolo.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[charslot(slot="m",name="avg_npc_394_1#17$1",focus="m")]
+[name="Amiya"]Faremo presto.
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="m")]
+[name="Logos"]…D'accordo.
+[Dialog]
+[PlaySound(key="$d_avg_walkfast", volume=0.7)]
+[charslot(duration=0.7)]
+[Delay(time=1)]
+[charslot(slot = "l", name = "avg_4071_peper_1#4$1",focus="l")]
+[charslot(slot="r",name="avg_npc_394_1#17$1",focus="l")]
+[name="Paprika"]Ehm—
+[charslot(slot = "l", name = "avg_4071_peper_1#15$1",focus="l")]
+[name="Paprika"]Che intenzioni avete con noi?
+[charslot(slot="r",name="avg_npc_394_1#18$1",focus="r")]
+[name="Amiya"]Signorina Paprika?
+[charslot(slot = "l", name = "avg_4071_peper_1#15$1",focus="l")]
+[name="Paprika"]In realtà me n'ero già accorta: i veri prigionieri siamo noi, giusto?
+[charslot(slot = "l", name = "avg_4071_peper_1#11$1",focus="l")]
+[name="Paprika"]Quelli delle truppe delle Corti li conosco fin troppo bene, e voi date tutt'altra impressione.
+[name="Paprika"]Ti chiami Amiya, giusto? Siete tu e questo Dottore a guidare la vostra squadra.
+[charslot(slot = "l", name = "avg_4071_peper_1#14$1",focus="l")]
+[name="Paprika"]Eppure… sembri avere più o meno la mia età.
+[name="Paprika"]Lo sento che quel Banshee non è uno qualunque, questo non si può fingere. Eppure lavora per voi?
+[name="Paprika"]Qualche giorno fa ho anche incontrato una signora Caprinae che diceva di essere Sarkaz… Anche lei è dei vostri?
+[name="Paprika"]Ma chi siete, insomma?
+[charslot(slot="r",name="avg_npc_394_1#18$1",focus="r")]
+[name="Amiya"]Hai intenzione di combattere contro di noi, signorina Paprika?
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Sento che la ragazza davanti a me non è ostile.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[charslot(slot = "l", name = "avg_4071_peper_1#15$1",focus="l")]
+[name="Paprika"]Io…
+[charslot(slot = "l", name = "avg_4071_peper_1#3$1",focus="l")]
+[name="Paprika"]…Uff, a dire il vero non lo so.
+[charslot]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="In lontananza, quei Sarkaz finalmente distolgono un attimo l'attenzione da quella forza piovuta dal cielo e si mettono a chiamare la signorina Paprika.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Dialog]
+[name="‘Riccone’"]Capo, perché Sua Eccellenza il Banshee se n'è andato? E adesso che facciamo? Le crepe nel terreno stanno arrivando verso di noi!
+[name="‘Autista’"]Come mai hanno lasciato qui quei due prigionieri? I pezzi grossi delle Corti si fidano così tanto di noi?
+[charslot(slot="r",name="avg_npc_394_1#19$1",focus="l")]
+[charslot(slot = "l", name = "avg_4071_peper_1#11$1",focus="l")]
+[name="Paprika"]Ah… sì, esatto! Voi state di guardia da quella parte!
+[name="Paprika"]Ai prigionieri ci penso io!
+[charslot(slot="r",name="avg_npc_394_1#19$1",focus="r")]
+[name="Amiya"]Forse siete diventati più forti, ma non sapete combattere.
+[name="Amiya"]O meglio, nessuno di voi è pronto per questa guerra.
+[charslot(slot = "l", name = "avg_4071_peper_1#9$1",focus="l")]
+[name="Paprika"]…Già. Dopo tutto questo tempo, credi che non lo sappiamo?
+[Dialog]
+[charslot(slot = "l", name = "avg_4071_peper_1#11$1",focus="all")]
+[Delay(time=0.2)]
+[PlaySound(key="$d_avg_walk_stage", volume=1,loop="false", channel="slide1")]
+[stopsound(fadetime=1.5, channel="slide1")]
+[PlaySound(key="$d_avg_runstop", volume=1)]
+[charslot(slot="r",posfrom="-20,0",posto="-50,0",duration=1)]
+[charslot(slot="l",posfrom="0,0",posto="-60,0",duration=0.5)]
+[Delay(time=1)]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Mi avvicino un po' a lei.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nMa lei sembra fraintendere: arretra di mezzo passo, guardinga, poi, come se avesse preso una decisione difficile, mi si para di nuovo davanti.",block = true)]
+[Sticker(id="st1", multi = true, text="\nSolo allora mi accorgo che abbiamo più o meno la stessa altezza.",block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[charslot(slot = "l", name = "avg_4071_peper_1#10$1",focus="l")]
+[name="Paprika"]Sono io il capo della squadra trasporti! Se volete fare qualcosa, cominciate da me.
+[name="Paprika"]Loro sono solo gente comune che ha risposto alla chiamata di Sua Altezza da ogni angolo di Terra ed è finita invischiata in questa guerra.
+[name="Paprika"]Stanno solo eseguendo gli incarichi di trasporto che ci ha affidato il generale Manfred, non sanno nemmeno cosa stanno facendo—
+[charslot(slot="r",name="avg_npc_394_1#11$1",focus="r")]
+[name="Amiya"]Dal momento in cui hanno risposto a quella chiamata… per la gente di Victoria non sono più gente comune, signorina Paprika.
+[name="Amiya"]E non c'entra niente quello che hanno fatto.
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Penso all'incendio nel distretto di Auchterigg, alle tubature delle fabbriche nel distretto di Sudean, agli angoli di strada del distretto di Norport…", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nLa sopravvivenza dei Sarkaz significa la distruzione di Victoria.",block = true)]
+[Sticker(id="st1", multi = true, text="\nIl trionfo di Victoria significa l'epurazione dei Sarkaz.",block = true)]
+[Sticker(id="st1", multi = true, text="\nChi è davvero finito nel vortice non ha più il potere di scegliere.",block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[charslot(slot = "l", name = "avg_4071_peper_1#10$1",focus="l")]
+[name="Paprika"]Sono i compagni di squadra che il generale mi ha affidato. Qualunque cosa succeda, li proteggerò, signorina Amiya.
+[name="Paprika"]È quello che ho promesso al generale Manfred.
+[charslot(slot="r",name="avg_npc_394_1#11$1",focus="r")]
+[name="Amiya"]…Il generale, eh?
+[charslot(slot="r",name="avg_npc_394_1#19$1",focus="r")]
+[name="Amiya"]Allora, almeno per adesso, occupiamoci insieme di queste creature di sangue fuori controllo.
+[name="Amiya"]Richiama la tua squadra, signorina Paprika. Non contare sulla fortuna: queste creature succhiano fino all'ultima goccia qualsiasi sangue vedano.
+[name="Amiya"]Dottore, stammi vicino.
+[name="Amiya"]Userò il mio potere per aprire la strada, a noi e a loro.
+[Dialog]
+[charslot]
+[PlaySound(key="$smallearthquake", volume=0.7)]
+[CameraShake(duration=4, xstrength=30, ystrength=30, vibrato=60, randomness=90, fadeout=true, block=false)]
+[delay(time=3)]
+[PlaySound(key="$p_imp_amiyamag_h", volume=0.9)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.5, block=true)]
+[delay(time=0.5)]
+[playsound(key="$e_atk_airshipvibe")]
+[playsound(key="$e_atk_vibe_n",delay=0.4)]
+[playsound(key="$d_avg_tear",delay=1)]
+[delay(time=1)]
+[charslot]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="La terra spaccata e sconvolta è arrivata fin davanti a noi.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nLa progenie del Vampiro si bagna nel sangue e si nutre di dolore. Ogni loro morso è un tocco del Sovrano dei Vampiri.",block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="Alzo la mano e chiudo gli occhi. Ricucirò questa terra coperta di ferite.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nStringerò nelle mie mani il destino sussurrato dalle anime.",block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="Rombi neri, ombre nere.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nArti nere come la pece sgorgano dalla punta delle mie dita.",block = true)]
+[Sticker(id="st1", multi = true, text="\nQuesta progenie deforme del Vampiro merita di riposare in pace.",block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[stopmusic(fadetime=2)]
+[Dialog]
+[delay(time=1)]
+[name="？？？"]Coniglietta, ci sarebbe un modo più veloce per tappare quelle crepe.
+[Dialog]
+[CameraShake(duration=1.5, xstrength=20, ystrength=20, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_avg_explosion_stone")]
+[PlaySound(key="$d_sp_ballista",volume=0.7)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.7, block=true)]
+[delay(time=1)]
+[Dialog]
+[charslot(slot = "m", name = "avg_npc_412_1#7$1",duration=1)]
+[Delay(time=1.5)]
+[playMusic(intro="$escape_intro", key="$escape_loop", volume=0.6)]
+[charslot(slot="m",name="avg_npc_394_1#5$1",focus="m")]
+[name="Amiya"]Signorina W?!
+[charslot(slot = "m", name = "avg_npc_412_1#10$1",focus="m")]
+[name="W"]“Bum, bum, bum!”
+[Dialog]
+[charslot]
+[PlaySound(key="$d_avg_explosion_stone")]
+[PlaySound(key="$d_gen_explo_n", volume=0.8,delay=0.4)]
+[CameraShake(duration=2, xstrength=40, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[delay(time=3)]
+[charslot(slot = "m", name = "avg_4071_peper_1#8$1",focus="m")]
+[name="Paprika"]Voi… voi siete…
+[name="Paprika"]Mercenari sarkaz?
+[charslot(slot = "m", name = "avg_npc_412_1#1$1",focus="m")]
+[name="W"]Occhio a dove metti i piedi, gomitolo. Non è un bel posto, quello dove ti trovi.
+[Dialog]
+[charslot(slot = "m", name = "avg_4071_peper_1#8$1",focus="m")]
+[Delay(time=0.2)]
+[playsound(key="$d_avg_statueshake", volume=0.6)]
+[CameraShake(duration=-1,xstrength=15,ystrength=15, vibrato=30, randomness=90, fadeout=false, block=false)]
+[Delay(time=1)]
+[charslot(slot = "m", name = "avg_4071_peper_1#8$1",focus="m")]
+[name="Paprika"]Ah—
+[Dialog]
+[charslot(slot="m",name="avg_4071_peper_1#8$1",focus="all")]
+[Delay(time=0.2)]
+[charslot(slot="r",name="avg_4087_ines_1#1$1",posfrom="200,0",posto="100,0",afrom=0,ato=1,duration=0.5)]
+[Delay(time=0.8)]
+[PlaySound(key="$d_avg_runstop")]
+[PlaySound(key="$d_avg_clothmovementsp",volume=1)]
+[CameraShake(duration=1, xstrength=15, ystrength=15, vibrato=30, randomness=90, fadeout=true, block=false)]
+[charslot(slot="m",name="avg_4071_peper_1#8$1",posfrom="0,0",posto="30,0",afrom=1,ato=0,duration=0.8)]
+[charslot(slot="r",name="avg_4087_ines_1#1$1",posfrom="100,0",posto="160,0",afrom=1,ato=0,duration=0.8)]
+[Delay(time=2)]
+[charslot]
+[charslot(slot = "m", name = "avg_4087_ines_1#1$1",focus="m")]
+[name="Ines"]Ti consiglio di starle alla larga, quando quella pazza tira bombe. W non è proprio la compagnia adatta a una brava bimba sarkaz.
+[charslot(slot = "m", name = "avg_4071_peper_1#14$1",focus="m")]
+[name="Paprika"]Ehm, signorina Ines?
+[charslot(slot = "m", name = "avg_4071_peper_1#11$1",focus="m")]
+[name="Paprika"]Grazie, e anche… Ami—
+[charslot(slot = "m", name = "avg_4071_peper_1#8$1",focus="m")]
+[name="Paprika"]…Aspetta, sulla tua testa, quella è…
+[name="Paprika"]La “Corona Nera”? Tu sei quella di cui parlava il generale Manfred…
+[Dialog]
+[charslot]
+[Delay(time=0.2)]
+[PlaySound(key="$d_avg_footstep_stonestep",volume=0.6,channel="step",loop=false)]
+[stopsound(channel="step",fadetime=3)]
+[charslot(slot = "m", name = "avg_4088_hodrer_1#9$1",duration=1)]
+[Delay(time=1.5)]
+[charslot(slot = "m", name = "avg_4088_hodrer_1#9$1",focus="m")]
+[name="Hoederer"]Ho sentito che Manfred aveva raccattato una ragazzina. A quanto pare sei tu.
+[name="Hoederer"]Anche questi Sarkaz li tengo io sotto controllo. Sei tu il loro capo, no?
+[charslot(slot="m",name="avg_npc_054",focus="m")]
+[charslot(slot = "m", action="shake",random=true, power=5, times=60,duration=0.3)]
+[name="‘Minatore’"]Ehi, lasciami! Tu… chi diavolo sei? Che vuoi fare?
+[charslot(slot = "m", name = "avg_npc_935_1#1$1",focus="m")]
+[name="‘Autista’"]Siamo in missione per la Commissione Militare e i pezzi grossi delle Corti!
+[charslot(slot = "m", name = "avg_4088_hodrer_1#9$1",focus="m")]
+[name="Hoederer"]Perfetto. Io per loro mi occupo della disciplina.
+[multiline(name="Hoederer")]Ciao, Amiya. E naturalmente…
+[charslot(slot = "m", name = "avg_4088_hodrer_1#1$1",focus="m")]
+[multiline(name="Hoederer")]Dottore.
+[charslot(slot="m",name="avg_npc_394_1#18$1",focus="m")]
+[name="Amiya"]Signor Hoederer…
+[charslot(slot = "m", name = "avg_npc_412_1#1$1",focus="m")]
+[name="W"]Allora, il primo faccia a faccia ufficiale è stato una delusione?
+[name="W"]In effetti ha passato più tempo a fare il cattivo che a stare dalla nostra parte. Non ci sono abituata nemmeno io.
+[charslot(slot="m",name="avg_npc_394_1#8$1",focus="m")]
+[name="Amiya"]No.
+[name="Amiya"]Grazie per l'aiuto, signor Hoederer. Del resto possiamo parlare dopo.
+[charslot(slot="m",name="avg_npc_394_1#19$1",focus="m")]
+[name="Amiya"]Come vede, questo paese sta diventando il cuore di una battaglia per il suo controllo.
+[charslot(slot = "m", name = "avg_4088_hodrer_1#1$1",focus="m")]
+[name="Hoederer"]Già. Abbiamo delle informazioni importanti da condividere con voi.
+[name="Hoederer"]Su questo paese, e sulla “Linea della Vita” che si nasconde nella sua ombra.
+[charslot(slot = "m", name = "avg_4087_ines_1#1$1",focus="m")]
+[name="Ines"]Ci sono due forze che stanno attaccando la guarnigione sarkaz del paese. Una è quella del Corpo di Autosalvezza che Closure ha portato fuori da Londinium.
+[charslot(slot = "m", name = "avg_npc_412_1#1$1",focus="m")]
+[name="W"]Hmph, a quanto pare la mia casa sicura l'hanno ridotta uno schifo. Spero che quella vecchiaccia faccia una brutta fine.
+[charslot(slot = "m", name = "avg_4087_ines_1#1$1",focus="m")]
+[name="Ines"]L'altra è un'unità formata da soldati che un tempo servivano duchi diversi… e da gente che ha l'aria di profughi e operai.
+[name="Ines"]Un esercito raffazzonato, e chi lo guida è—
+[name="Ines"]Siege.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="bg_black", screenadapt="coverall", block=true)]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Delay(time=0.5)]
+[charslot]
+[dialog]
+[Sticker(id="st1", multi = true, text="Quando arriviamo in paese, i combattimenti sono quasi del tutto cessati.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nIl signor Logos non è ancora tornato dal centro del paese: a quanto pare occuparsi del rito del Vampiro non è facile.",block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="Ritrovo Siege e Delphine, e anche Misery e Closure, insieme agli altri membri del Corpo di Autosalvezza.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nQuando abbiamo lasciato Londinium non immaginavamo che, per arrivare a questo ricongiungimento a Brentwood già previsto, ogni gruppo avrebbe dovuto affrontare tante… difficoltà.",block = true)]
+[Sticker(id="st1")]
+[Dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="bg_indoor_u", screenadapt="coverall", block=true)]
+[delay(time=1)]
+[playMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[charslot]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Ci sistemiamo in una casa diroccata, ma l'atmosfera non è quella stanca e serena di quando si ritrovano dei compagni dopo tanto tempo.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nDopo aver controllato le mie condizioni, la dottoressa Kal'tsit e il Dottore devono parlare da soli, e si portano via i campioni di cristalli che abbiamo raccolto lungo il viaggio.",block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="Nella stanza torna il silenzio: tutti fissano il signor Hoederer, appoggiato da solo alla parete.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nAffila il suo spadone con un ritmo regolare come il suo respiro.",block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="Delphine ha riconosciuto Hoederer al primo sguardo.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nL'ex aiutante di campo del generale Manfred della Commissione Militare di Kazdel, che ha preso parte all'esecuzione e all'assassinio di diverse personalità politiche di Londinium.",block = true)]
+[Sticker(id="st1", multi = true, text="\nPoi il signor Hoederer ci racconta che qui c'è un Feranmut, ed è stato quello a portare i Sarkaz a Londinium.",block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Dialog]
+[PlaySound(key="$d_avg_clothmovement", volume=0.7)]
+[CameraShake(duration=0.5, xstrength=20, ystrength=20, vibrato=30, randomness=90, fadeout=true, block=false)]
+[charslot(slot="m",name="avg_npc_932_1#1$1",posfrom="0,-50",posto="0,0",duration=0.8,isblock=false)]
+[delay(time=1)]
+[charslot(slot="m",name="avg_npc_932_1#1$1",focus="m")]
+[name="‘Riccone’"]Aah— aiuto— mmh, mmh—
+[charslot(slot = "m", name = "avg_npc_935_1#1$1",focus="m")]
+[name="‘Autista’"]Sst!
+[charslot(slot="m",name="avg_npc_054",focus="m")]
+[name="‘Minatore’"]Zitto, *parolaccia sarkaz*.
+[charslot]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Ci voltiamo tutti verso il Sarkaz che non ha ancora capito cosa stia succedendo.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[charslot(slot="m",name="avg_npc_932_1#1$1",focus="m")]
+[name="‘Riccone’"]Dove siamo…
+[name="‘Riccone’"]Gente di Victoria?! E… mercenari sarkaz?
+[charslot(slot = "m", name = "avg_4071_peper_1#12$1",focus="m")]
+[name="Paprika"]Non avere paura, ci sono io.
+[charslot(slot = "m", name = "avg_4071_peper_1#15$1",focus="m")]
+[name="Paprika"]La situazione è, ehm, un po' complicata, ma fidati di me e andrà tutto bene.
+[charslot(slot = "m", name = "avg_npc_412_1#3$1",focus="m")]
+[name="W"]Non vorrete mica portarvi dietro questa zavorra anche nel resto del piano?
+[charslot(slot="m",name="avg_npc_932_1#1$1",focus="m")]
+[CameraShake(duration=0.5, xstrength=20, ystrength=20, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="‘Riccone’"]Zavorra a chi?!
+[charslot(slot="m",name="avg_npc_394_1#19$1",focus="m")]
+[name="Amiya"]Signorina W, ho promesso alla signorina Paprika che non gli faremo del male.
+[charslot(slot = "m", name = "avg_npc_412_1#2$1",focus="m")]
+[name="W"]Rhodes Island, heh. Sempre la solita.
+[charslot(slot = "m", name = "avg_npc_412_1#1$1",focus="m")]
+[name="W"]Allora per ora li mettiamo con i miei mercenari. Quelli se ne stanno con le mani in mano da fin troppo tempo: così fanno da balia alle reclute e si divertono un po'.
+[name="W"]Che ne dici, Feline dai capelli blu? È un pezzo che ci fissi.
+[name="W"]Se vuoi ammazzarci tutti, accomodati.
+[Dialog]
+[charslot]
+[delay(time=0.2)]
+[charslot(slot="m",name="avg_4110_delphn_1#7$1",duration=0.7)]
+[delay(time=1)]
+[charslot(slot="m",name="avg_4110_delphn_1#7$1",focus="m")]
+[name="Delphine"]……
+[charslot(slot = "m", name = "avg_npc_412_1#1$1",focus="m")]
+[name="W"]…Non lo fai? Tsk tsk.
+[name="W"]Se volete continuare a guardarvi in cagnesco qui, fate pure, a me non importa. Questi li porto via io.
+[name="W"]Stare qui mi dà sui nervi.
+[charslot(slot = "m", name = "avg_npc_412_1#10$1",focus="m")]
+[name="W"]Ah, Ines, se vi mettete a fare a botte con quelli di Victoria, avvisami prima. Non voglio perdermi lo spettacolo.
+[Dialog]
+[PlaySound(key="$d_gen_walk_n",volume=0.6)]
+[charslot(duration=1)]
+[delay(time=2)]
+[charslot(slot="m",name="avg_npc_394_1#11$1",focus="m")]
+[name="Amiya"]Signorina Delphine…
+[charslot(slot="m",name="avg_4110_delphn_1#1$1",focus="m")]
+[name="Delphine"]Amiya.
+[name="Delphine"]Tu…
+[charslot(slot="m",name="avg_4110_delphn_1#8$1",focus="m")]
+[name="Delphine"]Sono contenta che tu stia bene. Ero preoccupata, davvero.
+[charslot(slot="m",name="avg_npc_394_1#18$1",focus="m")]
+[name="Amiya"]……
+[charslot(slot="m",name="avg_4110_delphn_1#1$1",focus="m")]
+[name="Delphine"]Io… signorina Amiya, mi dispiace.
+[name="Delphine"]Voglio fidarmi dei criteri con cui Rhodes Island sceglie i suoi alleati.
+[charslot(slot="m",name="avg_4110_delphn_1#8$1",focus="m")]
+[name="Delphine"]È solo che… insomma… anch'io lavoro nell'intelligence. Su questo “Hoederer” qualcosa la so.
+[name="Delphine"]Su di lui… no, perfino su Misery, su Ines… per tutto il viaggio non ho potuto fare a meno di pensare…
+[charslot(slot="m",name="avg_4110_delphn_1#2$1",focus="m")]
+[name="Delphine"]Non riesco ancora ad accettarlo. Non per ora.
+[charslot(slot="m",name="avg_4110_delphn_1#1$1",focus="m")]
+[name="Delphine"]…No, forse non riuscirò mai ad accettarlo.
+[name="Delphine"]Ma adesso, come ho già detto, mi fido del giudizio di Vina.
+[name="Delphine"]Se è questo che dobbiamo fare ora, facciamolo.
+[charslot(slot = "m", name = "avg_4088_hodrer_1#1$1",focus="m")]
+[name="Hoederer"]Queste ferite non verranno dimenticate, e non devono esserlo.
+[name="Hoederer"]Per questo la guerra dei Sarkaz non è mai finita, su questa terra, Feline.
+[charslot(slot = "m", name = "avgnew_112_siege_1#12$1",focus="m")]
+[name="Siege"]Tagliare le linee di rifornimento della Commissione Militare è sempre stato il nostro obiettivo.
+[name="Siege"]In ogni caso, è il modo per far finire in fretta la guerra.
+[charslot(slot = "m", name = "avgnew_112_siege_1#1$1",focus="m")]
+[name="Siege"]Ma questo “Feranmut”…
+[charslot(slot = "m", name = "avg_4088_hodrer_1#1$1",focus="m")]
+[name="Hoederer"]…So cosa stai pensando.
+[name="Hoederer"]Ora che nessuna base è più sicura, quello scheletro può diventare il nostro asso nella manica per il contrattacco su Londinium.
+[name="Hoederer"]Non possiamo tenere testa frontalmente a nessuno degli eserciti in campo, né sfuggire facilmente alla potenza di fuoco quasi imbattibile di quell'aeronave…
+[name="Hoederer"]E allora, questo Feranmut “inafferrabile” è il mezzo più adatto a noi: un veicolo, ma anche una fortezza, persino una lancia puntata dritta al cuore.
+[name="Hoederer"]Detto questo, se ci riusciamo, apparterrà ovviamente a chi guida questo contrattacco, e non… ai “mercenari sarkaz”.
+[charslot(slot = "m", name = "avgnew_112_siege_1#1$1",focus="m")]
+[name="Siege"]…A quanto pare non abbiamo motivo di rifiutare la collaborazione.
+[charslot(slot = "m", name = "avg_4088_hodrer_1#1$1",focus="m")]
+[name="Hoederer"]“Però”.
+[charslot(slot = "m", name = "avgnew_112_siege_1#1$1",focus="m")]
+[name="Siege"]Però.
+[name="Siege"]Razionalmente capisco che non tutti i Sarkaz sono uguali, e l'“Armata Esemplare” lavora davvero in perfetta intesa con il signor Misery, che è un Sarkaz, ma… questa è amicizia tra singole persone.
+[name="Siege"]Possiamo rispettare, fidarci, perfino voler bene a qualche persona in particolare, ma quella che abbiamo davanti adesso è una guerra in cui tutte le parti hanno le mani sporche di sangue.
+[name="Siege"]Se avessimo abbastanza tempo, forse potremmo stabilire uno per uno chi ha commesso crimini di guerra e chi è innocente, ma non è possibile.
+[charslot(slot = "m", name = "avgnew_112_siege_1#9$1",focus="m")]
+[name="Siege"]È un vicolo cieco, signor Hoederer. La nostra collaborazione non sarà così semplice.
+[charslot(slot="m",name="avg_npc_394_1#19$1",focus="m")]
+[name="Amiya"]È proprio per questo che siamo qui.
+[name="Amiya"]Rhodes Island farà da mediatore e da tramite tra le due parti.
+[name="Amiya"]Perché il popolo di Victoria non soffra più per la guerra, perché i Sarkaz di Kazdel non vengano più trascinati nell'abisso: sono entrambe cause giuste.
+[name="Amiya"]Non c'è bisogno di forzare strette di mano e riconciliazioni: lasciamo tutto a dopo, quando questa guerra assurda sarà finita.
+[name="Amiya"]Gli slogan non servono a niente. A fermare tutto questo, alla fine, saranno soltanto le nostre azioni.
+[charslot(slot = "m", name = "avgnew_112_siege_1#3$1",focus="m")]
+[name="Siege"]…Rhodes Island è proprio così. Ho sentito che lei, signor Hoederer, in passato ha già avuto a che fare con Rhodes Island?
+[charslot(slot = "m", name = "avg_4088_hodrer_1#1$1",focus="m")]
+[name="Hoederer"]……
+[charslot(slot = "m", name = "avgnew_112_siege_1#12$1",focus="m")]
+[name="Siege"]Lei ha detto che dove si trova il Feranmut ci sono molte truppe sarkaz di guarnigione.
+[charslot(slot = "m", name = "avg_4088_hodrer_1#1$1",focus="m")]
+[name="Hoederer"]Ma, a voler essere razionali, un piccolo gruppo scelto è meglio di…
+[charslot(slot = "m", name = "avgnew_112_siege_1#3$1",focus="m")]
+[name="Siege"]Meglio che mandare operai e teppisti di strada a farsi ammazzare allo scoperto, giusto? Può dirlo chiaro e tondo, non me la prendo.
+[charslot(slot = "m", name = "avgnew_112_siege_1#1$1",focus="m")]
+[name="Siege"]Ma i ragazzi che mi seguono non si perdono un'occasione per suonarle ai Sarkaz.
+[name="Siege"]I nostri carri armati vi aiuteranno ad attirare il fuoco della guarnigione.
+[charslot]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Vedo il signor Hoederer sorridere. A quanto pare, questo lato di Siege riesce a farlo rilassare un po'.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nIn fondo, sembra che abbia sempre qualcosa che non dice.",block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[charslot(slot = "m", name = "avg_4088_hodrer_1#9$1",focus="m")]
+[name="Hoederer"]Basta e avanza, grazie.
+[charslot]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Il signor Hoederer ringrazia, e la discussione si può dire conclusa.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="Hoederer, mercenario sarkaz.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nDopo che abbiamo ritrovato W a Chernobog, Ascalon mi ha dato il suo fascicolo completo: una storia che risale… ai tempi di Babel.",block = true)]
+[Sticker(id="st1", multi = true, text="\nPer questo mi fido di lui.",block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[charslot(slot = "m", name = "avg_4088_hodrer_1#1$1",focus="m")]
+[name="Hoederer"]…Signorina Amiya.
+[name="Hoederer"]È la prima volta che collaboriamo ufficialmente. Con “Rhodes Island”.
+[charslot(slot="m",name="avg_npc_394_1#21$1",focus="m")]
+[name="Amiya"]Sì, signor Hoederer.
+[name="Amiya"]Ma mi permetta di farle una domanda…
+[charslot(slot = "m", name = "avg_4088_hodrer_1#9$1",focus="m")]
+[name="Hoederer"]Certo.
+[charslot(slot="m",name="avg_npc_394_1#18$1",focus="m")]
+[name="Amiya"]I suoi dubbi e le sue preoccupazioni… poco fa non li ha detti. Quello che pensa davvero, in fondo al cuore…
+[name="Amiya"]È salvare più vite possibile, fermare la guerra e l'odio. Non è così?
+[charslot(slot = "m", name = "avg_4088_hodrer_1#4$1",focus="m")]
+[name="Hoederer"]……
+[charslot(slot = "m", name = "avg_4088_hodrer_1#2$1",focus="m")]
+[name="Hoederer"]Ho sentito dire che il Re dei Sarkaz legge nei cuori con facilità, non come le sensazioni vaghe di Ines. Immagino di non poterti nascondere niente.
+[charslot(slot="m",name="avg_npc_394_1#19$1",focus="m")]
+[name="Amiya"]Rispetto un Sarkaz che lotta dai tempi di Babel fino a oggi.
+[name="Amiya"]Vorrei che fosse lei a rispondermi, di sua spontanea volontà.
+[charslot(slot = "m", name = "avg_4088_hodrer_1#1$1",focus="m")]
+[name="Hoederer"]…Capisco.
+[charslot(slot = "m", name = "avg_4088_hodrer_1#9$1",focus="m")]
+[name="Hoederer"]Sì.
+[name="Hoederer"]Lotterò… per quel futuro.
+[charslot(slot="m",name="avg_npc_394_1#21$1",focus="m")]
+[name="Amiya"]Bene.
+[name="Amiya"]Grazie per la risposta. E… grazie per la fiducia.
+[Dialog]
+[charslot]
+[delay(time=0.2)]
+[PlaySound(key="$d_gen_walk_n",volume=0.6)]
+[charslot(slot="m",name="char_003_kalts_1",duration=0.7)]
+[delay(time=1.5)]
+[PlaySound(key="$d_avg_runstop")]
+[charslot(slot="m",name="avg_npc_1072_1#1$1",duration=0.7)]
+[delay(time=1.5)]
+[charslot(slot="m",name="avg_npc_394_1#21$1",focus="m")]
+[name="Amiya"]Signor Logos, dottoressa Kal'tsit, siete tornati!
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="m")]
+[name="Logos"]Ho analizzato il rito del Vampiro. C'è da preoccuparsi.
+[name="Logos"]È davvero una benedizione legata al sangue della stirpe, e usa tecniche antiche e precise.
+[name="Logos"]Il Sovrano sfrutta il potere della stregoneria per raccogliere il sangue versato in guerra e risvegliare così il lignaggio dei guerrieri sarkaz.
+[name="Logos"]Ricorda senza sosta ai Sarkaz quanto sono diversi, nell'essenza, dalle altre razze. Più che un potenziamento, è una lusinga.
+[name="Logos"]Ma la cosa più importante è che… temo che questa sia solo una piccola parte del potere che sta raccogliendo qui.
+[name="Logos"]Il grosso dell'energia finisce chissà dove. Ho provato a seguirne le tracce, ma la struttura delle Arti è complessa e caotica: punta soltanto verso Londinium.
+[charslot(slot = "m", name = "avgnew_112_siege_1#5$1",focus="m")]
+[name="Siege"]Che razza di gioco sta facendo?
+[charslot(slot="m",name="avg_npc_1072_1#5$1",focus="m")]
+[name="Logos"]E questo mi ha fatto pensare a un'altra cosa.
+[name="Logos"]In questo momento, al centro del campo di battaglia, c'è un capo sarkaz ancora più abile del Vampiro ad assorbire e sfruttare la morte.
+[name="Logos"]Se si trattasse davvero solo di “potenziare i soldati”, che bisogno ci sarebbe della stregoneria della Corte del Sangue? E perché scegliere proprio la forma di un cerchio rituale? E perché non risparmiare nemmeno i villaggi ai margini della guerra?
+[charslot(slot = "m", name = "avg_4088_hodrer_1#1$1",focus="m")]
+[name="Hoederer"]E la conclusione?
+[charslot(slot="m",name="char_003_kalts_1",focus="m")]
+[name="Kal'tsit"]L'aeronave, il Feranmut, The Shard, e ora questo congegno di stregoneria.
+[name="Kal'tsit"]Le preoccupazioni del Dottore erano fondate.
+[name="Kal'tsit"]Come hai detto tu, il Feranmut sarà il nostro punto di svolta più importante. Dobbiamo entrare in azione il prima possibile.
+[name="Kal'tsit"]Il Vampiro, i Nachzehrer, e perfino il Confessarius, che si è esposto agli occhi di Nightingale in modo così insolito: stanno tutti rischiando il tutto per tutto.
+[name="Kal'tsit"]Non è un caso che la guerra sia scoppiata proprio adesso.
+[charslot(slot="m",name="avg_npc_394_1#15$1",focus="m")]
+[name="Amiya"]…Theresis ha preparato a Londinium un'ultima arma segreta. Ma certo, impadronirsi della capitale di una nazione è già di per sé un'assurdità…
+[name="Amiya"]Ma che cosa potrà essere?
+[charslot(slot="m",name="char_003_kalts_1",focus="m")]
+[name="Kal'tsit"]……
+[name="Kal'tsit"]Lascia che cominci a spiegare da una domanda fondamentale.
+[name="Kal'tsit"]La domanda più fondamentale di tutte, che perfino i Sarkaz hanno dimenticato.
+[name="Kal'tsit"]“Perché i Sarkaz sono la razza più esposta all'oripatia?”
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=3, block=true)]
+[stopmusic(fadetime=2)]
+[charslot]
+[Image]

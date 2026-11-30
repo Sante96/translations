@@ -1,0 +1,388 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[Background(image="bg_black",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[PlayMusic(intro="$ponder_intro", key="$ponder_loop", volume=0.6)]
+[Delay(time=2)]
+[interlude(maskid = "ui_cutin_mask_vertical", style = 1, size = "600, 720",offset = "-120,0", channel = 2)]
+[interlude(channel = 2, type = 2, name = "43_g8_wildernesswarcircle", afrom = 0, ato = 1, aduration = 3, sfrom = "1.9,1.9", sto = "1.9,1.9", sduration = 0)]
+[delay(time=2)]
+[interlude(channel = 2, type = 1, slot = "m", offset = "-120,50", name = "cutin_char_5",sfrom = "1.2,1.2", sto = "1.2,1.2",  aduration = 2,block=false)]
+[interlude(channel = 2, type = 1, slot = "m", pfrom = "-120,50", pto = "-170,50", duration = 40)]
+[delay(time=2)]
+[Dialog]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Non ho mai sentito così chiaramente il mio sangue scorrermi nelle vene.", x=300,y=270, alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nSi agita all'impazzata, attraversa braccia e gambe e alla fine si raccoglie tutto nel mio cuore.",block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="A Rhodes Island, quando gli operatori medici mi visitavano, volevano farmi un'iniezione di… come si chiamava quella roba? Non me lo ricordo.",x=300,y=270, alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="Li ho spaventati per bene: non ci tengo proprio ad avere in corpo, oltre all'Originium, chissà quale altra porcheria.",x=300,y=270, alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nE va bene, adesso l'ho capito: è davvero grazie a questo sangue che stiamo in vita.",block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="Trasporta l'ossigeno e roba del genere, me l'ha spiegato Hoederer.",x=300,y=270, alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nMa adesso questa sensazione la odio.",block = true)]
+[Sticker(id="st1")]
+[charslot]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Siete il mio sangue? Allora fate come dico io.", x=300,y=270, alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nAltrimenti, sloggiate dal mio corpo.",block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="Porto la mano al coltello che ho alla cintura.", x=300,y=270, alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1")]
+[Delay(time=1)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[interlude(channel = 2,clear = true)]
+[Background(image="bg_black", screenadapt="coverall", block=true)]
+[PlaySound(key="$d_avg_daggerexsheath", volume=0.6)]
+[delay(time=0.3)]
+[PlaySound(key="$d_avg_inject", volume=0, loop=false, channel="bld")]
+[SoundVolume(volume=0.6,channel="bld", fadetime=2)]
+[delay(time=1)]
+[Dialog]
+[charslot]
+[Background(image="43_g8_wildernesswarcircle", screenadapt="coverall", block=true)]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=0.5)]
+[charslot(slot="m",name="avg_npc_412_1#2$1",duration=0.7)]
+[delay(time=1)]
+[charslot(slot="m",name="avg_npc_412_1#2$1",focus="m")]
+[name="W"]Haah—
+[charslot(slot="m",name="avg_4087_ines_1#6$1",focus="m")]
+[name="Ines"]W, ma che ti succede?!
+[charslot(slot="m",name="avg_npc_412_1#2$1",focus="m")]
+[name="W"]Niente, un po' di salasso.
+[Dialog]
+[charslot]
+[charslot(slot="m",name="avg_4088_hodrer_1#6$1",duration=0.5)]
+[delay(time=0.7)]
+[charslot(slot="m",name="avg_4088_hodrer_1#6$1",focus="m")]
+[name="Hoederer"]Fiuu…
+[Dialog]
+[charslot]
+[charslot(slot="m",name="avg_npc_869_1#6$1",duration=0.5)]
+[delay(time=0.7)]
+[charslot(slot = "m", name = "avg_npc_869_1#6$1",focus="m")]
+[name="Ermengarde"]——
+[dialog]
+[charslot]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Hoederer aggrotta la fronte, e anche la Lich si tiene stretto il cappello.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nL'agitazione finalmente si placa. No, diciamo piuttosto che noi, gente tosta, ci siamo abituati.",block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[charslot(slot="m",name="avg_4088_hodrer_1#1$1",focus="m")]
+[name="Hoederer"]Ines, tutto bene?
+[charslot(slot="m",name="avg_4087_ines_1#14$1",focus="m")]
+[name="Ines"]Io sto benissimo. Siete voi che dovete darmi una spiegazione.
+[charslot(slot="m",name="avg_npc_412_1#1$1",focus="m")]
+[name="W"]Ho capito: queste pietre non fanno effetto sulle vecchie arpie senza cuore. Kal'tsit qui potrebbe mettersi a ballare.
+[charslot(slot="m",name="avg_4087_ines_1#1$1",focus="m")]
+[name="Ines"]Non ne dubito. Intanto ti consiglio di fasciarti la ferita.
+[charslot(slot="m",name="avg_npc_412_1#7$1",focus="m")]
+[name="W"]Ho colpito con precisione, ho evitato l'arteria.
+[charslot(slot="m",name="avg_4087_ines_1#14$1",focus="m")]
+[name="Ines"]Quindi è un congegno pensato contro i Sarkaz? Ha a che fare con il sangue?
+[charslot(slot="m",name="avg_4087_ines_1#3$1",focus="m")]
+[name="Ines"]Sarkaz, sangue… heh, davvero difficile da indovinare.
+[charslot(slot = "m", name = "avg_npc_869_1#9$1",focus="m")]
+[name="Ermengarde"]Questi congegni di stregoneria… non si sono ancora attivati davvero.
+[charslot(slot = "m", name = "avg_npc_869_1#8$1",focus="m")]
+[name="Ermengarde"]Mh… mi sono avvicinata per via di una certa sensazione di disagio, ed ecco il colpevole.
+[name="Ermengarde"]Non c'è da stupirsi che i maestri siano sempre fin troppo cauti con le faccende di Londinium.
+[charslot(slot="m",name="avg_npc_412_1#13$1",focus="m")]
+[name="W"]E se si attivassero davvero, che succederebbe? Tutti i Sarkaz scoppierebbero come palloncini? E poi il Sovrano dei Vampiri inzupperebbe quelli di Victoria col nostro sangue?
+[charslot(slot="m",name="avg_4088_hodrer_1#8$1",focus="m")]
+[name="Hoederer"]Qui intorno… niente solchi di ruote, nessuna traccia di trasporto.
+[charslot(slot="m",name="avg_4088_hodrer_1#4$1",focus="m")]
+[name="Hoederer"]Hanno portato questi enormi cristalli da così lontano e li hanno sganciati direttamente qui?
+[name="Hoederer"]…Mi pare di aver già sentito parlare di un metodo del genere.
+[charslot(slot="m",name="avg_4088_hodrer_1#1$1",focus="m")]
+[name="Hoederer"]Signora Ermengarde… a quanto pare nemmeno questo ha a che fare con lei.
+[charslot(slot = "m", name = "avg_npc_869_1#9$1",focus="m")]
+[name="Ermengarde"]Naturalmente. I Lich non sono in grado di fare una cosa simile: lo “spazio” che studiamo noi non è quello di qui.
+[charslot(slot="m",name="avg_4088_hodrer_1#1$1",focus="m")]
+[name="Hoederer"]E poi, poco fa mi è sembrato che lei mi avesse riconosciuto?
+[charslot(slot = "m", name = "avg_npc_869_1#9$1",focus="m")]
+[name="Ermengarde"]Hoederer, giusto?… Ho notato i tuoi libri: alcune copie manoscritte circolano persino tra i Sarkaz di Leithanien.
+[charslot(slot="m",name="avg_4088_hodrer_1#1$1",focus="m")]
+[name="Hoederer"]Ha qualche indizio?
+[charslot(slot = "m", name = "avg_npc_869_1#7$1",focus="m")]
+[name="Ermengarde"]E perché dovrei aiutarvi? Mi avete appena fatto saltare in aria il cubetto.
+[dialog]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Tsk. Quella tizia mi ha appena lanciato un'occhiata storta.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1")]
+[charslot]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[charslot(slot="m",name="avg_npc_412_1#1$1",focus="m")]
+[name="W"]Almeno non ti ho infilato una bomba in quel buco che hai nel petto.
+[charslot(slot = "m", name = "avg_npc_869_1#7$1",focus="m")]
+[name="Ermengarde"]Mh-mh. I mercenari sarkaz di oggi hanno tutti questa fretta di morire?
+[dialog]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Se dice un'altra parola, lo faccio davvero.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[charslot(slot = "m", name = "avg_npc_869_1#2$1",focus="m")]
+[name="Ermengarde"]…Lasciamo perdere.
+[charslot(slot = "m", name = "avg_npc_869_1#9$1",focus="m")]
+[name="Ermengarde"]Parliamo della visione di poco fa.
+[name="Ermengarde"]Erano dei residui… dello spazio, del tempo.
+[name="Ermengarde"]Cercavate dei solchi di ruote, prima? La visione è il solco. Un'Arte molto particolare ha influenzato questo posto.
+[charslot(slot="m",name="avg_4088_hodrer_1#1$1",focus="m")]
+[name="Hoederer"]Ma quelle non erano Arti dell'Originium, e nemmeno stregoneria sarkaz.
+[charslot(slot = "m", name = "avg_npc_869_1#9$1",focus="m")]
+[name="Ermengarde"]Questi cerchi rituali sono davvero legati ai Vampiri, e la visione è davvero legata ai cerchi, eppure non c'è un collegamento diretto.
+[charslot(slot = "m", name = "avg_npc_869_1#1$1",focus="m")]
+[name="Ermengarde"]Chissà… magari questi indizi ti torneranno utili?
+[charslot(slot="m",name="avg_4088_hodrer_1#1$1",focus="m")]
+[name="Hoederer"]…Qual è la posizione dei Lich?
+[charslot(slot = "m", name = "avg_npc_869_1#1$1",focus="m")]
+[name="Ermengarde"]Come sempre, nessuna promessa.
+[charslot(slot="m",name="avg_4088_hodrer_1#1$1",focus="m")]
+[name="Hoederer"]Eppure un informatore mi ha detto che di recente anche a Kazdel… si sono visti alcuni Lich. Di solito voi a Kazdel non vi fate vedere granché.
+[charslot(slot = "m", name = "avg_npc_869_1#1$1",focus="m")]
+[name="Ermengarde"]…Oh?
+[name="Ermengarde"]Hai lasciato Babel, ti sei unito a un'organizzazione di infetti, alla fine sei arrivato a Londinium, e riesci ancora a mantenere una rete di informatori a Kazdel?
+[name="Ermengarde"]Sei davvero solo un mercenario? Secondo me, con le tue capacità, in Leithanien potresti diventare come minimo un Custode del Güldenesgesatz. Ah, peccato che con le Arti tu non sia un granché.
+[charslot(slot="m",name="avg_4088_hodrer_1#8$1",focus="m")]
+[name="Hoederer"]Abitudini personali.
+[charslot(slot = "m", name = "avg_npc_869_1#1$1",focus="m")]
+[name="Ermengarde"]…Mh-mh. “Abitudini personali”.
+[name="Ermengarde"]Questo campo di battaglia è così vasto: se avessi davvero voluto andarmene senza farmi notare, pensi che sareste riusciti a fermarmi?
+[charslot(slot="m",name="avg_4088_hodrer_1#4$1",focus="m")]
+[name="Hoederer"]Anche lei… ci stava cercando?
+[charslot(slot = "m", name = "avg_npc_869_1#1$1",focus="m")]
+[name="Ermengarde"]Diciamo di sì. Mi interessi un po'.
+[charslot(slot="m",name="avg_4087_ines_1#13$1",focus="m")]
+[name="Ines"]Voi Sarkaz dovete per forza parlare per indovinelli?
+[dialog]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="È la prima volta che Ines si intromette. Sta perdendo la pazienza, bene.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1")]
+[Dialog]
+[PlaySound(key="$d_avg_cloakmovement", volume=0.8)]
+[Sticker(id="st1", multi = true, text="Lei attira l'attenzione, e io faccio fuori questa specie di Lich.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1")]
+[charslot]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[delay(time=1.5)]
+[charslot(slot = "m", name = "avg_npc_869_1#1$1",focus="m")]
+[name="Ermengarde"]Visto che persino tu ricevi notizie da Kazdel, è chiaro che quei due fratelli fanno solo finta di non vedere.
+[name="Ermengarde"]Dobbiamo, ehm, preparare per Theresis un piano di riserva. Stiamo prendendo in mano Kazdel. Sono venuti tutti in Victoria: qualcuno dovrà pur badare alla vecchia casa.
+[charslot(slot="m",name="avg_npc_412_1#13$1",focus="m")]
+[name="W"]Che piano di riserva, una festa per la vittoria?
+[charslot(slot = "m", name = "avg_npc_869_1#1$1",focus="m")]
+[name="Ermengarde"]Esatto, è la prima parte del piano. E poi magari istituiamo una festa della fondazione o roba simile.
+[charslot(slot="m",name="avg_npc_412_1#5$1",focus="m")]
+[name="W"]……
+[charslot(slot = "m", name = "avg_npc_869_1#1$1",focus="m")]
+[name="Ermengarde"]Ahah, basta scherzi—
+[charslot(slot = "m", name = "avg_npc_869_1#9$1",focus="m")]
+[name="Ermengarde"]—questa è davvero la prima parte del piano.
+[name="Ermengarde"]Theresis e Theresa non hanno la minima intenzione di ritirarsi: a quanto pare vogliono davvero fare di Londinium il campo della battaglia decisiva contro il mondo intero.
+[name="Ermengarde"]Non sappiamo nemmeno noi da dove venga tutta questa sicurezza, ma se è un piano di quei due fratelli, avranno di sicuro dei mezzi preparati da tempo.
+[name="Ermengarde"]Quindi, se ci riusciranno davvero, ricostruiremo per davvero Kazdel, ricostruiremo la terra promessa dei Sarkaz.
+[charslot(slot="m",name="avg_4088_hodrer_1#7$1",focus="m")]
+[name="Hoederer"]…E se falliranno?
+[name="Hoederer"]Se i Sarkaz falliranno qui, perderemo un'intera generazione di giovani, e forse tutti i giovani a venire.
+[name="Hoederer"]Dopo quella spedizione di duecento anni fa, la maggior parte delle nazioni non sa granché della situazione di Kazdel, e non le interessa nemmeno.
+[name="Hoederer"]Ancora oggi molti potenti di Victoria pensano che Kazdel non sia altro che un cumulo di rovine.
+[name="Hoederer"]Ma prima della guerra civile, grazie all'opera di Sua Altezza Theresa, Kazdel aveva già i primi abbozzi di una città mobile.
+[charslot(slot="m",name="avg_npc_412_1#5$1",focus="m")]
+[name="W"]Ma Theresis ha mandato tutto all'aria. Adesso Kazdel non è altro che un gigantesco trattore stregato, di quelli che perdono pezzi mentre vanno avanti.
+[charslot(slot="m",name="avg_4088_hodrer_1#7$1",focus="m")]
+[name="Hoederer"]Kazdel non regge una guerra degna di questo nome, e il Reggente ne ha appena scatenata una.
+[name="Hoederer"]Una volta iniziato il conflitto, le spie di tutte le parti avranno sicuramente preso contatto con Kazdel. E le nazioni che stanno alla finestra, come vedranno… i Sarkaz sul loro territorio?
+[charslot(slot = "m", name = "avg_npc_869_1#9$1",focus="m")]
+[name="Ermengarde"]Mh, sei un pessimista. Bene, lo sono anch'io.
+[name="Ermengarde"]Quindi, la seconda parte del piano: i Lich rimasti a Kazdel hanno già preparato un piano per smembrare Kazdel.
+[charslot(slot = "m", name = "avg_npc_869_1#6$1",focus="m")]
+[name="Ermengarde"]Se Theresis fallisce, Kazdel verrà subito divisa in qualche pezzo, o perfino in una decina e più…
+[charslot(slot = "m", name = "avg_npc_869_1#9$1",focus="m")]
+[name="Ermengarde"]Ogni pezzo, con i suoi quartieri residenziali, secondo le, ehm, unità “di clan” già stabilite, si nasconderà nel cuore delle terre selvagge.
+[name="Ermengarde"]Pianificare le rotte, bilanciare la produzione, fare in modo che aver trasformato Kazdel in una città mobile non sia stato del tutto inutile. Per i Sarkaz, l'ostilità del resto dell'umanità è una Catastrofe.
+[name="Ermengarde"]Per Kazdel comincerà un'altra età dell'esilio.
+[dialog]
+[charslot]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Di nuovo l'esilio.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nMa che fesserie va dicendo? Perché, adesso non siamo in esilio? Su quale città mobile ce ne stiamo belli tranquilli a guardare le nubi della Catastrofe sorseggiando il tè del pomeriggio?",block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[charslot(slot="m",name="avg_4088_hodrer_1#1$1",focus="m")]
+[name="Hoederer"]……
+[charslot(slot="m",name="avg_4088_hodrer_1#2$1",focus="m")]
+[name="Hoederer"]I Sarkaz ormai sono strettamente uniti. Non nel modo che speravo io… ma quanto al risultato, Theresis ci è riuscito.
+[charslot(slot="m",name="avg_4088_hodrer_1#2$1",focus="m")]
+[name="Hoederer"]Ma l'unità può voler dire qualcosa di più dell'ennesima vendetta e dell'ennesimo massacro.
+[charslot(slot = "m", name = "avg_npc_869_1#1$1",focus="m")]
+[name="Ermengarde"]Anche se questa unità si fonda sull'odio e sulla guerra? Non è facile, fratellone Hoederer.
+[charslot(slot="m",name="avg_4088_hodrer_1#1$1",focus="m")]
+[name="Hoederer"]……
+[charslot(slot = "m", name = "avg_npc_869_1#9$1",focus="m")]
+[name="Ermengarde"]Kazdel non è solo una città: è ognuna delle persone che la considerano casa.
+[name="Ermengarde"]Nel piano originale, Kazdel non aveva bisogno di molti abitanti… e comunque non ci permetterebbero di portare via tanta gente.
+[charslot(slot="m",name="avg_4088_hodrer_1#1$1",focus="m")]
+[name="Hoederer"]Dobbiamo porre fine a questa guerra in Victoria, prima possibile.
+[name="Hoederer"]Se l'odio non si può cancellare, almeno possiamo sfruttarne il calore per forgiare l'ossatura di Kazdel.
+[name="Hoederer"]E ogni vita, per la Kazdel del futuro, potrebbe essere importante.
+[charslot(slot = "m", name = "avg_npc_869_1#11$1",focus="m")]
+[name="Ermengarde"]Facile a dirsi—
+[charslot(slot="m",name="avg_4088_hodrer_1#1$1",focus="m")]
+[name="Hoederer"]Il metodo di cui parlavamo poco fa, quello che permette di trasportare rifornimenti e persone a grandi distanze… Temo sia proprio ciò su cui indaghiamo da tempo: la “Linea della Vita” della Commissione Militare a Londinium.
+[name="Hoederer"]La troverò e la prenderò sotto il mio controllo. Se ha potuto portarci a Londinium, allora… potrà anche riportarci a casa.
+[name="Hoederer"]Prima che tutti quanti finiscano sepolti.
+[charslot(slot = "m", name = "avg_npc_869_1#8$1",focus="m")]
+[name="Ermengarde"]…Mh.
+[multiline(name="Ermengarde")]Io…
+[charslot(slot = "m", name = "avg_npc_869_1#9$1",focus="m")]
+[multiline(name="Ermengarde")]Non è detto che tu ci riesca: sei solo un mercenario.
+[charslot(slot="m",name="avg_4088_hodrer_1#9$1",focus="m")]
+[name="Hoederer"]“Che tutti abbiano una casa a cui tornare.”
+[charslot(slot="m",name="avg_npc_412_1#6$1",focus="m")]
+[name="W"]……
+[dialog]
+[charslot]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Theresa.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nHo sempre cercato di tenere quel nome lontano da questa guerra.",block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="Sua Altezza, lei…", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nUna guerra identica a tutte quelle di prima, chi potrebbe mai lasciar riposare in pace?",block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="Ahah, sarà qualche gioco di prestigio di quel bastardo di Theresis. Ha ucciso Sua Altezza, e adesso la profana pure.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nLo farò inginocchiare a chiedere scusa.",block = true)]
+[Sticker(id="st1", multi = true, text="\nE quando avrà finito di scusarsi, gli farò esplodere la testa come un fuoco d'artificio.",block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Dialog]
+[delay(time=1)]
+[charslot(slot = "m", name = "avg_npc_869_1#1$1",focus="m")]
+[name="Ermengarde"]…Avvicinarti è stata davvero la scelta giusta. Riferirò ai Lich le tue intenzioni come… la posizione di ciò che resta di Babel.
+[charslot(slot="m",name="avg_4088_hodrer_1#9$1",focus="m")]
+[name="Hoederer"]La ringrazio.
+[charslot(slot = "m", name = "avg_npc_869_1#7$1",focus="m")]
+[name="Ermengarde"]Però mi avete fatto saltare il cubetto! Come faccio a tornare indietro, a piedi?
+[charslot(slot="m",name="avg_4087_ines_1#3$1",focus="m")]
+[name="Ines"]Otto chilometri a nord-ovest c'è un accampamento di trasporti sarkaz: va' a rubare un mezzo a loro.
+[name="Ines"]Serve una mano?
+[charslot(slot = "m", name = "avg_npc_869_1#6$1",focus="m")]
+[name="Ermengarde"]…Lascia stare.
+[name="Ermengarde"]Non ho nessuna voglia di farmi beccare di nuovo da lei, e farle scoprire che sto trafficando di nascosto con voi.
+[charslot(slot = "m", name = "avg_npc_869_1#1$1",focus="m")]
+[name="Ermengarde"]Allora, buona fortuna. Spero che, dopo averla incontrata… sarete ancora vivi per mantenere la vostra promessa.
+[Dialog]
+[stopmusic(fadetime=2.5)]
+[PlaySound(key="$d_avg_highheelfts", volume=0.6)]
+[charslot(duration=1.5)]
+[delay(time=2.5)]
+[dialog]
+[charslot]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="“Lei”?", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nUn momento.",block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[charslot(slot="m",name="avg_npc_412_1#3$1",focus="m")]
+[name="W"]Non avete… una sensazione familiare?
+[charslot(slot="m",name="avg_4087_ines_1#14$1",focus="m")]
+[name="Ines"]Di che parli?
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Background(image="bg_black", screenadapt="coverall", block=true)]
+[delay(time=0.5)]
+[playMusic(intro="$plot_intro", key="$plot_loop", volume=0.6)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Sticker(id="st1", multi = true, text="Di che parlo? Non lo so nemmeno io.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nChe schifo, i discorsi sentimentali di questo genere dovrei lasciarli a Hoederer.",block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="…Però, che cos'è?", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1")]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Background(image="43_g8_wildernesswarcircle",screenadapt="coverall", block=true)]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[Delay(time=1)]
+[dialog]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Non lontano da qui, c'è qualcuno seduto in cima a un'altura. Proprio al margine della visione che si è dissolta.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nSe ne sta seduta lì, come se non avesse un pensiero al mondo.",block = true)]
+[Sticker(id="st1", multi = true, text="\nI lunghi capelli rosa pallido le ricadono sulle spalle, come sempre.",block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[charslot(slot="m",name="avg_npc_056",focus="m",duration=1)]
+[delay(time=1)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="E poi quello sguardo, quello sguardo… triste…", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Dialog]
+[charslot(duration=1)]
+[Delay(time=1)]
+[dialog]
+[charslot]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Distolgo gli occhi.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Background(image="bg_black",screenadapt="coverall", block=true)]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Delay(time=0.5)]
+[dialog]
+[charslot]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="…Com'è possibile?", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nCom'è possibile com'è possibile com'è possibile…",block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="No, non è un'allucinazione…", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nNell'istante in cui l'ho vista, l'ho capito: non è un'allucinazione.",block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="È lei.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[charslot]
+[Background(image="43_g8_wildernesswarcircle",screenadapt="coverall", block=true)]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=0.5)]
+[charslot(slot="m",name="avg_npc_412_1#3$1",focus="m")]
+[name="W"]…Altezza?
+[dialog]
+[charslot]
+[Delay(time=2)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Se n'è andata.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nVorrei allungare la mano—",block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="No, lascia stare.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nForse è meglio rimandare alla prossima volta.",block = true)]
+[Sticker(id="st1", multi = true, text="\nTanto… non può essere vera.",block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="È solo… somigliante, tanto, tantissimo, una copia perfetta, capace di ingannare gli occhi di quasi tutti gli allocchi.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1")]
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=3, block=true)]
+[stopmusic(fadetime=2)]
+[charslot]
+[Image]

@@ -1,0 +1,832 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[Background(image="bg_black",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[playMusic(intro="$loneliness_intro", key="$loneliness_loop", volume=0.6)]
+[delay(time=1)]
+[interlude(maskid = "ui_cutin_mask_vertical", style = 1, size = "600, 720",offset = "-120,0", channel = 2)]
+[interlude(channel = 2, type = 2, name = "34_g11_hispdwarshipdeck", afrom = 0, ato = 1, aduration = 3, sfrom = "1.9,1.9", sto = "1.9,1.9", sduration = 0,block=true)]
+[delay(time=2)]
+[interlude(channel = 2, type = 1, slot = "m", offset = "-120,50", name = "cutin_char_8", aduration = 2,block=false)]
+[interlude(channel = 2, type = 1, slot = "m", pfrom = "-120,50", pto = "-170,50", duration = 40)]
+[delay(time=2)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=1, block=true)]
+[Sticker(id="st1", multi = true, text="Sai qual è la cosa più crudele?", x=300,y=270, alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="Non è il buio totale, né un tormento senza fine, né un vicolo oscuro che non sembra finire mai, con un'infinità di assassini nascosti nell'ombra.", x=300,y=270, alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nÈ quando sei convinto che sia tutto finito, che ogni dolore sia finalmente arrivato alla fine, e una mano gentile ti tira fuori dall'incubo.",block = true)]
+[Sticker(id="st1", multi = true, text="\nE poi, all'improvviso, scopri che quella salvezza era solo uno scherzo, una breve tregua prima di sprofondare in un buio ancora più fitto.",block = true)]
+[Sticker(id="st1", multi = true, text="\nUna sofferenza ancora più grande ti osserva a braccia conserte, a pochi passi di distanza.",block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="E tu non hai la forza di rispondere a quello scherno.", x=300,y=270, alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1")]
+[stopsound(channel="wind",fadetime=2)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[interlude(channel = 2,clear = true)]
+[Background(image="34_g11_hispdwarshipdeck",screenadapt="showall")]
+[Delay(time=1)]
+[PlaySound(key="$d_avg_snowstormflp", volume=0.6, loop=true, channel="wind",fadetime=3)]
+[charslot(slot="m",name="avgnew_112_siege_1#9$1",focus="m")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[Delay(time=1)]
+[Dialog]
+[name="Siege"]Delphine, tu… vuoi unirti a noi?
+[name="Siege"]Il feretro della duchessa di Windermere sta per essere trasferito sulle navi da guerra veloci arrivate in rinforzo. Alcuni profughi le sono molto grati, e hanno organizzato di loro iniziativa una cerimonia per accompagnare il feretro…
+[dialog]
+[charslot]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Continua a fissare il punto in cui sua madre è caduta, anche se il sangue è stato ripulito da tempo.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="Forse invitarla adesso è stata una pessima idea…", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nMi sto già pentendo.",block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Dialog]
+[charslot(slot="m",name="avg_npc_866_1#6$1",duration=1)]
+[Delay(time=1.5)]
+[charslot(slot="m",name="avg_npc_866_1#6$1",focus="m")]
+[name="Delphine"]Signorina Vina, puoi ringraziare tutti da parte mia? Io… vorrei restare qui ancora un po'.
+[charslot(slot="m",name="avgnew_112_siege_1#9$1",focus="m")]
+[name="Siege"]Cosa ti ha detto quella gente di prima?
+[charslot(slot="m",name="avg_npc_866_1#6$1",focus="m")]
+[name="Delphine"]…Niente. Solo che per ora era meglio se restavo qui a “calmarmi”.
+[name="Delphine"]Le Guardie della Spada sono salite a bordo della flotta di scorta arrivata in ritardo. Quasi tutte… sono rimaste in silenzio, in mezzo agli altri nobili in preda al panico.
+[charslot(slot="m",name="avg_npc_866_1#8$1",focus="m")]
+[name="Delphine"]……
+[name="Delphine"]È bastato un attimo di distrazione, perché volevo salvare quel soldato…
+[name="Delphine"]Il Vampiro ha allungato la mano verso di me e, che fosse o no una trappola evidente, la mamma… è rimasta ferita per questo.
+[name="Delphine"]La formazione è andata in pezzi, ci sono stati morti e feriti. Le Guardie della Spada non proteggono mai chi le comanda: esistono solo per portare a termine il loro obiettivo…
+[name="Delphine"]…Ma il nemico che avevano davanti era potente… oltre ogni immaginazione.
+[name="Delphine"]……
+[charslot(slot="m",name="avgnew_112_siege_1#9$1",focus="m")]
+[name="Siege"]Delphine…
+[charslot(slot="m",name="avg_npc_866_1#6$1",focus="m")]
+[name="Delphine"]Gli ufficiali di stato maggiore pensano che in questa azione avventata ci siano stati troppi “sentimenti personali”. Lo stato maggiore, del resto… non avrebbe mai appoggiato un'operazione del genere.
+[name="Delphine"]Loro… pensano… che sia io la causa diretta della morte di mia madre.
+[name="Delphine"]“Un eroe non deve morire per i deboli.” Loro…
+[name="Delphine"]…hanno ragione.
+[charslot(slot="m",name="avgnew_112_siege_1#9$1",focus="m")]
+[name="Siege"]……
+[Dialog]
+[dialog]
+[charslot]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Guardo le navi da guerra arrivate in ritardo, con le bandiere che garriscono al vento.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nSenza un motivo, mi viene in mente Allerdale.",block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Dialog]
+[Delay(time=1)]
+[charslot(slot="l",name="avg_npc_866_1#1$1",duration=0.7)]
+[charslot(slot="r",name="avg_npc_1070_1#1$1",duration=0.7)]
+[Delay(time=1)]
+[charslot(slot="r",name="avg_npc_1070_1#1$1",focus="r")]
+[name="Shearer"]Ecco fatto, signorina Delphine. Ho pulito le sue ferite come ho potuto: i medicinali scarseggiano, per ora non si può fare di più.
+[charslot(slot="l",name="avg_npc_866_1#1$1",focus="l")]
+[name="Delphine"]La ringrazio, dottore.
+[charslot(slot="r",name="avg_npc_1070_1#1$1",focus="r")]
+[name="Shearer"]Ora devo congedarmi anch'io: lo stato maggiore ha ordinato a tutti i reparti di rientrare a fare rapporto…
+[name="Shearer"]Le ho lasciato anche alcune cose che le appartengono.
+[name="Shearer"]Erano regali che Sua Grazia aveva preparato per lei. E naturalmente… la sua spada, che lei ha già con sé.
+[name="Shearer"]Forse quello che sto per dire le sembrerà un po' impertinente, ma spero comunque che lei torni con noi allo “Scudo di Ferro di Galava”.
+[name="Shearer"]Qualunque cosa le abbiano detto gli ufficiali, lei resta l'erede al titolo ducale di Windermere, e nessuno può cambiare questo fatto.
+[charslot(slot="l",name="avg_npc_866_1#8$1",focus="l")]
+[name="Delphine"]……
+[charslot(slot="l",name="avg_npc_866_1#6$1",focus="l")]
+[name="Delphine"]Ci penserò. Ma ora, per favore, mi lasci un po' da sola.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Background(image="bg_warehouse", screenadapt="coverall", block=true)]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[PlaySound(key="$d_gen_walk_n")]
+[charslot(slot="m",name="avgnew_112_siege_1#1$1",duration=1)]
+[Delay(time=2.5)]
+[charslot(slot="m",name="avgnew_112_siege_1#1$1",focus="m")]
+[name="Siege"]Tutto bene?
+[charslot(slot="m",name="avg_155_tiger_1#8$1",focus="m")]
+[name="Indra"]Hanno portato via un po' di gente, ma ne sono rimasti un sacco qui.
+[charslot(slot="m",name="avg_155_tiger_1#2$1",focus="m")]
+[name="Indra"]Quindi, ehm, quella madre di ferro è davvero…
+[charslot(slot="m",name="avgnew_112_siege_1#1$1",focus="m")]
+[name="Siege"]Sì.
+[name="Siege"]…È ironico: la duchessa ha addestrato davvero bene i suoi sottoposti.
+[name="Siege"]Persino ora, lo stato maggiore di Windermere sta pianificando la prossima mossa, in perfetto accordo con i piani.
+[charslot(slot="m",name="avgnew_112_siege_1#2$1",focus="m")]
+[name="Siege"]Però…
+[charslot(slot="m",name="avg_npc_405_1#6$1",focus="m")]
+[name="Morgan"]E Delphine?
+[charslot(slot="m",name="avgnew_112_siege_1#9$1",focus="m")]
+[name="Siege"]…A quanto pare questi signori ufficiali, che badano solo al tornaconto, hanno intenzione di abbandonarla.
+[name="Siege"]Non lo so, ho perfino paura… di cosa potrebbero fare a Delphine. Lei è l'“erede”.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=1, block=true)]
+[Sticker(id="st1", multi = true, text="L'erede.", x=300,y=270, alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=0.5)]
+[charslot(slot="m",name="avgnew_112_siege_1#9$1",focus="m")]
+[name="Siege"]Lei… non è ancora pronta.
+[charslot(slot="m",name="avg_npc_396_1#1$1",focus="m")]
+[name="Dagda"]…La duchessa di Windermere era un capo dal pugno di ferro. Le sue Guardie della Spada e il suo stato maggiore hanno sempre pensato solo al bene di Victoria nel suo insieme.
+[multiline(name="Dagda")]Ma lei, per sua figlia…
+[charslot(slot="m",name="avg_npc_396_1#3$1",focus="m")]
+[multiline(name="Dagda")]ha preso una decisione ammirevole, ma davvero troppo avventata.
+[charslot(slot="m",name="avg_155_tiger_1#6$1",focus="m")]
+[name="Indra"]Però se tanta gente è ancora viva, non è proprio grazie a quella decisione?
+[charslot(slot="m",name="avg_npc_396_1#9$1",focus="m")]
+[name="Dagda"]Non intendevo mancarle di rispetto!
+[name="Dagda"]Ma… questo significa che Delphine verrà abbandonata proprio dalla forza che la duchessa di Windermere, sua madre, ha costruito con le sue mani.
+[charslot(slot="m",name="avg_155_tiger_1#2$1",focus="m")]
+[name="Indra"]Ah…
+[charslot(slot="m",name="avg_npc_405_1#5$1",focus="m")]
+[name="Morgan"]E adesso che facciamo?
+[name="Morgan"]Una parte dei profughi l'hanno portata via, è vero, ma possiamo davvero fidarci di loro? Nelle prossime battaglie andiamo dietro ai, ehm, nobili?
+[charslot(slot="m",name="avgnew_112_siege_1#5$1",focus="m")]
+[name="Siege"]…Non hanno portato via tutti?
+[name="Siege"]No, non torna. Anche se sono in tanti, se è bastata una nave sola a caricarli, con tutte quelle navi da guerra veloci non c'è motivo di…
+[stopmusic(fadetime=3)]
+[Dialog]
+[charslot]
+[PlaySound(key="$d_avg_rampartclose",volume=0.6)]
+[playsound(key="$d_avg_rosoutofcontrol", loop=true, channel="wd",volume=0)]
+[SoundVolume(volume=0.2, fadetime=2,channel="wd")]
+[CameraShake(duration=5, xstrength=25, ystrength=25, vibrato=30, randomness=90, fadeout=true, block=false)]
+[delay(time=3)]
+[stopsound(channel="wd", fadetime=1)]
+[charslot(slot="m",name="avg_npc_405_1#4$1",focus="m")]
+[name="Morgan"]Cos'è questo rumore? Il vano motori di questa nave non era distrutto?
+[charslot(slot="m",name="avg_155_tiger_1#5$1",focus="m")]
+[name="Indra"]Guardate fuori!
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Background(image="bg_black", screenadapt="coverall", block=true)]
+[delay(time=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Delay(time=0.5)]
+[dialog]
+[charslot]
+[Sticker(id="st1", multi = true, text="La flotta di scorta, che ci aveva raggiunto da poco, solleva nuvole di polvere.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nSe ne sta andando.",block = true)]
+[Sticker(id="st1")]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[charslot]
+[Background(image="34_g11_hispdwarshipdeck", screenadapt="coverall", block=true)]
+[delay(time=0.5)]
+[PlaySound(key="$d_avg_snowstormflp", volume=0.6, loop=true, channel="wind1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=0.5)]
+[PlaySound(key="$d_avg_runstop")]
+[charslot(slot="m",name="avgnew_112_siege_1#5$1",duration=0.5)]
+[Delay(time=0.7)]
+[charslot(slot="m",name="avgnew_112_siege_1#5$1",focus="m")]
+[name="Siege"]Delphine!
+[dialog]
+[charslot]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="È ancora lì, in piedi sul ponte, dove sua madre ha lasciato questo mondo. Nella stessa posizione di quando sono scesa sottocoperta, stringe tra le braccia la spada di sua madre.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nIl vento le scompiglia i capelli corti, e la solitudine la fa sembrare ancora più minuta.",block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[charslot(slot="m",name="avgnew_112_siege_1#5$1",focus="m")]
+[name="Siege"]Che succede…
+[Dialog]
+[charslot]
+[stopsound(channel="wind1",fadetime=1.5)]
+[PlaySound(key="$d_avg_clothmovementsp",volume=1)]
+[Delay(time=1.5)]
+[playMusic(intro="$distressed_intro", key="$distressed_loop", volume=0.6)]
+[charslot(slot="m",name="avg_npc_866_1#8$1",duration=1.5)]
+[Delay(time=3)]
+[dialog]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="La afferro per le spalle, e solo allora si volta.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nNiente rabbia, niente terrore, niente dolore come mi aspettavo: per un attimo non riesco a leggerle in volto nessuna… emozione.",block = true)]
+[Sticker(id="st1", multi = true, text="\nSoltanto la delusione più piatta, e una calma così profonda da stringere il cuore.",block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[charslot(slot="m",name="avg_npc_866_1#8$1",focus="m")]
+[name="Delphine"]…Se ne sono andati.
+[Dialog]
+[charslot]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="La sua voce trema appena.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nMa è comunque… troppo calma.",block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[charslot(slot="m",name="avgnew_112_siege_1#7$1",focus="m")]
+[name="Siege"]Ma qui sotto ci sono ancora civili che vogliono andare a salutare il feretro della duchessa di Windermere!
+[name="Siege"]Quei bastardi, non hanno paura di travolgere degli innocenti?!
+[Dialog]
+[charslot]
+[delay(time=0.2)]
+[PlaySound(key="$d_avg_walkfast", volume=0.7)]
+[charslot(slot="m",name="avg_npc_1070_1#4$1",duration=0.5)]
+[Delay(time=0.7)]
+[charslot(slot="m",name="avg_npc_1070_1#4$1",focus="m")]
+[name="Shearer"]Che succede? Che succede?!
+[name="Shearer"]Maledizione, questo non rientra negli ordini! Forse hanno solo ricevuto istruzioni sbagliate…
+[name="Shearer"]Su questa nave ci sono ancora alcuni veicoli da combattimento della fanteria in grado di muoversi: dobbiamo tornare al più presto allo “Scudo di Ferro di Galava” a verificare!
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="bg_black", screenadapt="coverall", block=true)]
+[delay(time=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=0.5)]
+[Sticker(id="st1", multi = true, text="Puah.", x=300,y=270, alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="È la prima volta che fisso con tanta attenzione la poppa di una nave da guerra veloce.", x=300,y=270, alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nChe ridicolo.",block = true)]
+[Sticker(id="st1")]
+[delay(time=1)]
+[Dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="37_g10_wildbattlefield", screenadapt="coverall", block=true)]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[Delay(time=2)]
+[dialog]
+[charslot]
+[playMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.6)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Le macchie che quella pioggia di sangue ci ha lasciato sui vestiti ricordano ancora a tutti quel crudele attacco a sorpresa.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="Sono passate diverse ore da quando abbiamo lasciato l'ammiraglia della duchessa di Windermere.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nLe brutte notizie si susseguono: mentre scendevamo dalla nave e facevamo l'appello, abbiamo scoperto che… il Dottore, Amiya e Ascalon non c'erano.",block = true)]
+[Sticker(id="st1", multi = true, text="\nAbbiamo fatto in tempo solo a cercarli in fretta, senza alcun risultato…",block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="Posso solo fidarmi delle loro capacità, ma Amiya… non so perché, continuo a ripensare alle sue spalle esili.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nIn questa colonna, ormai, il “dolore” e l'“impotenza” sono diventati le ultime cose a cui si ha il tempo di badare.",block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Dialog]
+[charslot(slot="m",name="avg_npc_408_1#1$1",duration=0.5)]
+[Delay(time=0.7)]
+[charslot(slot="m",name="avg_npc_408_1#1$1",focus="m")]
+[name="Ufficiale di Victoria"]Non battete la fiacca!
+[charslot(slot="m",name="avg_npc_416_1#1$1",focus="m")]
+[name="Profugo di Norport"]Io… io non ce la faccio più a camminare!
+[charslot(slot="m",name="avg_npc_408_1#1$1",focus="m")]
+[name="Ufficiale di Victoria"]Vuoi proprio che ti faccia camminare a frustate?
+[CameraShake(duration=0.3, xstrength=8, ystrength=10, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Ufficiale di Victoria"]Svelto! Corri, se vuoi vivere stai dietro ai mezzi corazzati là davanti!
+[charslot(slot="m",name="avg_npc_416_1#1$1",focus="m")]
+[name="Profugo di Norport"]Io… non riesco a respirare… Signore, sono stato malato…
+[charslot(slot="m",name="avg_npc_408_1#1$1",focus="m")]
+[name="Ufficiale di Victoria"]……
+[name="Ufficiale di Victoria"]Non si può perdere tempo, qui non si tratta solo di salvarti la pelle…
+[Dialog]
+[charslot(slot="m",name="avg_npc_408_1#1$1",focus="all")]
+[Delay(time=0.2)]
+[PlaySound(key="$d_avg_clothmovementsp")]
+[charslot(slot="r",name="avgnew_112_siege_1#10$2",duration=0.5)]
+[CameraShake(duration=0.5, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Delay(time=1)]
+[PlaySound(key="$d_avg_slap")]
+[PlaySound(key="$d_avg_clothmovement", volume=0.7,delay=0.2)]
+[charslot(slot = "m", posfrom="0,0", posto="-200,0", duration=0.3)]
+[CameraShake(duration=1, xstrength=20, ystrength=20, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Delay(time=1.5)]
+[charslot(slot="m",name="avg_npc_408_1#1$1",focus="m")]
+[name="Ufficiale di Victoria"]Giù le mani, teppista di Norport. Sto solo eseguendo gli ordini.
+[charslot(slot="r",name="avgnew_112_siege_1#10$2",focus="r")]
+[name="Siege"]Non hanno avuto il vostro addestramento militare: cinque ore di fila di marcia forzata li hanno spremuti fino all'osso.
+[charslot(slot="m",name="avg_npc_408_1#1$1",focus="m")]
+[name="Ufficiale di Victoria"]Allora possono pure sdraiarsi qui e aspettare di morire.
+[name="Ufficiale di Victoria"]Noi stiamo salvando loro la vita! Basta tornare allo “Scudo di Ferro di Galava”, e si potrà ancora rimediare a tutto.
+[charslot(slot="r",name="avgnew_112_siege_1#10$2",focus="r")]
+[name="Siege"]Hanno bisogno di accamparsi e riposare.
+[charslot(slot="m",name="avg_npc_408_1#1$1",focus="m")]
+[name="Ufficiale di Victoria"]Te l'ho già detto…
+[charslot(slot="r",name="avgnew_112_siege_1#10$2",focus="r")]
+[name="Siege"]Non è solo per questi civili: è anche per voi, maresciallo. So in che condizioni siete.
+[name="Siege"]I soldati rimasti indietro non sono molti, ma so benissimo che siete quasi tutti infet…
+[charslot(slot="m",name="avg_npc_408_1#1$1",focus="m")]
+[name="Ufficiale di Victoria"]Sta' zitta!
+[Dialog]
+[PlaySound(key="$d_avg_swordexsheath", volume=0.6)]
+[charslot(slot = "m", posfrom="-200,0", posto="-170,0", duration=0.7,isblock=true)]
+[Delay(time=0.3)]
+[charslot(slot="r",name="avgnew_112_siege_1#10$2",focus="all")]
+[PlaySound(key="$d_avg_twohandedblunt")]
+[PlaySound(key="$d_avg_axeimp",volume=1,delay=0.3)]
+[CameraShake(duration=1, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[charslot(slot = "m", posfrom="-170,0", posto="-200,0", duration=0.5)]
+[Delay(time=1.5)]
+[charslot(slot="r",name="avgnew_112_siege_1#10$2",focus="r")]
+[name="Siege"]…Per questa volta passi.
+[name="Siege"]Sei un soldato al servizio della duchessa di Windermere: non infangare il suo nome con le tue azioni.
+[charslot(slot="m",name="avg_npc_408_1#1$1",focus="m")]
+[name="Ufficiale di Victoria"]Io…
+[dialog]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="“Infezione”: la maledizione da cui scappano a gambe levate.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nInseguire la nave che li ha abbandonati, nascondere sotto le bende i cristalli neri che spuntano ogni giorno di più.",block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="Prendersi in giro da soli.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[charslot(slot="m",name="avg_npc_408_1#1$1",focus="m")]
+[name="Ufficiale di Victoria"]Scusa… solo, per favore, non dire quella parola, maledizione!
+[name="Ufficiale di Victoria"]Sto benissimo… sto benissimo!
+[Dialog]
+[charslot]
+[Delay(time=0.2)]
+[PlaySound(key="$d_gen_walk_n", volume=0.6)]
+[charslot(slot="m",name="avg_npc_1070_1#1$1",duration=1)]
+[Delay(time=2)]
+[charslot(slot="m",name="avg_npc_1070_1#1$1",focus="m")]
+[name="Shearer"]Avevo ordinato di non dare nell'occhio durante la marcia nelle terre selvagge, per non attirare le truppe sarkaz.
+[charslot(slot="m",name="avg_npc_408_1#1$1",focus="m")]
+[name="Ufficiale di Victoria"]Signore, io…
+[charslot(slot="m",name="avgnew_112_siege_1#1$1",focus="m")]
+[name="Siege"]Si sta facendo buio. La gente comune che vi corre dietro ha bisogno di accamparsi e riposare, sottotenente.
+[charslot(slot="m",name="avg_npc_1070_1#1$1",focus="m")]
+[name="Shearer"]…Respinto. La marcia prosegue come previsto, secondo la missione stabilita.
+[name="Shearer"]A questa velocità, raggiungeremo Quota 31 a mezzanotte.
+[name="Shearer"]Lì potremo ristabilire le comunicazioni con lo “Scudo di Ferro di Galava”. Solo quando avremo ripreso i contatti con la fortezza mobile questa colonna sarà davvero al sicuro.
+[name="Shearer"]Se aspettiamo l'alba, non è detto che questa colonna riesca a reggere davanti alle truppe sarkaz…
+[charslot(slot="m",name="avgnew_112_siege_1#1$1",focus="m")]
+[name="Siege"]Qui il comandante provvisorio sei tu: sei il medico di bordo, e anche quello con il grado più alto.
+[name="Siege"]Allora dovresti sapere benissimo che stiamo inseguendo delle navi da guerra veloci a piedi e con appena qualche mezzo corazzato.
+[charslot(slot="m",name="avg_npc_1070_1#2$1",focus="m")]
+[name="Shearer"]……
+[charslot(slot="m",name="avgnew_112_siege_1#1$1",focus="m")]
+[name="Siege"]Sottotenente, rispetto il tuo giudizio, ma non sappiamo nemmeno perché quelle navi da guerra veloci se ne siano andate.
+[name="Siege"]Quelle navi, lì per lì, non hanno risposto alle vostre chiamate: cosa ti fa essere così sicuro che la fortezza mobile ci aprirà le porte?
+[name="Siege"]Ho già controllato la situazione della colonna. Al momento i soldati ancora in grado di combattere sono meno di tre compagnie, e dietro di noi marciano quasi mille profughi.
+[name="Siege"]Quando la grandiosa marcia che hai in mente sarà finita, quelli ancora in grado di stare al passo non saranno più del venti per cento.
+[charslot(slot="m",name="avg_npc_1070_1#2$1",focus="m")]
+[name="Shearer"]Ti chiami Vina, giusto? Ascoltami bene…
+[dialog]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Il suo sguardo vaga.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[charslot(slot="m",name="avgnew_112_siege_1#10$1",focus="m")]
+[name="Siege"]Il venti per cento di cui parlo sono i tuoi soldati.
+[name="Siege"]Quanto ai profughi, non ne resterà nessuno.
+[Dialog]
+[charslot(slot="m",name="avg_npc_1070_1#2$1",focus="all")]
+[Delay(time=0.5)]
+[PlaySound(key="$d_avg_runstop")]
+[charslot(slot="l",name="avg_npc_408_1#1$1",posfrom="-300,0", posto="-50,0",duration=0.5)]
+[Delay(time=0.7)]
+[charslot(slot="l",name="avg_npc_408_1#1$1",focus="l")]
+[name="Ufficiale di Victoria"]Signore… (sottovoce).
+[dialog]
+[charslot]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Non ho bisogno di sentire cosa si dicono: ho già visto cos'è successo.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="In quel muro silenzioso di persone, qualcuno ha versato l'ultima goccia di sangue.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nLa lunga scia di sangue che si è lasciato dietro si è già mescolata al fango.",block = true)]
+[Sticker(id="st1", multi = true, text="\nIl silenzio del sottotenente non dura nemmeno due respiri.",block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[stopmusic(fadetime=1.5)]
+[charslot(slot="m",name="avg_npc_1070_1#1$1",focus="m")]
+[name="Shearer"]Rallentiamo un po'…
+[name="Shearer"]Proseguiamo la marcia…
+[dialog]
+[charslot]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="È un caso disperato.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Dialog]
+[charslot(slot="m",name="avg_npc_1070_1#1$1",focus="m")]
+[Delay(time=0.2)]
+[PlaySound(key="$d_avg_punch",volume=1)] 
+[Effect(name="$e_fist_hit_02",layer = 1,x = -50,y=180)]
+[CameraShake(duration=0.5, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Delay(time=0.6)]
+[Dialog]
+[charslot]
+[PlaySound(key="$d_avg_bonbrke")]
+[Delay(time=1)]
+[dialog]
+[charslot]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Sulla sua faccia resta il segno rosso del mio pugno.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nHo sentito un rumore secco: credo di avergli slogato la mascella.",block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Dialog]
+[playMusic(intro="$escape_intro",key="$escape_loop", volume=0.6)]
+[charslot(slot="m",name="avg_npc_1070_1#6$1",focus="m")]
+[Delay(time=0.2)]
+[PlaySound(key="$d_avg_bonrcver")]
+[charslot(slot = "m", action="shake",random=true, power=5, times=60,duration=0.3)]
+[Delay(time=0.8)]
+[name="Shearer"]…Ngh…
+[dialog]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Si rimette a posto la mascella con un gesto deciso: a quanto pare, di cose del genere ne ha sistemate parecchie.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[charslot(slot="m",name="avg_npc_1070_1#4$1",focus="m")]
+[name="Shearer"]…Stai provocando un militare, capobanda da strapazzo.
+[name="Shearer"]Secondo la legge militare di Victoria, potrei farti giustiziare.
+[name="Shearer"]Tu…
+[Dialog]
+[charslot(slot="m",name="avg_npc_1070_1#4$1",focus="m")]
+[Delay(time=0.2)]
+[PlaySound(key="$d_avg_punch",volume=0.8)]
+[PlaySound(key="$fightgeneral",volume=0.6,delay=0.2)]
+[CameraShake(duration=1, xstrength=35, ystrength=35, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Delay(time=0.2)]
+[charslot(duration=0.4)]
+[PlaySound(key="$bodyfalldown2")]
+[Delay(time=1.5)]
+[charslot(slot="m",name="avgnew_112_siege_1#7$1",focus="m")]
+[name="Siege"]Alzati.
+[name="Siege"]Prova a giustiziarmi, oppure andiamo avanti.
+[dialog]
+[charslot]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="I pugni: un metodo efficace, certo, ma da usare solo ogni tanto.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Dialog]
+[PlaySound(key="$d_avg_crowdrun",volume=0.6)]
+[Delay(time=1.5)]
+[dialog]
+[charslot]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Dagda, Morgan e Indra si piazzano davanti ai soldati che fremono per intervenire.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nI civili ci circondano in silenzio.",block = true)]
+[Sticker(id="st1", multi = true, text="\nMi ricorda i tempi in cui ci contendevamo il territorio nei quartieri.",block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[charslot(slot="m",name="avg_npc_1070_1#4$1",focus="m")]
+[name="Shearer"]Che nessuno si muova! Non colpite i civili!
+[charslot(slot="m",name="avgnew_112_siege_1#10$1",focus="m")]
+[name="Siege"]……
+[charslot(slot="m",name="avg_npc_1070_1#1$1",focus="m")]
+[name="Shearer"]Ti chiamano “Siege”, giusto? Gira voce che tu abbia chissà quali nobili origini…
+[charslot(slot="m",name="avgnew_112_siege_1#10$1",focus="m")]
+[name="Siege"]Sono una capobanda. La… capa della banda Glasgow.
+[charslot(slot="m",name="avg_npc_1070_1#1$1",focus="m")]
+[name="Shearer"]Va bene, non m'importa. Ma ascoltami bene: io sono un soldato fedele alla duchessa di Windermere…
+[charslot(slot="m",name="avg_npc_1070_1#4$1",focus="m")]
+[name="Shearer"]Il mio compito è portare a termine la missione che mi hanno affidato i miei superiori!
+[Dialog]
+[charslot]
+[Effect(name="$e_fist_01",layer = 1)]
+[Effect(name="$e_fist_hit_01",layer = 2,delay=0.1)]
+[PlaySound(key="$fightgeneral")]
+[CameraShake(duration=0.8, xstrength=20, ystrength=20, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.1, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.1, block=true)]
+[playsound(key="$d_avg_punch02")]
+[Effect(name="$e_fist_02",layer = 3)]
+[Effect(name="$e_fist_hit_02",layer = 4,delay=0.1)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.1, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.1, block=true)]
+[Delay(time=0.5)]
+[Dialog]
+[charslot(slot="m",name="avgnew_112_siege_1#10$1",duration=0.3)]
+[delay(time=0.3)]
+[charslot(slot="m",name="avgnew_112_siege_1#10$1",focus="m")]
+[name="Siege"]Aspetto che ti pulisca il sangue dall'angolo della bocca.
+[name="Siege"]…Lascia perdere, ti si sta per slogare il braccio.
+[charslot(slot="m",name="avg_npc_1070_1#4$1",focus="m")]
+[name="Shearer"]Per salvare la maggioranza, posso accettare… dei sacrifici.
+[Dialog]
+[charslot(slot="m",name="avgnew_112_siege_1#10$1",focus="m")]
+[delay(time=0.2)]
+[PlaySound(key="$d_avg_punch02",volume=0.7)]
+[Blocker(a=0.5, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[Effect(name="$e_fist_hit_02",x=100,layer = 1)]
+[CameraShake(duration=0.5, xstrength=20, ystrength=20, vibrato=30, randomness=90, fadeout=true, block=false)]
+[charslot(slot="m",posfrom="0,0",posto="-80,0",afrom=1,ato=1,duration=0.2,isblock=false)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.05, block=true)]
+[delay(time=0.5)]
+[charslot(slot="m",posfrom="-80,0",posto="0,0",afrom=1,ato=1,duration=0.5)]
+[delay(time=1)]
+[charslot(slot="m",name="avgnew_112_siege_1#7$1",focus="m")]
+[name="Siege"]Chi sarebbe la maggioranza?
+[CameraShake(duration=0.3, xstrength=12, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Siege"]Hai mai guardato davvero in faccia la gente che guidi?!
+[charslot(slot="m",name="avg_npc_1070_1#2$1",focus="m")]
+[name="Shearer"]Io…
+[dialog]
+[charslot]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Soldati spaventati e smarriti, civili chiusi in un silenzio cupo, infetti, feriti.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nTutto intorno a noi c'è soltanto gente così.",block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Dialog]
+[charslot(slot="m",name="avgnew_112_siege_1#10$1",focus="m")]
+[name="Siege"]……
+[name="Siege"]Basta così.
+[name="Siege"]E voglio anche dire a loro, a chi è risalito dall'inferno del distretto di Norport…
+[name="Siege"]…che ci sono ancora io a coprirgli le spalle. Che c'è ancora qualcuno a cui importa di loro.
+[name="Siege"]Chi ha i pugni più grossi ha ragione: è la legge della strada, sottotenente.
+[charslot(slot="m",name="avg_npc_1070_1#1$1",focus="m")]
+[name="Shearer"]……
+[charslot(slot="m",name="avgnew_112_siege_1#10$1",focus="m")]
+[name="Siege"]Quindi ora ti comunico che si accamperanno qui per riposare e riorganizzarsi. Dobbiamo ripensare le nostre prossime mosse.
+[charslot(slot="m",name="avg_npc_1070_1#4$1",focus="m")]
+[name="Shearer"]Se restiamo del tutto tagliati fuori dal grosso delle forze dello “Scudo di Ferro di Galava” e incontriamo le truppe sarkaz, moriremo tutti, nessuno escluso…
+[Dialog]
+[stopmusic(fadetime=1)]
+[charslot]
+[name="Delphine"]Basta.
+[name="Delphine"]Sottotenente Shearer, se si considera ancora parte delle truppe della duchessa di Windermere, smetta di disonorarla.
+[charslot(slot="m",name="avg_npc_1070_1#4$1",focus="m")]
+[name="Shearer"]Come può dire…
+[dialog]
+[charslot]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Delphine stringe l'elsa della spada.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="Sono sorpresa, ma il sottotenente Shearer lo è ancora di più: e alla sorpresa si aggiunge la rabbia.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nMi torna in mente all'improvviso che, prima che lo “Scudo di Ferro di Galava” ci abbandonasse, era il medico militare che prestava soccorso a tutti quelli a bordo.",block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[charslot(slot="m",name="avgnew_112_siege_1#8$1",focus="m")]
+[name="Siege"]Delphine, quei vestiti, quella spada…
+[Dialog]
+[charslot]
+[delay(time=0.5)]
+[PlaySound(key="$d_avg_walk_stage")]
+[charslot(slot="m",name="avg_4110_delphn_1#1$1",duration=1.5)]
+[delay(time=2.5)]
+[playMusic(intro="$newhope01_intro", key="$newhope01_loop", volume=0.6)]
+[charslot(slot="m",name="avg_4110_delphn_1#1$1",focus="m")]
+[name="Delphine"]Questi vestiti… sono ancora un po' troppo grandi per me.
+[name="Delphine"]Ma ora ho bisogno che ascoltiate cosa ho in mente.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=3, block=true)]
+[charslot]
+[Background(image="37_g10_wildbattlefield", screenadapt="coverall", block=true)]
+[charslot(slot="l",name="avg_4110_delphn_1#1$1")]
+[charslot(slot="r",name="avgnew_112_siege_1#12$1")]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[Delay(time=1)]
+[charslot(slot="r",name="avgnew_112_siege_1#12$1",focus="r")]
+[name="Siege"]Il sottotenente sta per partire?
+[charslot(slot="l",name="avg_4110_delphn_1#1$1",focus="l")]
+[name="Delphine"]Sì. Hanno scelto il mezzo corazzato in condizioni migliori e formato una squadra speciale: può partire in qualsiasi momento.
+[name="Delphine"]La squadra procederà da sola, leggera e veloce, e dovrebbe raggiungere il punto segnato sulla mappa prima dell'alba.
+[charslot(slot="r",name="avgnew_112_siege_1#12$1",focus="r")]
+[name="Siege"]Hai indossato quei vestiti.
+[charslot(slot="l",name="avg_4110_delphn_1#9$1",focus="l")]
+[name="Delphine"]…Forse ciò che rappresentano può ancora essere d'aiuto a qualcuno.
+[Dialog]
+[charslot]
+[delay(time=0.2)]
+[PlaySound(key="$d_gen_walk_n",volume=0.6)]
+[charslot(slot="m",name="avg_npc_1070_1#1$1",duration=1)]
+[delay(time=2.5)]
+[charslot(slot="m",name="avg_npc_1070_1#1$1",focus="m")]
+[name="Shearer"]Signorina Delphine, ho dato le ultime disposizioni ai miei soldati. Fino al mio ritorno, il comando di questi uomini passa temporaneamente a lei.
+[name="Shearer"]…Voglio invitarla un'ultima volta: lei è la prima nella linea di successione al titolo ducale di Windermere, e in ogni caso dovrebbe venire con noi…
+[charslot(slot="m",name="avg_4110_delphn_1#1$1",focus="m")]
+[name="Delphine"]Mi dispiace, devo restare.
+[name="Delphine"]È anche la promessa che ho fatto ai cittadini: devono sapere che Victoria non li ha abbandonati.
+[name="Delphine"]Hanno bisogno di questa speranza per resistere… Ora possiamo solo fidarci gli uni degli altri, dobbiamo fidarci gli uni degli altri.
+[name="Delphine"]E poi, se la partenza della flotta di scorta è solo un malinteso, o un ammutinamento di pochi, lo “Scudo di Ferro di Galava” ci accoglierà, che io ci sia o no.
+[charslot(slot="m",name="avg_4110_delphn_1#8$1",focus="m")]
+[name="Delphine"]E se non fosse così?
+[dialog]
+[charslot]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="La palpebra del sottotenente ha un fremito evidente. Le parole di Delphine suonano davvero come “alto tradimento”.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[charslot(slot="m",name="avg_4110_delphn_1#1$1",focus="m")]
+[name="Delphine"]La mia presenza… renderebbe le cose solo peggiori. Almeno lei potrà sopravvivere, no?
+[charslot(slot="m",name="avg_npc_1070_1#4$1",focus="m")]
+[name="Shearer"]Lei lo sa! Non sono uno che vuole salvarsi la pelle a ogni costo…
+[charslot(slot="m",name="avg_4110_delphn_1#7$1",focus="m")]
+[name="Delphine"]Mi hanno lasciata andare una volta, forse per rispetto verso mia madre, forse per… un briciolo di pietà. Ma non mi daranno una seconda possibilità.
+[charslot(slot="m",name="avg_npc_1070_1#2$1",focus="m")]
+[name="Shearer"]……
+[charslot(slot="m",name="avg_npc_1070_1#1$1",focus="m")]
+[name="Shearer"]Io mi fido dei miei compagni d'armi, e della lealtà dei miei superiori verso la duchessa.
+[name="Shearer"]Signorina Delphine, prenda il nostro segnalatore di posizione. Le prometto che tornerò con buone notizie.
+[name="Shearer"]Quanto a te…
+[dialog]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Quest'uomo mi fissa con calma, e io stringo il pugno, pronta a parare un colpo a tradimento.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[charslot(slot="m",name="avg_npc_1070_1#1$1",focus="m")]
+[name="Shearer"]…Uff. Hai i pugni duri. Ti affido la signorina Delphine.
+[charslot(slot="m",name="avgnew_112_siege_1#3$1",focus="m")]
+[name="Siege"]Stai tranquillo, sottotenente.
+[Dialog]
+[charslot(slot="m",name="avg_npc_1070_1#1$1",focus="m")]
+[delay(time=0.2)]
+[PlaySound(key="$d_gen_walk_n",volume=0.6)]
+[charslot(duration=1)]
+[delay(time=2)]
+[Dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=3, block=true)]
+[charslot]
+[Background(image="43_g9_campedchariot", screenadapt="coverall", block=true)]
+[delay(time=1)]
+[playMusic(intro="$loneliness_intro", key="$loneliness_loop", volume=0.6)]
+[playsound(key="$d_avg_woodcracle", channel="warm", volume=0.7, loop=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[Delay(time=0.5)]
+[charslot(slot="m",name="avg_npc_396_1#1$1",focus="m")]
+[name="Dagda"]Siege, abbiamo controllato le condizioni dei profughi di Norport.
+[name="Dagda"]Non so se sia stato un ordine che la duchessa di Windermere ha dato a nostra insaputa: durante l'imbarco c'era troppa confusione, e non si riesce a trovare chi l'abbia eseguito.
+[name="Dagda"]Ma, a giudicare dai risultati, si può solo dire che i controlli all'imbarco li hanno fatti “a regola d'arte”. Ora, tra i profughi della colonna, quasi nessuno mostra segni di infezione.
+[charslot(slot="m",name="avg_npc_396_1#2$1",focus="m")]
+[name="Dagda"]Però, adesso…
+[dialog]
+[charslot]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Guardo nella direzione in cui si è allontanato il sottotenente.", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nOvvio.",block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[charslot(slot="m",name="avg_npc_396_1#2$1",focus="m")]
+[name="Dagda"]Molti dei soldati che hanno combattuto in mezzo alla stregoneria sarkaz… mostrano già sintomi di infezione acuta.
+[charslot(slot="m",name="avgnew_112_siege_1#10$1",focus="m")]
+[name="Siege"]Questi soldati si sono presi l'oripatia combattendo contro i Sarkaz, e i loro commilitoni li abbandonano così, senza il minimo scrupolo?
+[charslot(slot="m",name="avg_4110_delphn_1#1$1",focus="m")]
+[name="Delphine"]…È una tradizione degli eserciti. Non solo in Victoria: in Kazimierz, in Ursus, e persino nella Gaul di un tempo è sempre stato così.
+[name="Delphine"]Negli accampamenti gli infetti non sono ammessi. Magari qualche comandante con un minimo di coscienza li inquadra in reparti a parte, e poi li manda nelle missioni più pericolose.
+[name="Delphine"]Ma per un esercito, gli infetti e le loro Arti fuori controllo sono un elemento troppo instabile.
+[charslot(slot="m",name="avgnew_112_siege_1#5$1",focus="m")]
+[name="Siege"]…Qualcuno si sarà pure ribellato.
+[charslot(slot="m",name="avg_4110_delphn_1#1$1",focus="m")]
+[name="Delphine"]Ma nessuno ci è mai riuscito. Nelle guerre del passato, la percentuale di infetti negli eserciti non era poi così alta: per la stabilità del fronte, perdite del genere erano considerate accettabili.
+[name="Delphine"]L'Accademia Militare Reale l'ha perfino scritto nero su bianco nei suoi manuali.
+[name="Delphine"]È solo…
+[stopmusic(fadetime=1)]
+[Dialog]
+[charslot]
+[name="？？？"]“Gli onorevoli caduti su cui poggiano le fondamenta della gloria.”
+[Dialog]
+[charslot(slot="l",name="avg_4110_delphn_1#7$1",focus="all")]
+[charslot(slot="r",name="avgnew_112_siege_1#10$2",focus="all")]
+[Delay(time=0.2)]
+[PlaySound(key="$d_avg_unsheathe",volume=1)]
+[PlaySound(key="$d_avg_exsheath",delay=0.2)]
+[Delay(time=1)]
+[Dialog]
+[charslot]
+[Delay(time=0.2)]
+[playMusic(intro="$mist_intro", key="$mist_loop", volume=0.6)]
+[charslot(slot="m",name="avg_npc_867_1#1$1",duration=1)]
+[delay(time=1.5)]
+[charslot(slot="m",name="avg_npc_867_1#1$1",focus="m")]
+[name="‘Cappello Grigio’"]Calma, signore mie, niente violenza.
+[name="‘Cappello Grigio’"]Vorrei parlare con voi.
+[Dialog]
+[StopSound(channel="warm", fadetime=1.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Background(image="43_g9_campedchariot", screenadapt="coverall", block=true)]
+[charslot(slot="m",name="avg_npc_867_1#1$1")]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=0.5)]
+[charslot(slot="m",name="avg_npc_867_1#1$1",focus="m")]
+[name="‘Cappello Grigio’"]Prima di tutto, vorrei mettere in chiaro una cosa: la morte di Sua Grazia la duchessa di Windermere non ha niente a che vedere con la parte di Victoria a cui sono fedele.
+[name="‘Cappello Grigio’"]Sono venuto a porgerle le mie condoglianze, signorina Delphine, con tutto il cuore. Al di là del mio ruolo, credo che sua madre abbia brillato più degli eroi della battaglia dei Quattro Imperatori.
+[name="‘Cappello Grigio’"]Ma ora, chi colmerà la breccia che ha lasciato nella linea di difesa? Chi potrà sostituirla nel suo ruolo strategico?
+[name="‘Cappello Grigio’"]Il duca di Wellington è un veterano della guerra, ma sappiamo tutti che non ha intenzione di impegnarsi davvero fino in fondo.
+[name="‘Cappello Grigio’"]Sua Grazia la duchessa di Caster si sta dando da fare per coordinare tutto, e non sa più dove sbattere la testa. A dirla tutta, la morte della duchessa di Windermere ci ha creato un problema enorme, davvero enorme.
+[charslot(slot="m",name="avg_4110_delphn_1#7$1",focus="m")]
+[name="Delphine"]Non l'hai saputo un po' troppo in fretta?
+[charslot(slot="m",name="avg_npc_867_1#1$1",focus="m")]
+[name="‘Cappello Grigio’"]…Mh, è il nostro mestiere. In un certo senso, anche lei è… una collega.
+[charslot(slot="m",name="avg_4110_delphn_1#7$1",focus="m")]
+[name="Delphine"]Cosa sei venuto a fare, esattamente?
+[name="Delphine"]Ti conviene pensare bene a quello che stai per dire.
+[charslot(slot="m",name="avg_npc_867_1#1$1",focus="m")]
+[name="‘Cappello Grigio’"]……
+[name="‘Cappello Grigio’"]A portare fiori a un'eroina, signorina Windermere, insieme a un carico di viveri e munizioni in dono.
+[charslot(slot="m",name="avgnew_112_siege_1#10$1",focus="m")]
+[name="Siege"]In cambio di cosa?
+[charslot(slot="m",name="avg_npc_867_1#1$1",focus="m")]
+[name="‘Cappello Grigio’"]Lo sa benissimo, Altezza.
+[charslot(slot="m",name="avgnew_112_siege_1#10$1",focus="m")]
+[name="Siege"]Il Respiro dei Re, quella sbarra di ferro.
+[name="Siege"]Te lo dico con franchezza: a me questa spada non serve proprio a niente.
+[name="Siege"]Ti piace trattare? D'accordo.
+[charslot(slot="m",name="avgnew_112_siege_1#6$1",focus="m")]
+[name="Siege"]Le condizioni sono semplici…
+[charslot(slot="m",name="avgnew_112_siege_1#10$1",focus="m")]
+[name="Siege"]Prendete quel vostro maledetto piedistallo della Spada e portatelo in prima linea, dove gli scontri sono più fitti, dove è più probabile che si abbatta la tempesta.
+[charslot(slot="m",name="avg_npc_867_1#1$1",focus="m")]
+[name="‘Cappello Grigio’"]……
+[charslot(slot="m",name="avgnew_112_siege_1#10$1",focus="m")]
+[name="Siege"]Se invece avete in mente di tenere questa spada al sicuro nelle retrovie, a reggere una tenda sotto cui re e nobili si godono il tè al fresco, allora levatevi dai piedi!
+[name="Siege"]Se siete davvero disposti a portarla al fronte, a riparare dal vento e dalla pioggia i soldati di Victoria, i cittadini o i poveracci che hanno perso la casa…
+[name="Siege"]…e se tutti, che siano figli di un fabbro o figlie di una maestra, che prendano la paga dell'esercito di Victoria o impugnino armi fatte in casa, potranno godere della sua protezione…
+[name="Siege"]…allora posso anche darvela, questa sbarra di ferro.
+[name="Siege"]Vieni da me con il piedistallo della Spada, Cappello Grigio. In prima linea non resterò indietro di un solo passo rispetto a te, te lo prometto.
+[charslot(slot="m",name="avg_npc_867_1#1$1",focus="m")]
+[name="‘Cappello Grigio’"]…Oh, cielo.
+[name="‘Cappello Grigio’"]Questo va oltre le mie competenze: in fondo sono solo un incaricato, la decisione finale spetta a Sua Grazia la duchessa di Caster.
+[charslot(slot="m",name="avgnew_112_siege_1#7$1",focus="m")]
+[name="Siege"]Allora va' dalla tua padrona, fatti dare una risposta dalla mia cara zia e poi torna da me!
+[charslot(slot="m",name="avg_npc_867_1#1$1",focus="m")]
+[name="‘Cappello Grigio’"]Farò il possibile, Altezza Alexandrina.
+[name="‘Cappello Grigio’"]Ma… questa è solo una promessa personale.
+[name="‘Cappello Grigio’"]Quello che sto per dire non verrà messo a verbale. Sono solo opinioni private: non di “Cappello Grigio”, ma di sir Suffolk, Bellingham.
+[name="‘Cappello Grigio’"]Altezza, a volte una voce nuova potrebbe non essere un male.
+[charslot(slot="m",name="avgnew_112_siege_1#10$1",focus="m")]
+[name="Siege"]……
+[charslot(slot="m",name="avg_npc_867_1#1$1",focus="m")]
+[name="‘Cappello Grigio’"]Avete già raccolto un po' di soldati infetti, ehm, soprattutto civili, a dire il vero, e questo… va benissimo, ma non basta. Le serve un “esercito”, un “esercito” tutto suo.
+[name="‘Cappello Grigio’"]Un esercito capace di accogliere anche loro.
+[charslot(slot="m",name="avgnew_112_siege_1#5$1",focus="m")]
+[name="Siege"]…Tu…
+[dialog]
+[charslot]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Sticker(id="st1", multi = true, text="Mi sorprende davvero. Forse anche questo è uno dei trucchi di Caster…", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nMi sta perfino spingendo a fondare una mia Reunion.",block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[charslot(slot="m",name="avgnew_112_siege_1#10$1",focus="m")]
+[name="Siege"]A quanto pare hai spento davvero il registratore che porti addosso.
+[charslot(slot="m",name="avg_npc_867_1#1$1",focus="m")]
+[name="‘Cappello Grigio’"]Ahah. Se lo tengo spento troppo a lungo, i miei colleghi cominciano a insospettirsi.
+[name="‘Cappello Grigio’"]…Mia nonna fu giustiziata durante la guerra delle Quattro Nazioni, perché si era infettata…
+[name="‘Cappello Grigio’"]Prima di partire, disse ridendo a mio padre che le probabilità di prendersi l'oripatia in guerra erano meno del tre per cento. Solo quando ho ereditato il titolo e sono andato a spulciare i documenti negli archivi, ho scoperto che…
+[name="‘Cappello Grigio’"]…quel dato del “tre per cento” veniva usato da centinaia di anni.
+[name="‘Cappello Grigio’"]…Ah. Guerre moderne, sempre più macchinari a Originium, Arti sempre più complesse. Ma il tre per cento, sempre lì, immutabile.
+[name="‘Cappello Grigio’"]Voi forse non ve ne accorgete: vedete solo un angolo del campo di battaglia. Nemmeno i duchi se ne accorgono: il loro sguardo si spinge troppo, troppo lontano. Ma io lo so bene.
+[name="‘Cappello Grigio’"]Il problema delle infezioni nell'esercito di Victoria è gravissimo, come non lo è mai stato.
+[name="‘Cappello Grigio’"]Nei precedenti conflitti tra “nazioni civili”, tutti si sono trattenuti.
+[name="‘Cappello Grigio’"]Nessuno vuole ritrovarsi l'accampamento pieno di bombe viventi pronte a esplodere, o conquistare una città sporca, coperta di polvere di Originium.
+[name="‘Cappello Grigio’"]Ma ora… il nostro avversario sono i Sarkaz.
+[name="‘Cappello Grigio’"]Siege, se ha davvero intenzione di farlo, potrebbe giovare alla sua reputazione, alla mia carriera e… ah, forse persino al nostro paese.
+[charslot(slot="m",name="avgnew_112_siege_1#10$1",focus="m")]
+[name="Siege"]Degli infetti io e le mie compagne ne sappiamo più di voi, quindi non si scomodi.
+[charslot(slot="m",name="avg_npc_867_1#1$1",focus="m")]
+[name="‘Cappello Grigio’"]Molto bene.
+[name="‘Cappello Grigio’"]Ah, a proposito, ho qui qualche piccola apparecchiatura dismessa, scarti del mio lavoro: nessuno la vuole e a nessuno importa.
+[name="‘Cappello Grigio’"]Visto che è roba da rottamare, posso regalarvela.
+[name="‘Cappello Grigio’"]Bene, allora arrivederci.
+[Dialog]
+[playsound(key="$d_gen_walk_n")]
+[charslot(duration=1)]
+[Delay(time=3)]
+[charslot(slot="l",name="avg_4110_delphn_1#11$1",focus="l")]
+[charslot(slot="r",name="avgnew_112_siege_1#5$1",focus="l")]
+[name="Delphine"]Quante cose vere avrà detto, secondo te?
+[charslot(slot="r",name="avgnew_112_siege_1#5$1",focus="r")]
+[name="Siege"]Preferisco credere che ormai nemmeno uno come lui riesca a restare indifferente davanti a questo campo di battaglia.
+[name="Siege"]Cosa ci ha lasciato? Una registrazione e delle coordinate?
+[Dialog]
+[PlaySound(key="$transmission",volume=0.6)]
+[delay(time=1.5)]
+[charslot(slot="r",name="avgnew_112_siege_1#8$1",focus="r")]
+[name="Siege"]Questa voce… è…
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Background(image="bg_black", screenadapt="coverall", block=true)]
+[delay(time=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Sticker(id="st1", multi = true, text="“Bzz… bzz…”", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="“Serve… aiuto… Chetleigh…”", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\n“Accerchiati… Squadra d'assalto Tempesta…”",block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="“Richiesta di soccorso!”", x=300,y=270,  alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1")]
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=2)]
+[charslot]
+[Image]
