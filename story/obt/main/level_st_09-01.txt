@@ -1,0 +1,394 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[stopmusic]
+[Dialog]
+[Background(image="bg_black",screenadapt="coverall")]
+[playMusic(intro="$drift_intro", key="$drift_loop", volume=0.4)]
+[delay(time=1)]
+[Subtitle(text="“I monti in letargo portano in groppa alte ciminiere”", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="“I cingoli si trascinano dietro la mia casa, che cigola e va”", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="“Nel canale di scolo ho trovato una ghianda, accanto a un rivetto arrugginito”", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[subtitle]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[Background(image="bg_warehouse",screenadapt="coverall")]
+[Delay(time=1)]
+[playMusic(intro="$nervous_intro", key="$nervous_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]
+[PlaySound(key="$d_gen_soldiersrun",volume=1)]
+[delay(time=1.5)]
+[Character(name="avg_npc_229_1#1",fadetime=1.5)]
+[delay(time=1.5)]
+[PlaySound(key="$transmission",volume=1)]
+[delay(time=1)]
+[name="Horn"]Siamo entrati nel magazzino. Squadra di ricognizione, rapporto.
+[dialog]
+[PlaySound(key="$d_gen_transmissionget",volume=1)]
+[Character(name="avg_npc_229_1#1",focus=-1)]
+[Delay(time=1)]
+[name="Triangle"]Caposquadra, segni vitali nell'angolo sud-est. Sette file di scaffali da voi, si muove in un raggio di un metro.
+[Character(name="avg_npc_229_1#1")]
+[name="Horn"]Quanti?
+[Character(name="avg_npc_229_1#1",focus=-1)]
+[name="Triangle"]Uno.
+[Character(name="avg_npc_229_1#1")]
+[name="Horn"]Reazioni di Originium?
+[Character(name="avg_npc_229_1#1",focus=-1)]
+[name="Triangle"]Per ora niente.
+[dialog]
+[PlaySound(key="$d_gen_transmissionget",volume=1)]
+[delay(time=1)]
+[Character(name="avg_npc_229_1#1")]
+[name="Horn"]Bene, tutti in posizione.
+[Character(name="avg_npc_229_1#1")]
+[name="Horn"]Bagpipe?
+[Character(name="avg_222_bpipe_1#6")]
+[name="Bagpipe"]Ricevuto!
+[Character(name="avg_npc_229_1#1")]
+[name="Horn"]Cosa stai cercando?
+[Character(name="avg_222_bpipe_1#4")]
+[name="Bagpipe"]Caposquadra, ma qualcuno sta cantando?
+[Character(name="avg_npc_229_1#1")]
+[name="Horn"]Non distrarti. Vuol dire che il bersaglio non è in allerta.
+[Character(name="avg_npc_229_1#1")]
+[name="Horn"]Come da piano: aspetta il mio segnale, poi sfondi tu. Ora avanziamo.
+[Character(name="avg_npc_229_1#1")]
+[name="Horn"]Cinque, quattro, tre…
+[Character(name="avg_npc_229_1#7")]
+[name="Horn"]Pronti—
+[dialog]
+[character]
+[CameraShake(duration=1, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_gen_explo_n",volume=0.7)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=1, block=true)]
+[delay(time=2.5)]
+[Character(name="avg_222_bpipe_1#6")]
+[name="Bagpipe"]Riparo distrutto!
+[dialog]
+[character]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=0.6, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Character(name="avg_npc_242",fadetime=1)]
+[delay(time=1)]]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Giovane in preda al panico"]Aah—
+[Blocker(a=0.4, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Character(name="avg_npc_242")]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.2, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[name="Giovane in preda al panico"]Coff coff coff… C-che succede? Tutto questo fumo all'improvviso!
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Character(name="avg_npc_229_1#7")]
+[name="Horn"]Fermo! Resti dove si trova e alzi le mani!
+[Character(name="avg_npc_242")]
+[name="Giovane in preda al panico"]I-io… voi siete… soldati di Victoria?
+[Character(name="avg_222_bpipe_1#2")]
+[name="Bagpipe"]Perché ci chiami così? Non sei di Victoria anche tu?
+[Character(name="avg_npc_242")]
+[name="Giovane in preda al panico"]Ehm…
+[Dialog]
+[characteraction(name="middle", type="move", xpos=30, fadetime=0.5,block=false)]
+[delay(time=0.51)]
+[characteraction(name="middle", type="move", xpos=70, fadetime=0.5,block=false)]
+[delay(time=1)]
+[Character]
+[Character(name="avg_npc_229_1#7")]
+[name="Horn"]Vuole scappare. Cello, bloccalo!
+[Character(name="avg_222_bpipe_1#2")]
+[name="Bagpipe"]Caposquadra, non va verso l'uscita, sta tornando indietro—
+[Character(name="avg_npc_229_1#1")]
+[name="Horn"]！！
+[Character(name="avg_npc_229_1#1")]
+[name="Horn"]Triangle! Il bersaglio si lancia verso gli scaffali in fondo! Appena rilevi una reazione di Originium, fai fuoco con i dardi!
+[Character(name="avg_npc_229_1#1")]
+[name="Horn"]Tutti gli altri, dietro il mio scudo!
+[Character(name="avg_npc_229_1#1")]
+[name="Horn"]Svelti!!!
+[dialog]
+[character]
+[PlaySound(key="$d_gen_soldiersrun",volume=1)]
+[delay(time=1.5)]
+[PlaySound(key="$rungeneral", volume=1)]
+[Character(name="char_empty")]
+[characteraction(name="middle", type="move", xpos=-150, fadetime=0.5, block=true)]
+[delay(time=0.51)]
+[characteraction(name="middle", type="move", xpos=150, fadetime=0.5, block=false)]
+[Character(name="avg_222_bpipe_1#6")]
+[delay(time=0.6)]
+[characteraction(name="middle", type="move", xpos=150, fadetime=0.5, block=false)]
+[Character(name="char_empty")]
+[delay(time=1)]
+[Character(name="avg_npc_229_1#7")]
+[name="Horn"]Bagpipe, cosa stai facendo?!
+[dialog]
+[Character(name="char_empty", name2="avg_npc_242")]
+[PlaySound(key="$rungeneral", volume=1)]
+[characteraction(name="left", type="move", xpos=-200, fadetime=0.3, block=true)]
+[delay(time=0.51)]
+[characteraction(name="left", type="move", xpos=200, fadetime=1, block=false)]
+[characteraction(name="right", type="move", xpos=100, fadetime=2,block=false)]
+[Character(name="avg_222_bpipe_1#6", name2="avg_npc_242",fadetime=0.7)]
+[name="Bagpipe"]——
+[dialog]
+[PlaySound(key="$rungeneral", volume=1)]
+[characteraction(name="left", type="move", xpos=300, fadetime=0.3,isblock=true)]
+[PlaySound(key="$bodyfalldown2", volume=1)]
+[characteraction(name="left", type="move", ypos=-300, fadetime=1,block=false)]
+[characteraction(name="right", type="move", ypos=-300, fadetime=1,block=false)]
+[character(fadetime=0.5)]
+[delay(time=2)]
+[Character(name="avg_222_bpipe_1#6")]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Bagpipe"]Ci sono sopra io! Scappate tutti!
+[Character(name="avg_npc_229_1#4")]
+[name="Horn"]Tu—
+[Character(name="avg_222_bpipe_1#2")]
+[name="Bagpipe"]——！
+[dialog]
+[character]
+[name="Triangle"]Caposquadra, nessuna reazione di Originium. Sotto Bagpipe non c'è una bomba.
+[dialog]
+[Character(name="avg_npc_229_1#1",name2="avg_222_bpipe_1#5",fadetime=0.7)]
+[delay(time=0.7)]
+[Character(name="avg_npc_229_1#1",name2="avg_222_bpipe_1#5",focus=2)]
+[name="Bagpipe"]Ah! Falso allarme, allora.
+[Character(name="avg_npc_229_1#1",name2="avg_222_bpipe_1#5",focus=1)]
+[name="Horn"]…E il bersaglio?
+[Character(name="avg_npc_229_1#1",name2="avg_222_bpipe_1#3",focus=2)]
+[name="Bagpipe"]Scusate, l'ho travolto un po' troppo forte. Per un bel po' non si rialza.
+[Character(name="avg_npc_229_1#1",name2="avg_222_bpipe_1#3",focus=1)]
+[name="Horn"]E in queste casse…
+[Character(name="avg_npc_229_1#1",name2="avg_222_bpipe_1#5",focus=2)]
+[name="Bagpipe"]Vediamo un po'… Tutte patate e carote, e pure cavolfiori! Li ho schiacciati. Peccato, sembravano proprio buoni.
+[Character(name="avg_npc_229_1#5",name2="avg_222_bpipe_1#5",focus=1)]
+[name="Horn"]……
+[name="Horn"]Non abbassare la guardia.
+[Character(name="avg_npc_229_1#5",name2="avg_222_bpipe_1#2",focus=2)]
+[name="Bagpipe"]Questa fila, questa, e anche questa… tutte uguali. Caposquadra, questo magazzino è pieno di frutta, verdura e cereali.
+[Character(name="avg_npc_229_1#1",name2="avg_222_bpipe_1#2",focus=1)]
+[name="Horn"]Triangle, controlla che non si avvicini nessun altro.
+[name="Horn"]Oboe, perquisisci il magazzino con Bagpipe. Se trovate qualcosa, segnalatelo subito.
+[name="Horn"]Cello, lega questo signore steso a terra.
+[dialog]
+[character]
+[delay(time=2)]
+[Character(name="avg_npc_242",fadetime=1.5)]
+[CameraShake(duration=0.5, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$bodyfalldown3", volume=1)]
+[delay(time=1)]
+[name="Giovane in preda al panico"]Uuh…
+[Character(name="avg_npc_229_1#1")]
+[name="Horn"]Ora, signore, la prego di rispondere ad alcune domande.
+[Character(name="avg_npc_242")]
+[name="Giovane in preda al panico"]I-io non so niente, io qui ci vengo tutti i giorni a smistare le patate.
+[Character(name="avg_npc_229_1#1")]
+[name="Horn"]Lei abita nella Contea di Hillock?
+[Character(name="avg_npc_242")]
+[name="Giovane in preda al panico"]Sì…
+[Character(name="avg_npc_229_1#1")]
+[name="Horn"]Ha mai sentito parlare del reparto fantasma?
+[Character(name="avg_npc_242")]
+[name="Giovane in preda al panico"]Fanta… cosa? Eh, eh eh… Ma il reparto non siete voi, gente in divisa?
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Giovane in preda al panico"]Avete preso Lowry, Julia e Chris… e adesso, adesso tocca a me?
+[Character(name="avg_npc_229_1#1")]
+[name="Horn"]Mantenga la calma, per favore.
+[Character(name="avg_npc_229_1#1")]
+[name="Horn"]Mi ascolti. Qualcuno ha visto che ieri, a notte fonda, un carico di manufatti di Originium è stato portato in questo magazzino. E adesso qui non c'è più. Deve darmi una spiegazione.
+[Character(name="avg_npc_242")]
+[name="Giovane in preda al panico"]Una spiegazione? È davvero questo che volete, e non impiccarmi e basta? I-io… ptuh.
+[Character(name="avg_npc_229_1#1",name2="avg_222_bpipe_1#4",focus=2)]
+[characteraction(name="right", type="jump", power=10, times=2, fadetime=0.51,block=true)]
+[name="Bagpipe"]Ehi! Ma che fai, sputi così? Un po' di igiene, che diamine!
+[Character(name="avg_npc_229_1#1",name2="avg_222_bpipe_1#4",focus=1)]
+[name="Horn"]Trovato qualcosa?
+[Character(name="avg_npc_229_1#1",name2="avg_222_bpipe_1#7",focus=2)]
+[name="Bagpipe"]Niente, caposquadra, solo patate dappertutto. Se le informazioni erano giuste, sono stati velocissimi.
+[Character(name="avg_npc_229_1#1",name2="avg_222_bpipe_1#7",focus=1)]
+[name="Horn"]Bene.
+[name="Horn"]Portatelo via. Sa qualcosa di sicuro, solo che non vuole ancora parlare.
+[Character(name="avg_npc_242")]
+[name="Giovane in preda al panico"]Lo sapevo… siete tutti uguali! Fate di tutto per trovarci delle colpe, per tormentarci… Voi, belve di Victoria che divorano la gente!
+[Character(name="avg_npc_229_1#1",name2="avg_222_bpipe_1#7",focus=2)]
+[name="Bagpipe"]Eh? Di nuovo? Pensa che chiamare “di Victoria” un compatriota sia un insulto? Proprio non capisco.
+[dialog]
+[character]
+[PlaySound(key="$d_gen_transmissionget",volume=1)]
+[delay(time=1)]
+[name="Triangle"]Caposquadra, arriva qualcuno.
+[Character(name="avg_npc_229_1#1")]
+[name="Horn"]Quanti?
+[Character(name="avg_npc_229_1#1",name2="avg_222_bpipe_1#5",focus=1)]
+[name="Horn"](Pronti a disperdervi.)
+[Character(name="avg_npc_229_1#1",name2="avg_222_bpipe_1#6",focus=2)]
+[name="Bagpipe"](Sì, caposquadra.)
+[characteraction(name="right", type="move", xpos=300, fadetime=1,block=true)]
+[characteraction(name="left", type="move", xpos=-300, fadetime=1,block=true)]
+[dialog]
+[character(fadetime=0.5)]
+[delay(time=1)]
+[name="Triangle"]Rapporto, caposquadra: sembrano dei nostri.
+[dialog]
+[delay(time=1)]
+[playsound(key="$d_gen_walk_n")]
+[character(name="avg_npc_238",fadetime=1.5)]
+[delay(time=2)]
+[name="？？？"]Sono qui dentro.
+[dialog]
+[character]
+[PlaySound(key="$d_gen_soldiersrun",volume=1)]
+[Character(name="avg_npc_241",name2="char_empty",fadetime=0.5)]
+[delay(time=0.51)]
+[Character(name="char_empty",name2="avg_npc_241",fadetime=0.5)]
+[delay(time=0.51)]
+[Character(name="avg_npc_241",name2="char_empty",fadetime=0.5)]
+[delay(time=0.51)]
+[Character(name="avg_npc_241",name2="avg_npc_241")]
+[name="Soldato di Victoria"]……
+[Character(name="avg_npc_229_1#2",name2="avg_222_bpipe_1#5",focus=2)]
+[name="Bagpipe"](Caposquadra, siamo circondati.)
+[Character(name="avg_npc_229_1#2",name2="avg_222_bpipe_1#5",focus=1)]
+[name="Horn"](Numericamente parlando, sì.)
+[Character(name="avg_npc_229_1#2",name2="avg_222_bpipe_1#1",focus=2)]
+[name="Bagpipe"](A sentire le voci, fuori non ne sono rimasti tanti. Se sfondo il muro qui accanto, abbiamo una possibilità!)
+[Character(name="avg_npc_229_1#2",name2="avg_222_bpipe_1#1",focus=1)]
+[name="Horn"](Calma, niente colpi di testa.)
+[Character(name="avg_npc_238")]
+[name="？？？"]Sembra che qui ci sia appena stato uno scontro violento.
+[dialog]
+[character]
+[playsound(key="$d_gen_walk_n")]
+[character(name="avg_npc_229_1#1",fadetime=1.5)]
+[delay(time=2)]
+[name="Horn"]Rita Skamandros, 7° Battaglione di fanteria di prima linea, comandante della seconda sezione della Squadra d'assalto Tempesta.
+[Character(name="avg_npc_238")]
+[name="？？？"]Piacere, tenente Skamm… Skamandros.
+[Character(name="avg_npc_229_1#1")]
+[name="Horn"]Il mio nome non è dei più facili da ricordare. Può chiamarmi Horn, capitano.
+[Character(name="avg_npc_238")]
+[name="？？？"]Molto bene, signora Horn. Io sono Kelly, Louis Kelly. Mi scusi, da queste parti i nomi in codice non si usano.
+[Character(name="avg_npc_229_1#1")]
+[name="Horn"]Capitano Kelly, immagino che anche lei e i suoi uomini siate qui per indagare su questo magazzino.
+[Character(name="avg_npc_238")]
+[name="Capitano Kelly"]Sì, anche a noi sono arrivate delle informazioni.
+[Character(name="avg_npc_229_1#1")]
+[name="Horn"]Allora comprenderà la gravità della situazione. Un ingente carico di manufatti di Originium illegali è stato sottratto due mesi fa da una linea di trasporto militare, ed è scomparso proprio in questa zona.
+[Character(name="avg_npc_238")]
+[name="Capitano Kelly"]Ehm…
+[Character(name="avg_npc_229_1#1")]
+[name="Horn"]Non serve che glielo ricordi, capitano: tutte queste armi, più quelle rubate di recente nelle contee vicine, se finissero in mano a dei criminali, metterebbero in pericolo ben più della sola Contea di Hillock.
+[Character(name="avg_npc_238")]
+[name="Capitano Kelly"]…Bene, la ringrazio per avermelo detto. Capisco.
+[Character(name="avg_npc_229_1#1")]
+[name="Horn"]E noi ringraziamo lei per la collaborazione.
+[Character(name="avg_npc_238")]
+[name="Capitano Kelly"]Hill!
+[Character(name="avg_npc_248")]
+[name="Aiutante Hill"]Comandi.
+[Character(name="avg_npc_238")]
+[name="Capitano Kelly"]Porta questo ragazzo… questo sospetto in caserma.
+[Character(name="avg_222_bpipe_1#6")]
+[name="Bagpipe"]Eh? Ma è la pista che abbiamo trovato noi, e con fatica!
+[Character(name="avg_npc_248")]
+[name="Aiutante Hill"]Signore, la lancia di costei mi impedisce di eseguire il mio compito.
+[Character(name="avg_npc_238")]
+[name="Capitano Kelly"]Ehm…
+[Character(name="avg_npc_229_1#7")]
+[name="Horn"]……
+[dialog]
+[character]
+[Character(name="avg_npc_229_1#2")]
+[name="Horn"]Bagpipe, molla la presa.
+[Character(name="avg_222_bpipe_1#5")]
+[name="Bagpipe"]Ma la nostra missione—
+[Character(name="avg_npc_229_1#2")]
+[name="Horn"]—Adesso siamo sul territorio della Contea di Hillock.
+[dialog]
+[character]
+Il capitano Kelly tira fuori un fazzoletto dalla tasca e si asciuga il sudore dalla fronte.
+[Character(name="avg_npc_238")]
+[name="Capitano Kelly"]Sono lieto che abbia capito, tenente. Lei, questa giovane signorina Vouivre e tutti gli altri…
+[name="Capitano Kelly"]Ehm, ehm… siete venuti fin qui da Londinium, il viaggio dev'essere stato faticoso, sarete esausti.
+[Character(name="avg_npc_229_1#1")]
+[name="Horn"]È nostro dovere, come soldati di Victoria.
+[Character(name="avg_npc_238")]
+[name="Capitano Kelly"]Già, proprio così. Quanto al resto, se intendete continuare a operare nella Contea di Hillock…
+[Character(name="avg_npc_229_1#1")]
+[name="Horn"]Dobbiamo proseguire le indagini sul furto dei manufatti di Originium: sono ordini di Londinium. Credo che anche il colonnello Hamilton lo comprenderà.
+[Character(name="avg_npc_238")]
+[name="Capitano Kelly"]Certo, certo. Potete tornare in caserma con me.
+[Character(name="avg_222_bpipe_1#6")]
+[name="Bagpipe"]Caposquadra, dobbiamo davvero lasciargli il prigioniero? Lo fanno apposta, ne sono sicura! Ci stanno alle calcagna da quando abbiamo messo piede sulla piattaforma periferica!
+[Character(name="avg_222_bpipe_1#5")]
+[name="Bagpipe"]E adesso che finalmente l'abbiamo preso—
+[Character(name="avg_npc_229_1#1")]
+[name="Horn"]“Le guarnigioni dell'Impero sono tenute a intervenire in caso di eventi che minaccino la sicurezza pubblica nel territorio di loro competenza.”
+[Character(name="avg_npc_229_1#1")]
+[name="Horn"]Non stanno violando il regolamento.
+[Character(name="avg_222_bpipe_1#4")]
+[name="Bagpipe"]Uff… va bene.
+[Character(name="avg_npc_229_1#1")]
+[name="Horn"]Capitano, il prigioniero è vostro. Come da regolamento, anche noi possiamo partecipare all'interrogatorio: spero che se ne ricordi.
+[Character(name="avg_npc_238")]
+[name="Capitano Kelly"]Ah, ah ah… sì, è conforme al regolamento.
+[Character(name="avg_npc_248",name2="avg_npc_242",focus=2)]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Giovane in preda al panico"]No, no… lasciatemi! Non portatemi via!
+[Character(name="avg_npc_248",name2="avg_npc_242",focus=1)]
+[name="Aiutante Hill"]Heh…
+[Character(name="avg_npc_248",name2="avg_npc_242",focus=2)]
+[name="Giovane in preda al panico"]Aiuto… aiutatemi! Non ho fatto niente… non so niente…
+[CameraShake(duration=0.8, xstrength=50, ystrength=50, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Giovane in preda al panico"]Aaaah!
+[dialog]
+[Character(name="avg_npc_248",name2="avg_npc_242",focus=1)]
+[Blocker(a=0, r=255,g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255,g=255, b=255, fadetime=0.03, block=true)]
+[CameraShake(duration=0.5, xstrength=40, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$fightgeneral", volume=1)]
+[Blocker(a=0, r=255,g=255, b=255, fadetime=0.5, block=true)]
+[delay(time=0.51)]
+[PlaySound(key="$bodyfalldown2", volume=1)]
+[characteraction(name="right", type="move", ypos=-300, fadetime=2,block=true)]
+[character(name="avg_npc_248",name2="char_empty",fadetime=0.5)]
+[delay(time=1)]
+[Character(name="avg_npc_238")]
+[name="Capitano Kelly"]Hill…
+[Character(name="avg_npc_248")]
+[name="Aiutante Hill"]Questa feccia tarana fa sempre un gran baccano.
+[Character(name="avg_npc_238")]
+[name="Capitano Kelly"]…Portalo via.
+[Character(name="avg_222_bpipe_1#4")]
+[name="Bagpipe"]Ehi, ehi, ma che modi sono!
+[Character(name="avg_222_bpipe_1#4")]
+[name="Bagpipe"](Caposquadra, secondo me… quel giovane Feline ci stava chiedendo aiuto. Ha una paura matta di andare con loro.)
+[Character(name="avg_npc_229_1#1")]
+[name="Horn"]（……）
+[Character(name="avg_npc_229_1#1")]
+[name="Horn"](Triangle?)
+[Character(name="avg_npc_229_1#1",focus=-1)]
+[name="Triangle"]Sono qui, caposquadra. Sempre fuori, sul solito albero. Non mi hanno notato.
+[Character(name="avg_npc_229_1#1")]
+[name="Horn"](Bene. Prendi la squadra di ricognizione e continua a indagare lungo le linee di trasporto qui intorno. Se trovi una pista, fai subito rapporto.)
+[Character(name="avg_npc_229_1#1",focus=-1)]
+[name="Triangle"]Ok. Caposquadra, dobbiamo avvisare la guarnigione?
+[Character(name="avg_npc_229_1#1")]
+[name="Horn"]……
+[Character(name="avg_npc_229_1#2")]
+[name="Horn"]No.
+[Character(name="avg_npc_229_1#2")]
+[name="Horn"]…Fate attenzione.
+[Dialog]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[Image]

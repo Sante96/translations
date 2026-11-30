@@ -1,0 +1,114 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第六关（后）
+[stopmusic]
+[Delay(time=1)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_topruins",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[playMusic(intro="$drift_intro", key="$drift_loop", volume=0.4)]
+[Dialog]
+[Character]
+[PlaySound(key="$d_gen_walk_n")]
+[Character(name="char_009_12fce_1",fadetime=1,block=true)]
+[Delay(time=2)]
+[name="？？？"] Ah.
+[name="？？？"] Mi perdoni l'ardire: lei è il Dottore, dico bene?
+[Decision(options="Tu sei… 12F?;Tu sei…?", values="1;2")]
+[Predicate(references="1")]
+[name="12F"] Non pensavo che si ricordasse di me.
+[name="12F"] Ci siamo già visti da qualche parte? O forse ha letto il mio fascicolo?
+[Predicate(references="2")]
+[name="？？？"] Ah, mi scusi, è la prima volta che ci incontriamo? Non mi sono ancora presentato.
+[name="？？？"] Salve, Dottore. Mi chiami pure 12F. Sono solo un normale operatore di una squadra operativa, perciò non ho avuto molte occasioni di incontrarla.
+[Predicate(references="1;2")]
+[Decision(options="Non essere così formale!;……;Non c'è bisogno di essere così rigido.", values="1;2;3")]
+[Predicate(references="1")]
+[name="12F"] Ma si figuri. Quando mi conoscerà meglio, potrebbe persino finire per detestarmi.
+[name="12F"] Un po' di cortesia lascia a entrambe le parti un certo margine. Il margine per fare un passo avanti, o per tirarsi un po' indietro.
+[Predicate(references="2")]
+[name="12F"] Ho sentito dire che lei è una persona di poche parole, Dottore, quindi non la inviterò a dire altro.
+[name="12F"] Le sue esperienze e le mie probabilmente sono del tutto diverse, e di sicuro i nostri caratteri sono molto lontani.
+[Predicate(references="3")]
+[name="12F"] Quando sono fuori casa, di solito cerco di essere un po' più educato. Una volta presa l'abitudine di parlare così, è difficile cambiare.
+[name="12F"] Di zuffe nate da una parola di troppo ne ho viste parecchie. Il più delle volte stiamo alla larga dalle persone volgari, per nessun altro motivo se non che, forse, meno grane ci sono, meglio è.
+[Predicate(references="1;2;3")]
+[name="12F"] È stata davvero una campagna difficile… eppure lei ha resistito fino in fondo.
+[name="12F"] Battaglie come questa fanno solo paura. Lei prova la stessa cosa, Dottore?
+[Decision(options="(Chiedergli se lui ha paura);(Restare in silenzio, come al solito);(Spiegargli che ormai ci hai fatto l'abitudine)", values="1;2;3")]
+[Predicate(references="1")]
+[name="12F"] Se me lo chiede…
+[name="12F"] Non dico bugie: sì. Anche se ho seguito la squadra fin qui, ho ancora parecchia paura.
+[name="12F"] Nelle terre selvagge la morte è una cosa da poco, che non merita nemmeno di essere nominata. Ormai lo pensano quasi tutti.
+[name="12F"] Credo sia per questo che abbiamo costruito le città mobili. Volevamo sopravvivere, non farci più uccidere dalle terre selvagge.
+[name="12F"] Ma i disastri che avvengono tra queste città ci dimostrano di continuo che, ogni volta che crediamo di essere scampati da qualche parte per pura fortuna, finiamo per crearci da soli nuove sventure.
+[name="12F"] La gente di Chernobog avrebbe mai immaginato di andare incontro a tutto questo? Credo di no. Vivere nella paura non è una bella cosa.
+[name="12F"] Un esito del genere è troppo cupo: non riesco a immaginarmi a vivere con una simile prospettiva sulle spalle.
+[name="12F"] Eppure tutto questo è piombato sulle loro teste senza che se ne accorgessero. Noi abbiamo fermato la città nucleo, ma cosa starà succedendo adesso a Chernobog?
+[name="12F"] Tutto ciò che potremmo dover affrontare in futuro mi fa soltanto paura.
+[Predicate(references="2")]
+[name="12F"] Visto che non vuole dire di più, Dottore, non le farò altre domande.
+[Predicate(references="3")]
+[name="12F"] A cosa ha fatto l'abitudine?
+[name="12F"] Ha fatto l'abitudine alla paura, o… alla battaglia?
+[name="12F"] Mi rattrista un po'.
+[name="12F"] Non si preoccupi, non ho pregiudizi nei suoi confronti…
+[name="12F"] Lei intendeva la seconda, immagino.
+[name="12F"] L'abitudine alla battaglia… molti soldati hanno detto cose simili.
+[name="12F"] Lei non fa il soldato, eppure ha fatto l'abitudine a rischiare la vita insieme a chi lo fa. Ci sarà qualcosa che cerca nella battaglia, no?
+[name="12F"] Oppure, ai suoi occhi, questi conflitti sono solo un mezzo per raggiungere i suoi obiettivi… o magari il sangue e la gloria di ogni battaglia le danno… un brivido di eccitazione?
+[name="12F"] Mi scusi, Dottore, mi scusi. Mi sa che ho un po' esagerato.
+[name="12F"] È solo che, personalmente, preferirei che lei lasciasse il campo di battaglia. Come comandante sul campo forse ha grandi capacità, al punto da poter reggere il confronto persino con la dottoressa Kal'tsit—
+[name="12F"] Ma, proprio come per la dottoressa Kal'tsit, credo che se dedicasse più energie al suo campo originario, alla sua vita di prima, farebbe molto più bene alla gente.
+[name="12F"] Solo che le cose non vanno come vorremmo. Bambini ingenui impugnano le armi, persone piene di energia perdono la vita, famiglie felici vanno in frantumi. Non possiamo impedirlo.
+[name="12F"] Quanto all'abitudine alla paura, credo che si addica di più a gente come me.
+[name="12F"] Faccio fatica a pensare che lei e io siamo dello stesso tipo, Dottore. Dal suo arrivo, a mio parere, le battaglie a cui ha preso parte le ha vinte quasi tutte.
+[name="12F"] Ha paura di vincere? O ha paura di perdere qualcosa se non riesce a vincere?
+[name="12F"] Ma a me la battaglia non piace affatto. Se potessi, scapperei lontano, lontanissimo.
+[name="12F"] Forse, chissà, sono l'esatto opposto di lei. Perché io potrei avere paura persino della vittoria.
+[Predicate(references="1;2;3")]
+[Decision(options="(Restare in silenzio);(Chiedergli il perché di questa domanda)", values="1;2")]
+[Predicate(references="1")]
+[name="12F"] ——
+[name="12F"] Si è fatto tardi. Anche la nostra squadra dovrebbe prepararsi alla ritirata.
+[name="12F"] Faccia attenzione. Le auguro una buona giornata.
+[Predicate(references="2")]
+[name="12F"] Perché volevo capire che tipo di persona è lei. Comunque, già il fatto di vederla qui mi ha quasi dato la risposta.
+[name="12F"] A parte chi la conosceva già bene, ci sono parecchie persone che, come me, sono entrate a Rhodes Island da poco e sono un po' curiose di lei.
+[name="12F"] Su Amiya abbiamo tutti più o meno la stessa impressione: tutti sanno che in quel corpicino c'è una volontà tenace che la sorregge…
+[name="12F"] Sulla dottoressa Kal'tsit le opinioni variano. Io, per quanto mi riguarda, la capisco molto bene: qualunque cosa faccia, la dottoressa Kal'tsit ha sempre le sue ragioni, non è mai impulsiva e non si lascia mai guidare dai sentimenti.
+[name="12F"] Questo va già oltre ciò che una persona comune riesce a fare.
+[name="12F"] Ma lei…
+[name="12F"] Lei, invece?
+[name="12F"] Non è passato molto dal suo ritorno a Rhodes Island, e il suo nome era già sulla bocca di tutti prima che tornasse.
+[name="12F"] Ma noi non sapevamo chi fosse. Che tipo di persona era? Che cosa ci avrebbe portato?
+[name="12F"] Prima del suo arrivo, la dottoressa Kal'tsit aveva inviato un messaggio a ogni terminale personale, per comunicarci che in futuro lei avrebbe avuto un ruolo importante nel reparto di comando di Rhodes Island.
+[name="12F"] Anche se di comunicazioni del personale simili ce ne sono tante, sono riuscito a cogliere l'informazione nascosta in quelle poche righe—
+[name="12F"] —che per alcuni di noi lei era un completo mistero. Almeno allora, di sicuro.
+[name="12F"] …Non solo non sappiamo che passato abbia avuto. Non sappiamo nemmeno che futuro avrà.
+[name="12F"] Dove ci porterà Rhodes Island? Lungo il viaggio, lei avrà di certo un ruolo importante. Lo so, lo pensano in tanti.
+[name="12F"] Ma per lei? Ha l'impressione che tutto questo… non le appartenga? Dopotutto ha perso la memoria, e questa terra le nasconde molte verità.
+[name="12F"] Dottore, ho qualche esperienza personale: posso raccontargliela? La ascolti e basta, non deve prenderla sul serio.
+[name="12F"] Forse pensa che, dal risveglio in poi, non abbia avuto molta scelta, e che non abbia fatto altro che lasciarsi trascinare.
+[name="12F"] Io, per esperienza, mi sono sempre sentito così, da quando sono nato fino a oggi, da quando sono stato gettato su questa terra. Non posso scegliere. Posso solo vivere su questa terra.
+[name="12F"] A parte quei grandi personaggi convinti di poter cambiare il proprio destino, noi gente comune… mi permetta di dirlo! Noi gente comune veniamo sempre trascinati.
+[name="12F"] Ma davvero non abbiamo scelta?
+[name="12F"] Per questa missione nella città nucleo di Chernobog, mi sono offerto volontario.
+[name="12F"] Sapevo che era pericolosa, e sapevo che andava contro i miei principi… più che compiere grandi imprese, io voglio restare vivo.
+[name="12F"] E sapevo benissimo di non poter essere di grande aiuto: rispetto agli altri operatori, molto più esperti, a malapena riesco a non essere d'intralcio.
+[name="12F"] Ma l'ho fatto lo stesso. Senza bisogno di spiegare a nessuno il perché, né di tormentarmi dopo.
+[name="12F"] Prima di decidere, ci siamo chiesti perché farlo. E poi l'abbiamo fatto, e basta.
+[name="12F"] Quindi, Dottore, in realtà lei una scelta l'ha già fatta, non è vero?
+[name="12F"] Ha fatto tutta questa strada insieme a noi.
+[name="12F"] Lei è qui.
+[name="12F"] …Questa è la mia conclusione.
+[name="12F"] Grazie per il suo tempo, Dottore. Mi scusi se ho parlato da solo così a lungo, ma ora la conosco un po' meglio di prima.
+[name="12F"] —Si è fatto tardi, i preparativi dovrebbero essere quasi conclusi. Ho anche verificato che lei sia al sicuro: ora la nostra squadra deve ritirarsi.
+[name="12F"] Allora ci vediamo a Rhodes Island, Dottore.
+[name="12F"] Ah, giusto, Dottore…
+[name="12F"] Anche se al momento la differenza è minima, col passare del tempo il futuro mostrerà di certo volti diversi, a seconda delle sue scelte.
+[name="12F"] Sono certo che lei avrà sempre una scelta.
+[Predicate(references="1;2")]
+[Dialog]
+[Blocker(fadetime=2,block=true)]
+[Image]

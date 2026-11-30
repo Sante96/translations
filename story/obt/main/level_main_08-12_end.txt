@@ -1,0 +1,99 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 
+[stopmusic]
+[Delay(time=1)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_graduate",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[delay(time=1)]
+[playMusic(intro="$loading_intro", key="$loading_loop", volume=0.4)]
+[Dialog]
+[Character]
+[PlaySound(key="$d_gen_walk_n")]
+[Character(name="avg_npc_090",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Operatore di Rhodes Island"]  Il gregge è fortissimo.
+[name="Operatore di Rhodes Island"]  Gli infetti sarkaz mutati recuperano le forze più in fretta dei normali ospiti del gregge, e sono anche più intelligenti.
+[name="Operatore di Rhodes Island"]  Ma non abbiamo nessun modo di comunicare con loro, sembrano… strani, come se vivessero da un'altra parte.
+[name="Operatore di Rhodes Island"]  E poi, questa mutazione prima o poi farà danni. Il tasso di crescita dei cristalli è troppo alto.
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  Qui la densità di polvere cristallina nell'aria ha raggiunto il massimo.
+[name="Kal'tsit"]  Vale a dire che forse chi controlla il gregge si è già impadronito del Sarcofago della città nucleo di Chernobog.
+[name="Kal'tsit"]  Dove non possiamo vedere, tutto sta già accadendo.
+[Character(name="avg_npc_090")]
+[name="Operatore di Rhodes Island"]  Non riesco nemmeno a immaginare cosa ci aspetterà più avanti.
+[name="Operatore di Rhodes Island"]  …Anche se mi rimprovererà, dottoressa, devo dirlo lo stesso: è troppo difficile.
+[name="Operatore di Rhodes Island"]  Forse ci stiamo suicidando. E soprattutto, non credo proprio che abbiamo i mezzi per salvare questa città, Lungmen e tutto il resto.
+[Decision(options="Così non fai che abbatterci il morale.;……;Ma abbiamo un compito da portare a termine.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  Chard, mi risulta che tu abbia famiglia.
+[Character(name="avg_npc_090")]
+[name="Chard"]  Ha una bella memoria, dottoressa, ma si sbaglia: moglie e figlia non mi vogliono più. Non ho una famiglia.
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  Chard, hai mai pensato di rivederle, di tornare a vivere con loro?
+[Character(name="avg_npc_090")]
+[name="Chard"]  In sogno, sì.
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  Il primo passo per realizzare un sogno è avere la possibilità di sognare.
+[name="Kal'tsit"]  Se fermiamo Chernobog, la vita degli infetti non peggiorerà per questo.
+[name="Kal'tsit"]  Dai una possibilità a tua figlia, Chard. La possibilità di rivedere suo padre.
+[Character(name="avg_npc_090")]
+[name="Chard"]  ……
+[name="Chard"]  Come dice lei, dottoressa.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Background(image="bg_graduatecore",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[delay(time=1)]
+[Decision(options="Lo stai solo raggirando.", values="1")]
+[Predicate(references="1")]
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  Forse quello che ho detto è falso: non credo che questa terra migliorerà tanto facilmente, e le probabilità che gli infetti tornino alla vita di un tempo sono minime.
+[name="Kal'tsit"]  Ma potrebbe anche essere vero.
+[name="Kal'tsit"]  Se ce ne andassimo adesso, lui non avrebbe più occasione di rivedere sua figlia, che poi lui o la sua famiglia muoiano o no in qualche altra disgrazia.
+[name="Kal'tsit"]  Se non riuscissimo a risolvere quello che stiamo affrontando ora, la ricerca accademica più ampia resterebbe ferma alla teoria.
+[name="Kal'tsit"]  I successi di chi passa all'azione ci danno il diritto di continuare ad agire.
+[name="Kal'tsit"]  Non importa quanti siano i riformatori della condizione degli infetti: basta un solo fallimento perché questo diritto decada per sempre, e non avremo più occasione di riconquistarlo.
+[name="Kal'tsit"]  Se serve una metafora adatta, userei il concetto di “vita”.
+[name="Kal'tsit"]  …Ogni operazione importante riuscita è come un prolungamento della nostra vita, mentre il fallimento significa la morte.
+[name="Kal'tsit"]  Nella scienza non esiste il concetto di resurrezione.
+[name="Kal'tsit"]  Abbiamo una sola occasione per salvarci la vita. Andremo incontro a molte sventure, e ogni incidente basterà a distruggerci: vale per ciascuno di noi, e vale per Rhodes Island.
+[name="Kal'tsit"]  Disastri come i fatti di Chernobog ne incontreremo ancora molti. Ma basterà non riuscire a risolverne uno solo, e moriremo.
+[name="Kal'tsit"]  Da una parte dobbiamo fermare la malattia prima che raggiunga la maggior parte di noi; dall'altra, dobbiamo salvarci in mezzo alla tempesta.
+[name="Kal'tsit"]  Non voglio esaltare troppo il ruolo di Rhodes Island. Solo che, adesso, qui, siamo gli unici in grado di affrontare questo problema.
+[name="Kal'tsit"]  La stragrande maggioranza delle persone ha una vita sola. Una volta persa, è persa per sempre.
+[Decision(options="C'è chi ha più di una vita?", values="1")]
+[Predicate(references="1")]
+[name="Kal'tsit"]  Ah, non intendevo questo. Intendevo dire che certe persone una vita loro non l'hanno mai avuta.
+[name="Kal'tsit"]  Molti, dalla nascita, non hanno mai conosciuto niente di normale: una terra distorta dà solo raccolti distorti.
+[name="Kal'tsit"]  La malvagità si raduna a Chernobog proprio perché certa malvagità non è mai stata fermata.
+[name="Kal'tsit"]  La malvagità… anzi, la catena della malvagità non scompare da sola.
+[name="Kal'tsit"]  Una distruzione, un omicidio, possono nascere anche solo da un briciolo di desiderio; in una terra dove la legge non arriva, la barbarie cresce da sé e si dà le sue regole.
+[name="Kal'tsit"]  E queste regole sono infinitamente più forti delle leggi delle città, perché non si possono distruggere.
+[name="Kal'tsit"]  Sono la violenza. La violenza che ci scorre nelle vene, e che viene dalla parte della nostra vita che la civiltà non ha mai addomesticato.
+[Dialog]
+[name="Kal'tsit"]  Ascolta.
+[name="Kal'tsit"]  Lo senti anche tu…
+[name="Kal'tsit"]  …un canto…?
+[name="Kal'tsit"]  Strano, nessuna illusione prodotta dalle Arti dell'Originium dovrebbe avere effetto su di me.
+[name="Kal'tsit"]  Operatori, indossate le protezioni!
+[name="Kal'tsit"]  Dr. {@nickname}, forse sta succedendo qualcosa di brutto.
+[name="Kal'tsit"]  Anche se dal caos visto lungo la strada potevamo già arrivare alla stessa conclusione, quello che ci aspetta potrebbe essere peggio di quanto immaginassimo.
+[Decision(options="Come sempre.", values="1")]
+[Predicate(references="1")]
+[name="Kal'tsit"]  Non darei la cosa per scontata.
+[name="Kal'tsit"]  Forse noi e questa città siamo stati maledetti. Ma ogni maledizione si può spezzare.
+[name="Kal'tsit"]  Chi semina il male ne raccoglie i fiori e i frutti amari. Se irrighiamo una terra con la bontà, anche se non diventerà granché migliore… in ogni caso non cadrà così in basso, sommersa da uno scempio del genere.
+[name="Kal'tsit"]  Peccato…
+[name="Kal'tsit"]  ……
+[Character]
+Segui lo sguardo di Kal'tsit.
+[name="？？？"]  ……
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  Peccato che, per quanto ne so, il male tenda a generare un male più grande, e che i buoni di rado facciano una buona fine.
+[name="Kal'tsit"]  Non posso permetterti di scatenare un altro incubo, infetto.
+[Dialog]
+[Blocker(fadetime=3,block=true)]
+[Image]

@@ -1,0 +1,1279 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 
+[stopmusic]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_topruins",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[playMusic(intro="$drift_intro", key="$drift_loop", volume=0.4)]
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Image(image="avg_8_16",x=0, y=0, xScale=1, yScale=1, fadetime=0)]
+[Blocker(a=0, fadetime=1.5, block=false)]
+[Character]
+[ImageTween(xScaleFrom=1, yScaleFrom=1, xScaleTo=1, yScaleTo=1, duration=15, block=false)]
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  Maledizione, Amiya!!
+[Character(name="char_010_chen_1")]
+[name="Ch'en"]  Ah…! Che succede, Amiya?!
+[Decision(options="Cosa sta succedendo!;Com'è possibile…;Kal'tsit, fa' qualcosa!", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  …Vieni qui, Dr. {@nickname}.
+[name="Kal'tsit"]  Quello che sto per fare non devi raccontarlo a nessuno.
+[name="Kal'tsit"]  Comandante Ch'en di Lungmen!
+[Character(name="char_010_chen_1")]
+[name="Ch'en"]  Non lo sono più.
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  Allora, per favore, tienimi d'occhio quella dragonessa laggiù. Subito dopo la prenderemo in custodia. Hai qualche domanda?
+[Character(name="char_010_chen_1")]
+[name="Ch'en"]  Prima pensa ad Amiya.
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[Image(fadetime=0)]
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  Bene. Dottore, allunga il braccio.
+[Decision(options="Va bene!;(Allungare il braccio);Tanto, anche se mi tirassi indietro, mi afferreresti lo stesso, vero?",values="1;2;3")]
+[Predicate(references="1;2;3")]
+[name="Kal'tsit"]  Sigh. Non farà male. Però non fare domande.
+[name="Kal'tsit"]  Ti pianterò questa siringa nel braccio e ti preleverò un po' di sangue. Per il resto, non chiedere.
+[name="Kal'tsit"]  Consideralo per il tuo bene.
+[Decision(options="Questo è…", values="1")]
+[Predicate(references="1")]
+[name="Kal'tsit"]  Niente domande.
+[Dialog]
+[Character]
+[Blocker(a=0.5, r=0, g=0, b=0, fadetime=1, block=true)]
+Ha ragione: non senti davvero niente.
+Kal'tsit versa il tuo sangue appena prelevato nello strumento che porta alla cintura; pochi secondi dopo, inietta il preparato, di un azzurro pallido, nel collo di Amiya.
+Il respiro di Amiya si fa a poco a poco più regolare.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Decision(options="Che cos'è successo?!", values="1")]
+[Predicate(references="1")]
+[Character]
+[name="Amiya"]  …Mmh…!
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  Funziona. Amiya… svegliati.
+[Character]
+[name="Amiya"]  Ah… signo… signorina Theresa…?
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  …No, non sono lei. Sono io, Amiya.
+[Dialog]
+[Character]
+[Character(name="char_002_amiya_1",fadetime=1,block=true)]
+[delay(time=1.4)]
+[name="Amiya"]  Dottoressa Kal'tsit… io…
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  Va tutto bene, Amiya. Non sforzarti di parlare. Dobbiamo prepararci ad andare. Ormai è tutto a posto.
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]  Mh.
+[name="Amiya"]  …Mh…
+[name="Amiya"]  Snif…
+[name="Amiya"]  Snif… ah… uuuh…
+[Decision(options="Perché piangi?;Amiya…;(Restare in silenzio accanto ad Amiya)", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[name="Amiya"]  Snif… Dottore… uuh… uaaah…
+[Decision(options="…Va tutto bene, Amiya.", values="1")]
+[Predicate(references="1")]
+[Decision(options="La battaglia è finita.", values="1")]
+[Predicate(references="1")]
+[name="Amiya"]  Mh… mh…
+[name="Amiya"]  Mh.
+[name="Amiya"]  …Le lacrime… Dottore, ho resistito fino alla fine… io… l'avevo promesso… io… anch'io…
+[name="Amiya"]  …Dottore… Dottore…
+[name="Amiya"]  ……Dr.{@nickname}……
+[Dialog]
+[Character]
+[Blocker(a=0.5, r=0, g=0, b=0, fadetime=1, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  Ch'en, tra poco il nostro velivolo atterrerà sulla torre di comando. Andiamo via insieme, e portiamo con noi Talulah.
+[Character(name="char_010_chen_1")]
+[name="Ch'en"]  Vuoi farlo davvero? Io non ho… non ho ancora nemmeno deciso cosa fare di lei.
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  Ci serve Talulah. Rhodes Island deve prenderla prima di chiunque altro.
+[Decision(options="Ci porterà solo guai!;……;Puoi spararle grosse quanto vuoi, ormai non riesci più a spaventarmi.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[name="Kal'tsit"]  Temi che possa costarci la vita?
+[name="Kal'tsit"]  Non preoccuparti, Dr. {@nickname}. Nel momento in cui abbiamo deciso di immischiarci in questa faccenda, eravamo già sull'orlo della distruzione.
+[name="Kal'tsit"]  Abbiamo due spade sospese sopra la testa: una è nelle mani di Lungmen, l'altra in quelle della Terza Armata di Ursus.
+[name="Kal'tsit"]  …Abbiamo fermato la città nucleo di Chernobog, preso parte alla battaglia di Lungmen e conosciamo i retroscena: già queste tre cose basterebbero perché ci annientino in segreto una decina di volte.
+[name="Kal'tsit"]  Se Lungmen volesse attaccarci, cosa farebbe la Terza Armata?
+[name="Kal'tsit"]  Starebbe a guardare.
+[name="Kal'tsit"]  Quei carnefici in uniforme guarderebbero questa nave bruciare fino all'ultimo nelle terre selvagge, e con lei se ne andrebbe una delle loro spine nel fianco.
+[name="Kal'tsit"]  E viceversa: un'azienda privata, non registrata a Lungmen e priva della sua protezione, finisce fatta a pezzi da qualche parte dall'attacco armato di forze non identificate.
+[name="Kal'tsit"]  Che c'entrerebbe Lungmen? E che c'entrerebbe la Grande Yan?
+[name="Kal'tsit"]  A meno che Talulah non la teniamo noi.
+[name="Kal'tsit"]  Chiunque voglia muoversi contro Rhodes Island dovrà chiedersi se è il caso, proprio adesso, di mandare un segnale ai propri rivali: “Voglio impadronirmi della prova decisiva, Talulah.”
+[name="Kal'tsit"]  “Voglio usare questa prova per guadagnare terreno e cancellare i miei punti deboli.”
+[name="Kal'tsit"]  La nostra unica via di salvezza sta nel modo in cui ognuno di loro si muove.
+[name="Kal'tsit"]  Rhodes Island dovrebbe ritenersi fortunata… fortunata che i magnati di Lungmen e la vecchia nobiltà di Ursus non abbiano alcuna possibilità di stringersi la mano, almeno per i prossimi cent'anni.
+[name="Kal'tsit"]  Con Talulah nelle nostre mani si terranno in scacco a vicenda, e nessuno si azzarderà a fare la prima mossa.
+[name="Kal'tsit"]  Piuttosto che rischiare di impadronirsi di una prova tanto decisiva per sé e per il nemico, meglio tenersi a distanza. E fare in modo che sia loro sia i loro avversari ne restino a debita distanza.
+[name="Kal'tsit"]  Per la Terza Armata e per Lungmen, un solo passo falso significherebbe la fine. Dopotutto, nessuno dei due può parlare a nome del proprio paese.
+[name="Kal'tsit"]  …La Terza Armata ci ha provato, e pagherà per la sua avventatezza. Il prezzo è già stato abbastanza alto. Una posta simile è troppo per chiunque.
+[name="Kal'tsit"]  Perciò cercheremo di forzare loro la mano. Faremo in modo che ci proteggano dalle minacce dei rispettivi avversari.
+[name="Kal'tsit"]  Talulah è vitale per Rhodes Island. Almeno per ora, lo è.
+[name="Kal'tsit"]  Le persone intelligenti ancora in vita troveranno quel punto di equilibrio. E questa Rhodes Island, che tiene in custodia Talulah, dovrebbe scegliere di diventarlo di sua iniziativa, quel punto di equilibrio…
+[name="Kal'tsit"]  Finché la faccenda non avrà più importanza. O meglio, finché non verranno travolti dalla prossima tempesta.
+[Decision(options="Non riuscirò a farti cambiare idea.;……;Ci avevi già pensato da un pezzo, vero?", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[name="Kal'tsit"]  Heh…
+[name="Kal'tsit"]  Il velivolo è arrivato. Andiamo: prima facciamo salire Amiya e Talulah.
+[name="Kal'tsit"]  Io e te prendiamo il secondo.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Dialog]
+[Background(image="bg_chercen_2",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[Character(name="avg_npc_053")]
+[name="Mercenario Sarkaz"]  Non ha più senso continuare a combattere. Quei guerriglieri ci faranno la pelle.
+[name="Mercenario Sarkaz"]  Ritirata! Lasciamo la città. Abbiamo perso! Abbiamo combattuto una guerra senza senso.
+[Character(name="avg_npc_046#2")]
+[name="W"]  Chi dice che non ha senso?
+[Character(name="avg_npc_046#2",name2="avg_npc_053",focus=2)]
+[name="Mercenario Sarkaz"]  Sei ancora viva…?
+[Character(name="avg_npc_046#2",name2="avg_npc_053",focus=1)]
+[name="W"]  Se bastasse così poco ad ammazzarmi, non meriterei che mi seguiste.
+[Character(name="avg_npc_046#2",name2="avg_npc_053",focus=2)]
+[name="Mercenario Sarkaz"]  Un motivo. Dacci un motivo per prenderti come capo.
+[Character(name="avg_npc_046#2",name2="avg_npc_053",focus=1)]
+[name="W"]  Ah, non ti sei accorto di una cosa? Sei libero, bestione.
+[Character(name="avg_npc_046#2",name2="avg_npc_053",focus=2)]
+[name="Mercenario Sarkaz"]  …Cosa? Libero? Che vuol dire?
+[Character(name="avg_npc_046#2",name2="avg_npc_053",focus=1)]
+[name="W"]  Adesso non siete più i sicari di nessuno. E io non sono il vostro capo: vi sto solo invitando a venire con me.
+[name="W"]  Basta ammazzare questo o quello per conto di qualcun altro: combattete per voi stessi! Ah, ovviamente, se qualcuno si mette a fare stragi per divertimento, sarò la prima a fargli saltare le costole fuori dal petto.
+[name="W"]  Insomma, quello che voglio dire è che non dobbiamo più andare dietro a chi vuole solo usare le nostre lame e le nostre balestre. A quelli non importa che restiamo vivi: vogliono solo che, prima di crepare, ci portiamo dietro altri morti.
+[name="W"]  Ma io! Io sono diversa. Secondo me, i soldi sono una bella cosa. E loro ce ne davano parecchi.
+[name="W"]  Però, se restiamo vivi, ne guadagniamo di più, invece di lasciare le ricchezze che ci avevano promesso a seccarsi al vento sulle tombe di qualcun altro.
+[name="W"]  Chi ci guarda dall'alto in basso, lo facciamo fuori. Chi non ci va a genio, lo facciamo fuori. Chi vuole farci del male, lo facciamo fuori. Li facciamo fuori tutti.
+[name="W"]  Non per conto di qualcuno. Non per Reunion, e nemmeno per tutta la stirpe dei demoni.
+[name="W"]  La nostra vita ce la guadagniamo da soli. Se ti va di andare a imparare il go di Yan, va benissimo: fai come ti pare.
+[name="W"]  Venite o no?
+[Character(name="avg_npc_046#2",name2="avg_npc_053",focus=2)]
+[name="Mercenario Sarkaz"]  …Tanto non abbiamo nessun posto dove andare.
+[name="Mercenario Sarkaz"]  Faremo come dici tu. Ma niente scherzi, W.
+[Character(name="avg_npc_046#5")]
+[name="W"]  Questo non posso prometterlo, fratello. Di scherzi ne dovrò fare tanti, ma tanti.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Dialog]
+[Background(image="bg_chercen_2",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[Character(name="avg_npc_012",name2="char_401_elysm",focus=2)]
+[name="Elysium"] È finita?
+[Character(name="avg_npc_012",name2="char_401_elysm",focus=1)]
+[name="Hawk"] Bene: stavolta almeno non abbiamo dovuto fingerci amici di qualcuno per poi mandarlo a morire. Già questo è qualcosa.
+[name="Hawk"] Chi l'avrebbe detto… secondo il piano originale dovevamo seminare scompiglio tra le loro file…
+[Character(name="char_1002_nsabr_1")]
+[name="Membro di Reunion"] Grazie, fratello! Bel lavoro! Andatevene da qui, presto!
+[Character(name="avg_npc_012",name2="char_401_elysm",focus=1)]
+[name="Hawk"] (In lingua di Ursus) Di niente!
+[name="Hawk"] …E adesso siamo diventati i loro aiutanti.
+[Character(name="avg_npc_012",name2="char_401_elysm",focus=2)]
+[name="Elysium"] Hawk, quando torniamo ci prendiamo un caffè? Posso raccontarti di quella volta della missione in Columbia…
+[Character(name="avg_npc_012",name2="char_401_elysm",focus=1)]
+[name="Hawk"] Quella volta ero nella tua stessa squadra.
+[Character(name="avg_npc_012",name2="char_401_elysm",focus=2)]
+[name="Elysium"] Ah, sì?
+[Character(name="avg_npc_012",name2="char_401_elysm",focus=1)]
+[name="Hawk"] Non ti ricordi mai dei compagni di squadra?
+[Character(name="avg_npc_012",name2="char_401_elysm",focus=2)]
+[name="Elysium"] Be', è che non operiamo mai come squadra di Rhodes Island, no?
+[Character(name="avg_npc_012",name2="char_401_elysm",focus=1)]
+[name="Hawk"] Allora stavolta… forse abbiamo fatto davvero una buona azione, e a testa alta.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Dialog]
+[Background(image="bg_topout",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[Character(name="avg_npc_058")]
+[name="Guardia scudata"]  Aspetta, micina, quello è il vostro velivolo? Cosa sta facendo?
+[Character(name="avg_npc_042")]
+[name="Rosmontis"]  Ah, quello dovrebbe essere…
+[name="Rosmontis"]  Signore, noi portiamo via Talulah. Ah, è volato via… l'abbiamo già portata via.
+[Character(name="avg_npc_058",name2="avg_npc_042",focus=1)]
+[name="Guardia scudata"]  …Cosa? Voi… vi siete presi Talulah?
+[name="Guardia scudata"]  No. Rhodes Island non ha alcun diritto di farlo!!
+[name="Guardia scudata"]  Dobbiamo processarla noi! Non può andarsene così!!
+[Character(name="avg_npc_058",name2="avg_npc_042",focus=2)]
+[name="Rosmontis"]  Non si può… non si può.
+[name="Rosmontis"]  Voi volete vendicarvi, e per questo non ne avete il diritto.
+[name="Rosmontis"]  Noi non abbiamo il diritto di giudicarla.
+[Character(name="avg_npc_058",name2="avg_npc_042",focus=1)]
+[name="Guardia scudata"]  Ma ce l'avete portata via. Ci hai tolto la possibilità di giustiziarla!
+[name="Guardia scudata"]  Micina, non basta ripetere a pappagallo quello che hai appena imparato…
+[name="Guardia scudata"]  L'odio ci scorre nelle vene. L'odio di Reunion e degli innumerevoli fratelli infetti che lei ha mandato a morire ci fa ribollire il sangue: per questo noi abbiamo il diritto di giudicarla.
+[name="Guardia scudata"]  Nessun altro. Impossibile.
+[Character(name="avg_npc_058",name2="avg_npc_042",focus=2)]
+[name="Rosmontis"]  E voi la giudichereste con giustizia?
+[Character(name="avg_npc_058",name2="avg_npc_042",focus=1)]
+[name="Guardia scudata"]  Noi siamo la giustizia. Talulah non ci sfuggirà.
+[Character(name="avg_npc_058",name2="avg_npc_042",focus=2)]
+[name="Rosmontis"]  Facciamo così, signore. Ve lo giuro. Non consegneremo mai Talulah a nessun altro, tranne che a voi e a Reunion.
+[Character(name="avg_npc_058",name2="avg_npc_042",focus=1)]
+[name="Guardia scudata"]  Che ve ne fate di lei?
+[Character(name="avg_npc_058",name2="avg_npc_042",focus=2)]
+[name="Rosmontis"]  Non lo so nemmeno io. Ma posso giurarlo.
+[name="Rosmontis"]  Perché anch'io credo che stiamo facendo la cosa giusta.
+[name="Rosmontis"]  Se serve, uccidete me adesso. Io credo in quello che fa Rhodes Island: posso prendere il suo posto.
+[Character(name="avg_npc_058",name2="avg_npc_042",focus=1)]
+[name="Guardia scudata"]  …Ma che dici! Non devi più dire cose del genere.
+[name="Guardia scudata"]  Eh, micina, che differenza c'è tra la tua lealtà verso Rhodes Island e la nostra? Mi fido di te. Un giorno sarai una guerriera gloriosa.
+[name="Guardia scudata"]  Andate! Lo faccio per te: per una volta mi fiderò di voi di Rhodes Island.
+[name="Guardia scudata"]  Però ricordatevelo: che si tratti di Talulah o di quel Re dei Sarkaz… anche una volta sola, se veniamo a sapere che state facendo del male…
+[name="Guardia scudata"]  Se porterete altre sofferenze agli oppressi e ai sottomessi di questa terra, vi troveremo subito, vi attaccheremo e vi uccideremo.
+[name="Guardia scudata"]  Soprattutto Talulah. Che non vi veda usarla per qualche malefatta.
+[name="Guardia scudata"]  Appenderemo le loro teste nel punto più alto della città, in onore del capitano, del grande guerriero che è morto qui da solo.
+[name="Guardia scudata"]  Non meritava di finire così.
+[Character(name="avg_npc_058",name2="avg_npc_042",focus=2)]
+[name="Rosmontis"]  Non succederà. Perché Rhodes Island non lo farà. E poi, se ci provassero, glielo impedirei io.
+[name="Rosmontis"]  Un giorno… diventerò quella persona di cui parlate voi: una che sa riconoscere se gli altri sono buoni o cattivi.
+[name="Rosmontis"]  Nessuno dovrebbe più perdere le persone care. Se questa è una cosa buona, la farò. Giudicherò io.
+[name="Rosmontis"]  Credo che presto avrò un metro di giudizio tutto mio.
+[Character(name="avg_npc_058",name2="avg_npc_042",focus=1)]
+[name="Guardia scudata"]  Ti crediamo. Crediamo al tuo giuramento, micina! Sei ancora piccola, ma hai molto più senso di responsabilità di tanti adulti che non sanno nemmeno stare con la schiena dritta.
+[name="Guardia scudata"]  Siamo d'accordo: visto che ci sei tu, per ora non distruggeremo Rhodes Island.
+[Character(name="avg_npc_058",name2="avg_npc_042",focus=2)]
+[name="Rosmontis"]  Giuriamo col mignolo?
+[Character(name="avg_npc_058",name2="avg_npc_042",focus=1)]
+[name="Guardia scudata"]  Eh? Ahah, va bene. Col mignolo, giusto?
+[Character(name="avg_npc_058",name2="avg_npc_042",focus=2)]
+[name="Rosmontis"]  Mh.
+[Character(name="avg_npc_058",name2="avg_npc_042",focus=1)]
+[name="Guardia scudata"]  …Se avessi una figlia, avrebbe più o meno la tua età.
+[name="Guardia scudata"]  Micina, se l'altra ragazza, quel Re dei Sarkaz… quella Cautus. Se davvero ce la farà, se andrà davvero fino in fondo…
+[name="Guardia scudata"]  …puoi contare su di noi, micina. Quando sarete nei guai, verremo anche noi. Perché il capitano… il capitano e Yelena… l'hanno già scelta.
+[name="Guardia scudata"]  Spero che il vostro cammino un giorno dimostri che avevate ragione voi e torto noi.
+[name="Guardia scudata"]  Ma è impossibile. Perché la nostra causa è giusta.
+[name="Guardia scudata"]  Devi andare.
+[Character(name="avg_npc_012")]
+[name="Operatore di Rhodes Island"]  Rosmontis! Noi… Combattenti di Reunion, grazie. Ora dobbiamo andare.
+[Character(name="avg_npc_058")]
+[name="Guardia scudata"]  Non siamo più Reunion.
+[name="Guardia scudata"]  Addio, micina. Va', presto.
+[Character(name="avg_npc_042")]
+[name="Rosmontis"]  Ciao ciao, signore.
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Character]
+[Image(image="avg_8_41",x=0, y=0, xScale=1, yScale=1, fadetime=0)]
+[Blocker(a=0, fadetime=1.5, block=false)]
+[Character]
+[Character(name="avg_npc_058")]
+[name="Guardia scudata"]  Addio!
+[name="Guardia scudata"]  ……
+[name="Guardia scudata"]  Se ne sono andati, fratelli.
+[name="Guardia scudata"]  Noi no. Noi non possiamo ancora andarcene. Abbiamo delle cose da finire.
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Image(fadetime=0)]
+[Blocker(a=0, fadetime=1, block=true)]
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Dialog]
+[Background(image="bg_perimeter",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[Dialog]
+[Character]
+[Character(name="avg_npc_077",fadetime=1,block=true)]
+[delay(time=1.4)]
+[name="‘Lama dell’Imperatore’"]  Dalla Leader di Reunion non arriva più nessuna risposta.
+[name="‘Lama dell’Imperatore’"]  Anche la città nucleo di Chernobog ha smesso di funzionare. Informate la Sesta, la Settima e la Dodicesima Divisione: se vogliono ancora procedere secondo il piano, adesso devono…
+[Character(name="avg_npc_038")]
+[name="？？？"]  Fermatevi.
+[name="？？？"]  Altrimenti saremo noi a fermarvi.
+[name="？？？"]  …Anche se lo facessimo, non servirebbe a nulla.
+[name="？？？"]  Solo voi siete ancora in tempo per fermare quelle vostre macchine da guerra prive di senno.
+[Character(name="avg_npc_077")]
+[name="‘Lama dell’Imperatore’"]  Non potete opporvi alla lama di Ursus. Non più.
+[name="‘Lama dell’Imperatore’"]  …E poi voi, galoppini capaci di obbedire persino agli ordini di un sovrano dissennato, che diritto avete di farci la predica?
+[Character(name="avg_npc_038")]
+[name="Guardia delle Ombre"]  (In lingua di Gaul) E tu come fai a sapere di non essere stato stregato da Kashchey?
+[Character(name="avg_npc_077")]
+[name="‘Lama dell’Imperatore’"]  Non parlarmi più in quella lingua… L'epoca di Gaul è finita!
+[name="‘Lama dell’Imperatore’"]  È finita anche l'epoca in cui le nazioni si parlavano nella loro lingua! A quelli di Gaul non è rimasta nemmeno una città!
+[name="‘Lama dell’Imperatore’"]  Kashchey non si è mai arreso, ha sempre dato tutto per Ursus!
+[Character(name="avg_npc_038")]
+[name="Guardia delle Ombre"]  L'ultimo che la gente di Ursus ha osannato in questo modo è morto sotto le vostre lame.
+[name="Guardia delle Ombre"]  Non c'è più bisogno di esitare: possiamo darvi una mano. Ci sono cose che solo voi potete fare.
+[Character(name="avg_npc_077")]
+[name="‘Lama dell’Imperatore’"]  Vuoi indurci a tradire il nostro paese?
+[Character(name="avg_npc_038")]
+[name="Guardia delle Ombre"]  Giovanotto… a mio avviso, il vero tradimento è insistere ostinatamente su questa strada. Cosa succederà adesso puoi sceglierlo tu, ma le conseguenze ricadranno su Ursus.
+[name="Guardia delle Ombre"]  Visto che ormai siete arrivati a tanto, lo saprete di certo: i nobili hanno scatenato la guerra solo per risolvere un problema, ma la guerra… la guerra è peggio.
+[name="Guardia delle Ombre"]  Dove pensate di ristabilire, una volta per tutte, la pace di Ursus?
+[name="Guardia delle Ombre"]  Quell'epoca l'avete chiusa voi stessi. Lo sapete meglio di noi.
+[Character(name="avg_npc_077")]
+[name="‘Lama dell’Imperatore’"]  ——
+[name="‘Lama dell’Imperatore’"]  Galoppini di Wei Yenwu. Come avete fatto a trovarci?
+[Character(name="avg_npc_038")]
+[name="Guardia delle Ombre"]  Con le nostre capacità. Avete ancora molto da imparare.
+[Character(name="avg_npc_077")]
+[name="‘Lama dell’Imperatore’"]  Mi stai minacciando?
+[Character(name="avg_npc_038")]
+[name="Guardia delle Ombre"]  No, è solo che… siamo arrivati a una certa età.
+[name="Guardia delle Ombre"]  E poi, forse voi vi vantate di essere fedeli al vostro paese…
+[name="Guardia delle Ombre"]  Ma ci sono cose che, per quanto poco fedeli e retti possiamo sembrarvi… noi non faremmo mai.
+[Character(name="avg_npc_077")]
+[name="‘Lama dell’Imperatore’"]  Che cos'è la rettitudine?
+[Character(name="avg_npc_038")]
+[name="Guardia delle Ombre"]  Certe cose che non siamo capaci di fare.
+[name="Guardia delle Ombre"]  (In lingua di Gaul) Facciamo un passo indietro tutti e due, giovanotto.
+[name="Guardia delle Ombre"]  La Guardia Imperiale ha sangue nuovo in abbondanza. Vivrete più a lungo di noi. Se questa cosa è davvero sbagliata, voi avrete ancora la possibilità di rimediare.
+[name="Guardia delle Ombre"]  Se tenete davvero a Ursus, non cadete nello stesso errore.
+[Character(name="avg_npc_077")]
+[name="‘Lama dell’Imperatore’"]  ……
+[Character(name="avg_npc_038")]
+[name="Guardia delle Ombre"]  Chi ci penserà?
+[Character(name="avg_npc_077")]
+[name="‘Lama dell’Imperatore’"]  Ci penseremo noi. Voi andate a fermare i vostri.
+[name="‘Lama dell’Imperatore’"]  E un'altra cosa, vecchi… non siete più guardie imperiali. Fatevi gli affari vostri.
+[Character(name="avg_npc_038")]
+[name="Guardia delle Ombre"]  È proprio perché non lo siamo più da un pezzo che adesso possiamo permetterci di dire la nostra. Vivi a lungo, giovanotto.
+[name="Guardia delle Ombre"]  Non ci rivedremo.
+[Dialog]
+[Character]
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Dialog]
+[Background(image="bg_chercen_2",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[Character(name="char_1002_nsabr_1")]
+[name="Membro di Reunion"]  Ti prego… ti prego!
+[name="Membro di Reunion"]  Se devi uccidermi, fallo in fretta!
+[Character(name="avg_npc_016")]
+[name="Balestriere fantasma"]  ……
+[Character(name="char_1002_nsabr_1")]
+[name="Membro di Reunion"]  Non voglio che mi trovino loro! Ci tortureranno di sicuro… lo fanno sempre…
+[Character(name="avg_npc_016")]
+[name="Balestriere fantasma"]  Smettila di dare retta alle voci.
+[name="Balestriere fantasma"]  Andate! Svelti, mi raccomando…
+[name="Balestriere fantasma"]  Non fatevi trovare dalle guardie scudate.
+[Character(name="char_1002_nsabr_1")]
+[name="Membro di Reunion"]  …Tu… ci lasci andare davvero?
+[Character(name="avg_npc_016")]
+[name="Balestriere fantasma"]  Anche il caposquadra vorrebbe che restaste vivi. Perché anche il caposquadra era una persona smarrita.
+[name="Balestriere fantasma"]  D'ora in poi state alla larga da questa gente. Sia dalle guardie personali di Talulah che dalle guardie scudate.
+[name="Balestriere fantasma"]  …Una persona smarrita.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Dialog]
+[cameraEffect(effect="Grayscale", keep=true, amount=1, fadetime=0)]
+[Background(image="bg_chercen_2",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[Character(name="avg_npc_016")]
+[name="Balestriere fantasma"]  Hai deciso di restare?
+[Character(name="avg_npc_059")]
+[name="Operatore Guardia di Rhodes Island?"]  Sì.
+[Character(name="avg_npc_016")]
+[name="Balestriere fantasma"]  Ma Reunion non esiste più…
+[Character(name="avg_npc_059")]
+[name="Operatore Guardia di Rhodes Island?"]  Credo che nemmeno le guardie scudate possano più rappresentare Reunion.
+[name="Operatore Guardia di Rhodes Island?"]  Perché ormai non si chiamano più così.
+[name="Operatore Guardia di Rhodes Island?"]  A meno che… a meno che non siamo noi a cambiare le cose.
+[Character(name="char_1002_nsabr_1")]
+[name="Membro di Reunion"]  Siamo noi, in quanto Reunion, a dover cambiare Reunion.
+[Character(name="avg_npc_016")]
+[name="Balestriere fantasma"]  Ci credi ancora?
+[Character(name="char_1002_nsabr_1")]
+[name="Membro di Reunion"]  Io credo che gli infetti, quando cadono, sappiano rialzarsi.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Dialog]
+[cameraEffect(effect="Grayscale", keep=true, amount=0, fadetime=0)]
+[Background(image="bg_chercen_2",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+Nelle trentasei ore successive, i soldati della Terza Armata di Ursus infiltrati nella città nucleo di Chernobog svanirono nel nulla, senza fare rumore.
+Naturalmente, nessuno poté provare che fossero soldati di Ursus.
+Prima di lasciare la città nucleo, le guardie scudate trovarono anche parecchi cadaveri di membri di Reunion. Non avevano addosso niente che potesse identificarli, tranne le ferite sui loro corpi…
+Ferite inferte tutte dallo stesso tipo di arma da lancio.
+Assassini senza volto avevano tolto di mezzo dei facinorosi che solo loro conoscevano bene, mandando così un muto avvertimento ai cospiratori che non erano presenti.
+Naturalmente, l'avvertimento delle guardie scudate fu più diretto: per i traditori, fiumi di sangue.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Dialog]
+[Background(image="bg_cher_5",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+Due settimane dopo il suo ingresso a Chernobog, la commissione d'inchiesta congiunta di Yan e di Ursus consegnò i propri rapporti alle due parti.
+Secondo i rapporti, non c'era alcuna prova che uno dei due paesi avesse davvero preso parte all'ideazione e all'esecuzione di quel disastro.
+Alla fine, i fatti di Chernobog vennero classificati come un grave disastro di origine umana, provocato dagli infetti.
+Ma con il susseguirsi dei conflitti politici, le norme integrative sugli infetti che avevano fatto tanto scalpore nelle grandi città rimasero per mesi sepolte nella pila delle proposte accantonate dal Consiglio imperiale…
+…per finire poi, durante una pulizia, insieme ad altre importanti cartacce, nel tritadocumenti a manovella del vecchio segretario.
+Così, senza clamore, i fatti di Chernobog trovarono la loro soluzione.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=3, block=true)]
+[Dialog]
+[Background(image="bg_laccolith",screenadapt="coverall")]
+[playMusic(intro="$chenandwei_intro", key="$chenandwei_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[Character]
+[name="Civile di Ursus"]  Mmh…!
+[Character(name="char_1502_crowns")]
+[name="Crownslayer"]  Non avere paura.
+[name="Crownslayer"]  …Non sono un'assassina. Via, di qua. Non pensare di restare! Se ti trovano i soldati di Ursus, non faranno differenza tra infetti e non infetti: questa città verrà svuotata.
+[Character]
+[name="Civile di Ursus"]  ……
+[name="Civile di Ursus"]  Vuoi dire che non ci resta che fidarci di te?
+[Character(name="char_1502_crowns")]
+[name="Crownslayer"]  Volete sopravvivere… e sopravviverete.
+[Character]
+[name="Civile di Ursus"]  …Sopravviveremo. Da che parte?
+[Character(name="char_1502_crowns")]
+[name="Crownslayer"]  …Bene. Va bene. Di qua.
+[name="Crownslayer"]  Non posso impedirti di odiarci. Ma spero che d'ora in poi noi… smetteremo di odiare anche voi, che come noi avete perso la vostra casa.
+[name="Crownslayer"]  Fratelli! Venite qui. Portateli via. Non sono infetti. Fate attenzione.
+[Character(name="char_1002_nsabr_1",name2="char_1502_crowns",focus=1)]
+[name="Membro di Reunion"]  Crownslayer? E tu?!
+[name="Membro di Reunion"]  Dove vai…? Cosa dobbiamo fare noi?
+[Character(name="char_1502_crowns")]
+[name="Crownslayer"]  Perché continuate a seguirmi?
+[Character(name="char_1002_nsabr_1",name2="char_1502_crowns",focus=1)]
+[name="Membro di Reunion"]  Ma tu sei pur sempre una di Reunion…
+[Character(name="char_1502_crowns")]
+[name="Crownslayer"]  Io non sono niente.
+[name="Crownslayer"]  …Torno a Siracusa.
+[Character(name="char_1002_nsabr_1",name2="char_1502_crowns",focus=1)]
+[name="Membro di Reunion"]  Perché? Perché mai…
+[Character(name="char_1502_crowns")]
+[name="Crownslayer"]  Sono debole. Per questo devo diventare forte.
+[name="Crownslayer"]  Quando stavo per lasciare Siracusa e venire in Ursus a vendicare papà, il mio maestro mi fermò, dicendo che ero debole e che non ce l'avrei fatta.
+[name="Crownslayer"]  Pensavo che mi stesse mentendo, che semplicemente non volesse lasciarmi andare a vendicarmi. Solo adesso capisco che aveva ragione.
+[name="Crownslayer"]  Non ho la testa di Talulah, né l'abilità del mio maestro. Sono troppo debole.
+[name="Crownslayer"]  Persino la causa in cui ho sempre creduto… è stata usata da qualcun altro. Lo sapete, no? Talulah ci ha traditi. Che ci sia sotto qualcosa o no, Reunion è finita.
+[Dialog]
+[Character]
+[Character(name="avg_npc_043_1#2",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Nine"]  Io non credo che Reunion finisca qui.
+[Character(name="char_1502_crowns")]
+[name="Crownslayer"]  …Tu sei di Lungmen?
+[Character(name="avg_npc_043_1#2")]
+[name="Nine"]  Sì. Ma quello che ho da dire non ha niente a che vedere con il posto da cui vengo.
+[name="Nine"]  Che questa Talulah lo ammetta o no, forse dovete rendervi conto di una cosa… comunque vada a finire Reunion, Talulah ha già acceso un fuoco.
+[name="Nine"]  E non credo che quel fuoco si spegnerà così.
+[Character(name="char_1502_crowns")]
+[name="Crownslayer"]  Meglio così. Se la metti in questi termini, credo che starebbero meglio a seguire te.
+[Character(name="avg_npc_043_1#2")]
+[name="Nine"]  È un incarico, questo?
+[Character(name="char_1502_crowns")]
+[name="Crownslayer"]  Diciamo che è fiducia. Non so se mi stai mentendo, ma ora che tutti abbiamo perso la nostra casa, io non ti mentirò.
+[name="Crownslayer"]  Con me starebbero peggio che con te.
+[Character(name="avg_npc_043_1#2")]
+[name="Nine"]  Allora, siete disposti a venire con me?
+[Character(name="char_1002_nsabr_1")]
+[name="Membro di Reunion"]  …Crownslayer…
+[Character(name="char_1502_crowns")]
+[name="Crownslayer"]  Gente di Ursus… noi… gente di Ursus.
+[name="Crownslayer"]  È solo che Ursus non ha ancora cominciato a trattare tutta la sua gente come tratta noi.
+[name="Crownslayer"]  Addio a tutti. Non fate più i miei stessi errori.
+[Character(name="avg_npc_043_1#2")]
+[name="Nine"]  Ragazza…
+[Character(name="char_1002_nsabr_1")]
+[name="Membro di Reunion"]  Come ti chiami? E dove andrai?
+[Character(name="avg_npc_043_1#2")]
+[name="Nine"]  Chiamami… “Nine”.
+[name="Nine"]  Andrò dove il fuoco brucia più forte.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Dialog]
+[Background(image="bg_desert_3",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[Character(name="avg_npc_034",fadetime=1,block=true)]
+[delay(time=1.4)]
+[name="Re dei Ratti"]  Sapevo che ti avrei trovato qui.
+[Character(name="char_2005_weiyw_1#5",name2="avg_npc_034",focus=1)]
+[name="Wei Yenwu"]  Non riesco proprio a nascondermi da te.
+[Character(name="char_2005_weiyw_1#5",name2="avg_npc_034",focus=2)]
+[name="Re dei Ratti"]  Se vieni qui, è per un solo motivo. Per rendere omaggio a loro.
+[Character(name="char_2005_weiyw_1#5",name2="avg_npc_034",focus=1)]
+[name="Wei Yenwu"]  O forse per piangere noi stessi, che siamo ancora qui, aggrappati alla vita per paura di morire.
+[Character(name="char_2005_weiyw_1#5",name2="avg_npc_034",focus=2)]
+[name="Re dei Ratti"]  La tua spada non dice questo.
+[Character(name="char_2005_weiyw_1#5",name2="avg_npc_034",focus=1)]
+[name="Wei Yenwu"]  Almeno non ho affondato la lama fino a tagliarti la gola.
+[Character(name="char_2005_weiyw_1#5",name2="avg_npc_034",focus=2)]
+[name="Re dei Ratti"]  Non cantare vittoria, signorino. In uno scontro all'ultimo sangue, chissà chi dei due ci lascerebbe la pelle.
+[Character(name="char_2005_weiyw_1#5",name2="avg_npc_034",focus=1)]
+[name="Wei Yenwu"]  Risparmiami il sarcasmo.
+[Character(name="char_2005_weiyw_1#5",name2="avg_npc_034",focus=2)]
+[name="Re dei Ratti"]  Qualche stoccata devo pur dartela, vecchio amico. Hui-chieh ce l'ha fatta, gli infetti ce l'hanno fatta.
+[name="Re dei Ratti"]  Dovresti ripensarci: con le tue decisioni prese da solo, per poco non distruggevi Lungmen. Ci è mancato un soffio, e avresti trascinato in guerra chissà quante persone.
+[Character(name="char_2005_weiyw_1#5",name2="avg_npc_034",focus=1)]
+[name="Wei Yenwu"]  Non credo fosse inevitabile. Anche se Lungmen avesse scelto un certo futuro, avrebbe potuto soffocarlo sul nascere per una sciocchezza. Coincidenze, nient'altro che il caso.
+[Character(name="char_2005_weiyw_1#5",name2="avg_npc_034",focus=2)]
+[name="Re dei Ratti"]  Non è stata questa città a scegliere lei, vecchio amico. Tu e io dovremmo ringraziare il cielo che sia stata lei a scegliere questa città.
+[Character(name="char_2005_weiyw_1#5",name2="avg_npc_034",focus=1)]
+[name="Wei Yenwu"]  Le due cose non si escludono. Kojui, anche questa città ha scelto lei.
+[name="Wei Yenwu"]  Anche se non è ancora pronta ad accoglierla…
+[Character(name="char_2005_weiyw_1#5",name2="avg_npc_034",focus=2)]
+[name="Re dei Ratti"]  Queste cose dille direttamente a lei. Io tolgo il disturbo, signorino.
+[Character(name="char_2005_weiyw_1#5",name2="avg_npc_034",focus=1)]
+[name="Wei Yenwu"]  …Aspetta, Kojui!
+[name="Wei Yenwu"]  La Guardia delle Ombre mi ha mentito?
+[Character(name="char_2005_weiyw_1#5",name2="avg_npc_034",focus=2)]
+[name="Re dei Ratti"]  Eh?
+[name="Re dei Ratti"]  —È la tua Guardia delle Ombre: come faccio a saperlo io?
+[Character(name="char_2005_weiyw_1#5",name2="avg_npc_034",focus=1)]
+[name="Wei Yenwu"]  Non mi sorprenderebbe se tu e Lin Yuhsia aveste architettato qualcosa insieme.
+[Character(name="char_2005_weiyw_1#5",name2="avg_npc_034",focus=2)]
+[name="Re dei Ratti"]  La tua Guardia delle Ombre non è più la guardia imperiale di un tempo. Adesso sono persone.
+[name="Re dei Ratti"]  Credi che sopporterebbero di vederti sbagliare ancora?
+[Character(name="char_2005_weiyw_1#5",name2="avg_npc_034",focus=1)]
+[name="Wei Yenwu"]  Quindi gli infetti che avevo ordinato loro di eliminare, in realtà tu li hai solo…
+[Character(name="char_2005_weiyw_1#5",name2="avg_npc_034",focus=2)]
+[name="Re dei Ratti"]  Ssst. Acqua in bocca. E poi, non è forse proprio perché sapevi che l'avremmo fatto che tu—
+[name="Re dei Ratti"]  Torna presto. La vecchia tigre malata ha ancora qualcosa da dirti.
+[name="Re dei Ratti"]  —Hui-chieh?
+[name="Re dei Ratti"]  Ah. Sei già qui.
+[Character]
+[Dialog]
+[PlaySound(key="$d_gen_walk_n")]
+[Character(name="avg_npc_086",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Ch'en"]  Zio Lin.
+[Character(name="avg_npc_034")]
+[name="Re dei Ratti"]  A vederti vestita così, direi che stai per partire.
+[name="Re dei Ratti"]  Hui-chieh, ricordati di tornare a trovarci ogni tanto.
+[Character(name="avg_npc_086",name2="avg_npc_034",focus=1)]
+[name="Ch'en"]  …Non lo so.
+[Character(name="avg_npc_086",name2="avg_npc_034",focus=2)]
+[name="Re dei Ratti"]  Allora fai arrivare spesso tue notizie, così sapremo che là fuori stai bene.
+[Character(name="avg_npc_086",name2="avg_npc_034",focus=1)]
+[name="Ch'en"]  Lo farò, zio Lin.
+[Dialog]
+[Character]
+[PlaySound(key="$d_gen_walk_n")]
+[Character(name="char_2005_weiyw_1#5")]
+[name="Wei Yenwu"]  ……
+[name="Wei Yenwu"]  Qui riposano il padre di Talulah e… vostra madre.
+[name="Wei Yenwu"]  Alla fine non sono stati sepolti nella città che amavano. Anzi, tua madre quella città doveva amarla e odiarla al tempo stesso.
+[name="Wei Yenwu"]  Non dimenticherò mai questo paesaggio, Hui-chieh. Ogni volta che lo vedo penso a loro… a mia sorella, e al fratello che non era del mio sangue ma mi era più caro di un fratello di sangue.
+[name="Wei Yenwu"]  Sono sepolti qui.
+[name="Wei Yenwu"]  La tomba è troppo piccola per contenere la loro passione; le parole troppo lievi per esprimere il loro rimpianto.
+[Character(name="avg_npc_086",name2="char_2005_weiyw_1#5",focus=1)]
+[name="Ch'en"]  Per questo è una tomba senza nome.
+[Character(name="avg_npc_086",name2="char_2005_weiyw_1#5",focus=2)]
+[name="Wei Yenwu"]  Sì. Senza nome, eh… forse perché i nomi hanno senso solo per i vivi.
+[Character(name="char_2005_weiyw_1#5")]
+[name="Wei Yenwu"]  —Su questa terra, “riposare in pace” è solo un modo di dire, un'idea, perché alla fine tutte le tombe scompaiono. Nessuno può dormire in pace per sempre.
+[name="Wei Yenwu"]  Una Catastrofe, una guerra, un abbandono, e così via. Basta che una città scompaia, e i morti sepolti al suo interno vanno in cenere con lei.
+[name="Wei Yenwu"]  Quanto agli innumerevoli insediamenti sparsi nelle immense lande, non ho mai sentito di discendenti che siano riusciti a ritrovare le tombe dei loro antenati.
+[name="Wei Yenwu"]  C'è un tipo di sepoltura chiamato “via funebre”: si sceglie come cimitero un tratto della rotta di una città mobile, vi si spargono i resti del defunto, e il ripassarci sopra, a ogni giro, è considerato un modo di rendergli omaggio.
+[name="Wei Yenwu"]  Sono troppo smemorato. Ci sono troppe cose che dimentico facilmente; o meglio, troppe cose che vorrei disperatamente dimenticare.
+[name="Wei Yenwu"]  Ma loro non oserei mai dimenticarli.
+[name="Wei Yenwu"]  …Per questo io… ho scelto questo posto per loro.
+[name="Wei Yenwu"]  …Arrivai a Lungmen con mia sorella; qui conobbi Fumizuki, e poi Edward, che vi si era rifugiato.
+[name="Wei Yenwu"]  Non posso dire che tra noi ci fu subito intesa, ma era intelligente e coraggioso, di un ardimento fuori dal comune.
+[name="Wei Yenwu"]  Kashchey, che governava Lungmen dall'ombra, ci considerava una spina nel fianco. E noi sapevamo bene che solo cacciandolo… noi e questa città avremmo avuto un futuro.
+[name="Wei Yenwu"]  Qui, questa tomba, è il punto più lontano a cui Lungmen sia mai arrivata.
+[name="Wei Yenwu"]  Fu quando, insieme, sconfiggemmo Kashchey e lo cacciammo per sempre da Lungmen. La città era ferma a qualche decina di chilometri da qui, si accendeva di mille luci, piena di speranza, e il futuro ci aspettava.
+[name="Wei Yenwu"]  Qui, proprio qui, bevemmo, chiacchierammo, ridemmo a crepapelle, dimenticandoci del tutto che il veicolo era rimasto senza carburante.
+[name="Wei Yenwu"]  Per poco non morimmo di sete, finché quella vecchia tigre malata di Adams non arrivò fin qui tossendo con il suo mezzo blindato personale, e fece una lavata di capo memorabile a me e a Edward.
+[name="Wei Yenwu"]  Oh… a quei tempi non era ancora così vecchio, né così malato. E nemmeno così spietato.
+[name="Wei Yenwu"]  Ma chi se ne importava? Ridevamo tutti.
+[name="Wei Yenwu"]  Lin rideva… rideva come se le nostre mani non si fossero mai sporcate di sangue… rideva come un ragazzo che si è goduto una lunga stagione felice.
+[name="Wei Yenwu"]  Edward era l'ultimo discendente della più nobile stirpe di Londinium. Custodimmo gelosamente quel segreto a Lungmen. Ma Kashchey sapeva già chi fosse, e forse già allora il suo piano aveva preso forma.
+[name="Wei Yenwu"]  Fece in modo che il mio invidioso fratello e l'Ombra di Londinium venissero a sapere che Edward e mia sorella… si amavano…
+[name="Wei Yenwu"]  Fui costretto a scegliere tra Edward e il bambino che mia sorella portava in grembo.
+[name="Wei Yenwu"]  Dopo la morte di Edward, tenni nascosta la notizia per dieci anni: a parte mio fratello e Kashchey, nessuno conosceva la verità. E ora Edward e mia sorella non ci sono più.
+[name="Wei Yenwu"]  Col tempo, anche qui arriverà una Catastrofe, e tutto sarà ridotto al nulla; nessuno ricorderà che qui riposano due amanti sfortunati. Anche loro due, morti per causa mia, cadranno nell'oblio.
+[Character(name="avg_npc_086")]
+[name="Ch'en"]  …Ho incontrato “Kashchey”. Forse è ancora più malvagio di quanto pensiamo tu e io.
+[Character(name="char_2005_weiyw_1#5")]
+[name="Wei Yenwu"]  Posso immaginarlo.
+[Character(name="avg_npc_086")]
+[name="Ch'en"]  La tomba…
+[name="Ch'en"]  …Madre.
+[Character(name="char_2005_weiyw_1#5")]
+[name="Wei Yenwu"]  Tua madre non ti ha dato molto affetto, ed è colpa mia. Per proteggerla dovetti darla in sposa a un nobile di Yan. Avrei dovuto fare di meglio.
+[Character(name="avg_npc_086")]
+[name="Ch'en"]  Quel che è passato è passato.
+[name="Ch'en"]  Promettimelo, Wei Yenwu. Non lascerai mai più che Lungmen diventi un cimitero.
+[Character(name="avg_npc_086",name2="char_2005_weiyw_1#5",focus=2)]
+[name="Wei Yenwu"]  Mai più.
+[Character(name="avg_npc_086",name2="char_2005_weiyw_1#5",focus=1)]
+[name="Ch'en"]  Le parole non bastano, non mi fido di te.
+[Character(name="char_2005_weiyw_1#5")]
+[name="Wei Yenwu"]  Non ho mai avuto bisogno che tu ti fidassi di me. Hmph… però… stavolta puoi fidarti di nuovo. Come quella volta che ti dissi che potevo addestrarti.
+[Character(name="avg_npc_086")]
+[name="Ch'en"]  ——
+[name="Ch'en"]  Mi hai addestrata bene. Senza di te non sarei riuscita a salvarla.
+[Character(name="char_2005_weiyw_1#5")]
+[name="Wei Yenwu"]  Allora va bene così.
+[Character(name="avg_npc_086",name2="char_2005_weiyw_1#5",focus=1)]
+[name="Ch'en"]  In questi dieci anni, tutte le parole che mi hai rivolto, messe insieme, forse non arrivano a quelle di oggi.
+[Character(name="avg_npc_086",name2="char_2005_weiyw_1#5",focus=2)]
+[name="Wei Yenwu"]  In passato ti ho parlato così poco?
+[Character(name="avg_npc_086",name2="char_2005_weiyw_1#5",focus=1)]
+[name="Ch'en"]  Intendo le parole rivolte a Ch'en Hui-chieh. Non alla sovrintendente Ch'en.
+[Character(name="avg_npc_086",name2="char_2005_weiyw_1#5",focus=2)]
+[name="Wei Yenwu"]  Ahah.
+[Character(name="avg_npc_086",name2="char_2005_weiyw_1#5",focus=1)]
+[name="Ch'en"]  Allora vado.
+[Character(name="avg_npc_086",name2="char_2005_weiyw_1#5",focus=2)]
+[name="Wei Yenwu"]  Tua sorella. Cosa pensi di fare?
+[name="Wei Yenwu"]  …Per Talulah non provo più alcun affetto, solo senso di colpa.
+[Character(name="avg_npc_086",name2="char_2005_weiyw_1#5",focus=1)]
+[name="Ch'en"]  Allora farai meglio a sentirti in colpa per sempre.
+[name="Ch'en"]  Siamo solo una delle innumerevoli coppie di fratelli separati su questa terra, e la maggior parte di loro non avrà mai più l'occasione di riunirsi.
+[name="Ch'en"]  Anche così, non posso lasciarla andare. Ancora adesso non ho capito che cosa sia diventata, davvero.
+[name="Ch'en"]  Per i criminali c'è sempre una prigione, solo che la Lungmen di oggi non è ancora in grado di rinchiuderla.
+[Character(name="avg_npc_086",name2="char_2005_weiyw_1#5",focus=2)]
+[name="Wei Yenwu"]  Una cosa del genere io non sono in grado di costruirla. Solo tu puoi creare un L.G.D. capace di rinchiudere sia gli infetti sia la gente comune.
+[Character(name="avg_npc_086",name2="char_2005_weiyw_1#5",focus=1)]
+[name="Ch'en"]  Non serve che sia io. Ognuno faccia la sua parte.
+[name="Ch'en"]  Ormai ho accettato la realtà: per quanto giusta sia una cosa, se i cittadini di Lungmen non la accettano, non la accettano e basta. Nei bassifondi ne ho viste fin troppe.
+[name="Ch'en"]  E poi, se una cosa del genere può esistere, vorrei costruirla prima insieme a Rhodes Island.
+[name="Ch'en"]  Quanto a Talulah… non importa quanto tempo ci vorrà. Farò in modo che venga processata con giustizia.
+[Character(name="avg_npc_086",name2="char_2005_weiyw_1#5",focus=2)]
+[name="Wei Yenwu"]  …Sei davvero cresciuta.
+[Character(name="avg_npc_086",name2="char_2005_weiyw_1#5",focus=1)]
+[name="Ch'en"]  Non ho bisogno che me lo dica tu, governatore. Ho come l'impressione che non sia un complimento.
+[Character(name="avg_npc_086",name2="char_2005_weiyw_1#5",focus=2)]
+[name="Wei Yenwu"]  Anche se volessi trattenerti per il bene di Lungmen, non riuscirei a fermarti, vero?
+[Character(name="avg_npc_086",name2="char_2005_weiyw_1#5",focus=1)]
+[name="Ch'en"]  Ha.
+[Character(name="avg_npc_086",name2="char_2005_weiyw_1#5",focus=2)]
+[name="Wei Yenwu"]  Se tu e Talulah voleste davvero tornare, Lungmen farebbe rotta fin lì, se potesse.
+[name="Wei Yenwu"]  Ci sono tante cose che noi non possiamo più fare. Forse, in futuro, ci riusciranno loro, da soli.
+[Character(name="avg_npc_086",name2="char_2005_weiyw_1#5",focus=1)]
+[name="Ch'en"]  Spero solo che tu non abbia dimenticato quello che sognavi allora. Mi basta questo.
+[name="Ch'en"]  Salutami la zia Fumizuki.
+[name="Ch'en"]  Ah, già…
+[Character(name="avg_npc_086")]
+[name="Ch'en"]  …Mh.
+[name="Ch'en"]  …Zio…
+[name="Ch'en"]  Abbi cura di te.
+[Character(name="char_2005_weiyw_1#5")]
+[name="Wei Yenwu"]  ……
+[name="Wei Yenwu"]  Hui-chieh!
+[Character]
+[Dialog]
+Ch'en esita un istante, ma non si volta.
+[Character]
+[name="Ch'en"]  Che c'è?
+[Character(name="char_2005_weiyw_1#5")]
+[name="Wei Yenwu"]  La via è ardua e lunga. Ma tu dovresti farcela.
+[Character]
+[name="Ch'en"]  Lo terrò a mente.
+[Dialog]
+[Character]
+[Dialog]
+[Blocker(a=1, initr=2, r=0, g=0, b=0, fadetime=3, block=true)]
+[Image(fadetime=0)]
+[Background(image="bg_lungmen_o",screenadapt="coverall",block=true)]
+[Character(fadetime=0)]
+[cameraEffect(effect="Grayscale", keep=true, amount=1, fadetime=0)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="char_2006_weiywfmzuki_1",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Fumizuki"]  Allora, qual era la seconda condizione che volevi porre a Rhodes Island?
+[Character(name="char_2005_weiyw_1#5")]
+[name="Wei Yenwu"]  ……
+[name="Wei Yenwu"]  Dopo averla usata per eliminare la minaccia di Reunion, avrei chiesto loro di portarsi via quanti più infetti possibile da Lungmen. 
+[name="Wei Yenwu"]  Avrei concesso loro terreni e risorse, e i dati di ricerca e i fondi che volevano.
+[name="Wei Yenwu"]  Non avrebbero potuto rifiutare, pur sapendo che tutto ciò che offrivo era un boccone amaro da mandare giù.
+[name="Wei Yenwu"]  Cose del genere le ho già fatte, e continuerò a farle.
+[name="Wei Yenwu"]  Senza esitazioni, senza rimpianti.
+[Character(name="char_2006_weiywfmzuki_1")]
+[name="Fumizuki"]   E adesso?
+[Character(name="char_2005_weiyw_1#5")]
+[name="Wei Yenwu"]  …Heh. I tempi sono cambiati. Anch'io devo cambiare.
+[Character(name="char_2006_weiywfmzuki_1")]
+[name="Fumizuki"]   Cosa c'è di male a ringraziarli e basta?
+[Character(name="char_2005_weiyw_1#5")]
+[name="Wei Yenwu"]  ……
+[Character(name="char_2006_weiywfmzuki_1")]
+[name="Fumizuki"]   Adesso non sei più così ossessionato da guadagni e perdite. Se dovessi indovinare il motivo, ce n'è uno solo.
+[name="Fumizuki"]   È per la piccola Ch'en.
+[name="Fumizuki"]   Le condizioni sono cambiate, no?
+[Character(name="char_2005_weiyw_1#5")]
+[name="Wei Yenwu"]  Gli infetti di Lungmen appartengono solo a Lungmen.   
+[Character(name="char_2006_weiywfmzuki_1")]
+[name="Fumizuki"]   E Ch'en Hui-chieh?
+[Character(name="char_2005_weiyw_1#5")]
+[name="Wei Yenwu"]  Lei ha la sua strada.
+[Character(name="char_2006_weiywfmzuki_1")]
+[name="Fumizuki"]   Andrai a trovarla spesso?
+[Character(name="char_2005_weiyw_1#5")]
+[name="Wei Yenwu"]  Il governatore di Lungmen non può più avere niente a che fare con un'organizzazione di infetti.
+[Character(name="char_2006_weiywfmzuki_1")]
+[name="Fumizuki"]   Hmph, che meschino.
+[name="Fumizuki"]   Allora ci andrò io.
+[Character(name="char_2005_weiyw_1#5")]
+[name="Wei Yenwu"]  Allora… conto su di te.
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Character]
+[cameraEffect(effect="Grayscale", keep=true, amount=0, fadetime=0)]
+[Image(image="avg_8_17",x=0, y=0, xScale=1, yScale=1, fadetime=0)]
+[Background]
+[Blocker(a=0, fadetime=1.5, block=false)]
+[Character]
+[ImageTween(xScaleFrom=1, yScaleFrom=1, xScaleTo=1, yScaleTo=1, duration=15, block=false)]
+Allora lui mi costrinse a scegliere tra mia sorella e il mio fratello giurato, e io scelsi mia sorella. Giurai che non li avrei più lasciati soffrire, ma io…
+Non ci sono riuscito.
+Ora è diverso. Non sceglierò.
+Kashchey si sbagliava: non avevo scelta. Wei Yenwu, in realtà hai davanti una sola strada.
+Anche se è, ancora una volta, la strada che porta a uccidere i propri congiunti.
+Per le due figlie di mia sorella, per la Lungmen che sognavamo. Anche se è l'unica strada.
+[Dialog]
+[image]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Character(name="char_2005_weiyw_1#5")]
+[name="Wei Yenwu"]  (Hui-chieh… vivi, e vivi bene.)
+[Dialog]
+[stopmusic(fadetime=3)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=3, block=true)]
+[Character]
+[Background(image="bg_bridge",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[playMusic(intro="$storyendjp_intro", key="$storyendjp_loop", volume=0.4)]
+Qualche settimana dopo
+[PlaySound(key="$d_gen_transmissionget", volume=1)]
+[name="Kal'tsit"]  Stimati operatori di Rhodes Island, vi parla Kal'tsit.
+[name="Kal'tsit"]  Grazie ai nostri sforzi, i fatti di Chernobog si sono finalmente conclusi in modo relativamente pacifico.
+……
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Dialog]
+[Background(image="bg_ri_1",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[Character(name="avg_npc_042")]
+[name="Rosmontis"]  Fa male?
+[Character(name="avg_npc_042",name2="char_017_homura_3#5",focus=2)]
+[name="Blaze"]  Ahi… non premere! Se premi, è ovvio che fa male!
+[Character(name="avg_npc_042",name2="char_017_homura_3#5",focus=1)]
+[name="Rosmontis"]  Ah. Scusa.
+[Character(name="avg_npc_042",name2="char_017_homura_3#5",focus=2)]
+[name="Blaze"]  Non fa niente… cos'hai?
+[Character(name="avg_npc_042",name2="char_017_homura_3#5",focus=1)]
+[name="Rosmontis"]  Niente.
+[Character(name="avg_npc_042",name2="char_017_homura_3#5",focus=2)]
+[name="Blaze"]  Eeeh? Non ci credo, gattina… una volta non… una volta non ti tenevi le cose dentro!
+[Character(name="avg_npc_042",name2="char_017_homura_3#5",focus=1)]
+[name="Rosmontis"]  È una cosa buona…?
+[Character(name="char_017_homura_3#11")]
+[name="Blaze"]  Ah. Ah! Certo che sì! Scout, hai visto? La nostra gattina è cresciuta. È cresciuta…!
+[name="Blaze"]  È cresciuta, uuuh…
+[Character(name="avg_npc_042",name2="char_017_homura_3#11",focus=1)]
+[name="Rosmontis"]  Dai, smettila… vorrei solo dimenticarlo…!
+[name="Rosmontis"]  …Stai piangendo davvero? Perché piangi?
+[Character(name="avg_npc_042",name2="char_017_homura_3#11",focus=2)]
+[name="Blaze"]  Uaaaaah…
+[Character(name="avg_npc_042",name2="char_017_homura_3#11",focus=1)]
+[name="Rosmontis"]  …Non piangere, non piangere… Blaze… non piangere più…
+[Character(name="avg_npc_042",name2="char_017_homura_3#11",focus=2)]
+[name="Blaze"]  Lo saprà anche Bluishsilver… lo saprà anche Ace… la gattina… la gattina è cresciuta…
+[Character(name="avg_npc_042")]
+[name="Rosmontis"]  …Blaze…
+[Character(name="char_017_homura_3#11")]
+[CameraShake(duration=0.4, xstrength=0, ystrength=8, vibrato=30, randomness=30, fadeout=true, block=false)]
+[name="Blaze"]  Uaaaaaaah…!!
+[Character(name="avg_npc_042")]
+[name="Rosmontis"]  Ehi!
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Dialog]
+[Background(image="bg_bridge",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[name="Kal'tsit"]  …Molte verità resteranno sepolte per sempre sotto le rovine di Chernobog.
+[name="Kal'tsit"]  Perché questa terra è così: spietata.
+[name="Kal'tsit"]  Ma Rhodes Island ricorderà molto. Qualunque peso dovremo portare per questo… dobbiamo ricordare.
+[name="Kal'tsit"]  Gli operatori di Rhodes Island non hanno mai sacrificato la vita per una singola persona o per una singola causa.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Dialog]
+[Background(image="bg_infirmary",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[Character(name="char_016_medic")]
+[name="Medic"]  Ah, questo farmaco per uso esterno funziona davvero!
+[name="Medic"]  Di brevetti simili ce ne sono già tanti, ma credo che come rimedio specifico questa crema possa ancora trovare il suo mercato.
+[name="Medic"]  La cosa fondamentale è che, pur non essendo efficacissima, costa davvero pochissimo… dalle analisi, i componenti risultano tutte piante selvatiche comuni.
+[name="Medic"]  Solo che raccoglierle è un po' complicato: nella tundra del nord-ovest sono sparse da ovest a est, ai due capi di un tragitto lunghissimo…
+[name="Medic"]  Chi ha inventato questo farmaco, più che di conoscenze mediche, doveva essere dotato di una gran tenacia.
+[name="Medic"]  Dove vuoi registrare il brevetto, Amiya?
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]  …In Ursus. E deve costare pochissimo.
+[Character(name="char_002_amiya_1",name2="char_016_medic",focus=2)]
+[name="Medic"]  Ma in Ursus non dovrebbero mancare tecnologie mediche simili, no?
+[Character(name="char_002_amiya_1",name2="char_016_medic",focus=1)]
+[name="Amiya"]  Ma in Ursus c'è più gente che ne ha bisogno.
+[Character(name="char_002_amiya_1",name2="char_016_medic",focus=2)]
+[name="Medic"]  Che nome diamo al farmaco?
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]  Chiamiamolo… FrostNova.
+[Decision(options="Amiya? Mi cercavi?", values="1")]
+[Predicate(references="1")]
+[name="Amiya"]  Ah, Dr. {@nickname}!
+[name="Amiya"]  Medic, lascio il resto a te e a Warfarin.
+[Character(name="char_016_medic")]
+[name="Medic"]  Sì, ehm, lascia fare a noi!
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]  Dottore, arrivo subito!
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Dialog]
+[Background(image="bg_bridge",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[name="Kal'tsit"]  Non ci dedichiamo a una causa per vederne i risultati.
+[name="Kal'tsit"]  Non facciamo una cosa perché vogliamo portarla a compimento.
+[name="Kal'tsit"]  In termini commerciali, forse, una strategia simile è stupida. Ma la nostra vita non è soltanto vita materiale.
+[name="Kal'tsit"]  Con le loro azioni, i nostri coraggiosi operatori hanno dimostrato che la vita, il valore della vita, non sta soltanto nel garantire la sopravvivenza di una o di molte persone, né soltanto nell'essere vivi in senso biologico…
+[name="Kal'tsit"]  Dobbiamo continuare a vivere anche in senso morale, da esseri civili. Perché Rhodes Island crede fermamente che la vita futura abbia bisogno di qualcosa su cui reggersi.
+[name="Kal'tsit"]  Lottiamo per un ideale capace di curare le ferite di questa terra.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Dialog]
+[Background(image="bg_corridor",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  Un'altra missione?
+[Character(name="char_130_doberm_ex", name2="char_148_nearl_1", focus=2)]
+[name="Nearl"]  Sì. Con Meteorite.
+[Character(name="char_130_doberm_ex", name2="char_148_nearl_1", focus=1)]
+[name="Dobermann"]  Vi portate dietro qualche nuovo arrivato? Ho qui un paio di reclute alle prime armi che hanno bisogno di farsi le ossa.
+[Character(name="char_130_doberm_ex", name2="char_148_nearl_1", focus=2)]
+[name="Nearl"]  Ah, meglio di no, che dici? Stavolta non è un lavoretto facile.
+[Character(name="char_219_meteo_1")]
+[name="Meteorite"]  Jessica e Frostleaf hanno un giro di pattuglia. Forse è meglio far guidare il gruppo a loro.
+[Character(name="char_219_meteo_1",name2="char_130_doberm_ex",focus=2)]
+[name="Dobermann"]  Jessica? Ce la fa?
+[Character(name="char_219_meteo_1",name2="char_130_doberm_ex",focus=1)]
+[name="Meteorite"]  Avrai visto anche tu quanto è cresciuta.
+[Character(name="char_219_meteo_1",name2="char_130_doberm_ex",focus=2)]
+[name="Dobermann"]  È proprio perché ho visto quanto è cresciuta che temo metta troppa pressione addosso agli altri.
+[Character(name="char_219_meteo_1",name2="char_130_doberm_ex",focus=1)]
+[name="Meteorite"]  Allora, con Nearl, io finirei schiacciata.
+[Character(name="char_148_nearl_1")]
+[name="Nearl"]  …Io… non sono così pesante, vero?
+[Character(name="char_219_meteo_1")]
+[name="Meteorite"]  No, non intendevo quello. Sigh.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Dialog]
+[Background(image="bg_bridge",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[name="Kal'tsit"]  Anche se, per questo ideale, dovremo sacrificarci.
+[name="Kal'tsit"]  —Squadra di Ace, tredici membri. Ace, Bad Tom, Kerg, Hard Brick—
+[name="Kal'tsit"]  —WoodsPoon, Seventeen, Bronze Nose, Green Pea, Lunar Silver, Confidenty, Sandwash, Violet Flame, Caries.
+[name="Kal'tsit"]  Squadra di Amiya, tredici membri. Dim Needle, B-Softhand, ChiliJimme, KeenEar.
+[name="Kal'tsit"]  AngerNeighing, Sunty, Marco Smith, Fade.
+[name="Kal'tsit"]  Divides, FrostNova, Antonio Lisa, Wildash, Hui, Indigo Jade.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Dialog]
+[Background(image="bg_room_2",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  Non posso inserire FrostNova nell'elenco dei caduti.
+[Decision(options="Perché?!;……;Dammi un motivo.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[name="Kal'tsit"]  Anche se tu sei d'accordo, lei non era una nostra dipendente ufficiale.
+[name="Kal'tsit"]  Puoi accettare che un membro di Reunion scateni un'ondata di emozioni nel cuore di operatori di Rhodes Island già pieni di rabbia? Non è una cosa che dovresti fare.
+[Decision(options="Combattevamo per lo stesso obiettivo.", values="1")]
+[Predicate(references="1")]
+[name="Kal'tsit"]  Basta questo?
+[Decision(options="Basta questo.", values="1")]
+[Predicate(references="1")]
+[Decision(options="Rhodes Island combatte per lo stesso ideale.", values="1")]
+[Predicate(references="1")]
+[Character(name="char_003_kalts_1#2")]
+[name="Kal'tsit"]  Bene…
+[name="Kal'tsit"]  Te lo prometto. Hai preso su di te la tua responsabilità.
+[name="Kal'tsit"]  …Spero che anche in futuro tu possa restare come in questo momento.
+[name="Kal'tsit"] —Per quello che è successo prima, ti chiedo scusa, Dr. {@nickname}.
+[name="Kal'tsit"]  Alla domanda che mi hai fatto per ultima nella zona del Sarcofago non potrò dare una risposta. Né domani. Né in futuro.
+[name="Kal'tsit"]  Mi dispiace. Non voglio nasconderti alcuna verità: semplicemente non sono in grado di rivelarti la risposta che cerchi. Né io né PRTS abbiamo modo di spiegartelo. Ti prego di perdonarci questa mancanza.
+[name="Kal'tsit"]  Ma quando verrà il giorno, ti si presenterà davanti da sola.
+[name="Kal'tsit"]  Dottore…
+[name="Kal'tsit"]  Quel giorno, quando la verità verrà svelata, potrò vederti all'altezza?
+[name="Kal'tsit"]  Un'altra cosa, Dr. {@nickname}.
+[name="Kal'tsit"]  Amiya si è già fatta carico di molte cose. Spero che tu… non le lasci altri brutti ricordi.
+[name="Kal'tsit"]  Al contrario, dovremmo essere noi a portare per lei quei pesi che nemmeno noi riusciamo ancora a guardare in faccia. Possiamo farcela.
+[name="Kal'tsit"]  Finché resterai qui. Finché riuscirai a restare così.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Dialog]
+[Background(image="bg_bridge",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Image(image="avg_8_18",x=0, y=0, xScale=1, yScale=1, fadetime=0)]
+[Background]
+[Blocker(a=0, fadetime=1.5, block=false)]
+[Character]
+[ImageTween(xScaleFrom=1, yScaleFrom=1, xScaleTo=1, yScaleTo=1, duration=15, block=false)]
+[name="Kal'tsit"]  Squadra di Scout, tredici membri. Scout, Milim, Tipsy…
+[name="Kal'tsit"]  …Slink, Mimi, Leafa, Slanna, Mary…
+[name="Kal'tsit"]  …Thumbtack, Mudflower, Macron, Pter, Scorpion.
+[name="Kal'tsit"]  Squadra di Rosmontis, un membro: Bluishsilver. Squadra di Raidian, un membro: Liqusa.
+[name="Kal'tsit"]  In tutto, quarantuno persone sono cadute nei fatti di Chernobog.
+[name="Kal'tsit"]  Rhodes Island non dimenticherà. Rhodes Island li ricorderà per sempre.
+[name="Kal'tsit"]  Anche se un giorno Rhodes Island non dovesse più esistere, tutto ciò che hanno fatto per Rhodes Island lascerà il suo segno su questa terra.
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[Image(fadetime=0)]
+[Blocker(a=0, fadetime=0.6, block=false)]
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Image(image="bg_8_babel3",x=0, y=0, xScale=1, yScale=1, fadetime=0)]
+[Blocker(a=0, fadetime=1.5, block=false)]
+[Character]
+[ImageTween(xScaleFrom=1, yScaleFrom=1, xScaleTo=1, yScaleTo=1, duration=15, block=false)]
+[name="Amiya"]  Dottore…
+[name="Amiya"]  Non hai voglia di parlare?
+[name="Amiya"]  …Lo capisco. In questo periodo sono successe troppe cose.
+[name="Amiya"]  Però, con te qui, Dottore, io sono… sono felice.
+[name="Amiya"]  Ci sono cose che da soli non si possono fare.
+[Decision(options="Ma non è per riuscirci che le facciamo.", values="1")]
+[Predicate(references="1")]
+[name="Amiya"]  Mh!
+[name="Amiya"]  Rhodes Island… qualunque nube oscura ci attenda lungo il cammino, Rhodes Island continuerà ad andare avanti.
+[name="Amiya"]  E poi, per quante storie gelide ci siano ancora su questa terra…
+[name="Amiya"]  …io continuerò a credere che il tuo cuore sia caldo, Dottore.
+[Decision(options="Ovvio.;……;E se in realtà fossi una persona cattiva?", values="1;2;3")]
+[Predicate(references="1;2")]
+[name="Amiya"]  Eccoti di nuovo a casa, Dottore.
+[Predicate(references="3")]
+[name="Amiya"]  In quel caso, Dottore, sarò soltanto io a poterti fermare.
+[name="Amiya"]  Eccoti di nuovo a casa, Dottore.
+[Predicate(references="1;2;3")]
+[Decision(options="Ciao, Amiya.", values="1")]
+[Predicate(references="1")]
+[Dialog]
+[Character]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[Image(fadetime=0)]
+[Blocker(a=0, fadetime=0.6, block=false)]
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=3, block=true)]
+[Background]
+[Character(fadetime=0)]
+[Image(image="avg_ep08",x=0, y=0, xScale=1, yScale=1, fadetime=0, screenadapt="coverall")]
+[Blocker(a=0, fadetime=3, block=false)]
+[stopmusic(fadetime=3)]
+[delay(time=5)]
+[Image(fadetime=2)]
+[Dialog]
+[Blocker(fadetime=2,block=true)]
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_lock_1",screenadapt="coverall")]
+[Image]
+[Blocker(a=0, fadetime=1, block=false)]
+[playMusic(intro="$newhope01_intro", key="$newhope01_loop", volume=0.4)]
+[Character]
+[name="Operatore di Rhodes Island"]  Ha detto qualcosa?
+[Character(name="char_007_closre_1")]
+[name="Closure"]  No. Da quando l'avete riportata qui fino adesso, non ha detto… proprio una parola.
+[name="Closure"]  Ha un sangue freddo incredibile. Anche quando è venuta a trovarla quella… Ch'en, giusto? Nemmeno allora ha detto niente.
+[Character]
+[name="Operatore di Rhodes Island"]  E tu cosa pensi di fare?
+[Character(name="char_007_closre_1")]
+[name="Closure"]  Io cosa faccio? Mica sono Ascalon… e poi per ora non c'è niente che ci serva farle dire.
+[name="Closure"]  Altre informazioni o roba simile… dipende da cosa ci devi fare, credo. Uffa, che strazio, io con gente così non so proprio come comportarmi…
+[Character]
+[name="Operatore di Rhodes Island"]  E quelli dell'L.G.D. di Lungmen?
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Image]
+[name="Swire"]  Che c'è? Non è la prima volta che vai a Rhodes Island, cos'è tutta questa timidezza?
+[name="Hoshiguma"]  È che, adesso che mi hanno promossa, ho paura che dicano che sono in combutta con Rhodes Island.
+[name="Hoshiguma"]  Tu invece, Missy, non ti fai il minimo scrupolo: sembra che tu stia andando a fare una gita.
+[name="Swire"]  E chi può dirmi qualcosa?
+[name="Hoshiguma"]  Giusto. Logica da gente ricca.
+[name="Swire"]  Mh…? Nell'ufficio del governatore Wei, quella persona… chi è?
+[name="Hoshiguma"]  …Un angelo dai capelli blu? O una Sarkaz?
+[name="Swire"]  Oddio… oddio! È… è ferita gravemente!
+[name="Hoshiguma"]  Aspetta! Non entrare… dentro c'è anche il governatore Wei.
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[Background(image="bg_lungmen_o",screenadapt="coverall")]
+[Image]
+[Blocker(a=0, fadetime=2, block=false)]
+[Character(name="char_213_mostma_1",fadetime=1,block=true)]
+[Delay(time=1)]
+[name="？？？"]  Chief, mi sembra che lei abbia visite.
+[Character(name="char_2005_weiyw_1#5")]
+[name="Wei Yenwu"]  Chi riesce ad arrivare fin qui è gente fidata. Piuttosto che preoccuparti di questo, pensa alle tue ferite.
+[Character(name="char_213_mostma_1")]
+[name="？？？"]  Se per lei non è un problema lasciar origliare quei due là fuori, allora anche questa mia ferita è una sciocchezza.
+[Character(name="char_2005_weiyw_1#5")]
+[name="Wei Yenwu"]  Cosa ti porta qui stavolta, Messaggera di Laterano?
+[Character(name="char_213_mostma_1")]
+[name="？？？"]  Non sono la Messaggera di nessun ufficio di Laterano…
+[name="？？？"]  (Però il Papa un messaggio per lei ce l'ha davvero.)
+[Character(name="char_2005_weiyw_1#5")]
+[name="Wei Yenwu"]  Hoshiguma! Porta fuori Swire.
+[Character(name="char_136_hsguma")]
+[name="Hoshiguma"]  Ah, ricevuto!
+[Character(name="char_308_swire_1#3")]
+[name="Swire"]  Ehi! Perché solo io…
+[Character(name="char_2005_weiyw_1#5")]
+[name="Wei Yenwu"]  Bene.
+[name="Wei Yenwu"]  Messaggera, parla.
+[Character(name="char_213_mostma_1")]
+[name="？？？"]  …Lui dice… (in lingua di Laterano)
+[name="？？？"]  “Cos'ha mangiato stamattina? E stasera cosa pensa di mangiare?”
+[Character(name="char_2005_weiyw_1#5")]
+[name="Wei Yenwu"]  …Strano. Perché mai dovrebbe interessargli la mia opinione?
+[Character(name="char_213_mostma_1")]
+[name="？？？"]  Credo… perché, dopotutto, il Chief è lei, signor Wei.
+[Character]
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_lock_1",screenadapt="coverall")]
+[Image]
+[Blocker(a=0, fadetime=1, block=false)]
+[Character(name="char_007_closre_1")]
+[name="Closure"]  Quella era più che altro una visita non ufficiale, no? La tigre bionda e l'Oni dai capelli verdi… avranno colto l'occasione per venire a trovare una ex collega, credo.
+[name="Closure"]  E poi, di questo passo, non finirà che anche la Guardia Imperiale di Ursus verrà a farsi un giretto su Rhodes Island?
+[Character]
+[name="Operatore di Rhodes Island"]  Le loro visite hanno avuto qualche effetto su questa… paziente?
+[Character(name="char_007_closre_1")]
+[name="Closure"]  No.
+[name="Closure"]  Non ci resta che provare a indovinare cosa ha in mente Kal'tsit. Ah, io faccio una prova delle telecamere, tu mettiti sotto quella lì. Forza, forza~
+[Character]
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_black",screenadapt="coverall")]
+[Image]
+[Blocker(a=0, fadetime=1, block=false)]
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Dialog]
+[Image(image="avg_8_19",x=, y=0, xScale=1, yScale=1, fadetime=0)]
+[Blocker(a=0, fadetime=1.5, block=true)]
+[Character]
+[ImageTween(xScaleFrom=1, yScaleFrom=1, xScaleTo=1, yScaleTo=1, duration=15, block=false)]
+[name="Kashchey"]  Talulah.
+[name="Kashchey"]  L'uomo è una creatura fragile, complessa ed egoista.
+[name="Kashchey"]  Persino le bestie gobbute sono più nobili dell'uomo: vagano per la terra in cerca di cibo, giorno dopo giorno, e la loro specie non si è mai arresa a metà strada.
+[name="Kashchey"]  L'uomo no.
+[name="Kashchey"]  L'uomo uccide i suoi simili per il cibo. L'uomo fa del male ai suoi simili per sfogare i propri desideri.
+[name="Kashchey"]  Per questo gli esseri umani hanno bisogno di qualcun altro che li aiuti a scoprire il proprio valore e a metterlo a frutto. Tu ne hai la stoffa, e anche il potere.
+[name="Kashchey"]  Sai cosa devi fare. Tutto ciò che sei te l'ho insegnato io… come potresti mai superare il peso di una storia lunga innumerevoli anni? La storia dell'umanità è storia di lotte.
+[name="Kashchey"]  La saggezza, gli ideali, i metodi… tutto questo te l'ho insegnato io. Rinuncia alle tue illusioni. Alla fine tornerai da me.
+[name="Kashchey"]  La tua meta sono io, e io soltanto.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Image(image="avg_8_19_2",x=0, y=0, xScale=1, yScale=1, fadetime=0)]
+[Blocker(a=0, fadetime=2, block=true)]
+[Character]
+[ImageTween(xScaleFrom=1, yScaleFrom=1, xScaleTo=1, yScaleTo=1, duration=15, block=false)]
+Kashchey… no, Kashchey, mai.
+Tutto ciò che mi hai lasciato ha messo radici dentro di me, ma anche se sarà per sempre la mia cicatrice, il passato è ormai finito.
+È… finito.
+No… tutto ciò che hai portato deve avere fine.
+La bruttezza e la vergogna che mi hai lasciato… sono il mio combustibile. Il combustibile del mio futuro.
+Finché non ti troverò, finché questa terra non sarà liberata, non smetterò di bruciare.
+Non ti rinnegherò più, Kashchey. Io mi oppongo a te.
+Finché ogni torto non sarà riparato, finché ogni male non sarà morto.
+Ce la farò. Anche se la nostra meta fosse la stessa, farò sì che di quella meta non restino che ceneri. Anche a costo di bruciare viva.
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=3, block=true)]
+Da quanto tempo sei in fuga?
+Ah, era una tale seccatura che ho smesso di contare da un pezzo.
+Però, per quanto tu continui a scappare, non c'è modo di sfuggire.
+Per piantare un chiodo, non puoi certo aspettare che sia il chiodo a cercare il martello. Chi è un martello, può solo colpire.
+Forse è arrivato il momento.
+[Dialog]
+[Image(image="avg_8_22",x=0, y=0, xScale=1, yScale=1, fadetime=0)]
+[Blocker(a=0, fadetime=3, block=false)]
+[Character]
+[name="Kal'tsit"]  Vina! Avvicinati, per favore. Ho delle cose da dirti.
+[name="Siege"]  …Va bene, dottoressa Kal'tsit.
+[name="Kal'tsit"]  Aspetta. Prima una domanda: sei pronta?
+[name="Siege"]  Non lo so. O meglio, se così va bene, allora sono pronta in qualunque momento.
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[Image(fadetime=0)]
+[Blocker(a=0, fadetime=3, block=false)]
+[stopmusic(fadetime=3)]
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Dialog]
+[Background(image="bg_hall_2",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[playMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.4)]
+[Character(name="avg_npc_076",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Islam Witte"]  Maestà…
+[name="Islam Witte"]  Ecco il fascicolo completo sull'intera vicenda.
+[Character]
+[name="Fyodor"]  —Com'è potuto accadere?
+[name="Fyodor"]  …C'è un traditore nella Guardia Imperiale?
+[name="Fyodor"]  Witte, rispondimi con sincerità.
+[name="Fyodor"]  Il mio petto è come un camino rimasto spento in pieno inverno: solo parole sincere possono far tornare a battere il mio cuore, anche se quelle verità sgradite finissero per spezzarmelo.
+[Character(name="avg_npc_076")]
+[name="Islam Witte"]  No. La Guardia Imperiale non La tradirà mai, Maestà. Le Sue guardie La serviranno sempre, finché questa terra non sarà inghiottita dalle fiamme—purché Lei resti il sovrano di Ursus.
+[Character]
+[name="Fyodor"]  Tu e io sappiamo che sono solo belle parole. Se la Guardia Imperiale non fosse rimasta a guardare mentre quel vecchio mostro moriva…
+[name="Fyodor"]  …Basta! Altre parole di circostanza, altre frasi di rito: ne sono stufo! Witte, tu non sei un buffone di corte, vero? Parla col cuore in mano, Witte, rispondimi senza giri di parole!
+[name="Fyodor"]  I mandanti di questa goffa congiura: dove sono adesso?
+[Character(name="avg_npc_076")]
+[name="Islam Witte"]  ——
+[name="Islam Witte"]  Il granduca Baikal, il vicecomandante di divisione della Terza Armata e governatore di Rosin, e il visconte Kerque.
+[name="Islam Witte"]  Naturalmente, non ho ancora prove sufficienti per dimostrare che siano davvero loro gli ideatori dell'intera vicenda.
+[name="Islam Witte"]  Inoltre, quando la Guardia Imperiale stava per punire questi criminali, per sfondare le loro porte e impiccarli nelle loro stesse case, ha scoperto che…
+[name="Islam Witte"]  …ha scoperto che questi traditori non avevano avuto il coraggio di affrontare i propri crimini né la Sua collera. Prima del supplizio, si erano già tolti la vita per paura della punizione.
+[Character]
+[name="Fyodor"]  Codardi… questi codardi non hanno avuto nemmeno il coraggio di affrontare un giusto processo.
+[name="Fyodor"]  Dunque lo sapevano! Sapevano che, se fossero stati processati, la loro avidità più abietta e i loro pensieri più immondi sarebbero stati esposti agli occhi del popolo di Ursus!
+[name="Fyodor"]  Ma noi… nemmeno adesso possiamo processarli pubblicamente.
+[Character(name="avg_npc_076")]
+[name="Islam Witte"]  Sì, Maestà. Purtroppo, tutto questo dovremo continuare a tenerlo dietro le quinte, anziché esporlo sul palcoscenico.
+[name="Islam Witte"]  Se si esaspera una stupida bestia da soma, finisce per mangiare qualcosa di diverso dall'erba.
+[name="Islam Witte"]  Ciò nonostante, di quel che resta di loro, la parte fisica, la Guardia Imperiale si è occupata a dovere.
+[name="Islam Witte"]  I loro cadaveri resteranno appesi alle travi finché non imputridiranno, e nessuno oserà staccarne i resti in decomposizione.
+[name="Islam Witte"]  Se ci fossero riusciti, avrebbero trascinato Ursus in guerra, ripreso il potere, indebolito il Consiglio imperiale… e svuotato ancora di più l'autorità delle nostre città.
+[name="Islam Witte"]  Per fortuna hanno fallito.
+[Character]
+[name="Fyodor"]  Traditori! Una fine simile è fin troppo comoda per loro: avrebbero dovuto finire in pasto agli scorpioni divoracarne!
+[name="Fyodor"]  Ma… sarebbe una cosa troppo atroce. No. Non possiamo farlo.
+[name="Fyodor"]  Perdonami, Witte, non intendevo dire una cosa del genere.
+[name="Fyodor"]  Non dobbiamo ripetere gli errori del passato. Per quanta collera io sia pronto a scagliare sulla testa dei miei nemici, un atto del genere, devo ammetterlo, mi è insopportabile.
+[Character(name="avg_npc_076")]
+[name="Islam Witte"]  Durante la Grande Ribellione Lei si rifiutò di ricorrere a questi mezzi. Eppure ancora oggi penso che, a parte un avvertimento grondante di sangue, nulla possa scuoterli.
+[name="Islam Witte"]  Solo un terrore ancora più crudo può intimorire chi è abituato a seminare terrore negli altri.
+[name="Islam Witte"]  Benché io mi opponga fermamente a misure di questo genere.
+[Character]
+[name="Fyodor"]  Inconcepibile.
+[name="Fyodor"]  Davvero solo queste tradizioni velenose possono intimorire quella banda di zucconi ignoranti e miopi?
+[name="Fyodor"]  La spada e lo scudo del nostro impero sono dunque nelle mani di questi vermi? Dovremo anche noi scivolare, impotenti, nella decadenza?
+[Character(name="avg_npc_076")]
+[name="Islam Witte"]  Maestà, purtroppo a questa domanda non so rispondere. Dal punto di vista legale, dopotutto, non sono ufficialmente il Suo capo dei servizi segreti.
+[Character]
+[name="Fyodor"]  E soprattutto, Witte: quella leggenda è vera? Quel “Serpente Nero immortale” è davvero, come dicono, un dio malvagio che non si può uccidere?
+[name="Fyodor"]  E se su questo nostro vasto territorio di dèi malvagi così ce ne fosse più d'uno? Come potrà il nostro popolo liberarsi da una simile schiavitù?
+[name="Fyodor"]  Witte, noi stiamo nella luce… eppure siamo circondati dalle tenebre! Possiamo illuminare Ursus con un fuoco?
+[Character(name="avg_npc_076")]
+[name="Islam Witte"]  Maestà, mi limito a farLe notare un fatto. Anche negli ultimi decenni, l'unico longevo che abbia mostrato chiari segni di coinvolgimento in queste vicende è sempre stato il duca Kashchey.
+[name="Islam Witte"]  E per giunta, dopo la sua morte, non abbiamo modo di accertare l'identità di quella donna.
+[name="Islam Witte"]  Questo significa che, anche se in Ursus ci sono ancora dei longevi… costoro continuano a temerLa.
+[name="Islam Witte"]  O meglio: temono Lei e il Suo sguardo sprezzante.
+[name="Islam Witte"]  Sono passati quasi mille anni da quando abbiamo rovesciato il dominio degli Ippogrifi. La tenacia del popolo di Ursus non è cosa che uno o due mostri decrepiti possano eguagliare.
+[name="Islam Witte"]  Che facciano ciò che vogliono. Falliranno.
+[name="Islam Witte"]  Prima o poi li troveremo, e li distruggeremo. Lei non deve preoccuparsene.
+[Character]
+[name="Fyodor"]  Se andrà come dici tu, tanto meglio.
+[name="Fyodor"]  E la questione degli infetti? Ci sono progressi?
+[Character(name="avg_npc_076")]
+[name="Islam Witte"]  Lei ha agito con troppa fretta. Era ancora presto per chiudere le miniere di infetti in mano alle armate del nord-ovest.
+[name="Islam Witte"]  Forse Lei sperava soltanto di indebolire le riserve dell'esercito, o forse vi si rifletteva anche un po' della Sua clemenza—
+[name="Islam Witte"]  Ma non è solo l'esercito a opporsi a Lei: anche il Suo popolo è contrario. Gli infetti gli fanno paura.
+[name="Islam Witte"]  Lei non può mettersi contro il Suo popolo, non ancora. La maggior parte della Sua gente detesta gli infetti, perciò il Suo scontro con i militari verrebbe ad arte distorto in uno scontro con il popolo.
+[name="Islam Witte"]  Non ha ancora abbastanza peso politico per permetterselo.
+[Character]
+[name="Fyodor"]  ……
+[name="Fyodor"]  Anche se è la cosa giusta?
+[Character(name="avg_npc_076")]
+[name="Islam Witte"]  Anche se è la cosa giusta. Con la Sua indulgenza verso gli infetti, rischierebbe di spingerli dritti nel baratro.
+[name="Islam Witte"]  È ora, Maestà. Il folle santo aspetta alla porta da più di quindici minuti. Forse dovrebbe occuparsene subito.
+[Character]
+[name="Fyodor"]  Hmph, quel pazzo che si dà arie da profeta! Lo umilierò come si deve.
+[name="Fyodor"]  Prima, però, Witte: ce la faremo? Riusciremo a restituire a Ursus il suo splendore?
+[Character(name="avg_npc_076")]
+[name="Islam Witte"]  Non lo so, Maestà. Darle una risposta non sarebbe ragionevole.
+[name="Islam Witte"]  Almeno Lei non distruggerà questa terra come Suo padre. Questa è già una buona cosa.
+[Dialog]
+[Character]
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[name="Islam Witte"]  L'infetta Talulah… eh.
+[name="Islam Witte"]  Se sei riuscita a spezzare la maledizione del Serpente Nero immortale, dovresti riuscire a spezzare anche tutte le altre che porti addosso.
+[name="Islam Witte"]  …Spero che un giorno avremo davvero l'occasione di sconfiggere il paese che apparteneva al defunto imperatore.
+[Dialog]
+[Character]
+[stopmusic(fadetime=3)]
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=3, block=true)]
+[Background]
+[Character(fadetime=0)]
+[Image(image="avg_ep09intro",x=0, y=0, xScale=1, yScale=1, fadetime=0, screenadapt="coverall")]
+[Blocker(a=0, fadetime=3, block=false)]
+[delay(time=5)]
+[Image(fadetime=2)]
+[Dialog]
+[Blocker(fadetime=2,block=true)]
+[Image]
+[playMusic(intro="$warm_intro", key="$warm_loop", volume=0.4)]
+Talulah?
+Grazie. Fare la guardia con questo tempo non dev'essere stato facile.
+So che l'hai chiesto tu.
+[Character(name="avg_npc_078")]
+[name="Talulah"]  Lo sai. Finché non saremo usciti da questo inverno, il mio fuoco non si spegnerà.
+[Character]
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Image(image="avg_8_21",x=0, y=0, xScale=1.2, yScale=1.2, fadetime=0)]
+[Blocker(a=0, fadetime=1.5, block=false)]
+[Character]
+[ImageTween(xScale=1.2, yScale=1.2,xFrom=-50, xTo=50, duration=30, block=false)]
+[name="FrostNova"]  (Ssst. Parla piano…)
+[name="FrostNova"]  (Stanno dormendo.)
+[name="Talulah"]  (Oh… scusa. Ssst.)
+[name="Talulah"]  (Si sono allenati tutto il giorno?)
+[name="FrostNova"]  (Il bambino dai capelli scuri forse è portato per l'arco e la balestra.)
+[name="FrostNova"]  (Ma dovrà crescere ancora un po'.)
+[name="Talulah"]  (Allora lasciamoli dormire. Però…)
+[name="FrostNova"]  (Stavo per andarmene. Emano ancora troppo freddo, si prenderanno un raffreddore.)
+[name="Talulah"]  (Grazie, davvero.)
+[name="FrostNova"]  (Figurati. È solo che questo bambino dai capelli bianchi… ha il sonno leggero. Se non canto, si agita negli incubi. Devo cantare finché non si addormenta profondamente. Chissà cosa ha passato.)
+[name="Talulah"]  (Il tempo curerà le nostre ferite.)
+[name="Talulah"]  (Tuo padre sta ancora preparando la strategia per domani? Mi ha parlato di un centro di smistamento degli infetti di Ursus qui vicino.)
+[name="FrostNova"]  (Deve riflettere a fondo, per ridurre le nostre perdite. Me lo dice ogni volta, che devo farci attenzione.)
+[name="Talulah"]  (…È già molto tardi.)
+[name="FrostNova"]  (Non l'ho mai visto dormire. Mai.)
+[name="Talulah"]  (Anche il più grande degli eroi ha bisogno di riposare. Quasi tutti gli altri combattenti sono già a dormire.)
+[name="FrostNova"]  (Invece di pensare a lui, pensa a te. Le persone che hai contattato qualche giorno fa, come si chiamano? Da dove vengono?)
+[name="Talulah"]  (Lyudmila e Alex. Sembra che operino nei dintorni di Chernobog, conoscono bene quella città.)
+[name="FrostNova"]  (È una grande città.)
+[name="Talulah"]  (Sì. Ma ci sono anche tanti infetti. Forse potremmo portarli fuori… con la tattica giusta.)
+[name="Talulah"]  (Lyudmila e i suoi sono persone determinate. Credo che diventeranno amici su cui contare, anche se adesso sono un po' troppo radicali.)
+[name="FrostNova"]  (Più radicali di noi, che ci scontriamo con l'esercito di Ursus ogni mese?)
+[name="FrostNova"]  (Chernobog. È troppo lontana, ci sono troppi ostacoli. Quanti anni ci vorrebbero? Nemmeno in tre o quattro anni ci arriveremmo.)
+[name="Talulah"]  (Anche se non volessimo affrontarla né fermarla… verrebbe comunque verso di noi. Con le capacità degli infetti di città, potremmo davvero costruire una città tutta nostra.)
+[name="Talulah"]  (E poi, tre o quattro anni… ti addormenti, e quando ti svegli è già domani. Domani è vicinissimo.)
+[name="FrostNova"]  (Mi piace questa frase.)
+[name="FrostNova"]  (Va' a riposare presto anche tu.)
+[name="Talulah"]  (Sì, buonanotte.)
+[name="Talulah"]  (…Buonanotte, Sasha, Eno.)
+[name="FrostNova"]  (Torna presto. Tra poco riporto i bambini all'accampamento.)
+[name="Talulah"]  (Mh.)
+[name="Talulah"]  (Compagni miei…)
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[Image(fadetime=0)]
+[Image(image="avg_8_42",x=0, y=0, xScale=1, yScale=1, fadetime=0)]
+[Blocker(a=0, fadetime=1.5, block=false)]
+[Character]
+[ImageTween(xScaleFrom=1, yScaleFrom=1, xScaleTo=1, yScaleTo=1, duration=15, block=false)]
+Buonanotte.
+[Dialog]
+[Blocker(fadetime=4,block=true)]
+[Image]
