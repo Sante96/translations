@@ -1,0 +1,308 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[stopmusic]
+[Dialog]
+[Background(image="bg_black",screenadapt="coverall")]
+[Delay(time=1)]
+[PlayMusic(intro="$suspenseful_intro", key="$suspenseful_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+…Allerdale, origliare non è una bella abitudine. Da' retta a tuo padre.
+Solo i vigliacchi si nascondono nell'ombra a decidere della vita e della morte altrui.
+Forse ci guadagneranno qualcosa, ma una vittoria rubata non dura mai a lungo.
+[Character(name="avg_npc_655_1#6$1")]
+[name="Allerdale"](Mm… sono due vigliacchi…)
+[Character(name="avg_npc_655_1#6$1")]
+[name="Allerdale"](Papà…)
+Non vuole farsi cogliere in flagrante, tanto meno da questa brutta gente. Deluderebbe suo padre, e getterebbe vergogna sul nome dei Cumberland.
+Se solo riuscisse a scavalcare la finestra…
+[musicvolume(volume=0.2, fadetime=1)]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Delay(time=1)]
+[Background(image="bg_towerinside",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[musicvolume(volume=0.4, fadetime=1)]
+[Character(name="avg_npc_408_1#1$1",blackstart=0.2,blackend=0.7,name2="avg_npc_177",blackstart2=0.2,blackend2=0.7,focus=1)]
+[name="Ufficiale dal volto indistinto"]Dobbiamo scendere, e in fretta.
+[Character(name="avg_npc_408_1#1$1",blackstart=0.2,blackend=0.7,name2="avg_npc_177",blackstart2=0.2,blackend2=0.7,focus=1)]
+[name="Ufficiale dal volto indistinto"]I soldati stanno contando i presenti. Approfittiamo della confusione per mescolarci alla folla: così nessuno si accorgerà che ce n'eravamo andati.
+[stopmusic(fadetime=0.7)]
+[dialog]
+[delay(time=0.3)]
+[PlaySound(key="$book_close")]
+[delay(time=1)]
+[Character(name="avg_npc_408_1#1$1",blackstart=0.2,blackend=0.7,name2="avg_npc_177",blackstart2=0.2,blackend2=0.7,focus=2)]
+[name="Mercante dal volto in ombra"]…Ha sentito qualcosa?
+[PlayMusic(intro="$suspenseful_intro", key="$suspenseful_loop", volume=0.4)]
+[Character(name="avg_npc_408_1#1$1",blackstart=0.2,blackend=0.7,name2="avg_npc_177",blackstart2=0.2,blackend2=0.7,focus=1)]
+[name="Ufficiale dal volto indistinto"]Sarà qualche bestiola. Non farti strane idee: dove vuoi che si nasconda qualcuno in una stanza così stretta?
+[Character(name="avg_npc_655_1#10$1")]
+[name="Allerdale"]Fiù…
+[dialog]
+[character]
+Si rannicchia con cautela nell'ombra. La sua alleata più fedele—l'enorme armatura a vapore—le fa da scudo.
+Le sue dita sfiorano il bordo della finestra: se riesce a scavalcarla, potrà sottrarsi alla vista di quei due e calarsi lungo il tubo della grondaia.
+Il vestito ormai è sporco. Ailshie non sarà per niente contenta.
+Ma se almeno non la scoprono…
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=200, g=200, b=200, fadetime=0.1, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Background]
+[Image(image="bg_towerinside", fadetime=1, xScale=1, yScale=1)]
+[imagerotate(angle=-4,fadetime=1,block = false)]
+[Blocker(a=0.4, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[name="Allerdale"] Ah!
+[ImageTween(image="bg_towerinside",xScaleTo=1.3, yScaleTo=1.3, duration=2)]
+[imagerotate(angle=-60,fadetime=0.3,block = false)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.3, block=true)]
+Non capisce cosa sia successo.
+[Background]
+È come se cielo e terra vorticassero davanti ai suoi occhi. Ad Allerdale gira la testa, braccia e gambe non hanno più forza: le dita non trovano appiglio, i piedi non trovano appoggio, e lei precipita dritta giù dal primo piano.
+Il giardino le si scaglia contro a una velocità folle, ma prima che si schianti sulla terra dura, un cuscino morbido e spesso la accoglie delicatamente.
+[PlaySound(key="$bodyfalldown2", volume=1)]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[stopmusic]
+[imagerotate]
+Un cuscino? E da dove salta fuori?
+No, non è un cuscino.
+Allerdale si sente deporre dolcemente a terra.
+Si volta a guardare alle sue spalle—
+[dialog]
+[image(fadetime=0)]
+[delay(time=0.3)]
+[Blocker(a=1, r=1, g=1, b=1,  block=true, image = "blocker_movi", fadetime=0)]
+[delay(time=1)]
+[Image(image="32_i01_1", fadetime=1, x=0,y=0,xScale=1.1, yScale=1.1)]
+[character]
+[delay(time=2)]
+Davanti a lei ci sono creature che dovrebbero esistere solo nelle leggende.
+[PlaySound(key="$d_avg_deeplion", volume=1, channel="slide", loop=false)]
+[delay(time=1)]
+[soundvolume(channel="slide",volume=0,fadetime=1)]
+Sembrano appena usciti da un mito, ritti nel giardino in tutta la loro maestà. Esistono davvero.
+Il loro manto dorato risplende come il sole. Quello che li guida posa con calma su Allerdale i suoi occhi castano scuro.
+Allerdale è stata portata da suo padre al cospetto di Sua Maestà il re diverse volte, e ha visto molti dei ritratti dei re degli Aslan appesi alle pareti del Palazzo reale.
+Ma è la prima volta che, sotto uno sguardo simile, sente l'impulso irresistibile di chinare il capo: le creature che ha davanti sembrano più maestose di qualunque re.
+[dialog]
+[PlayMusic(key="$calm_loop", volume=0.4)]
+[ImageTween(image="32_i01_1", fadetime=0.5, xTo=0, yTo=-150, duration=5,screenadapt="coverall")]
+[delay(time=5)]
+[Image(image="32_i01_1",xScale=1.4, yScale=1.4, x=0, y=-150,fadetime=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=1)]
+Ma un Cumberland non china il capo tanto facilmente. Allerdale si sforza di tenere la testa alta, altissima, e solo allora si accorge che quello al centro porta qualcuno in groppa.
+È una bambina ancora più piccola di lei, con un sontuoso abito da cerimonia, seduta pigramente sul suo dorso, che pare d'oro zecchino.
+Tra le fauci stringe una spada. Una spada… molto più grande della bambina.
+Una voce profonda risuona sopra la testa di Allerdale.
+[dialog]
+[Blocker(a=0.5, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Subtitle(text="“Allerdale Cumberland.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Un giorno rivedrai Vina.”", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[subtitle]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[image]
+È la prima volta che Allerdale li vede, e anche l'ultima.
+[dialog]
+[Image(image="32_i01_1",xScale=1, yScale=1)]
+[ImageTween(image="32_i01_1", xScaleTo=0.9, yScaleTo=0.9, duration=20)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[delay(time=0.5)]
+Nei vent'anni e più che seguiranno, sognerà spesso questa scena: quelle presenze maestose e dorate, e la bambina che era con loro—
+Finché, come aveva predetto il Feranmut, non rivedrà colei che porta il nome di Vina.
+[Dialog]
+[musicvolume(volume=0.2, fadetime=2)]
+[CameraEffect(effect="Grayscale", fadetime=3, keep=true, initamount=0, amount=0.6, block=true)]
+[Delay(time=3)]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[CameraEffect(effect="Grayscale", fadetime=0, amount=0, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[image]
+[Background(image="32_g2_dukegarden",screenadapt="coverall")]
+[Delay(time=1)]
+[playMusic(intro="$newhope02_intro", key="$newhope02_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]
+[Character(name="avg_npc_409_1#1$1")]
+[name="Ufficiale di Victoria"] Guardate, quella… quella è…
+[Character(name="avg_npc_409_1#1$1")]
+[name="Ufficiale di Victoria"] Sua Altezza Alexandrina!
+[Character(name="avg_npc_409_1#1$1")]
+[name="Ufficiale di Victoria"] Avvertite subito Sua Maestà, abbiamo trovato Sua Altezza, è qui in giardino—
+[Character(name="avg_npc_409_1#1$1")]
+[name="Ufficiale di Victoria"] Un momento, non ho le traveggole, vero? Ma quella non è… quella che era scomparsa…
+[Character(name="avg_npc_409_1#1$1")]
+[name="Ufficiale di Victoria"] La nostra principessa… ha ritrovato il Respiro dei Re!
+[Character(name="avg_npc_409_1#1$1")]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Ufficiale di Victoria"] Il Cielo protegga Victoria!
+[Character(name="avg_npc_409_1#1$1")]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Ufficiale di Victoria"] Il Cielo protegga il re!
+[dialog]
+[character]
+[PlaySound(key="$d_avg_cheer_street", volume=1)]
+In un attimo il giardino esplode in un'ovazione.
+Soldati, nobili, servitori… la gente si riversa nel giardino, gli occhi puntati sulla principessa che stringe tra le braccia il simbolo del potere reale.
+Che miracolo!
+[PlaySound(key="$d_avg_applause", volume=1)]
+Gli occhi di tutti si riempiono di lacrime, e uno dopo l'altro scoppiano in un applauso.
+[dialog]
+[delay(time=1.5)]
+[Character(name="avg_npc_663_1#1$1")]
+[name="La cameriera Ailshie"]Signorina Allerdale… che ci fa qui?
+[Dialog]
+[Character(name="char_empty", name2="avg_npc_655_1#1$1")]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[characteraction(name="left", type="move", xpos=-200, fadetime=0.3, block=true)]
+[delay(time=0.51)]
+[characteraction(name="left", type="move", xpos=200, fadetime=1, block=false)]
+[Character(name="avg_npc_663_1#1$1", name2="avg_npc_655_1#5$1",fadetime=0.7)]
+[delay(time=1.5)]
+[Character(name="avg_npc_663_1#1$1", name2="avg_npc_655_1#5$1", focus=2)]
+[name="Allerdale"]…Ailshie.
+[Character(name="avg_npc_663_1#1$1", name2="avg_npc_655_1#5$1", focus=2)]
+[name="Allerdale"] Neanche tu li vedi?
+[Character(name="avg_npc_663_1#1$1", name2="avg_npc_655_1#5$1", focus=1)]
+[name="La cameriera Ailshie"]Chi? Di chi parla? Di Sua Altezza Alexandrina?
+[Character(name="avg_npc_663_1#1$1", name2="avg_npc_655_1#5$1", focus=1)]
+[name="La cameriera Ailshie"]Ma Sua Altezza è da sola.
+[Character(name="avg_npc_663_1#1$1", name2="avg_npc_655_1#1$1", focus=2)]
+[name="Allerdale"]No, loro, quelli dorati…
+[Character(name="avg_npc_663_1#1$1", name2="avg_npc_655_1#1$1", focus=2)]
+[name="Allerdale"]Uno di loro mi stava parlando un attimo fa.
+[Character(name="avg_npc_663_1#1$1", name2="avg_npc_655_1#1$1", focus=1)]
+[name="La cameriera Ailshie"]Le è successo qualcosa? Come mai ha il vestito così sporco… Si sente bene?
+[Character(name="avg_npc_663_1#1$1", name2="avg_npc_655_1#6$1", focus=2)]
+[name="Allerdale"]Io… non lo so.
+[Character(name="avg_npc_663_1#1$1", name2="avg_npc_655_1#6$1", focus=2)]
+[name="Allerdale"]Le stelle… le stelle sono cadute nella stanza di sopra.
+[Character(name="avg_npc_663_1#1$1", name2="avg_npc_655_1#6$1", focus=2)]
+[name="Allerdale"]Il Cavaliere a vapore… l'armatura… sconfiggere quei vigliacchi!
+[Character(name="avg_npc_663_1#1$1", name2="avg_npc_655_1#6$1", focus=1)]
+[name="La cameriera Ailshie"]Non capisco cosa sta dicendo.
+[Character(name="avg_npc_663_1#1$1", name2="avg_npc_655_1#10$1", focus=2)]
+[name="Allerdale"]Ailshie, mi gira tanto la testa.
+[Character(name="avg_npc_663_1#1$1", name2="avg_npc_655_1#10$1", focus=1)]
+[name="La cameriera Ailshie"]Ha bisogno di riposare un po'. E poi, guardi che confusione: a chi non girerebbe la testa? Oggi sono successe davvero troppe cose.
+[musicvolume(volume=0.2, fadetime=1)]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Delay(time=1)]
+[Background(image="bg_manorindoor",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[musicvolume(volume=0.4, fadetime=1)]
+[Character(name="avg_npc_176", name2="avg_npc_175",fadetime=0.7)]
+[delay(time=0.7)]
+[Character(name="avg_npc_176", name2="avg_npc_175", focus=2)]
+[name="Nobildonna"]Ha visto? Sua Altezza Alexandrina è tornata con il Respiro dei Re che era sparito!
+[Character(name="avg_npc_176", name2="avg_npc_175", focus=1)]
+[name="Gentiluomo"]Le acclamazioni dal giardino hanno quasi sfondato finestre e pareti. Nessuno credeva ai propri occhi. Parliamo di Sua Altezza Alexandrina… quanti anni avrà?
+[Character(name="avg_npc_176", name2="avg_npc_175", focus=2)]
+[name="Nobildonna"]“Un miracolo”, dicono tutti.
+[Character(name="avg_npc_176", name2="avg_npc_175", focus=1)]
+[name="Gentiluomo"]Già, un miracolo. Certo che è un miracolo.
+[Character(name="avg_npc_176", name2="avg_npc_175", focus=1)]
+[name="Gentiluomo"]La differenza più grande tra un miracolo e una coincidenza è che un miracolo non si presenta mai senza motivo proprio in quel momento e in quel luogo.
+[Character(name="avg_npc_176", name2="avg_npc_175", focus=1)]
+[name="Gentiluomo"]Il genetliaco di Sua Maestà è alle porte… come potrei non vedere in questo prodigio un magnifico presagio?
+[Character(name="avg_npc_176", name2="avg_npc_175", focus=2)]
+[name="Nobildonna"]Suvvia. Una commedia scritta, diretta e interpretata in proprio: che spettacolo delizioso.
+[Character(name="avg_npc_176", name2="avg_npc_175", focus=2)]
+[name="Nobildonna"]Mi tornano in mente certi giudizi di alcuni signori duchi su Sua Maestà e sul duca di Cumberland…
+[Character(name="avg_npc_176", name2="avg_npc_175", focus=1)]
+[name="Gentiluomo"]Fermiamoci qui, e lasciamoci alle spalle ogni preoccupazione. Il banchetto sta per cominciare.
+[Character(name="avg_npc_176", name2="avg_npc_175", focus=2)]
+[name="Nobildonna"]Ha ragione. Godiamoci tutto quanto fino in fondo—
+[Character(name="avg_npc_176", name2="avg_npc_175")]
+[name="Gentiluomo e nobildonna"]Il Cielo protegga Victoria!
+[musicvolume(volume=0.2, fadetime=1)]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Delay(time=1)]
+[Background(image="27_g11_lentinobleroom_indoor",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[musicvolume(volume=0.4, fadetime=1)]
+[name="Voce infervorata"]…Pare che tutti si siano accorti della piccola avventura di Alexandrina.
+[name="Voce cupa"] Maestà… lei sapeva già che Sua Altezza sarebbe entrata nella cavità sotterranea?
+[name="Voce infervorata"]Era un'ottima occasione. Senza di me a Palazzo, le nostre zelantissime guardie erano più propense a fare due chiacchiere o a schiacciare un pisolino, e così si sono lasciate sfuggire la nostra piccola intrusa dei passaggi sotterranei.
+[name="Voce cupa"] Dunque era tutto opera sua.
+[name="Voce infervorata"]Metà, però, è farina del sacco di quell'illustre signore. Ogni tanto gli piace fare qualche scherzetto innocente a noi umani.
+[name="Voce cupa"] Se ha accettato di prestarsi al gioco, vuol dire che anche lui lo ritiene inevitabile?
+[name="Voce infervorata"]…A Londinium l'estate è ormai alle porte. C'è un'afa terribile, e ogni tanto vengono giù certi acquazzoni. Anche tu stai organizzando di mandare Allerdale e tua moglie fuori città prima del tempo, vero?
+[name="Voce cupa"] Maestà! Non ho alcun secondo fine, volevo soltanto…
+[name="Voce infervorata"]Robert, tu ami molto tua figlia. E io la mia.
+[name="Voce infervorata"]Noi giocheremo il tutto per tutto per il presente di Victoria, ma il futuro di Victoria sono loro. Se dovessimo davvero fallire…
+[name="Voce cupa"] Non accadrà, Maestà. Darò la vita, se necessario, perché il peggio non avvenga.
+[name="Voce infervorata"]Guardo al nostro futuro con coraggio e fiducia. Ma questo non mi ha impedito di preparare per Alexandrina una piccola via di fuga.
+[name="Voce infervorata"]Prima o poi sarà lei a regnare su Victoria: che male c'è se comincia presto a prendere confidenza con la sua città?
+[name="Voce infervorata"]E poi, una farsa del genere è stata un piacevole diversivo in questo pomeriggio un po' uggioso.
+[name="Voce infervorata"]Sotto pressione, gli animi hanno ancora più bisogno di essere risollevati. È per questo che siamo riuniti qui.
+[name="Voce infervorata"]……
+[name="Voce infervorata"]Certo… tutti noi abbiamo qualche presentimento. È per questo che facciamo questi piani, no?
+[name="Voce cupa"] ……
+[name="Voce infervorata"]Su, Robert. Finito questo tè, sarà ora di scendere anche per noi.
+[musicvolume(volume=0.2, fadetime=1)]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Delay(time=1)]
+[Background(image="32_g2_dukegarden",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[musicvolume(volume=0.4, fadetime=1)]
+[Character(name="avg_npc_663_1#1$1", name2="avg_npc_655_1#1$1", focus=2)]
+[name="Allerdale"]Sento la musica. È l'orchestra che papà ha chiamato per Sua Maestà?
+[Character(name="avg_npc_663_1#1$1", name2="avg_npc_655_1#1$1", focus=1)]
+[name="La cameriera Ailshie"]Sì, signorina Allerdale. Il banchetto sta per cominciare.
+[Character(name="avg_npc_663_1#1$1", name2="avg_npc_655_1#1$1", focus=2)]
+[name="Allerdale"]Sono tutti così felici.
+[Character(name="avg_npc_663_1#1$1", name2="avg_npc_655_1#1$1", focus=1)]
+[name="La cameriera Ailshie"]Lei non lo è?
+[Character(name="avg_npc_663_1#1$1", name2="avg_npc_655_1#8$1", focus=2)]
+[name="Allerdale"]Ailshie… andrà sempre avanti così, vero?
+[Character(name="avg_npc_663_1#1$1", name2="avg_npc_655_1#8$1", focus=2)]
+[name="Allerdale"]Io e te, e papà, e la mamma… non ci separeremo mai, vero?
+[Character(name="avg_npc_663_1#1$1", name2="avg_npc_655_1#8$1", focus=1)]
+[name="La cameriera Ailshie"]Non lo so, signorina Allerdale. Ma credo che niente resti uguale per sempre, proprio come i fiori di questo giardino.
+[Character(name="avg_npc_663_1#1$1", name2="avg_npc_655_1#6$1", focus=2)]
+[name="Allerdale"]……
+[Character(name="avg_npc_663_1#1$1", name2="avg_npc_655_1#1$1", focus=2)]
+[name="Allerdale"]Non è vero, Ailshie, qualcosa che non cambia c'è di sicuro!
+[Character(name="avg_npc_663_1#1$1", name2="avg_npc_655_1#1$1", focus=2)]
+[name="Allerdale"]Per esempio, da grande diventerò Cavaliere a vapore, come il signor Lynch! Anzi, sarò ancora più forte del signor Lynch!
+[Character(name="avg_npc_663_1#1$1", name2="avg_npc_655_1#9$1", focus=2)]
+[name="Allerdale"]Vi proteggerò e caccerò via tutti i cattivi.
+[Character(name="avg_npc_663_1#1$1", name2="avg_npc_655_1#9$1", focus=2)]
+[name="Allerdale"]Come la mia bis-bis-bis-bisnonna, farò splendere per sempre il nome dei Cumberland.
+[Character(name="avg_npc_663_1#1$1", name2="avg_npc_655_1#1$1", focus=2)]
+[name="Allerdale"]Ailshie, te lo prometto: te lo farò vedere!
+[Character(name="avg_npc_663_1#1$1", name2="avg_npc_655_1#1$1", focus=1)]
+[name="La cameriera Ailshie"]Signorina…
+[Character(name="avg_npc_663_1#1$1", name2="avg_npc_655_1#9$1", focus=2)]
+[name="Allerdale"]…Io da Londinium non me ne vado. E nemmeno tu, Ailshie: te lo proibisco.
+[Character(name="avg_npc_663_1#1$1", name2="avg_npc_655_1#9$1", focus=2)]
+[name="Allerdale"]Lo dirò a papà—
+[Character(name="avg_npc_663_1#1$1", name2="avg_npc_655_1#1$1", focus=2)]
+[name="Allerdale"]Questa è casa mia. Come ha fatto ogni Cumberland prima di me, la erediterò e la proteggerò, fino all'ultimo dei miei giorni.
+[Character(name="avg_npc_663_1#1$1", name2="avg_npc_655_1#9$1", focus=2)]
+[name="Allerdale"]Lo giuro.
+[Dialog]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=2)]
+[Character]
+[Image]

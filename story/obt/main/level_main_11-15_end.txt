@@ -1,0 +1,469 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="32_g6_controltower_street",screenadapt="showall")]
+[Delay(time=1)]
+[playMusic(intro="$escape_intro", key="$escape_loop", volume=0)]
+[musicvolume(volume=0.4, fadetime=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[Character(name="avg_npc_411_1#4$1",fadetime=0.7,block=true)]
+[Delay(time=0.7)]
+[name="Closure"]Dottore! Dobbiamo portare via Amiya subito da qui!
+[Dialog]
+[Character(name="avg_npc_411_1#4$1",focus=-1)]
+[Decision(options="……", values="1")]
+[Predicate(references="1")]
+[Character(name="avg_npc_411_1#4$1")]
+[name="Closure"]Quello è Theresis… Shining da sola non riuscirà a trattenerlo a lungo!
+[name="Closure"]Il drone—
+[Dialog]
+[Character(name="avg_npc_411_1#4$1",focus=-1)]
+[PlaySound(key="$d_avg_drone", volume=1)]
+[delay(time=2)]
+[Character(name="avg_npc_411_1#11$1")]
+[name="Closure"]Afferra il cavo, Dottore, andiamo più lontano che possiamo!
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Background(image="21_G7_decisivebattlealley_d",screenadapt="showall")]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[PlaySound(key="$d_gen_soldiersrun", volume=1)]
+[Character(name="avg_npc_419_1#1$1",name2="avg_npc_419_1#1$1",fadetime=1,block=true)]
+[Delay(time=2)]
+[Character(name="avg_npc_411_1#4$1")]
+[name="Closure"]Haah… haah… coff coff coff…
+[Character(name="avg_npc_411_1#11$1")]
+[name="Closure"]Se proprio non c'è altro da fare, mi butto addosso a loro e me la gioco fino in fondo.
+[Character(name="avg_npc_411_1#12$1")]
+[multiline(name="Closure")]Neanche a me piace combattere.
+[Character(name="avg_npc_411_1#11$1")]
+[multiline(name="Closure")]Però… Theresa mi ha tirata fuori da quella soffitta. Amiya e Kal'tsit mi hanno fatto capire quanta responsabilità comporta questo lavoro.
+[name="Closure"]In fin dei conti… sono una Vampira anch'io.
+[name="Closure"]Per voi… io…
+[Character(name="avg_4072_ironmn_1#6$1")]
+[name="Feist"]Signorina Closure, di qua!
+[Character(name="avg_npc_411_1#5$1")]
+[name="Closure"]Eh?
+[Character(name="avg_4072_ironmn_1#6$1")]
+[name="Feist"]È ora di correre, Dottore: ho già fissato il cavo, dammi la mano!
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Background(image="32_g6_controltower_street",screenadapt="showall")]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=0.5)]
+[PlaySound(key="$e_skill_skulsrsword", volume=0.4)]
+[CameraShake(duration=0.5, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[delay(time=1)]
+[PlaySound(key="$d_avg_originiumcastshort", volume=0.9)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.4, block=true)]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=2, block=true)]
+[delay(time=1)]
+La spada lunga si pianta nel terreno, e un bagliore si propaga in un istante.
+Tutti sentono il tempo fermarsi per un attimo.
+[Dialog]
+[character(name="avg_npc_062")]
+[name="Theresis"]…La stregoneria dei Confessarii.
+[Character(name="avg_npc_404_1#6$1")]
+[name="Manfred"]Generale!
+[name="Manfred"]La signora Kal'tsit…
+[character(name="avg_npc_062")]
+[name="Theresis"]Questa sua vita sta giungendo alla fine.
+[Character(name="avg_npc_404_1#1$1")]
+[name="Manfred"]Anche la Cautus di Rhodes Island è stata tratta in salvo. Il Sovrano dei Vampiri sta inseguendo il Banshee e Ascalon.
+[character(name="avg_npc_062")]
+[name="Theresis"]E come va dalla parte di Theresa?
+[Character(name="avg_npc_404_1#1$1")]
+[name="Manfred"]Generale, ho appena ricevuto il segnale di Sua Altezza.
+[name="Manfred"]È tutto pronto.
+[character(name="avg_npc_062")]
+[name="Theresis"]Bene.
+[Dialog]
+[Character]
+Il Reggente alza lo sguardo verso il cielo coperto di nubi cupe e verso le alte mura in lontananza.
+Al di là delle alte mura c'è il campo di battaglia che sta davvero a cuore ai Sarkaz.
+[Dialog]
+[character(name="avg_npc_062",fadetime=0.5)]
+[delay(time=1)]
+[name="Theresis"]Allora, è ora di cominciare.
+[Dialog]
+[stopmusic(fadetime=1.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Background(image="32_g9_kingrest",screenadapt="showall")]
+[delay(time=1)]
+[PlayMusic(key="$calm_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[Character(name="avg_npc_407_1#1$2",name2="avg_npc_397_1#1$1",fadetime=1,block=true)]
+[delay(time=1)]
+[Character(name="avg_npc_407_1#1$2",name2="avg_npc_397_1#1$1",focus=2)]
+[name="Allerdale"]…Sei pronta?
+[Character(name="avg_npc_407_1#1$2",name2="avg_npc_397_1#1$1",focus=1)]
+[name="Siege"]Non c'è niente a cui prepararsi.
+[Character(name="avg_npc_407_1#1$2",name2="avg_npc_397_1#1$1",focus=2)]
+[name="Allerdale"]Già, finalmente siamo arrivate fin qui.
+[name="Allerdale"]Vina, io devo—
+[name="Allerdale"]Noi dobbiamo essere testimoni di tutto questo.
+[musicvolume(volume=0.2, fadetime=1)]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Delay(time=1)]
+[Background(image="32_g10_kingrestcore",screenadapt="showall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[musicvolume(volume=0.4, fadetime=1)]
+In fondo allo spazio sotterraneo tace un edificio nero, che racchiude strutture sofisticate e complesse.
+Qui, generazione dopo generazione, si sono riunite le menti più brillanti di Victoria, che hanno messo tutte le loro energie nel costruire ogni cosa.
+Soltanto per custodirvi quella spada.
+[dialog]
+[Background(screenadapt="showall", image="32_g10_kingrestcore",x=100, y=0, xScale=1.3, yScale=1.3,fadetime=1)]
+[Blocker(a=1, r=1, g=1, b=1,  block=true, image = "blocker_movi", fadetime=1)]
+[backgroundTween(xFrom=100, yFrom=0, xTo=-100, yTo=0, xScaleFrom=1.3, yScaleFrom=1.3, xScaleTo=1.3, yScaleTo=1.3, duration=20, block=false)]
+Gli eroi capaci di impugnarla per fendere le Catastrofi sono troppo rari: e allora sia l'ingegno umano ad alzare questo scudo contro la tempesta.
+Queste strutture, e l'intero edificio, sono nati per questo.
+Le voci tornano a farsi sentire.
+I richiami non sono più incalzanti, né acuti, e non c'è più traccia di esortazioni o istigazioni.
+Al loro posto, avverte una sorta di quiete stanca.
+Sì, è già stata qui. Molto prima che i suoi ricordi prendessero forma, qualcuno l'aveva guidata fin qui.
+Proprio come allora, in questo momento sa dove deve andare e che cosa deve prendere.
+È lì, piantata dritta al centro della stanza: nessuno la sorveglia, nulla la protegge, così comune da sembrare un minuscolo soprammobile dell'intero edificio.
+[Dialog]
+[musicvolume(volume=0.2, fadetime=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Background]
+[Image]
+[delay(time=1)]
+[Image(image="32_i10",screenadapt="coverall")]
+[ImageTween(xFrom=0, yFrom=-50, xTo=0, yTo=100, xScaleFrom=1.7, yScaleFrom=1.7, xScaleTo=1.7, yScaleTo=1.7, duration=15, block=false)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[musicvolume(volume=0.4, fadetime=1)]
+Il Respiro dei Re.
+Sono passati mille anni, è stata forgiata da capo più volte, eppure è sempre rimasta lì.
+Siege tende la mano verso di essa.
+Fantasmi in frantumi riempiono tutto lo spazio: ondeggiano, vibrano all'unisono.
+Alexandrina. Alexandrina Vina Victoria. Le sussurrano all'orecchio il suo nome e il suo cognome, più e più volte.
+[Dialog]
+[Image(image="32_i10",screenadapt="coverall",fadetime=2)]
+Tocca la spada.
+I frammenti del passato le attraversano il corpo, e un boato le esplode nel profondo della mente.
+All'improvviso capisce.
+Quelle immagini, quelle voci: la loro origine è lei stessa.
+Sono le sue esitazioni, i suoi dubbi, i suoi rimpianti, la sua nostalgia.
+Sono le cose che ha dimenticato, e quelle che ha voluto dimenticare.
+Una mano gigantesca la solleva; sotto di lei Londinium si alza in piedi e la porta attraverso le terre di Victoria.
+Le terre che lei e i suoi compagni hanno percorso.
+Innumerevoli voci si sovrappongono.
+Victoria. Victoria.
+Questa è Victoria.
+Questa è la sua Victoria.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character]
+[Background]
+[Image]
+[delay(time=1)]
+[Background(image="bg_black",screenadapt="showall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Subtitle(text="“Vina, Vina.”", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[subtitle]
+[delay(time=1)]
+Una raffica di richiami le giunge all'orecchio.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character]
+[Background(image="32_g10_kingrestcore",screenadapt="showall")]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[Character(name="avg_npc_407_1#1$2",fadetime=1,block=true)]
+[Delay(time=1.5)]
+[name="Siege"]——
+[Dialog]
+[Character]
+Siege apre gli occhi: niente più allucinazioni, niente più ondate. Il Respiro dei Re, simbolo della sovranità di Victoria, è stretto nella sua mano.
+Non sembra speciale come nelle leggende: non è enorme, e non ha decorazioni vistose.
+Sembra soltanto una spada qualunque.
+[Dialog]
+[Character(name="avg_npc_397_1#1$1")]
+[name="Allerdale"]Vina, hai in mano il Respiro dei Re.
+[Character(name="avg_npc_407_1#1$2")]
+[name="Siege"]È più… leggera di quanto pensassi.
+[Character(name="avg_npc_407_1#9$2")]
+[multiline(name="Siege")] Andiamo, è ora di tornare a casa.
+[Character(name="avg_npc_407_1#8$2")]
+[multiline(name="Siege",end=true)] Noi—
+[Dialog]
+[Character(fadetime=0.3)]
+Siege vorrebbe voltarsi, per sentire insieme ai suoi amici il calore di quella spada.
+[Dialog]
+[stopmusic(fadetime=1.5)]
+[PlaySound(key="$d_avg_unsheathe",volume=0.5)]
+[delay(time=2)]
+[Character(name="avg_npc_397_1#5$1",fadetime=0.5)]
+[name="Allerdale"]…Non voltarti.
+[Dialog]
+[Character]
+Ma una lama ancora più fredda le si posa sul fianco.
+[Dialog]
+[Character(name="avg_npc_407_1#1$2")]
+[name="Siege"]…Allerdale.
+[playMusic(intro="$loneliness_intro", key="$loneliness_loop", volume=0.4)]
+[Character(name="avg_npc_397_1#5$1")]
+[name="Allerdale"]Non voltarti! Ti prego, non voltarti.
+[name="Allerdale"]…Dammi quella spada.
+[Character(name="avg_npc_407_1#2$2")]
+[name="Siege"]……
+[Character(name="avg_npc_397_1#7$1")]
+[name="Allerdale"]Altezza Alexandrina, mi dispiace, mi dispiace davvero… davvero tantissimo.
+[name="Allerdale"]Devo…
+[Character(name="avg_npc_397_1#5$1")]
+[name="Allerdale"]……
+[Character(name="avg_npc_397_1#7$1")]
+[name="Allerdale"]Non ho altra scelta.
+[Dialog]
+[Character]
+La voce di Allerdale è calma come l'acqua, ma vi si condensa una tristezza immensa e risoluta.
+D'improvviso a Siege tornano in mente quelle “memorie” che Morgan aveva scritto per scherzo, appena una manciata di pagine.
+Frasi costruite alla buona, parole tutt'altro che eleganti.
+La storia cominciava con una rissa inventata di sana pianta. Finita la battaglia, tutti tornavano al covo, e l'Allerdale del racconto si metteva ai fornelli e preparava per tutti una pentola di stufato alla panna.
+Sorride piano tra sé: Allerdale lo stufato l'aveva cucinato davvero, ma la parte che le memorie hanno omesso è che…
+…il sapore non era granché.
+[Dialog]
+[Character(name="avg_npc_396_1#7$1")]
+[name="Dagda"]Siege!
+[Dialog]
+[Character(name="char_empty", name2="char_empty")]
+[PlaySound(key="$rungeneral", volume=1)]
+[characteraction(name="left", type="move", xpos=-500, fadetime=0, block=true)]
+[delay(time=0.15)]
+[Character(name="avg_npc_396_1#7$1", name2="char_empty",fadetime=2)]
+[characteraction(name="left", type="move", xpos=600, fadetime=0.8, block=false)]
+[delay(time=1)]
+[characteraction(name="left", type="jump", times=1,power=10,xpos=-100, fadetime=0.4, block=false)]
+[PlaySound(key="$d_avg_runstop")]
+[delay(time=0.6)]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Dagda"]Ugh—!
+[Character(name="avg_npc_396_1#5$1", name2="avg_4062_totter_1#1$1",fadetime=1)]
+[PlaySound(key="$d_avg_swordexsheath", volume=1)]
+[Delay(time=1)]
+[Character(name="avg_npc_396_1#5$1", name2="avg_4062_totter_1#1$1",focus=2)]
+[name="Totter"]…Ferma.
+[dialog]
+[character]
+[delay(time=1)]
+[PlaySound(key="$d_gen_soldiersrun", volume=1)]
+[Character(name="avg_npc_399_1#1$1",enter="left",name2="avg_npc_399_1#1$1",enter2="right",fadetime=1.5,block=true)]
+[Delay(time=2)]
+[Character(name="avg_npc_396_1#5$1", name2="avg_4062_totter_1#1$1",focus=1)]
+[name="Dagda"]Anche tu… anche voi…
+[Character(name="avg_npc_396_1#5$1", name2="avg_4062_totter_1#2$1",focus=2)]
+[name="Totter"]Non voglio farti del male, signorina cavaliere.
+[name="Totter"]Ma devo saldare un vecchio debito.
+[name="Totter"]Il nostro incarico è aiutare la signorina Allerdale a portare via questa spada dal Mausoleo dei Re.
+[Character(name="avg_npc_396_1#5$1", name2="avg_4062_totter_1#9$1",focus=2)]
+[name="Totter"]Tsk, finito questo lavoro potrò andare in pensione.
+[name="Totter"]…È una tentazione davvero forte.
+[Character(name="avg_npc_396_1#9$1", name2="avg_4062_totter_1#9$1",focus=1)]
+[name="Dagda"]……
+[Character(name="avg_npc_396_1#1$1", name2="avg_4062_totter_1#9$1",focus=1)]
+[name="Dagda"]Mercenario, abbiamo appena pianto insieme degli eroi morti per un tradimento.
+[name="Dagda"]Pensavo che tu potessi capire.
+[name="Dagda"]Alla fine non sei diverso da loro.
+[Character(name="avg_npc_396_1#7$1", name2="avg_4062_totter_1#9$1",focus=1)]
+[name="Dagda"]Mi vergogno… di aver voluto, anche solo per un istante, fidarmi di te.
+[Character(name="avg_npc_396_1#7$1", name2="avg_4062_totter_1#1$1",focus=2)]
+[name="Totter"]Ragazzina, ne abbiamo parlato poco fa: “vivere è difficile”.
+[name="Totter"]Mi dispiace. Spero che sopravviveremo tutti, e farò del mio meglio perché ce la facciamo tutti.
+[Character(name="avg_npc_396_1#7$1", name2="avg_4062_totter_1#11$1",focus=2)]
+[name="Totter"]Siamo uguali, noi due: siamo entrambi… persone che i compagni hanno spinto lontano dalla morte.
+[name="Totter"]Ma purtroppo, questa volta, le nostre strade non sono le stesse.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character]
+[Background(image="32_g10_kingrestcore",screenadapt="showall")]
+[delay(time=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=0.5)]
+[Character(name="avg_npc_407_1#5$2",name2="avg_npc_397_1#1$1",focus=1)]
+[name="Siege"]Allerdale…
+[Character(name="avg_npc_407_1#5$2",name2="avg_npc_397_1#1$1",focus=2)]
+[name="Allerdale"]Altezza Alexandrina.
+[name="Allerdale"]Per la tua sicurezza, ti prego, dammi il Respiro dei Re.
+[Character(name="avg_npc_407_1#5$2",name2="avg_npc_397_1#1$1",focus=1)]
+[name="Siege"]……
+[Character(name="avg_npc_407_1#1$2",name2="avg_npc_397_1#1$1",focus=1)]
+[name="Siege"]È l'unico modo?
+[Character(name="avg_npc_407_1#1$2",name2="avg_npc_397_1#5$1",focus=2)]
+[name="Allerdale"]Ho tradito la tua fiducia, non ho niente da dire.
+[name="Allerdale"]Puoi ammonirmi, puoi rimproverarmi, puoi provare ad abbattermi: accetterò tutto.
+[Character(name="avg_npc_407_1#1$2",name2="avg_npc_397_1#1$1",focus=2)]
+[name="Allerdale"]Ma me ne andrò con questa spada.
+[name="Allerdale"]È la mia… “missione” a Londinium.
+[Character(name="avg_npc_407_1#1$2",name2="avg_npc_397_1#1$1",focus=1)]
+[name="Siege"]…Hai detto tu che il Respiro dei Re può proteggere Londinium dalla tempesta.
+[Character(name="avg_npc_407_1#1$2",name2="avg_npc_397_1#1$1",focus=2)]
+[name="Allerdale"]Nemmeno io voglio trascinare Londinium nell'abisso. Stai tranquilla, questa spada non finirà nelle mani dei Sarkaz.
+[Character(name="avg_npc_407_1#6$2",name2="avg_npc_397_1#1$1",focus=1)]
+[name="Siege"]Allora sarà una carta in mano ai granduchi.
+[Character(name="avg_npc_407_1#6$2",name2="avg_npc_397_1#5$1",focus=2)]
+[name="Allerdale"]……
+[Character(name="avg_npc_407_1#6$2",name2="avg_npc_397_1#5$1",focus=1)]
+[name="Siege"]Allerdale, chi ti manovra vuole usare l'esistenza del Respiro dei Re per costringere gli altri duchi a schierarsi dalla sua parte.
+[name="Siege"]Non gli importa davvero di difendere Victoria.
+[name="Siege"]Noi, invece… abbiamo una forza limitata, ma siamo dentro a tutto questo.
+[name="Siege"]Insieme agli umiliati e offesi.
+[Character(name="avg_npc_407_1#6$2",name2="avg_npc_397_1#1$1",focus=2)]
+[name="Allerdale"]Lo so benissimo.
+[name="Allerdale"]So benissimo quali sono i suoi scopi, ma non mi riguardano.
+[name="Allerdale"]Io mi limito a eseguire, mi interessa solo… quello che posso controllare.
+[Character(name="avg_npc_407_1#10$2",name2="avg_npc_397_1#1$1",focus=1)]
+[name="Siege"]E il Corpo di Autosalvezza?
+[name="Siege"]L'hai fondato tu insieme a Clovisia, l'hai protetto con il tuo onore.
+[Character(name="avg_npc_407_1#10$2",name2="avg_npc_397_1#5$1",focus=2)]
+[name="Allerdale"]Io non ho onore.
+[Character(name="avg_npc_407_1#10$2",name2="avg_npc_397_1#5$1",focus=1)]
+[name="Siege"]Allora l'hai protetto con la tua vita.
+[name="Siege"]Se te ne vai così, cosa dovrei dire ai combattenti del Corpo di Autosalvezza?
+[Character(name="avg_npc_407_1#10$2",name2="avg_npc_397_1#5$1",focus=2)]
+[name="Allerdale"]…Se ne occuperà Clovisia.
+[name="Allerdale"]Non ho più la forza di preoccuparmi di cosa pensano di me.
+[Character(name="avg_npc_407_1#6$2",name2="avg_npc_397_1#5$1",focus=1)]
+[name="Siege"]……
+[name="Siege"]Allerdale, dici che ti interessa solo quello che puoi controllare.
+[name="Siege"]Non stai dando troppo poco valore a quello che hai già?
+[Character(name="avg_npc_407_1#6$2",name2="avg_npc_397_1#3$1",focus=2)]
+[name="Allerdale"]Quando sai che perderlo è solo questione di tempo, che cosa puoi avere il coraggio di possedere?
+[name="Allerdale"]Quando quello che tutti rispettano e in cui tutti confidano non è altro che una maschera, che cosa puoi avere il coraggio di mostrare?
+[name="Allerdale"]Quando scopri che la strada che hai preso, fin dall'inizio, poteva portare soltanto qui, a che cosa puoi ancora aggrapparti?
+[Character(name="avg_npc_407_1#6$2",name2="avg_npc_397_1#7$1",focus=2)]
+[name="Allerdale"]Questo non è nemmeno il risultato di una mia scelta…
+[name="Allerdale"]Sono soltanto arrivata fin qui, Vina. Quando me ne sono accorta, il destino mi ci aveva già spinta.
+[Character(name="avg_npc_407_1#6$2",name2="avg_npc_397_1#5$1",focus=2)]
+[name="Allerdale"]Fin dall'inizio, non avremmo mai potuto camminare davvero insieme.
+[name="Allerdale"]……
+[Character(name="avg_npc_407_1#1$2",name2="avg_npc_397_1#5$1",focus=1)]
+[name="Siege"]Ci siamo conosciute da piccole, vero?
+[Character(name="avg_npc_407_1#1$2",name2="avg_npc_397_1#5$1",focus=2)]
+[name="Allerdale"]……
+[Character(name="avg_npc_407_1#1$2",name2="avg_npc_397_1#5$1",focus=1)]
+[name="Siege"]Nella residenza del duca di Cumberland.
+[Character(name="avg_npc_407_1#1$2",name2="avg_npc_397_1#5$1",focus=2)]
+[name="Allerdale"]Pensavo che te ne fossi dimenticata.
+[Character(name="avg_npc_407_1#1$2",name2="avg_npc_397_1#5$1",focus=1)]
+[name="Siege"]Quasi… Allora ero con Gawain.
+[Character(name="avg_npc_407_1#1$2",name2="avg_npc_397_1#2$1",focus=2)]
+[name="Allerdale"]Allora quella creatura simile al sole mi disse che un giorno ci saremmo incontrate di nuovo.
+[name="Allerdale"]Ma nemmeno lui poteva immaginare che sarebbe finita così.
+[Character(name="avg_npc_407_1#1$2",name2="avg_npc_397_1#1$1",focus=2)]
+[name="Allerdale"]Vina, tu non mi darai la spada.
+[name="Allerdale"]E allora brandiscila. Possiamo solo essere testimoni…
+[Character(name="avg_npc_407_1#8$2",name2="avg_npc_397_1#1$1",focus=1)]
+[name="Siege"]Allerdale.
+[name="Siege"]Ti ricordi la mia promessa?
+[Character(name="avg_npc_407_1#8$2",name2="avg_npc_397_1#3$1",focus=2)]
+[name="Allerdale"]Basta! Non dire altro!
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character]
+[musicvolume(volume=0.2, fadetime=1)]
+[Delay(time=2)]
+[Background(image="32_g11_victoriaroom_n",screenadapt="coverall")]
+[CameraEffect(effect="Grayscale", amount=0.8, keep=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[Character(name="avg_npc_407_1#10$1", name2="avg_npc_397_1#1$1", focus=2)]
+[multiline(name="Allerdale")]Non dovrei portare il peso di niente, farei solo da mente del gruppo…
+[Character(name="avg_npc_407_1#10$1", name2="avg_npc_397_1#5$1", focus=2)]
+[multiline(name="Allerdale")]…Scusa, dimenticavo che la mente ce l'hai già: Morgan.
+[Character(name="avg_npc_407_1#10$1", name2="avg_npc_397_1#8$1", focus=2)]
+[multiline(name="Allerdale",end=true)]Allora mi accontenterò di fare la teppista.
+[Character(name="avg_npc_407_1#10$1", name2="avg_npc_397_1#10$1", focus=2)]
+[name="Allerdale"]Andremo insieme a far saltare un accampamento sarkaz: tu appicchi il fuoco, e quando il fumo è abbastanza fitto io mi intrufolo dentro e prendo a calci nel sedere il loro comandante.
+[Character(name="avg_npc_407_1#8$1", name2="avg_npc_397_1#10$1", focus=1)]
+[name="Siege"]……
+[Character(name="avg_npc_407_1#8$1", name2="avg_npc_397_1#7$1", focus=2)]
+[name="Allerdale"]Scherzavo.
+[Character(name="avg_npc_407_1#1$1", name2="avg_npc_397_1#7$1", focus=1)]
+[name="Siege"]Lo so.
+[Character(name="avg_npc_407_1#1$1", name2="avg_npc_397_1#5$1", focus=2)]
+[name="Allerdale"]Posso solo percorrere fino in fondo una strada già tracciata, Vina.
+[Character(name="avg_npc_407_1#1$1", name2="avg_npc_397_1#5$1", focus=1)]
+[name="Siege"]Perché dici così? Sei ancora con noi, e la banda Glasgow ha ancora un sacco di storie nuove da vivere.
+[Character(name="avg_npc_407_1#1$1", name2="avg_npc_397_1#4$1", focus=2)]
+[name="Allerdale"]Vuoi dire che…
+[Character(name="avg_npc_407_1#3$1", name2="avg_npc_397_1#4$1", focus=1)]
+[name="Siege"]Accetto.
+[Character(name="avg_npc_407_1#3$1", name2="avg_npc_397_1#4$1", focus=1)]
+[name="Siege"]Mi assicurerò che, dopo aver preso a calci nel sedere il loro comandante, tu torni sana e salva.
+[Character(name="avg_npc_407_1#3$1", name2="avg_npc_397_1#4$1", focus=1)]
+[name="Siege"]È una promessa.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]
+[CameraEffect(effect="Grayscale", fadetime=0, amount=0, block=true)]
+[Background(image="32_g10_kingrestcore",screenadapt="coverall")]
+[Character(name="avg_npc_407_1#8$2",name2="avg_npc_397_1#6$1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[musicvolume(volume=0.4, fadetime=1)]
+[Delay(time=1)]
+[Character(name="avg_npc_407_1#8$2",name2="avg_npc_397_1#6$1",focus=1)]
+[name="Siege"]Nemmeno adesso è uno scherzo.
+[name="Siege"]Torneremo tutti, sani e salvi.
+[Character(name="avg_npc_407_1#8$2",name2="avg_npc_397_1#6$1",focus=2)]
+[name="Allerdale"]——
+[Dialog]
+[Character]
+[Delay(time=0.2)]
+[stopmusic(fadetime=0.5)]
+[PlaySound(key="$d_avg_steamrelease", volume=0.3)]
+[CameraShake(duration=1.5, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Delay(time=1.5)]
+Un suono rompe lo stallo.
+È un'allucinazione?
+Siege si guarda intorno. Le enormi statue restano immobili nell'ombra, e i cadaveri dei Sarkaz sparsi a terra non danno alcun segno di tornare in vita.
+[Dialog]
+[Delay(time=0.5)]
+[PlaySound(key="$d_avg_steamrelease", volume=0.3)]
+[PlaySound(key="$d_avg_steamrelease", volume=0.5, loop=false, channel="knight1",delay=1.5)]
+[PlaySound(key="$d_avg_steamrelease", volume=0.7, loop=false, channel="knight2",delay=2.5)]
+[CameraShake(duration=1.5, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Delay(time=1)]
+Ancora.
+Qui vicino, proprio davanti a lei.
+Gli sbuffi di vapore si fanno sempre più frequenti.
+Sempre più forti, il ritmo sempre più netto, finché non riempiono l'intera caverna sotterranea.
+[Dialog]
+[Character(name="avg_npc_396_1#5$1")]
+[name="Dagda"]Quello… quello cos'è?!
+[Dialog]
+[Character]
+[PlaySound(key="$d_gen_heartbeat", channel="hb",volume=0.8)]
+[stopsound(channel="hb",fadetime=1.5)]
+Il cuore di Allerdale sussulta all'improvviso.
+Lo sente.
+Il presagio del destino, che torna di nuovo a risuonare, crudele.
+[Dialog]
+[stopmusic(fadetime=3)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=3, block=true)]
+[Character]
+[Image]

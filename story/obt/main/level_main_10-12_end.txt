@@ -1,0 +1,485 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]10-end
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[stopmusic]
+[Dialog]
+[Background(image="27_g4_giantwall",screenadapt="coverall")]
+[Delay(time=1)]
+[PlayMusic(intro="$nervous_intro", key="$nervous_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[character(name="avg_npc_404_1#2$1",fadetime=1.5)]
+[delay(time=2)]
+[name="Manfred"]Le strade sono state ripulite?
+[character(name="avg_npc_419_1#1$1")]
+[name="Guerriero sarkaz"]Sì, generale: ci siamo occupati di tutti quelli sulla lista che ci è stata data.
+[name="Guerriero sarkaz"]E chi cercava di scappare verso altre zone o fuori città, come aveva ordinato lei, l'abbiamo fermato.
+[name="Guerriero sarkaz"]Solo che qualcuno ci è sfuggito… e a quanto pare i soldati mandati a prenderli si sono imbattuti di nuovo in quel Sarkaz di Rhodes Island di ieri.
+[character(name="avg_npc_404_1#7$1")]
+[name="Manfred"]…Lasciamoli pure rintanare sottoterra.
+[character(name="avg_npc_404_1#9$1")]
+[name="Manfred"]Così sarà più facile sbarazzarci di tutti loro in un colpo solo.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[Background(image="27_g6_hideout",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[character(name="avg_npc_401_1#4$1",fadetime=1.5)]
+[delay(time=2)]
+[name="Clovisia"]…Diversi punti di contatto in superficie attaccati nello stesso momento?
+[name="Clovisia"]E i nostri messaggeri? Fermati anche loro?
+[character(name="avg_npc_401_1#6$1")]
+[name="Clovisia"]……
+[character(name="avg_npc_401_1#9$1")]
+[name="Clovisia"]Dottore, vorrei sentire il tuo parere.
+[dialog]
+[character(name="avg_npc_401_1#9$1", focus=-1)]
+[Decision(options="Rhodes Island non sa dove si trovino i punti di contatto in superficie del Corpo di Autosalvezza.", values="1")]
+[Predicate(references="1")]
+[character(name="avg_npc_401_1#6$1")]
+[name="Clovisia"]Gli unici a conoscere tutti i punti di contatto in superficie sono i nostri combattenti.
+[dialog]
+[character(name="avg_npc_401_1#6$1", focus=-1)]
+[Decision(options="Ieri, sulla via del ritorno, il nemico ci è stato sempre alle calcagna.", values="1")]
+[Predicate(references="1")]
+[character(name="avg_npc_401_1#6$1")]
+[name="Clovisia"]Allora il seme della crisi è stato piantato già ieri notte…
+[character(name="avg_npc_401_1#8$1")]
+[name="Clovisia"]Ma io non voglio dubitare dei nostri combattenti.
+[character(name="avg_npc_401_1#6$1")]
+[name="Clovisia"]Non tradirebbero mai i loro fratelli e le loro sorelle.
+[dialog]
+[character(name="avg_npc_401_1#6$1", focus=-1)]
+[Decision(options="Chi comanda deve rispondere di tutta la squadra.;Non possiamo scartare nessuna ipotesi.", values="1;2")]
+[Predicate(references="1;2")]
+[Decision(options="Quanti sono i combattenti salvati dalla fabbrica?", values="1")]
+[Predicate(references="1")]
+[character(name="avg_npc_401_1#6$1")]
+[name="Clovisia"]Con Heidi sono tornate dodici persone.
+[name="Clovisia"]Di queste dodici, nove ci fornivano informazioni solo di tanto in tanto.
+[name="Clovisia"]Le altre tre ci hanno aiutato a trasportare rifornimenti, quindi potrebbero davvero conoscere la posizione di alcuni punti di contatto.
+[dialog]
+[character(name="avg_npc_401_1#6$1", focus=-1)]
+[Decision(options="Quanti combattenti sono ancora nelle mani dei Sarkaz?", values="1")]
+[Predicate(references="1")]
+[character(name="avg_npc_401_1#7$1")]
+[name="Clovisia"]…Ancora molti.
+[name="Clovisia"]Dottore, lo sai meglio di me quanto sia stata difficile l'operazione di ieri. Per quanto vorrei salvarli tutti, devo ammettere che il Corpo di Autosalvezza non è ancora abbastanza forte.
+[name="Clovisia"]Heidi ha fatto del suo meglio. Riuscire a salvarne così tanti è già andato oltre le mie aspettative.
+[dialog]
+[character(name="avg_npc_401_1#7$1", focus=-1)]
+[Decision(options="Quindi i Sarkaz non potevano sapere con certezza chi sarebbe stato salvato.;A meno che non abbiano tradito tutti.;Chi piazza una pedina vuole essere certo che serva allo scopo.", values="1;2;3")]
+[Predicate(references="1")]
+[character(name="avg_npc_401_1#7$1")]
+[name="Clovisia"]L'operazione di ieri notte era piena di incognite…
+[name="Clovisia"]Non credo che i Sarkaz potessero avere una simile certezza.
+[Predicate(references="2")]
+[character(name="avg_npc_401_1#6$1")]
+[name="Clovisia"]Questo è assolutamente impossibile.
+[Predicate(references="3")]
+[character(name="avg_npc_401_1#9$1")]
+[name="Clovisia"]Esatto.
+[name="Clovisia"]Il comandante dei Sarkaz non è stupido: troverà il modo di assicurarsi che il suo piano riesca.
+[Predicate(references="1;2;3")]
+[character(name="avg_npc_401_1#6$1")]
+[name="Clovisia"]Quindi, ammesso che tra i combattenti ci sia davvero un traditore…
+[name="Clovisia"]…dev'essere quello che avevamo più probabilità di salvare.
+[dialog]
+[character(name="avg_npc_401_1#6$1", focus=-1)]
+[Decision(options="Il campo si restringe parecchio.;Il sospettato principale è evidente.", values="1;2")]
+[Predicate(references="1;2")]
+[character(name="avg_npc_401_1#8$1")]
+[name="Clovisia"]Non voglio accusare alla leggera nessun combattente che ha versato il proprio sangue per la sua casa…
+[character(name="avg_npc_401_1#6$1")]
+[name="Clovisia"]Ci servono prove.
+[name="Clovisia"]Dottore, hai un piano?
+[dialog]
+[character(name="avg_npc_401_1#6$1", focus=-1)]
+[Decision(options="Chiama Feist e Rockrock, per favore.", values="1")]
+[Predicate(references="1")]
+[Decision(options="Andiamo a trovare i feriti, insieme.", values="1")]
+[Predicate(references="1")]
+[delay(time=1)]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character]
+[delay(time=1)]
+[Background(image="27_g7_subway",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[playsound(key="$d_gen_walk_n")]
+[character(name="avg_npc_402_1#3$1", name2="avg_4040_rockr_1#1$1",fadetime=1.5)]
+[delay(time=2)]
+[character(name="avg_npc_402_1#3$1", name2="avg_4040_rockr_1#1$1", focus=1)]
+[name="Feist"]……
+[character(name="avg_npc_402_1#3$1", name2="avg_4040_rockr_1#1$1", focus=2)]
+[name="Rockrock"]Perché non vai avanti? La comandante ha appena mandato a dire che Bill si sta svegliando.
+[character(name="avg_npc_402_1#3$1", name2="avg_4040_rockr_1#1$1", focus=1)]
+[name="Feist"]…Rockrock.
+[name="Feist"]Voglio andare dalla comandante a dirle che non farò più il caposquadra della squadra operativa.
+[character(name="avg_npc_402_1#3$1", name2="avg_4040_rockr_1#2$1", focus=2)]
+[name="Rockrock"]……
+[stopmusic(fadetime=1)]
+[dialog]
+[playsound(key="$bodyfalldown3")]
+[character(name="avg_npc_402_1#3$1", name2="avg_4040_rockr_1#12$1", focus=2)]
+[name="Rockrock"]Guarda qui.
+[character(name="avg_npc_402_1#5$1", name2="avg_4040_rockr_1#12$1", focus=1)]
+[name="Feist"]Dei pacchi? Cosa c'è dentro?
+[character(name="avg_npc_402_1#5$1", name2="avg_4040_rockr_1#2$1", focus=2)]
+[name="Rockrock"]Le cose di Johnny e Gabby. Ho messo da parte quello che va lasciato alle loro famiglie.
+[character(name="avg_npc_402_1#5$1", name2="avg_4040_rockr_1#8$1", focus=2)]
+[name="Rockrock"]Il resto sono attrezzi, armi ed equipaggiamento. Se proprio… non riesci a lasciarli andare, scegline qualcuno che possa servire e lavoralo per bene, così continueranno a combattere al nostro fianco.
+[character(name="avg_npc_402_1#2$1", name2="avg_4040_rockr_1#8$1", focus=1)]
+[name="Feist"]……
+[character(name="avg_npc_402_1#1$1", name2="avg_4040_rockr_1#8$1", focus=1)]
+[name="Feist"]Ahah.
+[character(name="avg_npc_402_1#1$1", name2="avg_4040_rockr_1#8$1", focus=1)]
+[name="Feist"]A quanto pare la mia vice ha respinto le mie dimissioni… Allora andiamo, andiamo a trovare Bill insieme.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character]
+[delay(time=1)]
+[Background(image="27_g6_hideout",screenadapt="coverall")]
+[character(name="avg_npc_394_1#1$1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[name="Amiya"]Si è svegliato?
+[PlayMusic(intro="$suspenseful_intro", key="$suspenseful_loop", volume=0.4)]
+[character(name="avg_npc_403_1#3$1")]
+[name="Bill"]Ah, sei tu.
+[character(name="avg_npc_394_1#1$1")]
+[name="Amiya"]La signora Heidi si è dovuta allontanare per una faccenda: era lei a coordinare le cure dei feriti qui.
+[name="Amiya"]Aspetti… lei è della squadra del signor Feist. Si chiama Bill, giusto?
+[name="Amiya"]Signor Bill, vuole che vada a chiamare il signor Feist e la signorina Rockrock?
+[character(name="avg_npc_403_1#3$1")]
+[name="Bill"]No, non serve.
+[name="Bill"]Signorina Amiya, ho scelto di svegliarmi proprio adesso per parlare con te.
+[character(name="avg_npc_394_1#5$1")]
+[name="Amiya"]…Eh?
+[character(name="avg_npc_403_1#3$1")]
+[name="Bill"]Di te… mh, sono sempre stato curioso.
+[name="Bill"]Amiya di Rhodes Island…
+[name="Bill"]Perché si fidano tanto di te? Sei solo una Cautus adolescente.
+[character(name="avg_npc_394_1#5$1")]
+[name="Amiya"]Si riferisce… agli operatori di Rhodes Island?
+[character(name="avg_npc_394_1#8$1")]
+[name="Amiya"]Abbiamo affrontato tante cose insieme. Dice che si fidano di me, ed è vero, ma questa fiducia è reciproca.
+[name="Amiya"]Mi sembra che anche nel Corpo di Autosalvezza sia così. Anche lei si fida del signor Feist, della signorina Rockrock e di Clovisia, no?
+[character(name="avg_npc_403_1#3$1")]
+[name="Bill"]Eheh… fiducia reciproca? Anche quella deve nascere da qualcosa, e passare attraverso una lunga serie di prove difficili.
+[name="Bill"]Il tuo potere non viene dal sangue, e la tua posizione non è garantita dalla forza. Rispetto alla fiducia che ricevi, sei ancora troppo acerba.
+[character(name="avg_npc_394_1#2$1")]
+[name="Amiya"]…Signor Bill?
+[character(name="avg_npc_403_1#3$1")]
+[name="Bill"]In fondo ci hai pensato anche tu, vero? Ma non osi mostrarlo. La tua paura, le tue preoccupazioni, la tua ansia… tutto è soffocato sotto le responsabilità che ti hanno imposto.
+[character(name="avg_npc_394_1#2$1")]
+[name="Amiya"]Si preoccupa per me? Ha forse sentito la mia conversazione con la signora Heidi?
+[character(name="avg_npc_403_1#3$1")]
+[name="Bill"]Mh… forse. Ho sentito tutto.
+[character(name="avg_npc_394_1#3$1")]
+[name="Amiya"]La ringrazio per la premura, ma non sono d'accordo: queste responsabilità non me le ha imposte nessuno.
+[character(name="avg_npc_394_1#8$1")]
+[name="Amiya"]Gli operatori hanno delle aspettative su di me, e io voglio esserne all'altezza.
+[character(name="avg_npc_403_1#2$1")]
+[name="Bill"]Certo… certo. Vivi da sempre sotto i loro sguardi ardenti.
+[name="Bill"]Ma, Amiya… quando ti guardano, non staranno forse cercando, attraverso di te, un'altra anima, molto più segnata dal tempo?
+[character(name="avg_npc_394_1#7$1")]
+[name="Amiya"]……！
+[character(name="avg_npc_403_1#2$1")]
+[name="Bill"]Ciò in cui credi è davvero ciò in cui credi, oppure…
+[name="Bill"]…stai facendo un sogno che ti ha dato qualcun altro… e da cui non riesci a svegliarti, per quanto ti dibatta?
+[character(name="avg_npc_394_1#7$1")]
+[name="Amiya"]Signor Bill… no, tu non sei lui!
+[character(name="avg_npc_394_1#13$1")]
+[name="Amiya"]Chi sei, tu?
+[character(name="avg_npc_403_1#2$1")]
+[name="Bill"]No, questa domanda dovremmo fartela noi.
+[name="Bill"]Amiya… chi è davvero Amiya?
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character]
+[delay(time=1)]
+[Background(image="bg_black",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Subtitle(text="Amiya, ti piacciono le storie che ti racconto? Non ti tolgono il sonno? Non vorrei proprio che facessi brutti sogni.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Niente brutti sogni? Sei proprio una bambina dolce.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Già, anche se in tante cose sembriamo diversi, siamo tutti vite nate da questa terra.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Le storie che hai ascoltato sono leggende che mettono paura agli altri, ma sono anche la storia dei Sarkaz.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[subtitle]
+[delay(time=1)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character]
+[delay(time=1)]
+[Background(image="27_g6_hideout",screenadapt="coverall")]
+[character(name="avg_npc_394_1#7$1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[name="Amiya"]……
+[name="Amiya"]Devi andartene da qui.
+[character(name="avg_npc_403_1#2$1")]
+[name="Bill"]Vedo il fascio di energia che ti si raccoglie nel palmo. Non hai già capito chi sono? Perché non attacchi?
+[character(name="avg_npc_394_1#7$1")]
+[name="Amiya"]Non riesco a toccare le tue emozioni, “signor Bill”.
+[character(name="avg_npc_394_1#20$1")]
+[name="Amiya"]Ma… non percepisco nemmeno cattive intenzioni.
+[character(name="avg_npc_403_1#2$1")]
+[name="Bill"]Oh?
+[character(name="avg_npc_394_1#7$1")]
+[name="Amiya"]Potevi continuare a fingere di dormire. E invece sei venuto a dirmi tutte queste cose…
+[character(name="avg_npc_403_1#2$1")]
+[name="Bill"]Ah, te l'ho detto prima, no? Siamo molto curiosi di te.
+[name="Bill"]Se non fosse per te, non avremmo nessuna voglia di venire qui. Neanche Theresis può darci ordini.
+[character(name="avg_npc_394_1#7$1")]
+[name="Amiya"]Qualunque sia il tuo scopo… questo è crudele.
+[character(name="avg_npc_403_1#2$1")]
+[name="Bill"]Crudele…
+[name="Bill"]Ti riferisci al volto che stiamo usando?
+[character(name="avg_npc_394_1#20$1")]
+[name="Amiya"]Per questo devo chiederti di andartene.
+[CameraShake(duration=4, xstrength=10, ystrength=8, vibrato=20, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.2, block=true)]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0.25, block=true)]
+[PlaySound(key="$p_skill_spiritexplo", volume=1)]
+[Blocker(a=0.8, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[Blocker(a=0, r=1, g=1, b=1, fadetime=0.4, block=true)]
+[Blocker(a=0.8, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[Blocker(a=0, r=1, g=1, b=1, fadetime=0.5, block=true)]
+[CameraShake(duration=1, xstrength=8, ystrength=6, vibrato=30, randomness=90, fadeout=true, block=false)]
+Linee nere sgorgano di nuovo dal suo palmo e tessono una rete attorno all'uomo con la divisa del Corpo di Autosalvezza.
+Una di esse si condensa in una lama senza luce, e gli si posa contro la gola.
+[character(name="avg_npc_403_1#2$1")]
+[name="Bill"]Che minaccia… gentile, davvero.
+[name="Bill"]Amiya, te l'avranno detto in tanti, no?
+[name="Bill"]Le somigli davvero tanto.
+[character(name="avg_npc_394_1#7$1")]
+[name="Amiya"]Ti prego, smettila di dire queste cose.
+[character(name="avg_npc_403_1#2$1")]
+[name="Bill"]Peccato, sei ancora troppo acerba…
+[name="Bill"]Prima di attaccare, avresti dovuto dare un'occhiata alle tue spalle.
+[dialog]
+[character]
+[playsound(key="$d_gen_walk_n")]
+[character(name="avg_npc_402_1#6$1", name2="avg_4040_rockr_1#4$1",fadetime=1.2)]
+[delay(time=2)]
+[character(name="avg_npc_402_1#10$1")]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Feist"]…Signorina Amiya?!
+[name="Feist"]Tu… tu… vuoi uccidere il vecchio Bill?
+[character(name="avg_npc_394_1#2$1")]
+[name="Amiya"]No, non è così…
+[character(name="avg_npc_402_1#6$1")]
+[name="Feist"]……
+[dialog]
+[character]
+[playsound(key="$d_gen_walk_n")]
+[character(name="avg_npc_401_1#6$1",fadetime=1.5)]
+[delay(time=2)]
+[name="Clovisia"]Dottore, non mi hai chiesto di portare qui della gente solo perché vedessi questa scena, vero?
+[dialog]
+[character(name="avg_npc_401_1#6$1",focus=-1)]
+[Decision(options="Volevo vedere anch'io chi avrebbe attaccato.;Hai già visto il “traditore”.", values="1;2")]
+[Predicate(references="1;2")]
+[character(name="avg_npc_401_1#6$1")]
+[name="Clovisia"]Di certo non intendi Amiya. Allora, Bill?
+[character(name="avg_npc_403_1#2$1")]
+[name="Bill"]Rockrock… Rockrock, aiutami.
+[character(name="avg_4040_rockr_1#4$1")]
+[name="Rockrock"]……
+[character(name="avg_npc_403_1#2$1")]
+[name="Bill"]Preferirei morire… piuttosto che farti del male!
+[character(name="avg_npc_394_1#15$1")]
+[name="Amiya"]…Non avvicinatevi a lui. Io… no, nessuno conosce fino in fondo le sue Arti.
+[character(name="avg_npc_394_1#7$1")]
+[name="Amiya"]Quello che dice… e lui stesso, sono pericolosi.
+[character(name="avg_4040_rockr_1#4$1")]
+[name="Rockrock"]Signorina Amiya… posso fidarmi di te?
+[name="Rockrock"]Ieri notte hai combattuto al nostro fianco. Credevo che Rhodes Island fosse davvero nostra amica, come dite voi.
+[name="Rockrock"]Ma…
+[character(name="avg_npc_394_1#3$1")]
+[name="Amiya"]……
+[character(name="avg_4040_rockr_1#8$1")]
+[name="Rockrock"]La tua espressione mi fa paura. Ho come l'impressione di averla già vista da qualche parte…
+[name="Rockrock"]Ma certo: sei triste per il dolore che stai per causare.
+[name="Rockrock"]E allora… perché tu… perché voi volete farlo lo stesso?!
+[name="Rockrock"]Quella… i Sarkaz mi hanno portato via papà davanti ai miei occhi, e adesso tu vuoi strapparmi di nuovo qualcuno della mia famiglia?
+[character(name="avg_npc_394_1#2$1")]
+[name="Amiya"]Mi dispiace, signorina Rockrock… lui era la tua famiglia, ma se n'è già andato.
+[character(name="avg_4040_rockr_1#3$1")]
+[name="Rockrock"]Ma Bill è proprio qui!
+[character(name="avg_npc_394_1#2$1")]
+[name="Amiya"]Accettarlo… dev'essere molto difficile per voi.
+[character(name="avg_4040_rockr_1#4$1")]
+[name="Rockrock"]…Non capisco.
+[character(name="avg_npc_401_1#9$1")]
+[name="Clovisia"]Vedi, Amiya, non è che non vogliamo crederti, ma noi non abbiamo le tue Arti, non vediamo quello che vedi tu.
+[character(name="avg_npc_402_1#2$1")]
+[name="Feist"]……
+[name="Feist"]Comandante… io lo vedo.
+[character(name="avg_4040_rockr_1#4$1")]
+[name="Rockrock"]Caposquadra?
+[character(name="avg_npc_402_1#2$1")]
+[name="Feist"]Forse non è davvero il nostro vecchio Bill.
+[character(name="avg_4040_rockr_1#9$1")]
+[name="Rockrock"]Ma le ferite che ha addosso… se le è fatte ieri per salvarmi!
+[character(name="avg_npc_402_1#4$1")]
+[name="Feist"]Rockrock, l'hai detto tu: i Sarkaz sono maestri del travestimento, non dobbiamo farci ingannare dalle apparenze.
+[character(name="avg_4040_rockr_1#9$1")]
+[name="Rockrock"]Come può essere…?
+[character(name="avg_npc_402_1#2$1")]
+[name="Feist"]Rockrock, ho portato il granchio di roccia che volevo regalare al vecchio Bill.
+[name="Feist"]Guarda…
+[dialog]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Character]
+[Image(image="27_i24",screenadapt="coverall", fadetime=0)]
+[Blocker(a=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[name="Bill"]Ugh, quand'è che questa cosa mi è salita addosso?
+[name="Feist"]Non l'ha degnato nemmeno di uno sguardo. Ha occhi solo per la signorina Amiya, è tutto compiaciuto di averci ingannati, e ha già dimenticato… nei suoi occhi non c'è traccia della nostra promessa.
+[dialog]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Character]
+[Image]
+[character(name="avg_4040_rockr_1#9$1")]
+[delay(time=0.6)]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=2, block=true)]
+[name="Rockrock"]……
+[character(name="avg_npc_403_1#2$1")]
+[name="Bill"]Solo per questo insignificante aggeggio meccanico?
+[name="Bill"]Feist, non ti sembra di giudicare un po' troppo in fretta? Siamo come fratelli, noi due.
+[character(name="avg_npc_402_1#3$1")]
+[name="Feist"]In questi due giorni di decisioni affrettate ne ho prese parecchie.
+[name="Feist"]Bill… il vecchio Bill, se fosse ancora qui, mi prenderebbe in giro senza pietà. Mi manca, mi manca davvero tanto.
+[character(name="avg_npc_402_1#6$1")]
+[name="Feist"]Chiunque tu sia… non costringermi a toglierti quella maschera dalla faccia a colpi di chiave inglese.
+[character(name="avg_npc_403_1#2$1")]
+[name="Bill"]Rockrock, anche tu vuoi spezzarmi il cuore come lui?
+[character(name="avg_4040_rockr_1#2$1")]
+[name="Rockrock"]Io crederò sempre nella mia famiglia.
+[character(name="avg_4040_rockr_1#9$1")]
+[name="Rockrock"]Ma tu… somigli a lui sempre meno.
+[character(name="avg_4040_rockr_1#8$1")]
+[name="Rockrock"]Bill non parlerebbe mai come te, non ci ha mai messi alle strette.
+[character(name="avg_npc_403_1#2$1")]
+[name="Bill"]…Credete davvero che io non sia lui? Feist, puoi davvero accettarlo?
+[name="Bill"]Sappi che, se è così, quei tuoi due amici sono morti per niente.
+[character(name="avg_npc_402_1#6$1")]
+[name="Feist"]……
+[character(name="avg_npc_402_1#10$1")]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Feist"]Chiunque altro può dirlo, ma tu, cazzo, no!
+[character(name="avg_npc_403_1#2$1")]
+[name="Bill"]Eheh… sei piuttosto sveglio, peccato…
+[character(name="avg_npc_403_1#5$1")]
+[name="Bill"]…è tardi.
+[stopmusic(fadetime=1)]
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[Background(image="27_g4_giantwall",screenadapt="coverall")]
+[character(name="avg_npc_404_1#1$1")]
+[PlayMusic(intro="$warchaos_intro", key="$warchaos_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[name="Manfred"]Artigliere, pronto?
+[character(name="avg_npc_419_1#1$1")]
+[name="Guerriero sarkaz"]Sì, generale: la bocca del cannone difensivo è puntata sulla piattaforma bersaglio.
+[character(name="avg_npc_404_1#1$1")]
+[name="Manfred"]Ricorda: a parte la stazione e i binari, tutti gli edifici sono bersagli.
+[character(name="avg_npc_419_1#1$1")]
+[name="Guerriero sarkaz"]Ricevuto!
+[character(name="avg_npc_404_1#1$1")]
+[name="Manfred"]Porta la potenza al massimo.
+[character(name="avg_npc_419_1#1$1")]
+[name="Guerriero sarkaz"]Al… al massimo? Così rischiamo di sfondare il livello strutturale—
+[character(name="avg_npc_404_1#2$1")]
+[name="Manfred"]Hai sentito cos'ha detto il messaggero dei Confessarii? Ai loro occhi, quella piattaforma, insieme alle fabbriche che ci stanno sopra, per noi non ha più alcuna utilità.
+[character(name="avg_npc_419_1#1$1")]
+[name="Guerriero sarkaz"]E… e i nostri che sono là sotto…
+[character(name="avg_npc_404_1#3$1")]
+[name="Manfred"]Hoederer presidierà la zona sicura sotto le mura.
+[character(name="avg_npc_419_1#1$1")]
+[name="Guerriero sarkaz"]Ma non c'è anche…
+[character(name="avg_npc_404_1#2$1")]
+[name="Manfred"]Mh… sai chi si prepara a scendere sottoterra a stanare i ribelli?
+[character(name="avg_npc_419_1#1$1")]
+[name="Guerriero sarkaz"]Il Sovrano?
+[character(name="avg_npc_404_1#3$1")]
+[name="Manfred"]Basta che tu lo sappia. Se questo cannone riuscisse a uccidere il Sovrano dei Vampiri, ne sarei… davvero sorpreso.
+[character(name="avg_npc_404_1#9$1")]
+[name="Manfred"]Quanto all'altro…
+[character(name="avg_npc_404_1#4$1")]
+[name="Manfred"]È da tanto che me lo chiedo: se si battesse con tutte le sue forze contro il Sovrano, chi vincerebbe?
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[Background(image="27_g6_hideout",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[character(name="avg_npc_411_1#11$1",fadetime=1.5)]
+[delay(time=2)]
+[name="Closure"]Meno male, siete tutti qui—
+[character(name="avg_npc_411_1#5$1")]
+[name="Closure"]Eh? Perché avete l'aria di chi sta per venire alle mani?
+[character(name="avg_npc_411_1#4$1")]
+[name="Closure"]Dottore, ho fatto come mi hai detto e ho mandato i droni in superficie: ci risiamo, avevi ragione! Il… il cannone della difesa cittadina! La bocca ha chiaramente cambiato direzione!
+[character(name="avg_npc_401_1#3$1")]
+[name="Clovisia"]Avvisate la signora Heidi e Harmo: evacuiamo immediatamente.
+[character(name="avg_npc_411_1#4$1")]
+[name="Closure"]Aspettate, rilevo una forte reazione di Originium! Stanno mirando proprio alla nostra posizione!
+[name="Closure"]Dieci secondi, mancano dieci secondi—
+[name="Closure"]Nove—
+[dialog]
+[character(name="avg_npc_411_1#4$1", focus=-1)]
+[Decision(options="Smettila di contare alla rovescia.;Scappiamo!", values="1;2")]
+[Predicate(references="1;2")]
+[delay(time=1)]
+[character]
+[playsound(key="$d_avg_cannon")]
+[delay(time=0.6)]
+[CameraShake(duration=2, xstrength=50, ystrength=50, vibrato=30, randomness=90, fadeout=true, block=false)]
+[playsound(key="$d_avg_explosion")]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[playsound(key="$d_avg_explosion")]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=1, block=true)]
+[CameraShake(xstrength=5, ystrength=3, vibrato=30, randomness=90)]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[delay(time=1)]
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_black",screenadapt="coverall")]
+[character(name="avg_npc_403_1#5$1")]
+[delay(time=0.51)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[name="Bill?"]—Perché mi trattieni?
+[character(name="avg_npc_402_1#6$1")]
+[name="Feist"]…L'hai detto tu: siamo come fratelli. Non voglio… giudicare troppo in fretta.
+[character(name="avg_4040_rockr_1#9$1")]
+[name="Rockrock"]Caposquadra… non riesco… a tirarvi su…
+[character(name="avg_npc_403_1#5$1")]
+[name="Bill?"]……
+[name="Bill?"]Siete proprio… interessanti.
+[name="Bill?"]Addio, caposquadra.
+[name="Bill?"]Addio, Rockrock.
+[name="Bill?"]Il vecchio Bill sperava che viveste, tutti e due. Sono le ultime parole che voleva dirvi.
+[dialog]
+[playsound(key="$d_avg_clothmovement")]
+[character(fadetime=1.5)]
+[delay(time=2)] 
+[Dialog]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=1, block=true)]
+[CameraShake(duration=1, xstrength=5, ystrength=3, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[Image]

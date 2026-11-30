@@ -1,0 +1,687 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[stopmusic]
+[Dialog]
+[Background(image="27_g12_satellite",screenadapt="coverall")]
+[Delay(time=1)]
+[playMusic(intro="$frontline_intro", key="$frontline_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=2)]
+08:15 Meteo/Coperto
+A qualche chilometro da Londinium, piattaforma annessa
+[dialog]
+[Character(name="avg_npc_012",name2="avg_npc_411_1#1$1",fadetime=0.7)]
+[delay(time=0.7)]
+[Character(name="avg_npc_012",name2="avg_npc_411_1#1$1",focus=1)]
+[name="Operatore di Rhodes Island"] Closure, il drone ha segnale!
+[Character(name="avg_npc_012",name2="avg_npc_411_1#1$1",focus=2)]
+[name="Closure"]Presto presto, fammi vedere!
+[Character(name="avg_npc_012",name2="avg_npc_411_1#3$1",focus=2)]
+[name="Closure"]Oh… oh, niente male! Il nuovo modulo videocamera funziona come si deve: almeno nel raggio di cento metri si vede tutto benissimo.
+[Character(name="avg_npc_012",name2="avg_npc_411_1#3$1",focus=2)]
+[name="Closure"]E anche l'autonomia è stabile! Mh, se continua a volare dritto così, magari riesce a passare sopra le mura e a dare una sbirciatina a com'è fatto là dentro…
+[Character(name="avg_npc_012",name2="avg_npc_411_1#3$1",focus=1)]
+[name="Operatore di Rhodes Island"] Aspetta, così lo vedranno di sicuro le truppe nemiche di guardia, e lo abbatteranno!
+[Character(name="avg_npc_012",name2="avg_npc_411_1#7$1",focus=2)]
+[name="Closure"]Figurati se faccio correre a tutti un rischio del genere. Tranquilli, tranquilli.
+[Character(name="avg_npc_012",name2="avg_npc_411_1#1$1",focus=2)]
+[name="Closure"]Certo che con la vernice invisibile devo proprio darmi una mossa…
+[Character(name="avg_npc_012",name2="avg_npc_411_1#1$1",focus=1)]
+[name="Operatore di Rhodes Island"] Closure, il drone dà l'allarme!
+[Character(name="avg_npc_012",name2="avg_npc_411_1#4$1",focus=2)]
+[name="Closure"]Qualcuno si avvicina al perimetro di sorveglianza… modulo d'attacco automatico in carica…
+[Character(name="avg_npc_012",name2="avg_npc_411_1#4$1",focus=2)]
+[name="Closure"]Aspetta, è la squadra di soccorso! Allarme rientrato!
+[Character(name="avg_npc_012",name2="avg_npc_411_1#7$1",focus=2)]
+[name="Closure"]Amiya, Dottore, Indra e Dagda sono tornate!
+[dialog]
+[character]
+[musicvolume(volume=0.2, fadetime=1)]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[musicvolume(volume=0.4, fadetime=1)]
+[Character(name="avg_npc_394_1#1$1",fadetime=0.5)]
+[delay(time=0.51)]
+[Character(name="avg_npc_394_1#1$1",focus=-1)]
+[Decision(options="I droni di Closure sono migliorati.;……;Le nostre squadre di ricognizione non hanno ancora visto nessuno.", values="1;2;3")]
+[Predicate(references="1")]
+[Character(name="avg_npc_394_1#8$1")]
+[name="Amiya"] Già, per tutto il viaggio Closure non ha fatto altro che lavorare a questi droni.
+[Character(name="avg_npc_394_1#21$1")]
+[name="Amiya"] Vuole potenziarne la capacità di ricognizione, così non capiterà più che un nemico si avvicini senza che nessuno di noi se ne accorga.
+[Predicate(references="2")]
+[Character(name="avg_npc_394_1#8$1")]
+[name="Amiya"] Anche per te è un sollievo, vero, Dottore?
+[Character(name="avg_npc_394_1#19$1")]
+[name="Amiya"] Dopotutto è la prima operazione che facciamo da quando ci siamo avvicinati a Londinium, e io… io sono ancora un po' in ansia.
+[Predicate(references="3")]
+[Character(name="avg_npc_394_1#8$1")]
+[name="Amiya"] I droni ci aiutano a vedere più lontano.
+[Character(name="avg_npc_394_1#21$1")]
+[name="Amiya"] Dottore, una volta entrati a Londinium, Closure e i suoi droni potrebbero rivelarsi fondamentali.
+[Character(name="avg_npc_394_1#19$1")]
+[name="Amiya"] Perché… la situazione là dentro, per la maggior parte di noi, è del tutto sconosciuta. Ci servono più occhi.
+[Predicate(references="1;2;3")]
+[Character(name="avg_npc_394_1#18$1")]
+[name="Amiya"] Dottore, anche tu hai notato che Closure è un po' tesa?
+[Character(name="avg_npc_394_1#18$1")]
+[name="Amiya"] Prima d'ora ha partecipato di rado alle operazioni fuori dalla nave, figuriamoci questa volta, che nessuno di noi sa per quanto tempo dovremo restare fuori.
+[Character(name="avg_npc_394_1#8$1")]
+[name="Amiya"] Ma andrà tutto bene. Mi fido di lei, e di tutti gli operatori che sono qui con noi.
+[Character(name="avg_npc_394_1#8$1")]
+[name="Amiya"] Sia la decina abbondante di operatori che ci segue, sia le due squadre partite in avanscoperta con Misery e Logos…
+[Character(name="avg_npc_394_1#8$1")]
+[name="Amiya"] Si sono offerti tutti volontari per questa operazione, sapendo bene qual è l'obiettivo.
+[Character(name="avg_npc_394_1#1$1")]
+[name="Amiya"] Finora la prima e la seconda fase dell'operazione sono riuscite. Adesso ci aspetta la terza—
+[Character(name="avg_npc_394_1#7$1")]
+[name="Amiya"] —entrare in città.
+[dialog]
+[Character(name="avg_npc_394_1#7$1",focus=-1)]
+[Decision(options="Come pensiamo di infiltrarci a Londinium?;Anche stavolta entriamo dalle strutture inferiori?;Se dobbiamo di nuovo salire in città con la forza, mi serve un attimo per prepararmi.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Character(name="avg_npc_394_1#3$1")]
+[name="Amiya"] Non possiamo salire su Londinium con la forza, come abbiamo fatto con la città nucleo di Chernobog.
+[Character(name="avg_npc_394_1#2$1")]
+[name="Amiya"] Dottore, il profilo di Londinium ormai si vede già. Guarda le mura che abbiamo davanti.
+[Character(name="avg_npc_394_1#3$1")]
+[name="Amiya"] Nessun esercito al mondo è mai riuscito a sfondare le difese di Londinium, nemmeno le navi da guerra veloci di Ursus.
+[Character(name="avg_npc_394_1#1$1")]
+[name="Amiya"] Sappiamo tutti che Londinium è stata il centro economico di Terra, ma solo chi ha visto questa città con i propri occhi si rende conto che è anche, e soprattutto, una fortezza inespugnabile.
+[name="Amiya"] Nella maggior parte delle città mobili, il sistema di scarico è un punto debole facile da violare dall'esterno, ma gli ingegneri che hanno costruito Londinium sono riusciti a sfruttare perfino quello.
+[Character(name="avg_npc_394_1#10$1")]
+[name="Amiya"] Si dice che nelle strutture sotterranee abbiano costruito catene di montaggio industriali automatizzate—
+[Character(name="avg_npc_394_1#11$1")]
+[name="Amiya"] Ai tempi d'oro di Londinium quei macchinari lavoravano giorno e notte, e hanno prodotto uno splendore di Victoria durato un'intera epoca.
+[Character(name="avg_npc_394_1#19$1")]
+[name="Amiya"] In tempo di guerra, invece, quelle stesse catene di montaggio rifornivano senza sosta di armi e munizioni le difese costruite sulle mura.
+[Character(name="avg_npc_394_1#18$1")]
+[name="Amiya"] Le strutture sotterranee sono progettate con una tale precisione che perfino sui progetti tecnici non riusciremmo a trovare un varco per entrare di nascosto dall'esterno.
+[Character(name="avg_npc_394_1#18$1")]
+[name="Amiya"] E poi, figuriamoci se possiamo mettere le mani sui progetti delle infrastrutture di Londinium…
+[dialog]
+[Character(name="avg_npc_394_1#18$1",focus=-1)]
+[Decision(options="E allora Logos e Misery come sono entrati?;……;Pensavo che Kal'tsit ci sarebbe riuscita.", values="1;2;3")]
+[Predicate(references="1")]
+[Character(name="avg_npc_394_1#15$1")]
+[name="Amiya"] Dottore, abbi fiducia nelle capacità dei nostri operatori d'élite.
+[Character(name="avg_npc_394_1#21$1")]
+[name="Amiya"] Se Blaze eccelle nella guerra di movimento e Rosmontis è il perno tattico delle battaglie di annientamento, quei due maestri delle Arti dell'Originium sono senza dubbio, tra tutti gli operatori d'élite, i più adatti alle missioni d'infiltrazione.
+[name="Amiya"] Quando vedrai le Arti di Misery all'opera, capirai perché lo dico.
+[Character(name="avg_npc_394_1#8$1")]
+[name="Amiya"] Forse hai sentito Lava parlare delle cosiddette Arti spaziali… L'idea rende in parte quanto siano straordinarie le Arti di Misery, ma non dice tutto.
+[name="Amiya"] Prima di unirsi a Rhodes Island, è riuscito perfino a infiltrarsi nelle catacombe di un'antica dinastia di Sargon.
+[Character(name="avg_npc_394_1#11$1")]
+[name="Amiya"] Quanto a Logos… ha un metodo tutto suo, molto particolare, che nessun incantatore privo di un addestramento specifico potrebbe usare.
+[name="Amiya"] Credo che, finché in una città esiste anche solo in teoria la possibilità che un essere vivente entri o esca, non ci siano mura capaci di fermarli.
+[name="Amiya"] Oltre a loro, c'è anche un'operatrice speciale che ci raggiungerà quando saremo in città. Ma temo che il suo metodo non faccia al caso nostro.
+[dialog]
+[Character(name="avg_npc_394_1#11$1",focus=-1)]
+[Predicate(references="2")]
+[Character(name="avg_npc_394_1#8$1")]
+[name="Amiya"] Dottore, non preoccuparti troppo.
+[Character(name="avg_npc_394_1#8$1")]
+[name="Amiya"] Lo sai, abbiamo già un piano: se riuscirà, saremo tutti più al sicuro.
+[Character(name="avg_npc_394_1#21$1")]
+[name="Amiya"] E anche se dovesse fallire, ne abbiamo un secondo e un terzo.
+[dialog]
+[Character(name="avg_npc_394_1#21$1",focus=-1)]
+[Predicate(references="3")]
+[Character(name="avg_npc_394_1#8$1")]
+[name="Amiya"] Dottore… lo so che volevi solo scherzare.
+[Character(name="avg_npc_394_1#8$1")]
+[name="Amiya"] In più di un anno abbiamo fatto insieme centinaia di riunioni di analisi delle informazioni e quasi mille simulazioni tattiche… Abbiamo visto tutti quanto si è spesa la dottoressa Kal'tsit per questa operazione.
+[Character(name="avg_npc_394_1#3$1")]
+[name="Amiya"] Ma che si tratti di lei, di Rhodes Island o dei nostri operatori d'élite con i loro talenti fuori dal comune… ci sono tante cose che non riusciamo a fare, per quanto ci impegniamo.
+[dialog]
+[Character(name="avg_npc_394_1#3$1",focus=-1)]
+[Predicate(references="1;2;3")]
+[Decision(options="Quindi hai trovato una guida.;Mi fa piacere che non si cominci subito a combattere.", values="1;2")]
+[Predicate(references="1")]
+[Character(name="avg_npc_394_1#17$1")]
+[name="Amiya"] Sì… prima volevo provare una strada un po' più sicura.
+[Predicate(references="2")]
+[Character(name="avg_npc_394_1#17$1")]
+[name="Amiya"] Dottore, mi ricordo che alla riunione prima della partenza, su questo punto, eravamo stati tutti sorprendentemente d'accordo.
+[name="Amiya"] —Anche se la nave madre di Rhodes Island fosse qui, contro le difese di Londinium saremmo come un uovo scagliato contro un sasso.
+[Predicate(references="1;2")]
+[Character(name="avg_npc_394_1#17$1")]
+[name="Amiya"] Prima di affrontare i veri avversari, è meglio risparmiare le forze.
+[Character(name="avg_npc_394_1#17$1")]
+[name="Amiya"] Dottore, lo sento: man mano che ci avviciniamo a Londinium, giorno dopo giorno, l'umore di tutti si fa sempre più teso…
+[Character(name="avg_npc_394_1#7$1")]
+[name="Amiya"] Ma qualunque cosa succeda da adesso in poi, siamo pronti a combattere.
+[dialog]
+[Character(name="avg_npc_394_1#7$1",focus=-1)]
+[Decision(options="E tu, Amiya?;……;Anch'io sono in pensiero per te, Amiya.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Character(name="avg_npc_394_1#5$1")]
+[name="Amiya"] Dottore…
+[Character(name="avg_npc_394_1#1$1")]
+[name="Amiya"] Lo sai. Se c'è qualcuno che deve per forza stare qui, quel qualcuno non è Closure, e nemmeno chi ci ha seguiti per le proprie convinzioni.
+[Character(name="avg_npc_394_1#11$1")]
+[name="Amiya"] Quel qualcuno sono io… mh, e forse anche la signorina Siege, laggiù.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[Background(image="bg_desert_1",screenadapt="coverall")]
+[Delay(time=1)]
+[playMusic(intro="$drift_intro", key="$drift_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]
+[Character(name="avg_npc_407_1#1$1")]
+[name="Siege"]…Indra.
+[Character(name="avg_npc_405_1#8$1")]
+[name="Morgan"]Vina, ti sei svegliata? Non dormi da un giorno intero. Eravamo d'accordo che, prima di rientrare ufficialmente in città, era meglio se facevi un pisolino.
+[Character(name="avg_npc_407_1#1$1")]
+[name="Siege"]Non riesco a dormire.
+[Character(name="avg_npc_407_1#1$1")]
+[name="Siege"]Indra e Dagda non dovrebbero essere già tornate?
+[Character(name="avg_npc_405_1#1$1")]
+[name="Morgan"]Mah, non so nemmeno se devo invidiarle, quelle due. Si sono offerte volontarie per la missione proprio per lasciarti un po' di tempo per riposare, e invece ti fanno stare in pensiero.
+[Character(name="avg_npc_407_1#9$1")]
+[name="Siege"]…Dovevo andare con loro. Da quando sono tornata qui, appena chiudo gli occhi rivedo tutto quello che è successo quando siamo scappate.
+[Character(name="avg_npc_407_1#9$1")]
+[name="Siege"]Se corrono qualche pericolo, dovrei essere con loro… no, dovrei mettermi davanti a loro.
+[Character(name="avg_npc_405_1#3$1")]
+[name="Morgan"]Ah, tu… ti preoccupi sempre troppo. È solo un po' di riscaldamento prima di tornare a casa, che pericolo vuoi che ci sia?
+[Character(name="avg_npc_405_1#3$1")]
+[name="Morgan"]Lasciamo stare Dagda, ma Hannah, con quella faccia da una che non sta più nella pelle… eh eh.
+[Character(name="avg_npc_405_1#1$1")]
+[name="Morgan"]Se non le davo qualcosa da fare per sfogarsi, temo che dopo, entrando in città, non si sarebbe più trattenuta: avrebbe preso a pugni il primo nemico che le capitava a tiro.
+[Character(name="avg_npc_407_1#3$1")]
+[name="Siege"]…È diventata molto più posata.
+[Character(name="avg_npc_405_1#7$1")]
+[name="Morgan"]Hmph, se fosse davvero posata, non starebbe sempre a litigare con Dagda. Lo sa benissimo che non riposi bene, eppure non la smette mai.
+[Character(name="avg_npc_405_1#1$1")]
+[name="Morgan"]Vina, e se approfittassimo che non ci sono per sgattaiolare a casa di nascosto, noi due?
+[Character(name="avg_npc_405_1#1$1")]
+[name="Morgan"]Dopotutto, guarda: quelle due sanno solo menare le mani. L'unica col cervello, e di cui ci si può fidare, sono io.
+[dialog]
+[PlaySound(key="$d_avg_knock_head",volume=0.6)]
+[characteraction(name="middle", type="jump", power=10, times=2, fadetime=0.51,block=true)]
+[delay(time=1)]
+[character]
+[playsound(key="$d_gen_walk_n")]
+[character(name="avg_155_tiger_1#1$1",fadetime=1.5)]
+[delay(time=2)]
+[name="Indra"]Stai di nuovo sparlando di me?!
+[Character(name="avg_npc_405_1#1$1")]
+[name="Morgan"]Visto, Vina? Non ti sembra ancora più in forma di prima che partisse?
+[Character(name="avg_npc_407_1#3$1")]
+[name="Siege"]Eh eh.
+[Character(name="avg_155_tiger_1#5$1")]
+[name="Indra"]Vina, hai riso?
+[Character(name="avg_155_tiger_1#10$1")]
+[name="Indra"]Per tutto il viaggio di ritorno ti ho vista sempre lì, con la fronte aggrottata, a rimuginare…
+[Character(name="avg_npc_405_1#2$1")]
+[name="Morgan"]Hannah, scema, non puoi smetterla di tirare fuori quelle cose? Non hai visto che ho fatto i salti mortali per—
+[Character(name="avg_npc_407_1#3$1")]
+[name="Siege"]Morgan, grazie.
+[Character(name="avg_npc_407_1#3$1")]
+[name="Siege"]Però ti consiglio di riposarti un po' anche tu. Se devi perfino studiare un piano per tirarmi su il morale, vuol dire che come capa non valgo granché.
+[Character(name="avg_npc_405_1#8$1")]
+[name="Morgan"]Va bene, come vuoi tu.
+[Character(name="avg_npc_407_1#1$1")]
+[name="Siege"]Dagda.
+[Character(name="avg_npc_396_1#1$1")]
+[name="Dagda"] Sono qui.
+[Character(name="avg_npc_407_1#5$1")]
+[name="Siege"]Sei sporca di sangue?
+[Character(name="avg_npc_396_1#1$1")]
+[name="Dagda"] Sto bene. Questo sangue è dei nemici.
+[Character(name="avg_npc_407_1#3$1")]
+[name="Siege"]Meno male.
+[dialog]
+[stopmusic(fadetime=1)]
+[delay(time=1.5)]
+[PlayMusic(intro="$mist_intro", key="$mist_loop", volume=0.4)]
+[Character(name="avg_npc_407_1#1$1")]
+[name="Siege"]Quei nemici… erano di Dublinn, vero? Che impressione ti hanno fatto?
+[Character(name="avg_npc_396_1#1$1")]
+[name="Dagda"] Hanno una forza vicina a quella di un esercito regolare. E il caposquadra che io e Indra abbiamo battuto, in particolare, combatteva con tecniche che mostrano chiaramente i segni di un addestramento militare di Victoria.
+[Character(name="avg_npc_407_1#1$1")]
+[name="Siege"]Quindi…
+[Character(name="avg_npc_396_1#1$1")]
+[name="Dagda"] È molto probabile che siano davvero truppe ribelli.
+[Character(name="avg_npc_407_1#1$1")]
+[name="Siege"]Collaborano con i Sarkaz?
+[Character(name="avg_npc_396_1#1$1")]
+[name="Dagda"] Disprezzano i Sarkaz. Ma questo, probabilmente, non impedisce loro di schierarsi dalla loro parte, almeno per ora.
+[Character(name="avg_npc_407_1#10$1")]
+[name="Siege"]…Vogliono spartirsi Londinium. No, forse non solo Londinium.
+[Character(name="avg_npc_407_1#10$1")]
+[name="Siege"]I duchi là fuori… quanti di loro sostengono Dublinn? E quali… sostengono i Sarkaz?
+[Character(name="avg_npc_396_1#7$1")]
+[name="Dagda"] Che vergogna! Preferiscono lasciar sventolare le bandiere del nemico sopra Londinium piuttosto che mettere da parte, anche solo per un po', la loro sete di potere. Non sanno far altro che tirare ognuno dalla propria parte e farsi lo sgambetto a vicenda.
+[Character(name="avg_npc_396_1#7$1")]
+[name="Dagda"] Sono proprio questi duchi e i loro eserciti ad aver trascinato Victoria nel baratro in cui si trova oggi!
+[Character(name="avg_npc_396_1#7$1")]
+[name="Dagda"] Ma ora che siamo arrivati fin qui, il giorno in cui questo caos avrà fine è finalmente vicino.
+[Character(name="avg_npc_396_1#7$1")]
+[name="Dagda"] Come ho detto infinite volte, in quanto Cavaliere della Torre, io e la mia spada siamo pronte.
+[Character(name="avg_npc_396_1#7$1")]
+[name="Dagda"] Aspettiamo solo che sia Lei a riportarci a Londinium, a radunare tutti i patrioti pronti a combattere per Lei…
+[Character(name="avg_npc_405_1#4$1")]
+[name="Morgan"]Dagda!
+[Character(name="avg_npc_405_1#5$1")]
+[name="Morgan"]Eravamo d'accordo: prima di tornare, di queste cose non si parla.
+[Character(name="avg_npc_396_1#3$1")]
+[name="Dagda"] Ma siamo già alle porte di Londinium.
+[Character(name="avg_155_tiger_1#6$1")]
+[name="Indra"]Te l'avevo detto, no, Morgan? Non sono l'unica a non sopportarla. Ultimamente non è tanto normale, le escono di bocca certi discorsi che non mi vanno giù.
+[Character(name="avg_155_tiger_1#9$1")]
+[name="Indra"]Ehi, Dagda, tu e le tue storie di spade e di cavalieri! Non dimenticare che arma hai in mano adesso, e chi c'è al tuo fianco!
+[Character(name="avg_npc_396_1#2$1")]
+[name="Dagda"] Io…
+[Character(name="avg_npc_407_1#5$1")]
+[name="Siege"]……
+[Character(name="avg_npc_407_1#5$1")]
+[name="Siege"]Morgan, Indra, non prendetevela con Dagda.
+[Character(name="avg_npc_407_1#9$1")]
+[name="Siege"]Tutte noi… abbiamo un passato che non riusciamo a dimenticare. Ed è proprio quel passato, che ci insegue e ci sferza, ad averci spinte a camminare fianco a fianco fino a oggi.
+[Character(name="avg_npc_407_1#9$1")]
+[name="Siege"]Dagda, te l'ho già detto: non voglio deludere nessuna di voi.
+[Character(name="avg_npc_396_1#2$1")]
+[name="Dagda"] Siege…
+[Character(name="avg_npc_396_1#2$1")]
+[name="Dagda"] …Scusami. Ho giurato di fidarmi di te… di fidarmi delle tue scelte, certa che siano le migliori… Oggi non sono riuscita a trattenermi.
+[Character(name="avg_npc_407_1#4$1")]
+[name="Siege"]Non devi fartene una colpa.
+[Character(name="avg_npc_407_1#1$1")]
+[name="Siege"]Il nostro obiettivo resta entrare a Londinium insieme a Rhodes Island.
+[Character(name="avg_npc_407_1#1$1")]
+[name="Siege"]La persona che avete appena salvato è quella lì davanti ad Amiya?
+[Character(name="avg_npc_396_1#1$1")]
+[name="Dagda"] Sì. Balin l'ha portato da Amiya e dal Dottore.
+[Character(name="avg_npc_407_1#1$1")]
+[name="Siege"]Sembra un cittadino di Londinium come tanti.
+[Character(name="avg_npc_396_1#9$1")]
+[name="Dagda"] …Potrebbe essere un travestimento.
+[Character(name="avg_npc_396_1#9$1")]
+[name="Dagda"] I soldati di Dublinn hanno detto che prima lavorava per i Sarkaz, e che stavolta è riuscito a sfuggirgli.
+[Character(name="avg_npc_396_1#7$1")]
+[name="Dagda"] Quei Sarkaz… li ho già affrontati. Sono stati loro a uccidere gli altri Cavalieri della Torre…
+[Character(name="avg_npc_407_1#1$1")]
+[name="Siege"]…Dagda.
+[Character(name="avg_npc_396_1#3$1")]
+[name="Dagda"] Sto bene. Solo, non vanno sottovalutati. Se è riuscito a fuggire dalla città sotto la loro sorveglianza, quest'uomo potrebbe essere meno comune di quanto sembri.
+[Character(name="avg_npc_407_1#2$1")]
+[name="Siege"]Se fosse davvero così comune, Dublinn non si sarebbe presa la briga di rapirlo, e Rhodes Island non lo starebbe cercando, no?
+[Character(name="avg_npc_407_1#1$1")]
+[name="Siege"]Andiamo a dare un'occhiata anche noi.
+[Character(name="avg_npc_407_1#1$1")]
+[name="Siege"]Vediamo se lui… può davvero portarci dentro Londinium.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[Background(image="27_g12_satellite",screenadapt="coverall")]
+[Delay(time=1)]
+[playMusic(intro="$frontline_intro", key="$frontline_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]
+[Character(name="avg_npc_012",name2="avg_npc_411_1#1$1",focus=1)]
+[name="Operatore di Rhodes Island"] Amiya, c'è una richiesta di comunicazione sul canale della Blacksteel.
+[Character(name="avg_npc_394_1#1$1")]
+[name="Amiya"] Va bene, passamela, per favore.
+[dialog]
+[character]
+[delay(time=1)]
+[PlaySound(key="$d_gen_transmissionget",volume=0.6)]
+[CharacterCutin(widgetID="1", name="avg_npc_237", style="cutin", fadestyle= "horiz_expand_center", fadetime=0.5, offsetx=-300, width=200, block=true)]
+[Character(name="char_empty",name2="avg_npc_394_1#1$1",focus=-1)]
+[name="Jessica"]Amiya!
+[Character(name="char_empty",name2="avg_npc_394_1#18$1",focus=2)]
+[name="Amiya"] Hai ricevuto il nostro segnale? Mi dispiace, quando siamo arrivati il pilota ingaggiato dalla Blacksteel era già stato ucciso.
+[Character(name="char_empty",name2="avg_npc_394_1#18$1",focus=-1)]
+[name="Jessica"]Com'è possibile…
+[Character(name="char_empty",name2="avg_npc_394_1#18$1",focus=-1)]
+[name="Jessica"]Povero Thorpe… Ah… Avviserò gli altri della squadra.
+[Character(name="char_empty",name2="avg_npc_394_1#18$1",focus=2)]
+[name="Amiya"]E poi non siamo riusciti a recuperare il velivolo. Quel velivolo a bassa quota… ehm, è andato distrutto durante lo scontro.
+[Character(name="char_empty",name2="avg_npc_394_1#18$1",focus=-1)]
+[name="Jessica"]Ehm, quel velivolo era a noleggio… Ma n-non è un problema così grave, abbiamo dei mezzi di riserva, non influirà sulle prossime operazioni.
+[Character(name="char_empty",name2="avg_npc_394_1#18$1",focus=-1)]
+[name="Jessica"]Il signor Thomas è lì con voi?
+[Character(name="char_empty",name2="avg_npc_394_1#2$1",focus=2)]
+[name="Amiya"]Sì. Non sembra ferito, si è solo preso un grosso spavento. Se ne stanno occupando i nostri operatori medici.
+[Character(name="char_empty",name2="avg_npc_394_1#1$1",focus=2)]
+[name="Amiya"]È lui l'informatore di cui parlavi, quello che può aiutarci a infiltrarci a Londinium?
+[Character(name="char_empty",name2="avg_npc_394_1#1$1",focus=-1)]
+[name="Jessica"]Esatto.
+[name="Jessica"]Il signor Thomas aveva una fabbrica di caramelle nel distretto di Sudean, a Londinium. Suo zio vive da anni in Columbia, e tutta la famiglia collabora con la Blacksteel da molto tempo.
+[name="Jessica"]Suo zio ci ha incaricati di riportare il signor Thomas in Columbia. L'ultima volta che ci siamo sentiti, eravamo d'accordo che lui avrebbe trovato un modo per lasciare Londinium e noi avremmo mandato qualcuno a prenderlo.
+[name="Jessica"]Solo che non pensavamo…
+[Character(name="char_empty",name2="avg_npc_394_1#2$1",focus=2)]
+[name="Amiya"]…che quelli di Dublinn vi dirottassero il velivolo. A proposito, sembra che anche loro siano molto interessati al signor Thomas.
+[Character(name="char_empty",name2="avg_npc_394_1#2$1",focus=-1)]
+[name="Jessica"]Eh? Davvero?
+[Character(name="char_empty",name2="avg_npc_394_1#2$1",focus=-1)]
+[name="Jessica"]Forse perché… il signor Thomas conosce benissimo il distretto di Sudean, cioè la zona di Londinium dov'è il varco d'accesso più vicino a voi.
+[Character(name="char_empty",name2="avg_npc_394_1#2$1",focus=-1)]
+[name="Jessica"]Di sicuro saprà aiutarvi a trovare un ingresso adatto, quindi è possibile che anche altre fazioni lo cerchino, per motivi simili.
+[Character(name="char_empty",name2="avg_npc_394_1#2$1",focus=2)]
+[name="Amiya"]Mh, quando si sarà riposato, gli chiederò se è disposto ad aiutarci.
+[Character(name="char_empty",name2="avg_npc_394_1#2$1",focus=-1)]
+[name="Jessica"]…Eh, eh? Che è successo? Abbiamo perso i contatti con la squadra mandata a incontrare l'ambasciata? V-va bene… Scusa, Amiya, qui ho un po' di cose da sbrigare…
+[Character(name="char_empty",name2="avg_npc_394_1#17$1",focus=2)]
+[name="Amiya"]Nessun problema, vai pure. Col signor Thomas parleremo noi.
+[Character(name="char_empty",name2="avg_npc_394_1#17$1",focus=-1)]
+[name="Jessica"]C-coraggio… ehm, è strano dire “coraggio”? Forse è meglio dirlo in un altro modo…
+[Character(name="char_empty",name2="avg_npc_394_1#17$1",focus=-1)]
+[name="Jessica"]Amiya… e Dottore, buona fortuna per la strada che vi aspetta.
+[PlaySound(key="$d_gen_transmissionget",volume=0.6)]
+[CharacterCutin(widgetID="1",block=true)]
+[Dialog]
+[delay(time=1.5)]
+[Character(name="avg_npc_416_1#1$1")]
+[name="Cittadino di Londinium"] ……
+[Character(name="avg_npc_394_1#5$1")]
+[name="Amiya"] Signor Thomas?
+[Character(name="avg_npc_416_1#1$1")]
+[name="Cittadino di Londinium"]Allora è lei… quella persona.
+[Character(name="avg_npc_394_1#5$1")]
+[name="Amiya"] …Quella persona?
+[Character(name="avg_npc_416_1#1$1")]
+[name="Cittadino di Londinium"]Non pensavamo che sareste arrivati così presto. Mh… questa sì che è una sorpresa gradita.
+[Character(name="avg_npc_394_1#5$1")]
+[name="Amiya"] Presto…?
+[Character(name="avg_npc_394_1#11$1")]
+[name="Amiya"] Quando abbiamo ricevuto il messaggio della Blacksteel, eravamo molto preoccupati per la sua incolumità.
+[name="Amiya"] Però, signor Thomas, si sente poco bene?
+[Character(name="avg_npc_394_1#3$1")]
+[name="Amiya"] Mi è sembrato che il suo umore… fosse cambiato in modo strano.
+[Character(name="avg_npc_416_1#1$1")]
+[name="Cittadino di Londinium"]Ah… eh eh, forse mi sono lasciato prendere un po' troppo dall'emozione.
+[Character(name="avg_npc_416_1#1$1")]
+[name="Cittadino di Londinium"]Volevo dire: grazie.
+[Character(name="avg_npc_416_1#1$1")]
+[name="Cittadino di Londinium"]Signorina, lei e i suoi uomini mi avete salvato: dovete essere per forza brave persone.
+[Character(name="avg_npc_394_1#8$1")]
+[name="Amiya"] Non deve ringraziarci. Siamo partner della Blacksteel, quindi anche lei è un nostro partner.
+[Character(name="avg_npc_394_1#11$1")]
+[name="Amiya"] E poi… signor Thomas, c'è una cosa su cui devo chiederle un parere.
+[name="Amiya"] Per motivi di lavoro, dobbiamo entrare a Londinium. Lungo la strada abbiamo già sentito qualcosa sulla situazione in città.
+[Character(name="avg_npc_394_1#18$1")]
+[name="Amiya"] Al momento, Londinium non lascia più entrare nessuna persona o gruppo senza autorizzazione.
+[Character(name="avg_npc_394_1#11$1")]
+[name="Amiya"] Per dei viaggiatori venuti da fuori come noi, quelle alte mura sono impenetrabili.
+[Character(name="avg_npc_394_1#3$1")]
+[name="Amiya"] Abbiamo già provato qualche strada, ma per una piccola azienda come la nostra superare il blocco dell'esercito è ancora troppo difficile.
+[Character(name="avg_npc_394_1#11$1")]
+[multiline(name="Amiya")] Come vede, tra noi ci sono diversi semplici impiegati d'ufficio. Vorremmo sapere se nella Londinium di oggi esiste un…
+[Character(name="avg_npc_394_1#17$1")]
+[multiline(name="Amiya",end=true)] …un ingresso un po' più sicuro.
+[Character(name="avg_npc_416_1#1$1")]
+[name="Cittadino di Londinium"]Voi… volete entrare a Londinium? Guardate che quelli che sono lì dentro darebbero l'anima per scapparne… Quei Sarkaz… sono troppo spaventosi!
+[Character(name="avg_npc_394_1#3$1")]
+[name="Amiya"] Capisco come si sente.
+[Character(name="avg_npc_394_1#2$1")]
+[name="Amiya"] Per questo non la costringerò ad aiutarci.
+[Character(name="avg_npc_394_1#2$1")]
+[name="Amiya"] E non ho nemmeno intenzione di nasconderle i rischi che correrebbe venendo con noi.
+[Character(name="avg_npc_394_1#8$1")]
+[name="Amiya"] Se è disposto a farci da guida, a cose fatte la faremo scortare fino alla squadra di evacuazione della Blacksteel.
+[Character(name="avg_npc_394_1#17$1")]
+[name="Amiya"] Se invece non se la sente di tornare indietro, non gliene faremo certo una colpa. Può separarsi da noi anche qui, e noi cercheremo un'altra strada per entrare in città.
+[Character(name="avg_npc_416_1#1$1")]
+[name="Cittadino di Londinium"]Allora io naturalmente…
+[dialog]
+[Character(name="avg_npc_416_1#1$1",focus=-1)]
+[Decision(options="Se ci separiamo, potresti sempre ritrovarti tra le grinfie di Dublinn.;Ho sentito che anche la strada per uscire non è poi così sicura.", values="1;2")]
+[Predicate(references="1;2")]
+[Character(name="avg_npc_416_1#1$1")]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Cittadino di Londinium"]Ma certo che scelgo di venire con voi!
+[dialog]
+[Character(name="avg_npc_416_1#1$1",focus=-1)]
+[Decision(options="Grazie.;Allora, buona collaborazione.", values="1;2")]
+[Predicate(references="1;2")]
+[Character(name="avg_npc_394_1#2$1")]
+[name="Amiya"] Dottore…
+[Character(name="avg_npc_394_1#2$1")]
+[name="Amiya"] (Non avevo intenzione di minacciarlo. Se quel signore non avesse voluto aiutarci, avrei mandato qualcuno a scortarlo via.)
+[dialog]
+[Character(name="avg_npc_394_1#2$1",focus=-1)]
+[Decision(options="(Lo so.);(Anch'io ho solo esposto i fatti.)", values="1;2")]
+[Predicate(references="1;2")]
+[character]
+[delay(time=1)]
+[playsound(key="$d_gen_walk_n")]
+[character(name="avg_npc_407_1#1$1",fadetime=1.5)]
+[delay(time=2)]
+[name="Siege"]A quanto pare abbiamo trovato la nostra guida?
+[dialog]
+[Character(name="avg_npc_407_1#1$1",focus=-1)]
+[Decision(options="Sì, il primo passo del piano di Amiya è riuscito.;Il signor Thomas ha appena accettato di venire con noi.", values="1;2")]
+[Predicate(references="1;2")]
+[Character(name="avg_npc_407_1#4$1")]
+[name="Siege"]……
+[stopmusic(fadetime=1)]
+[Character(name="avg_npc_407_1#1$1")]
+[name="Siege"]È ora di tornare a casa.
+[PlayMusic(intro="$suspenseful_intro", key="$suspenseful_loop", volume=0.4)]
+[dialog]
+[character]
+[Image(image="27_i02", fadetime=2, xScale=1, yScale=1)]
+[ImageTween(image="27_i02",xScale=1, yScale=1,xScaleTo=0.9, yScaleTo=0.9, duration=40)]
+[delay(time=1)]
+[name="Amiya"] Closure, è ora di richiamare i tuoi droni.
+[name="Closure"]Wow… finalmente si parte?
+[name="Amiya"] Restare troppo a lungo fuori dalla città non è sicuro.
+[name="Amiya"] Grazie alle informazioni di Misery, lungo la strada siamo riusciti a evitare il più possibile le truppe di Dublinn.
+[name="Amiya"] Ma ci siamo appena scontrati con Dublinn, e da quello che abbiamo visto in passato, chi comanda quelle truppe è il tipo che… se la lega al dito.
+[name="Siege"]Pensi che ci inseguiranno di nuovo?
+[name="Amiya"] Difficile dirlo. Non sappiamo se lasceranno perdere il signor Thomas.
+[name="Amiya"] Anche se riuscissimo a entrare in città senza intoppi, potremmo ritrovarci a combattere allo stesso tempo contro l'esercito sarkaz in città e contro le truppe di Dublinn.
+[name="Closure"]Uff, se solo la vernice invisibile si potesse usare anche sulle persone…
+[name="Amiya"] Andrà tutto bene. Per questo giorno abbiamo fatto tutto il possibile per prepararci.
+[name="Amiya"] Dottore, resta al mio fianco. Come sempre, chiunque sia il nemico, non permetterò che ti faccia del male.
+[name="Amiya"] Siamo… pronti a partire.
+[name="Amiya"] A tutti gli operatori della Squadra operazioni speciali Amiya, attenzione—
+[name="Amiya"] Da questo momento, procediamo verso il varco d'accesso del distretto di Sudean, a Londinium!
+[Dialog]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[image]
+[stopmusic(fadetime=1)]
+[Character]
+[Background(image="bg_desert_1",screenadapt="coverall")]
+[Delay(time=1)]
+[playMusic(intro="$plot_intro", key="$plot_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]
+[Character(name="avg_npc_406_1#1$1")]
+[name="Soldato di Dublinn"] Comandante, ho controllato: qui intorno non c'è traccia di quell'uomo di Londinium.
+[character(name="avg_npc_233_1#1")]
+[name="Mandragora"]……
+[character(name="avg_npc_233_1#2")]
+[name="Mandragora"]In altre parole, un'intera squadra non è riuscita a fermare quattro gatti, e si è lasciata portare via il nostro obiettivo più importante.
+[Character(name="avg_npc_406_1#1$1")]
+[name="Soldato di Dublinn"] Comandante…
+[character(name="avg_npc_233_1#7")]
+[name="Mandragora"]Buoni a nulla… buoni a nulla!
+[Dialog]
+[playsound(key="$smallearthquake", volume=0.6)]
+[delay(time=1)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$d_sp_ballista")]
+[PlaySound(key="$e_imp_rock_n",volume=0.8)]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.25, block=true)]
+[Character(name="avg_npc_406_1#1$1")]
+[name="Soldato di Dublinn"] Lei…
+[character(name="avg_npc_233_1#8")]
+[name="Mandragora"]Smettila di tremare, mi fai innervosire ancora di più. Quando mai mi hai vista alzare le mani sui miei? E poi non ce l'ho con te, ce l'ho con me stessa.
+[character(name="avg_npc_233_1#8")]
+[name="Mandragora"]Nemmeno una sciocchezza del genere… Da quando siamo a Londinium, non ne è andata dritta una.
+[character(name="avg_npc_233_1#8")]
+[name="Mandragora"]Quei… maledetti Sarkaz… e pure quei nobili rompiscatole…
+[character(name="avg_npc_233_1#8")]
+[name="Mandragora"]E poi quel maledettissimo soldato di Victoria… quella che chiamano Horn…
+[character(name="avg_npc_233_1#8")]
+[name="Mandragora"]È tutta colpa di Harmonie: ha voluto per forza che me la portassi dietro a Londinium, dicendo che lei, al posto mio, avrebbe usato quel soldato per comprarsi l'appoggio di qualche nobile indeciso…
+[character(name="avg_npc_233_1#8")]
+[name="Mandragora"]Se sapevo che sarebbe scappata e che avrebbe continuato a metterci i bastoni tra le ruote, l'avrei uccisa già nella Contea di Hillock!
+[Character(name="avg_npc_406_1#1$1")]
+[name="Soldato di Dublinn"] Comandante, s-stavolta forse… non è stata lei…
+[character(name="avg_npc_233_1#7")]
+[name="Mandragora"]Non è stata lei?
+[Character(name="avg_npc_406_1#1$1")]
+[name="Soldato di Dublinn"] Secondo i sopravvissuti, stavolta ad attaccarci sono state persone mai viste prima, e non sembravano soldati di Victoria.
+[character(name="avg_npc_233_1#8")]
+[name="Mandragora"]…Quindi mi stai dicendo che basta che spunti fuori una manciata di sconosciuti senza nome perché ci portino via un uomo da sotto il naso.
+[Character(name="avg_npc_406_1#1$1")]
+[name="Soldato di Dublinn"] È… è colpa nostra! Comandante, andiamo subito a cercarlo…
+[character(name="avg_npc_233_1#8")]
+[name="Mandragora"]Fermo lì! Smettila di girare a vuoto, ce ne andiamo subito da qui.
+[Character(name="avg_npc_406_1#1$1")]
+[name="Soldato di Dublinn"] Andarcene…
+[character(name="avg_npc_233_1#8")]
+[name="Mandragora"]E cos'altro? Vuoi restare piantato su questa strada? Non è ancora il momento di rompere apertamente con i Sarkaz.
+[character(name="avg_npc_233_1#2")]
+[name="Mandragora"]E poi ho promesso ad Harmonie che avrei fatto salvare la faccia a certi conti o chi per loro, là fuori.
+[character(name="avg_npc_233_1#5")]
+[name="Mandragora"]È tutto… per Dublinn. Per la Leader.
+[Character(name="avg_npc_406_1#1$1")]
+[name="Soldato di Dublinn"] Ho capito, comandante.
+[character(name="avg_npc_233_1#1")]
+[name="Mandragora"]Dici di aver capito, ma secondo me non hai capito un bel niente. Sennò ti saresti lasciato scappare quell'uomo di Londinium? Lo sai quanto sono importanti le informazioni che ha?
+[Character(name="avg_npc_406_1#1$1")]
+[name="Soldato di Dublinn"] Ehm… era solo uno che faceva l'autista per i Sarkaz…
+[character(name="avg_npc_233_1#2")]
+[name="Mandragora"]…L'autista.
+[character(name="avg_npc_233_1#1")]
+[name="Mandragora"]Se faceva l'autista per i Sarkaz, vuol dire che conosce le strade!
+[character(name="avg_npc_233_1#1")]
+[name="Mandragora"]Può portarci da chi stiamo cercando. Dai nostri compatrioti che sono ancora nelle mani dei Sarkaz… e che per noi sono fondamentali!
+[character(name="avg_npc_233_1#8")]
+[name="Mandragora"]Secondo te, perché me ne sto a Londinium a ingoiare il disgusto e a trattare con i Sarkaz? Basta il modo in cui ci guardano per farmi venire voglia di trafiggerli cento volte con le mie pietre!
+[character(name="avg_npc_233_1#8")]
+[name="Mandragora"]È solo perché… visto che sono arrivata fin qui, devo fare qualcosa che serva davvero alla Leader!
+[Character(name="avg_npc_406_1#1$1")]
+[name="Soldato di Dublinn"] Io… mi dispiace, comandante…
+[character(name="avg_npc_233_1#2")]
+[name="Mandragora"]L'autista, l'autista… Tsk, però mi hai fatto venire in mente una cosa.
+[character(name="avg_npc_233_1#1")]
+[name="Mandragora"]Quelli che ce l'hanno portato via… non è che anche loro vogliono farsi guidare da lui?
+[Character(name="avg_npc_406_1#1$1")]
+[name="Soldato di Dublinn"] Comandante, vuol dire che…
+[character(name="avg_npc_233_1#1")]
+[name="Mandragora"]Torniamo subito in città.
+[character(name="avg_npc_233_1#1")]
+[name="Mandragora"]Una volta arrivati al varco, voglio proprio vedere se incontriamo qualche faccia nota.
+[character(name="avg_npc_233_1#8")]
+[name="Mandragora"]Per esempio… quel maledetto soldato di Victoria.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[Background(image="bg_warehouse",screenadapt="coverall")]
+[Delay(time=1)]
+[playMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]
+[Character(name="avg_npc_406_1#1$1")]
+[name="Soldato di Dublinn"] …State buoni, voi.
+[Character(name="avg_npc_413_1#1$1")]
+[name="Soldato di Victoria"] ……
+[Character(name="avg_npc_406_1#1$1")]
+[name="Soldato di Dublinn"] Quando torna il comandante e avremo informazioni affidabili, per voi sarà tutto finito.
+[Character(name="avg_npc_406_1#1$1")]
+[name="Soldato di Dublinn"] A dire il vero, nemmeno a me va di puntarvi contro le armi. Siete stati schiavi dei Sarkaz così a lungo che ormai non vi si può più chiamare soldati.
+[Character(name="avg_npc_406_1#1$1")]
+[name="Soldato di Dublinn"] Ma non c'è niente da fare. Da voi non si spreme nessuna informazione utile, e il comandante non vorrà tenervi in vita.
+[Character(name="avg_npc_406_1#1$1")]
+[name="Soldato di Dublinn"] E non posso nemmeno lasciarvi andare. E se finiste di nuovo nelle mani dei Sarkaz e gli spifferaste subito i nostri piani?
+[Character(name="avg_npc_406_1#1$1")]
+[name="Soldato di Dublinn"] Dico io, e se invece…
+[Character(name="avg_npc_406_1#1$1")]
+[name="Soldato di Dublinn"] …vi uniste a Dublinn?
+[Character(name="avg_npc_413_1#1$1")]
+[name="Soldato di Victoria"]……
+[Character(name="avg_npc_406_1#1$1")]
+[name="Soldato di Dublinn"] Lasciamo perdere. Se foste Tarani, il comandante vi avrebbe già fatto cambiare divisa.
+[Character(name="avg_npc_406_1#1$1")]
+[name="Soldato di Dublinn"] Credeteci o no, piuttosto che stare qui a tormentarvi, preferirei andare là fuori ad ammazzare Sarkaz.
+[Character(name="avg_npc_406_1#1$1")]
+[name="Soldato di Dublinn"] Guarda un po', Londinium è finita nelle mani dei demoni. Ma di chi è la colpa? Amico, ho sentito che voi non avete quasi combattuto: vi siete fatti prendere prigionieri dai Sarkaz uno dopo l'altro.
+[Character(name="avg_npc_406_1#1$1")]
+[name="Soldato di Dublinn"] Chi è che ha ridotto le armate di Victoria, un tempo il terrore di tutta Terra, a crollare al primo colpo?
+[Character(name="avg_npc_406_1#1$1")]
+[name="Soldato di Dublinn"] Dov'è il vostro comandante? Se ne sta ancora con la sua uniforme da generale, a fare comunella con i Sarkaz?
+[Character(name="avg_npc_413_1#1$1")]
+[name="Soldato di Victoria"]…Ngh!
+[Character(name="avg_npc_406_1#1$1")]
+[name="Soldato di Dublinn"] Avevano ragione i comandanti: la Victoria di oggi è marcia fino alle radici. Se non le diamo fuoco noi, questa terra immensa crollerà in un ammasso di fango putrido che non riuscirà nemmeno a bruciare.
+[Character(name="avg_npc_406_1#1$1")]
+[name="Soldato di Dublinn"] Ringrazia la sorte, soldato: almeno muori per mano di uno che un tempo era un tuo compatriota.
+[Character(name="avg_npc_406_1#1$1")]
+[name="Soldato di Dublinn"] Non hai permesso che la lurida mannaia dei demoni macchiasse il tuo onore di soldato di Victoria.
+[dialog]
+[character]
+[Character(name="avg_4039_horn_1#1$1",blackstart=0.2,blackend=0.7)]
+[name="？？？"]—Chi ha tradito Victoria osa riempirsi la bocca con l'onore di Victoria?!
+[Character(name="avg_npc_406_1#1$1")]
+[name="Soldato di Dublinn"] …Chi va là?!
+[Character(name="avg_4039_horn_1#1$1",blackstart=0.2,blackend=0.7)]
+[name="？？？"]Non ti permetterò di fare del male ai nostri soldati.
+[Character(name="avg_4039_horn_1#1$1",blackstart=0.2,blackend=0.7)]
+[name="？？？"]Gli invasori non ne hanno il diritto. E voi di Dublinn, ancora meno.
+[Character(name="avg_npc_406_1#1$1")]
+[name="Soldato di Dublinn"] Tu… tu sei… quella che è scappata…
+[Dialog]
+[Blocker(a=0, r=255,g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255,g=255, b=255, fadetime=0.03, block=true)]
+[CameraShake(duration=0.5, xstrength=40, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$fightgeneral", volume=0.6)]
+[Blocker(a=0, r=255,g=255, b=255, fadetime=0.5, block=true)]
+[name="Soldato di Dublinn"] Ugh!!
+[Dialog]
+[delay(time=0.51)]
+[PlaySound(key="$bodyfalldown2", volume=1)]
+[characteraction(name="middle", type="move", ypos=-300, fadetime=2,block=true)]
+[character(fadetime=0.5)]
+[delay(time=2)]
+[dialog]
+[character]
+[Character(name="avg_4039_horn_1#1$1",blackstart=0.2,blackend=0.7)]
+[name="？？？"]……
+[Character(name="avg_4039_horn_1#1$1",blackstart=0.2,blackend=0.7)]
+[name="？？？"]Ottavo avamposto: distrutto.
+[Character(name="avg_npc_413_1#1$1")]
+[name="Soldato di Victoria"]Lei… è venuta a salvarci?
+[Character(name="avg_4039_horn_1#1$1",blackstart=0.2,blackend=0.7)]
+[name="？？？"]In piedi, soldato.
+[Character(name="avg_4039_horn_1#1$1",blackstart=0.2,blackend=0.7)]
+[name="？？？"]Prima di tutto, andiamocene da qui.
+[Character(name="avg_npc_413_1#1$1")]
+[name="Soldato di Victoria"]…Soldato?
+[Character(name="avg_npc_413_1#1$1")]
+[name="Soldato di Victoria"]Lei è… un tenente…? Di che reparto…?
+[Character(name="avg_npc_413_1#1$1")]
+[name="Soldato di Victoria"]C'è ancora qualcuno dei nostri…
+[Character(name="avg_4039_horn_1#1$1",blackstart=0.2,blackend=0.7)]
+[name="？？？"]Rita Skamandros, 7° Battaglione di fanteria di prima linea, comandante della seconda sezione della Squadra d'assalto Tempesta.
+[Character(name="avg_4039_horn_1#1$1",blackstart=0.2,blackend=0.7)]
+[multiline(name="？？？")]Oppure,
+[character]
+[Character(name="avg_4039_horn_1#1$1")]
+[multiline(name="Horn",end=true)]potete chiamarmi Horn.
+[Dialog]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=2)]
+[Character]
+[Image]

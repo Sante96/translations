@@ -1,0 +1,427 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+Ventisei anni fa
+Anno 1072
+17:11 Meteo/Coperto
+Londinium, distretto di Auchterigg, residenza del duca di Cumberland
+[Dialog]
+[Background(image="27_g11_lentinobleroom_indoor",screenadapt="coverall")]
+[Delay(time=1)]
+[CameraEffect(effect="Grayscale", fadetime=0, keep=true, initamount=0, amount=0.7, block=true)]
+[playMusic(intro="$nervous_intro", key="$nervous_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=1)]
+[CameraEffect(effect="Grayscale", fadetime=1, amount=0, block=true)]
+[delay(time=1)]
+[Dialog]
+[name="Voce cupa"] Maestà… ho appena ricevuto la notizia: quei due poveri parlamentari sono morti in carcere.
+[name="Voce infervorata"]Hanno avuto ciò che meritavano. È ora che il Parlamento capisca che deve servire Victoria, non i grandi mercanti che gli riempiono le tasche d'oro.
+[name="Voce cupa"] Comprendo la sua impazienza. Tuttavia c'è chi teme che le pressioni da lei esercitate sui tribunali abbiano spaventato molti parlamentari che finora stavano a guardare, e che d'ora in poi possano commettere qualche passo falso.
+[name="Voce infervorata"] È giusto che abbiano paura! Così capiranno meglio qual è il loro posto.
+[name="Voce infervorata"] Una guerra dopo l'altra divora le ricchezze che i nostri avi hanno accumulato per generazioni, e intanto certi avvoltoi ingordi si ingrassano a dismisura.
+[name="Voce cupa"] Non intendo esortarla a cedere, ma se potessimo procedere un po' più piano…
+[name="Voce infervorata"] Più piano! Gli avvoltoi non sanno mai quando fermarsi. Perché non vai a chiedere a loro di andarci piano, quando si contendono il pasto?
+[name="Voce infervorata"] Se non portiamo avanti la nuova politica fiscale, quando il nemico deciderà di avventarsi su Victoria per sbranarla, perfino i mercenari ci volteranno le spalle!
+[name="Voce cupa"] Ogni soldato con la mente lucida e un briciolo d'onore resterà al suo fianco.
+[name="Voce infervorata"] Temo che anche il Drago Rosso la pensasse così, prima di essere costretto a cedere metà della sua corona.
+[name="Voce infervorata"] E come sia finito, l'abbiamo visto tutti.
+[name="Voce cupa"] Le do la mia parola: in qualunque momento, potrà contare sulla lealtà dei Cumberland.
+[name="Voce infervorata"] Ma certo, “Cumberland, nobile e pura in eterno”… come potrei mai dubitare da che parte stai?
+[name="Voce infervorata"] Eppure, Robert, Victoria è arrivata a un momento davvero critico. Su questa terra, l'autorità del re si affievolisce di giorno in giorno.
+[name="Voce cupa"] Maestà, perché mai pensa una cosa simile?
+[name="Voce cupa"] Dopodomani è il suo genetliaco: tutti non vedono l'ora di vederla, i soldati sono impazienti di renderle omaggio e le acclamazioni del popolo sommergeranno di certo la piazza d'armi.
+[name="Voce infervorata"] Quest'anno, forse. Ma l'anno prossimo? E quando sarà la mia Alexandrina a salire al trono?
+[name="Voce infervorata"] Robert, prima o poi ce ne andremo tutti.
+[name="Voce cupa"] Maestà! Lei—
+[dialog]
+[PlaySound(key="$doorknockquite")]
+[delay(time=1)]
+[PlaySound(key="$dooropenquite", volume=1)]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[Character(name="char_empty")]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[characteraction(name="middle", type="move", xpos=200, fadetime=0.3, block=true)]
+[delay(time=0.51)]
+[characteraction(name="middle", type="move", xpos=-200, fadetime=1, block=false)]
+[Character(name="avg_npc_408_1#1$1",fadetime=0.7)]
+[delay(time=2)]
+[name="Ufficiale di Victoria"] Maestà. Signor duca.
+[character(name="avg_npc_408_1#1$1")]
+[name="Ufficiale di Victoria"] Perdonate se vi disturbo senza essere stato chiamato, ma ho appena ricevuto un rapporto—
+[character(name="avg_npc_408_1#1$1")]
+[name="Ufficiale di Victoria"] Qualcuno si è introdotto nei sotterranei del Palazzo reale: il Respiro dei Re è scomparso.
+[dialog]
+[character]
+[name="Voce cupa"] …Come?
+[character(name="avg_npc_408_1#1$1")]
+[name="Ufficiale di Victoria"] E… anche di Sua Altezza Alexandrina non si sa più nulla.
+[character(name="avg_npc_408_1#1$1")]
+[name="Ufficiale di Victoria"] La Guardia ha già isolato le zone interessate e le ricerche sono in corso, ma per il momento non c'è nessuna traccia…
+[dialog]
+[character]
+[name="Voce cupa"] In una situazione delicata come questa, Sua Altezza Alexandrina sparisce insieme alla Spada del Regno?
+[name="Voce cupa"] No, nessun nobile arriverebbe a tanta sfrontatezza, eppure…
+[name="Voce cupa"] Maestà, stia tranquillo: me ne occuperò personalmente, vado subito a…
+[name="Voce infervorata"] Non c'è motivo di agitarsi, vecchio amico mio. Alexandrina è in compagnia del suo maestro: sono certo che nessuno potrà farle del male.
+[name="Voce cupa"] Il suo maestro? Intende dire…
+[name="Voce infervorata"] È molto buono con Alexandrina. Non ricordo che abbia mai mostrato altrettanta premura nei miei confronti.
+[name="Voce infervorata"] Quanto al nostro Respiro dei Re, ovunque si trovi, farà il suo dovere.
+[name="Voce cupa"] Intende… il dovere della Spada del Regno?
+[name="Voce infervorata"] Heh. Prima ancora di essere studiata e ristudiata da quei vecchi parrucconi, la Spada del Regno esiste per essere impugnata da un sovrano virtuoso.
+[name="Voce infervorata"] Tutti noi attendiamo che quel giorno arrivi.
+[name="Voce cupa"] ……
+[name="Voce cupa"] Ho capito.
+[name="Voce infervorata"] Robert. Per le nostre figlie.
+[name="Voce cupa"] Sì, Maestà… e per Victoria.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[Background(image="32_g2_dukegarden",screenadapt="coverall")]
+[Delay(time=1)]
+[playMusic(intro="$path_intro", key="$path_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]
+[Character(name="avg_npc_663_1#1$1", name2="avg_npc_655_1#1$1",fadetime=0.7)]
+[delay(time=0.7)]
+[Character(name="avg_npc_663_1#1$1", name2="avg_npc_655_1#1$1", focus=1)]
+[name="La cameriera Ailshie"] Aspetti un momento, signorina, non corra così—
+[Character(name="avg_npc_663_1#1$1", name2="avg_npc_655_1#1$1", focus=2)]
+[name="Allerdale"] Non posso, Ailshie, devo andare da mio padre!
+[Character(name="avg_npc_663_1#1$1", name2="avg_npc_655_1#10$1", focus=2)]
+[name="Allerdale"] So che oggi è a casa, e se non mi sbrigo se ne andrà di nuovo chissà dove!
+[Character(name="avg_npc_663_1#1$1", name2="avg_npc_655_1#10$1", focus=1)]
+[name="La cameriera Ailshie"]Il signor duca è molto occupato in questi giorni, ma se sapesse che lo sta cercando, troverebbe di sicuro il tempo per stare un po' con lei.
+[Character(name="avg_npc_663_1#1$1", name2="avg_npc_655_1#7$1", focus=2)]
+[name="Allerdale"] Non voglio che stia con me!
+[Character(name="avg_npc_663_1#1$1", name2="avg_npc_655_1#7$1", focus=1)]
+[name="La cameriera Ailshie"]E allora perché ha tanta fretta di vederlo…?
+[Character(name="avg_npc_663_1#1$1", name2="avg_npc_655_1#6$1", focus=2)]
+[name="Allerdale"] Io… devo dirgli chiaro e tondo che nella Contea di York non ci voglio andare.
+[Character(name="avg_npc_663_1#1$1", name2="avg_npc_655_1#6$1", focus=1)]
+[name="La cameriera Ailshie"]Non le piace la campagna? La tenuta laggiù è molto più spaziosa di questa casa. Lei adorava quel prato, e si trascinava sempre dietro i figli dei fittavoli a giocare a cricket.
+[Character(name="avg_npc_663_1#1$1", name2="avg_npc_655_1#8$1", focus=2)]
+[name="Allerdale"] Certo che mi piace, quel posto!
+[Character(name="avg_npc_663_1#1$1", name2="avg_npc_655_1#6$1", focus=2)]
+[name="Allerdale"] Però non è ancora estate, e di solito in questo periodo restiamo a Londinium. E poi stavolta partiamo solo io e la mamma: non ti sembra strano?
+[Character(name="avg_npc_663_1#1$1", name2="avg_npc_655_1#6$1", focus=1)]
+[name="La cameriera Ailshie"]Non si agiti. Il maggiordomo della contessa di Manchester mi ha detto che quest'anno molti signorini e signorine delle famiglie nobili sono andati in villeggiatura in campagna prima del solito. Magari è l'ultima moda dell'alta società, chissà?
+[Character(name="avg_npc_663_1#1$1", name2="avg_npc_655_1#7$1", focus=2)]
+[name="Allerdale"] Ma figurati.
+[Character(name="avg_npc_663_1#1$1", name2="avg_npc_655_1#6$1", focus=2)]
+[name="Allerdale"] Ailshie, papà mi evita. Vuole mandarmi via, ma perché? Perché gli chiedo sempre di insegnarmi a tirare di spada, o perché non riesco mai a imparare la lingua di Gaul? È per questo che ce l'ha con me?
+[Character(name="avg_npc_663_1#1$1", name2="avg_npc_655_1#6$1", focus=1)]
+[name="La cameriera Ailshie"]Signorina Allerdale, forse non dovrei dirglielo, ma…
+[Character(name="avg_npc_663_1#1$1", name2="avg_npc_655_1#2$1", focus=2)]
+[name="Allerdale"] Qui non c'è l'insegnante di galateo: di quello che dovresti o non dovresti dire non m'importa proprio niente.
+[Character(name="avg_npc_663_1#1$1", name2="avg_npc_655_1#2$1", focus=1)]
+[name="La cameriera Ailshie"]…Posso solo dirle quello che vedo io.
+[Character(name="avg_npc_663_1#1$1", name2="avg_npc_655_1#2$1", focus=1)]
+[name="La cameriera Ailshie"]Signorina, il signor duca le vuole un gran bene. Qualunque decisione prenda, lo fa per il bene suo e della signora duchessa.
+[Character(name="avg_npc_663_1#1$1", name2="avg_npc_655_1#6$1", focus=2)]
+[name="Allerdale"] Se vuole il mio bene, a maggior ragione non dovrebbe mandarmi via.
+[Character(name="avg_npc_663_1#1$1", name2="avg_npc_655_1#10$1", focus=2)]
+[name="Allerdale"] Io… mi mancherà. Mi mancherà tantissimo.
+[Character(name="avg_npc_663_1#1$1", name2="avg_npc_655_1#10$1", focus=1)]
+[name="La cameriera Ailshie"]Ah ah… ma guardi un po', perché tutto questo imbarazzo?
+[Character(name="avg_npc_663_1#1$1", name2="avg_npc_655_1#8$1", focus=2)]
+[name="Allerdale"] Perché sono cose che dicono solo i bambini piccoli!
+[Character(name="avg_npc_663_1#1$1", name2="avg_npc_655_1#1$1", focus=2)]
+[name="Allerdale"] Non voglio che papà pensi che non so stare senza di lui. Devo essere più forte, così diventerò cavaliere più in fretta, proprio come la mia bis-bis-bis-bisnonna—
+[Character(name="avg_npc_663_1#1$1", name2="avg_npc_655_1#1$1", focus=1)]
+[name="La cameriera Ailshie"]Ma lei è ancora una bambina.
+[Character(name="avg_npc_663_1#1$1", name2="avg_npc_655_1#1$1", focus=1)]
+[name="La cameriera Ailshie"]Dovrebbe provare a dire al signor duca tutto quello che ha nel cuore. È un duca buono, mite e generoso, e un padre premuroso: di sicuro la capirà.
+[Character(name="avg_npc_663_1#1$1", name2="avg_npc_655_1#1$1", focus=2)]
+[name="Allerdale"] Allora mi lasci andare da lui?
+[Character(name="avg_npc_663_1#1$1", name2="avg_npc_655_1#1$1", focus=1)]
+[name="La cameriera Ailshie"]Io sono sempre dalla sua parte, qualunque cosa decida.
+[Character(name="avg_npc_663_1#1$1", name2="avg_npc_655_1#1$1", focus=1)]
+[name="La cameriera Ailshie"]Però almeno guardi dove mette i piedi e non inciampi nelle aiuole, sennò il giardiniere Jim, per la vergogna di averla fatta cadere, salterà di nuovo i pasti.
+[Character(name="avg_npc_663_1#1$1", name2="avg_npc_655_1#3$1", focus=2)]
+[name="Allerdale"] Di' a Jim che, se i suoi fiori riescono a farmi male, vuol dire che è proprio bravo!
+[dialog]
+[PlaySound(key="$rungeneral", volume=0.9)]
+[characteraction(name="right", type="move", xpos=300, fadetime=2,block=false)]
+[character(name="avg_npc_663_1#1$1",name2="char_empty",fadetime=0.5)]
+[delay(time=2)]
+[Character(name="avg_npc_663_1#1$1", name2="char_empty", focus=1)]
+[name="La cameriera Ailshie"]Ah… con lei non c'è proprio niente da fare.
+[Character(name="avg_npc_663_1#1$1", name2="char_empty", focus=1)]
+[name="La cameriera Ailshie"]Stia attenta al vestito, signorina Allerdale… Stasera, alla cena, deve presentarsi davanti a Sua Maestà!
+[musicvolume(volume=0.2, fadetime=1)]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Delay(time=1)]
+[Background(image="bg_manorindoor",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[musicvolume(volume=0.4, fadetime=1)]
+[Character(name="avg_npc_176", name2="avg_npc_175",fadetime=0.7)]
+[delay(time=0.7)]
+[Character(name="avg_npc_176", name2="avg_npc_175", focus=1)]
+[name="Gentiluomo"] Ha visto il famoso Charles Lynch?
+[Character(name="avg_npc_176", name2="avg_npc_175", focus=2)]
+[name="Nobildonna"]Il nuovo Cavaliere a vapore… Alla sua età, che traguardo straordinario. Oggi di sicuro molti sono venuti apposta per lui.
+[Character(name="avg_npc_176", name2="avg_npc_175", focus=1)]
+[name="Gentiluomo"] Peccato che sia ripartito di corsa poco dopo essere arrivato. Ho sentito che tutti i Cavalieri a vapore di stanza a Londinium hanno ricevuto nello stesso momento l'ordine di trasferimento.
+[Character(name="avg_npc_176", name2="avg_npc_175", focus=2)]
+[name="Nobildonna"]…Stavolta è Sargon o Leithanien?
+[Character(name="avg_npc_176", name2="avg_npc_175", focus=2)]
+[name="Nobildonna"]Il Cielo protegga Victoria, basta guerre! Ogni volta che ne finisce una, devo vendere qualche altro quadro lasciatomi dal nonno. I prezzi salgono troppo in fretta.
+[Character(name="avg_npc_176", name2="avg_npc_175", focus=1)]
+[name="Gentiluomo"] Stavolta l'ordine arriva direttamente dal Parlamento.
+[Character(name="avg_npc_176", name2="avg_npc_175", focus=2)]
+[name="Nobildonna"]…Dal Parlamento?
+[Character(name="avg_npc_176", name2="avg_npc_175", focus=2)]
+[name="Nobildonna"]Ah, certo… I Cavalieri a vapore dipendono dal Parlamento. Lei è sempre così ben informato.
+[Character(name="avg_npc_176", name2="avg_npc_175", focus=1)]
+[name="Gentiluomo"] Più si sa, meglio si investe, specie di questi tempi. E non è solo questione di quante sterline si guadagnano o si perdono.
+[Character(name="avg_npc_176", name2="avg_npc_175", focus=1)]
+[name="Gentiluomo"] Stiamo decidendo il futuro di questo paese, ed è proprio per questo che conviene conoscere quante più persone di valore.
+[Character(name="avg_npc_176", name2="avg_npc_175", focus=1)]
+[name="Gentiluomo"] Il maggiore Lynch…
+[Character(name="avg_npc_176", name2="avg_npc_175", focus=2)]
+[name="Nobildonna"]Ormai bisogna chiamarlo sir Charles.
+[Character(name="avg_npc_176", name2="avg_npc_175", focus=1)]
+[name="Gentiluomo"] …Sir Charles è un cavaliere retto e coscienzioso, fedele al nostro paese, fedele a Victoria.
+[Character(name="avg_npc_176", name2="avg_npc_175", focus=1)]
+[name="Gentiluomo"] Ha prestato servizio per quasi dieci anni su una nave da guerra veloce nella Marca di frontiera del nord, coprendosi di meriti di guerra, e ancora così giovane è già stato elevato a Cavaliere a vapore. Ha davvero un futuro radioso davanti a sé.
+[Character(name="avg_npc_176", name2="avg_npc_175", focus=2)]
+[name="Nobildonna"]Ho sentito che un tempo viveva anche lui a Londinium, proprio qui ad Auchterigg, mi pare? Della sua famiglia, però, non ho mai sentito parlare.
+[Character(name="avg_npc_176", name2="avg_npc_175", focus=1)]
+[name="Gentiluomo"] Qualunque cosa faccia la sua famiglia, lui è un pilastro di Victoria.
+[Character(name="avg_npc_176", name2="avg_npc_175", focus=1)]
+[name="Gentiluomo"] Oggi chi ha l'onore di diventare Cavaliere a vapore non ha più niente a che vedere con i cortigiani di una volta, che stavano attorno a Sua Maestà buoni solo ad adularlo.
+[Character(name="avg_npc_176", name2="avg_npc_175", focus=2)]
+[name="Nobildonna"]Mi pare che lei stia alludendo a qualcuno.
+[Character(name="avg_npc_176", name2="avg_npc_175", focus=1)]
+[name="Gentiluomo"] No, no, no, non mi permetterei mai. Dico solo che, accanto a un gioiello come sir Charles, certa gente che campa ancora della gloria degli avi sfigura parecchio—
+[Character(name="avg_npc_655_1#7$1")]
+[name="Allerdale"]  ……
+[dialog]
+[dialog]
+[Dialog]
+[Character(name="char_empty", name2="avg_npc_176")]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[characteraction(name="left", type="move", xpos=-200, fadetime=0.3, block=true)]
+[delay(time=0.51)]
+[characteraction(name="left", type="move", xpos=200, fadetime=1, block=false)]
+[Character(name="avg_npc_655_1#7$1", name2="avg_npc_176",fadetime=0.7)]
+[delay(time=1.2)]
+[stopmusic(fadetime=1)]
+[Characteraction(name="left", type="move", xpos=250, power=16, times=2, fadetime=0.4, isblock=true)]
+[PlaySound(key="$fightgeneral",volume=0.4)] 
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Characteraction(name="left", type="move", xpos=-25, power=16, times=2, fadetime=0.4, block=true)]
+[Characteraction(name="right", type="jump", xpos=50, power=15, times=2, fadetime=0.5, block=true)]
+[dialog]
+[Delay(time=0.7)]
+[playMusic(intro="$drift_intro", key="$drift_loop", volume=0.4)]
+[Character(name="avg_npc_655_1#7$1", name2="avg_npc_176", focus=2)]
+[name="Gentiluomo"] Ohi ohi… Di chi è questa bambina? Che modi sono, correre all'impazzata per il salone? Se disturba Sua Maestà o il signor duca, finirà dritta in arresto!
+[Character(name="avg_npc_175")]
+[name="Nobildonna"]Quel vestito… e quei capelli… Richard, ma lei è…
+[Character(name="avg_npc_655_1#4$1")]
+[name="Allerdale"] I Cumberland non sono degli adulatori!
+[Character(name="avg_npc_655_1#4$1")]
+[name="Allerdale"] Ce la meritiamo, l'armatura a vapore! Per Sua Maestà e per Victoria, noi andremo alla carica e daremo la vita!
+[Character(name="avg_npc_663_1#1$1")]
+[name="La cameriera Ailshie"] Signorina Allerdale!
+[Character(name="avg_npc_663_1#1$1")]
+[name="La cameriera Ailshie"] Chiedo mille volte scusa, milord, signora Martha… La signorina non si sente bene, non voleva mancare di rispetto agli ospiti. Avrei dovuto accompagnarla a riposare: è colpa mia.
+[Character(name="avg_npc_655_1#7$1")]
+[name="Allerdale"] Ailshie, come fa a essere colpa tua?!
+[Character(name="avg_npc_655_1#4$1")]
+[name="Allerdale"] Non permetterò a nessuno di infangare l'onore dei Cumberland!
+[Character(name="avg_npc_655_1#7$1")]
+[name="Allerdale"] Anch'io diventerò Cavaliere a vapore, e sarò grande come i miei antenati!
+[Character(name="avg_npc_655_1#4$1")]
+[name="Allerdale"] Quando sarò grande… io… io ve lo dimostrerò, a tutti quanti!
+[Character(name="avg_npc_663_1#1$1")]
+[name="La cameriera Ailshie"] Signorina!
+[Character(name="avg_npc_655_1#7$1")]
+[name="Allerdale"] ……
+[Character(name="avg_npc_655_1#7$1")]
+[name="Allerdale"] Con permesso.
+[dialog]
+[PlaySound(key="$rungeneral", volume=0.9)]
+[character(fadetime=1.5)]
+[delay(time=2)]
+[Character(name="avg_npc_663_1#1$1")]
+[name="La cameriera Ailshie"] Ah, non corra così!
+[Character(name="avg_npc_663_1#1$1")]
+[name="La cameriera Ailshie"] Milord, signora, devo andare a cercare la signorina Allerdale. Col vostro permesso.
+[dialog]
+[PlaySound(key="$rungeneral", volume=0.9)]
+[character(fadetime=1.5)]
+[delay(time=2)]
+[Character(name="avg_npc_176", name2="avg_npc_175", focus=2)]
+[name="Nobildonna"]Però, la nostra signorina Allerdale: una brava bambina, che non ha peli sulla lingua.
+[Character(name="avg_npc_176", name2="avg_npc_175", focus=1)]
+[name="Gentiluomo"] Eh eh… Pensavo che avremmo visto la signorina Allerdale solo a cena. Siamo stati fortunati, non è vero, Martha?
+[Character(name="avg_npc_176", name2="avg_npc_175", focus=1)]
+[name="Gentiluomo"] I bambini possono sempre permettersi di essere innocenti. Ma chiunque sia…
+[Character(name="avg_npc_176", name2="avg_npc_175", focus=1)]
+[name="Gentiluomo"] prima o poi deve imparare a crescere.
+[dialog]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[dialog]
+[character]
+[Background]
+[PlaySound(key="$rungeneral", volume=0.9)]
+[delay(time=2)]
+Allerdale corre a perdifiato per un lungo tratto.
+Doveva andare da suo padre, e invece, senza sapere bene perché, si è infilata in questa stanzetta. È lontana sia dal salone sia dallo studio del duca, quasi a ridosso della soffitta.
+Forse è perché è arrabbiata. Non capisce perché papà voglia mandarla via, e ancora meno perché quegli ospiti tutti agghindati parlino così dei Cumberland.
+[PlaySound(key="$dooropenquite", volume=1)]
+Ogni volta che qualcosa le va storto, come quando perde una partita di cricket o quando suo padre, il duca, manca alla sua festa di compleanno, viene qui a fare due chiacchiere con la sua vecchia amica.
+[dialog]
+[delay(time=1)]
+[Image(image="32_i15",screenadapt="coverall",fadetime=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=1)]
+[name="Allerdale"] Se ne sono scordati tutti: la più grande dei Cavalieri a vapore è lei!
+[name="Allerdale"] Però papà mi ha insegnato che chi è davvero coraggioso non ha paura di sacrificarsi, e ancora meno di essere dimenticato… quindi non avrei dovuto mettermi a discutere con loro.
+[name="Allerdale"] Vorrei tanto crescere in fretta… e diventare anch'io la più gloriosa dei Cavalieri a vapore, e sconfiggere tutti i nostri nemici!
+[name="Allerdale"] E tutti quelli che parlano male dei Cumberland, uno per uno, dovranno abbassare la testa dalla vergogna!
+[name="Allerdale"] Forte come lei, probabilmente, non ci diventerò mai. Ma se riuscissi a esserlo la metà, anzi no, due terzi di lei, sarei contenta.
+[name="Allerdale"] Mm, però papà dice che chi porta il nome dei Cumberland deve puntare sempre al traguardo più alto! E allora…
+[name="Allerdale"] Lei mi terrà d'occhio, vero? E io, naturalmente, non sarò da meno!
+[dialog]
+[stopmusic(fadetime=1)]
+[image(fadetime=1)]
+[delay(time=1)]
+[playsound(key="$d_gen_walk_n",volume=0.4)]
+[delay(time=1)]
+[Character(name="avg_npc_655_1#5$1")]
+[name="Allerdale"] (…Arriva qualcuno?!)
+[name="Allerdale"] (È Ailshie?)
+[dialog]
+[character]
+Non ha nessuna voglia di farsi riportare così presto nel salone, così si acquatta e con un balzo sguscia dietro la familiare armatura a vapore.
+L'armatura mutilata avvolge del tutto il suo corpicino, come a proteggere una giovane discendente.
+[PlaySound(key="$d_avg_walk_stage")]
+Passi sconosciuti si avvicinano.
+L'armatura le copre gran parte della visuale: Allerdale non riesce a vederli in faccia, scorge solo due ombre deformate.
+[dialog]
+[Background(image="bg_black",screenadapt="coverall")] 
+[Character(name="avg_npc_408_1#1$1",blackstart=0.2,blackend=0.7,name2="avg_npc_177",blackstart2=0.2,blackend2=0.7,fadetime=0.7)]
+[playMusic(intro="$plot_intro", key="$plot_loop", volume=0.4)]
+[delay(time=1)]
+[Character(name="avg_npc_408_1#1$1",blackstart=0.2,blackend=0.7,name2="avg_npc_177",blackstart2=0.2,blackend2=0.7,focus=1)]
+[name="Ufficiale dal volto indistinto"] Il tempo stringe, e un'occasione così non capita spesso: dobbiamo chiarire alcune cose.
+[Character(name="avg_npc_408_1#1$1",blackstart=0.2,blackend=0.7,name2="avg_npc_177",blackstart2=0.2,blackend2=0.7,focus=2)]
+[name="Mercante dal volto in ombra"]…È sicuro che qui non ci sia pericolo?
+[Character(name="avg_npc_408_1#1$1",blackstart=0.2,blackend=0.7,name2="avg_npc_177",blackstart2=0.2,blackend2=0.7,focus=1)]
+[name="Ufficiale dal volto indistinto"]È un angolo appartato. Gli altri ospiti sono ancora tutti nel salone: nessuno ci ha visti allontanarci.
+[Character(name="avg_npc_408_1#1$1",blackstart=0.2,blackend=0.7,name2="avg_npc_177",blackstart2=0.2,blackend2=0.7,focus=-1)]
+No, qualcuno se n'è accorto.
+Non a tutti piace restare a girarsi i pollici in un salone sfarzoso, pensa Allerdale.
+[Character(name="avg_npc_408_1#1$1",blackstart=0.2,blackend=0.7,name2="avg_npc_177",blackstart2=0.2,blackend2=0.7,focus=2)]
+[name="Mercante dal volto in ombra"]Non capisco. Perché non agiamo oggi? Il leone è finalmente uscito dalla sua tana, e qui di guardie ce ne sono ben poche.
+[Character(name="avg_npc_408_1#1$1",blackstart=0.2,blackend=0.7,name2="avg_npc_177",blackstart2=0.2,blackend2=0.7,focus=1)]
+[name="Ufficiale dal volto indistinto"]Un assassinio non risolverebbe niente.
+[Character(name="avg_npc_408_1#1$1",blackstart=0.2,blackend=0.7,name2="avg_npc_177",blackstart2=0.2,blackend2=0.7,focus=2)]
+[name="Mercante dal volto in ombra"]Non mi dica che ha paura della forca, signor ufficiale.
+[Character(name="avg_npc_408_1#1$1",blackstart=0.2,blackend=0.7,name2="avg_npc_177",blackstart2=0.2,blackend2=0.7,focus=1)]
+[name="Ufficiale dal volto indistinto"]Rispetto alla tua paura della povertà, la forca per me è ben poca cosa.
+[Character(name="avg_npc_408_1#1$1",blackstart=0.2,blackend=0.7,name2="avg_npc_177",blackstart2=0.2,blackend2=0.7,focus=2)]
+[name="Mercante dal volto in ombra"]Sono stufo di vivere con la testa e il portafoglio in mano ad altri. Sia così gentile da sbrigarsi.
+[Character(name="avg_npc_408_1#1$1",blackstart=0.2,blackend=0.7,name2="avg_npc_177",blackstart2=0.2,blackend2=0.7,focus=1)]
+[name="Ufficiale dal volto indistinto"]Morto il vecchio leone, restano i cuccioli. La corona resterebbe salda sulle loro teste, e noi saremmo ancora aggiogati come bestie da tiro.
+[Character(name="avg_npc_408_1#1$1",blackstart=0.2,blackend=0.7,name2="avg_npc_177",blackstart2=0.2,blackend2=0.7,focus=2)]
+[name="Mercante dal volto in ombra"]Se riusciamo a uccidere un re, possiamo ucciderne anche un secondo.
+[Character(name="avg_npc_408_1#1$1",blackstart=0.2,blackend=0.7,name2="avg_npc_177",blackstart2=0.2,blackend2=0.7,focus=1)]
+[name="Ufficiale dal volto indistinto"]Facile a dirsi. Ascoltami bene: dobbiamo avere pazienza.
+[Character(name="avg_npc_408_1#1$1",blackstart=0.2,blackend=0.7,name2="avg_npc_177",blackstart2=0.2,blackend2=0.7,focus=1)]
+[name="Ufficiale dal volto indistinto"]I Cavalieri a vapore sono stati trasferiti tutti. Quando torneranno a Londinium, i giochi saranno fatti.
+[Character(name="avg_npc_408_1#1$1",blackstart=0.2,blackend=0.7,name2="avg_npc_177",blackstart2=0.2,blackend2=0.7,focus=2)]
+[name="Mercante dal volto in ombra"]E allora cosa faranno?
+[Character(name="avg_npc_408_1#1$1",blackstart=0.2,blackend=0.7,name2="avg_npc_177",blackstart2=0.2,blackend2=0.7,focus=1)]
+[name="Ufficiale dal volto indistinto"]Faranno come quei signori: non cercano il proprio tornaconto, hanno a cuore solo Victoria. Anche se non potranno appoggiarci apertamente, capiranno le decisioni prese in alto.
+[Character(name="avg_npc_408_1#1$1",blackstart=0.2,blackend=0.7,name2="avg_npc_177",blackstart2=0.2,blackend2=0.7,focus=2)]
+[name="Mercante dal volto in ombra"]Resta la Guardia Reale.
+[Character(name="avg_npc_408_1#1$1",blackstart=0.2,blackend=0.7,name2="avg_npc_177",blackstart2=0.2,blackend2=0.7,focus=1)]
+[name="Ufficiale dal volto indistinto"]La piazza d'armi…
+[Character(name="avg_npc_408_1#1$1",blackstart=0.2,blackend=0.7,name2="avg_npc_177",blackstart2=0.2,blackend2=0.7,focus=1)]
+[name="Ufficiale dal volto indistinto"]…tenere a bada tutti i Cavalieri della Torre… la chiave è prendere il controllo della guarnigione cittadina…
+[Character(name="avg_npc_408_1#1$1",blackstart=0.2,blackend=0.7,name2="avg_npc_177",blackstart2=0.2,blackend2=0.7,focus=1)]
+[name="Ufficiale dal volto indistinto"]…alcuni granduchi ne hanno abbastanza da tempo…
+[Character(name="avg_npc_408_1#1$1",blackstart=0.2,blackend=0.7,name2="avg_npc_177",blackstart2=0.2,blackend2=0.7,focus=-1)]
+Allerdale ha la faccia premuta contro il metallo gelido dell'armatura, eppure il sudore continua a imperlarle la fronte.
+Restare immobile diventa sempre più difficile, e in più deve trattenere il respiro. Le voci delle due ombre si allontanano piano piano, poi all'improvviso le arrivano proprio davanti.
+Ha un sussulto e fa di tutto per non sporgere, con perfino le dita dei piedi tese allo spasimo.
+[Character(name="avg_npc_408_1#1$1",blackstart=0.2,blackend=0.7,name2="avg_npc_177",blackstart2=0.2,blackend2=0.7,focus=2)]
+[name="Mercante dal volto in ombra"]Questo ferrovecchio è sempre stato qui?
+[Character(name="avg_npc_408_1#1$1",blackstart=0.2,blackend=0.7,name2="avg_npc_177",blackstart2=0.2,blackend2=0.7,focus=1)]
+[name="Ufficiale dal volto indistinto"]…È l'armatura di uno dei primi Cavalieri a vapore.
+[Character(name="avg_npc_408_1#1$1",blackstart=0.2,blackend=0.7,name2="avg_npc_177",blackstart2=0.2,blackend2=0.7,focus=2)]
+[name="Mercante dal volto in ombra"]Dei primi?! Sono passati più di duecento anni: a questo punto è un pezzo d'antiquariato, no? Ci si ricaverebbe di sicuro un bel gruzzolo.
+[Character(name="avg_npc_408_1#1$1",blackstart=0.2,blackend=0.7,name2="avg_npc_177",blackstart2=0.2,blackend2=0.7,focus=1)]
+[name="Ufficiale dal volto indistinto"]Non vedi lo stemma? È l'armatura a vapore dei Cumberland.
+[Character(name="avg_npc_408_1#1$1",blackstart=0.2,blackend=0.7,name2="avg_npc_177",blackstart2=0.2,blackend2=0.7,focus=1)]
+[name="Ufficiale dal volto indistinto"]Un tempo, chi la indossava tenne testa all'artiglieria di Gaul per tre ore buone, solo per permettere al sovrano di allora e alla povera gente travolta con lui di mettersi in salvo.
+[Character(name="avg_npc_408_1#1$1",blackstart=0.2,blackend=0.7,name2="avg_npc_177",blackstart2=0.2,blackend2=0.7,focus=1)]
+[name="Ufficiale dal volto indistinto"]Solo quando ripulirono il campo di battaglia si accorsero che le cannonate ne avevano lasciata in piedi soltanto metà, e che chi c'era dentro era probabilmente morto poco dopo l'inizio del bombardamento—
+[Character(name="avg_npc_408_1#1$1",blackstart=0.2,blackend=0.7,name2="avg_npc_177",blackstart2=0.2,blackend2=0.7,focus=1)]
+[name="Ufficiale dal volto indistinto"]—ma anche dopo la morte, quel cavaliere continuò a difendere il suo re e la sua gente, rifiutandosi di cadere.
+[Character(name="avg_npc_408_1#1$1",blackstart=0.2,blackend=0.7,name2="avg_npc_177",blackstart2=0.2,blackend2=0.7,focus=2)]
+[name="Mercante dal volto in ombra"]Il sangue di Gaul ce l'ha lei, eppure, chi l'avrebbe detto, ama ricordare le gesta eroiche di questi grandi nobili più di me.
+[Character(name="avg_npc_408_1#1$1",blackstart=0.2,blackend=0.7,name2="avg_npc_177",blackstart2=0.2,blackend2=0.7,focus=1)]
+[name="Ufficiale dal volto indistinto"]…Nutro solo il rispetto più elementare per chi merita di essere chiamato eroe.
+[Character(name="avg_npc_408_1#1$1",blackstart=0.2,blackend=0.7,name2="avg_npc_177",blackstart2=0.2,blackend2=0.7,focus=1)]
+[name="Ufficiale dal volto indistinto"]I cimeli di un eroe non meritano di essere squadrati con occhi come i tuoi. Anche se un giorno questa residenza finisse in cenere, i Cumberland non si separerebbero mai da quest'armatura.
+[Character(name="avg_npc_408_1#1$1",blackstart=0.2,blackend=0.7,name2="avg_npc_177",blackstart2=0.2,blackend2=0.7,focus=2)]
+[name="Mercante dal volto in ombra"]Ah… il dannato senso dell'onore dei nobili, vero? Per me non ha alcun senso.
+[Character(name="avg_npc_408_1#1$1",blackstart=0.2,blackend=0.7,name2="avg_npc_177",blackstart2=0.2,blackend2=0.7,focus=2)]
+[name="Mercante dal volto in ombra"]Potrebbe benissimo starsene a guardare come gli altri granduchi. Chiunque governi la città, almeno sulla carta, per ora il potere dei granduchi non ne risentirebbe.
+[Character(name="avg_npc_408_1#1$1",blackstart=0.2,blackend=0.7,name2="avg_npc_177",blackstart2=0.2,blackend2=0.7,focus=1)]
+[name="Ufficiale dal volto indistinto"]Se sapesse piegarsi ai tempi, non sarebbe un Cumberland.
+[Character(name="avg_npc_408_1#1$1",blackstart=0.2,blackend=0.7,name2="avg_npc_177",blackstart2=0.2,blackend2=0.7,focus=1)]
+[name="Ufficiale dal volto indistinto"]Perché non riesce a lasciar perdere la sua fedeltà ai leoni? Victoria sta per affrontare un cambiamento enorme: farebbe meglio a capire in fretta a che cosa deve essere fedele.
+[dialog]
+[Character(name="avg_npc_408_1#1$1",blackstart=0.2,blackend=0.7,name2="avg_npc_177",blackstart2=0.2,blackend2=0.7)]
+[PlaySound(key="$d_avg_crwddiscuss_inside", channel="slide",loop=true,volume=0.8)]
+[delay(time=1)]
+[Character(name="avg_npc_408_1#1$1",blackstart=0.2,blackend=0.7,name2="avg_npc_177",blackstart2=0.2,blackend2=0.7,focus=2)]
+[name="Mercante dal volto in ombra"]Che succede là sotto?
+[Character(name="avg_npc_408_1#1$1",blackstart=0.2,blackend=0.7,name2="avg_npc_177",blackstart2=0.2,blackend2=0.7,focus=1)]
+[name="Ufficiale dal volto indistinto"]Un gran numero di soldati ha appena circondato la residenza del duca.
+[Character(name="avg_npc_408_1#1$1",blackstart=0.2,blackend=0.7,name2="avg_npc_177",blackstart2=0.2,blackend2=0.7,focus=2)]
+[name="Mercante dal volto in ombra"]Cosa?!
+[Character(name="avg_npc_408_1#1$1",blackstart=0.2,blackend=0.7,name2="avg_npc_177",blackstart2=0.2,blackend2=0.7,focus=1)]
+[name="Ufficiale dal volto indistinto"]Zitto. Ascolta bene.
+[dialog]
+[character]
+[stopsound(channel="slide", fadetime=3)]
+[name="Ufficiale di Victoria"]Sotterranei del Palazzo… intrusi…
+[name="Ufficiale di Victoria"]La spada… rubata…
+[name="Ufficiale di Victoria"]Bloccate le strade principali di Auchterigg… nessuno entra o esce…
+[Character(name="avg_npc_408_1#1$1",blackstart=0.2,blackend=0.7,name2="avg_npc_177",blackstart2=0.2,blackend2=0.7,focus=2)]
+[name="Mercante dal volto in ombra"]Sente cosa dicono là sotto?
+[Character(name="avg_npc_408_1#1$1",blackstart=0.2,blackend=0.7,name2="avg_npc_177",blackstart2=0.2,blackend2=0.7,focus=1)]
+[name="Ufficiale dal volto indistinto"]Stanno cercando qualcuno.
+[Character(name="avg_npc_408_1#1$1",blackstart=0.2,blackend=0.7,name2="avg_npc_177",blackstart2=0.2,blackend2=0.7,focus=2)]
+[name="Mercante dal volto in ombra"]Chi?
+[Character(name="avg_npc_408_1#1$1",blackstart=0.2,blackend=0.7,name2="avg_npc_177",blackstart2=0.2,blackend2=0.7,focus=1)]
+[name="Ufficiale dal volto indistinto"]È uscita tutta la Guardia di Sua Maestà.
+[Character(name="avg_npc_408_1#1$1",blackstart=0.2,blackend=0.7,name2="avg_npc_177",blackstart2=0.2,blackend2=0.7,focus=2)]
+[name="Mercante dal volto in ombra"]Che sappiano del nostro incontro… Signore, cosa facciamo?
+[Character(name="avg_npc_408_1#1$1",blackstart=0.2,blackend=0.7,name2="avg_npc_177",blackstart2=0.2,blackend2=0.7,focus=-1)]
+Davanti a loro si sente un lieve rumore, come di qualcuno che sospira piano.
+Il cuore di Allerdale batte all'impazzata.
+[Dialog]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=2)]
+[Character]
+[Image]

@@ -1,0 +1,750 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="32_g6_controltower_street",screenadapt="showall")]
+[Delay(time=1)]
+[PlayMusic(intro="$warchaos_intro", key="$warchaos_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[Character(name="avg_npc_419_1#1$1",name2="avg_npc_241",fadetime=0.7,block=true)]
+[delay(time=1)]
+[Character(name="avg_npc_419_1#1$1",name2="avg_npc_241",focus=1)]
+[name="Guerriero sarkaz"]Maledetti ribelli, non finiscono mai! Ci danno il tormento dal distretto di Sudean fino a qui!
+[name="Guerriero sarkaz"]Tirate fuori quel vostro affare di ferro, quello grosso e cattivo!
+[Character(name="avg_npc_419_1#1$1",name2="avg_npc_241",focus=2)]
+[name="Soldato di Victoria"]Parli del cannone semovente? Sarkaz, abbiamo ancora un sacco di soldati là davanti!
+[Character(name="avg_npc_419_1#1$1",name2="avg_npc_241",focus=1)]
+[name="Guerriero sarkaz"]Dategli un segnale.
+[Character(name="avg_npc_419_1#1$1",name2="avg_npc_241",focus=2)]
+[name="Soldato di Victoria"]Il semovente colpisce un'area troppo ampia, non faranno in tempo a ritirarsi!
+[Character(name="avg_npc_419_1#1$1",name2="avg_npc_241",focus=1)]
+[name="Guerriero sarkaz"]Se non riescono a scappare, sono affari loro. I nostri guerrieri sanno come restare vivi sul campo di battaglia.
+[Dialog]
+[character(fadetime=0.5)]
+[Delay(time=1)]
+[PlaySound(key="$d_avg_autocannon", volume=1)]
+[CameraShake(duration=3, xstrength=10, ystrength=10, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Delay(time=5)]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Character]
+[Background(image="32_g6_controltower_street",screenadapt="showall")]
+[delay(time=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Delay(time=0.5)]
+[Character(name="avg_npc_411_1#5$1",fadetime=0.7,block=true)]
+[delay(time=0.7)]
+[name="Closure"]Laggiù… un cannone a Originium meccanico e mobile!
+[Dialog]
+[Character]
+[Delay(time=0.5)]
+[PlaySound(key="$grenade_launcher_shot", volume=0.4)]
+[delay(time=1)]
+[PlaySound(key="$grenade_explosion", volume=0.8)]
+[CameraShake(duration=1, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=1, block=true)]
+[delay(time=1)]
+[Character(name="avg_npc_411_1#4$1")]
+[name="Closure"]Ma… ma che diavolo è questa roba? Non sono normali proiettili d'artiglieria!
+[name="Closure"]Anche Kazdel ha qualche istituto di ricerca avanzata di cui non ho mai sentito parlare?
+[name="Closure"]In così poco tempo… come ha fatto Manfred?
+[Dialog]
+[Character(name="avg_npc_411_1#4$1",focus=-1)]
+[Decision(options="I droni hanno trovato la zona di controllo?;Concentrati.", values="1;2")]
+[Predicate(references="1;2")]
+[Character(name="avg_npc_411_1#5$1")]
+[name="Closure"]Zona di controllo… zona di controllo… Accidenti, Dottore, le Arti dell'Originium di questi proiettili disturbano i miei droni.
+[Character(name="avg_npc_411_1#4$1")]
+[name="Closure"]Te l'avevo detto: i sistemi di Londinium si violano facilmente, ma la stregoneria dei Sarkaz è un osso duro!
+[Dialog]
+[Character(fadetime=0)]
+[name="？？？"]Dottore, ci pensiamo noi.
+[Dialog]
+[Character(name="avg_npc_411_1#5$1",name2="avg_4072_ironmn_1#4$1",focus=1)]
+[name="Closure"]Wow, Feist!
+[Character(name="avg_npc_411_1#5$1",name2="avg_4072_ironmn_1#4$1",focus=2)]
+[name="Feist"]Abbiamo preparato tutto come hai detto tu.
+[name="Feist"]La squadra ingegneri farà in modo che i droni abbiano via libera.
+[Character(name="avg_npc_411_1#6$1",name2="avg_4072_ironmn_1#4$1",focus=1)]
+[name="Closure"]Hai un'idea?
+[Character(name="avg_npc_411_1#6$1",name2="avg_4072_ironmn_1#4$1",focus=2)]
+[name="Feist"]Signorina Closure, questi cannoni semoventi a Originium li abbiamo assemblati nella nostra fabbrica.
+[Character(name="avg_npc_411_1#6$1",name2="avg_4072_ironmn_1#4$1",focus=1)]
+[name="Closure"]Quindi… non vorrai mica smontarlo qui sul posto?
+[Character(name="avg_npc_411_1#6$1",name2="avg_4072_ironmn_1#5$1",focus=2)]
+[name="Feist"]Ahah, signorina Closure, se la nostra squadra ingegneri fosse fatta di Vampiri, magari potremmo provarci.
+[Character(name="avg_npc_411_1#6$1",name2="avg_4072_ironmn_1#1$1",focus=2)]
+[name="Feist"]Ma purtroppo siamo quasi tutti dei semplici artigiani, niente di speciale.
+[name="Feist"]È solo che conosciamo molto bene le cose che abbiamo costruito con le nostre mani.
+[name="Feist"]Sappiamo dove mirare per colpirne i punti deboli e creare un'occasione per i compagni che sanno combattere davvero.
+[Character(name="avg_npc_411_1#6$1",name2="avg_4072_ironmn_1#4$1",focus=2)]
+[name="Feist"]In fondo, è questo il contributo più grande che noi tecnici possiamo dare sul campo di battaglia, no?
+[Character(name="avg_npc_411_1#6$1",name2="avg_4072_ironmn_1#4$1",focus=1)]
+[name="Closure"]Questo cavo… vuoi arrampicarti sulla schiena di quel coso?
+[Character(name="avg_npc_411_1#6$1",name2="avg_4072_ironmn_1#4$1",focus=2)]
+[name="Feist"]Se riusciamo a bloccare la bocca da fuoco, i droni potranno funzionare normalmente, giusto?
+[Character(name="avg_npc_411_1#12$1",name2="avg_4072_ironmn_1#4$1",focus=1)]
+[name="Closure"]In teoria sì, ma è troppo rischioso…
+[Character(name="avg_npc_411_1#12$1",name2="avg_4072_ironmn_1#2$1",focus=2)]
+[name="Feist"]Questa è una collaborazione tra noi, signorina Closure.
+[Character(name="avg_npc_411_1#12$1",name2="avg_4072_ironmn_1#4$1",focus=2)]
+[name="Feist"]Tu e il Dottore potreste aiutarci a individuare il punto d'atterraggio più sicuro?
+[Dialog]
+[Character(fadetime=0.5)]
+[delay(time=1)]
+[Character(name="avg_4072_ironmn_1#1$1",fadetime=1,block=true)]
+[PlaySound(key="$grenade_explosion",volume=0.7)]
+[PlaySound(key="$d_avg_explosion", volume=0.7, loop=false, channel="explo",delay=1)]
+[PlaySound(key="$d_gen_explo_n", volume=0.7, loop=false, channel="explo1",delay=2)]
+[Character(name="avg_4072_ironmn_1#1$1",fadetime=1.5,block=true)]
+Nel fragore dei cannoni, Feist osserva il campo di battaglia davanti a sé.
+Non vede più i feroci Sarkaz, ma i macchinari a lui familiarissimi accanto alla catena di montaggio. Il rumore della grossa macchina in movimento non è poi così diverso dai ritmi che conosce meglio.
+Si riprenderà la loro città, a modo suo.
+[Dialog]
+[Character(name="avg_4072_ironmn_1#4$1")]
+[name="Feist"]Fiù… ho sempre voluto vedere com'è un campo di battaglia dall'alto: non è l'occasione perfetta?
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Character]
+[Background(image="32_g6_controltower_street",screenadapt="showall")]
+[delay(time=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=0.5)]
+[PlaySound(key="$d_avg_autocannon", volume=1)]
+[CameraShake(xstrength=10, ystrength=10, vibrato=30, randomness=90, block=false, duration=-1)]
+L'enorme macchina avanza lenta per le strade.
+In confronto alla sua mole colossale, le persone sul campo di battaglia, gente di Victoria o Sarkaz che siano, sembrano minuscole.
+Nessuno può fermare i suoi passi; il suo sguardo può fondere le strade senza fatica.
+Sembra il signore di questa giungla d'acciaio.
+[playsound(key="$d_avg_overheat")]
+[CameraShake(xstrength=10, ystrength=10, vibrato=30, randomness=90, block=false, duration=0.3)]
+Ma all'improvviso emette un lamento.
+Dal punto cieco del suo campo visivo volano una decina di rampini, che si piantano saldamente nel punto più fragile del suo collo.
+Subito dopo, decine di piccole figure risalgono i cavi e si arrampicano sulla sua schiena.
+[Dialog]
+[PlaySound(key="$d_avg_ventilatingduct_climb", volume=1)]
+[delay(time=4)]
+[name="Feist"]Dottore, l'abbiamo sotto controllo!
+[Dialog]
+[Decision(options="Cecchini, eliminate i nemici nelle vicinanze!", values="1")]
+[Predicate(references="1")]
+[PlaySound(key="$d_gen_transmissionget")]
+[CharacterCutin(widgetID="1", name="avg_npc_399_1#1$1", style="cutin", fadestyle= "horiz_expand_center", fadetime=0.5, offsetx=0, width=200, block=true)]
+[name="Mercenario di Victoria"]Ricevuto!
+[Dialog]
+[PlaySound(key="$transmission",volume=0.6)]
+[CharacterCutin(widgetID="1",fadetime=0.5,block=true)]
+[delay(time=1)]
+[Dialog]
+[PlaySound(key="$e_atk_arrow_h", volume=1)]
+[PlaySound(key="$d_avg_arrow_rain", volume=0.8)]
+[CameraShake(duration=0.5, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[delay(time=0.5)]
+[Character(name="avg_npc_401_1#6$1")]
+[name="Clovisia"]Incantatori, all'attacco!
+[Character(name="avg_4040_rockr_1#10$1")]
+[name="Rockrock"]Sì!
+[Dialog]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[PlaySound(key="$firemagic_explosion",volume=0.7)]
+[PlaySound(key="$p_atk_elecball_n", volume=1, loop=false, channel="matk",delay=0.6)]
+[PlaySound(key="$b_char_fireharm",delay=0.4,volume=0.5)]
+[PlaySound(key="$icespread", delay=0.5,volume=1)]
+[PlaySound(key="$firemagic_explosion", delay=0.8,volume=0.7)]
+[Blocker(a=1, r=200, g=200, b=200, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.5, block=true)]
+[Dialog]
+[stopmusic(fadetime=1.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Background(image="32_g7_controltower",screenadapt="showall")]
+[delay(time=0.5)]
+[PlayMusic(key="$returntomist_02_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[Character(name="avg_npc_410_1#9$1")]
+[name="Sovrano dei Vampiri"]Guardati, Banshee: non lasci che nemmeno una goccia di sangue ti si avvicini.
+[Character(name="avg_npc_650_1#1$1")]
+[name="Logos"]In ogni goccia di sangue che controlli si nasconde la tua stregoneria.
+[Character(name="avg_npc_410_1#1$1")]
+[name="Sovrano dei Vampiri"]Eh eh… gli incantesimi delle Banshee.
+[Character(name="avg_npc_410_1#5$1")]
+[name="Sovrano dei Vampiri"]Da quando le Banshee sono diventate rigide e noiose come te?
+[name="Sovrano dei Vampiri"]Ricordo ancora come un tempo planavano avvolte nella notte, soffiando nei loro fischietti d'osso, una nota dopo l'altra—
+[Character(name="avg_npc_410_1#8$1")]
+[name="Sovrano dei Vampiri"]Con le loro grida acute e dolenti piangevano i viandanti smarriti nelle terre selvagge, e intanto affondavano senza pietà i loro artigli d'osso neri nella nuca di quei poveretti.
+[name="Sovrano dei Vampiri"]Banshee: ecco cos'erano le Banshee.
+[name="Sovrano dei Vampiri"]Da sempre erano i cacciatori che i Vampiri ammiravano di più. Combattevamo fianco a fianco sul campo di battaglia, con la paura come arma, e mietevamo le vite dei nemici più deboli.
+[Character(name="avg_npc_410_1#5$1")]
+[name="Sovrano dei Vampiri"]Ma le Banshee di oggi si sono smarrite. Rinchiudete il vostro vero io in abiti non molto diversi da quelli degli incantatori di Leithanien: vecchi prima del tempo, tutto pose.
+[Character(name="avg_npc_650_1#1$1")]
+[name="Logos"]Vampiro, chi si è davvero smarrito, temo, sei tu.
+[name="Logos"]Il tempo scorre sulla terra senza che nulla possa opporvisi, e dà forma anche alle vite che la abitano.
+[name="Logos"]Perché non guardi te stesso? Anche tu hai perso da tempo il tuo aspetto originario.
+[Character(name="avg_npc_410_1#1$1")]
+[name="Sovrano dei Vampiri"]Eh… e perché mai dovrei curarmi di un involucro di carne?
+[Character(name="avg_npc_650_1#1$1")]
+[name="Logos"]Eppure questo involucro, come la mia veste, è l'aspetto reale con cui oggi camminiamo su questa terra.
+[name="Logos"]Le radici delle antiche Corti sono marcite da tempo. Alle Corti di oggi resta soltanto la chioma, eppure si ostinano a non cadere a terra.
+[Character(name="avg_npc_650_1#2$1")]
+[name="Logos"]Che assurdità… Ciò che è morto continua a sottrarre nutrimento a una terra già povera, e così toglie ogni possibilità a ciò che potrebbe nascere.
+[Character(name="avg_npc_410_1#9$1")]
+[name="Sovrano dei Vampiri"]È questo il tuo vero scopo?
+[Dialog]
+[Character]
+Il sorriso svanisce dal volto del Vampiro. Accanto a lui, il sangue che ribolle si placa per un istante.
+[PlaySound(key="$smallearthquake", volume=0.7)]
+[CameraShake(duration=2.5, xstrength=30, ystrength=30, vibrato=60, randomness=90, fadeout=true, block=false)]
+Un tremito sordo sale dal suolo, e il pavimento dei piani alti comincia a oscillare.
+Sangue. È il sangue che marcia.
+[Dialog]
+[Character(name="avg_npc_394_1#12$1")]
+[name="Amiya"]Operatori, in difesa!
+[Character(name="avg_npc_404_1#8$1")]
+[name="Manfred"]……
+[name="Manfred"]Il campo di battaglia qua sotto…
+[Dialog]
+[Character]
+All'improvviso si rende conto di essersi trattenuto qui troppo a lungo. Lettou non è l'unico punto debole di questa torre di comando della guarnigione.
+Mentre lui e il Vampiro erano distratti dal “Re dei Sarkaz” e dai vecchi conoscenti, quelli di Rhodes Island e del Corpo di Autosalvezza potrebbero aver preso un'altra strada per arrivare alle informazioni che cercano.
+Ecco qual era il piano di Rhodes Island: non erano certi di poter battere in fretta lui e il Vampiro in cima alla torre, volevano soltanto guadagnare tempo.
+[Dialog]
+[Character(name="avg_npc_404_1#2$1")]
+[name="Manfred"]Devo…
+[Character(name="avg_npc_395_1#6$1")]
+[name="Ascalon"]Troppo tardi.
+[Dialog]
+[Character(name="avg_npc_404_1#2$1")]
+[delay(time=0.2)]
+[PlaySound(key="$knifegore")]
+[Blocker(a=0.7, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[CameraShake(duration=0.2, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[PlaySound(key="$e_skill_skulsrsword", volume=0.9)]
+[CameraShake(duration=0.2, ystrength=10, vibrato=12, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, fadetime=0.3, block=false)]
+[PlaySound(key="$swordtsing2", volume=1)]
+[delay(time=0.2)]
+[name="Manfred"]……
+[Dialog]
+[Character]
+Sì, è troppo tardi. Potrebbe sacrificare un braccio per liberarsi di Ascalon, ma a fermarlo davvero è il mare di sangue che ha davanti.
+Il Vampiro è ormai furioso. Sono tutti intrappolati insieme su questo campo di battaglia.
+[Dialog]
+[Character(name="avg_npc_410_1#6$1")]
+[name="Sovrano dei Vampiri"]…Banshee.
+[name="Sovrano dei Vampiri"]Vorresti davvero distruggere le Corti… distruggere l'eredità stessa dei Sarkaz?
+[Dialog]
+[stopmusic(fadetime=3)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Character]
+[Background(image="bg_black",screenadapt="showall")]
+[playsound(key="$d_avg_blood")]
+[delay(time=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[PlaySound(key="$d_avg_sea", volume=0.6, loop=true, channel="sea")]
+[soundvolume(channel="sea",volume=1,fadetime=3)]
+Una marea di sangue che sommerge ogni cosa avvolge l'intera torre di comando. Gli operatori di Rhodes Island, i soldati della guarnigione: stanno per essere travolti tutti.
+Finché una forza invisibile non divide in due quel mare rosso sangue.
+[PlaySound(key="$p_skill_explocar_cast", volume=1)]
+[PlaySound(key="$b_ui_whoosh", volume=1)]
+[PlaySound(key="$b_char_tokendead", volume=1,loop=false,channel="1")]
+[stopsound(channel="1",fadetime=1)]
+[PlaySound(key="$p_aoe_nmag_h", volume=1,delay=0.4)]
+[PlaySound(key="$p_field_magloop",channel="2", volume=1)]
+[Dialog]
+[Delay(time=2)]
+[stopsound(channel="2",fadetime=1)]
+[playMusic(intro="$industv2_intro",key="$industv2_loop", volume=0.4)]
+[stopSound(channel="sea",fadetime=2)]
+[delay(time=1)]
+[Image(image="32_i18", xScale=1.5, yScale=1.5,fadetime=0.7)]
+[ImageTween(xFrom=-100, yFrom=-150, xTo=-100, yTo=-250, xScaleFrom=1.5, yScaleFrom=1.5, xScaleTo=1.5, yScaleTo=1.5, duration=20, block=false)]
+[Blocker(a=0.85, r=0, g=0, b=0, fadetime=1, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[name="Logos"]Non lo faccio per distruggere, ma per salvare noi stessi.
+[name="Logos"]Non lasciare che ricordi troppo lunghi ti tengano incatenato. Liberati dall'orgoglio dei tempi andati, antico sovrano dei Sarkaz.
+[dialog]
+[Image(image="32_i18",fadetime=1, xScaleFrom=1.7, yScaleFrom=1.7,x=490, y=-120)]
+[ImageTween(image="32_i18", fadetime=0.5, xScaleFrom=1.7, yScaleFrom=1.7, xScaleTo=1.5, yScaleTo=1.5, xTo=490, yTo=-270, duration=20)]
+[delay(time=1)]
+[PlaySound(key="$d_avg_clothmovement", volume=1)]
+[Image(image="32_i18",fadetime=1, xScaleFrom=1.7, yScaleFrom=1.7,x=-450, y=200)]
+[ImageTween(image="32_i18", fadetime=0.5, xScaleFrom=1.7, yScaleFrom=1.7, xScaleTo=1.7, yScaleTo=1.7, xTo=-350, yTo=250, duration=10)]
+[PlaySound(key="$d_avg_magicwrite", volume=0.6,loop=true,channel="eisyou")]
+[Blocker(a=0, r=255,g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=0.9, r=255,g=255, b=255, fadetime=0.5, block=true)]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0.5, block=true)]
+[Image(image="32_i18",fadetime=1, xScaleFrom=1.7, yScaleFrom=1.7,x=-550, y=300)]
+[ImageTween(image="32_i18", fadetime=0.5, xScaleFrom=1.7, yScaleFrom=1.7, xScaleTo=1.7, yScaleTo=1.7, xTo=-450, yTo=300, duration=20)]
+[delay(time=2)]
+[Image(image="32_i18", fadetime=2, xScale=1.5, yScale=1.5, x=200, y=-100)]
+[ImageTween(image="32_i18", fadetime=0.5, xScaleFrom=1.5, yScaleFrom=1.5, xScaleTo=1.5, yScaleTo=1.5, xTo=220, yTo=-100,duration=5)]
+[soundvolume(channel="eisyou",volume=0.4,fadetime=2)]
+[name="Logos"]I Sarkaz sono già cambiati. I Sarkaz devono cambiare.
+[dialog]
+[Image(image="32_i18",fadetime=1, xScaleFrom=1.7, yScaleFrom=1.7,x=700, y=360)]
+[ImageTween(image="32_i18", fadetime=0.5, xScaleFrom=1.7, yScaleFrom=1.7, xScaleTo=1.6, yScaleTo=1.6, xTo=600, yTo=200, duration=10)]
+[soundvolume(channel="eisyou",volume=1,fadetime=2)]
+[delay(time=1)]
+Sotto la penna d'osso, cerchi su cerchi di incantesimi dorati si scrivono da soli.
+[dialog]
+[Image(image="32_i18",fadetime=1, xScaleFrom=1.7, yScaleFrom=1.7,x=-700, y=-360)]
+[ImageTween(image="32_i18", fadetime=0.5, xScaleFrom=1.7, yScaleFrom=1.7, xScaleTo=1.6, yScaleTo=1.6, xTo=-600, yTo=-280, duration=10)]
+[delay(time=1)]
+Il sangue ruggisce per la furia del suo padrone e si avventa dal pavimento, dalle pareti, dall'alto, ma non riesce ad avvicinarsi al giovane Banshee, né a tutti quelli che lui protegge alle sue spalle.
+[dialog]
+[soundvolume(channel="eisyou",volume=0.2,fadetime=2)]
+[Image(image="32_i18", fadetime=2, xScale=1.5, yScale=1.5, x=200, y=-100)]
+[delay(time=2)]
+[dialog]
+[ImageTween(xScaleTo=0.8, yScaleTo=0.8, duration=5, xTo=0, yTo=0, ease="InOutQuint", block=false)]
+[delay(time=2)]
+[stopsound(fadetime=3,channel="eisyou")]
+Perché il signore degli incantesimi ha già stabilito le regole in cima a questa torre, in terra straniera.
+[dialog]
+[delay(time=1)]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=205, g=205, b=205, fadetime=2, block=true)]
+[musicvolume(volume=0.2, fadetime=1)]
+[image]
+[Character]
+[delay(time=1)]
+[Background(image="32_g6_controltower_street",screenadapt="showall")]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=2, block=true)]
+[Delay(time=1)]
+[musicvolume(volume=0.4, fadetime=1)]
+[Character(name="avg_npc_411_1#5$1")]
+[name="Closure"]Dottore, la torre di comando…
+[Dialog]
+[Character(name="avg_npc_411_1#5$1",focus=-1)]
+[Decision(options="Lo scontro è durissimo.;Ho fiducia in Amiya, in Logos e in Ascalon.", values="1;2")]
+[Predicate(references="1;2")]
+[Character(name="avg_npc_411_1#5$1")]
+[name="Closure"]Fiù… sono riusciti davvero a trattenere quel tipo spaventoso…
+[Character(name="avg_npc_411_1#1$1")]
+[name="Closure"]Dottore, i droni hanno raggiunto la zona di controllo.
+[name="Closure"]Comincio l'intrusione…
+[Dialog]
+[Character(name="avg_npc_411_1#1$1",focus=-1)]
+[Decision(options="Quanto pensi che ci vorrà?;Per favore, dimmi quanto tempo serve ancora.", values="1;2")]
+[Predicate(references="1;2")]
+[Character(name="avg_npc_411_1#11$1")]
+[name="Closure"]Mezz'ora… no, venti minuti.
+[Character(name="avg_npc_411_1#4$1")]
+[name="Closure"]Dottore, lo so che Amiya e gli altri, e tutti quelli del Corpo di Autosalvezza, sono in difficoltà… Credimi, vorrei tanto avere qualche mano in più!
+[Dialog]
+[Character]
+[Delay(time=0.2)]
+[PlaySound(key="$d_avg_autocannon", volume=1)]
+[CameraShake(duration=3, xstrength=10, ystrength=10, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Delay(time=1)]
+L'enorme macchina lancia un altro ruggito.
+La bocca da fuoco, rimasta immobile, riprende a girare.
+[Dialog]
+[Character(name="avg_4040_rockr_1#10$1",name2="avg_npc_401_1#6$1",focus=2)]
+[name="Clovisia"]Che succede?
+[Character(name="avg_4040_rockr_1#10$1",name2="avg_npc_401_1#6$1",focus=1)]
+[name="Rockrock"]I combattenti sopra il semovente sono sotto attacco!
+[Character(name="avg_npc_398_1#1$1")]
+[multiline(name="Combattente del Corpo di Autosalvezza")]Ci sono nemici in lontananza…
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.1, block=true)]
+[playsound(key="$e_atk_magic_n", volume=1)]
+[playsound(key="$e_atk_magic_m", volume=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=false)]
+[Delay(time=0.7)]
+[characteraction(name="middle", type="shake", power=40, times=40, fadetime=0.3, block=false)]
+[multiline(name="Combattente del Corpo di Autosalvezza")]Ugh!
+[Dialog]
+[PlaySound(key="$bodyfalldown2", volume=1)]
+[characteraction(name="middle", type="move", ypos=-50, fadetime=1,block=true)]
+[Character(fadetime=0.5)]
+[delay(time=1)]
+[Character(name="avg_4040_rockr_1#3$1",name2="avg_npc_401_1#6$1",focus=1)]
+[name="Rockrock"]…Sono Sarkaz!
+[Dialog]
+[character(fadetime=0)]
+[Character(name="avg_npc_425_1#1$1",name2="avg_npc_425_1#1$1",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Guardia dei Confessarii"]——
+[Dialog]
+[Character(name="avg_4040_rockr_1#10$1",name2="avg_npc_401_1#6$1",focus=-1)]
+[name="Combattente del Corpo di Autosalvezza"]Questi Sarkaz usano delle Arti che non ho mai visto!
+[name="Combattente del Corpo di Autosalvezza"]All'improvviso… non respiro più… io…
+[Character(name="avg_4040_rockr_1#10$1",name2="avg_npc_401_1#6$1",focus=2)]
+[name="Clovisia"]…È la stregoneria dei Confessarii. Questi Sarkaz sono le guardie dei Confessarii.
+[name="Clovisia"]Nemmeno le Arti curative fanno in tempo a salvare una vita consumata così in fretta da una stregoneria del genere.
+[name="Clovisia"]Di' a Feist di portare i combattenti lontano dal semovente.
+[Character(name="avg_4040_rockr_1#4$1",name2="avg_npc_401_1#6$1",focus=1)]
+[name="Rockrock"]Ma così quell'arma tornerà fuori controllo.
+[Character(name="avg_4040_rockr_1#4$1",name2="avg_npc_401_1#8$1",focus=2)]
+[name="Clovisia"]La vita dei combattenti è preziosa.
+[Character(name="avg_4040_rockr_1#4$1",name2="avg_npc_401_1#1$1",focus=2)]
+[name="Clovisia"]Quell'arma fuori controllo… la distruggerò io.
+[Dialog]
+[Character]
+[Delay(time=0.2)]
+[PlaySound(key="$d_avg_magic_4")]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=1, block=true)]
+[delay(time=1)]
+[Character(name="avg_npc_398_1#1$1")]
+[name="Combattente del Corpo di Autosalvezza"]Haah… haah… comandante, sto molto meglio…
+[Character(name="avg_4040_rockr_1#5$1",name2="avg_npc_401_1#6$1",focus=2)]
+[name="Clovisia"]……
+[Character(name="avg_4040_rockr_1#5$1",name2="avg_npc_401_1#6$1",focus=1)]
+[name="Rockrock"]Comandante, queste sono… le sue Arti?
+[Character(name="avg_4040_rockr_1#5$1",name2="avg_npc_401_1#6$1",focus=2)]
+[name="Clovisia"]…No.
+[Character(name="avg_4040_rockr_1#5$1",name2="avg_npc_401_1#8$1",focus=2)]
+[name="Clovisia"]Questa luce… scorre.
+[Character(name="avg_4040_rockr_1#5$1",name2="avg_npc_401_1#1$1",focus=2)]
+[name="Clovisia"]Rispetto alla mia… sì, è più calda.
+[Character(name="avg_npc_398_1#1$1")]
+[name="Combattente del Corpo di Autosalvezza"]G-guardate! Chi è quella comparsa all'improvviso alle spalle delle guardie dei Confessarii?
+[name="Combattente del Corpo di Autosalvezza"]Corna bianche, veste nera… anche lei è… una Confessarius?
+[name="Combattente del Corpo di Autosalvezza"]Quella Confessarius… sta combattendo contro gli altri Sarkaz!
+[Character(name="avg_npc_411_1#5$1")]
+[name="Closure"]Dottore, quella è… è Shining!
+[name="Closure"]L'hai chiamata tu, Shining?
+[Dialog]
+[Character(name="avg_npc_411_1#5$1",focus=-1)]
+[Decision(options="Kal'tsit è rimasta in contatto con lei.;Agisce di sua spontanea volontà.", values="1;2")]
+[Predicate(references="1;2")]
+[Character(name="avg_npc_411_1#5$1")]
+[name="Closure"]Lo sapevo già che Shining è fortissima, ma è la prima volta che la vedo sul campo di battaglia.
+[name="Closure"]Come dire, è… è…
+[Character(name="avg_npc_411_1#1$1")]
+[name="Closure"]Forse ho capito perché non ha tanta voglia di combattere.
+[Dialog]
+[character(fadetime=0)]
+[Character(name="char_147_shining_1",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Shining"]……
+[Character(name="avg_npc_425_1#1$1")]
+[name="Guardia dei Confessarii"]…Venerabile Confessarius.
+[name="Guardia dei Confessarii"]Alla fine è venuta comunque su questo campo di battaglia. Ancora una volta ha disobbedito alla volontà del nostro capo.
+[Character(name="char_147_shining_1")]
+[name="Shining"]Se le mie azioni dovessero ancora sottostare a lui, che senso avrebbe avuto andarmene?
+[Character(name="avg_npc_425_1#1$1")]
+[name="Guardia dei Confessarii"]Odia così tanto il nostro capo?
+[Character(name="char_147_shining_1")]
+[name="Shining"]……
+[name="Shining"]No.
+[name="Shining"]Non è lui che odio, non l'ho mai odiato. Quella che odio sono io.
+[Dialog]
+[Character(fadetime=0.3)]
+[delay(time=0.5)]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[PlaySound(key="$e_skill_skulsrsword", volume=0.9)]
+[Blocker(a=0, fadetime=1.5, block=false)]
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[delay(time=1)]
+[Dialog]
+[PlaySound(key="$d_avg_maskbreakk", volume=0.7)]
+[delay(time=1)]
+La maschera della guardia si spacca; sul fodero della spada della Confessarius si riflette l'espressione che ha un attimo prima di crollare.
+Shining fissa l'avversario, con uno sguardo calmo e insieme pieno di tristezza.
+Ancora una volta, l'ultimo guizzo della fiamma di una vita è rimasto per sempre sulla sua spada.
+[Dialog]
+[stopmusic(fadetime=1.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Background(image="32_g7_controltower",screenadapt="showall")]
+[delay(time=1)]
+[PlayMusic(intro="$tense_intro", key="$tense_loop",volume=0.4)]
+[Blocker(a=0.1, r=0.8, g=0.1, b=0.1, fadetime=2, block=true)]
+[Delay(time=0.5)]
+[PlaySound(key="$d_avg_spiritwhoosh", volume=0.6)]
+[Blocker(a=0, r=1, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1.5)]
+Sotto la forza degli incantesimi, la nebbia di sangue evapora rapidamente.
+[Dialog]
+[CameraShake(duration=2, xstrength=10, ystrength=8, vibrato=20, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$p_skill_spiritexplo", volume=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.8, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[Blocker(a=0, r=1, g=1, b=1, fadetime=0.4, block=true)]
+[Blocker(a=0.8, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[Blocker(a=0, r=1, g=1, b=1, fadetime=0.5, block=true)]
+[delay(time=0.5)]
+E dalle crepe che gli incantesimi aprono una dopo l'altra irrompono innumerevoli fasci di energia nera.
+La marea di sangue che avvolgeva la torre di comando finalmente si ritira un poco.
+[Dialog]
+[Character(name="avg_npc_410_1#9$1")]
+[name="Sovrano dei Vampiri"]…Heh.
+[name="Sovrano dei Vampiri"]La tua lama… non è male.
+[Character(name="avg_npc_404_1#2$1")]
+[name="Manfred"]Mio sovrano, dobbiamo chiudere in fretta.
+[Character(name="avg_npc_410_1#6$1")]
+[name="Sovrano dei Vampiri"]Non disturbarmi.
+[Dialog]
+[playsound(key="$d_avg_blood")]
+[Blocker(a=0.1, r=1, g=0, b=0, fadetime=0.2, block=true)]
+[Blocker(a=0, r=1, g=0, b=0, fadetime=0.6, block=true)]
+[delay(time=0.5)]
+[Dialog]
+[Character(name="avg_npc_404_1#2$1")]
+[PlaySound(key="$d_avg_runstop")]
+[CameraShake(duration=0.3, xstrength=5, ystrength=8, vibrato=30, randomness=90, fadeout=true, block=false)]
+Il sangue ruggisce e costringe Manfred ad arretrare di qualche passo.
+[Dialog]
+[PlaySound(key="$knifegore")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.7, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[CameraShake(duration=0.5, xstrength=20, ystrength=20, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.4, block=true)]
+[delay(time=0.5)]
+La lama celata di Ascalon lo segue come un'ombra: sa che lei non lo lascerà andare tanto facilmente.
+[Dialog]
+[Character(name="avg_npc_404_1#2$1")]
+[name="Manfred"]……
+[Dialog]
+[Character(name="avg_npc_404_1#2$1")]
+[delay(time=1)]
+[PlaySound(key="$e_atk_circleatk_h", volume=0.6)]
+[Blocker(a=0.7, r=0.95, g=0.2, b=0.2, fadetime=0.1, block=true)]
+[PlaySound(key="$e_atk_circleatk_n")]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0.25, block=true)]
+[CameraShake(duration=0.4, xstrength=20, ystrength=20, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.2, block=true)]
+[PlaySound(key="$p_aoe_nmag_h")]
+[delay(time=1.5)]
+[Dialog]
+[character]
+Un lampo rosso guizza tra le nubi sopra la torre di comando.
+[Dialog]
+[Character(name="avg_npc_395_1#4$1")]
+[name="Ascalon"]Questa è… la Radice dei Teekaz.
+[Character(name="avg_npc_404_1#6$1")]
+[name="Manfred"]Certo che la riconosci, proprio come io riconosco la tua lama celata.
+[Character(name="avg_npc_395_1#6$1")]
+[name="Ascalon"]…Un segnale. Lo stai avvertendo.
+[name="Ascalon"]Amiya, non abbiamo molto tempo.
+[character(name="avg_npc_394_1#19$1")]
+[name="Amiya"]Sì, basta portare via Lettou…
+[Dialog]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.2, r=1, g=0, b=0, fadetime=0.2, block=true)]
+[playsound(key="$d_avg_blood")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.4, block=true)]
+[delay(time=0.2)]
+[character(name="avg_npc_394_1#12$1")]
+[name="Amiya"]Ngh—!
+[Character(name="avg_npc_650_1#1$1")]
+[name="Logos"]Stai in guardia. Il potere del Vampiro va ben oltre questo.
+[Character(name="avg_npc_410_1#1$1")]
+[name="Sovrano dei Vampiri"]Heh… un'altra volta tutto questo sangue sprecato.
+[Dialog]
+[character]
+Lo scontro di poco fa non è bastato neanche lontanamente a soddisfare il Vampiro.
+Volge lo sguardo verso i soldati di Victoria nascosti lì accanto.
+[Dialog]
+[Character(name="avg_npc_649_1#3$1",name2="avg_npc_410_1#1$1",focus=1)]
+[name="Tenente colonnello Lettou"]Ngh…! Tu… non puoi…
+[Character(name="avg_npc_649_1#3$1",name2="avg_npc_410_1#1$1",focus=2)]
+[name="Sovrano dei Vampiri"]Non importa, Lettou. Presto non servirà più tenere in vita nemmeno te.
+[Character(name="avg_npc_408_1#1$1")]
+[name="Soldato di Victoria"]Tenente colonnello… tenente colonnello!
+[Dialog]
+[PlaySound(key="$d_avg_tear", volume=0.7)]
+[CameraShake(duration=0.5, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Soldato di Victoria"]Uaaah—!
+[Dialog]
+[Character]
+I soldati non riescono più a parlare.
+Avanzano barcollando fino al Vampiro; dalla colonna vertebrale sprizzano getti di sangue, uno dopo l'altro, che prendono il posto delle loro mani e dei loro piedi, obbediscono agli ordini al posto loro e li fanno marciare rapidi.
+Hanno ricevuto la benedizione del Sovrano dei Vampiri.
+[Dialog]
+[Character(name="avg_npc_395_1#3$1")]
+[name="Ascalon"]……
+[Dialog]
+[PlaySound(key="$knifegore", volume=1)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.04, block=true)]
+[CameraShake(duration=1, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.5, block=true)]
+[PlaySound(key="$d_avg_knife", volume=1)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.04, block=true)]
+[CameraShake(duration=1, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.7, block=true)]
+[delay(time=1)]
+[Character(name="avg_npc_410_1#8$1")]
+[name="Sovrano dei Vampiri"]Avanti, colpisci. Colpisci quanto vuoi.
+[name="Sovrano dei Vampiri"]Il sangue non si secca solo perché una vita si spegne: scorre ancora più impetuoso a ogni tuo gesto inutile.
+[stopmusic(fadetime=2)]
+[Character(name="avg_npc_649_1#6$1")]
+[name="Tenente colonnello Lettou"]……
+[Dialog]
+[character(fadetime=0.5)]
+[delay(time=1)]
+[PlayMusic(intro="$drift_intro", key="$drift_loop",volume=0.4)]
+I suoi soldati non obbediscono più ai suoi ordini.
+Li guarda avanzare, avanzare, fino al bordo della terrazza.
+Lo scontro tra i Sarkaz ha quasi distrutto questa torre. Nei loro occhi non c'è posto per questi soldati comuni, sospesi tra la vita e la morte.
+I soldati sono quasi tutti gente di Victoria, di origini diverse dalle sue; ancora adesso non sanno nemmeno per quale scopo lui abbia stretto un patto con i Sarkaz, né di che patto si tratti.
+Lo hanno soltanto seguito fin qui, lo hanno seguito verso il precipizio.
+[Dialog]
+[Character(name="avg_npc_649_1#6$1")]
+[name="Tenente colonnello Lettou"]Haah…
+[Dialog]
+[character]
+Sa che non avrebbe dovuto muoversi. Se fosse rimasto nascosto nelle retrovie, il Vampiro e Manfred non avrebbero avuto fretta di ucciderlo.
+Eppure vuole comunque afferrare quei soldati che stanno per precipitare.
+[Dialog]
+[Character(name="avg_npc_649_1#5$1",name2="char_empty",focus=1)]
+[name="Tenente colonnello Lettou"]Ugh…
+[Dialog]
+[Character(name="avg_npc_649_1#5$1",name2="char_empty")]
+[delay(time=0.5)]
+[CameraShake(duration=4, xstrength=10, ystrength=8, vibrato=20, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.2, block=true)]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0.25, block=true)]
+[PlaySound(key="$p_skill_spiritexplo", volume=1)]
+[Blocker(a=0.8, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[Blocker(a=0, r=1, g=1, b=1, fadetime=0.4, block=true)]
+[Blocker(a=0.8, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[Blocker(a=0, r=1, g=1, b=1, fadetime=0.5, block=true)]
+[CameraShake(duration=1, xstrength=8, ystrength=6, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Tenente colonnello Lettou"]Nero… fasci di energia… ah…
+[Character(name="avg_npc_649_1#5$1",name2="avg_npc_394_1#2$1",fadetime=0.5,block=true)]
+[delay(time=1)]
+[Character(name="avg_npc_649_1#5$1",name2="avg_npc_394_1#2$1",focus=2)]
+[name="Amiya"]…Tenente colonnello Lettou.
+[name="Amiya"]Nei suoi occhi… sento il dolore.
+[name="Amiya"]Lei si considera un uomo di Gaul. Ama quell'immenso fantasma ormai svanito, e vuole afferrarlo a ogni costo, riportarlo indietro.
+[name="Amiya"]Però…
+[Character(name="avg_npc_649_1#5$1",name2="avg_npc_394_1#11$1",focus=2)]
+[name="Amiya"]Crede davvero alle promesse dei Sarkaz? Crede davvero… che il sogno di ricostruire Gaul possa avverarsi?
+[Character(name="avg_npc_649_1#6$1",name2="avg_npc_394_1#11$1",focus=1)]
+[name="Tenente colonnello Lettou"]……
+[Character(name="avg_npc_649_1#6$1",name2="avg_npc_394_1#11$1",focus=2)]
+[name="Amiya"]Lei ha paura, tenente colonnello.
+[name="Amiya"]Finge di avere ancora una speranza… solo perché non vuole guardare in faccia la vigliaccheria che la spinge a voler fuggire dalla guerra.
+[name="Amiya"]Si costringe a credere che tutti questi sacrifici e questi sforzi siano per Gaul.
+[name="Amiya"]Ma lei… non riesce a dimenticare gli sguardi dei soldati che ha ingannato e condotto alla morte.
+[Character(name="avg_npc_649_1#5$1",name2="avg_npc_394_1#11$1",focus=1)]
+[name="Tenente colonnello Lettou"]Tu sei… quella di cui parlano… la bambina che chiamano Re dei Sarkaz.
+[Character(name="avg_npc_649_1#5$1",name2="avg_npc_394_1#17$1",focus=2)]
+[name="Amiya"]…Sì.
+[Character(name="avg_npc_649_1#5$1",name2="avg_npc_394_1#17$1",focus=1)]
+[name="Tenente colonnello Lettou"]Io sono un tuo nemico.
+[Character(name="avg_npc_649_1#5$1",name2="avg_npc_394_1#17$1",focus=2)]
+[name="Amiya"]Sì.
+[Character(name="avg_npc_649_1#6$1",name2="avg_npc_394_1#17$1",focus=1)]
+[name="Tenente colonnello Lettou"]Eppure adesso… mi hai trattenuto. Non vuoi vedermi morire così.
+[multiline(name="Tenente colonnello Lettou")]Ti chiamano Re dei Sarkaz, ma quello che vedo io…
+[multiline(name="Tenente colonnello Lettou")]…è soltanto una bambina dal cuore gentile.
+[Character(name="avg_npc_649_1#6$1",name2="avg_npc_394_1#7$1",focus=2)]
+[name="Amiya"]……
+[Character(name="avg_npc_394_1#11$1")]
+[CameraShake(duration=0.2, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Amiya"]Ngh—!
+[Dialog]
+[character(fadetime=1)]
+[stopmusic(fadetime=1)]
+[delay(time=1)]
+[playMusic(intro="$ghosthunter_intro", key="$ghosthunter_loop", volume=0.4)]
+Un dolore violento la afferra all'improvviso.
+Non è opera del Liberi che ha davanti, e non viene nemmeno dalle Arti dell'Originium del Vampiro o di Manfred.
+Perché questo non è affatto un attacco.
+Amiya, Amiya.
+Una voce la sta chiamando, morbida come una candida trapunta di piume appena stesa al sole.
+Amiya alza di scatto la testa.
+Il cielo sopra di lei le crolla addosso; nubi cupe e dense le si riversano contro e la inghiottono dalla testa ai piedi.
+…Come un abbraccio così stretto da soffocare.
+[Dialog]
+[stopmusic(fadetime=1.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Background(image="32_g6_controltower_street",screenadapt="showall")]
+[delay(time=1)]
+[PlayMusic(intro="$escape_intro", key="$escape_loop",volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=0.5)]
+[Character(name="avg_npc_411_1#8$1",name2="avg_4072_ironmn_1#4$1",focus=2)]
+[name="Feist"]Dottore, comandante, abbiamo ripreso il controllo del semovente!
+[Character(name="avg_npc_411_1#1$1",name2="avg_4072_ironmn_1#4$1",focus=1)]
+[name="Closure"]Dieci minuti… dammi altri dieci minuti e sistemo tutto.
+[Character(name="avg_npc_411_1#7$1",name2="avg_4072_ironmn_1#4$1",focus=1)]
+[name="Closure"]Fiù… Dottore, per la prima volta da giorni penso che forse potremmo vincere davvero.
+[Character(name="avg_npc_411_1#7$1",name2="avg_4072_ironmn_1#8$1",focus=2)]
+[name="Feist"]…Signorina Closure.
+[Character(name="avg_npc_411_1#7$1",name2="avg_4072_ironmn_1#8$1",focus=1)]
+[name="Closure"]Che c'è?
+[Character(name="avg_npc_411_1#7$1",name2="avg_4072_ironmn_1#8$1",focus=2)]
+[name="Feist"]Vorrei tanto che non avessi detto quella frase.
+[Character(name="avg_npc_411_1#5$1",name2="avg_4072_ironmn_1#8$1",focus=1)]
+[name="Closure"]Pensi che, a dirlo ad alta voce, poi… poi… Uaaah, Dottore, che succede? I miei droni da ricognizione si sono messi a suonare l'allarme tutti insieme come impazziti!
+[Dialog]
+[Character(name="avg_npc_411_1#5$1",name2="avg_4072_ironmn_1#8$1",focus=-1)]
+[Decision(options="……", values="1")]
+[Predicate(references="1")]
+[Character(name="avg_npc_411_1#5$1",name2="avg_4072_ironmn_1#8$1",focus=1)]
+[name="Closure"]Di' qualcosa, ti prego, se non parli mi fai davvero paura!
+[name="Closure"]Aspetta, quello è—
+[Dialog]
+[Character]
+[delay(time=0.3)]
+[PlaySound(key="$Mon3tr_n")]
+[Character(name="npc_10002",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Mon3tr"](Un ringhio basso di avvertimento)
+[Dialog]
+[character]
+[Decision(options="Kal'tsit.;Kal'tsit è tornata.", values="1;2")]
+[Predicate(references="1;2")]
+[Character(name="avg_npc_411_1#5$1",name2="avg_4072_ironmn_1#7$1",focus=2)]
+[name="Feist"]……
+[Character(name="avg_npc_411_1#5$1",name2="avg_4072_ironmn_1#7$1",focus=1)]
+[name="Closure"]Ma Kal'tsit non doveva trattenerli per darci tempo… ehm…
+[name="Closure"]Dottore, non vorrai mica dire… che l'esercito del Re dei Nachzehrer è tornato in anticipo?
+[Character(name="avg_npc_411_1#11$1",name2="avg_4072_ironmn_1#7$1",focus=1)]
+[name="Closure"]……
+[Dialog]
+[character(fadetime=0.5)]
+[delay(time=1.5)]
+[PlaySound(key="$d_avg_soldiersstep", volume=0.4)]
+[CameraShake(duration=10, xstrength=5, ystrength=5, vibrato=30, randomness=90, fadeout=true, block=false)]
+Forse la loro marcia non fa nessun rumore. Altrimenti qualcuno si sarebbe accorto che avevano già superato le mura e attraversato mezza città.
+Quei passi sono soltanto un segnale, che attraverso il suolo tremante arriva al cuore di ognuno sul campo di battaglia.
+Ogni strada, fin dove arriva lo sguardo, è gremita di guerrieri sarkaz.
+L'ombra che scende dalle nubi non può avvolgerli, perché l'ombra sono loro. Sono loro ad avvolgere la terra.
+[Dialog]
+[stopmusic(fadetime=3)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=3, block=true)]
+[Character]
+[Image]

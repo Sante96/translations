@@ -1,0 +1,473 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[PlaySound(key="$d_avg_ventilatingduct_climb", volume=1,loop=true, channel="bgs")]
+[playMusic(intro="$ponder_intro", key="$ponder_loop", volume=0.4)]
+[PlaySound(key="$blooddrop")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Image(image="27_i20", fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+Condotti. Condotti profondi, così lunghi che non se ne vede la fine.
+Questi condotti collegano l'intera città. Sono le vene di Londinium: portano senza sosta l'energia fino al suo cuore, cioè proprio qui, dove ci troviamo noi.
+Non temere il buio che hai davanti. Il sole tramonta ogni sera, ma nelle vene della città le ombre vivono in eterno.
+Quando ti tolgono la luce, devi fidarti di più delle tue orecchie, del tuo naso, degli altri sensi.
+Ascolta bene. Il rombo delle macchine è il sangue che scorre, e il girare degli ingranaggi segue il ritmo del respiro.
+[PlaySound(key="$blooddrop")]
+Sì, Londinium è viva. Che noi sediamo o no su quell'alto seggio, ha una vita tutta sua.
+Se un giorno ti ritroverai di nuovo qui… qualunque cosa ti stia inseguendo, non dovrai avere paura.
+Perché starai correndo dentro il corpo di Londinium.
+Vina, sei tornata a casa.
+[stopSound(channel="bgs", fadetime=2)]
+[Delay(time=1)]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[image]
+[Delay(time=1)]
+[Background(image="27_g7_subway",screenadapt="coverall")]
+[PlayMusic(intro="$escape_intro", key="$escape_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]
+[Character(name="avg_npc_407_1#4$1")]
+[name="Siege"]……
+[Character(name="avg_npc_402_1#1$1")]
+[name="？？？"]Bene, gente, possiamo fermarci qui un momento.
+[Character(name="avg_npc_411_1#6$1")]
+[name="Closure"]Ehm, ma che posto strano è questo?
+[Character(name="avg_npc_411_1#6$1")]
+[name="Closure"]Siamo scesi arrampicandoci per tutto il tempo, e mi sa che ci siamo infilati in una specie di tubatura…
+[Character(name="avg_npc_411_1#6$1")]
+[multiline(name="Closure")]Qui almeno c'è molto più spazio, però che buio…
+[Character(name="avg_npc_411_1#5$1")]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[multiline(name="Closure")]Uaaah! Non vorrai mica portarci in qualche cantiere abbandonato per farci fuori e non lasciare testimoni?!
+[Character(name="avg_npc_402_1#11$1")]
+[name="？？？"]…Eh? Coff, coff… forse non hai tutti i torti.
+[Character(name="avg_155_tiger_1#7$1")]
+[name="Indra"]Ehi, tu! Si può sapere chi diavolo sei? Non pensare che ci lasceremo davvero comandare a bacchetta!
+[Character(name="avg_npc_402_1#8$1")]
+[name="？？？"]Mmh… per sicurezza, questa domanda devo farvela prima io.
+[Character(name="avg_npc_402_1#6$1")]
+[name="？？？"]Chi siete, esattamente? Perché volete infiltrarvi a Londinium?
+[Character(name="avg_npc_394_1#7$1")]
+[name="Amiya"] …Prima di darti qualunque risposta, lascia andare uno dei nostri, per favore.
+[dialog]
+[Character(name="avg_npc_394_1#7$1",focus=-1)]
+[Decision(options="Già, sono ancora nelle tue mani.;……;Lasciami andare, su. ", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Character(name="avg_npc_402_1#6$1")]
+[name="？？？"]Quindi a comandarvi è chi porta il cappuccio?
+[Character(name="avg_npc_402_1#6$1")]
+[name="？？？"]Esatto, ho visto chi dava gli ordini durante lo scontro. Però, signorina Cautus, quella che guida il gruppo sei tu, giusto?
+[Character(name="avg_npc_402_1#6$1")]
+[name="？？？"]Non fare quella faccia sorpresa. Qualche asso nella manica ce l'avete, ma noi siamo… siamo gente del posto. Questo gioco lo conosciamo molto meglio di voi.
+[Character(name="avg_npc_394_1#5$1")]
+[name="Amiya"] Gente del posto… siete abitanti di Londinium?
+[Character(name="avg_npc_394_1#1$1")]
+[name="Amiya"] Anche voi avete preso parte alla mischia di prima?
+[Character(name="avg_npc_402_1#6$1")]
+[name="？？？"]Non tirare a indovinare. Signorina Cautus, non ci fidiamo ancora abbastanza gli uni degli altri.
+[Character(name="avg_npc_402_1#6$1")]
+[name="？？？"]Abbiamo solo scambiato qualche colpo con Dublinn e con i Sarkaz: non vuol dire niente. Anche loro si azzuffano spesso tra di loro, e non per questo dobbiamo fare amicizia con una delle due parti.
+[Character(name="avg_npc_407_1#4$1")]
+[name="Siege"]…Le vene di Londinium.
+[Character(name="avg_npc_402_1#6$1")]
+[name="？？？"]Tu… cos'hai detto?
+[Character(name="avg_npc_407_1#1$1")]
+[name="Siege"]Siamo già dentro Londinium.
+[Character(name="avg_npc_402_1#6$1")]
+[name="？？？"]Come fai a saperlo?!
+[Character(name="avg_npc_407_1#1$1")]
+[name="Siege"]…Questi passaggi. Collegano l'esterno con l'interno: permettono di aggirare le sentinelle sarkaz e di arrivare in città direttamente da fuori le mura.
+[Character(name="avg_npc_407_1#1$1")]
+[name="Siege"]Quanto abbiamo camminato? Venti minuti?
+[Character(name="avg_npc_407_1#2$1")]
+[name="Siege"]Direi che ci troviamo sotto una qualche struttura chiave del distretto di Sudean, a Londinium.
+[Character(name="avg_npc_402_1#6$1")]
+[name="？？？"]Ehm…
+[Character(name="avg_npc_407_1#1$1")]
+[name="Siege"]Non è molto lontana dalle mura. Ed è uno snodo: da qui si può arrivare in tanti posti…
+[Character(name="avg_npc_407_1#1$1")]
+[name="Siege"]…I binari.
+[Character(name="avg_npc_407_1#1$1")]
+[name="Siege"]Ancora un chilometro o due, e sopra le nostre teste ci sarà la stazione.
+[Character(name="avg_npc_402_1#2$1")]
+[name="？？？"]……
+[Character(name="avg_npc_402_1#1$1")]
+[name="？？？"]Conosci bene Londinium. Ci hai vissuto anche tu?
+[dialog]
+[Delay(TIME=0.51)]
+[Character(name="avg_npc_407_1#6$1")]
+[delay(time=0.51)]
+[Character(name="avg_npc_407_1#1$1",fadetime=0.5)]
+[delay(time=0.51)]
+[name="Siege"]Sono del posto.
+[Character(name="avg_npc_402_1#1$1")]
+[name="？？？"]Ecco perché. Era da un po' che volevo dirlo: il tuo martello mi sembra stranamente familiare, signorina Feline… ehm, sei una Feline, vero?
+[Character(name="avg_npc_407_1#1$1")]
+[name="Siege"]…Quello che siete voi, lo sono anch'io.
+[Character(name="avg_npc_402_1#3$1")]
+[name="？？？"]Ah… e se foste davvero spie mandate dai Sarkaz? Dovrei cominciare a pentirmene?
+[Character(name="avg_npc_394_1#7$1")]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Amiya"] Non fare del male al Dottore—!
+[dialog]
+[Character(name="avg_npc_394_1#7$1",focus=-1)]
+[Decision(options="Non può farmi niente.;Troppo tardi per pentirsi. ", values="1;2")]
+[Predicate(references="1;2")]
+[Character(name="avg_npc_402_1#2$1")]
+[name="？？？"]…Eh?! Tu… quando hai preso il controllo del drone?
+[Character(name="avg_npc_402_1#2$1")]
+[name="？？？"]E-e lo tieni stretto a mani nude! Non hai paura che io abbia un telecomando e faccia esplodere la bomba che c'è sopra?
+[dialog]
+[Character(name="avg_npc_402_1#2$1",focus=-1)]
+[Decision(options="Non hai nessun telecomando.;Questo drone è un lavoro a metà. Sa solo volare. ", values="1;2")]
+[Predicate(references="1;2")]
+[Character(name="avg_npc_402_1#3$1")]
+[name="？？？"]Ahia, qui si mette male.
+[Character(name="avg_npc_402_1#2$1")]
+[name="？？？"]Quando l'hai capito? Mentre parlavo con voi, o mentre vi portavo nel passaggio sotterraneo?
+[Character(name="avg_npc_402_1#2$1")]
+[name="？？？"]O ancora prima… aspetta, davvero… già quando ti ho messo le mani addosso sapevi che questo drone non era una minaccia?
+[Character(name="avg_npc_402_1#2$1")]
+[name="？？？"]E allora perché mi hai lasciato trascinarti in giro?!
+[dialog]
+[Character(name="avg_npc_402_1#2$1",focus=-1)]
+[Decision(options="Dovevo capire le tue intenzioni.;Credi che i miei compagni non se ne siano accorti? ", values="1;2")]
+[Predicate(references="1;2")]
+[Character(name="avg_npc_407_1#1$1")]
+[name="Siege"]…Se avessi davvero mostrato l'intenzione di fare del male al Dottore, il mio martello ti sarebbe arrivato addosso prima che la tua mano sfiorasse il telecomando.
+[Character(name="avg_npc_405_1#1$1")]
+[name="Morgan"]Senti un po', se avessi preso qualcuno di più tonto, tipo questa qui accanto a me che sa solo menare le mani, magari ci sarebbe pure cascata, eh?
+[Character(name="avg_155_tiger_1#6$1")]
+[name="Indra"]Ma che dici? Credi davvero che sarebbe riuscito ad avvicinarsi a me?
+[Character(name="avg_npc_411_1#7$1")]
+[name="Closure"]Ah… quindi il disturbatore radio che mi ero preparata di nascosto non serve a niente?
+[Character(name="avg_npc_394_1#1$1")]
+[name="Amiya"] —Signor “gente del posto”.
+[Character(name="avg_npc_394_1#3$1")]
+[name="Amiya"] Credo sia ora di mettere fine a questa farsa in cui ci mettiamo alla prova a vicenda.
+[Character(name="avg_npc_394_1#13$1")]
+[name="Amiya"] Quaggiù il fuoco dei cannoni nemici non può raggiungerci, ma la minaccia che pesa su tutti noi non si è affatto allontanata.
+[name="Amiya"] Non pensi che ti abbiamo già dato abbastanza prove della nostra buona fede?
+[name="Amiya"] Dal momento in cui ci siamo incontrati, abbiamo avuto infinite occasioni per attaccarti. Anche se fossimo davvero spie dei Sarkaz, ormai avremmo già capito più o meno come muoverci, e non avremmo motivo di perdere altro tempo a parlare con te.
+[Character(name="avg_npc_394_1#7$1")]
+[name="Amiya"] Se il Dottore ha sopportato di fare la parte dell'ostaggio, e se noi abbiamo accettato di seguirti in questo passaggio sotterraneo, è solo perché vogliamo credere che tu non abbia cattive intenzioni.
+[Character(name="avg_npc_394_1#1$1")]
+[name="Amiya"] In cambio, non potresti fidarti un po' di più di noi e dirci cosa vuoi davvero?
+[Character(name="avg_npc_402_1#6$1")]
+[name="？？？"]Mmh, sono parole molto convincenti. In fondo, a questo punto l'ostaggio sono io, più o meno.
+[Character(name="avg_npc_402_1#6$1")]
+[name="？？？"]Rockrock, vieni fuori.
+[dialog]
+[playsound(key="$d_gen_walk_n")]
+[character(name="avg_4040_rockr_1#1$1",fadetime=1.5)]
+[delay(time=2)]
+[name="Rockrock"]……
+[playsound(key="$d_avg_drone")]
+[delay(time=1)]
+[Character(name="avg_npc_411_1#5$1")]
+[name="Closure"]D-d-d-droni…? Così tanti?! Ci tengono tutti sotto tiro? Allora… allora potrebbero crivellarci di colpi da un momento all'altro?!
+[Character(name="avg_npc_402_1#3$1")]
+[name="？？？"]Rockrock, lascia perdere, non serve tenerli sotto tiro.
+[Character(name="avg_npc_402_1#3$1")]
+[name="？？？"]Che si siano accorti di te e dei droni o no, con la forza che hanno, se si arrivasse allo scontro io non avrei nessuna via di scampo.
+[Character(name="avg_4040_rockr_1#1$1")]
+[name="Rockrock"]Se lo sai, la prossima volta non trascinarmi in questi giochetti stupidi.
+[Character(name="avg_npc_402_1#8$1")]
+[name="？？？"]D'accordo, hai ragione.
+[Character(name="avg_npc_402_1#2$1")]
+[name="？？？"]Ehm, tu col cappuccio, puoi restituirmi anche Rock-17? Sì, il drone che hai in mano… l'ho finito solo a metà. Se lo rompi, Rockrock si arrabbia.
+[dialog]
+[PlaySound(key="$d_avg_clothmovement", volume=1)]
+[Character(name="avg_npc_402_1#1$1")]
+[name="？？？"]Fiuu… bene, adesso facciamo le presentazioni come si deve.
+[Character(name="avg_npc_402_1#5$1")]
+[name="？？？"]Mi chiamo Feist, e lei è Rockrock, la mia compagna di squadra.
+[Character(name="avg_npc_402_1#6$1")]
+[name="Feist"]Facciamo parte del… Corpo di Autosalvezza dei cittadini di Londinium.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[Background(image="27_g4_giantwall",screenadapt="coverall")]
+[Delay(time=1)]
+[PlayMusic(intro="$nervous_intro", key="$nervous_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]
+[Character(name="avg_npc_404_1#1$1")]
+[name="Manfred"]Secondo te, in una città come Londinium, quanti sono gli angoli che non riusciamo a vedere?
+[Character(name="avg_npc_393_1#1$1")]
+[name="Hoederer"]…Innumerevoli.
+[Character(name="avg_npc_404_1#1$1")]
+[name="Manfred"]Centinaia, migliaia di vecchie fabbriche: quattro su dieci abbandonate, sei ancora in funzione.
+[Character(name="avg_npc_404_1#1$1")]
+[name="Manfred"]Quelle ancora in funzione sorgono quasi tutte sui resti di fabbriche ancora più vecchie, e ogni capannone è un labirinto pieno di secoli di rifiuti industriali.
+[Character(name="avg_npc_404_1#1$1")]
+[name="Manfred"]Tra un capannone e l'altro si ammassano altre baraccopoli. Nemmeno i vertici della guarnigione cittadina sanno dire quanta gente viva in queste zone industriali civili e nei vecchi distretti della logistica.
+[Character(name="avg_npc_404_1#6$1")]
+[name="Manfred"]A volte penso che questo posto non sia poi così diverso dalla nostra Kazdel.
+[Character(name="avg_npc_404_1#3$1")]
+[name="Manfred"]Hanno solo costruito un guscio più scintillante, per seppellire più a fondo le parti marce e non disturbare col fetore i grandi signori rispettabili.
+[Character(name="avg_npc_393_1#5$1")]
+[name="Hoederer"]…Stanare in tre giorni un gruppo di agitatori dalle baraccopoli di Kazdel sarebbe difficile quanto assaltare da soli una delegazione di Laterano scortata dai Cavalieri Papali.
+[Character(name="avg_npc_404_1#1$1")]
+[name="Manfred"]E questo per gente come noi, che a Kazdel ci è nata.
+[Character(name="avg_npc_404_1#7$1")]
+[name="Manfred"]Londinium… chi può dire di conoscere davvero Londinium?
+[Character(name="avg_npc_404_1#1$1")]
+[name="Manfred"]Quanto ci abbiamo messo a sbaragliare la guardia del Parlamento e a prendere il controllo del settanta per cento della guarnigione di Londinium?
+[Character(name="avg_npc_393_1#1$1")]
+[name="Hoederer"]Meno di una settimana.
+[Character(name="avg_npc_404_1#1$1")]
+[name="Manfred"]Abbiamo impiccato qualche nobile alla testa dell'opposizione e respinto decine di volte le bande raccogliticce che pagavano, finché non li abbiamo ridotti all'obbedienza. E quanto ci è voluto?
+[Character(name="avg_npc_393_1#1$1")]
+[name="Hoederer"]Un mese e mezzo.
+[Character(name="avg_npc_404_1#2$1")]
+[name="Manfred"]Eppure qui a Sudean sono mesi che facciamo tira e molla, strada per strada, vicolo per vicolo, con quella gente che si fa chiamare ribelli.
+[Character(name="avg_npc_404_1#1$1")]
+[name="Manfred"]In sei mesi abbiamo preso il controllo di quasi tutti gli altri distretti di Londinium.
+[Character(name="avg_npc_404_1#2$1")]
+[name="Manfred"]Tranne questo.
+[Character(name="avg_npc_404_1#2$1")]
+[name="Manfred"]Una zona industriale civile mezza abbandonata, che da sud a nord cinge le alture al centro di Londinium e si collega ai vecchi distretti della logistica, dimenticati da tutti…
+[Character(name="avg_npc_393_1#1$1")]
+[name="Hoederer"]“È qui che ha avuto origine la storia di Londinium.”
+[Character(name="avg_npc_404_1#1$1")]
+[name="Manfred"]Così scrivono tutti i libri di storia.
+[Character(name="avg_npc_404_1#1$1")]
+[name="Manfred"]So che tra i re ce n'è uno, o forse più d'uno, molto scontento dei risultati che ho ottenuto finora.
+[Character(name="avg_npc_393_1#5$1")]
+[name="Hoederer"]Me l'hai detto. Vogliono isolare del tutto questo distretto.
+[Character(name="avg_npc_404_1#1$1")]
+[name="Manfred"]Si lasciano provocare troppo facilmente. Se il comando passasse nelle loro mani, tra Sudean e gli altri distretti alzerebbero un muro fatto con i cadaveri della gente di Londinium.
+[Character(name="avg_npc_393_1#1$1")]
+[name="Hoederer"]Almeno il Reggente è dalla tua parte.
+[Character(name="avg_npc_404_1#2$1")]
+[name="Manfred"]No, Hoederer. Sono io che devo sostenere il generale con tutte le mie forze.
+[Character(name="avg_npc_404_1#2$1")]
+[name="Manfred"]Le Corti non hanno mai capito cosa c'è dietro le scelte del generale… non capiscono quanto sia fragile l'equilibrio attuale.
+[Character(name="avg_npc_404_1#2$1")]
+[name="Manfred"]Sai perché ho insistito per attivare, per ora, solo i cannoni secondari della difesa cittadina?
+[Character(name="avg_npc_404_1#1$1")]
+[name="Manfred"]Se attivassi adesso i cannoni principali… i granduchi fuori dalle mura non marcerebbero tutti insieme sulla città?
+[Character(name="avg_npc_404_1#1$1")]
+[name="Manfred"]Se ci mettessimo davvero a massacrare la popolazione di Londinium, i nobili in città e la guarnigione passata dalla nostra parte non tornerebbero a tradirci, pronti a battersi con noi fino all'ultimo sangue?
+[Character(name="avg_npc_404_1#1$1")]
+[name="Manfred"]Se abbandonassimo del tutto questa zona industriale, senza più i materiali che i treni portano ogni giorno a The Shard, di quanto sarebbe costretto a slittare di nuovo il piano del generale?
+[Character(name="avg_npc_404_1#1$1")]
+[name="Manfred"]L'orgoglio dei re non permette loro di chinare le antiche teste per degnare di uno sguardo questa capitale straniera.
+[Character(name="avg_npc_404_1#2$1")]
+[name="Manfred"]Per come la vedo io, se vogliamo il controllo totale di Londinium, la battaglia più difficile è proprio questa.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[Background(image="27_g7_subway",screenadapt="coverall")]
+[Delay(time=1)]
+[PlayMusic(intro="$m_dia_street_intro", key="$m_dia_street_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]
+[Character(name="avg_npc_402_1#1$1")]
+[name="Feist"]I Sarkaz ci chiamano ribelli, e a noi quel nome sta benissimo.
+[Character(name="avg_npc_402_1#1$1")]
+[name="Feist"]Se l'unico modo per salvarci è ribellarci a loro, allora anche il più comune degli abitanti di Londinium prenderà le armi.
+[Character(name="avg_npc_407_1#5$1")]
+[name="Siege"]…Sai com'è la situazione negli altri distretti di Londinium?
+[Character(name="avg_npc_402_1#4$1")]
+[name="Feist"]Non certo migliore di qui.
+[Character(name="avg_npc_402_1#3$1")]
+[name="Feist"]Per tutti è così: o lavori per i Sarkaz, o ci lasci la pelle.
+[Character(name="avg_npc_402_1#6$1")]
+[name="Feist"]Dal nord arrivano notizie col contagocce: ho sentito dire che lassù l'esercito sarkaz è ancora più spietato che qui.
+[Character(name="avg_155_tiger_1#2$1")]
+[name="Indra"]Vina, allora Baird e le altre che sono rimaste…
+[Character(name="avg_npc_405_1#8$1")]
+[name="Morgan"]Calma.
+[Character(name="avg_155_tiger_1#7$1")]
+[name="Indra"]Come faccio a stare calma?! Cinque anni, siamo state via cinque anni, non so nemmeno se loro siano già…
+[Character(name="avg_npc_407_1#9$1")]
+[name="Siege"]…Le troveremo.
+[Character(name="avg_npc_407_1#6$1")]
+[name="Siege"]Presto le ritroveremo, una per una.
+[Character(name="avg_155_tiger_1#6$1")]
+[name="Indra"]Va bene, Vina, mi fido di te. Ovunque siano, vive o…
+[Character(name="avg_155_tiger_1#2$1")]
+[name="Indra"]Ah, basta! Davanti a te niente discorsi da menagramo!
+[Character(name="avg_npc_402_1#1$1")]
+[name="Feist"]Signorine, finché le vostre amiche sono vive, un modo per contattarle lo troveremo sempre.
+[Character(name="avg_npc_407_1#8$1")]
+[name="Siege"]Voi… non operate solo a Sudean?
+[Character(name="avg_npc_402_1#1$1")]
+[name="Feist"]Possiamo arrivare in qualunque punto di Londinium, persino fuori città.
+[Character(name="avg_npc_402_1#1$1")]
+[name="Feist"]Per ognuno di noi che si portano via, altri dieci si fanno avanti per unirsi a noi.
+[Character(name="avg_npc_402_1#1$1")]
+[name="Feist"]Rockrock è nata e cresciuta a Sudean, ed è tra i membri fondatori. Lei sa meglio di chiunque come la nostra squadra sia cresciuta, un passo alla volta.
+[Character(name="avg_4040_rockr_1#7$1")]
+[name="Rockrock"]…Se persino tu sei diventato caposquadra, direi che stiamo reclutando un po' troppo in fretta.
+[Character(name="avg_npc_402_1#9$1")]
+[name="Feist"]Ahah, e chi ti ha portata a vincere undici battaglie, eh, vice?
+[Character(name="avg_4040_rockr_1#7$1")]
+[name="Rockrock"]Abbiamo solo messo in salvo un po' di gente sottoterra. Le chiami vittorie, queste?
+[Character(name="avg_npc_402_1#7$1")]
+[name="Feist"]Strappare una vita da sotto il naso dei Sarkaz, conservare qualche possibilità di muoverci nell'ombra… non è forse una vittoria?
+[Character(name="avg_npc_402_1#1$1")]
+[name="Feist"]L'avete visto anche voi: i Sarkaz non hanno ancora il pieno controllo di Sudean.
+[Character(name="avg_npc_402_1#1$1")]
+[name="Feist"]Qui il terreno e il viavai di gente sono così caotici che, se i Sarkaz volessero controllare ogni spazio dove si può respirare, sopra e sotto terra, dovrebbero passare anni a misurarlo coi loro piedi.
+[Character(name="avg_npc_402_1#1$1")]
+[name="Feist"]E poi… è qui che l'ultimo reparto della guarnigione di Londinium ha combattuto contro i Sarkaz.
+[Character(name="avg_npc_396_1#1$1")]
+[name="Dagda"] A quanto pare hanno perso anche loro.
+[Character(name="avg_npc_402_1#4$1")]
+[name="Feist"]Già… hanno combattuto e hanno perso, tutto qui.
+[Character(name="avg_npc_402_1#4$1")]
+[name="Feist"]Quella battaglia è finita in fretta… un po' troppo in fretta. Prima che chiunque potesse reagire, i Sarkaz erano già sulle mura.
+[Character(name="avg_npc_396_1#7$1")]
+[name="Dagda"] È tutta colpa di quei traditori! Hanno svuotato dall'interno i nostri reparti d'élite.
+[Character(name="avg_npc_402_1#5$1")]
+[name="Feist"]Signorina, eri nell'esercito?
+[Character(name="avg_npc_396_1#3$1")]
+[name="Dagda"] ……
+[Character(name="avg_npc_396_1#1$1")]
+[name="Dagda"] No, non proprio. Sono solo… ehm, una del posto, come loro.
+[Character(name="avg_npc_402_1#1$1")]
+[name="Feist"]D'accordo, una del posto.
+[Character(name="avg_npc_402_1#6$1")]
+[name="Feist"]Sappiamo tutti che nell'esercito c'erano davvero dei traditori, e non pochi.
+[Character(name="avg_npc_402_1#6$1")]
+[name="Feist"]I traditori e una parte dei nobili sono passati dalla parte dei Sarkaz, portandosi dietro gran parte della guarnigione.
+[Character(name="avg_npc_402_1#6$1")]
+[name="Feist"]Fuori da Sudean, a pattugliare le strade potresti trovare ancora la “guarnigione di Londinium”. Solo che i loro comandanti ormai sono ospiti fissi ai banchetti dei Sarkaz.
+[Character(name="avg_npc_396_1#1$1")]
+[name="Dagda"] E l'ultimo reparto che ha combattuto qui vicino…
+[Character(name="avg_npc_402_1#6$1")]
+[name="Feist"]Hanno resistito fino alla fine, e ogni soldato ha pagato un prezzo terribile.
+[Character(name="avg_npc_402_1#6$1")]
+[name="Feist"]Non so quanti di loro siano ancora vivi… ma immagino che, dopo una battaglia così disperata, ogni volta che guardano le alte mura della Londinium di oggi, ne soffrano terribilmente.
+[musicvolume(volume=0.2, fadetime=1)]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Delay(time=1)]
+[Background(image="27_g9_lightinduarea_street_d",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[musicvolume(volume=0.4, fadetime=1)]
+[Character(name="avg_4039_horn_1#1$1",name2="avg_npc_413_1#1$1",focus=1)]
+[name="Horn"] Non serve stare così all'erta. Testa alta, togli la mano dalla balestra, rilassati un po'.
+[Character(name="avg_4039_horn_1#1$1",name2="avg_npc_413_1#1$1",focus=2)]
+[name="Cittadino di Londinium?"] Coff, coff coff.
+[Character(name="avg_4039_horn_1#1$1",name2="avg_npc_413_1#1$1",focus=1)]
+[name="Horn"] Gli abitanti di qui sono abituati a veder passare gente di ogni tipo. Non ci aiuteranno, ma finché non sarà in pericolo la loro vita, non prenderanno mai ordini né da Dublinn né dai Sarkaz.
+[Character(name="avg_4039_horn_1#1$1",name2="avg_npc_413_1#1$1",focus=2)]
+[name="Cittadino di Londinium?"] Vivere sotto gli occhi di questi nemici… dev'essere tutt'altro che facile.
+[Character(name="avg_4039_horn_1#1$1",name2="avg_npc_413_1#1$1",focus=1)]
+[name="Horn"] Sai come ci vedevano, prima?
+[Character(name="avg_4039_horn_1#1$1",name2="avg_npc_413_1#1$1",focus=2)]
+[name="Cittadino di Londinium?"] Ehm, non ci ho mai pensato.
+[Character(name="avg_4039_horn_1#1$1",name2="avg_npc_413_1#1$1",focus=1)]
+[name="Horn"] Nemmeno io ci pensavo, prima.
+[Character(name="avg_4039_horn_1#1$1",name2="avg_npc_413_1#1$1",focus=2)]
+[name="Cittadino di Londinium?"] Tenente…
+[Character(name="avg_4039_horn_1#6$1",name2="avg_npc_413_1#1$1",focus=1)]
+[name="Horn"] A proposito, qui fuori non chiamarmi tenente. Chiamami Horn: da queste parti ci sono fin troppi “tenenti” di reparti diversi.
+[Character(name="avg_4039_horn_1#6$1",name2="avg_npc_413_1#1$1",focus=2)]
+[name="Cittadino di Londinium?"] Sì, Horn. Dove andiamo?
+[Character(name="avg_4039_horn_1#1$1",name2="avg_npc_413_1#1$1",focus=1)]
+[name="Horn"] Prima ci ricongiungiamo con gli altri compagni.
+[Character(name="avg_4039_horn_1#1$1",name2="avg_npc_413_1#1$1",focus=1)]
+[name="Horn"] Fra cinque minuti passerà da queste parti una pattuglia sarkaz. Ci dividiamo in due gruppi e, uno dopo l'altro, seguiamo verso est i binari qui davanti.
+[Character(name="avg_4039_horn_1#1$1",name2="avg_npc_413_1#1$1",focus=1)]
+[name="Horn"] Dopo trecentocinquanta metri vedrete una scala di lamiera che sale.
+[Character(name="avg_4039_horn_1#1$1",name2="avg_npc_413_1#1$1",focus=1)]
+[name="Horn"] Se sentite cinque colpi sul metallo, potete raggiungerci. Tre colpi, restate dove siete. Due, disperdetevi subito.
+[Character(name="avg_4039_horn_1#1$1",name2="avg_npc_413_1#1$1",focus=1)]
+[name="Horn"] Forse quella zona di fabbriche abbandonate ti sembrerà familiare… non stupirti: è anche una base di Dublinn.
+[Character(name="avg_4039_horn_1#1$1",name2="avg_npc_413_1#1$1",focus=2)]
+[name="Cittadino di Londinium?"] Ma… non è pericoloso?
+[Character(name="avg_4039_horn_1#1$1",name2="avg_npc_413_1#1$1",focus=1)]
+[name="Horn"] Con Dublinn lì, almeno i Sarkaz ci vengono di rado.
+[Character(name="avg_4039_horn_1#6$1",name2="avg_npc_413_1#1$1",focus=1)]
+[name="Horn"] Ti va di giocare a nascondino? Unisciti pure al gioco.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[Background(image="27_g7_subway",screenadapt="coverall")]
+[Delay(time=1)]
+[PlayMusic(intro="$farce_intro", key="$farce_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]
+[Character(name="avg_npc_402_1#1$1")]
+[name="Feist"]Dimmi un po', siete davvero solo una normale azienda?
+[dialog]
+[Character(name="avg_npc_402_1#1$1",focus=-1)]
+[Decision(options="Vero quanto il fatto che tu sei un ingegnere meccanico. ", values="1")]
+[Predicate(references="1")]
+[Character(name="avg_npc_402_1#9$1")]
+[name="Feist"]Ahah… dritto al punto.
+[Character(name="avg_npc_402_1#9$1")]
+[name="Feist"]Visto che persino i Sarkaz possono diventare i padroni di Londinium, che motivo avrei di dubitare della vostra versione? Addetti alla sicurezza di un'azienda medica, giusto?
+[Character(name="avg_npc_402_1#9$1")]
+[name="Feist"]Vediamo… una squadra di diciassette persone, con equipaggiamento di livello militare, un buon coordinamento tattico e perfino dei droni che sembrano quasi seri.
+[Character(name="avg_npc_411_1#11$1")]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Closure"]…“Quasi seri”?
+[Character(name="avg_npc_411_1#4$1")]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Closure"]Come sarebbe “quasi seri”? Ma che giudizio è?! Una vergogna!
+[Character(name="avg_npc_402_1#3$1")]
+[name="Feist"]Ehi ehi, non arrabbiarti.
+[Character(name="avg_npc_402_1#9$1")]
+[name="Feist"]Prima, lassù, non li ho visti bene. Che ne dici di farmeli guardare con calma un'altra volta?
+[Character(name="avg_npc_411_1#11$1")]
+[name="Closure"]…Li hanno fatti saltare in aria i Sarkaz! A pensarci mi si spezza il cuore ancora di più!
+[Character(name="avg_npc_402_1#7$1")]
+[name="Feist"]Non provi a ripararli? Qualche rottame l'avrai pur tenuto. Se vuoi ci do un'occhiata io, ho tutti gli attrezzi.
+[Character(name="avg_npc_012")]
+[name="Operatore di Rhodes Island"] Closure, a dire il vero due li ho recuperati, prima…
+[dialog]
+[character]
+[delay(time=0.7)]]
+[Character(name="avg_npc_402_1#7$1",focus=-1)]
+[Decision(options="I droni sono tecnologia di Rhodes Island.; Prima la collaborazione, poi lo scambio tecnologico. ", values="1;2")]
+[Predicate(references="1")]
+[Character(name="avg_npc_402_1#7$1")]
+[name="Feist"]Quindi devo offrirvi qualcosa di buono in cambio?
+[Predicate(references="2")]
+[Character(name="avg_npc_402_1#11$1")]
+[name="Feist"]Wow, quanta diffidenza.
+[Predicate(references="1;2")]
+[Character(name="avg_npc_402_1#11$1")]
+[name="Feist"]Dottore… ma tu di che cosa sei dottore, esattamente? Lascia stare, lascia stare, ne parliamo un'altra volta, tanto non ho fretta.
+[Character(name="avg_npc_402_1#5$1")]
+[name="Feist"]Piuttosto, come siete arrivati a Londinium? Vi ho già raccontato un bel po' della situazione in città: in nome della collaborazione reciproca, che ne dite di dirmi com'è la situazione là fuori?
+[Character(name="avg_npc_394_1#11$1")]
+[name="Amiya"] …È stata una strada un po' lunga.
+[Character(name="avg_npc_402_1#1$1")]
+[name="Feist"]Lo so, vi siete già scontrati con Dublinn.
+[Character(name="avg_npc_394_1#18$1")]
+[name="Amiya"] Avete informatori anche fuori città?
+[Character(name="avg_npc_402_1#1$1")]
+[name="Feist"]Signorina Cautus, eravamo d'accordo: le informazioni si scambiano.
+[Character(name="avg_npc_394_1#2$1")]
+[name="Amiya"] …Va bene.
+[Character(name="avg_npc_394_1#19$1")]
+[name="Amiya"] Se partiamo dalla fine e andiamo a ritroso, su una piattaforma satellite fuori da Londinium c'è stato davvero uno scontro tra noi e Dublinn…
+[Dialog]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=2)]
+[Character]
+[Image]
