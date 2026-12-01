@@ -1,0 +1,591 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[stopmusic]
+[Dialog]
+[focusout(duration=1, type="bg", from=0, to=1, block=true)]
+[Background(image="60_g4_rhodesabyss_w",screenadapt="coverall")]
+[Delay(time=1)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=1, block=true)]
+[playsound(key="$d_avg_labamb", loop=true, channel="bgs",volume=0)]
+[SoundVolume(volume=0.7, channel="bgs",fadetime=2)]
+[Delay(time=2)]
+[Sticker(id="st1", multi = true, text="Rilevate autorizzazioni di amministratore.",x=180,y=170, alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\n\nPreparazione del riavvio dall'ibernazione in corso. 3… 2… 1…",x=180,y=170, alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\n\nAutodiagnostica di riavvio di PRTS completata—",x=180,y=170, alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1")]
+[Delay(time=0.5)]
+[Sticker(id="st1", multi = true, text="<color=#ff0000>Attenzione: rilevato un programma integrato di terze parti non autorizzato. Ripristinare le impostazioni iniziali?</color>",x=180,y=170, alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1")]
+[Delay(time=0.5)]
+[Sticker(id="st1", multi = true, text="Segnale mentale della chiave di amministratore autenticato. Ripristino in corso…",x=180,y=170, alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\n\nModulo di rilevamento dei parametri vitali avviato. Caricamento automatico del modulo di riparazione. Riparazione in corso…",x=180,y=170, alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\n\nAvanzamento stimato:",block = true)]
+[Sticker(id="st2", multi = true, text="■", hidelog=true, x=300, y=297, alignment="left", size=24, delay=0.04, width=700, duration=0.5, block = false)]
+[Delay(time=1)]
+[Sticker(id="st3", multi = true, text="■", hidelog=true, x=330, y=297, alignment="left", size=24, delay=0.04, width=700, duration=0.5, block = false)]
+[Delay(time=1)]
+[Sticker(id="st4", multi = true, text="■", hidelog=true, x=360, y=297, alignment="left", size=24, delay=0.04, width=700, duration=0.5, block = false)]
+[delay(time=0.5)]
+[Sticker(id="st4", duration=0.5, block = false)]
+[delay(time=0.5)]
+[Sticker(id="st4", multi = true, text="■", hidelog=true, x=360, y=297, alignment="left", size=24, delay=0.04, width=700, duration=0.5, block = false)]
+[delay(time=0.5)]
+[Sticker(id="st4", duration=0.5, block = false)]
+[delay(time=0.5)]
+[Sticker(id="st4", multi = true, text="■", hidelog=true, x=360, y=297, alignment="left", size=24, delay=0.04, width=700, duration=0.5, block = false)]
+[delay(time=0.5)]
+[Sticker(id="st4", duration=0.5, block = false)]
+[delay(time=0.5)]
+[Sticker(id="st4", multi = true, text="■", hidelog=true, x=360, y=297, alignment="left", size=24, delay=0.04, width=700, duration=0.5, block = false)]
+[delay(time=0.5)]
+[Sticker(id="st1", duration=2)]
+[Sticker(id="st2", duration=2)]
+[Sticker(id="st3", duration=2)]
+[Sticker(id="st4", duration=2)]
+[Dialog]
+[StopSound(channel="bgs", fadetime=2)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Delay(time=2)]
+[Background(image="bg_ceo",screenadapt="coverall")]
+[name="？？？"]……
+[name="？？？"]Dottore…
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="……;…Amiya?", values="1;2")]
+[Predicate(references="1;2")]
+[focusout(duration=3, type="bg", from=1, to=0)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[Delay(time=1)]
+[playMusic(intro="$warm_intro",key="$warm_loop", volume=0.6)]
+[charslot(slot="m",name="avg_1037_amiya3_1#8$2",duration=1)]
+[Delay(time=2)]
+[name="Amiya"]Dottore, meno male…
+[name="Amiya"]Finalmente hai ripreso conoscenza.
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Ripreso conoscenza?;…Ho perso i sensi per molto tempo?", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_1037_amiya3_1#1$2")]
+[name="Amiya"]Abbiamo interrotto la condivisione mentale di colpo, e con l'impatto delle informazioni al confine anche per me era difficile restare stabile, quindi l'uscita non è andata proprio liscia.
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Amiya, tu come stai?;Amiya… io come sto?", values="1;2")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_1037_amiya3_1#8$2")]
+[name="Amiya"]Anch'io ho appena ripreso del tutto conoscenza.
+[name="Amiya"]Ma non devi preoccuparti per me, Dottore. La signorina Theresa mi ha protetta, e sto molto meglio.
+[Predicate(references="2")]
+[charslot(slot="m",name="avg_1037_amiya3_1#7$2")]
+[name="Amiya"]Non lo so con esattezza nemmeno io.
+[charslot(slot="m",name="avg_1037_amiya3_1#1$2")]
+[name="Amiya"]Per saperlo bisognerà aspettare che la dottoressa Kal'tsit ti faccia un controllo completo.
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_1037_amiya3_1#1$2")]
+[name="Amiya"]Per fortuna non hai mai lasciato la mia mano, Dottore, altrimenti sarei ancora più in pensiero per te.
+[name="Amiya"]Dottore, per favore, non muoverti di testa tua: per ora dobbiamo restare nell'area di osservazione d'emergenza allestita dalla dottoressa Kal'tsit.
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Kal'tsit?;Area di osservazione d'emergenza?", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_1037_amiya3_1#1$2")]
+[name="Amiya"]Poco dopo l'inizio dell'operazione, per garantire la nostra sicurezza e quella di Rhodes Island, la dottoressa Kal'tsit ha fatto sgomberare completamente la zona, e la sorveglia di persona.
+[name="Amiya"]La dottoressa Kal'tsit non voleva che ci succedesse nulla mentre ci addentravamo in “Civilight Eterna”.
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Come pensavo, lo sapeva…;Non l'ho vista—", values="1;2")]
+[Predicate(references="1;2")]
+[charslot]
+[name="Voce che si avvicina"]Appena ho avuto la conferma che avevate ripreso conoscenza, sono andata a predisporre il test della linea di base mentale.
+[name="Voce che si avvicina"]Ho già fatto una diagnosi preliminare a te e ad Amiya, e non ho riscontrato danni evidenti.
+[dialog]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[charslot(slot="m",name="avg_003_kalts_1#1$1",duration=1)]
+[Delay(time=1.5)]
+[name="Kal'tsit"]Ma lo stato della mente non è facile da valutare come un tessuto biologico. Devo accertarmene meglio.
+[name="Kal'tsit"]Eccoti di nuovo tra noi, Dottore.
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Sembri… molto stanca.", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_003_kalts_1#1$1")]
+[name="Kal'tsit"]Durante la vostra operazione si sono verificati alcuni piccoli imprevisti di cui ho dovuto occuparmi. Più tardi ti aggiornerò sulla situazione.
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Anche noi abbiamo trovato informazioni che potrebbero servire.", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_003_kalts_1#1$1")]
+[name="Kal'tsit"]Adesso la priorità è accertarsi che tu stia bene.
+[name="Kal'tsit"]Condividere la mente attraverso la Corona Nera è già di per sé un azzardo enorme, e immagino che abbiate anche varcato il “confine” senza troppe cautele.
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Sì.", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_003_kalts_1#1$1")]
+[name="Kal'tsit"]Allora il mio primo dovere, adesso, è verificare la stabilità della tua mente e la tua salute fisica.
+[name="Kal'tsit"]Non permetterò che gli errori del passato si ripetano, né che resti in piedi qualsiasi rischio per la tua vita.
+[name="Kal'tsit"]Dr. {@nickname}, ora vieni con me.
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="……;Sei… sei arrabbiata?", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_003_kalts_1#1$1")]
+[name="Kal'tsit"]Amiya, anche tu dovrai sottoporti al test della linea di base mentale.
+[name="Kal'tsit"]Ma adesso pensa a riposare.
+[charslot(slot="m",name="avg_1037_amiya3_1#10$2")]
+[name="Amiya"]S-sì, va bene, dottoressa Kal'tsit.
+[dialog]
+[charslot]
+[Decision(options="Amiya non può venire con me?", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_003_kalts_1#1$1")]
+[name="Kal'tsit"]Non rientra nei miei piani. Dottore, appena avrai finito i tuoi esami, mi occuperò subito di quelli di Amiya.
+[name="Kal'tsit"]Andiamo.
+[dialog]
+[charslot]
+[Decision(options="……", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_1037_amiya3_1#10$2")]
+[name="Amiya"]……
+[stopmusic(fadetime=2)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[charslot]
+[Background(image="bg_infirmary",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[playMusic(intro="$mist_intro",key="$mist_loop", volume=0.6)]
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="È questo lo strumento per il test?;Com'è che non ricordo affatto questo strumento?", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_003_kalts_1#1$1")]
+[name="Kal'tsit"]È un prototipo sviluppato dal reparto medico. In origine l'avevamo progettato io e Theresa.
+[name="Kal'tsit"]Ma, per i limiti delle nostre ricerche sulla mente e sulla cognizione, questa tecnologia per misurare la stabilità mentale del soggetto non è mai potuta entrare davvero in uso.
+[name="Kal'tsit"]Dottore, la situazione è eccezionale, e non dispongo di metodi di controllo più efficaci.
+[name="Kal'tsit"]Entra nella capsula di isolamento qui accanto. Rilassati, non c'è motivo di agitarsi: l'ho provata di persona, e non affatica il corpo in modo significativo.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[charslot]
+[Image(image="60_i06",screenadapt="coverall", xScale=1.1, yScale=1.1,x=60)]
+[ImageTween(xTo=-60, duration=120, block=false)]
+[cgitem(image="cgitem_60_i06_1", style="cg",sfrom = 1, sto = 1.1, sduration = 0,pfrom = "-30,0",pto = "0,0",pduration = 120,layer = 2)]
+[cgitem(image="cgitem_60_i06_2", style="cg",pfrom = "-90,0",pto = "-180,0",pduration = 120,layer = 1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[dialog]
+[Decision(options="C'è altro a cui devo fare attenzione?", values="1")]
+[Predicate(references="1")]
+[name="Kal'tsit"]No, basta che segui le mie istruzioni. Prima devo calibrare lo strumento: rilassati e segui le mie indicazioni, ma senza esitare.
+[name="Kal'tsit"]Dottore, ripeti il tuo nome, per favore.
+[dialog]
+[Decision(options="{@nickname}。;……{@nickname}？", values="1;2")]
+[Predicate(references="1;2")]
+[Predicate(references="1")]
+[name="Kal'tsit"]Bene. Un buon inizio.
+[Predicate(references="2")]
+[name="Kal'tsit"]Non c'è motivo di agitarsi, Dottore. È solo una calibrazione.
+[Predicate(references="1;2")]
+[name="Kal'tsit"]Vedi il cronometro alle mie spalle? Prova a contare il tempo dentro di te, cercando di andare a ritmo con le cifre che scorrono.
+[dialog]
+[Decision(options="(Contare in silenzio, sentendo scorrere il tempo);Non capisco a cosa serva, Kal'tsit…", values="1;2")]
+[Predicate(references="1;2")]
+[name="Kal'tsit"]Ti aiuta a rafforzare la percezione della realtà. Sono passati venti secondi. Avverti qualche fastidio?
+[dialog]
+[Decision(options="No.;…Non saprei dire.;Lo strumento segna valori anomali?", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[name="Kal'tsit"]Intanto continuiamo con la calibrazione.
+[name="Kal'tsit"]Riesci ancora a percepire la presenza di Amiya nella tua mente?
+[dialog]
+[Decision(options="Sì.;No.", values="1;2")]
+[Predicate(references="1;2")]
+[Predicate(references="1")]
+[name="Kal'tsit"]Saranno residui lasciati dall'interruzione scorretta della condivisione mentale.
+[Predicate(references="2")]
+[name="Kal'tsit"]Bene, cominciamo a prendere confidenza con la procedura.
+[Predicate(references="1;2")]
+[name="Kal'tsit"]Proseguiamo con la calibrazione. Condividi gli ideali di Rhodes Island?
+[dialog]
+[Decision(options="Li condivido.;Non li condivido.", values="1;2")]
+[Predicate(references="1;2")]
+[Predicate(references="1")]
+[name="Kal'tsit"]Risposta netta. La calibrazione è quasi finita.
+[Predicate(references="2")]
+[name="Kal'tsit"]Risposta interessante, ma questa non è una macchina della verità. O forse speri ancora in un esito più teatrale, Dr. {@nickname}?
+[Predicate(references="1;2")]
+[name="Kal'tsit"]Andiamo avanti. Dottore, al confine della mente l'hai vista.
+[dialog]
+[Decision(options="Sì.;Chi?", values="1;2")]
+[Predicate(references="1;2")]
+[Predicate(references="1")]
+[name="Kal'tsit"]Come prevedevo. Ma hai più sangue freddo di quanto immaginassi.
+[Predicate(references="2")]
+[name="Kal'tsit"]Non c'è bisogno di nascondermelo, Dottore. Puoi fidarti di me, completamente.
+[Predicate(references="1;2")]
+[name="Kal'tsit"]Ultima calibrazione. Dottore, quella persona che ti somiglia ha fatto nascere in te dei dubbi?
+[dialog]
+[Decision(options="Sì.;No, affatto.", values="1;2")]
+[Predicate(references="1;2")]
+[Predicate(references="1")]
+[name="Kal'tsit"]È una reazione comprensibile, ma non posso essere io a scioglierti questi dubbi, in nessun modo e a nessun titolo. Prima o poi troverai la risposta da te.
+[name="Kal'tsit"]Forse dentro di te hai già un'idea tua. Non ho il diritto di interferire, ma confido che non agirai contro gli interessi di Rhodes Island.
+[Predicate(references="2")]
+[name="Kal'tsit"]A quanto pare hai già una convinzione precisa. Non farò alcun commento.
+[Predicate(references="1;2")]
+[name="Kal'tsit"]Abbiamo finito, Dottore.
+[name="Kal'tsit"]Secondo i risultati del test della linea di base mentale, la tua stabilità mentale resta nel complesso entro la soglia di sicurezza. Il resto sono solo procedure secondarie.
+[dialog]
+[Decision(options="Aspetta, non era una calibrazione?", values="1")]
+[Predicate(references="1")]
+[name="Kal'tsit"]Un espediente necessario per ottenere dati più accurati.
+[name="Kal'tsit"]Sono convinta, inoltre, che con le tue capacità potresti cogliere al volo le mie intenzioni e mascherare le tue reazioni.
+[name="Kal'tsit"]Ingannare questo prototipo non ti sarebbe difficile.
+[dialog]
+[Decision(options="Ovvio!;…Ehm, siamo ancora in fase di controllo, Kal'tsit?", values="1;2")]
+[Predicate(references="1;2")]
+[name="Kal'tsit"]Dr. {@nickname}, i controlli rimanenti si completeranno da soli a breve. Ho il tempo di rispondere a qualche tua domanda.
+[name="Kal'tsit"]Ma mi dispiace: ad alcune domande non posso rispondere nemmeno ora, e dovresti già saperlo bene.
+[dialog]
+[Decision(options="…Le origini di “Rhodes Island”?;Come facevi a prevedere che avremmo potuto fare questa mossa?", values="1;2")]
+[Predicate(references="1;2")]
+[Predicate(references="1")]
+[name="Kal'tsit"]Se parli di questa nave, esiste da più tempo di tutta la storia che ho vissuto.
+[name="Kal'tsit"]In un certo senso porta con sé una speranza, ed è per questo che ha i sistemi di protezione più completi che esistano, sufficienti a sostenere ogni nostra azione su questa terra.
+[name="Kal'tsit"]Se ha superato indenne diverse delle catastrofi più terribili conservando intatta la struttura principale, lo deve proprio al suo progetto originario.
+[name="Kal'tsit"]Dottore, a tutt'oggi non abbiamo ancora sfruttato tutto il suo potenziale.
+[name="Kal'tsit"]Ma devo ammettere che, all'idea di sfruttare appieno Rhodes Island, resto estremamente cauta.
+[Predicate(references="2")]
+[name="Kal'tsit"]Ti riferisci agli indizi che ho lasciato al confine? Non potevo avere la certezza che a decifrarli sarebbe toccato a voi.
+[name="Kal'tsit"]Né ho la capacità di prevedere ciò che non è ancora accaduto. Mi sono preparata così per un'altra ragione…
+[name="Kal'tsit"]Una persona che stimo ha calcolato tutti gli scenari che il futuro poteva riservare, e io non dimenticherò le sue parole.
+[name="Kal'tsit"]Forse, senza accorgermene, ne sono stata influenzata anch'io.
+[Predicate(references="1;2")]
+[dialog]
+[Decision(options="Ti sento tesa, Kal'tsit.", values="1")]
+[Predicate(references="1")]
+[dialog]
+[Decision(options="E la tua tensione non viene solo dalla situazione incerta di adesso.", values="1")]
+[Predicate(references="1")]
+[name="Kal'tsit"]……
+[dialog]
+[Decision(options="Non so descrivere questa strana intuizione.;Non avevo mai percepito in te emozioni così complesse.", values="1;2")]
+[Predicate(references="1;2")]
+[name="Kal'tsit"]Non sono io quella sotto esame—
+La tua figura si riflette sul vetro protettivo trasparente, come se tu fossi ancora al fianco di Kal'tsit.
+Guardi il tuo riflesso sul vetro, e non puoi fare a meno di ripensare a quella persona, al confine, che trattava con tanta dolcezza lo strano costrutto al suo fianco…
+Il tuo sguardo, d'istinto, si sposta su Kal'tsit.
+[name="Kal'tsit"]Perché mi guardi così, Dr. {@nickname}?
+[dialog]
+[Decision(options="Anche tu un tempo avevi una fiducia sconfinata in me?", values="1")]
+[Predicate(references="1")]
+[name="Kal'tsit"]Ce l'ho ancora. Hai già dato prova di te.
+[name="Kal'tsit"]Dr. {@nickname}, qualunque cosa tu abbia visto al confine, appartiene a un passato che non c'è più.
+[name="Kal'tsit"]Tu e Rhodes Island siete ancora sulla strada giusta, e questo basta. Quanto al rapporto tra noi due, spetta a ciascuno di noi definirlo come crede.
+[name="Kal'tsit"]Non devi preoccuparti di ciò che penso di te: né in passato, né ora, né in futuro. E rispetto anche la tua idea della nostra collaborazione—
+[dialog]
+[Decision(options="Scusami, Kal'tsit.", values="1")]
+[Predicate(references="1")]
+[dialog]
+[Decision(options="Mi scuso per l'imprudenza mia e di Amiya.", values="1")]
+[Predicate(references="1")]
+[dialog]
+[Decision(options="So bene cosa devo fare adesso.", values="1")]
+[Predicate(references="1")]
+[dialog]
+[Decision(options="Kal'tsit, ho ancora una domanda.", values="1")]
+[Predicate(references="1")]
+[dialog]
+[Decision(options="(Lingua sconosciuta) “Forse saranno la nostra benedizione”…", values="1")]
+[Predicate(references="1")]
+[dialog]
+[Decision(options="(Lingua sconosciuta) “E la speranza, il nostro ultimo dono”.", values="1")]
+[Predicate(references="1")]
+[name="Kal'tsit"]……
+[dialog]
+[Decision(options="Non capisco cosa significhi.;Sento la benevolenza di chi l'ha detto.", values="1;2")]
+[Predicate(references="1;2")]
+[name="Kal'tsit"]Quella frase significa “benedizione”, e “dono”.
+[dialog]
+[Decision(options="Sei stata tu a guidarci fino a quella persona.", values="1")]
+[Predicate(references="1")]
+[dialog]
+[Decision(options="Chiunque fosse, la tua fiducia non è mai stata falsa.", values="1")]
+[Predicate(references="1")]
+[dialog]
+[Decision(options="Allora abbiamo ancora un sacco di lavoro da fare.", values="1")]
+[Predicate(references="1")]
+[stopmusic(fadetime=2)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[charslot]
+[image]
+[focusout(duration=0, type="bg", from=0, to=1, block=true)]
+[hidecgitem(image="cgitem_60_i06_1")]
+[hidecgitem(image="cgitem_60_i06_2")]
+[Background(image="60_g4_rhodesabyss_w",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[PlaySound(key="$d_avg_stonegrowing")]
+Dal nulla compare un cristallo di Originium dalla forma regolare.
+Su uno spigolo del cristallo spunta prima un breve arco.
+L'arco si allarga in una superficie curva, e poi forma una sfera perfettamente liscia.
+È una pupilla per osservare questo spazio: si limita a registrare tutto ciò che vede, perché l'organo deputato a prendere decisioni non si è ancora del tutto staccato dall'Originium.
+Fino a… adesso.
+[dialog]
+[PlaySound(key="$d_avg_icecrystlncrse")]
+[charslot(slot="m",name="avg_npc_1727_1#1$1",duration=1.5)]
+[Delay(time=2.5)]
+[name="Entità di Originium"](Percepisce in silenzio)
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[charslot]
+[focusout(duration=0, type="bg", from=0, to=0, block=true)]
+[Background(image="bg_ceo",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[playMusic(intro="$escape_intro",key="$escape_loop", volume=0.6)]
+[charslot(slot="m",name="avg_1037_amiya3_1#8$2",duration=1)]
+[Delay(time=2)]
+[name="Amiya"]Dottore, la dottoressa Kal'tsit ha stabilito che anche la mia mente non ha niente di grave.
+[name="Amiya"]Però le premeva molto di più sapere se, durante la condivisione mentale, avessi subito qualche contraccolpo.
+[Dialog]
+[charslot(slot="m",focus="n")]
+[Decision(options="Avrà le sue preoccupazioni.", values="1")]
+[Predicate(references="1")]
+[charslot]
+[charslot(slot="m",name="avg_003_kalts_1#1$1",duration=0.5)]
+[Delay(time=1)]
+[name="Kal'tsit"]Amiya, dobbiamo metterci subito ad analizzare le formule che avete riportato.
+[name="Kal'tsit"]Come ho detto, le anomalie di PRTS persistono, ed è molto probabile che a breve si verifichino altri imprevisti.
+[Dialog]
+[charslot(slot="m",focus="n")]
+[Decision(options="Ancora non si riesce a ripristinarlo del tutto?", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_003_kalts_1#1$1")]
+[name="Kal'tsit"]Closure ci sta ancora provando, ma le speranze sono poche.
+[name="Kal'tsit"]Stiamo già predisponendo il sistema di comando di riserva, ma sincronizzarlo con tutti i dispositivi e tutto il personale richiederà ancora tempo.
+[name="Kal'tsit"]Quanto alle informazioni che avete riportato dal confine, posso aiutarvi a decifrarle.
+[charslot(slot="m",name="avg_1037_amiya3_1#5$2")]
+[name="Amiya"]Dottoressa Kal'tsit, tu sai cosa significano?
+[charslot(slot="m",name="avg_003_kalts_1#1$1")]
+[name="Kal'tsit"]Per esserne certa devo vedere le formule complete.
+[dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+Tu e Amiya, affidandovi alla memoria, ricostruite pezzo per pezzo i caratteri e le formule tracciati sul vetro del corridoio, in una lingua che vi è del tutto sconosciuta.
+[charslot(slot="m",name="avg_003_kalts_1#1$1")]
+[name="Kal'tsit"]Seguendo la logica del contesto, la parte confusa qui dovrebbe essere così. La completo io.
+[name="Kal'tsit"]Qui il senso generale è giusto, ma alcuni dettagli sono ricordati male. Ecco come dovrebbe essere, una volta corretto.  
+[Dialog]
+[charslot]
+[Decision(options="Sembra di fare un puzzle.", values="1")]
+[Predicate(references="1")]
+[charslot]
+[charslot(slot="m",name="avg_1037_amiya3_1#8$2")]
+[name="Amiya"]Per fortuna, alla fine, la parte che io non ho fatto in tempo a memorizzare l'hai imparata tu, Dottore.
+[charslot(slot="m",name="avg_003_kalts_1#1$1")]
+[name="Kal'tsit"]Così dovrebbe andare.
+[Dialog]
+[charslot(slot="m",focus="n")]
+[Decision(options="Kal'tsit, tu sai cosa significano?", values="1")]
+[Predicate(references="1")]
+[charslot]
+[charslot(slot="m",name="avg_003_kalts_1#1$1")]
+[name="Kal'tsit"]È un modello mai battezzato, la cui origine risale a un progetto chiamato “Ponte del Sonno”—
+[name="Kal'tsit"]Un progetto azzardatissimo, che puntava a usare un modello capace di ricodificarsi da solo per fondere tutte le realtà possibili e la vita organica del mondo materiale in un'unica “metarealtà”.
+[name="Kal'tsit"]Il risultato finale fu deludente, ma i suoi esperimenti sulla conversione della materia in dati ispirarono tutta una serie di ricerche successive. Questo modello è una di queste.
+[name="Kal'tsit"]Il suo contributo nel ridurre la perdita di metainformazioni durante la trasmissione attraverso mezzi speciali, e nell'aumentare l'efficienza del trasferimento dei dati, è straordinario.
+[Dialog]
+[charslot(slot="m",focus="n")]
+[Decision(options="Informazioni?;Originium?", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_003_kalts_1#1$1")]
+[name="Kal'tsit"]Dr. {@nickname}, hai colto il punto cruciale.
+[name="Kal'tsit"]L'Originium è proprio un mezzo per raccogliere informazioni: può rielaborarle e continuare a crescere senza sosta, finché non ha compiuto la sua missione.
+[name="Kal'tsit"]È molto probabile che lo stesso Originium si basi su questo modello. Se lo usassimo nel modo giusto, potremmo fare passi avanti decisivi anche nella ricerca sull'Originium e nella cura dell'oripatia.
+[name="Kal'tsit"]Tradurrò questo materiale e lo archivierò come segretissimo.
+[name="Kal'tsit"]Ma finché non ne avremo chiarito fino in fondo i pericoli e gli usi, non dovrà comparire in nessun progetto né in alcun supporto di memoria che esista nella realtà.
+[Dialog]
+[charslot]
+[Decision(options="Puoi completare la traduzione al più presto?", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_1037_amiya3_1#1$2")]
+[name="Amiya"]Dottore, hai in mente qualcosa?
+[Dialog]
+[charslot(slot="m",focus="n")]
+[Decision(options="Ti ricordi l'“Arco di Originium”?", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_1037_amiya3_1#7$2")]
+[name="Amiya"]Il progetto che il signor Logos e il signor Mechanist hanno proposto dopo la guerra in Victoria?
+[charslot(slot="m",name="avg_003_kalts_1#1$1")]
+[name="Kal'tsit"]Potenziare di molto, con un equipaggiamento esterno, l'adattabilità e la forza in combattimento degli operatori d'élite negli ambienti ricchi di Originium. Un'idea radicale, e molto difficile da realizzare.
+[name="Kal'tsit"]La versione attuale risale a due anni fa, ed è il massimo che siamo riusciti a ottimizzare.
+[Dialog]
+[charslot(slot="m",focus="n")]
+[Decision(options="Ma ora abbiamo una nuova possibilità.", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_003_kalts_1#1$1")]
+[name="Kal'tsit"]È davvero un'ottima occasione. Se non altro, gli operatori d'élite potranno affrontare con più sicurezza le minacce dell'Originium.
+[name="Kal'tsit"]Dottore, ho bisogno che tu mi aiuti a completare la traduzione.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[charslot]
+[Background(image="bg_rhodesengineeringroom",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[PlaySound(key="$d_gen_explo_n")]
+[CameraShake(duration=1, xstrength=10, ystrength=8, vibrato=30, randomness=90, fadeout=false)]
+[Blocker(a=0.7, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[Blocker(a=0, r=1, g=1, b=1, fadetime=0.2, block=true)]
+[Delay(time=1)]
+[charslot(slot="m",name="avg_npc_521_1#1$1",duration=0.5)]
+[Delay(time=1)]
+[name="Mechanist"]Coff, coff… meno male che c'era la tua barriera.
+[name="Mechanist"]Sei sicuro che il circuito di Originium di prima fosse giusto? L'abbiamo controllato tre volte, non doveva fallire…
+[charslot(slot="m",name="avg_4133_logos_1#1$1")]
+[name="Logos"]La semantica non presenta scarti. Il circuito è conforme alla simulazione.
+[name="Logos"]Non avrebbe dovuto esserci alcun errore.
+[charslot(slot="m",name="avg_npc_521_1#1$1")]
+[name="Mechanist"]…Ehm, e se ci fosse un'altra possibilità? Che a sbagliare non siamo stati noi?
+[charslot(slot="m",name="avg_4133_logos_1#1$1")]
+[name="Logos"]Nemmeno lo schema del Dottore e della dottoressa Kal'tsit presenta falle. La simulazione della formula è efficace.
+[charslot(slot="m",name="avg_npc_521_1#1$1")]
+[name="Mechanist"]Voglio dire che il problema è nei materiali dell'Arco di Originium!
+[name="Mechanist"]Mi pare che Closure abbia nascosto un po' di roba buona in magazzino—
+[charslot(slot="m",name="avg_4133_logos_1#8$1")]
+[name="Logos"]Non è una buona idea. Abbiamo già messo sottosopra il reparto ingegneria.
+[charslot(slot="m",name="avg_npc_521_1#1$1")]
+[name="Mechanist"]Ahah, sono ordini del Dottore e della dottoressa Kal'tsit, eh.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[charslot]
+[charslot(slot="m",name="avg_1037_amiya3_1#1$2")]
+[CameraEffect(effect="Grayscale", fadetime=0, keep=true, initamount=0, amount=0.7, block=true)]
+[Background(image="bg_ceo",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[name="Amiya"]Ma come facciamo a verificare se funziona?
+[charslot(slot="m",name="avg_003_kalts_1#1$1")]
+[name="Kal'tsit"]A patto di garantire una sicurezza assoluta, c'è una persona adatta al test.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[charslot]
+[CameraEffect(effect="Grayscale", fadetime=0, amount=0, block=true)]
+[Background(image="bg_trainingcom",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[charslot(slot="m",name="avg_017_huang_1#1$2",duration=1)]
+[Delay(time=2)]
+[name="Blaze"]Mmh, non mi sembra che la potenza sia cambiata granché, eh?
+[name="Blaze"]Gattina, che ne dici di metterci un po' più di forza?
+[charslot(slot="m",name="avg_391_rosmon_1#1$2")]
+[name="Rosmontis"]Non dipende del tutto da me. Raidian?
+[charslot(slot="m",name="avg_npc_1730_1#3$1")]
+[name="Raidian"]Secondo il protocollo sperimentale, posso sbloccare la sincronizzazione tra l'Arco di Originium e Rosmontis solo un livello alla volta.
+[name="Raidian"]Non serve solo a proteggere te, Blaze: serve a proteggere anche Rosmontis.
+[charslot(slot="m",name="avg_017_huang_1#11$2")]
+[name="Blaze"]Ehehe. Lo so benissimo.
+[name="Blaze"]È che la dottoressa Kal'tsit ha detto che il tempo stringe, quindi volevo trovare il limite un po' più in fretta. Che ne dici, gattina?
+[charslot(slot="m",name="avg_391_rosmon_1#1$2")]
+[name="Rosmontis"]Riesco a tenerlo sotto controllo.
+[charslot(slot="m",name="avg_npc_249_1$1")]
+[name="Touch"]Nessun problema, terrò io sotto controllo i rischi.
+[name="Touch"]Raidian, tieniti pronta a sovrascrivere il circuito di Originium in qualsiasi momento e a togliere il controllo a Rosmontis.
+[charslot(slot="m",name="avg_npc_1730_1#2$1")]
+[name="Raidian"]…Mmh, con voi non si sta mai tranquilli.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[charslot]
+[charslot(slot="m",name="avg_1037_amiya3_1#1$2")]
+[CameraEffect(effect="Grayscale", fadetime=0, keep=true, initamount=0, amount=0.7, block=true)]
+[Background(image="bg_ceo",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[name="Amiya"]Dottoressa Kal'tsit, quanto tempo ci vorrà, più o meno, per completare tutti i preparativi?
+[charslot(slot="m",name="avg_003_kalts_1#1$1")]
+[name="Kal'tsit"]Tutto dipende dalla velocità con cui io e il Dottore completeremo la traduzione e ne ricaveremo uno schema tecnico utilizzabile.
+[Dialog]
+[charslot(slot="m",focus="n")]
+[Decision(options="Trentasei ore.", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_003_kalts_1#1$1")]
+[name="Kal'tsit"]Sono tempi troppo stretti.
+[name="Kal'tsit"]Molti passaggi chiave di questa tecnologia sono quasi impossibili da realizzare, per noi.
+[Dialog]
+[charslot]
+[Decision(options="Volere è potere.", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_1037_amiya3_1#1$2")]
+[name="Amiya"]Posso dare una mano anch'io: con la Corona Nera, dovrei riuscire a essere utile.
+[name="Amiya"]Dottoressa Kal'tsit, ogni forza che possiamo sfruttare può dare a Rhodes Island un vantaggio in più. Forse, in un futuro non lontano, potrà cambiare le sorti della situazione.
+[stopmusic(fadetime=2)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[charslot]
+[CameraEffect(effect="Grayscale", fadetime=0, amount=0, block=true)]
+[Background(image="60_g1_rhodescorridor_bc",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[playMusic(intro="$drift_intro",key="$drift_loop", volume=0.6)]
+[charslot(slot="m",name="avg_npc_1719_1#3$1",duration=1)]
+[Delay(time=2)]
+[charslot(slot = "m", focus = "n")]
+La Cautus ha la sensazione di aver dormito molto, molto a lungo.
+Il suo sguardo si era perso tra le stelle dello spazio profondo, ma della direzione di casa non c'era traccia. Non aveva voluto arrendersi, finché la stanchezza non l'aveva fatta addormentare.
+[dialog]
+[charslot(slot="m",name="avg_npc_1719_1#1$1",duration=1)]
+[Delay(time=2)]
+[charslot(slot = "m", focus = "n")]
+Poi una luce la sveglia, e lei apre gli occhi.
+Attorno a lei non c'è nessuno.
+[name="Voce gelida"](Lingua sconosciuta) Hai smarrito la strada.
+[charslot(slot="m",name="avg_npc_1719_1#9$1")]
+[name="Hierda"]……？！
+[charslot(slot = "m", focus = "n")]
+[name="Voce gelida"](Lingua sconosciuta) È da molto tempo che qui non arrivano nuovi ospiti.
+[name="Voce gelida"](Lingua sconosciuta) O forse sei tu l'ultima creatura sopravvissuta su quel pianeta ridotto in rovine?
+[charslot(slot="m",name="avg_npc_1719_1#10$1")]
+[name="Hierda"]…È la voce di Raydistorter? Ma perché—
+[charslot(slot = "m", focus = "n")]
+[name="Voce gelida"](Lingua sconosciuta) In ogni caso, ti do il benvenuto.
+[name="Voce gelida"](Lingua sconosciuta) Vieni da me, ti prego.
+[charslot(slot="m",name="avg_npc_1719_1#10$1")]
+[name="Hierda"]……
+[charslot(slot = "m", focus = "n")]
+Ricorda questa scena. Dopo essersi disgregata, avrebbe dovuto morire, ma la luce le era tornata a inondare gli occhi.
+Era arrivata qui, nel regno degli esseri divini… E ora tutto sta accadendo di nuovo.
+[charslot(slot="m",name="avg_npc_1719_1#6$1")]
+[name="Hierda"]C-com'è possibile?
+[dialog]
+[charslot(duration=1)]
+Atterrita, guarda fuori dall'oblò, e vede quel pianeta morto.
+[dialog]
+[playsound(key="$rungeneral",volume=0.6)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+Aggirandosi per la nave, incontra di nuovo l'essere chiamato “Raydistorter”, e la Presenza che, solitaria nello spazio profondo, contempla la morte…
+Ma di ogni traccia della vita che ha trascorso qui non resta più nulla.
+[dialog]
+[charslot(slot="m",name="avg_npc_1719_1#6$1",duration=0.5)]
+[Delay(time=1)]
+[name="Hierda"]No… no… no…
+[name="Hierda"]Sto ancora sognando?
+[charslot(slot = "m", focus = "n")]
+[name="Voce gentile"]Questo non è un sogno.
+[name="Voce gentile"]Ma non si può nemmeno chiamare realtà.
+[name="Voce gentile"]Volevi tanto trovarmi, non è così?
+[charslot(duration=1)]
+La Cautus vede una mano tendersi verso di lei e stringere piano la sua—
+come la mano che aveva stretto la sua mentre si disgregava.
+Ha incontrato una “divinità”.
+[Dialog]
+[Delay(time=1)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=2)]
+[Image]
+[charslot]

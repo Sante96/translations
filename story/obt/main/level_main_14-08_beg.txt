@@ -1,0 +1,668 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[stopmusic]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(fadetime=0)]
+[charslot(slot="m",name="avg_npc_1335_1#1$1",focus="m")]
+[Background(image="50_g18_originiumcave",screenadapt="coverall")]
+[playMusic(intro="$frontline_intro", key="$frontline_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[PlaySound(key="$d_avg_chimera", volume=0.8)]
+[CameraShake(duration=1, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[delay(time=1.5)]
+[name="‘Chimera’ dei Confessarii"](Ululato)
+[dialog]
+[CameraShake(duration=2, xstrength=10, ystrength=8, vibrato=20, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$p_imp_amiyamag_h", volume=1)]
+[Effect(name="$e_amiya_atk_01", layer = 1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.8, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[Blocker(a=0, r=1, g=1, b=1, fadetime=0.4, block=true)]
+[PlaySound(key="$d_avg_land_impact", volume=0.5)]
+[CameraShake(duration=1, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[charslot(duration=1)]
+[delay(time=1.5)]
+[charslot(slot="m",name="avg_npc_394_1#18$1",focus="m")]
+[name="Amiya"]Uff… ah…
+[charslot(slot="m",name="avg_npc_394_1#12$1",focus="m")]
+[name="Amiya"]Ne resta uno.
+[dialog]
+[charslot]
+[PlaySound(key="$d_avg_chimera2", volume=0.8)]
+[CameraShake(duration=2, xstrength=40, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[charslot(slot = "l", name = "avg_npc_1335_1#1$1",posfrom="-200,0",posto="-200,0",duration=1)]
+[charslot(slot = "r", name = "avg_npc_1335_1#1$1",posfrom="150,0",posto="150,0",duration=1)]
+[delay(time=2.5)]
+[charslot]
+[charslot(slot="m",name="avg_npc_653_1#8$1",focus="m")]
+[name="Salus"]Non è così semplice, sai.
+[charslot(slot="m",name="avg_npc_653_1#8$1",focus="m")]
+[name="Salus"]Adorabile piccolo Re dei Sarkaz, hai già rotto cinque dei miei animaletti. Vediamo un po', quanto riuscirai ancora a resistere?
+[charslot(slot="m",name="avg_npc_394_1#7$1",focus="m")]
+[name="Amiya"]Tratti queste vite create con la stregoneria come materiale di consumo, solo per trattenermi?
+[charslot(slot="m",name="avg_npc_653_1#2$1",focus="m")]
+[name="Salus"]Costruire queste Chimere mi è costato un po' di fatica, in effetti.
+[dialog]
+[charslot]
+[CameraShake(duration=1, xstrength=20, ystrength=20, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$p_skill_chimera", volume=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.8, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=false)]
+[Delay(time=2)]
+[charslot(slot="m",name="avg_npc_394_1#7$1",focus="m")]
+[name="Amiya"]…Crudele.
+[charslot(slot="m",name="avg_npc_653_1#1$1",focus="m")]
+[name="Salus"]Spargi sempre in giro questa empatia in eccesso, proprio come Theresa.
+[charslot(slot="m",name="avg_npc_653_1#1$1",focus="m")]
+[name="Salus"]Quando perse contro Theresis, il nostro capo pensava di approfittarne per recuperare il “Re dei Sarkaz”, ma lei, prima di morire, riuscì comunque a dare la corona a te.
+[charslot(slot="m",name="avg_npc_653_1#1$1",focus="m")]
+[name="Salus"]Un piano ben nascosto. Con tutte le spie che avevamo, nessuna se n'era accorta in anticipo.
+[charslot(slot="m",name="avg_npc_653_1#1$1",focus="m")]
+[name="Salus"]Ha ingannato anche te, eh, “Dottore”?
+[dialog]
+[charslot(slot="m",name="avg_npc_653_1#1$1",focus="none")]
+[Decision(options="……;Non so di cosa parli.;Non ne so niente.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[charslot(slot="m",name="avg_npc_653_1#1$1",focus="m")]
+[name="Salus"]Che pena, non ricordi proprio niente.
+[charslot(slot="m",name="avg_npc_653_1#1$1",focus="m")]
+[name="Salus"]Ti affanni tanto a “servire” questo Re dei Sarkaz: è perché ti ha manovrato il Re precedente, o perché le vuoi bene davvero, dal profondo del cuore?
+[dialog]
+[charslot]
+[Decision(options="Questo so ancora distinguerlo.;Smettila di dire assurdità.;Il mio rapporto con Amiya non è affar tuo.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[charslot(slot="m",name="avg_npc_394_1#7$1",focus="m")]
+[name="Amiya"]L'ambizione di Qui'sartuštaj porterebbe ai Sarkaz ferite ancora più profonde: la signorina Theresa non avrebbe mai potuto lasciargli usurpare il “Re dei Sarkaz”.
+[charslot(slot="m",name="avg_npc_653_1#1$1",focus="m")]
+[name="Salus"]…Coniglietta, risparmiami queste frasi fatte che non costano niente.
+[charslot(slot="m",name="avg_npc_653_1#1$1",focus="m")]
+[name="Salus"]Chiedi a una persona qualunque per le strade di Kazdel, e ti dirà che per i Sarkaz la sciagura più grave è la scomparsa del Re dei Sarkaz.
+[charslot(slot="m",name="avg_npc_653_1#1$1",focus="m")]
+[name="Salus"]Ah, e non parlarmi nemmeno di giustizia.
+[charslot(slot="m",name="avg_npc_653_1#1$1",focus="m")]
+[name="Salus"]L'eredità del Re dei Sarkaz è sempre stata piena di casualità: quello che ha fatto Theresa non è poi così diverso da quello che abbiamo fatto noi. Volevamo tutti rendere questo potere più controllabile.
+[charslot(slot="m",name="avg_npc_653_1#1$1",focus="m")]
+[name="Salus"]Il nostro capo crede di più nel legame tra sangue e anima.
+[dialog]
+[charslot]
+[charslot(slot="m",name="avg_npc_1335_1#1$1")]
+[PlaySound(key="$d_avg_chimera2", volume=0.8)]
+[CameraShake(duration=2, xstrength=20, ystrength=20, vibrato=30, randomness=90, fadeout=true, block=false)]
+[delay(time=1.5)]
+[name="‘Chimera’ dei Confessarii"](Sibilo)
+[charslot]
+[charslot(slot="m",name="avg_npc_394_1#2$1",focus="m")]
+[name="Amiya"]Il loro dolore…
+[charslot(slot="m",name="avg_npc_394_1#2$1",focus="m")]
+[name="Amiya"]Anche queste emozioni sono infuse e manipolate dalla stregoneria?
+[dialog]
+[charslot]
+[PlaySound(key="$d_avg_statuecollapse", volume=1)]
+[PlaySound(key="$d_avg_land_impact", volume=0.8,delay=0.5)]
+[CameraShake(duration=2, xstrength=40, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[delay(time=1)]
+[Decision(options="La Chimera sta distruggendo i grappoli di cristalli intorno.;L'attività dell'Originium sta aumentando!", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_npc_394_1#7$1",focus="m")]
+[name="Amiya"]Ugh—!
+[dialog]
+[charslot]
+[PlaySound(key="$p_skill_explocar_cast", volume=0.6)]
+[PlaySound(key="$p_imp_amiyamag_h", volume=1,delay=2)]
+[CameraShake(duration=3.5, xstrength=20, ystrength=20, vibrato=30, randomness=90, fadeout=true, block=false)]
+[delay(time=2)]
+[Blocker(a=0.8, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[Blocker(a=0, r=1, g=1, b=1, fadetime=0.5, block=true)]
+[Delay(time=0.5)]
+[Decision(options="Amiya, l'attività dell'Originium… sta cambiando a una velocità impressionante!", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_npc_394_1#18$1",focus="m")]
+[name="Amiya"]Dottore, non… non preoccuparti…
+[charslot(slot="m",name="avg_npc_394_1#7$1",focus="m")]
+[name="Amiya"]Alla stregoneria dei Confessarii mi abituerò.
+[charslot(slot="m",name="avg_npc_394_1#7$1",focus="m")]
+[name="Amiya"]In questi anni non ho mai smesso di studiare. Ricordo i metodi per usare le Arti che mi ha insegnato la signorina Theresa, e ricordo ogni raccomandazione della dottoressa Kal'tsit.
+[charslot(slot="m",name="avg_npc_394_1#7$1",focus="m")]
+[name="Amiya"]Sento chiaramente il mio legame con il “Re dei Sarkaz”. Non mi ha abbandonata.
+[charslot(slot="m",name="avg_npc_394_1#18$1",focus="m")]
+[CameraShake(duration=0.5, xstrength=20, ystrength=20, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Amiya"]Coff… coff coff…
+[dialog]
+[charslot]
+[PlaySound(key="$p_skill_chimera", volume=1)]
+[Effect(name="$e_amiya_atk_01", layer = 1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.8, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[Blocker(a=0, r=1, g=1, b=1, fadetime=0.5, block=true)]
+[Delay(time=1)]
+[charslot(slot="m",name="avg_npc_394_1#17$1",focus="m")]
+[name="Amiya"]Fa solo… un pochino male, tutto qui.
+[charslot(slot="m",name="avg_npc_653_1#1$1",focus="m")]
+[name="Salus"]È inutile. Andate: quella persona non ha più alcun valore.
+[dialog]
+[charslot(slot="m",name="avg_npc_1335_1#1$1",focus="m")]
+[PlaySound(key="$d_avg_chimera", volume=0.8)]
+[CameraShake(duration=2, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Delay(time=1.5)]
+[name="‘Chimera’ dei Confessarii"](Ruggito)
+[dialog]
+[playsound(key="$d_avg_chimerawings",volume=1)]
+[charslot(duration=0.3)]
+[Delay(time=0.5)]
+La Chimera impazzita si lancia contro di te.
+Da Chernobog a Londinium, hai incontrato nemici di ogni genere, molti dei quali andavano oltre la tua immaginazione.
+Ma quello che hai davanti ha l'aria di essere il più possente di tutti.
+Sono il frutto delle manipolazioni del “sangue” da parte dei Confessarii, l'espressione estrema della forza fisica dei Sarkaz.
+Salus ha detto che i Sarkaz sono più forti dei Cautus, e tu sai bene che anche il corpo di Amiya è molto più forte del tuo.
+Eppure hai ancora un vantaggio. Una particolarità insostituibile, che non ha nessun altro.
+[dialog]
+[charslot(slot="m",name="avg_npc_1335_1#1$1",focus="m")]
+[PlaySound(key="$d_avg_chimera", volume=0.8)]
+[CameraShake(duration=1, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="‘Chimera’ dei Confessarii"](Ruggito)
+[charslot(slot="m",name="avg_npc_394_1#7$1",focus="m")]
+[name="Amiya"]—No!
+[dialog]
+[charslot(slot="m",name="avg_npc_1335_1#1$1",focus="m")]
+[Delay(time=0.2)]
+[PlaySound(key="$p_skill_spiritexplo", volume=1)]
+[CameraShake(duration=2, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.8, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[Blocker(a=0, r=1, g=1, b=1, fadetime=0.4, block=true)]
+[Blocker(a=0.8, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[charslot(duration=0.5)]
+[PlaySound(key="$d_avg_land_impact", volume=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+Le linee nere del Re dei Sarkaz trapassano una Chimera arrivata davanti a te.
+Ma gli artigli di un'altra Chimera stanno per raggiungerti la testa—
+[dialog]
+[stopmusic(fadetime=1.5)]
+[Decision(options="Ci siamo quasi.", values="1")]
+[Predicate(references="1")]
+[Decision(options="(Fai un piccolo passo indietro)", values="1")]
+[Predicate(references="1")]
+[dialog]
+[playmusic(intro="$m_bat_essenceofevolution_intro", key="$m_bat_essenceofevolution_loop", volume=0.6)]
+[PlaySound(key="$b_char_rockexplo",volume=0.6)]
+[PlaySound(key="$b_char_rockexplo", volume=1, loop=false, channel="roc1",delay=0.4)]
+[PlaySound(key="$b_char_rockexplo", volume=1, loop=false, channel="roc2",delay=0.8)]
+[PlaySound(key="$b_char_rockexplo", volume=0.9, loop=false, channel="roc3",delay=1)]
+[PlaySound(key="$d_avg_scrystalroad", volume=1,delay=1.2)]
+[CameraShake(duration=2, xstrength=20, ystrength=20, vibrato=30, randomness=90, fadeout=true,block=false)]
+[Delay(time=2)]
+[charslot(slot="m",name="avg_npc_1335_1#1$1",focus="m")]
+[Delay(time=0.2)]
+[PlaySound(key="$d_avg_explosion_stone", volume=1)]
+[CameraShake(duration=1.5, xstrength=40, ystrength=40, vibrato=90, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[charslot(duration=1)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.5, block=true)]
+[Delay(time=1)]
+Nel punto in cui ti trovavi un attimo fa, i grappoli di cristalli proliferano violentemente.
+Uno dopo l'altro, come fiori fatti sbocciare da un incantesimo. Dal terreno alle pareti di roccia, tutto è squarciato e trafitto da pietre aguzze.
+Lo stesso vale per la Chimera più vicina a te. Il corpo enorme crolla a terra con un tonfo, la polvere di Originium schizza ovunque, i granelli sfregano e cozzano tra loro, ed esplodono in un abbagliante bagliore dorato.
+Come previsto dai calcoli, sollecitato dall'energia della stregoneria, l'Originium circostante ha raggiunto il punto critico del collasso.
+[dialog]
+[Decision(options="……", values="1")]
+[Predicate(references="1")] 
+Tanti minuscoli cristalli cadono sulla tua maschera.
+Li guardi senza provare il minimo disagio.
+L'Originium non ti ha mai fatto del male: te ne rendi conto ancora una volta, nel profondo.
+Ma per gli altri non è così.
+Negli occhi di Amiya e di Salus c'è una paura istintiva. Amiya continua ad avvicinarsi a te con decisione, mentre Salus esita appena.
+È questo l'istante. Basta questo istante—
+[dialog]
+[name="？？？"]“Vincola.”
+[dialog]
+[charslot(slot="m",name="avg_npc_653_1#3$1",focus="m")]
+[Delay(time=0.2)]
+[PlaySound(key="$d_avg_darkmagic",volume=1)]
+[CameraShake(duration=1, xstrength=20, ystrength=20, vibrato=30, randomness=90, fadeout=true,block=false)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.2, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[name="Salus"]——！
+[charslot(slot="m",name="avg_npc_653_1#3$1",focus="m")]
+[name="Salus"]Le mie mani, i miei piedi…
+[charslot(slot="m",name="avg_npc_653_1#5$1",focus="m")]
+[CameraShake(duration=0.5, xstrength=12, ystrength=10, vibrato=30, randomness=90, fadeout=true,block=false)]
+[name="Salus"]Banshee!!
+[dialog]
+[PlaySound(key="$e_skill_ignite_cast", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.5, block=true)]
+[Delay(time=0.2)]
+[charslot]
+Salus è sul punto di lanciare un grido acuto.
+Ma l'incantesimo che segue le blocca in anticipo il potere.
+[dialog]
+[charslot(slot="m",name="avg_npc_1072_1#2$1",focus="m",duration=1)]
+[delay(time=1)]
+[name="Logos"]La tua voce è troppo stridula.
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="m")]
+[name="Logos"]Armeggi con la superficie delle cose, ma non sai nulla di come si intesse un ritmo.
+[charslot(slot="m",name="avg_npc_653_1#6$1",focus="m")]
+[name="Salus"]……
+[dialog]
+[charslot]
+[Decision(options="Amiya.;È il momento.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_npc_394_1#7$1",focus="m")]
+[name="Amiya"]Sì.
+[charslot(slot="m",name="avg_npc_394_1#7$1",focus="m")]
+[name="Amiya"]Salus—
+[dialog]
+[charslot]
+[PlaySound(key="$e_atk_circleatk_n")]
+[CameraShake(duration=1, xstrength=25, ystrength=30, vibrato=30, randomness=90, fadeout=true,block=false)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.8, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[Blocker(a=0, r=1, g=1, b=1, fadetime=0.2, block=true)]
+[Blocker(a=0.8, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[Blocker(a=0, r=1, g=1, b=1, fadetime=0.7, block=true)]
+[delay(time=0.2)]
+Le particelle nere non ti girano più intorno: prendono la forma di una spada affilata.
+Non puoi fare a meno di guardare il volto della Confessarius dai capelli azzurri.
+Ogni emozione è svanita: accoglie il colpo mortale con una calma quasi totale.
+[charslot(slot="m",name="avg_npc_653_1#2$1",focus="m")]
+[name="Salus"]Ah… quindi è questa…
+[charslot(slot="m",name="avg_npc_653_1#2$1",focus="m")]
+[name="Salus"]…la sentenza del Re dei Sarkaz su di me.
+[charslot(slot="m",name="avg_npc_394_1#7$1",focus="m")]
+[name="Amiya"]Tu…
+[charslot(slot="m",name="avg_npc_653_1#1$1",focus="m")]
+[name="Salus"]Non fraintendere, ce l'ho messa tutta per restare viva.
+[charslot(slot="m",name="avg_npc_653_1#1$1",focus="m")]
+[name="Salus"]Non essere riuscita a catturare il Re dei Sarkaz per il nostro capo è già un errore abbastanza grave. Per questo mi sono fatta ingannare da quella volpe che ti sta accanto.
+[charslot(slot="m",name="avg_npc_653_1#2$1",focus="m")]
+[name="Salus"]Per il bene di “questa” vita, dovevo pur provare a riscattarmi, no?
+[charslot(slot="m",name="avg_npc_394_1#7$1",focus="m")]
+[name="Amiya"]Sei disposta a sacrificarti per l'ambizione di Qui'sartuštaj.
+[charslot(slot="m",name="avg_npc_653_1#1$1",focus="m")]
+[name="Salus"]Lui è nostro… padre, la nostra origine, l'unico a cui non possiamo disobbedire.
+[charslot(slot="m",name="avg_npc_653_1#10$1",focus="m")]
+[name="Salus"]Odio davvero tanto Qui'saršinnag. E odio anche te.
+[charslot(slot="m",name="avg_npc_653_1#10$1",focus="m")]
+[name="Salus"]Perché voi pensate di dovervi ribellare?
+[charslot(slot="m",name="avg_npc_653_1#5$1",focus="m")]
+[name="Salus"]Amiya—
+[charslot(slot="m",name="avg_npc_653_1#5$1",focus="m")]
+[name="Salus"]Non siamo forse tutte… Chimere su cui qualcuno ha riposto le sue speranze?
+[stopmusic(fadetime=1.5)]
+[dialog]
+[charslot(duration=0.7)]
+[PlaySound(key="$d_avg_waterpipeburst", volume=1)]
+[PlaySound(key="$d_avg_spiritwhoosh", volume=0.6,delay=0.6)]
+[CameraShake(duration=1, xstrength=40, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, r=1,g=0.2, b=0.2, fadetime=0, block=true)]
+[Blocker(a=0.2, r=1,g=0.2, b=0.2, fadetime=0.05, block=true)]
+[Blocker(a=0, r=1,g=0.2, b=0.2, fadetime=0.05, block=true)]
+[Blocker(a=0.2, r=1,g=0.2, b=0.2, fadetime=0.5, block=true)]
+[delay(time=0.5)]
+[charslot(slot="m",name="avg_npc_394_1#12$1",focus="m")]
+[name="Amiya"]……
+[charslot(slot="m",name="avg_npc_1072_1#5$1",focus="m")]
+[name="Logos"]“Schermo.”
+[dialog]
+[charslot]
+[PlaySound(key="$e_skill_ignite_cast", volume=0.6)]
+[PlaySound(key="$b_char_defboost", volume=0.8, delay=0.5)]
+[Delay(time=0.5)]
+[effect(name="$e_anti_originiumarts",layer=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=false)]
+[delay(time=2.5)]
+La nube di sangue esplosa viene fermata da una forza invisibile.
+Poco dopo, la nube di sangue che copriva la vista si dirada. L'intera grotta piomba nel silenzio.
+[dialog]
+[playMusic(key="$formal_loop", volume=0.6)]
+[charslot(slot="m",name="avg_npc_394_1#1$1",focus="m")]
+[name="Amiya"]Salus è fuggita.
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="m")]
+[name="Logos"]Ha manipolato il sangue che le colava dalle ferite.
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="m")]
+[name="Logos"]Non può resistere del tutto ai miei incantesimi. Quello che ha fatto non farà che lacerarla ancora di più.
+[dialog]
+[charslot]
+[Decision(options="Finché non la si uccide del tutto, Salus troverà un modo per fuggire.;Come ha detto lei, tiene molto a “questa” vita.", values="1;2")]
+[Predicate(references="1;2")]
+[dialog]
+[Decision(options="Indovina un po', dove scapperà?", values="1")]
+[Predicate(references="1")] 
+[charslot(slot="m",name="avg_npc_394_1#1$1",focus="m")]
+[name="Amiya"]Il suo compito dev'essere sorvegliare il “sangue dei Teekaz”, giusto?
+[charslot(slot="m",name="avg_npc_394_1#1$1",focus="m")]
+[name="Amiya"]Visto che non è riuscita a fermarci al falso altare, tornerà di sicuro a quello vero.
+[dialog]
+[charslot]
+[Decision(options="Allora la strada è chiara.;Logos, le hai lasciato addosso un segno, vero?", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="m")]
+[name="Logos"]Proprio come ti aspettavi.
+[charslot(slot="m",name="avg_npc_394_1#1$1",focus="m")]
+[name="Amiya"]Dottore, capisco il piano di poco fa, ma è stato troppo rischioso.
+[charslot(slot="m",name="avg_npc_394_1#6$1",focus="m")]
+[name="Amiya"]Non posso approvare quello che hai fatto. Se lo rifai un'altra volta, io… ehm, mi arrabbio!
+[dialog]
+[charslot]
+[Decision(options="Ne terrò conto.", values="1")]
+[Predicate(references="1")] 
+[Decision(options="Ma il tempo stringe.", values="1")]
+[Predicate(references="1")] 
+[charslot(slot="m",name="avg_003_kalts_1#3$1",duration=0.7)]
+[delay(time=1)]
+[charslot(slot="m",name="avg_003_kalts_1#3$1",focus="m")]
+[name="Kal'tsit"]Sì, dobbiamo sbrigarci.
+[charslot(slot="m",name="avg_003_kalts_1#3$1",focus="none")]
+Kal'tsit fissa un oggetto a terra.
+Ti accorgi che è la maschera da Confessarius che Salus ha perso nella fuga.
+[charslot(slot="m",name="avg_003_kalts_1#5$1",focus="m")]
+[name="Kal'tsit"]Abbiamo sottovalutato Qui'sartuštaj.
+[charslot(slot="m",name="avg_003_kalts_1#5$1",focus="m")]
+[name="Kal'tsit"]Tempo fa è comparso all'improvviso davanti a me e a Shining, ha rapito Nightingale e ha rivelato la sua intenzione di usurpare il “Re dei Sarkaz”.
+[charslot(slot="m",name="avg_003_kalts_1#5$1",focus="m")]
+[name="Kal'tsit"]Per arrivare a questo momento è rimasto acquattato nell'ombra di Kazdel per migliaia di anni. È impossibile che si sia lasciato prendere dall'euforia prima di raggiungere il suo scopo.
+[charslot(slot="m",name="avg_003_kalts_1#5$1",focus="m")]
+[name="Kal'tsit"]Voleva far credere a tutti che mirasse soltanto alla Corona Nera.
+[dialog]
+[charslot]
+[Decision(options="Perfino prendersi il “Re dei Sarkaz” è solo un passaggio?;Che cosa vuole fare con il “Re dei Sarkaz”?", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_003_kalts_1#5$1",focus="m")]
+[name="Kal'tsit"]Il “Re dei Sarkaz” è una forza neutra: che serva ad affrettare o a impedire l'arrivo della sciagura dipende da come la pensa chi la usa.
+[charslot(slot="m",name="avg_003_kalts_1#5$1",focus="m")]
+[name="Kal'tsit"]È molto probabilmente per questo che anche Qui'sartuštaj vuole il “Re dei Sarkaz”. Vuole riavere in mano quelle autorizzazioni, toccare i segreti tramandati da diecimila anni, cercare all'origine un potere ancora più grande.
+[dialog]
+[charslot]
+[Decision(options="L'“Amnannam”.;L'Originium primigenio.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_003_kalts_1#3$1",focus="m")]
+[name="Kal'tsit"]Qui'sartuštaj, Duq'arael e Theresis: i loro scopi ultimi forse sono diversi, ma per ora puntano tutti nella stessa direzione.
+[charslot(slot="m",name="avg_003_kalts_1#5$1",focus="m")]
+[multiline(name="Kal'tsit")]I Sarkaz hanno sempre subito profondamente l'influenza dell'Originium. Temo che questa influenza venga indirizzata di proposito…
+[charslot(slot="m",name="avg_003_kalts_1#6$1",focus="m")]
+[multiline(name="Kal'tsit")]…o che stia scendendo, senza alcun controllo, a un livello più profondo.
+[Dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(fadetime=0)]
+[Background(image="50_g18_originiumcave",screenadapt="coverall")]
+[delay(time=2)]
+[playMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot(slot="m",name="avg_npc_394_1#8$1",focus="m")]
+[name="Amiya"]Uh… mm, così va bene.
+[charslot(slot="m",name="avg_003_kalts_1#1$1",focus="m")]
+[name="Kal'tsit"]Le tue condizioni fisiche si sono stabilizzate. Logos dice che anche i residui della stregoneria dei Confessarii sono stati eliminati del tutto.
+[charslot(slot="m",name="avg_npc_394_1#8$1",focus="m")]
+[name="Amiya"]Grazie.
+[charslot(slot="m",name="avg_003_kalts_1#5$1",focus="m")]
+[name="Kal'tsit"]…Almeno tre anelli si sono incrinati.
+[charslot(slot="m",name="avg_npc_394_1#1$1",focus="m")]
+[name="Amiya"]Sono solo danni da combattimento, niente di grave.
+[charslot(slot="m",name="avg_003_kalts_1#5$1",focus="m")]
+[name="Kal'tsit"]Il problema non sono gli anelli, Amiya.
+[charslot(slot="m",name="avg_003_kalts_1#14$1",focus="m")]
+[name="Kal'tsit"]Dalla battaglia della torre di comando in poi, non è che ti porti dietro troppe emozioni e troppi ricordi?
+[charslot(slot="m",name="avg_npc_394_1#3$1",focus="m")]
+[name="Amiya"]Mm…
+[charslot(slot="m",name="avg_003_kalts_1#5$1",focus="m")]
+[name="Kal'tsit"]Non ti hanno mai lasciata. È la tua stessa mente a incrinare questi anelli: nessun congegno può reggere un'ondata di emozioni così immensa.
+[charslot(slot="m",name="avg_npc_394_1#1$1",focus="m")]
+[name="Amiya"]Gli anelli no, ma io sì. Io non sono un congegno.
+[charslot(slot="m",name="avg_npc_394_1#1$1",focus="m")]
+[name="Amiya"]All'inizio queste emozioni me le ha imposte qualcuno. Poi, sono stata io a scegliere di avvicinarmi, di toccarle, di sentirle.
+[charslot(slot="m",name="avg_npc_394_1#1$1",focus="m")]
+[name="Amiya"]Dire che non fa per niente male… sarebbe una bugia. Non voglio mentire a nessuno, e non voglio nemmeno ingannare me stessa facendo finta che questo dolore non esista.
+[charslot(slot="m",name="avg_npc_394_1#1$1",focus="m")]
+[name="Amiya"]Ma ormai mi sono quasi abituata.
+[charslot(slot="m",name="avg_003_kalts_1#5$1",focus="m")]
+[name="Kal'tsit"]È come avanzare in una palude con un peso sulle spalle.
+[charslot(slot="m",name="avg_003_kalts_1#5$1",focus="m")]
+[name="Kal'tsit"]Amiya, ti consiglio di rinforzare questi anelli.
+[charslot(slot="m",name="avg_npc_394_1#10$1",focus="m")]
+[name="Amiya"]…No.
+[charslot(slot="m",name="avg_npc_394_1#1$1",focus="m")]
+[name="Amiya"]Mi serve più potere per salvare più persone. Te l'ho detto tante volte: è questo il mio desiderio.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(fadetime=0)]
+[Background(image="50_g18_originiumcave",screenadapt="coverall")]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot(slot="m",name="avg_npc_1072_1#5$1",focus="m")]
+[name="Logos"]Dottore, come sta Amiya?
+[charslot(slot="m",name="avg_npc_1072_1#5$1",focus="none")]
+[Decision(options="Non benissimo.;Riesce ancora a tenere la situazione sotto controllo, a fatica.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="m")]
+[name="Logos"]Ogni problema si può solo alleviare per un po'.
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="m")]
+[name="Logos"]Rispetto alla malattia e alle ferite vere e proprie, vedere sé stessi e tutto ciò che ci circonda scivolare nell'abisso è un tormento altrettanto grande.
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="none")]
+[dialog]
+[Decision(options="Non posso cambiare il fatto che sia infetta.;Se solo potessi curarla davvero.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="m")]
+[name="Logos"]Amiya ha una volontà salda.
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="m")]
+[name="Logos"]Quando Sua Altezza Theresa la portò per la prima volta davanti a noi, era ancora piccolissima. Ricordo ancora che il suo sguardo si posò sulle piume delle mie corna—
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="none")]
+[dialog]
+[Decision(options="Come reagì?;E tu come reagisti?", values="1;2")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_npc_1072_1#3$1",focus="m")]
+[name="Logos"]Senza alcuna paura, solo con una curiosità amichevole. Perfino io ne rimasi un po' sorpreso.
+[Predicate(references="2")]
+[charslot(slot="m",name="avg_npc_1072_1#3$1",focus="m")]
+[name="Logos"]Perfino io ne rimasi un po' sorpreso. Negli occhi di quella bambina non c'era alcuna paura, solo una curiosità amichevole.
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="m")]
+[name="Logos"]Avevo pensato di farmi un po' indietro insieme a Scout e agli altri, ma fu Amiya ad avvicinarsi a noi.
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="m")]
+[name="Logos"]All'epoca, i membri principali di Babel erano ancora per lo più Sarkaz. Le corna sulle nostre teste, di forme diverse e a volte persino minacciose, e i cristalli sui nostri corpi saltavano subito all'occhio.
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="m")]
+[name="Logos"]Avevo visto alcune carovane di Rim Billiton, e sapevo che quei Cautus miti e timorosi, trovandosi di fronte a un Sarkaz, faticavano a trattenere una paura istintiva.
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="m")]
+[name="Logos"]Forse per natura, o forse perché era stata… educata molto bene, Amiya non faceva differenza tra i Sarkaz e gli altri popoli. Trattava tutti con naturale tenerezza.
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="m")]
+[name="Logos"]Per questo, quando seppi che Sua Altezza Theresa aveva scelto Amiya come erede, non ne fui affatto sorpreso.
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="none")]
+[dialog]
+[Decision(options="Anche se eri il signore di una Corte…;Anche tu hai sostenuto Amiya come erede del “Re dei Sarkaz”.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="m")]
+[name="Logos"]…Per me, non è stata affatto la parte più difficile della scelta.
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="m")]
+[name="Logos"]Dottore, poco fa ho incontrato alcune vecchie conoscenze.
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="m")]
+[name="Logos"]Tra loro c'era un compagno d'armi di Babel. Fui io, a suo tempo, a ucciderlo con le mie mani.
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="none")]
+[Decision(options="Cosa?;Perché?", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="m")]
+[name="Logos"]Dopo la morte di Sua Altezza Theresa, su Rhodes Island ci fu una rivolta.
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="m")]
+[name="Logos"]Alcuni membri di Babel non accettavano di rinunciare alla guerra. Si schierarono con una parte dei guerrieri sarkaz, convinti che dovessimo vendicarci, che dovessimo tornare a Kazdel a riprenderci il potere.
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="m")]
+[name="Logos"]E alcuni, addirittura…
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="none")]
+[Decision(options="…volevano uccidere Amiya.;…volevano attaccare Kal'tsit.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="m")]
+[name="Logos"]…La squadra che apparteneva al Re dei Sarkaz avrebbe voltato le spalle a Kazdel per sempre.
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="m")]
+[name="Logos"]La consideravano un furto meschino, un tradimento spregevole.
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="m")]
+[name="Logos"]E per loro, i responsabili di quel piano erano la dottoressa Kal'tsit e gli altri membri di Babel che non erano Sarkaz.
+[dialog]
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="none")]
+[Decision(options="……;Erano tutti guerrieri che avevano seguito Theresa.;Erano tutti di Babel.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="m")]
+[name="Logos"]Buona parte di loro credeva in Sua Altezza Theresa, ed era perfino pronta a dare la vita per lei e per gli ideali di Babel.
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="m")]
+[name="Logos"]L'uomo che ho ucciso aveva rischiato di morire davanti agli incantatori della Commissione Militare. Gli salvai la vita una volta, e poi gliela tolsi con le mie mani.
+[dialog]
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="none")]
+[Decision(options="Dev'essere stato difficile.;Devi aver sofferto molto.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_npc_1072_1#5$1",focus="m")]
+[name="Logos"]Il membro di Babel chiamato Logos ha già fatto la sua scelta.
+[charslot(slot="m",name="avg_npc_1072_1#5$1",focus="m")]
+[name="Logos"]Dopo quella rivolta, i mercenari e i guerrieri sarkaz se ne andarono quasi tutti, e tra i membri effettivi di Babel solo pochi scelsero di restare.
+[charslot(slot="m",name="avg_npc_1072_1#5$1",focus="m")]
+[name="Logos"]Babel cessò di esistere, e la dottoressa Kal'tsit proibì… a chiunque di nominare il “Re dei Sarkaz”.
+[dialog]
+[charslot(slot="m",name="avg_npc_1072_1#5$1",focus="none")]
+[Decision(options="E tu?;Perché sei rimasto a Rhodes Island?", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="m")]
+[name="Logos"]Dopo la morte di Sua Altezza, avevo davvero intenzione di tornare per un po' alla Convallis.
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="m")]
+[name="Logos"]Kazdel aveva perso il suo Re dei Sarkaz, nessuno poteva prevedere cosa sarebbe successo. Ormai ero il signore della Corte delle Banshee, e non potevo sottrarmi alle mie responsabilità verso la Convallis.
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="m")]
+[name="Logos"]Prima che partissi, Scout mi prese da parte e mi disse che lui e Misery mi avevano preparato una festa d'addio.
+[charslot(slot="m",name="avg_npc_1072_1#5$1",focus="m")]
+[name="Logos"]Risposi che bere era fuori discussione, e che non volevo sporcare i vestiti appena cambiati. Poi scoprii che mi cercavano per… verniciare.
+[dialog]
+[charslot(slot="m",name="avg_npc_1072_1#5$1",focus="none")]
+[Decision(options="Verniciare?;Chi l'avrebbe detto, lavori di ristrutturazione.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="m")]
+[name="Logos"]Stavano per cambiare l'emblema della nave madre.
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="m")]
+[name="Logos"]A convincermi ad accettare quel lavoro fu Outcast. Chissà che razza di dicerie le aveva messo in testa Closure—
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="m")]
+[name="Logos"]Lei, una Sankta, venne a dirmi che gli incantesimi dei Banshee hanno poteri magici, e che se fossi stato io a ridipingere l'emblema, i viaggi futuri di Rhodes Island sarebbero filati lisci.
+[dialog]
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="none")]
+[Decision(options="E l'hai dipinto?;Non avrà mica davvero poteri magici?", values="1;2")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="m")]
+[name="Logos"]Era compito di Closure. Avvertii i miei colleghi di non assecondare la sua pigrizia.
+[Predicate(references="2")]
+[charslot(slot="m",name="avg_npc_1072_1#3$1",focus="m")]
+[name="Logos"]Per accontentarli, aggiunsi alla vernice qualche incantesimo, per rendere tutto il lavoro più divertente.
+[Predicate(references="1;2")]
+[dialog]
+[charslot(slot="m",name="avg_npc_1072_1#3$1",focus="none")]
+[Decision(options="Che paura.;Che divertente.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="m")]
+[name="Logos"]Il lavoro fu comunque finito in fretta.
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="m")]
+[name="Logos"]Alla fine, alzammo tutti insieme lo sguardo verso l'emblema. Ace mi chiese quando sarei partito, e io diedi loro due date.
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="m")]
+[name="Logos"]Una era quel giorno stesso, con la richiesta di lasciare la nave; l'altra, tre giorni dopo. Settantadue ore erano il tempo minimo per andare e tornare tra la Convallis delle Banshee e il luogo in cui era attraccata allora la nave madre.
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="m")]
+[name="Logos"]A sentirlo, Ace pretese subito da Scout l'equivalente di cinque giorni di bevute. Scout aveva scommesso che sarei rimasto alla Convallis più di una settimana.
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="m")]
+[name="Logos"]E Misery… tirò fuori dalla tasca uno striscione con scritto “Bentornato”, e lo mise al posto di quello con scritto “Buon viaggio”, che aveva appeso per scherzo.
+[dialog]
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="none")]
+[Decision(options="Che allegria.;Eravate davvero buoni amici.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="m")]
+[name="Logos"]Ho più di una responsabilità sulle spalle: anche senza volerne abbandonare nessuna, devo pur sempre dare la precedenza a qualcuna.
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="m")]
+[name="Logos"]Ma ho sempre saputo che la mia decisione non era sbagliata.
+[charslot(slot="m",name="avg_npc_1072_1#5$1",focus="m")]
+[name="Logos"]…Dottore.
+[charslot(slot="m",name="avg_npc_1072_1#5$1",focus="m")]
+[name="Logos"]Dal tuo ritorno da Chernobog, non te l'ho mai chiesto.
+[charslot(slot="m",name="avg_npc_1072_1#5$1",focus="m")]
+[name="Logos"]Non hai più i ricordi del passato: perché vuoi restare nella Rhodes Island di oggi, e perché accetti di correre rischi, addentrandoti nei pericoli che ci stanno davanti?
+[dialog]
+[charslot(slot="m",name="avg_npc_1072_1#5$1",focus="none")]
+[Decision(options="……", values="1")]
+[Predicate(references="1")]
+[stopmusic(fadetime=1.5)]
+[charslot]
+[PlaySound(key="$rungeneral", volume=0.9)]
+[charslot(slot="m",name="avg_npc_932_1#1$1",focus="m",duration=2)]
+[delay(time=1)]
+[name="‘Riccone’"]Eccellenza… signor Logos! La s-strada più avanti si è interrotta all'improvviso!
+[charslot(slot="m",name="avg_npc_932_1#1$1",focus="m")]
+[name="‘Riccone’"]La dottoressa e Sua Altezza il Re dei Sarkaz le chiedono di sbrigarsi—
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(fadetime=0)]
+[Background(image="50_g1_originiumcanyon",screenadapt="coverall")]
+[delay(time=1)]
+[PlayMusic(key="$darkness_03_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="m")]
+[name="Logos"]Un crepaccio appena aperto.
+[charslot(slot="m",name="avg_npc_932_1#1$1",focus="m")]
+[name="‘Riccone’"]Una spaccatura così grande è spuntata dal nulla. Quella Confessarius dai capelli azzurri è passata di qui, quindi siamo sulla strada giusta. Ma adesso…
+[charslot(slot="m",name="avg_003_kalts_1#1$1",focus="m")]
+[name="Kal'tsit"]L'Originium modifica il terreno sempre più spesso, e in modo sempre più grave.
+[charslot(slot="m",name="avg_npc_1072_1#2$1",focus="m")]
+[name="Logos"]Lo sento.
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="m")]
+[name="Logos"]Amiya, dovresti sentirlo anche tu.
+[charslot(slot="m",name="avg_npc_394_1#5$1",focus="m")]
+[name="Amiya"]Il terreno… trema.
+[charslot(slot="m",name="avg_npc_394_1#5$1",focus="m")]
+[name="Amiya"]Le emozioni dei Sarkaz stanno entrando in violenta risonanza con l'Originium. La loro rabbia si raccoglie e, come una tempesta, scuote la terra.
+[charslot(slot="m",name="avg_003_kalts_1#1$1",focus="m")]
+[name="Kal'tsit"]Per l'effetto combinato del “sangue dei Teekaz” e dell'“Amnannam”, il campo di battaglia stesso è diventato il più grande dei cerchi rituali di guerra.
+[charslot(slot="m",name="avg_003_kalts_1#1$1",focus="m")]
+[name="Kal'tsit"]Le Arti dell'Originium di tutti i Sarkaz che combattono vengono potenziate, e quella forza accresciuta, a sua volta, spinge l'Originium a espandersi.
+[charslot(slot="m",name="avg_003_kalts_1#1$1",focus="m")]
+[name="Kal'tsit"]Qualcosa di simile accadde anche diecimila anni fa.
+[charslot(slot="m",name="avg_003_kalts_1#1$1",focus="m")]
+[name="Kal'tsit"]I Sarkaz ottennero la stregoneria entrando in contatto con l'Originium, e con la stregoneria risvegliarono l'“Amnannam”.
+[charslot(slot="m",name="avg_003_kalts_1#1$1",focus="m")]
+[name="Kal'tsit"]Nei secoli che seguirono, le tempeste avvolsero la terra, e la terra si coprì di crepe. L'Originium aveva quasi portato a termine la sua missione di divorare ogni cosa.
+[dialog]
+[charslot(slot="m",name="avg_003_kalts_1#1$1",focus="none")]
+[Decision(options="Hai impedito l'arrivo della fine del mondo?;Sei stata tu a impedire che la situazione peggiorasse?", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_003_kalts_1#2$1",focus="m")]
+[name="Kal'tsit"]Non ne ero in grado, e non dovevo farlo.
+[charslot(slot="m",name="avg_003_kalts_1#1$1",focus="m")]
+[name="Kal'tsit"]La guerra finì prima che l'Originium ricoprisse la terra. I Divini, gli Antichi e i Sarkaz subirono perdite gravissime, così gravi da non poter più condurre campagne su larga scala.
+[charslot(slot="m",name="avg_003_kalts_1#5$1",focus="m")]
+[name="Kal'tsit"]Ma fu solo una tregua.
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="m")]
+[name="Logos"]…Il ciclo della guerra non ha mai fine.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=2)]
+[charslot]
+[Image]

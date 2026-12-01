@@ -1,0 +1,367 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_towerinside",screenadapt="showall")]
+[Delay(time=1)]
+[playMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+Piattaforma periferica di Londinium, villa abbandonata
+[Dialog]
+[charslot(slot = "l", name = "avg_npc_399_1#1$1", duration=0.7)]
+[charslot(slot = "r", name = "avg_npc_399_1#1$1", duration=0.7)]
+[Delay(time=1)]
+[charslot(slot = "l", name = "avg_npc_399_1#1$1", focus="l")]
+[name="Soldato nervoso"]È tornata?
+[charslot(slot = "r", name = "avg_npc_399_1#1$1", focus="r")]
+[name="Miliziano scontento"]Non ancora.
+[charslot(slot = "l", name = "avg_npc_399_1#1$1", focus="l")]
+[name="Soldato nervoso"]Maledizione! Già è stata dura scampare a quei Sarkaz da strapazzo, e lei non solo non è morta, ma è pure riuscita a trovarci—
+[name="Soldato nervoso"]Come diavolo ha fatto a sapere che prima facevo affari con quei Sarkaz da strapazzo?
+[charslot(slot = "r", name = "avg_npc_399_1#1$1", focus="r")]
+[name="Miliziano scontento"]Ah, tanto ormai quei Sarkaz da strapazzo di te se ne fregano.
+[charslot(slot = "l", name = "avg_npc_399_1#1$1", focus="l")]
+[name="Soldato nervoso"]E tu? Come sei finito nelle sue mani?
+[charslot(slot = "r", name = "avg_npc_399_1#1$1", focus="r")]
+[name="Miliziano scontento"]…Mi ha puntato una balestra alla testa.
+[name="Miliziano scontento"]La conoscevo già da prima, e allora non era mica così—
+[Dialog]
+[musicvolume(volume=0.3, fadetime=1)]
+[charslot]
+[PlaySound(key="$e_atk_arrowload_n", volume=0.7)]
+[Delay(time=1)]
+[name="？？？"]Non era così… cosa?
+[Dialog]
+[charslot(slot = "m", name = "avg_npc_1342_1#1$1", bstart=0.2,bend=0.7,duration=1)]
+[Delay(time=1.5)]
+[musicvolume(volume=0.6, fadetime=1)]
+[charslot(slot = "m", name = "avg_npc_1342_1#1$1",bstart=0.2,bend=0.7,focus="m")]
+[name="？？？"]Continua.
+[charslot(slot = "m", name = "avg_npc_399_1#1$1", focus="m")]
+[name="Miliziano scontento"]Ah, no, io non—
+[Dialog]
+[PlaySound(key="$d_avg_chairbump", volume=0.7)]
+[PlaySound(key="$bodyfalldown1", volume=1,delay=0.2)]
+[charslot(duration=0.5)]
+[CameraShake(duration=1, xstrength=25, ystrength=35, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Delay(time=1.5)]
+Il soldato privato, che ha servito i duchi per tutta la vita, crolla a terra: una balestra gli è puntata sulla fronte, e la punta del dardo, che manda un freddo bagliore, gli preme contro il cranio.
+La voce della nuova arrivata è fredda come il ghiaccio.
+[charslot(slot = "m", name = "avg_npc_1342_1#1$1",bstart=0.2,bend=0.7,focus="m")]
+[name="？？？"]Continua.
+[Dialog]
+[charslot]
+[name="Miliziano terrorizzato"]Volevo solo— m-mi scusi, signorina “Millscar”!
+[multiline(name="Miliziano terrorizzato")]N-non avrei dovuto—
+[CameraShake(duration=0.5, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_avg_arrowtarget", volume=0.6)]
+[multiline(name="Miliziano terrorizzato")]Aaah!!!
+[Dialog]
+Il dardo gli trapassa il padiglione dell'orecchio.
+[Dialog]
+[Dialog]
+[charslot(slot = "m", name = "avg_npc_1342_1#1$1",bstart=0.2,bend=0.7,focus="m")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=false)]
+[delay(time=1)]
+[charslot(slot = "l", name = "avg_npc_1342_1#1$1",posfrom = "0,0", posto = "200,0",focus="n")]
+[charslot(slot = "m", name = "avg_npc_1342_1#1$1",bstart=0,bend=0,duration=2,focus="m")]
+[delay(time=2)]
+[charslot(slot = "m", name = "avg_npc_1342_1#1$1",focus="m")]
+[name="Millscar"]Certa gente fora le orecchie dei propri animali per dimostrare a chi appartengono.
+[name="Millscar"]Certo, le persone non sono animali da compagnia. Però… per certi versi è lo stesso, no?
+[Dialog]
+[charslot]
+[name="Miliziano terrorizzato"]Io…
+[charslot(slot = "m", name = "avg_npc_1342_1#6$1",focus="m")]
+[name="Millscar"]Adesso tirati su e dimmi a che conclusioni siete arrivati.
+[name="Millscar"]Quello che vi ho detto di fare, a che punto è?
+[Dialog]
+[charslot]
+[Delay(time=0.2)]
+[PlaySound(key="$d_avg_clothmovementsp", volume=1)]
+[CameraShake(duration=0.5, xstrength=20, ystrength=20, vibrato=30, randomness=90, fadeout=true, block=false)]
+[charslot(slot="m",name="avg_npc_399_1#1$1",duration=0.7)]
+[delay(time=1)]
+[name="Miliziano terrorizzato"]S-sì, signorina “Millscar”!
+[name="Miliziano terrorizzato"]Abbiamo raccolto tutte le informazioni possibili. Il segnale alla stazione di ascolto è pessimo, abbiamo fatto del nostro meglio—
+[charslot(slot = "m", name = "avg_npc_1342_1#6$1",focus="m")]
+[name="Millscar"]Voglio solo le conclusioni.
+[charslot(slot = "m", name = "avg_npc_399_1#1$1", focus="m")]
+[name="Miliziano terrorizzato"]Dalle informazioni lasciate da “Cappello Grigio” e dalle comunicazioni che riusciamo a intercettare ogni tanto, risulta che è stato davvero costituito un reparto chiamato “Armata Esemplare”, e a guidarlo è molto probabilmente la persona di cui ci ha parlato…
+[name="Miliziano terrorizzato"]La signorina “Vina”.
+[name="Miliziano terrorizzato"]Sembra che si stiano dirigendo… verso il fronte di Silverrock Bluffs.
+[charslot(slot = "m", name = "avg_npc_1342_1#7$1",focus="m")]
+[name="Millscar"]…Silverrock Bluffs. Allora sono rimasti davvero sul campo di battaglia.
+[charslot(slot = "m", name = "avg_npc_1342_1#1$1",focus="m")]
+[name="Millscar"]Continuate. Avvisatemi subito di qualsiasi novità.
+[charslot(slot = "m", name = "avg_npc_399_1#1$1", focus="m")]
+[name="Miliziano terrorizzato"]S-sì!
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Background(image="bg_black", screenadapt="coverall", block=true)]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[PlaySound(key="$d_avg_runstop", volume=1)]
+[Delay(time=1)]
+[charslot(slot = "m", name = "avg_npc_1342_1#2$1",focus="m")]
+[name="Millscar"]—Fiuh.
+[charslot(slot = "m", name = "avg_npc_1342_1#8$1",focus="m")]
+[name="Millscar"]Heh, in fondo fare queste cose è più facile di quanto pensassi.
+[name="Millscar"]Credevo che mi sarebbe pesato di più.
+[name="Millscar"]Nessuno scrupolo da farsi, nessuna parte da recitare.
+[charslot(slot = "m", name = "avg_npc_1342_1#9$1",focus="m")]
+[name="Millscar"]Ho trovato “Victoria”.
+[Dialog]
+[stopmusic(fadetime=1)]
+[charslot(duration=0.5)]
+[Delay(time=1)]
+[PlaySound(key="$d_avg_steamrelease")]
+[bgeffect(name="$eb_glow_l",layer=1,x=-500,y=-10,duration=1)]
+[Delay(time=2.5)]
+Nell'ombra fitta, un bagliore rosso vivo lampeggia qualche volta.
+[Dialog]
+[bgeffect]
+[Delay(time=1)]
+[name="Millscar"]Il tuo compito non è forse proteggerla?
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2.5, block=true)]
+[charslot]
+[Background(image="bg_black", screenadapt="coverall", block=true)]
+[delay(time=1)]
+[playMusic(intro="$ponder_intro", key="$ponder_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+Quarantatré ore dall'inizio dell'operazione
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[charslot]
+[Background(image="43_g2_giantmonsterspine", screenadapt="coverall", block=true)]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=0.5)]
+[charslot(slot = "m", name = "avg_npc_1067_1#1$1", focus="m")]
+[name="Ulšulah"]Lo sapevo che alla fine saresti venuto.
+[Dialog]
+[charslot]
+[PlaySound(key="$d_gen_walk_n",volume=0.6)]
+[charslot(slot = "m", name = "avg_4088_hodrer_1#1$1", duration=1)]
+[Delay(time=2.5)]
+[charslot(slot = "m", name = "avg_4088_hodrer_1#1$1", focus="m")]
+[name="Hoederer"]…Ulšulah.
+[Dialog]
+[charslot]
+[PlaySound(key="$d_avg_ironchaindrop",volume=0.6)]
+[charslot(slot = "m", name = "avg_npc_1067_1#5$1", focus="m")]
+[name="Ulšulah"]In queste ultime decine di ore, quella W che si diverte con le bombe è passata una volta, per costruirmi con cura questa prigione.
+[name="Ulšulah"]Ines è venuta due volte, a dimostrarmi un po' di “premura”. È sempre la stessa: quando si concentra sull'ombra di qualcuno, con le frecciatine arriva sempre un attimo in ritardo.
+[name="Ulšulah"]E adesso tocca a te? Cos'altro sei venuto a dirmi?
+[charslot(slot = "m", name = "avg_4088_hodrer_1#1$1", focus="m")]
+[name="Hoederer"]Ci hai pensato?
+[charslot(slot = "m", name = "avg_npc_1067_1#1$1", focus="m")]
+[name="Ulšulah"]Dovrei essere io a chiederlo a te.
+[name="Ulšulah"]La vostra situazione è appesa a un filo, e l'unico mezzo su cui potete contare è qui, fuori uso.
+[name="Ulšulah"]E io, che ne sono la pilota, probabilmente conosco qualche segreto che voi ignorate, e chissà quando potrei colpirvi alle spalle.
+[name="Ulšulah"]Hoederer, dovresti proprio uccidermi.
+[charslot(slot = "m", name = "avg_4088_hodrer_1#1$1", focus="m")]
+[name="Hoederer"]Preferirei che ci aiutassi con quello che sai.
+[charslot(slot = "m", name = "avg_npc_1067_1#5$1", focus="m")]
+[name="Ulšulah"]Smettila di sognare.
+[name="Ulšulah"]Ti ho già detto di no. Se pensi che io cambi schieramento solo perché mi avete fatta prigioniera, mi sottovaluti parecchio.
+[charslot(slot = "m", name = "avg_4088_hodrer_1#8$1", focus="m")]
+[name="Hoederer"]…Tre vite.
+[charslot(slot = "m", name = "avg_npc_1067_1#10$1", focus="m")]
+[name="Ulšulah"]Mh?
+[charslot(slot = "m", name = "avg_4088_hodrer_1#2$1", focus="m")]
+[name="Hoederer"]A Kazdel ci hai salvato la vita tre volte. Una volta a me, due a Ines.
+[charslot(slot = "m", name = "avg_npc_1067_1#10$1", focus="m")]
+[name="Ulšulah"]Te le sei segnate tutte sul diario?
+[charslot(slot = "m", name = "avg_4088_hodrer_1#1$1", focus="m")]
+[name="Hoederer"]Fai un prezzo. Troverò il modo di ripagarti.
+[charslot(slot = "m", name = "avg_npc_1067_1#8$1", focus="m")]
+[name="Ulšulah"]Hoederer, anche se smettessi di fare il mercenario e tornassi a Kazdel ad aprire una bottega, finiresti sul lastrico.
+[charslot(slot = "m", name = "avg_4088_hodrer_1#1$1", focus="m")]
+[name="Hoederer"]Vorrei solo che i Sarkaz che tornano vivi a Kazdel fossero il più possibile.
+[charslot(slot = "m", name = "avg_npc_1067_1#8$1", focus="m")]
+[name="Ulšulah"]Che ambizione.
+[charslot(slot = "m", name = "avg_npc_1067_1#1$1", focus="m")]
+[name="Ulšulah"]Lascia perdere. A questo punto, le vecchie regole dello Scar Market lasciamole sepolte sotto Kazdel. Tra noi due i conti sono chiusi.
+[name="Ulšulah"]Te lo dico per l'ultima volta, Hoederer. Se non mi uccidi adesso, te ne pentirai.
+[charslot(slot = "m", name = "avg_4088_hodrer_1#1$1", focus="m")]
+[name="Hoederer"]Ulšulah, ci hai mai pensato? I nostri obiettivi sono sempre stati gli stessi—
+[charslot(slot = "m", name = "avg_npc_1067_1#2$1", focus="m")]
+[name="Ulšulah"]Basta. Sono stufa di sentire i tuoi bei ragionamenti così giusti.
+[charslot(slot = "m", name = "avg_npc_1067_1#1$1", focus="m")]
+[name="Ulšulah"]Non pensare di comprarti la mia vita con le belle parole, vecchio mio. Non valgono molto più dei soldi.
+[name="Ulšulah"]I mercenari non stanno da nessuna parte… ma tu e io, da un pezzo, non siamo più soltanto mercenari.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[charslot]
+[Background(image="43_g1_giantmonstercockpit", screenadapt="coverall", block=true)]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=0.5)]
+[charslot(slot = "l", name = "avg_npc_412_1#10$1", duration=0.7)]
+[charslot(slot = "r", name = "avg_4087_ines_1#1$1", duration=0.7)]
+[Delay(time=1)]
+[charslot(slot = "l", name = "avg_npc_412_1#10$1",focus="l")]
+[name="W"]Ines, facciamo una scommessa?
+[name="W"]Hoederer parlerà con Ulšulah dei bei vecchi tempi allo Scar Market, Ulšulah gli dirà di farla finita in fretta, e poco dopo Hoederer tornerà qui con un'aria tutta malinconica.
+[charslot(slot = "r", name = "avg_4087_ines_1#1$1",focus="r")]
+[name="Ines"]Cosa vuoi scommettere?
+[charslot(slot = "l", name = "avg_npc_412_1#1$1",focus="l")]
+[name="W"]Tutto qui? Pensavo che, a lasciarli da soli, saresti morta di gelosia.
+[charslot(slot = "r", name = "avg_4087_ines_1#9$1",focus="r")]
+[name="Ines"]……W。
+[charslot(slot = "l", name = "avg_npc_412_1#3$1",focus="l")]
+[name="W"]E smettila di stare lì ad ammirarmi l'ombra, Ines, mi dai sui nervi.
+[name="W"]La coniglietta e i Victoriani sono partiti da un bel pezzo… chissà come se la passano laggiù.
+[name="W"]Questo mucchio d'ossa fa ancora finta di essere morto, la Catastrofe pacchiana di Theresis non vuole saperne di andarsene, e chissà se Manfred non salterà fuori da un momento all'altro.
+[charslot(slot = "l", name = "avg_npc_412_1#6$1",focus="l")]
+[name="W"]Ah… e pensare che avevo l'occasione di far saltare in aria Theresis proprio sotto il naso!
+[charslot(slot = "r", name = "avg_4087_ines_1#1$1",focus="r")]
+[name="Ines"]W, lo so che sei ancora agitata per la storia di Theresa. Ma vedi di far raffreddare quella tua testa esplosiva: abbiamo ancora un sacco di cose da preparare.
+[charslot(slot = "l", name = "avg_npc_412_1#11$1",focus="l")]
+[CameraShake(duration=0.3, xstrength=25, ystrength=25, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="W"]*Parolaccia sarkaz*! Chi ha detto che io—
+[stopmusic(fadetime=1)]
+[Dialog]
+[charslot]
+[PlaySound(key="$rungeneral", volume=0.9)]
+[charslot(slot = "m", name = "avg_npc_1336_1#1$1", duration=1)]
+[Delay(time=2)]
+[playMusic(intro="$nervous_intro", key="$nervous_loop", volume=0.6)]
+[charslot(slot = "m", name = "avg_npc_1336_1#1$1", focus="m")]
+[name="Membro della squadra di W"]W, c'è un problema…
+[charslot(slot = "m", name = "avg_npc_412_1#13$1",focus="m")]
+[name="W"]Parla.
+[charslot(slot = "m", name = "avg_npc_1336_1#1$1", focus="m")]
+[name="Membro della squadra di W"]È l'ora del cambio, ma alcuni di quelli che avevamo mandato in ricognizione non sono tornati.
+[name="Membro della squadra di W"]La squadra di “Crane”, dieci persone, è andata sul lato nord della gola. Adesso non riusciamo a contattarli.
+[charslot(slot = "m", name = "avg_npc_412_1#13$1",focus="m")]
+[name="W"]Che abbiano incontrato un incantatore coi fiocchi?
+[charslot(slot = "m", name = "avg_4087_ines_1#9$1",focus="m")]
+[name="Ines"]Quando li avete sentiti l'ultima volta?
+[charslot(slot = "m", name = "avg_npc_1336_1#1$1", focus="m")]
+[name="Membro della squadra di W"]Circa tre ore fa.
+[charslot(slot = "m", name = "avg_4087_ines_1#10$1",focus="m")]
+[name="Ines"]Se il nemico fosse in grado di far sparire senza un rumore un'intera squadra di mercenari, a quest'ora ci avrebbe già attaccato.
+[charslot(slot = "m", name = "avg_4087_ines_1#9$1",focus="m")]
+[name="Ines"]W, adesso la cosa più importante resta difendere la Spina. Non fare mosse avventate.
+[charslot(slot = "m", name = "avg_npc_412_1#13$1",focus="m")]
+[name="W"]Fuori succede qualcosa e noi restiamo qui seduti ad aspettare?
+[charslot(slot = "m", name = "avg_4132_ascln_1#1$1",focus="m")]
+[name="Ascalon"]Sono d'accordo con Ines.
+[name="Ascalon"]Non sappiamo niente di quello che succede sul campo di battaglia là fuori. La tattica più sicura è concentrare le forze nella difesa di un solo punto.
+[charslot(slot = "m", name = "avg_npc_412_1#11$1",focus="m")]
+[name="W"]Basta chiacchiere. La mia gente è sparita così, senza motivo: una ragione ci dev'essere.
+[name="W"]Se si sono persi, li riporto indietro. Se hanno incontrato dei nemici, li faccio fuori prima che arrivino qui.
+[charslot(slot = "m", name = "avg_4087_ines_1#9$1",focus="m")]
+[name="Ines"]Calmati! E se fosse una trappola del nemico per dividere le nostre forze—
+[charslot(slot = "m", name = "avg_npc_412_1#5$1",focus="m")]
+[name="W"]Odio stare sulla difensiva… Attacco io per prima: anche se è una trappola, posso sempre stanarli a suon di bombe.
+[name="W"]Datemi mezza giornata. Se non torno, vuol dire che ho trovato un osso duro: nessun altro mi venga dietro, pensate solo a difendervi.
+[name="W"]Se nel frattempo vi arriva una comunicazione di Amiya, non pensate a me: avviate subito la Spina.
+[charslot(slot = "m", name = "avg_npc_412_1#8$1",focus="m")]
+[name="W"]Non faccio perdere tempo a nessuno: ci vado io con la mia squadra.
+[name="W"]Voi lì, prendete le armi e venite con me.
+[Dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="50_g18_originiumcave", screenadapt="coverall", block=true)]
+[delay(time=1)]
+[playMusic(key="$formal_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[PlaySound(key="$d_avg_bodyfallvalley", volume=1)]
+[PlaySound(key="$d_avg_cloakmovement", volume=1,delay=2)]
+[CameraShake(duration=2, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Delay(time=2)]
+[charslot(slot = "l", name = "avg_npc_1336_1#1$1", duration=0.7)]
+[charslot(slot = "r", name = "avg_npc_412_1#13$1", duration=0.7)]
+[Delay(time=1)]
+[charslot(slot = "r", name = "avg_npc_412_1#13$1",focus="r")]
+[name="W"]È qui che sono venuti?
+[charslot(slot = "l", name = "avg_npc_1336_1#1$1", focus="l")]
+[name="Membro della squadra di W"]In teoria la direzione è questa. Ci siamo spinti a nord, nel profondo della gola, e abbiamo trovato solo questa grotta. Non sappiamo cosa ci sia dentro.
+[name="Membro della squadra di W"]Magari è un passaggio segreto? E se fosse una base segreta dove le truppe delle Corti nascondono qualche tesoro?
+[charslot(slot = "r", name = "avg_npc_412_1#1$1",focus="r")]
+[name="W"]Se questa fosse davvero una base segreta delle truppe delle Corti, appena precipitati ci saremmo ritrovati circondati da duecento Vampiri e Nachzehrer a cantarci le loro filastrocche di incantesimi.
+[name="W"]Stando a quello che ci ha detto Closure, dovremmo essere tra le colline selvagge a ovest di Londinium, ben lontani dal fronte principale dove si scannano quei vecchiacci.
+[charslot(slot = "r", name = "avg_npc_412_1#6$1",focus="r")]
+[multiline(name="W")]Però, a pensarci bene, sento come un… (annusa)…
+[charslot(slot = "r", name = "avg_npc_412_1#8$1",focus="r")]
+[multiline(name="W")]Un odore vecchio e ammuffito, di qualcuno che è rimasto qui a lungo.
+[name="W"]Odio la roba antica, ma a Hoederer piacerebbe di sicuro.
+[Dialog]
+[PlaySound(key="$d_avg_sandstone", volume=0.6)]
+[Delay(time=1)]
+[charslot(slot = "r", name = "avg_npc_412_1#1$1",focus="r")]
+[name="W"]Fammi indovinare: che razza di nemico avranno incontrato i nostri fortunelli?
+[charslot(slot = "l", name = "avg_npc_1336_1#1$1", focus="l")]
+[name="Membro della squadra di W"]W, quando hai usato le bombe?
+[charslot(slot = "r", name = "avg_npc_412_1#13$1",focus="r")]
+[name="W"]Ma che dici? Quando mai abbiamo usato bombe per venire fin qui?
+[charslot(slot = "l", name = "avg_npc_1336_1#1$1", focus="l")]
+[name="Membro della squadra di W"]E queste bruciature sulle pareti…?
+[charslot(slot = "r", name = "avg_npc_412_1#12$1",focus="r")]
+[name="W"]Eh…?
+[name="W"]Strano, qualcosa capace di bruciare la pietra così, ma senza tracce di Arti? Che ci facevano, qui…
+[charslot(slot = "l", name = "avg_npc_1336_1#1$1", focus="l")]
+[CameraShake(duration=0.3, xstrength=15, ystrength=15, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Membro della squadra di W"]Avete sentito?!
+[charslot(slot = "r", name = "avg_npc_412_1#12$1",focus="r")]
+[name="W"]Che hai da saltare su così?
+[charslot(slot = "l", name = "avg_npc_1336_1#1$1", focus="l")]
+[name="Membro della squadra di W"]Qualcuno che batte il ferro… ho sentito qualcuno battere il ferro— c'è qualcuno qui!
+[Dialog]
+[charslot(slot = "r", name = "avg_npc_412_1#12$1",focus="all")]
+[Delay(time=1.5)]
+[charslot(slot = "r", name = "avg_npc_412_1#13$1",focus="r")]
+[name="W"]Ma che dici…
+[name="W"]Smettila di spaventarti da solo: qui non c'è anima viva.
+[charslot(slot = "l", name = "avg_npc_1336_1#1$1", focus="l")]
+[name="Membro della squadra di W"]W… andiamo ancora avanti? Ho una brutta sensazione.
+[charslot(slot = "r", name = "avg_npc_412_1#1$1",focus="r")]
+[name="W"]Ovvio, cosa credi che siamo venuti a fare?
+[name="W"]Le ragazze e i ragazzi che mi seguono si portano addosso roba di prima qualità, e non sono così ricca da starmene a guardare mentre quell'attrezzatura marcisce sottoterra.
+[charslot(slot = "l", name = "avg_npc_1336_1#1$1", focus="l")]
+[name="Membro della squadra di W"]Hai mai sentito quella leggenda sarkaz… quando Qui'lon non era ancora nato, i Sarkaz e il Drago Rosso—
+[charslot(slot = "r", name = "avg_npc_412_1#1$1",focus="r")]
+[name="W"]Zitto.
+[name="W"]Per le lezioni di storia basta e avanza Hoederer. Un'altra parola e ti butto in prima fila—
+[stopmusic(fadetime=1)]
+[charslot(slot = "r", name = "avg_npc_412_1#5$1",focus="r")]
+[name="W"]——！
+[charslot(slot = "l", name = "avg_npc_1336_1#1$1", focus="l")]
+[name="Membro della squadra di W"]Che c'è…?
+[charslot(slot = "r", name = "avg_npc_412_1#5$1",focus="r")]
+[name="W"]C'è odore di sangue… ma non è sangue sarkaz.
+[multiline(name="W")]Ed è fresco—
+[playMusic(intro="$plot_intro", key="$plot_loop", volume=0.6)]
+[charslot(slot = "r", name = "avg_npc_412_1#11$1",focus="r")]
+[CameraShake(duration=0.5, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[multiline(name="W")]In guardia!
+[Dialog]
+[charslot]
+[PlaySound(key="$d_avg_land_impact", volume=0.4)]
+[playsound(key="$d_avg_rockfall", volume=0.6,delay=0.2)]
+[PlaySound(key="$d_avg_land_impact", volume=0.6, loop=false, channel="cmr",delay=0.7)]
+[CameraShake(duration=2, xstrength=40, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Delay(time=2.5)]
+[PlaySound(key="$d_avg_chimera", volume=0.8)]
+[charslot(slot = "m", name = "avg_npc_1335_1#1$1", bstart=0.5,bend=0.9, duration=1)]
+[CameraShake(duration=2.5, xstrength=40, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Delay(time=3)]
+[name="？？？"]Groaaar————————!
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=2)]
+[charslot]
+[Image]

@@ -1,0 +1,540 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[stopmusic]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="bg_rhodeslounge",screenadapt="coverall")]
+[PlaySound(key="$d_avg_crwddiscuss_inside", channel="cr", loop=true, volume=0)]
+[SoundVolume(volume=1, channel="cr",fadetime=2)]
+[playMusic(key="$comedy_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[StopSound(channel="cr", fadetime=4)]
+[charslot(slot = "r", name = "avg_npc_501_1#1$1", duration=0.5, isblock=true)]
+[multiline(name="Operatore medico")]La sala conferenze principale dovrebbe essere…
+[multiline(name="Operatore medico",end=true)]Eh? Non è qui?
+[charslot(slot = "r", focus="n")]
+[name="Voce entusiasta"]Anche tu di ritorno?!
+[dialog]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[charslot(slot = "l", name = "avg_4178_alanna_1#1$1", posfrom="-200,0", posto="0,0", duration=1.5, isblock=true)]
+[Delay(time=0.5)]
+[charslot(slot = "l", name = "avg_4178_alanna_1#1$1", focus="l")]
+[name="Alanna"]La sala conferenze è da questa parte, seguimi!
+[charslot(slot = "r", name = "avg_npc_501_1#1$1", focus="r")]
+[name="Operatore medico"]Appena mi è arrivato il messaggio dai messaggeri della nave madre, ho fatto ritorno di corsa.
+[name="Operatore medico"]Quanta gente… Sono tornati proprio tutti…
+[charslot(slot = "l", name = "avg_4178_alanna_1#1$1", focus="l")]
+[name="Alanna"]Già. La struttura interna della nave madre viene migliorata di continuo, ma la gente si perde lo stesso un giorno sì e l'altro pure.
+[name="Alanna"]Abbiamo già stampato dei cartelli con le indicazioni, tra poco li attacchiamo.
+[charslot(slot = "r", name = "avg_npc_501_1#1$1", focus="r")]
+[name="Operatore medico"]Quando ho saputo che il quartier generale si era trasferito su una piattaforma mobile, sulle prime non ci volevo credere… E non ho nemmeno l'autorizzazione per consultare i rapporti su cosa sia successo di preciso in quella crisi.
+[name="Operatore medico"]Ho sentito che c'è stata una mutazione dell'Originium, e che per fortuna i colleghi rimasti a bordo hanno gestito l'emergenza e sono riusciti a evacuare tutti.
+[charslot(slot = "l", name = "avg_4178_alanna_1#9$1", focus="l")]
+[name="Alanna"]Ah, non c'è niente di cui preoccuparsi. Il Dottore l'ha detto, no? Prima o poi la nostra vecchia nave la ripuliremo e la riporteremo alla luce.
+[charslot(slot = "r", name = "avg_npc_501_1#1$1", focus="r")]
+[name="Operatore medico"]Mh… Venendo qui ho incontrato Amiya, e le ho chiesto apposta della dottoressa Kal'tsit.
+[name="Operatore medico"]Non è entrata nei dettagli, anzi, si è premurata di dirmi di non preoccuparmi—
+[name="Operatore medico"]E dire che volevo essere io a consolare lei…
+[dialog]
+[charslot]
+[musicvolume(volume=0.2, fadetime=2)]
+[charslot(slot = "m", name = "char_144_red_7#3", duration=0.5, isblock=true)]
+[Delay(time=1)]
+[charslot(slot = "m", focus="n")]
+Red continua a sperare.
+Se ne sta nascosta nell'ombra, in disparte, e in tasca ha ancora il sacchetto con il suo dente da latte.
+Voleva infilarlo di nascosto nella tasca di Kal'tsit al suo ritorno, ma a tornare è stato qualcun altro.
+[charslot(slot = "m", name = "char_144_red_7#4")]
+[name="Projekt Red"]……
+[charslot]
+Spera di avere notizie di Kal'tsit, oggi: sa che il Dottore e Mon3tr stanno lavorando a qualcosa in segreto.
+[dialog]
+[PlaySound(key="$d_avg_crwddiscuss_inside", channel="cr", loop=true, volume=0)]
+[SoundVolume(volume=0.5, channel="cr",fadetime=2)]
+[stopmusic(fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[StopSound(channel="cr", fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[charslot(slot = "m", name = "avg_171_bldsk_1#9$1", duration=1.5, isblock=true)]
+[Delay(time=0.5)]
+[charslot(slot = "m", focus="n")]
+[name="Operatore medico"]Ehm, uh… dottoressa Warfarin? Non doveva essere il Dottore a tenere la presentazione?
+[charslot(slot = "m", name = "avg_171_bldsk_1#9$1")]
+[name="Warfarin"]Che c'è da agitarsi tanto?
+[name="Warfarin"]È solo la solita presentazione di uno studio del reparto medico.
+[charslot(slot = "m", name = "avg_171_bldsk_1#1$1")]
+[name="Warfarin"]Dr. {@nickname} ha per le mani qualcosa di più importante e non può liberarsi. E poi, nessuno è più adatto di me.
+[PlayMusic(intro="$newhope01_intro", key="$newhope01_loop", volume=0.6)]
+[name="Warfarin"]Tra gli autori di questo importante studio c'è una mia paziente. Si chiama Chloe.
+[name="Warfarin"]Durante l'incidente che ha colpito Rhodes Island poco tempo fa, ci ha aiutati a portare a termine una ricerca cruciale sull'oripatia.
+[name="Warfarin"]Quella ricerca non solo ha ribaltato la situazione allora, ma in futuro servirà senz'altro da monito a chiunque, in campo medico, segua l'evoluzione dell'oripatia.
+[name="Warfarin"]Prima di ogni presentazione, di solito si presentano nel dettaglio tutti gli autori. Il loro curriculum, i loro risultati…
+[charslot(slot = "m", name = "avg_171_bldsk_1#8$1")]
+[name="Warfarin"]Ma quando ho provato a presentare Chloe come si deve, non sapevo da dove cominciare.
+[name="Warfarin"]La sua storia è scarna, e nei tre anni in cui l'ho avuta in cura non mi sono nemmeno presa la briga di conoscere a fondo il suo passato.
+[charslot(slot = "m", name = "avg_171_bldsk_1#1$1")]
+[name="Warfarin"]Nelle annotazioni le ho dedicato appena qualche riga—
+[name="Warfarin"]Un'infetta di Victoria, poco incline a seguire con diligenza le prescrizioni del medico titolare, con il vizio di fare un rumore insopportabile in stanza con gli orologini che costruisce a mano…
+[name="Warfarin"]Ma è stata anche lei a guidare questa ricerca: la prima a formulare l'ipotesi chiave dell'esperimento e a fornire un campione prezioso. Quanto al campione—
+[charslot(slot = "m", name = "avg_171_bldsk_1#5$1")]
+[name="Warfarin"]Era lei stessa.
+[name="Warfarin"]…Mi ha chiesto di farle del male, per ricavare dati più precisi dai cambiamenti oggettivi del suo corpo.
+[dialog]
+[charslot]
+[PlaySound(key="$d_avg_crwddiscuss_inside", channel="cr", loop=true, volume=0)]
+[SoundVolume(volume=0.6, channel="cr",fadetime=1)]
+[Delay(time=1)]
+[StopSound(channel="cr", fadetime=4)]
+Molti degli operatori venuti alla presentazione non hanno quasi mai visto la dottoressa Warfarin così seria.
+All'inizio, scoperto che a parlare sarebbe stata lei, qualcuno aveva pensato di svignarsela di soppiatto.
+Ma alla fine nessuno se n'è andato. Rispettano il sacrificio di Chloe, e hanno a cuore anche loro di sapere che cosa abbia passato davvero Rhodes Island in quell'incidente.
+[charslot(slot = "m", name = "avg_171_bldsk_1#8$1")]
+[name="Warfarin"]Come suo medico, non ero d'accordo con la sua decisione.
+[charslot(slot = "m", name = "avg_171_bldsk_1#1$1")]
+[name="Warfarin"]Ma come membro di Rhodes Island, le sono grata per il coraggio con cui ha aiutato Rhodes Island—
+[dialog]
+[musicvolume(volume=0.2, fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="60_g3_cvilizationtombstone",screenadapt="coverall")]
+[Delay(time=1)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=2, block=true)]
+[Subtitle(text="“Paziente del tutto particolare com'era, forse avrebbe potuto sfuggire alla disperazione dell'oripatia… e continuare a vivere in un altro modo.”", x=300, y=350, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="“Forse avrebbe potuto scappare via, lontano dalla morte.”", x=300, y=350, alignment="center", size=24, delay=0.04, width=700)]
+[subtitle]
+[musicvolume(volume=0.6, fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=false)]
+[charslot(slot = "l", name = "avg_npc_1718_1#2$1", duration=1)]
+[Delay(time=1)]
+[PlaySound(key="$d_avg_universe_fts", volume=1, loop=true, channel="u")]
+[StopSound(channel="u", fadetime=3)]
+[charslot(slot = "r", name = "avg_npc_1719_1#1$1", duration=1.5, isblock=true)]
+[Delay(time=0.5)]
+[charslot(slot = "r", name = "avg_npc_1719_1#1$1", focus="r")]
+[name="Hierda"]I-io ho preso la mia decisione…
+[charslot(slot = "l", name = "avg_npc_1718_1#2$1", focus="l")]
+[name="Priestess"]Vuoi ancora tornare indietro, nella terra a cui appartieni?
+[charslot(slot = "r", name = "avg_npc_1719_1#1$1", focus="r")]
+[name="Hierda"]Sì.
+[charslot(slot = "l", name = "avg_npc_1718_1#2$1", focus="l")]
+[name="Priestess"]Significa che prima o poi dovrai affrontare di nuovo la morte.
+[charslot(slot = "r", name = "avg_npc_1719_1#11$1", focus="r")]
+[name="Hierda"]La morte è da sempre la fine di ogni vita.
+[name="Hierda"]Qui ho visto tanti “dèi” che non avrei mai potuto immaginare, e mi hanno insegnato tante cose.
+[name="Hierda"]Voglio tornare a dire alla mia gente…
+[name="Hierda"]che anche se la fine è già segnata, non devono vivere nel terrore di disgregarsi, nel terrore della morte.
+[name="Hierda"]Forse riuscirò a trovare un modo per dissolvere la paura che l'Originium porta loro.
+[charslot(slot = "l", name = "avg_npc_1718_1#2$1", focus="l")]
+[name="Priestess"]È tutto ciò che vuoi?
+[charslot(slot = "r", name = "avg_npc_1719_1#11$1", focus="r")]
+[name="Hierda"]Sì.
+[charslot(slot = "r", focus="n")]
+La Cautus guarda Priestess con fermezza; e allora colei che, ai suoi occhi, ha compiuto tanti miracoli le prende la mano.
+[charslot(slot = "l", name = "avg_npc_1718_1#1$1", focus="l")]
+[name="Priestess"]Allora vieni via con me.
+[name="Priestess"]Ti riporterò a casa.
+[charslot(slot = "r", name = "avg_npc_1719_1#4$1", focus="r")]
+[name="Hierda"]……
+[charslot(slot = "l", name = "avg_npc_1718_1#1$1", focus="l")]
+[name="Priestess"]C'è qualcosa, qui, che ti dispiace lasciare?
+[charslot(slot = "r", focus="n")]
+La Cautus scuote la testa.
+[charslot(slot = "r", name = "avg_npc_1719_1#10$1", focus="r")]
+[name="Hierda"]Potrò rivederla, un giorno?
+[charslot(slot = "l", name = "avg_npc_1718_1#8$1", focus="l")]
+[name="Priestess"]Non sono un oracolo: non posso vedere il tuo futuro.
+[dialog]
+[PlaySound(key="$d_avg_universe_fts", volume=1, loop=true, channel="u")]
+[StopSound(channel="u", fadetime=3)]
+[charslot(slot = "l", afrom=1, ato=0, duration=1.5)]
+[delay(time=0.5)]
+[charslot(slot = "r", afrom=1, ato=0, duration=1.5)]
+[delay(time=2)]
+Priestess, tenendo per mano la Cautus, entra nell'ombra di quell'immensa struttura.
+Vanno verso la fine silenziosa di innumerevoli civiltà, verso un inizio che porta in grembo una speranza nuova.
+[dialog]
+[musicvolume(volume=0.2, fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="bg_labentrance",screenadapt="coverall")]
+[Delay(time=1)]
+[PlaySound(key="$d_avg_snowstormflp", volume=0, loop=true, channel="sn")]
+[SoundVolume(volume=1, channel="sn",fadetime=2)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[Subtitle(text="“…E nella nostra ricerca comune, una delle conclusioni chiave ha trovato piena conferma.”", x=300, y=350, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="“L'Originium sta subendo un cambiamento che per ora non siamo in grado di spiegare, e questo cambiamento ha già cominciato a produrre effetti a catena sui nostri pazienti.”", x=300, y=350, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="“Dall'epidemia su vasta scala che ha colpito Victoria tre anni fa, è la prima volta che confermiamo l'esistenza di nuovi sintomi dell'oripatia.”", x=300, y=350, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="“Questo darà senz'altro una direzione del tutto nuova alla ricerca sulla prevenzione e la cura dell'oripatia su Terra. Ma se nel bene o nel male… per dirlo ci servono altri casi e altri dati.”", x=300, y=350, alignment="center", size=24, delay=0.04, width=700)]
+[subtitle]
+[musicvolume(volume=0.6, fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=false)]
+[StopSound(channel="sn", fadetime=2)]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[charslot(slot = "m", name = "avg_npc_1719_1#1$1", duration=1.5, isblock=true)]
+[Delay(time=0.5)]
+[name="Hierda"]……？
+[charslot(slot = "m", focus="n")]
+Quando gli occhi della Cautus si riabituano alla luce dopo il buio, lei sente già l'odore portato dal vento carico di sabbia.
+Non ha alcun dubbio: questa è la sua Terra. È tornata a casa.
+Sente ancora il calore nel palmo della mano, ma qui è rimasta sola.
+[charslot(slot = "m", name = "avg_npc_1719_1#10$1")]
+[name="Hierda"]Se n'è… andata.
+[charslot]
+[name="Voce in lontananza"]Incredibile, c'è qualcun altro in queste lande desolate—
+[name="Voce in lontananza"]…chiederle aiuto… ma sembra ancora più fragile di noi…
+[name="Voce in lontananza"]Fa male, lo so che fa male… Vado a cercare aiuto, aspettami… resisti…
+La Cautus vede qualcuno correrle incontro, in preda al panico.
+[dialog]
+[charslot(slot = "r", name = "avg_npc_1719_1#1$1")]
+[Delay(time=0.5)]
+[PlaySound(key="$rungeneral", volume=1)]
+[charslot(slot = "l", name = "avg_npc_1186_1#1$1", posfrom="-200,0", posto="0,0", duration=1.5, isblock=true)]
+[Delay(time=0.5)]
+[charslot(slot = "l", name = "avg_npc_1186_1#1$1", focus="l")]
+[name="Minatrice"]S-scusa, per favore, puoi aiutarci a contattare l'ospedale della piattaforma più vicina… No, no, non si farebbe in tempo—
+[dialog]
+[charslot(slot = "l", afrom=1, ato=1, posfrom="0,0", posto="80,0", duration=0.5, isblock=true)]
+[charslot(slot = "l", focus="l")]
+[name="Minatrice"]O magari hai con te un inibitore… Sembri un'infetta anche tu…
+[charslot(slot = "l", focus="n")]
+La minatrice afferra la mano di Hierda, agitata, come se si aggrappasse all'ultimo filo di speranza.
+[charslot(slot = "r", name = "avg_npc_1719_1#10$1", focus="r")]
+[name="Hierda"]……
+[charslot(slot = "l", focus="n")]
+Hierda non ha inibitori, e non sa nemmeno come contattare l'ospedale più vicino—
+Ma non vuole spegnere così la speranza di una sua simile.
+[charslot(slot = "r", name = "avg_npc_1719_1#2$1", focus="r")]
+[name="Hierda"]Che cosa ti è successo? Puoi portarmi lì?
+[name="Hierda"]Forse posso darti una mano.
+[charslot(slot = "l", focus="n")]
+Forse.
+[charslot(slot = "l", name = "avg_npc_1186_1#1$1", focus="l")]
+[name="Minatrice"]Grazie! Grazie!
+[name="Minatrice"]Mio fratello è laggiù!
+[dialog]
+[PlaySound(key="$d_avg_walkfast", volume=1)]
+[charslot(slot = "l", name = "avg_npc_1186_1#1$1", posfrom="80,0", posto="-220,0", afrom=1, ato=0, duration=1)]
+[Delay(time=0.6)]
+[charslot(slot = "r", name = "avg_npc_1719_1#2$1", posfrom="0,0", posto="-300,0", afrom=1, ato=0, duration=2)]
+[Delay(time=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, style = "slider", inverse = true, fadetime=2, block=true)]
+[charslot]
+[Background(image="bg_laccolith",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, style = "slider", inverse = true, fadetime=2, block=true)]
+Le due avanzano a passo svelto; ma, aggirata la collina che ostruiva la vista, la scena che le si apre davanti lascia Hierda di sasso.
+In un'enorme spaccatura del terreno, un gigantesco ammasso di cristalli di Originium è incastrato tra le pareti rocciose.
+Attraverso lo spesso strato di cristallo, Hierda ha l'impressione di scorgere qualcosa di colossale sigillato al suo interno.
+Una nave?
+[charslot(slot = "l", name = "avg_npc_1186_1#1$1", focus="n")]
+[charslot(slot = "r", name = "avg_npc_1719_1#9$1", focus="r")]
+[name="Hierda"]Ma che cos'è… quella cosa?
+[charslot(slot = "l", name = "avg_npc_1186_1#1$1", focus="l")]
+[name="Minatrice"]Qui abbiamo trovato per caso una vena nuova, e volevamo estrarne un po' per prova prima di registrarla—
+[name="Minatrice"]Insomma, la qualità è ottima, e p-poi lì dentro magari c'è anche qualcosa che vale di più…
+[name="Minatrice"]Ma chi poteva immaginare che questo posto fosse così maledetto! Non solo sembra che qualcosa ci tenga d'occhio, ma mio fratello si è ferito in un incidente e ha preso un'infezione acuta—
+[dialog]
+[charslot(slot = "l", focus="n")]
+[name="Operaio infetto"](Urla di dolore)
+[charslot(slot = "r", name = "avg_npc_1719_1#9$1", focus="r")]
+[name="Hierda"]I sintomi sono gravissimi. Lo sai anche tu: sta per disgregarsi… Non posso farci niente.
+[charslot(slot = "l", name = "avg_npc_1186_1#1$1", focus="l")]
+[name="Minatrice"]N-non posso abbandonarlo così. A casa ci sono tredici fratelli e sorelle che aspettano che torniamo—
+[charslot(slot = "r", name = "avg_npc_1719_1#7$1", focus="r")]
+[name="Hierda"]Ascoltami: devi andartene subito, il più lontano possibile.
+[charslot(slot = "l", name = "avg_npc_1186_1#1$1", focus="l")]
+[name="Minatrice"]M-ma…
+[charslot(slot = "r", name = "avg_npc_1719_1#8$1", focus="r")]
+[name="Hierda"]Non voltarti, sorella mia. Va'.
+[name="Hierda"]Ho già affrontato situazioni come questa. Lascia fare a me.
+[charslot(slot = "l", focus="n")]
+[name="Operaio infetto"](Parlando a fatica) …Vai…
+[charslot(slot = "l", name = "avg_npc_1186_1#1$1", focus="l")]
+[name="Minatrice"]……
+[dialog]
+[playsound(key="$rungeneral", volume=1)]
+[charslot(slot = "l", posfrom="0,0", posto="-200,0", afrom=1, ato=0, duration=0.8)]
+[Delay(time=2)]
+[charslot(slot = "r", name = "avg_npc_1719_1#1$1",  posfrom="0,0", posto="-200,0", afrom=1, ato=1, duration=1.5, isblock= true)]
+[name="Hierda"]Capisco il tuo dolore, e conosco il panico di quando la luce svanisce dai nostri occhi…
+[name="Hierda"]Ci sono passata anch'io.
+[charslot(slot = "r", focus="n")]
+[name="Operaio infetto"](Mormora sconvolto)
+[charslot(slot = "r", name = "avg_npc_1719_1#3$1", focus="r")]
+[name="Hierda"]Tutto quello che posso fare è restarti accanto fino alla fine.
+[charslot(slot = "r", focus="n")]
+La Cautus stringe la mano ormai rigida del moribondo, cercando di dargli un ultimo briciolo di calore.
+[charslot(slot = "r", name = "avg_npc_1719_1#3$1", focus="r")]
+[name="Hierda"]Che il tuo dolore si faccia più lieve, fratello mio.
+[charslot(slot = "r", focus="n")]
+[name="Operaio infetto"]Il dolore… è s-sparito…
+[charslot(slot = "r", name = "avg_npc_1719_1#9$1", focus="r")]
+[name="Hierda"]……？！
+[charslot]
+La Cautus non capisce cosa sia successo: quelle pietre continuano a diffondersi sul corpo del moribondo.
+Eppure quei sassolini neri diventano a poco a poco sempre più puri, e cominciano perfino a brillare di una luce arancione.
+[name="Operaio infetto"]C-come hai fatto—?!
+[dialog]
+[PlaySound(key="$d_avg_clothmovement", volume=1)]
+[charslot(slot = "m", name = "avg_npc_1731_1#1$1", posfrom="0,-20", posto="0,0", duration=1.5, isblock=true)]
+[Delay(time=0.5)]
+[name="Operaio infetto"]Non mi fanno più male, perché…
+[charslot(slot = "m", focus="n")]
+L'uomo, sbalordito, muove il proprio corpo e scopre di stare esattamente come prima dell'incidente—
+A parte l'Originium, che continua a crescere lentamente.
+Un giorno, forse, tutto il suo corpo sarà sostituito dall'Originium…
+E quando quel giorno arriverà, che cosa diventerà?
+[charslot(slot = "m", name = "avg_npc_1731_1#1$1")]
+[name="Operaio infetto"]Sento che il mio corpo si sta riprendendo, è incredibile…
+[name="Operaio infetto"]S-sono sfuggito alla morte?
+[charslot]
+Guarda smarrito la ragazza Cautus davanti a sé, e scopre che anche i suoi occhi sono colmi di stupore.
+[charslot(slot = "m", name = "avg_npc_1719_1#9$1")]
+[name="Hierda"]—È stata lei a esaudire il mio desiderio? Oppure…?
+[dialog]
+[charslot]
+[Delay(time=1.5)]
+[charslot(slot = "m", name = "avg_4132_ascln_1#1$1",bstart=0.2,bend=0.7, duration=1)]
+[Delay(time=1.5)]
+[charslot(slot = "m", focus="n")]
+Non vede la persona che sperava di vedere: scorge invece una figura in cima alla rupe, che la osserva da lontano.
+[charslot(slot = "m", name = "avg_npc_1719_1#9$1")]
+[name="Hierda"]……
+[charslot]
+Poi, la figura che li osservava da lontano si volta e se ne va.
+[dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="bg_rhodeslounge",screenadapt="coverall")]
+[charslot(slot = "m", name = "avg_171_bldsk_1#1$1")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[name="Warfarin"]—Per me, personalmente, questo studio significa molto.
+[name="Warfarin"]È stata la tenacia di Chloe a ricordarmi ancora una volta perché esiste Rhodes Island, e perché Kal'tsit non ha mai abbandonato la nostra strada.
+[charslot(slot = "m", name = "avg_171_bldsk_1#5$1")]
+[name="Warfarin"]Diversamente da qualunque altro periodo della sua storia, la Rhodes Island di oggi è un'azienda farmaceutica che cerca di alleviare le sofferenze causate dall'oripatia—
+[name="Warfarin"]E deve essere anche un'azienda farmaceutica che cerca di risolvere il problema dell'Originium.
+[name="Warfarin"]Abbiamo portato speranza a chi era disperato, e loro hanno voluto ripagarci con altra speranza.
+[charslot(slot = "m", name = "avg_171_bldsk_1#8$1")]
+[name="Warfarin"]Questo studio è l'omaggio di Rhodes Island a Chloe, e anche una nostra promessa—
+[charslot(slot = "m", name = "avg_171_bldsk_1#5$1")]
+[name="Warfarin"]—una promessa a Kal'tsit.
+[dialog]
+[charslot]
+[PlaySound(key="$d_avg_applause", volume=1)]
+[delay(time=2)]
+[PlaySound(key="$d_avg_crwddiscuss_inside", channel="cr", loop=true, volume=0)]
+[SoundVolume(volume=1, channel="cr",fadetime=2)]
+[delay(time=2)]
+[StopSound(channel="cr", fadetime=2)]
+[delay(time=2)]
+[playMusic(intro="$warm_intro", key="$warm_loop", volume=0.6)]
+[PlaySound(key="$d_avg_walkfast", volume=1)]
+Riesci finalmente ad arrivare solo quando il discorso di Warfarin è già finito.
+[dialog]
+[charslot(slot = "m", focus="n")]
+[Decision(options="Grazie per aver tenuto la presentazione al posto mio.", values="1")]
+[Predicate(references="1")]
+[Decision(options="Chloe era una persona degna di rispetto.", values="1")]
+[Predicate(references="1")]
+[Decision(options="Una paziente che ha salvato il suo medico.", values="1")]
+[Predicate(references="1")]
+[charslot(slot = "m", name = "avg_171_bldsk_1#1$1")]
+[name="Warfarin"]Hai finito con quello che dovevi fare? Hai l'aria piuttosto allegra.
+[dialog]
+[charslot(slot = "m", focus="n")]
+[Decision(options="Anche noi abbiamo fatto qualche progresso.", values="1")]
+[Predicate(references="1")]
+[charslot(slot = "m", name = "avg_1037_amiya3_1#8$2")]
+[name="Amiya"]Sì, dottoressa Warfarin.
+[name="Amiya"]Grazie all'aiuto di Mon3tr, nella marea di dati lasciati dalla dottoressa Kal'tsit abbiamo trovato alcune informazioni chiave.
+[charslot(slot = "m", name = "avg_171_bldsk_1#10$1")]
+[name="Warfarin"]Volete dire che…?!
+[dialog]
+[charslot]
+[charslot(slot = "m", focus="n")]
+[Decision(options="Lascia che sia Mon3tr a darti la notizia.", values="1")]
+[Predicate(references="1")]
+[PlaySound(key="$rungeneral", volume=1)]
+[charslot(slot = "m", name = "avg_4179_monstr_1#11$1", posfrom="-200,0", posto="0,0", duration=0.8, isblock=true)]
+[delay(time=0.5)]
+[name="Mon3tr"]Dottoressa Warfarin! Ho trovato un modo!
+[charslot(slot = "m", name = "avg_4179_monstr_1#10$1")]
+[name="Mon3tr"]Anche se il legame tra me e lei è stato reciso, nel mio cervello sono ancora conservati i suoi segnali biometrici di base e i dati dei suoi neuroni.
+[name="Mon3tr"]In più c'è la rete di pensiero che ho sempre condiviso con lei: in teoria basterebbe un grande apparato di supporto vitale, abbastanza potente, per far sì che lei—
+[charslot(slot = "m", name = "avg_171_bldsk_1#10$1")]
+[name="Warfarin"]Aspetta, aspetta, piano! Che cosa stai cercando di dire?
+[charslot(slot = "m", name = "avg_4179_monstr_1#10$1")]
+[name="Mon3tr"]Voglio dire, anche se è solo una possibilità teorica…
+[name="Mon3tr"]se riuscissimo a sfruttare il potere del Sarcofago…
+[name="Mon3tr"]potremmo riportare indietro Kal'tsit!
+[charslot(slot = "m", name = "avg_171_bldsk_1#9$1")]
+[name="Warfarin"]Lo sapevo che una come Kal'tsit non se ne va così facilmente…
+[charslot(slot = "m", name = "avg_171_bldsk_1#10$1")]
+[name="Warfarin"]Ma il Sarcofago? Quel congegno che c'era a bordo di Rhodes Island?
+[dialog]
+[charslot(slot = "m", focus="n")]
+[Decision(options="Per ora non possiamo tornare sulla vecchia Rhodes Island.;Ormai c'è un solo Sarcofago a cui possiamo ancora arrivare.", values="1;2")]
+[Predicate(references="1;2")]
+[Decision(options="Ursus.", values="1")]
+[Predicate(references="1")]
+[charslot(slot = "m", name = "avg_1037_amiya3_1#6$2")]
+[name="Amiya"]È come… tornare all'inizio di tutto.
+[charslot(slot = "m", name = "avg_4179_monstr_1#2$1")]
+[name="Mon3tr"]Non sarà così semplice. Per Rhodes Island, Ursus resta ancora oggi un posto pieno di pericoli.
+[name="Mon3tr"]Ma Kal'tsit ha lasciato dei piani di riserva in tutti gli uffici sparsi per Terra. La priorità è ristabilire al più presto la rete di comunicazione tra un ufficio e l'altro.
+[charslot(slot = "m", name = "avg_4179_monstr_1#1$1")]
+[name="Mon3tr"]Per quello che dovremo fare, ci servirà il loro aiuto.
+[dialog]
+[charslot]
+[Decision(options="Prima dobbiamo ristabilire i canali di contatto con Ursus.", values="1")]
+[Predicate(references="1")]
+[Decision(options="Poi troveremo il modo di riportare indietro Kal'tsit.", values="1")]
+[Predicate(references="1")]
+[stopmusic(fadetime=3)]
+[theater(mode=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=3, block=true)]
+[charslot]
+[Background]
+[Image(image="avg_ep15", screenadapt="coverall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[Delay(time=3)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[theater(mode=false)]
+[Image]
+[name="Priestess"]Ecco che aspetto ha Terra, oggi.
+[name="Priestess"]La “vena madre di Kolossal”? Ah, è così che adesso chiamano quel pezzo di Originium.
+[name="Priestess"]Mh… forse sarà la scelta giusta per reggere la prossima fase del piano.
+[dialog]
+[Background(image="60_g5_rhodesabyss_c",screenadapt="coverall")]
+[Delay(time=1)]
+[playsound(key="$d_avg_labamb", loop=true, channel="a",volume=0)]
+[SoundVolume(volume=0.5, channel="a",fadetime=2)]
+[PlayMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[PlaySound(key="$d_gen_walk_n")]
+[charslot(slot = "m", name = "avg_npc_1718_1#2$1", duration=1.5, isblock=true)]
+[delay(time=0.5)]
+[name="Priestess"]La diffusione dell'Originium è molto al di sotto delle nostre previsioni, e AMa-10 mi ha creato non pochi problemi.
+[name="Priestess"]Devo accelerare il progetto. Il tempo che resta è davvero pochissimo.
+[charslot(slot = "m", name = "avg_npc_1718_1#7$1")]
+[name="Priestess"]Questo pianeta si evolve troppo lentamente.
+[name="Priestess"]È necessario ricorrere ad altri mezzi, più radicali—
+[dialog]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[charslot(duration=2, isblock=true)]
+Si addentra ancora più a fondo in Abyss, dove ormai tutto è sigillato nell'Originium.
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Sticker(id="st1", multi = true, text="Riavvio di PRTS in corso…", x=180,y=170, alignment="left", size=24, delay=0.04, width=700,block = true)]
+[PlaySound(key="$alarmenter",volume=0.8)]
+[Blocker(a=0.3, r=1,g=0.2,b=0.2, fadetime=0.7, block=true)]
+[Blocker(a=0.4, r=0, g=0, b=0, fadetime=1, block=true)]
+[Sticker(id="st1", multi = true, text="\n\nRiavvio non riuscito.",block = true)]
+[Sticker(id="st1", multi = true, text="\n\nErrore: codice principale mancante.",block = true)]
+[Sticker(id="st1", multi = true, text="\n\nErrore: database mancante, impossibile eseguire la ricerca.",block = true)]
+[Sticker(id="st1", duration=0.5, block = false)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[name="Priestess"]…Per ora non posso collegarmi attraverso PRTS.
+[name="Priestess"]Mh, forse—
+[dialog]
+[StopSound(channel="a", fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=2, block=true)]
+[Sticker(id="st1", multi = true, text="Dr. {@nickname}, ora non capisci quello che stai facendo…", x=250,y=250, alignment="center", duration=1, size=24, delay=0.04, width=800)]
+[Sticker(id="st1", multi = true, text="\n\nMi dispiace che tu abbia dimenticato tutto: le nostre esplorazioni perdute nell'universo, i perni che ancoravano insieme i nostri pensieri, il nostro “dibattito” durato diecimila anni.", block = true)]
+[Sticker(id="st1", multi = true, text="\n\nE la promessa che mi facesti all'inizio…", block = true)]
+[Sticker(id="st1", duration=0.5, block = false)]
+[delay(time=0.5)]
+[Sticker(id="st2", multi = true, text="Il tempo è il più crudele dei labirinti: finisce sempre per farci smarrire e separare.", x=250,y=250, alignment="center", duration=1, size=24, delay=0.04, width=800)]
+[Sticker(id="st2", multi = true, text="\n\nMa io credo, ho sempre creduto, che tornerai a conoscere la verità di questo universo, e a vedere con chiarezza la fine che ci attende.", block = true)]
+[Sticker(id="st2", multi = true, text="\n\nCredo che, quando quel momento arriverà, tornerai da me.", block = true)]
+[Sticker(id="st2", duration=0.5, block = false)]
+[delay(time=0.5)]
+[Sticker(id="st3", text="Ti aspetterò.",delay=0.001, width=800, x=275, y=330, duration=2,alignment="center", size=24)]
+[Sticker(id="st3", duration=0.5, block = false)]
+[delay(time=0.2)]
+[stopmusic(fadetime=1)]
+[PlaySound(key="$d_avg_signlntrfrnc", volume=1)]
+[bgeffect(name="$eb_signalInterference", layer=1)]
+[delay(time=1)]
+[bgeffect(name="$eb_glitch", layer=2)]
+[PlaySound(key="$d_avg_oldtvelectricity", volume=1, loop=true, channel="o")]
+[delay(time=2)]
+[PlaySound(key="$d_avg_filmprojection")]
+[StopSound(channel="o", fadetime=0.2)]
+[StopSound(channel="a", fadetime=0.2)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.2, block=true)]
+[bgeffect]
+[Background(image="bg_wilderness_m",screenadapt="coverall")]
+[delay(time=3)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[Delay(time=1)]
+[playMusic(intro="$plot_intro", key="$plot_loop", volume=0.6)]
+[charslot(slot="m", name= "avg_npc_053")]
+[name="Mercenario sarkaz"]È un bel pezzo che ci porti in giro, Sankta.
+[name="Mercenario sarkaz"]Che c'è, da quando in qua anche voi andate a caccia di taglie?
+[dialog]
+[charslot]
+[PlaySound(key="$d_gen_walk_n")]
+[charslot(slot = "m", name = "avg_npc_355_1#2$1", duration=1.5, isblock=true)]
+[delay(time=0.5)]
+[name="Oren"]Parli troppo, Sarkaz.
+[name="Oren"]La vostra sorte era segnata dal momento in cui avete deciso di assalire quella carovana innocente di Siracusa.
+[name="Oren"]Solo che lì si era troppo vicini al confine di Kazdel. E visto che anche il Papa incoraggia a mantenere una pace quantomeno apparente, non avevo alcun motivo di infrangere le regole.
+[charslot(slot = "m", name = "avg_npc_355_1#7$1")]
+[name="Oren"]Qui può bastare.
+[name="Oren"]Per come la vedo io, siete troppo lontani da casa.
+[name="Oren"]Mercenari, avreste dovuto restarvene rintanati in quel buco schifoso di Kazdel, senza uscirne mai più.
+[charslot(slot="m", name= "avg_npc_053")]
+[name="Mercenario sarkaz"]Tsk.
+[charslot]
+[PlaySound(key="$d_avg_gunload", volume=1)]
+Oren alza il fucile.
+[dialog]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[PlaySound(key="$d_avg_gunshot", volume=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[PlaySound(key="$d_avg_bulletshtland", volume=1)]
+[delay(time=1)]
+[charslot(slot = "m", name = "avg_npc_355_1#9$1")]
+[name="Oren"]……？
+[charslot(slot="m", name= "avg_npc_053")]
+[name="Mercenario sarkaz"]…H-hai mancato il colpo?
+[name="Mercenario sarkaz"]Tu— tu—
+[charslot(slot = "m", name = "avg_npc_355_1#7$1")]
+[name="Oren"]Non dovrebbe tremarmi la mano.
+[name="Oren"]Fai bene ad avere paura di me, Sarkaz. È finita.
+[charslot(slot="m", name= "avg_npc_053")]
+[name="Mercenario sarkaz"]Aspetta! Aspetta—
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Mercenario sarkaz"]Ma che cazzo di mostro sei?!
+[dialog]
+[charslot]
+Perplesso, Oren continua a tenere alzato il fucile; poi, sconvolto, vede sé stesso riflesso sulla superficie metallica dell'arma…
+La sua aureola sfarfalla all'impazzata.
+Stordito, si accorge che il proprio riflesso sul fucile e il demone che sta per giustiziare—
+sono identici.
+[dialog]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=2)]
+[charslot]
+[Background]
+[Image]

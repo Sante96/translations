@@ -1,0 +1,835 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[stopmusic]
+[Dialog]
+[Background(image="50_g16_scourgeswamp",screenadapt="coverall")]
+[Delay(time=1)]
+[PlayMusic(key="$darkness_03_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=2)]
+Tredici ore dall'inizio dell'operazione
+[Dialog]
+[charslot(slot="m",name="avg_003_kalts_1#1$1",duration=1.5)]
+[Delay(time=2)]
+[charslot(slot="m",name="avg_003_kalts_1#1$1",focus="m")]
+[name="Kal'tsit"]La situazione sta peggiorando sempre di più.
+[charslot(slot="m",name="avg_003_kalts_1#5$1",focus="m")]
+[name="Kal'tsit"]Gole appena nate, fiumi deviati… le rotte su cui un tempo passavano le città giganti sono state lacerate e ricomposte, e ora nessuno sa più com'è fatto il loro intero percorso.
+[name="Kal'tsit"]Le vecchie mappe sono carta straccia: ogni sentiero va ritrovato da capo.
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="m")]
+[name="Logos"]Ma il “sangue dei Teekaz” è senza dubbio in questa direzione. Il legame che ci unisce sta vibrando.
+[charslot(slot="m",name="avg_003_kalts_1#5$1",focus="m")]
+[name="Kal'tsit"]Più ci avviciniamo al centro del campo di battaglia, più alto è il tasso di fusione tra ogni “informazione” e l'Originium.
+[name="Kal'tsit"]Rocce, terra, acque, esseri viventi… Su Terra l'influsso dell'Originium è ovunque, eppure forse da tempo nessuno ricorda più qual è il meccanismo fondamentale con cui agisce.
+[Dialog]
+[charslot(slot="m",name="avg_003_kalts_1#5$1",focus="none")]
+[Decision(options="Kal'tsit, hai appena parlato di “informazioni”?", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_003_kalts_1#1$1",focus="m")]
+[name="Kal'tsit"]……
+[name="Kal'tsit"]Forse lo scoprirai presto, Dottore.
+[charslot(slot="m",name="avg_003_kalts_1#4$1",focus="m")]
+[name="Kal'tsit"]Oppure… no, niente.
+[charslot(slot="m",name="avg_003_kalts_1#5$1",focus="m")]
+[name="Kal'tsit"]Questa terra impregnata di Originium, che continua ad allargarsi, oggettivamente favorisce le operazioni militari di Theresis: lo schieramento dei Victoriani è stato quasi del tutto distrutto.
+[name="Kal'tsit"]Ma il grado di attivazione di questo Originium supera di gran lunga quello del “bombardamento di Catastrofi” che prima sembrava tanto terribile.
+[name="Kal'tsit"]Theresis non userebbe mai l'Originium in modo così sconsiderato solo per un minimo vantaggio tattico: sa bene quali sarebbero le conseguenze.
+[Dialog]
+[charslot(slot="m",name="avg_003_kalts_1#5$1",focus="none")]
+[Decision(options="Sembra che lungo la strada incontreremo parecchie difficoltà.", values="1")]
+[Predicate(references="1")]
+[charslot]
+[PlaySound(key="$d_avg_mudtire_loop",channel="1")]
+[Delay(time=2.5)]
+[stopSound(channel="1")]
+[Delay(time=1)]
+[charslot(slot="m",name="avg_npc_394_1#13$1",focus="m")]
+[name="Amiya"]Sta arrivando un veicolo da quella parte?
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="m")]
+[name="Logos"]“Fermati.”
+[Dialog]
+[charslot]
+[PlaySound(key="$d_avg_magic_5")]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.5, block=true)]
+[delay(time=1)]
+[PlaySound(key="$drift")]
+[Delay(time=1.5)]
+Il furgone si ferma sobbalzando, e ne scendono alcune facce conosciute.
+[Dialog]
+[PlaySound(key="$d_avg_cardoorc")]
+[charslot(slot="m", name = "avg_npc_1338_1#1$1",duration="1.5")]
+[charslot(slot="l",name="avg_npc_054",posfrom="-200,0",posto="-200,0",duration="1.5")]
+[charslot(slot="r",name="avg_npc_932_1#1$1",posfrom="200,0",posto="200,0",duration="1.5")]
+[Delay(time=2)]
+[charslot(slot="r",name="avg_npc_932_1#1$1",posfrom="200,0",posto="200,0",focus="r")]
+[name="‘Riccone’"]Signor Banshee… e… Sua Altezza il “Re dei Sarkaz”.
+[charslot(slot="l",name="avg_npc_054",posfrom="-200,0",posto="-200,0",focus="l")]
+[name="‘Minatore’"]Te l'avevo detto di non prendere questa strada! Adesso sì che non possiamo più scappare!
+[charslot(slot="m", name = "avg_npc_1338_1#1$1",focus="m")]
+[name="‘Autista’"]Ma non sono mica cattive persone…
+[Dialog]
+[charslot]
+[charslot(slot="m",name="avg_npc_394_1#1$1",focus="m")]
+[name="Amiya"]Voi… non dovevate restare sulla “Spina della Vita”?
+[Dialog]
+[charslot]
+[charslot(slot="l",name="avg_npc_054",posfrom="-200,0",posto="-200,0",focus="r")]
+[charslot(slot="m", name = "avg_npc_1338_1#1$1",focus="r")]
+[charslot(slot="r",name="avg_npc_932_1#1$1",posfrom="200,0",posto="200,0",focus="r")]
+[name="‘Riccone’"]Ahimè… io, io lo confesso…
+[name="‘Riccone’"]Signor Banshee, Altezza… avevamo troppa paura. A restare su quel mucchio d'ossa, chissà cos'altro ci sarebbe capitato, e così siamo scappati…
+[name="‘Riccone’"]Lo so che è un crimine gravissimo! Però… tanto noi non serviamo a niente, no?
+[name="‘Riccone’"]La supplico, non… non ci faccia giustiziare! Ci prendiamo le frustate! Tutte quelle che vuole!
+[Dialog]
+[charslot]
+[charslot(slot="m",name="avg_npc_394_1#11$1",focus="m")]
+[name="Amiya"]…Non vi farò giustiziare, e non ho mai avuto intenzione di farvi combattere per me.
+[charslot(slot="m",name="avg_npc_394_1#17$1",focus="m")]
+[name="Amiya"]Se volete andarvene, andate pure.
+[Dialog]
+[charslot]
+[charslot(slot="l",name="avg_npc_054",posfrom="-200,0",posto="-200,0",focus="r")]
+[charslot(slot="m", name = "avg_npc_1338_1#1$1",focus="r")]
+[charslot(slot="r",name="avg_npc_932_1#1$1",posfrom="200,0",posto="200,0",focus="r")]
+[name="‘Riccone’"]Grazie, grazie! Lo sapevo, i Re dei Sarkaz sono saggi e misericordiosi—
+[charslot(slot="m", name = "avg_npc_1338_1#1$1",focus="m")]
+[name="‘Autista’"]Possiamo venire con voi?
+[charslot(slot="r",name="avg_npc_932_1#1$1",posfrom="200,0",posto="200,0",focus="r")]
+[name="‘Riccone’"]Ssst, zitta! Sua Altezza ci ha già fatto la grazia di risparmiarci la vita, cos'altro pretendi?
+[charslot(slot="m", name = "avg_npc_1338_1#1$1",focus="m")]
+[name="‘Autista’"]Non fare lo stupido, Riccone. Noi tre da soli, con questo catorcio, rischiamo di saltare in aria su una bomba chissà dove.
+[name="‘Autista’"]Altezza, la supplico, ci porti via da questo campo di battaglia. Le darò tutto quello che ho: basta che lei faccia sopravvivere questi due, e io… io le giurerò fedeltà.
+[Dialog]
+[charslot]
+[charslot(slot="m",name="avg_npc_394_1#11$1",focus="m")]
+[name="Amiya"]Voi… no, non è questo il punto. Se ci seguite, sarete in pericolo lo stesso.
+[name="Amiya"]Dottore, cosa pensi che dovremmo fare?
+[Dialog]
+[charslot(slot="m",name="avg_npc_394_1#11$1",focus="none")]
+[Decision(options="Da soli difficilmente usciranno vivi da questo campo di battaglia.;Potrebbero rivelare i nostri spostamenti alla Commissione Militare.;Il loro furgone non è male, potremmo prenderglielo.", values="1;2;3")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_npc_394_1#11$1",focus="m")]
+[name="Amiya"]Mh…
+[Dialog]
+[Predicate(references="2")]
+[charslot(slot="l",name="avg_npc_054",posfrom="-200,0",posto="-200,0",focus="r")]
+[charslot(slot="m", name = "avg_npc_1338_1#1$1",focus="r")]
+[charslot(slot="r",name="avg_npc_932_1#1$1",posfrom="200,0",posto="200,0",focus="r")]
+[name="‘Riccone’"]No no no! Ma come le viene in mente?
+[name="‘Riccone’"]Lo giuro, col mestiere di mercenari abbiamo chiuso davvero, per sempre!
+[Dialog]
+[charslot]
+[charslot(slot="m",name="avg_npc_394_1#11$1",focus="m")]
+[name="Amiya"]Considerato questo, è più sicuro che vengano con noi.
+[Dialog]
+[Predicate(references="3")]
+[charslot(slot="m",name="avg_npc_394_1#14$1",focus="m")]
+[name="Amiya"]Dottore… dobbiamo farlo davvero…?
+[charslot(slot="m",name="avg_npc_394_1#15$1",focus="m")]
+[name="Amiya"]No… il Dottore mi sta di nuovo prendendo in giro.
+[Dialog]
+[Predicate(references="1;2;3")]
+[charslot(slot="m",name="avg_npc_394_1#17$1",focus="m")]
+[name="Amiya"]Va bene, signorina Autista, possiamo portarvi con noi per un tratto.
+[name="Amiya"]Una volta attraversata questa zona di guerra, lasciate Victoria per sempre.
+[Dialog]
+[charslot]
+[charslot(slot="l",name="avg_npc_054",posfrom="-200,0",posto="-200,0",focus="l")]
+[charslot(slot="m", name = "avg_npc_1338_1#1$1",focus="l")]
+[charslot(slot="r",name="avg_npc_932_1#1$1",posfrom="200,0",posto="200,0",focus="l")]
+[name="‘Minatore’"]Grazie.
+[charslot(slot="m", name = "avg_npc_1338_1#1$1",focus="m")]
+[name="‘Autista’"]Grazie… questo veicolo può ancora darvi un passaggio.
+[charslot(slot="r",name="avg_npc_932_1#1$1",posfrom="200,0",posto="200,0",focus="r")]
+[name="‘Riccone’"]Oh, oh, ma che… Sua Altezza il Re dei Sarkaz è così magnanima, non so proprio come sdebitarmi—
+[Dialog]
+[charslot]
+[charslot(slot="m",name="avg_npc_1072_1#2$1",focus="m")]
+[name="Logos"]La moneta.
+[charslot(slot="m",name="avg_npc_932_1#1$1",focus="m")]
+[name="‘Riccone’"]Eh?
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="m")]
+[name="Logos"]La moneta che ti ho affidato.
+[charslot(slot="m",name="avg_npc_932_1#1$1",focus="m")]
+[name="‘Riccone’"]Me n'ero dimenticato, ah ah, per fortuna non l'ho persa. Ecco, a lei!
+[name="‘Riccone’"]Ho sbagliato, lo so! Servire il signor Banshee dovrebbe essere un onore, come oserei accettare ancora i suoi favori?
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="m")]
+[name="Logos"]……
+[Dialog]
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="none")]
+[Decision(options="Mi sa che l'hai spaventato.;Ci tenevi proprio a riavere la tua moneta.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_npc_1072_1#2$1",focus="m")]
+[name="Logos"]Spero di non apparire così avaro ai tuoi occhi.
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="m")]
+[name="Logos"]Devo assicurarmi che loro siano ancora “loro”.
+[name="Logos"]Non c'è da agitarsi, non ho cattive intenzioni.
+[Dialog]
+[charslot]
+Logos muove appena le dita, e la moneta che teneva sul palmo sparisce all'istante; un attimo dopo, ricompare nella mano di Riccone.
+Riccone fissa per un po' quella mano che, di solito, appena si alza fa tremare la terra e le montagne, poi guarda la moneta che ha in mano, poi ancora l'espressione seria del Banshee, senza sapere bene come reagire.
+[charslot(slot="m",name="avg_npc_932_1#1$1",focus="m")]
+[name="‘Riccone’"]Que-questo è un gioco di prestigio?
+[name="‘Riccone’"]…Ah ah, ma è magnifico! Il signor Banshee è davvero un uomo dai mille talenti!
+[name="‘Riccone’"]Io… ehm, vado ad aiutare l'Autista a mettere in moto!
+[Dialog]
+[playsound(key="$rungeneral",volume=1,channel=1)]
+[charslot(duration=1.5)]
+[Delay(time=2)]
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="m")]
+[name="Logos"]……
+[Dialog]
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="none")]
+[Decision(options="Un numero molto interessante.;Il numero non sembra aver fatto molto effetto.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="m")]
+[name="Logos"]Sì. Ho visto Scout e Outcast eseguirlo solo qualche volta; forse i miei movimenti non erano abbastanza sciolti, e per questo l'effetto non è stato granché.
+[Dialog]
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="none")]
+[Decision(options="Non immaginavo che avessi anche questo lato.;Vuoi vedere che in realtà ti piace scherzare?", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_npc_1072_1#3$1",focus="m")]
+[name="Logos"]Dottore, a volte anch'io rimpiango che tanti ricordi del tempo passato insieme siano svaniti senza lasciare traccia.
+[Dialog]
+[charslot(slot="m",name="avg_npc_1072_1#3$1",focus="none")]
+[Decision(options="Parliamo così poco del passato…;Non troviamo mai il momento giusto per parlarne.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_npc_1072_1#4$1",focus="m")]
+[name="Logos"]Se più avanti avremo tempo per chiacchierare dei vecchi tempi, forse certi aneddoti del tuo passato sorprenderanno piacevolmente anche te.
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="m")]
+[name="Logos"]Adesso, mettiamoci in viaggio.
+[Dialog]
+[stopmusic(fadetime=1.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=0.5)]
+[playsound(key="$d_gen_walk_n",volume=1)]
+[charslot(slot="m",name="avg_npc_394_1#1$1",duration=1.5)]
+[Delay(time=2)]
+[name="Amiya"]Qui intorno… non si sente nessun suono.
+[name="Amiya"]C'è un silenzio innaturale. Non sento il nostro respiro né il rumore del veicolo, non sento nemmeno… il battito del mio cuore.
+[name="Amiya"]Sono Arti dell'Originium? Qualcuno vuole nascondere i propri movimenti e ha soffocato con cura ogni suono qui intorno?
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="m")]
+[name="Logos"]No, Amiya, ascolta bene.
+[name="Logos"]Non è il suono ad aver abbandonato questo luogo: è che un altro fragore è così immenso che nient'altro può più tenergli testa.
+[name="Logos"]Qui la morte… è assordante.
+[charslot(slot="m",name="avg_npc_394_1#5$1",focus="m")]
+[name="Amiya"]Guardate, là—
+[name="Amiya"]Quelle foglie…
+[Dialog]
+[charslot]
+Una foglia, una foglia molto in basso, si sta tingendo di un colore sinistro e sgargiante, come pittura spalmata a caso da un artista, o come gli strani riflessi del grasso alla luce del sole.
+[Dialog]
+[Decision(options="Sembrano tracce di qualche tipo di Arti.;……;Sembra una specie di infezione fungina.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="m")]
+[name="Logos"]……
+[name="Logos"]Sta marcendo.
+[name="Logos"]La decadenza spalanca le sue fauci e divora tutto ciò che vede, lasciando soltanto morsi iridescenti.
+[Dialog]
+[charslot]
+[PlayMusic(intro="$plot_intro", key="$plot_loop", volume=0.6,crossfade=1)]
+Nel tempo di poche parole, quel colore vivace ma innaturale si è esteso a tutta la pianta, e poi all'intero cespuglio.
+Le foglie, prima carnose, si sciolgono in un liquido schiumoso che gocciola via, e restano solo le nervature intrecciate, che tremano appena.
+Come la lisca di un pesce gettata da parte dopo che ne è stata mangiata tutta la carne.
+Il vento si fa più forte, come se volesse strappare la pelle.
+È il sospiro di un commensale ancora insoddisfatto.
+[charslot(slot="m",name="avg_npc_394_1#20$1",focus="m")]
+[name="Amiya"]Signor Logos, nella palude!
+[Dialog]
+[charslot]
+[charslot(slot="m",name="avg_npc_1072_1#1$1",posfrom="100,0",posto="0,0",duration=0.8)]
+[charslot(slot="m",afrom=0,ato=1,duration=0.5)]
+[Delay(time=0.5)]
+[PlaySound(key="$d_avg_magic_2",channel="1")]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=1,g=1, b=1, fadetime=0.05, block=true)]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0.5, block=true)]
+[Delay(time=1)]
+[charslot]
+Formule argentee sgorgano e si riversano nelle profondità della palude.
+[Dialog]
+[CameraShake(duration=1, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_gen_explo_n")]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=1, block=true)]
+[delay(time=2.5)]
+[Decision(options="È finita?", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="m")]
+[name="Logos"]…No.
+[Dialog]
+[charslot]
+[PlaySound(key="$d_avg_walk_water",channel="1")]
+[Delay(time=3)]
+Un rumore d'acqua soffocato si propaga, e vortica nel silenzio di tomba.
+Qualcuno tira fuori un piede dal fango, poi lo pianta di nuovo. Le onde torbide si sollevano e arrivano fino alla riva.
+[charslot(slot="m",name="avg_npc_394_1#13$1",focus="m")]
+[name="Amiya"]Pronti a combattere. Dottore, non allontanarti dalla mia vista!
+[Dialog]
+[charslot]
+[PlaySound(key="$e_atk_magic_m",channel="1")]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.8, r=0,g=0, b=0, fadetime=0.05, block=true)]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0.5, block=true)]
+[Delay(time=0.8)]
+[charslot]
+[PlaySound(key="$d_gen_explo_n",channel="2")]
+[CameraShake(duration=1,xstrength=40 ,ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=1,g=1, b=1, fadetime=0.05, block=true)]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0.5, block=true)]
+[Delay(time=0.8)]
+Le Arti nere vengono scagliate nelle profondità della palude; il boato si spegne in un istante, come se qualcuno l'avesse inghiottito.
+[Dialog]
+[PlaySound(key="$d_avg_walk_water",channel="1")]
+[Delay(time=3)]
+Quei piedi si sollevano e avanzano di nuovo, con lo stesso ritmo di prima, con le stesse increspature di prima.
+Un lembo di veste a brandelli galleggia sulla corrente torbida; le onde si scontrano tra loro e si sciolgono in linee confuse.
+[Dialog]
+[PlaySound(key="$d_avg_ghostscream",channel="1")]
+[CameraShake(duration=1.5,xstrength=40 ,ystrength=40, vibrato=30, randomness=90, fadeout=true, block=true)]
+[name="？？？"]……
+[charslot(slot="m",name="avg_003_kalts_1#5$1",focus="m")]
+[name="Kal'tsit"]Mon3tr。
+[charslot(slot="m",name="npc_10002",focus="m")]
+[PlaySound(key="$char_Mon3tr")]
+[name="Mon3tr"](Ringhio cauto)
+[Dialog]
+[charslot]
+[PlaySound(key="$p_skill_Mon3trburst",channel="4")]
+[Delay(time=0.2)]
+[PlaySound(key="$d_avg_spellattack_1",channel="1")]
+[CameraShake(duration=0.5,xstrength=40 ,ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=1,g=1, b=1, fadetime=0.05, block=true)]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0.5, block=true)]
+[Delay(time=0.51)]
+[stopmusic(fadetime=1.5)]
+Un fascio di luce abbagliante erompe dalle fauci di Mon3tr, ma quel raggio simile a una lancia si perde nella palude.
+Finalmente il rumore dell'acqua cambia.
+[Dialog]
+[charslot(slot="m",name="avg_npc_1331_1#1$1",bstart=0.3,bend=0.5,duration=1)]
+[Delay(time=1.3)]
+[name="？？？"]Hah—
+[Dialog]
+[charslot]
+[PlayMusic(intro="$warchaos_intro", key="$warchaos_loop",volume=0.6)]
+[PlaySound(key="$rungeneral",channel="1")]
+[CameraShake(duration=3,xstrength=20 ,ystrength=20, vibrato=30, randomness=90, fadeout=true, block=true)]
+Un susseguirsi di passi rapidi risuona all'improvviso, e tutti i suoni a lungo perduti tornano di colpo su questa terra, così nitidi, così stridenti.
+[Dialog]
+[charslot(slot="l",name="avg_npc_1331_1#1$1",posfrom="-150,0",posto="0,0",bstart=0.3,bend=0.5,duration=0.5)]
+[charslot(slot="r",name="npc_10002",posfrom="150,0",posto="0,0",duration=0.5)]
+[charslot(slot="l",afrom=0,ato=1,bstart=0.3,bend=0.5,duration=0.3)]
+[charslot(slot="r",afrom=0,ato=1,duration=0.3)]
+[delay(time=0.25)]
+[CameraShake(duration=-1,xstrength=40 ,ystrength=40, vibrato=30, randomness=90, fadeout=false, block=false)]
+[PlaySound(key="$p_skill_Mon3trburst",channel="1")]
+[PlaySound(key="$swordtsing3")]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=1, g=1, b=1, fadetime=0.02, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.25, block=true)]
+[delay(time=1)]
+[CameraShake(duration=1,xstrength=40 ,ystrength=40,  vibrato=40, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$swordtsing2")]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=1, g=1, b=1, fadetime=0.02, block=true)]
+[charslot(slot="l",name="avg_npc_1331_1#1$1",posfrom="0,0",posto="-150,0",bstart=0.3,bend=0.5,duration=0.5)]
+[charslot(slot="r",name="npc_10002",posfrom="0,0",posto="150,0",duration=0.5)]
+[charslot(slot="l",afrom=1,ato=0,bstart=0.3,bend=0.5,duration=0.3)]
+[charslot(slot="r",afrom=1,ato=0,duration=0.3)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.25, block=true)]
+[delay(time=1)]
+[charslot]
+[delay(time=0.5)]
+[charslot(slot="m",name="avg_npc_1331_1#1$1",posfrom="150,0",posto="0,0",bstart=0.3,bend=0.5,duration=0.5)]
+[charslot(slot="m",afrom=0,ato=1,duration=0.3)]
+[delay(time=1)]
+[Blocker(a=0.5, r=0, g=0, b=0, fadetime=0.05, block=true)]
+[charslot(slot="m",name="avg_npc_1331_1#1$1",duration=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=1)]
+[name="？？？"]……
+[name="？？？"]La morte… vi ha raggiunti.
+[charslot(slot="m",name="avg_npc_932_1#1$1",focus="m")]
+[name="‘Riccone’"]Ma che diavolo sei, non avvicinarti!
+[charslot(slot="m", name = "avg_npc_1338_1#1$1",focus="m")]
+[name="‘Autista’"]Attenti!
+[Dialog]
+[charslot(slot="m",name="avg_npc_1331_1#1$1",focus="m")]
+[PlaySound(key="$d_avg_darkwhisper",channel="LZ")]
+[CameraShake(duration=1,xstrength=20 ,ystrength=20,  vibrato=40, randomness=90, fadeout=true, block=false)]
+[delay(time=1.5)]
+[stopsound(channel="LZ")]
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="m")]
+[name="Logos"]“Gabbia.”
+[Dialog]
+[charslot(slot="m",name="avg_npc_1331_1#1$1",focus="m")]
+[PlaySound(key="$e_atk_magic_m",channel="1")]
+[CameraShake(duration=1,xstrength=30 ,ystrength=30,  vibrato=40, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=1,g=1, b=1, fadetime=0.05, block=true)]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0.5, block=true)]
+[Delay(time=1)]
+[charslot(slot="m",name="avg_npc_1072_1#5$1",focus="m")]
+[name="Logos"]Sudaram… il “Sudario”.
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="m")]
+[name="Logos"]La veste che avvolge un corpo già morto.
+[charslot(slot="m",name="avg_003_kalts_1#5$1",focus="m")]
+[name="Kal'tsit"]Il suo corpo è marcito da tempo: gli attacchi normali non possono avere effetti decisivi.
+[charslot(slot="m",name="avg_003_kalts_1#7$1",focus="m")]
+[name="Kal'tsit"]È una stregoneria innata dei Nachzehrer, o meglio… un'antica tradizione.
+[charslot(slot="m",name="avg_003_kalts_1#5$1",focus="m")]
+[name="Kal'tsit"]I Nachzehrer divorano la vita per nutrire il corpo, ma la crescita di un corpo comune ha un limite.
+[name="Kal'tsit"]Raggiunto il punto critico, i Nachzehrer più potenti offrono il proprio corpo in pasto ai loro simili più deboli, e in cambio ottengono una velocità estrema, una forza spaventosa e un'energia di stregoneria che nessun corpo mortale potrebbe sopportare.
+[name="Kal'tsit"]Diventano creature più potenti, e la società dei Nachzehrer può crescere. Come le foglie cadute nutrono la terra e la terra sostiene nuove vite: morte e vita formano un ciclo.
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="m")]
+[name="Logos"]“Inonda.”
+[Dialog]
+[PlaySound(key="$e_atk_magic_m",channel="1")]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=1,g=1, b=1, fadetime=0.05, block=true)]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0.5, block=true)]
+[Delay(time=0.5)]
+[charslot]
+[PlaySound(key="$watercannon_cast",channel="2")]
+[CameraShake(duration=1, ystrength=40, vibrato=40, randomness=90, fadeout=true, block=true)]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=1,g=1, b=1, fadetime=0.05, block=true)]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0.5, block=true)]
+[Delay(time=1)]
+L'acqua fangosa della palude si solleva di colpo e, come un sipario, si abbatte sul busto del Nachzehrer.
+Allo stesso tempo, le formule si avvolgono attorno a tutti quanti, respingendo per il momento l'avanzata della putrefazione.
+[charslot(slot="m",name="avg_npc_394_1#13$1",focus="m")]
+[name="Amiya"]Di qua, presto, entriamo nel bosco!
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="bg_coldforest",screenadapt="coverall")]
+[Delay(time=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[playsound(key="$rungeneral",volume=1,channel=1)]
+[Delay(time=2)]
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="m")]
+[name="Logos"]Non mettete piede nel fango.
+[Dialog]
+[charslot]
+[playsound(key="$d_avg_darkwhisper",volume=1,channel=1)]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.05, block=true)]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1.5)]
+Il terreno buio sembra spalancare una bocca: la palude sale, o forse è la nebbia sospesa nell'aria che scende. I movimenti di tutti si fanno lenti, persino respirare costa fatica.
+Un pensiero comincia a impadronirsi della mente di tutti: “vivere” è davvero una gran fatica, mentre voltarsi e abbracciare la “morte” regalerebbe un sonno tranquillo.
+[charslot(slot="m",name="avg_003_kalts_1#5$1",focus="m")]
+[name="Kal'tsit"]Mon3tr—proteggi il Dottore.
+[charslot(slot="m",name="npc_10002",focus="m")]
+[PlaySound(key="$char_Mon3tr")]
+[name="Mon3tr"](Ringhio concitato)
+[charslot(slot="m",name="avg_npc_394_1#13$1",focus="m")]
+[name="Amiya"]Sta arrivando!
+[Dialog]
+[charslot]
+L'unico suono viene dalla lunga lama arrugginita che cala all'improvviso.
+Il Nachzehrer che cammina insieme alla morte è ormai davanti a loro.
+[Dialog]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[charslot(slot="m",name="avg_npc_1331_1#1$1",duration=0.5)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.05, block=true)]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=1, block=true)]
+[name="Sudario"]——
+[Dialog]
+[charslot(slot="m",name="npc_10002",focus="m")]
+[Delay(time=0.3)]
+[Effect(name="$e_slash_02_l",x = -11.1, y = 83.6, rox =68.25, roy = -6.93, roz = 77.87,layer = 2)]
+[Delay(time=0.2)]
+[CameraShake(duration=1, ystrength=20, vibrato=20, randomness=90, fadeout=true, block=false)]
+[Effect(name="$e_spark_02_large",x = 0, y = 0, layer = 3)]
+[PlaySound(key="$e_skill_skulsrsword")]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=1, g=1, b=1, fadetime=0.02, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[delay(time=1)]
+[PlaySound(key="$char_Mon3tr")]
+[name="Mon3tr"](Stridio acuto)
+[charslot(slot="m",name="avg_npc_394_1#18$1",focus="m")]
+[name="Amiya"]Anche Mon3tr… sente dolore?
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="m")]
+[name="Logos"]Ogni forma di vita appassisce.
+[charslot(slot="m",name="avg_npc_1072_1#2$1",focus="m")]
+[name="Logos"]Una volta che la stregoneria del Nachzehrer ci ha catturati, la nostra forza vitale diventa nutrimento e si disperde senza sosta.
+[Dialog]
+[charslot]
+[charslot(slot="m",name="avg_npc_1331_1#1$1")]
+[Delay(time=0.5)]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[charslot(duration=0.3)]
+[Blocker(a=0.5, r=0,g=0, b=0, fadetime=0.05, block=true)]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0.5, block=true)]
+[Delay(time=0.5)]
+[charslot(slot="m",name="avg_npc_394_1#5$1",focus="m")]
+[name="Amiya"]Che velocità…!
+[charslot(slot="m",name="avg_npc_394_1#15$1",focus="m")]
+[name="Amiya"]È sbucato dal fango? O è spuntato dagli alberi come un frutto?
+[charslot(slot="m",name="avg_003_kalts_1#5$1",focus="m")]
+[name="Kal'tsit"]Tutte e due le cose sono possibili.
+[name="Kal'tsit"]Dalla vita alla morte, dalla fioritura all'appassimento, i Nachzehrer possono attingere all'intero ciclo e trasformarlo nel seme da cui nascono altri Nachzehrer.
+[charslot(slot="m",name="avg_npc_394_1#11$1",focus="m")]
+[name="Amiya"]Lo sento: un flusso inesauribile di stregoneria si sta riversando verso di noi.
+[name="Amiya"]E non viene soltanto da questo nemico… dalla palude, dal bosco, da ogni parte.
+[charslot(slot="m",name="avg_npc_1072_1#2$1",focus="m")]
+[name="Logos"]Siamo già dentro il drappo funebre del Nachzehrer.
+[name="Logos"]Tiene la morte sospesa sopra le nostre teste.
+[name="Logos"]Solo squarciando questa barriera di stregoneria potremo sconfiggerlo.
+[charslot(slot="m",name="avg_npc_932_1#1$1",focus="m")]
+[name="‘Riccone’"]Uff… uff… Minatore, sto per morire?
+[charslot(slot="m",name="avg_npc_054",focus="m")]
+[name="‘Minatore’"]……
+[charslot(slot="m", name = "avg_npc_1338_1#1$1",focus="m")]
+[name="‘Autista’"]È troppo stanco, Riccone. Tieniti a me, non dobbiamo separarci. Io…
+[Dialog]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.5, r=0,g=0, b=0, fadetime=0.05, block=true)]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=1, block=true)]
+[charslot(slot="m",name="avg_npc_394_1#15$1",focus="m")]
+[name="Amiya"]Signorina Autista! Prendi la mia mano, non cadere!
+[charslot(slot="m", name = "avg_npc_1338_1#1$1",focus="m")]
+[name="‘Autista’"]Io…
+[charslot(slot="m",name="avg_npc_394_1#15$1",focus="m")]
+[name="Amiya"]Sta perdendo i sensi, non riesco più a tenerla!
+[charslot(slot="m",name="avg_003_kalts_1#7$1",focus="m")]
+[name="Kal'tsit"]Le cure normali non servono a niente. La stregoneria del Nachzehrer ci sta divorando tutti.
+[Dialog]
+[charslot(slot="m", name = "avg_npc_1338_1#1$1",focus="m")]
+[Delay(time=0.5)]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.5, r=0,g=0, b=0, fadetime=0.05, block=true)]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=1, block=true)]
+[name="‘Autista’"]Lascia… lasciami andare.
+[name="‘Autista’"]Non posso… metterti in pericolo…
+[name="‘Autista’"]Ah… puoi abbandonarci.
+[name="‘Autista’"]Lo so, se non fosse per noi, tu e il signor Banshee potreste… combattere molto più facilmente.
+[charslot(slot="m",name="avg_npc_394_1#15$1",focus="m")]
+[name="Amiya"]No.
+[charslot(slot="m",name="avg_npc_394_1#13$1",focus="m")]
+[name="Amiya"]Ho promesso che vi avrei portati fuori dal campo di battaglia. Siamo tutti sulla stessa barca.
+[charslot(slot="m", name = "avg_npc_1338_1#1$1",focus="m")]
+[name="‘Autista’"]Ah… sì?
+[name="‘Autista’"]Meglio così.
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="m")]
+[name="Logos"]L'odore del sangue si sta diffondendo.
+[charslot(slot="m", name = "avg_npc_394_1#11$1",focus="m")]
+[name="Amiya"]Viene dalla signorina Autista e dagli altri, sono feriti…
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="m")]
+[name="Logos"]No. È… stregoneria del sangue.
+[charslot(slot="m", name = "avg_npc_394_1#11$1",focus="m")]
+[name="Amiya"]Eh?
+[charslot(slot="m", name = "avg_npc_394_1#15$1",focus="m")]
+[name="Amiya"]Un… Vampiro? In questo bosco, oltre ai Nachzehrer, ci sono anche dei Vampiri?
+[Dialog]
+[charslot]
+[playsound(key="$d_avg_blood")]
+[delay(time=0.5)]
+[Blocker(a=0.1, r=1, g=0, b=0, fadetime=1, block=true)]
+[delay(time=1.2)]
+Una sottile nebbia di sangue si leva tutt'intorno.
+È del tutto diversa dalle Arti del Signore del sangue che hanno visto in passato. È debole, come pochi fili spremuti a forza dalla nebbia di putrefazione che copre ogni cosa.
+Ma quei fili smuovono appena l'aria immobile.
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="m")]
+[name="Logos"]Amiya, senti da che parte va il vento.
+[Dialog]
+[PlaySound(key="$d_avg_magic_2",channel="1")]
+[Blocker(a=0.1, r=1,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.5, r=1,g=1, b=1, fadetime=0.05, block=true)]
+[Blocker(a=0.1, r=1,g=0, b=0, fadetime=1, block=true)]
+[name="Logos"]Farò emergere la trama di questo “drappo funebre” e troverò il punto più fragile.
+[charslot(slot="m", name = "avg_npc_394_1#15$1",focus="m")]
+[name="Amiya"]…Ho capito.
+[Dialog]
+[charslot]
+Le Arti nere si condensano in una lancia davanti ad Amiya.
+Logos alza la mano e indica il cuore della nebbia fitta.
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="m")]
+[name="Logos"]“Trafiggi.”
+[Dialog]
+[charslot]
+[charslot(slot="m",name="avg_npc_1331_1#1$1",focus="m")]
+[Delay(time=0.3)]
+[PlaySound(key="$d_avg_magic_4",channel="1")]
+[Effect(name="$e_lance_hit_01",x = 0, y = 0, layer = 2)]
+[CameraShake(duration=1, xstrength=40,  ystrength=40, vibrato=40, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.1, r=1,g=0, b=0, fadetime=0, block=true)]
+[PlaySound(key="$e_skill_skulsrsword",channel="2")]
+[Blocker(a=0.5, r=1,g=1, b=1, fadetime=0.05, block=true)]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1.5)]
+[name="Sudario"](Ringhio sordo)
+[name="Sudario"]Tu che annunci la morte.
+[name="Sudario"]Tu… contrasti il dilagare della putrefazione.
+[name="Sudario"]Ma non puoi invertirlo.
+[name="Sudario"]La morte…
+[name="Sudario"]…verrà a comporre la tua salma.
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="m")]
+[name="Logos"]Non ne ho mai dubitato.
+[name="Logos"]“Disperditi.”
+[Dialog]
+[charslot(slot="m",name="avg_npc_1331_1#1$1",focus="m")]
+[Delay(time=0.5)]
+[PlaySound(key="$d_avg_magic_3",channel="1")]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[charslot(duration=0.5)]
+[Blocker(a=0.5, r=1,g=1, b=1, fadetime=0.05, block=true)]
+[PlaySound(key="$d_avg_clothmovement",channel="2")]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1.5)]
+La lunga lama si conficca nel terreno, come una lapide.
+La veste del Nachzehrer schiocca al vento.
+In un istante appena, quell'enorme corpo si sfalda, lasciando solo decine di brandelli di stoffa che scendono lenti a terra.
+[charslot(slot="m",name="avg_npc_932_1#1$1",focus="m")]
+[name="‘Riccone’"]È, è morto?
+[name="‘Riccone’"]Finalmente si respira—
+[Dialog]
+[charslot]
+[PlaySound(key="$d_avg_cnstrctnck",channel="1")]
+[Delay(time=0.2)]
+[PlaySound(key="$d_avg_clnchfst",channel="2")]
+[Delay(time=0.5)]
+Crac crac.
+Il rumore di ossa che sfregano contro altre ossa.
+[Dialog]
+[PlaySound(key="$d_avg_cnstrctnck",channel="1")]
+[CameraShake(duration=1, xstrength=30,  ystrength=30, vibrato=40, randomness=90, fadeout=true, block=false)]
+[Delay(time=1.5)]
+Una mano scarna spunta dal fango.
+[charslot(slot="m",name="avg_npc_932_1#1$1",focus="m")]
+[name="‘Riccone’"]Eh? Aaah—!
+[charslot(slot="m", name = "avg_npc_1338_1#1$1",focus="m")]
+[name="‘Autista’"]Attento.
+[Dialog]
+[charslot]
+[PlaySound(key="$d_avg_magic_3")]
+[CameraShake(duration=1, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=1,g=1, b=1, fadetime=0.05, block=true)]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=1, block=true)]
+[Delay(time=0.51)]
+[stopmusic(fadetime=1.5)]
+[charslot(slot="m",name="avg_npc_932_1#1$1",focus="m")]
+[name="‘Riccone’"]Si è disfatto…?
+[charslot(slot="m", name = "avg_npc_1338_1#1$1",focus="m")]
+[name="‘Autista’"]Almeno così sembra.
+[charslot(slot="m",name="avg_npc_932_1#1$1",focus="m")]
+[name="‘Riccone’"]Uff… Autista, da quando sei diventata così brava?
+[charslot(slot="m", name = "avg_npc_1338_1#1$1",focus="m")]
+[name="‘Autista’"]Altezza, non sarebbe ora di andare?
+[charslot(slot="m", name = "avg_npc_394_1#2$1",focus="m")]
+[name="Amiya"]Sì, prima che il Nachzehrer si risvegli e ci raggiunga di nuovo… è meglio andarcene da qui.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="50_g24_wildernesswarcircle_ex",screenadapt="coverall")]
+[Delay(time=2)]
+[PlayMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[playsound(key="$d_gen_walk_n",volume=1)]
+[charslot(slot="m",name="avg_npc_394_1#1$1",duration=1.5)]
+[Delay(time=2)]
+[name="Amiya"]Qui c'è addirittura un cerchio rituale dei Vampiri.
+[charslot(slot="m",name="avg_003_kalts_1#1$1",focus="m")]
+[name="Kal'tsit"]È ancora attivo.
+[charslot(slot="m",name="avg_npc_394_1#2$1",focus="m")]
+[name="Amiya"]Le Arti dei Vampiri comparse dal nulla mentre combattevamo il “Sudario”… erano opera sua?
+[charslot(slot="m",name="avg_003_kalts_1#2$1",focus="m")]
+[name="Kal'tsit"]Temo che non sia così semplice.
+[charslot(slot="m",name="avg_003_kalts_1#1$1",focus="m")]
+[name="Kal'tsit"]Amiya, lo sai bene. Quelle Arti venivano da un Vampiro.
+[Dialog]
+[charslot]
+[playsound(key="$d_avg_clothmovement",volume=1,channel="1")]
+[Delay(time=0.5)]
+[PlaySound(key="$d_avg_cnstrctnck",channel="1")]
+[Delay(time=1.5)]
+[charslot(slot="m",name="avg_npc_394_1#5$1",focus="m")]
+[name="Amiya"]Si tratta… di una progenie del Vampiro?
+[charslot(slot="m",name="avg_npc_394_1#18$1",focus="m")]
+[name="Amiya"]Lo avevo messo in conto: il Sovrano dei Vampiri ha lasciato questo campo di battaglia, ma i suoi doni non svaniranno tanto facilmente.
+[charslot(slot="m",name="avg_npc_394_1#15$1",focus="m")]
+[name="Amiya"]Non importa. Come prima, farò tutto ciò che posso per dare pace a queste vite deformate.
+[charslot(slot="m",name="avg_npc_394_1#5$1",focus="m")]
+[name="Amiya"]Signor Logos, ti prego, aiutami—
+[charslot(slot="m",name="avg_npc_1072_1#1$1",focus="m")]
+[name="Logos"]…Amiya.
+[Dialog]
+[charslot]
+[playsound(key="$d_avg_clothmovement",volume=1,channel="1")]
+[Delay(time=0.5)]
+[PlaySound(key="$d_avg_cnstrctnck",channel="1")]
+[Delay(time=1.5)]
+Il rumore si fa sempre più nitido, e viene da dietro quei massi striati di sangue. È il suono di arti che strisciano sul terreno: nelle battaglie precedenti l'hanno sentito innumerevoli volte.
+Amiya nota lo sguardo di Logos.
+Non sta guardando le colonne di pietra: guarda Amiya, e nei suoi occhi passa fugace un'emozione.
+È tristezza. Amiya la riconosce subito.
+Da quando è cominciata questa guerra, l'ha percepita troppe volte. A volte veniva dai nemici, ma più spesso… dai compagni che aveva accanto.
+[stopmusic(fadetime=1.5)]
+[charslot(slot="m",name="avg_npc_394_1#18$1",focus="m")]
+[name="Amiya"]…Signorina Autista.
+[Dialog]
+[charslot]
+[playsound(key="$d_gen_walk_n",volume=1)]
+[charslot(slot="m",name="avg_npc_1338_1#1$2",duration=1.5)]
+[Delay(time=2)]
+[PlayMusic(intro="$drift_intro", key="$drift_loop", volume=0.6)]
+[name="‘Autista’"]……
+[name="‘Autista’"]Altezza.
+[charslot(slot="m",name="avg_npc_394_1#18$1",focus="m")]
+[name="Amiya"]Quando è successo? Mentre… combattevamo il Nachzehrer?
+[charslot(slot="m",name="avg_npc_1338_1#1$2",focus="m")]
+[name="‘Autista’"]Sì.
+[name="‘Autista’"]Quando abbiamo lasciato lo scheletro, mi sono portata dietro un pezzo… di quelle pietre che la Commissione Militare ci aveva fatto trasportare.
+[name="‘Autista’"]Ho pensato che, visto che prima ci aveva resi più forti, magari in uno scontro vero mi sarebbe tornata utile.
+[name="‘Autista’"]Vedi? Qualcosa ha fatto, no?
+[name="‘Autista’"]Riuscire a sconfiggere quello strano nemico insieme a te… prima non avrei osato nemmeno immaginarlo.
+[charslot(slot="m",name="avg_003_kalts_1#1$1",focus="m")]
+[name="Kal'tsit"]Hai usato un cristallo di sangue lasciato dal Vampiro.
+[name="Kal'tsit"]Te ne sei servita per trafiggerti? No, non basterebbe a provocare un cambiamento così violento.
+[name="Kal'tsit"]Ne hai ingerito dei frammenti.
+[charslot(slot="m",name="avg_003_kalts_1#2$1",focus="m")]
+[name="Kal'tsit"]Hai accolto di tua volontà il sangue e le Arti di Duq'arael.
+[charslot(slot="m",name="avg_npc_1338_1#1$2",focus="m")]
+[name="‘Autista’"]Nelle mie vene scorreva già sangue di Vampiro, anche se molto diluito… ma riuscivo comunque a sentire il richiamo del Sovrano, per quanto debolissimo.
+[name="‘Autista’"]Ho visto quei vermi strisciare fuori dai corpi dei mercenari sarkaz morti. Quindi non dovete preoccuparvi che io non conosca le conseguenze.
+[name="‘Autista’"]Solo che, piuttosto che morire in silenzio nel fango come un verme vero, preferisco accettare una forza più grande e morire sul campo di battaglia, come una Sarkaz un po' meno patetica.
+[name="‘Autista’"]Anche allora la pensavo così. Qualche mese fa guidavo senza meta per le terre selvagge, e alla radio ho sentito cos'era successo a Londinium…
+[name="‘Autista’"]Non so come, mi sono ritrovata a guidare fin qui.
+[name="‘Autista’"]Riccone dice che ho letto troppe storie di cavalieri… sciocchezze. Lo sanno tutti che a Kazdel i cavalieri non servono.
+[name="‘Autista’"]Volevo solo capire se anche la mia vita poteva seguire una strada, arrivare da qualche parte, invece di essere semplicemente sprecata.
+[name="‘Autista’"]Finché non ho incontrato te. “Dove passa il Re dei Sarkaz, là c'è la strada”: noi, ehm, abbiamo combattuto fianco a fianco su questa strada.
+[name="‘Autista’"]Adesso la battaglia è finita, per il momento. E i miei compagni sono quasi tutti vivi.
+[name="‘Autista’"]Altezza, puoi fare di me ciò che vuoi.
+[Dialog]
+[charslot]
+[playsound(key="$rungeneral",volume=1,channel=1)]
+[charslot(slot="m",name="avg_npc_932_1#1$1",duration=1.5)]
+[Delay(time=2)]
+[name="‘Riccone’"]Fa-fare di te? Che vuol dire?
+[name="‘Riccone’"]Autista, perché sei diventata così… così…
+[charslot(slot="m",name="avg_npc_1338_1#1$2",focus="m")]
+[name="‘Autista’"]Faccio paura, vero?
+[charslot(slot="m",name="avg_npc_932_1#1$1",focus="m")]
+[name="‘Riccone’"]……
+[name="‘Riccone’"]Altezza, la supplico, aiuti l'Autista! E, e poi, signor Banshee, le restituisco questa moneta: è tutto quello che mi resta.
+[charslot(slot="m",name="avg_npc_1072_1#2$1",focus="m")]
+[name="Logos"]La sua condizione è stata innescata dalla stregoneria, ma non è la stregoneria ad averla causata.
+[charslot(slot="m",name="avg_npc_1072_1#2$1",focus="m")]
+[name="Logos"]Né io né Amiya, e nemmeno la dottoressa Kal'tsit, possiamo invertire ciò che vedete.
+[charslot(slot="m",name="avg_npc_932_1#1$1",focus="m")]
+[name="‘Riccone’"]E allora che si fa? Volete ucciderla, come avete ucciso quei vermi rossi?
+[charslot(slot="m",name="avg_npc_1338_1#1$2",focus="m")]
+[name="‘Autista’"]Riccone, fatti da parte. L'ho voluto io.
+[name="‘Autista’"]Altezza, ho sentito dire… che un tempo i guerrieri sarkaz più valorosi, prima di morire, avevano il diritto di ricevere dal Re dei Sarkaz una “visione”.
+[name="‘Autista’"]Non so, ehm, non so se io ci rientro.
+[charslot(slot="m",name="avg_npc_394_1#11$1",focus="m")]
+[name="Amiya"]……
+[Dialog]
+[charslot]
+Amiya alza la mano.
+Le Arti nere si raccolgono sulla punta delle sue dita.
+L'Autista sorride disperata e, d'istinto, guarda la testa della Cautus, cercando la leggendaria Corona Nera.
+[charslot(slot="m",name="avg_npc_1338_1#1$2",focus="m")]
+[name="‘Autista’"]Mio… Re…
+[name="‘Autista’"]Cosa vedrò? Spero… di non vedermi a scorrazzare per Kazdel con il mio catorcio, ah ah.
+[charslot(slot="m",name="avg_npc_394_1#11$1",focus="m")]
+[name="Amiya"]Signorina Autista, puoi dirmi il tuo nome?
+[charslot(slot="m",name="avg_npc_1338_1#1$2",focus="m")]
+[name="‘Autista’"]Fa parte anche questo del rito?
+[charslot(slot="m",name="avg_npc_394_1#17$1",focus="m")]
+[name="Amiya"]Mh… conoscere il nome rende le cose molto più facili.
+[charslot(slot="m",name="avg_npc_1338_1#1$2",focus="m")]
+[name="‘Autista’"]…Maryla. Un nome qualunque.
+[charslot(slot="m",name="avg_npc_394_1#17$1",focus="m")]
+[name="Amiya"](In lingua di Kazimierz) Maryla.
+[name="Amiya"]Non sono rimasta molto a Kazimierz, forse la mia pronuncia non è perfetta.
+[charslot(slot="m",name="avg_npc_1338_1#1$2",focus="m")]
+[name="‘Autista’"]No, è bellissima. Da quando la mamma è morta, nessuno mi chiamava più con tanta dolcezza.
+[charslot(slot="m",name="avg_npc_394_1#17$1",focus="m")]
+[name="Amiya"]Ecco, Maryla: respingo la tua richiesta.
+[charslot(slot="m",name="avg_npc_1338_1#1$2",focus="m")]
+[name="‘Autista’"]Rifiuti di concedermi conforto? Già, tanto non sono mai stata una vera guerriera…
+[charslot(slot="m",name="avg_npc_394_1#17$1",focus="m")]
+[name="Amiya"]Non è così, Maryla. Mi rifiuto di lasciarti morire qui, per mano mia.
+[name="Amiya"]Non sei diventata una creatura del Vampiro.
+[name="Amiya"]È solo cambiato un po' il tuo aspetto. Non sento che tu sia diventata più malvagia, né più folle.
+[name="Amiya"]Anche se porti qualche segno in più… lasciato da un sangue antico, sei sempre tu.
+[name="Amiya"]Non meriti nessuna punizione, e non spetta a me ricompensarti.
+[charslot(slot="m",name="avg_npc_1338_1#1$2",focus="m")]
+[name="‘Autista’"]Sei il Re dei Sarkaz…
+[charslot(slot="m",name="avg_npc_394_1#21$1",focus="m")]
+[name="Amiya"]Chiamami Amiya, per favore.
+[name="Amiya"]Signorina Maryla, qualche cruccio l'ho avuto, perché voi… ehm, non siete operatori di Rhodes Island.
+[name="Amiya"]Poco fa mi chiedevo proprio come comportarmi con voi. Ma in realtà non è affatto un problema.
+[charslot(slot="m",name="avg_npc_394_1#16$1",focus="m")]
+[name="Amiya"]Se vuoi combattere per il nostro obiettivo comune, allora sei la benvenuta.
+[Dialog]
+[Blocker(a=0.5, r=0, g=0, b=0, fadetime=1, block=true)]
+[Subtitle(text="La giovane Cautus resta con la mano tesa e sbatte i suoi occhi azzurri.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="La donna sarkaz stringe quelle dita sottili.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Non prova poi tanta tristezza, eppure due rivoli di lacrime rosse le rigano le guance.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[subtitle]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Delay(time=1)]
+[charslot(slot="l",name="avg_003_kalts_1#13$1")]
+[charslot(slot="r",name="avg_npc_1072_1#1$1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=0.5)]
+[charslot(slot="l",name="avg_003_kalts_1#13$1",focus="l")]
+[name="Kal'tsit"]……
+[Dialog]
+[charslot(slot="l",name="avg_003_kalts_1#13$1",focus="none")]
+[Decision(options="Stai guardando Amiya?", values="1")]
+[Predicate(references="1")]
+[charslot(slot="l",name="avg_003_kalts_1#11$1",focus="l")]
+[name="Kal'tsit"]In questi anni Amiya è cambiata molto.
+[Dialog]
+[charslot(slot="l",name="avg_003_kalts_1#11$1",focus="none")]
+[Decision(options="Amiya è diventata più matura.;Amiya è sempre stata una leader all'altezza.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="r",name="avg_npc_1072_1#1$1",focus="r")]
+[name="Logos"]Il nucleo del rituale del Vampiro è cambiato.
+[name="Logos"]Non è più soltanto un amplificatore della forza dei Sarkaz, né si limita a raccogliere energia.
+[charslot(slot="l",name="avg_003_kalts_1#1$1",focus="l")]
+[name="Kal'tsit"]Sta legando ancora di più il sangue dei Sarkaz all'Originium… all'“Amnannam”.
+[name="Kal'tsit"]Il “sangue dei Teekaz” sta agendo in qualche modo.
+[charslot(slot="l",name="avg_003_kalts_1#3$1",focus="l")]
+[name="Kal'tsit"]La forza del sangue dei Sarkaz spingerà direttamente la diffusione dell'Originium, e le “informazioni” che risiedono nell'Originium a loro volta rafforzeranno quel sangue… non solo la forza, ma anche alcuni tratti esteriori.
+[Dialog]
+[charslot(slot="l",name="avg_003_kalts_1#3$1",focus="none")]
+[Decision(options="L'effetto di queste Arti mi è familiare.", values="1")]
+[Predicate(references="1")]
+[Decision(options="Quella Salus ha fuso in sé molte stirpi.;I Confessarii sono abili nel risvegliare così il potere del sangue.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="l",name="avg_003_kalts_1#1$1",focus="l")]
+[name="Kal'tsit"]Dobbiamo tenerci pronti.
+[charslot(slot="l",name="avg_003_kalts_1#7$1",focus="l")]
+[name="Kal'tsit"]La minaccia portata dall'“Amnannam”… potrebbe benissimo superare ogni previsione.
+[Dialog]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=1)]
+[charslot]
+[Image]

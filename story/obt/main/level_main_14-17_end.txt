@@ -1,0 +1,704 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[stopmusic]
+[Dialog]
+[Background(image="bg_corridor",screenadapt="coverall", block=true)]
+[focusout(duration=0.5, type="bg", from=0, to=1)]
+[curtain(direction = 0,fillfrom = 0.15,fillto = 0.15,fadetime=0.01,grad=true)]
+[curtain(direction = 4,fillfrom = 0.15,fillto = 0.15,fadetime=0.01,grad=true)]
+[Delay(time=1)]
+[PlayMusic(intro="$loneliness_intro", key="$loneliness_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=0.5)]
+[focusout(duration=1.5, type="bg", from=1, to=0, block=true)]
+[delay(time=1)]
+Sono tornata qui.
+Mi sembra di essere stata via tanto, tantissimo tempo, e che sia passata una vita dall'ultima volta che sono tornata su questa nave a farmi una bella dormita.
+Dottore, dottoressa Kal'tsit, signorina Siege…
+La guerra là fuori è finita? Finalmente posso riposarmi un po'.
+Potrei andare in mensa a mangiare una scodella di zuppa di verdure bella calda, e poi tornare nel mio alloggio e stendermi sul mio letto.
+E la signorina Theresa? A quest'ora dovrebbe essere—
+……
+No… non è così…
+La signorina Theresa se n'è andata.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_room_2", screenadapt="coverall", block=true)]
+[curtain(direction = 0,fillfrom = 0.15,fillto = 0.15,fadetime=0.01,grad=true)]
+[curtain(direction = 4,fillfrom = 0.15,fillto = 0.15,fadetime=0.01,grad=true)]
+[delay(time=1)]
+[PlaySound(key="$dooropenquite", volume=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[Delay(time=0.5)]
+La stanza è vuota, nessuno aspetta il mio ritorno.
+Eppure ricordo bene che un tempo qui sedeva qualcuno che, tante sere, mi raccontava tante storie per farmi addormentare.
+Adesso qui non è rimasto più niente.
+Un momento… perché sul letto c'è un vestito?
+Un abito bianco, con un bel fiore cucito sul colletto. Punti fitti e precisi: una mano che conosco bene.
+“Amiya, il bianco ti sta proprio bene.”
+Signorina Theresa…?
+[Dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[curtain]
+[Background(image="bg_black", screenadapt="coverall", block=true)]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=0.5)]
+[name="Voce lontana"]…Dottore!
+[name="Voce che si avvicina"]Mi senti?
+[name="Kal'tsit"]Dottore!
+[Dialog]
+[PlaySound(key="$d_gen_dooropen", volume=1)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=2, block=true)]
+[Background(image="bg_corridor",screenadapt="coverall", block=true)]
+[charslot(slot="m",name="avg_003_kalts_1#1$1")]
+[focusout(duration=0.1, type="bg", from=0, to=1)]
+[focusout(duration=0.1, type="char", from=0, to=1)]
+[delay(time=0.5)]
+[playMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.6)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=2, block=true)]
+[Delay(time=0.5)]
+[charslot(slot="m",name="avg_003_kalts_1#1$1",focus="m")]
+[name="Kal'tsit"]Dottore…
+[name="Kal'tsit"]Sei qui, come pensavo…
+[Dialog]
+[charslot(slot="m",name="avg_003_kalts_1#1$1",focus="n")]
+[Decision(options="(Sto malissimo.);(Cos'è successo?);(E adesso dove sono?)", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[charslot(slot="m",name="avg_003_kalts_1#1$1",focus="m")]
+[name="Kal'tsit"]Non hai un bell'aspetto.
+[name="Kal'tsit"]Qui non ho modo di visitarti, Dottore. Cerca di non perdere conoscenza e guardami.
+[name="Kal'tsit"]Hai… ricordato qualcosa?
+[Dialog]
+[charslot]
+Senti le parole severe ma premurose della donna, e ti sforzi di spalancare gli occhi.
+[Dialog]
+[focusout(duration=1.5, type="char", from=1, to=0)]
+[focusout(duration=1.5, type="bg", from=1, to=0, block=true)]
+La vista si schiarisce a poco a poco, e alcune funzioni del corpo si stanno riprendendo.
+Apri lentamente la bocca—
+[Dialog]
+[Decision(options="(Lingua sconosciuta) Kal'tsit…;(Lingua sconosciuta) Dove mi trovo?", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_003_kalts_1#6$1",focus="m")]
+[name="Kal'tsit"]——！
+[Dialog]
+[charslot]
+La coscienza in frantumi si ricompone, i pensieri spezzati ritrovano un ordine, e ora non hai più dubbi: hai i piedi su un terreno solido.
+Ti guardi attorno: è senza dubbio un ambiente che conosci, qui hai trascorso molto tempo.
+E lo sguardo della donna davanti a te si è fatto distante, persino ostile.
+[Dialog]
+[Decision(options="(Lingua sconosciuta) Chi sono…;……;Chi sono?", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Dialog]
+[musicvolume(volume=0.3, fadetime=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[charslot]
+[cameraEffect(effect="Grayscale", keep=true, amount=0.8, fadetime=0)]
+[Image(image="50_i11", screenadapt="coverall", fadetime=0)]
+[Delay(time=0.2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Delay(time=0.5)]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[charslot]
+[cameraEffect(effect="Grayscale", keep=true, amount=0.8, fadetime=0)]
+[Image(image="50_i15",screenadapt="coverall",fadetime=0,block=true)]
+[Delay(time=0.2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Delay(time=0.5)]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[charslot]
+[cameraEffect(effect="Grayscale", keep=true, amount=0.8, fadetime=0)]
+[Image(image="50_i16", screenadapt="coverall", fadetime=0)]
+[Delay(time=0.2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Delay(time=1)]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[image]
+[cameraEffect(effect="Grayscale", keep=true, amount=0, fadetime=0)]
+[Background(image="bg_black",screenadapt="coverall", block=true)]
+[Delay(time=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+Sono Dr. {@nickname} di Rhodes Island.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[charslot]
+[Background(image="bg_corridor",screenadapt="coverall", block=true)]
+[Delay(time=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[musicvolume(volume=0.6, fadetime=1)]
+[Delay(time=0.5)]
+[Dialog]
+[Decision(options="Amiya!;Kal'tsit! Perché siamo su Rhodes Island?", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_003_kalts_1#14$1",focus="m")]
+[name="Kal'tsit"]Tu…
+[name="Kal'tsit"]…A quanto pare, ricordi ancora chi sei.
+[name="Kal'tsit"]Amiya non è con noi. Una cosa è certa: questa non è la vera Rhodes Island.
+[Dialog]
+[charslot(slot="m",name="avg_003_kalts_1#14$1",focus="n")]
+[Decision(options="Abbiamo perso di vista gli altri?;E Logos e W dove sono?", values="1;2")]
+[Predicate(references="1;2")]
+[Dialog]
+[charslot(slot="m",name="avg_003_kalts_1#1$1",focus="m")]
+[name="Kal'tsit"]Da quando sono arrivata qui, ho visto solo te.
+[charslot(slot="m",name="avg_003_kalts_1#14$1",focus="m")]
+[name="Kal'tsit"]Davvero non hai la minima idea di cosa stia succedendo?
+[Dialog]
+[charslot(slot="m",name="avg_003_kalts_1#14$1",focus="n")]
+[Decision(options="Non ci capisco niente.", values="1")]
+[Predicate(references="1")]
+[Dialog]
+[charslot(slot="m",name="avg_003_kalts_1#5$1",focus="m")]
+[name="Kal'tsit"]……
+[Dialog]
+[charslot(slot="m",name="avg_003_kalts_1#5$1",focus="n")]
+[Decision(options="Tu per caso…;…non ti fidi di me?", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_003_kalts_1#6$1",focus="m")]
+[name="Kal'tsit"]…In una situazione simile, una certa cautela è necessaria.
+[charslot(slot="m",name="avg_003_kalts_1#5$1",focus="m")]
+[name="Kal'tsit"]Stai in guardia, Dottore. In ogni caso, dobbiamo andarcene da qui.
+[name="Kal'tsit"]Questo non è un ambiente che conosciamo, e non sappiamo quali imprevisti potremmo incontrare.
+[name="Kal'tsit"]Farò comunque il possibile per proteggerti. Non allontanarti troppo da me.
+[Dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="bg_trainingcom",screenadapt="coverall", block=true)]
+[Delay(time=1)]
+[PlayMusic(key="$wasteland_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[PlaySound(key="$d_avg_arrow_rain", volume=0.6)]
+[PlaySound(key="$d_avg_metallicclick", volume=0.9,delay=0.2)]
+[PlaySound(key="$swordtsing1", volume=0.6,delay=0.4)]
+[Delay(time=1.5)]
+[charslot(slot = "m", name = "char_124_kroos_1#3",focus="m")]
+[name="Kroos"]No… non ce la faccio più…
+[name="Kroos"]Ho consumato pure l'attività fisica del mese prossimo.
+[charslot(slot = "m", name = "char_123_fang_1",focus="m")]
+[name="Fang"]Non si fa così, Kroos!
+[name="Fang"]Questa è un'esercitazione di combattimento, devi trattare la sala d'addestramento come un vero campo di battaglia!
+[charslot(slot = "m", name = "char_122_beagle_1",focus="m")]
+[name="Beagle"]La caposquadra picchia forte…
+[charslot(slot = "m", name = "char_123_fang_1",focus="m")]
+[name="Fang"]Su con la vita, l'istruttore ci ha assegnato ancora un sacco di esercizi.
+[charslot(slot = "m", name = "char_124_kroos_1#3",focus="m")]
+[name="Kroos"]E che problema c'è… tanto l'istruttore non c'è—
+[charslot(slot = "m", name = "char_124_kroos_1#1",focus="m")]
+[name="Kroos"]Ah, è il Dottore!
+[Dialog]
+[charslot]
+[Decision(options="Buongiorno, Kroos.;Siete… tutte qui?", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot = "m", name = "char_123_fang_1",focus="m")]
+[name="Fang"]Kroos!
+[charslot(slot = "m", name = "char_124_kroos_1#1",focus="m")]
+[name="Kroos"]Tranquilla, il Dottore non andrà mai a fare la spia all'istruttore.
+[name="Kroos"]Intanto mi faccio un bel pisolino qui—
+[Dialog]
+[charslot]
+[name="Voce severa"]Mi pare di non avervi assegnato un'esercitazione di mimetismo e infiltrazione, sbaglio?
+[Dialog]
+[charslot(slot = "m", name = "char_123_fang_1",focus="m")]
+[name="Fang"]…Siamo fritte.
+[Dialog]
+[charslot]
+[playsound(key="$d_gen_walk_n", volume=0.6)]
+[charslot(slot = "m", name = "char_014_riope",duration=1)]
+[Delay(time=2)]
+[charslot(slot = "m", name = "char_014_riope",focus="m")]
+[name="Ace"]Squadra A1, tutti sull'attenti!
+[Dialog]
+[charslot]
+[name="Tutta la squadra"]Sissignore!
+[Dialog]
+[charslot(slot = "m", name = "char_014_riope",focus="m")]
+[name="Ace"]Cento giri di corsa attorno al campo, poi cinquanta serie di esercizi fisici. Subito!
+[Dialog]
+[charslot]
+[name="Tutta la squadra"]Sissignore…
+[Dialog]
+[PlaySound(key="$d_avg_soldiersstep",channel="step1",loop=false, volume=0.7)]
+[stopsound(channel="step1",fadetime=4)]
+[Delay(time=2)]
+[charslot(slot = "m", name = "char_014_riope",focus="m")]
+[name="Ace"]Scusa lo spettacolo, Dottore.
+[name="Ace"]Rhodes Island non vede una battaglia da troppo tempo, e queste giovani combattenti si sono un po' rilassate.
+[name="Ace"]Ci penso io a rimetterle in riga.
+[Dialog]
+[charslot(slot = "m", name = "char_014_riope",focus="n")]
+[Decision(options="……", values="1")]
+[Predicate(references="1")]
+[Decision(options="Anche poter mantenere questa pace è una bella cosa…", values="1")]
+[Predicate(references="1")]
+[charslot(slot = "m", name = "char_014_riope",focus="m")]
+[name="Ace"]Certo, ma bisogna anche essere pronti ai pericoli che potrebbero arrivare.
+[name="Ace"]Non preoccuparti, all'addestramento penso io, non devi darti pena.
+[name="Ace"]In questo periodo hai lavorato sodo, Dottore. Va' a riposarti.
+[name="Ace"]Non temere, resteremo tutti qui di guardia.
+[Dialog]
+[PlaySound(key="$d_gen_walk_n",volume=0.6)]
+[charslot(duration=1)]
+[delay(time=2)]
+[Decision(options="Kal'tsit… l'hai visto anche tu?;Sto sognando?", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_003_kalts_1#14$1",focus="m")]
+[name="Kal'tsit"]Ho visto le tue stesse immagini. Esistono davvero, qui.
+[name="Kal'tsit"]Nessun sogno è così nitido, e questo non è nemmeno un tuo ricordo.
+[Dialog]
+[charslot(slot="m",name="avg_003_kalts_1#14$1",focus="n")]
+[Decision(options="Se solo fosse tutto vero…;No, non può essere vero.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_003_kalts_1#1$1",focus="m")]
+[name="Kal'tsit"]Non perdere la lucidità, Dottore.
+[name="Kal'tsit"]Dobbiamo continuare ad andare avanti.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Background(image="bg_bar_1",screenadapt="coverall", block=true)]
+[Delay(time=1)]
+[PlaySound(key="$d_avg_crwddiscuss_inside", volume=0.4, loop=true, channel="a")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[PlaySound(key="$d_avg_coin", volume=1)]
+[Delay(time=1)]
+[StopSound(channel="a", fadetime=1.5)]
+[charslot(slot = "m", name = "avg_npc_245_1#6",duration=0.7)]
+[Delay(time=1)]
+[charslot(slot = "m", name = "avg_npc_245_1#6",focus="m")]
+[name="Outcast"]Che visita rara, Dottore.
+[name="Outcast"]Hai tempo per sederti a bere qualcosa? Stasera tutto quello che si beve lo offro io.
+[Dialog]
+[charslot]
+[Decision(options="Che festa.;Quanta gente!", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot = "m", name = "avg_npc_249_1$1",focus="m")]
+[name="Touch"]Non te lo ricordi, Dottore? Oggi c'è la festa per il pensionamento di Outcast.
+[charslot(slot = "m", name = "avg_npc_252",focus="m")]
+[name="Sharp"]Alla nostra stimatissima veterana!
+[Dialog]
+[charslot]
+[PlaySound(key="$clink")]
+[PlaySound(key="$clink", loop=false, channel="1",delay=0.04)]
+[PlaySound(key="$clink", loop=false, channel="2",delay=0.06)]
+[PlaySound(key="$clink", loop=false, channel="3",delay=0.08)]
+[Delay(time=1)]
+[charslot(slot = "m", name = "avg_npc_245_1#6",focus="m")]
+[name="Outcast"]Piantala, Sharp, non sei mica tanto più giovane di me.
+[Dialog]
+[charslot]
+[Decision(options="Grazie per tutto quello che hai fatto per Rhodes Island, Outcast.;Buona pensione.", values="1;2")]
+[Predicate(references="1;2")]
+[Dialog]
+[charslot(slot = "m", name = "avg_npc_095",focus="m")]
+[name="Pith"]Ricorderemo le tue imprese e la tua mira impeccabile. Alla tua.
+[charslot(slot = "m", name = "char_017_homura_3#10",focus="m")]
+[name="Blaze"]Se ne va anche Outcast…
+[name="Blaze"]D'ora in poi non ci sarà più nessuno a farmi compagnia… hic… a bere nelle sere del fine settimana…
+[charslot(slot = "m", name = "avg_npc_245_1#6",focus="m")]
+[name="Outcast"]Ehi, vado solo in pensione. Neanche le veglie funebri di Laterano sono così strappalacrime.
+[name="Outcast"]E poi, anche se stanotte mi ubriacassi e domattina non mi svegliassi più, la mia vita è stata già abbastanza piena.
+[name="Outcast"]Il tempo passato con tutti voi è il mio tesoro più prezioso. Porterò questi ricordi nella tomba, insieme al mio fucile custode.
+[name="Outcast"]Solo che d'ora in poi il compito di insegnare a sparare ai giovani passa a Rangers.
+[charslot(slot = "m", name = "char_017_homura_3#7",focus="m")]
+[name="Blaze"]Sei ubriaca, Outcast. Lui usa il fucile, come fa a insegnare… hic… la balestra dei Sankta?
+[charslot(slot = "m", name = "avg_npc_095",focus="m")]
+[name="Pith"]Bevi meno, che stai già dicendo sciocchezze.
+[charslot(slot = "m", name = "avg_npc_245_1#6",focus="m")]
+[name="Outcast"]In fondo è sempre questione di tenere un occhio aperto e uno chiuso, non c'è tutta questa differenza.
+[Dialog]
+[charslot(slot = "m", name = "avg_npc_245_1#6",focus="n")]
+[PlaySound(key="$bottlebroken", volume=0.6)]
+[Delay(time=1)]
+[charslot(slot = "m", name = "avg_npc_245_1#1",focus="m")]
+[name="Outcast"]Oh, stasera al bar non ci siamo solo noi.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Background(image="bg_bar_1",screenadapt="coverall", block=true)]
+[charslot(slot="m",name="avg_155_tiger_1#9$1")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=0.5)]
+[charslot(slot="m",name="avg_155_tiger_1#9$1",focus="m")]
+[name="Indra"]Fa' sul serio, Dagda!
+[name="Indra"]Fammi vedere quanto pesa il pugno di un Cavaliere della Torre appena investito!
+[charslot(slot = "m", name = "avg_npc_396_1#3$1",focus="m")]
+[name="Dagda"]…Te la sei cercata.
+[Dialog]
+[playsound(key="$d_avg_clnchfst")]
+[PlaySound(key="$d_avg_clothmovementsp",volume=0.8,delay=0.5)]
+[Delay(time=0.5)]
+[charslot(duration=0.5)]
+[Delay(time=1)]
+[charslot(slot="m",name="avg_npc_863_1#3$1",focus="m")]
+[name="Baird"]Ehi! Questa non è una palestra di pugilato, siamo ospiti di Rhodes Island, non esagerate!
+[Dialog]
+[charslot]
+[PlaySound(key="$d_avg_punch")]
+[PlaySound(key="$fightgeneral",volume=0.8,delay=0.4)]
+[PlaySound(key="$d_avg_glassbroken", volume=0.6,delay=0.5)]
+[CameraShake(duration=1, xstrength=40, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Delay(time=2)]
+[charslot(slot="m",name="avg_npc_397_1#8$1",focus="m")]
+[name="Allerdale"]Anch'io ci sono passato.
+[charslot(slot="m",name="avg_npc_407_1#3$1",focus="m")]
+[name="Vina"]Ora che sei ufficialmente un Cavaliere a vapore, taglierai i ponti con noi teppisti di strada?
+[charslot(slot="m",name="avg_npc_397_1#8$1",focus="m")]
+[name="Allerdale"]Non prendermi in giro… Hai davvero deciso, Vina?
+[charslot(slot="m",name="avg_npc_407_1#3$1",focus="m")]
+[name="Vina"]Non c'è niente su cui esitare. I giorni passati nel distretto di Norport sono stati i più felici della mia vita, non ho motivo di tornare in quel palazzo.
+[name="Vina"]Alexandrina Vina Victoria è una discendente della famiglia reale, ma anche una comune, fiera cittadina di Victoria.
+[name="Vina"]Allerdale, d'ora in poi tu sarai un fiero Cavaliere a vapore, e io la fiera “Siege”.
+[name="Vina"]Credo che la vita che facciamo adesso sia la soluzione migliore.
+[charslot(slot="m",name="avg_npc_397_1#2$1",focus="m")]
+[name="Allerdale"]Una vita in pace è un bene prezioso.
+[charslot(slot="m",name="avg_npc_407_1#3$1",focus="m")]
+[name="Vina"]Alla vita.
+[charslot(slot="m",name="avg_npc_397_1#8$1",focus="m")]
+[name="Allerdale"]A Victoria.
+[Dialog]
+[charslot]
+[PlaySound(key="$clink")]
+[Delay(time=1)]
+[charslot(slot="m",name="avg_npc_407_1#3$1",focus="m")]
+[name="Vina"]Quando ne avrai voglia, andiamocene un po' in giro. Che ne dici, per esempio, di andare a tirare sassi alle finestre dei duchi?
+[Dialog]
+[charslot]
+[Decision(options="Che bello.;……;Non è vero.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_003_kalts_1#1$1",focus="m")]
+[name="Kal'tsit"]Ricordi ancora ognuno di loro, e ti dispiace sinceramente per quello che hanno passato.
+[name="Kal'tsit"]Altrimenti non vedresti queste immagini.
+[Predicate(references="2")]
+[charslot(slot="m",name="avg_003_kalts_1#1$1",focus="m")]
+[name="Kal'tsit"]Come ti senti adesso, Dottore?
+[name="Kal'tsit"]Sollievo, confusione o rabbia?
+[Predicate(references="3")]
+[charslot(slot="m",name="avg_003_kalts_1#1$1",focus="m")]
+[name="Kal'tsit"]Sono tutte immagini che il tuo subconscio desidera vedere.
+[name="Kal'tsit"]Vorresti che fosse tutto vero, giusto?
+[Predicate(references="1;2;3")]
+[Dialog]
+[charslot(slot="m",name="avg_003_kalts_1#1$1",focus="n")]
+[Decision(options="Chi altro incontrerò qui?", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_003_kalts_1#1$1",focus="m")]
+[name="Kal'tsit"]Solo tu puoi saperlo.
+[name="Kal'tsit"]Andiamo avanti, Dottore.
+[name="Kal'tsit"]Qualunque cosa tu veda, affrontala e superala.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Background(image="bg_corridor",screenadapt="coverall", block=true)]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[charslot(slot="m",name="avg_npc_078#2",duration=0.7)]
+[Delay(time=1)]
+[charslot(slot="m",name="avg_npc_078#2",focus="m")]
+[name="Talulah"]Dottore, quanto tempo! Sono tornata.
+[Dialog]
+[charslot(slot="m",name="avg_npc_078#2",focus="n")]
+[Decision(options="……;…Talulah?", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_npc_078#2",focus="m")]
+[name="Talulah"]Ahah, non ci vediamo da un po' e già non mi riconosci?
+[name="Talulah"]Fondare un centro di cura per infetti nel nord di Ursus mi è costato parecchia fatica.
+[name="Talulah"]Per fortuna gli operai della città ci hanno sostenuto, e il signore locale ha dovuto cedere: abbiamo ottenuto tutta la terra che ci serviva.
+[Dialog]
+[charslot(slot="m",name="avg_npc_078#2",focus="n")]
+[Decision(options="Reunion non esiste più…", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_npc_078#2",focus="m")]
+[name="Talulah"]Dottore, stai scherzando di nuovo, o hai ancora sonno?
+[name="Talulah"]Se Reunion non esistesse, chi collaborerebbe con Rhodes Island per curare gli infetti in Ursus?
+[Dialog]
+[charslot(slot="m",name="avg_npc_078#2",focus="n")]
+[Decision(options="E Kashchey?", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_npc_078#2",focus="m")]
+[name="Talulah"]Perché tiri fuori all'improvviso quel “Serpente Nero” morto e sepolto?
+[name="Talulah"]Vuoi che ti ringrazi di nuovo? E va bene. Dopotutto, è stata Rhodes Island ad aiutare me e Ursus a liberarci per sempre di quel flagello, dando un buon inizio al futuro di innumerevoli persone.
+[Dialog]
+[charslot(duration=0.5)]
+[musicvolume(volume=0, fadetime=1)]
+[Delay(time=1)]
+[name="Voce gelida"]Dottore.
+[Dialog]
+[Decision(options="No…;(Non voltarti.)", values="1;2")]
+[Predicate(references="1;2")]
+[PlaySound(key="$d_avg_walk_stage", volume=1,loop="false", channel="fwalk")]
+[stopsound(fadetime=2, channel="fwalk")]
+[charslot(slot="m",name="avg_1505_frstar_1#1$1",duration=1)]
+[Delay(time=2)]
+[musicvolume(volume=0.6, fadetime=1)]
+[charslot(slot="m",name="avg_1505_frstar_1#1$1",focus="m")]
+[name="FrostNova"]Dottore?
+[Dialog]
+[charslot]
+[Decision(options="………………", values="1")]
+[Predicate(references="1")]
+[Decision(options="FrostNova…", values="1")]
+[Predicate(references="1")]
+[Decision(options="Tu non dovresti essere qui.", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_1505_frstar_1#1$1",focus="m")]
+[name="FrostNova"]…Perché?
+[name="FrostNova"]Non mi avevi detto di venire subito a fare rapporto, una volta finita la missione?
+[Dialog]
+[charslot(slot="m",name="avg_1505_frstar_1#1$1",focus="n")]
+[Decision(options="Una missione… di Rhodes Island?", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_1505_frstar_1#1$1",focus="m")]
+[name="FrostNova"]Certo che è una missione di Rhodes Island. Io faccio parte di Rhodes Island da sempre.
+[Dialog]
+[charslot(slot="m",name="avg_1505_frstar_1#1$1",focus="n")]
+[Decision(options="……", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_1505_frstar_1#1$1",focus="m")]
+[name="FrostNova"]Hai un'aria strana. Sono troppo vicina, ti faccio sentire freddo?
+[stopmusic(fadetime=2)]
+[Dialog]
+[charslot]
+[Decision(options="Non è così.;Non è così…;Non è così!!", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Dialog]
+[PlaySound(key="$d_avg_dreambroken", volume=1)]
+[PlaySound(key="$d_avg_phntsmglsbrek", volume=1,delay=3)]
+[focusout(duration=3, type="bg", from=0, to=1, block=false)]
+[delay(time=3)]
+[CameraShake(duration=2, xstrength=40,ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Background(image="50_g14_rhodescorridor_ex",screenadapt="coverall", block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=3, block=true)]
+[focusout(duration=2, type="bg", from=1, to=0, block=true)]
+[PlayMusic(intro="$ponder_intro", key="$ponder_loop", volume=0.6)]
+[delay(time=2)]
+Una dopo l'altra, quelle persone piene di vita perdono il loro vero aspetto e diventano ombre nere e indistinte.
+Non sembrano pericolose: si limitano a vagare lentamente attorno a te.
+[Dialog]
+[Decision(options="Kal'tsit… cosa sono queste?", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_003_kalts_1#5$1",focus="m")]
+[name="Kal'tsit"]Non è un'illusione, né un sogno. In un certo senso, anche tutto questo esiste davvero.
+[name="Kal'tsit"]Esiste nella tua immaginazione: sono le persone e le vicende che hai incontrato in passato, trasformate in visioni in cui tutto va come avresti voluto.
+[Dialog]
+[charslot(slot="m",name="avg_003_kalts_1#5$1",focus="n")]
+[Decision(options="È un insulto a tutto ciò che abbiamo vissuto.;Come fai a restare così calma?", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_003_kalts_1#5$1",focus="m")]
+[name="Kal'tsit"]Queste immagini toccano me quanto te, Dottore.
+[name="Kal'tsit"]Ma alla fine sono immagini create da te.
+[name="Kal'tsit"]È l'Originium ad aver “copiato” queste scene, secondo i desideri nascosti nel profondo del tuo subconscio e la voglia di rimediare a certi rimpianti.
+[charslot(slot="m",name="avg_003_kalts_1#1$1",focus="m")]
+[name="Kal'tsit"]Ricordi ancora intensamente tutto ciò che hai vissuto con Rhodes Island, eppure quella bella menzogna non è riuscita a ingannarti.
+[name="Kal'tsit"]Solo ora posso esserne certa: chi ho davanti è ancora il Dottore di Rhodes Island.
+[Dialog]
+[charslot]
+[Decision(options="L'Originium? Può fare una cosa del genere?;Perché segue i miei desideri?", values="1;2")]
+[Predicate(references="1;2")]
+[Dialog]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.7, block=true)]
+[delay(time=0.5)]
+[Subtitle(text="<color=#000000>Ogni tuo desiderio, io posso esaudirlo.</color>", x=300, y=350, alignment="center", size=24, delay=0.04, width=700)]
+[subtitle]
+[delay(time=0.5)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.7, block=true)]
+[delay(time=1)]
+[Dialog]
+[Decision(options="Pries… tess…", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_003_kalts_1#6$1",focus="m")]
+[name="Kal'tsit"]Allora hai già…
+[charslot(slot="m",name="avg_003_kalts_1#1$1",focus="m")]
+[name="Kal'tsit"]Dottore, te l'ho già detto: gli enigmi che ti riguardano non possono esserti svelati da altri, puoi risolverli solo da te.
+[name="Kal'tsit"]Forse ora quel traguardo è molto vicino.
+[Dialog]
+[charslot(slot="m",name="avg_003_kalts_1#1$1",focus="n")]
+[Decision(options="Se tutto questo nasce dai miei desideri, allora tu…;Almeno su una cosa non ho dubbi: tu non sei come ti immaginerei io.", values="1;2")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_003_kalts_1#1$1",focus="m")]
+[name="Kal'tsit"]Pensavo che il tempo trascorso insieme bastasse a farti giudicare correttamente.
+[Predicate(references="2")]
+[charslot(slot="m",name="avg_003_kalts_1#1$1",focus="m")]
+[name="Kal'tsit"]E spero che a farti arrivare a questa conclusione sia la ragione, e non altro.
+[Predicate(references="1;2")]
+[Dialog]
+[charslot(slot="m",name="avg_003_kalts_1#1$1",focus="n")]
+[Decision(options="Se queste immagini servono a rimediare ai rimpianti…", values="1")]
+[Predicate(references="1")]
+[Decision(options="Qui incontrerò Theresa?", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_003_kalts_1#14$1",focus="m")]
+[name="Kal'tsit"]Non so con certezza dove si trovi Theresa, né cosa stia facendo.
+[name="Kal'tsit"]Ma il luogo in cui ci troviamo ha sicuramente a che fare con lei.
+[Dialog]
+[charslot]
+[stopmusic(fadetime=1.5)]
+[name="Voce gentile"]Dottore.
+[Dialog]
+[Decision(options="——！", values="1")]
+[Predicate(references="1")]
+[PlayMusic(key="$calm_loop", volume=0.6)]
+[charslot(slot="m",name="avg_1037_amiya3_1#8$1",duration=1)]
+[delay(time=1.5)]
+[Dialog]
+[charslot(slot="m",name="avg_1037_amiya3_1#8$1",focus="n")]
+[Decision(options="Amiya!", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_1037_amiya3_1#8$1",focus="m")]
+[name="Amiya"]Dottore, dottoressa Kal'tsit. Che sollievo trovarvi qui!
+[Dialog]
+[charslot(slot="m",name="avg_1037_amiya3_1#8$1",focus="n")]
+[Decision(options="(Esitare);(Farsi avanti senza esitare)", values="1;2")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_1037_amiya3_1#8$1",focus="m")]
+[name="Amiya"]Non temere, Dottore, sono Amiya, quella vera.
+[Predicate(references="2")]
+[charslot(slot="m",name="avg_1037_amiya3_1#9$1",focus="m")]
+[name="Amiya"]Snif… Dottore, non ho fatto che cercarti.
+[Predicate(references="1;2")]
+[Dialog]
+[charslot(slot="m",focus="n")]
+[Decision(options="Sembri un po' diversa.;Questo vestito è…?", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_1037_amiya3_1#1$1",focus="m")]
+[name="Amiya"]È il vestito che mi ha lasciato la signorina Theresa.
+[Dialog]
+[charslot(slot="m",name="avg_1037_amiya3_1#1$1",focus="n")]
+[Decision(options="Allora è davvero qui?", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_1037_amiya3_1#1$1",focus="m")]
+[name="Amiya"]Non l'ho vista. E su questa “Rhodes Island” non sento la sua presenza.
+[Dialog]
+[charslot(slot="m",name="avg_1037_amiya3_1#1$1",focus="n")]
+[Decision(options="Non ti è successo niente di pericoloso, vero?", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_1037_amiya3_1#8$1",focus="m")]
+[name="Amiya"]Sto bene.
+[charslot(slot="m",name="avg_1037_amiya3_1#1$1",focus="m")]
+[multiline(name="Amiya")]Tanti ricordi sono fluiti verso di me…
+[charslot(slot="m",name="avg_1037_amiya3_1#7$1",focus="m")]
+[multiline(name="Amiya")]Mh, non solo ricordi, anche emozioni, di ogni genere, emozioni intense.
+[name="Amiya"]Credo che le persone che abbiamo visto siano vive davvero.
+[charslot(slot="m",name="avg_1037_amiya3_1#2$1",focus="m")]
+[name="Amiya"]Ma questa forma di “vita” mi rende… triste.
+[charslot(slot="m",name="avg_1037_amiya3_1#8$1",focus="m")]
+[name="Amiya"]Attraversando questo corridoio e trovando te, ho capito.
+[name="Amiya"]Dottore, le emozioni che ho toccato hanno tutte la stessa origine.
+[Dialog]
+[charslot(slot="m",name="avg_1037_amiya3_1#8$1",focus="n")]
+[Decision(options="…Io.", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_1037_amiya3_1#8$1",focus="m")]
+[name="Amiya"]Sì.
+[Dialog]
+[PlaySound(key="$d_avg_cloakmovement", volume=1)]
+[Delay(time=1)]
+[charslot(slot="m",name="avg_1037_amiya3_1#8$1",focus="m")]
+[name="Amiya"]Sono riuscita a… “toccarti”, Dottore. Prima non mi era mai capitato…
+[charslot(slot="m",name="avg_1037_amiya3_1#8$1",focus="n")]
+La ragazza ti prende la mano, come ha sempre fatto, ma forse con più cautela e più forza.
+[charslot(slot="m",name="avg_1037_amiya3_1#8$1",focus="m")]
+[name="Amiya"]Lo so. Rispetto al passato, nel Dottore sono cambiate tante cose.
+[name="Amiya"]Ma abbiamo vissuto così tanto insieme che ne sono ancora più sicura… davanti a me c'è sempre stata la persona di cui mi fido di più: tu.
+[charslot(slot="m",name="avg_1037_amiya3_1#9$1",focus="m")]
+[name="Amiya"]I ricordi possono anche ingannare, ma le emozioni non possono mai mentire.
+[charslot(slot="m",name="avg_1037_amiya3_1#8$1",focus="m")]
+[name="Amiya"]Ci sono ancora tante cose… che forse adesso non riesco a capire. Alcune domande, forse, avranno una risposta solo quando rivedremo la signorina Theresa.
+[name="Amiya"]Qualunque cosa succeda tra poco, per quanto triste possa essere la fine che ci aspetta…
+[name="Amiya"]Dottore, starai dalla mia parte, vero?
+[Dialog]
+[charslot(slot="m",name="avg_1037_amiya3_1#8$1",focus="n")]
+[Decision(options="Sì, ci sarò.", values="1")]
+[Predicate(references="1")]
+[Decision(options="Sono Dr. {@nickname} di Rhodes Island.", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_1037_amiya3_1#11$1",focus="m")]
+[name="Amiya"]Mh… va bene, per ora mi basta così.
+[name="Amiya"]Allora andiamo prima a cercare la signorina Theresa.
+[charslot(slot="m",name="avg_003_kalts_1#14$1",focus="m")]
+[name="Kal'tsit"]Prima troviamo un modo per andarcene da qui.
+[name="Kal'tsit"]La risposta non è qui.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Background(image="50_g11_rhodesdeck_ex",screenadapt="coverall", block=true)]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[charslot(slot="m",name="avg_4133_logos_1#1$1",duration=0.7)]
+[Delay(time=1)]
+[charslot(slot="m",name="avg_4133_logos_1#1$1",focus="m")]
+[name="Logos"]Benché non sia opera di illusioni, cielo e terra, vita e morte…
+[charslot(slot="m",name="avg_4133_logos_1#12$1",focus="m")]
+[name="Logos"]…non vi è nulla che non sia falso.
+[Dialog]
+[charslot]
+[charslot(slot="m",name="avg_1035_wisdel_1#1$2",duration=0.7)]
+[Delay(time=1)]
+[charslot(slot="m",name="avg_1035_wisdel_1#11$2",focus="m")]
+[name="W"]Heh, quindi anche uscendo da quella soffocante galleria di falsi, si finisce solo a girare in tondo su un palcoscenico più grande?
+[name="W"]Chi ci ha appeso questo sipario? Il gusto lascia parecchio a desiderare.
+[Dialog]
+[charslot(slot="m",name="avg_1035_wisdel_1#11$2",focus="n")]
+[PlaySound(key="$d_avg_footstep_stonestep",volume=1,channel="step1",loop=false)]
+[PlaySound(key="$d_avg_walk_stage",volume=1,channel="step2",loop=false)]
+[PlaySound(key="$d_gen_walk_n",volume=0.6,channel="step3",loop=false)]
+[stopsound(channel="step1",fadetime=2.5)]
+[stopsound(channel="step2",fadetime=2.5)]
+[stopsound(channel="step3",fadetime=2.5)]
+[Delay(time=1.5)]
+[charslot(slot="m",name="avg_1035_wisdel_1#1$2",focus="m")]
+[name="W"]Oh, finalmente entrano in scena le star.
+[name="W"]Vecchiaccia, su, metti in moto quel tuo cervello che sa tutto e rispondi prima alla domanda più importante—
+[charslot(slot="m",name="avg_1035_wisdel_1#14$2",focus="m")]
+[name="W"]Noi. Adesso. Dove diavolo. Siamo?
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[verticalbg(imagegroup="50_g22_1/50_g22_2", solidwidth=1280, solidheight="1512/1512",y=1905)]
+[largebgtween(duration =20,yFrom =560, yTo =860, block = false)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=4, block=true)]
+[Delay(time=10)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[verticalbg(imagegroup="50_g22_1/50_g22_2", solidwidth=1280, solidheight="1512/1512",y=1905)]
+[largebgtween(duration =20,yFrom =1660, yTo =1890, block = false)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=4, block=true)]
+[Delay(time=10)]
+Una barchetta va alla deriva su un oceano dorato sconfinato.
+[name="Kal'tsit"]Questo è l'interno dell'“Originium”.
+[name="Kal'tsit"]All'interno dell'“Originium” esiste un “universo”.
+[Dialog]
+[delay(time=2)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[largebg]
+[stopmusic(fadetime=2)]

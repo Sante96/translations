@@ -1,0 +1,443 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[stopmusic]
+[Dialog]
+[Background(image="50_g18_originiumcave",screenadapt="coverall")]
+[Delay(time=1)]
+[PlayMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=2)]
+[playsound(key="$d_avg_boneflute_low",volume=0.5)]
+[Delay(time=0.5)]
+[charslot(slot="m",name="avg_npc_394_1#2$1",duration=1.5)]
+[Delay(time=2)]
+[name="Amiya"]…Un rintocco funebre.
+[name="Amiya"]È… il fischietto d'osso del signor Logos.
+[Dialog]
+[charslot(slot="m",name="avg_npc_394_1#2$1",focus="none")]
+[Decision(options="Un fischietto d'osso…;…Per chi suona?", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_npc_394_1#11$1",focus="m")]
+[name="Amiya"]……
+[Dialog]
+[charslot(slot="m",name="avg_npc_394_1#11$1",focus="none")]
+[Decision(options="Amiya…", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_npc_394_1#17$1",focus="m")]
+[name="Amiya"]Sto bene, Dottore.
+[charslot(slot="m",name="avg_npc_394_1#11$1",focus="m")]
+[name="Amiya"]È solo che mi sono tornate in mente… tantissime cose.
+[name="Amiya"]Prima, a Rhodes Island, capitava di rado di vedere il signor Logos comportarsi da Signore delle Banshee.
+[name="Amiya"]Diceva sempre di non essere diverso dal signor Scout o dal signor Misery: solo un operatore sarkaz che crede negli ideali di Rhodes Island.
+[charslot(slot="m",name="avg_npc_394_1#2$1",focus="m")]
+[name="Amiya"]Per questo… il giorno della partenza, quando ho visto il signor Logos con indosso le vesti della sua Corte…
+[name="Amiya"]Nei suoi occhi ho sentito una grande determinazione…
+[charslot(slot="m",name="avg_npc_394_1#11$1",focus="m")]
+[name="Amiya"]E anche… tristezza.
+[Dialog]
+[stopmusic(fadetime=1.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="50_g1_originiumcanyon",screenadapt="coverall")]
+[Delay(time=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=0.5)]
+[PlaySound(key="$fireburst", volume=0.6)]
+[PlaySound(key="$d_gen_thunders_amb", volume=1)]
+[CameraShake(duration=2, xstrength=20, ystrength=20, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.03, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.5, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.03, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.5, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.03, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.5, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[charslot(slot="m",name="avg_4133_logos_1#10$1",duration=1.5)]
+[Delay(time=2)]
+[name="Logos"]……
+[Dialog]
+[PlaySound(key="$bodyfalldown1", volume=1)]
+[charslot(duration=1.5)]
+[Delay(time=2)]
+Il fischietto d'osso è in frantumi, la penna d'osso spezzata, e dagli angoli delle sue labbra colano sottili rivoli di sangue.
+[PlayMusic(intro="$dignified_intro", key="$dignified_loop", volume=0.6)]
+[charslot(slot="m",name="avg_npc_1339_1#1$1")]
+[name="Nezzsalem"]Non puoi più lanciare alcun incantesimo.
+[name="Nezzsalem"]Ti sei spinto al limite, hai bruciato tutto il sangue che avevi in corpo per suonare questo fischietto… solo per fermarmi un istante.
+[name="Nezzsalem"]Aefanyl…
+[name="Nezzsalem"]Come guerriero, ti sei dimostrato all'altezza.
+[Dialog]
+[charslot]
+Il Re dei Nachzehrer spalanca le braccia.
+Le bandiere a brandelli che lo ricoprono si sollevano, come se rivivessero le innumerevoli guerre che i Sarkaz hanno combattuto.
+Il sangue e la carne putrida che cadono dalle sue ferite, nuove e vecchie, nutrono il campo di battaglia. Nuovi rami spuntano dal terreno e riparano i corpi dei guerrieri feriti dagli incantesimi.
+Tutti i membri caduti del “Sudario” si rialzano.
+[Dialog]
+[playsound(key="$a_bat_buildingshaking_1",volume=1,channel="2")]
+[playsound(key="$d_avg_darkwhisper",volume=1,channel="1")]
+[charslot(slot="l",name="avg_npc_1331_1#1$1",duration=1.5)]
+[charslot(slot="r",name="avg_npc_1331_1#1$1",duration=1.5)]
+[CameraShake(duration=3, xstrength=10, ystrength=10, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Delay(time=3.5)]
+[charslot]
+[charslot(slot="m",name="avg_npc_1339_1#1$1")]
+[name="Nezzsalem"]Ma il tuo nemico non è certo una persona in particolare, né un pugno di persone.
+[name="Nezzsalem"]Tra i Sarkaz, e perfino nelle Corti, non sono mai mancati i riformatori. Alla fine hanno sempre fallito. Proprio come Theresa, a suo tempo.
+[name="Nezzsalem"]La guerra è un macigno, e i Sarkaz sono destinati a restare in fondo all'abisso. Il masso cadrà ancora, una volta dopo l'altra, per sempre.
+[name="Nezzsalem"]E tu…
+[name="Nezzsalem"]Ti sei guadagnato il rispetto dei Nachzehrer. Ora sarò io a concederti la morte.
+[Dialog]
+[charslot(duration=1.5)]
+[Delay(time=1.5)]
+Il Nachzehrer avanza lento sulla nebbia putrida, verso il giovane Banshee.
+[Dialog]
+[bgeffect(name="$eb_dim_closeeye",layer=1)]
+[Delay(time=1.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[PlaySound(key="$d_avg_cnstrctnck", volume=1)]
+[charslot(slot="m",name="avg_npc_1339_1#1$1",posfrom="0,-120",posto="0,-120")]
+[charslot(slot="m",action="zoom",poszoom="0.5,0.65",scale=2,focus="all")]
+[Delay(time=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[CameraShake(duration=2.5,xstrength=10, ystrength=10, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_avg_magicscreen", volume=1,channel="1")]
+[Blocker(a=0.5, r=0, g=0, b=0, fadetime=2.5, block=true)]
+[Delay(time=1)]
+[bgeffect]
+[name="Logos"]“Recidi.”
+[Dialog]
+[Blocker(a=0.5, r=0, g=0, b=0, fadetime=0, block=true)]
+[PlaySound(key="$d_avg_magic_5", volume=1)]
+[Blocker(a=1, r=1, g=1, b=1, fadetime=0.03, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1.5, block=true)]
+Il Banshee pronuncia l'ultima formula con una voce quasi impercettibile; le parole affilate prendono la forma di una lama tangibile, e lui la stringe in pugno—
+[Dialog]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Effect(name="$e_bladeline_01_large",x =-162.12, y =42.4,rox =8.6, roy =-47, roz =29.2, layer = 1)]
+[CameraShake(duration=1, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.03, block=true)]
+[PlaySound(key="$e_skill_skulsrsword", volume=1)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=1.5, block=true)]
+[delay(time=0.5)]
+—e mozza il braccio destro del Re dei Nachzehrer.
+[Dialog]
+[PlaySound(key="$d_avg_darkwhisper", volume=1)]
+[charslot(slot="m",posfrom="0,-120",posto="0,0",duration=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[PlaySound(key="$bodyfalldown1", volume=1,channel="1")]
+[charslot]
+[name="Nezzsalem"]Questa è… la scherma di Theresis—
+[Dialog]
+[Delay(time=0.5)]
+[PlaySound(key="$d_avg_explosion_stone", volume=1,channel="1")]
+[PlaySound(key="$d_avg_punch", volume=1,channel="2")]
+[delay(time=1.5)]
+Un colpo di Arti che concentra tutta la potenza del Re dei Nachzehrer centra Logos in pieno petto.
+Il suo corpo precipita dalla rupe.
+[Dialog]
+[Delay(time=1.5)]
+[stopmusic(fadetime=1.5)]
+[PlaySound(key="$d_avg_jump_water", volume=1)]
+[Background(image="49_g12_diving",screenadapt="coverall")]
+[Delay(time=2)]
+[PlaySound(key="$d_avg_underwateramb", volume=1,loop=true,channel="1")]
+[BackgroundTween(xScaleFrom=1.3, yScaleFrom=1.3, xScaleTo=1, yScaleTo=1,duration=50, block=false,screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=0.5)]
+Il suolo di Originium si sgretola con un boato.
+Logos immagina quella nave familiare che schiaccia montagne e sponde di fiumi: anche i suoi cingoli farebbero un rombo simile.
+Ricorda la prima volta che salì a bordo di Rhodes Island, con Theresa al suo fianco sul ponte. Theresa guardava Kazdel, e lui ascoltava attento i lamenti portati dal vento.
+Ricorda Mechanist, curvo ad armeggiare con i pezzi, che sgridava Closure perché sprecava materiale. Outcast e Blaze scommettevano su quanto sarebbe durata la ramanzina, finché un braccio meccanico non strappò il cappello di testa a Outcast.
+Ricorda la mano insanguinata di Ace, posata sullo scudo e accanto al boccale. Il palmo di Scout era un po' più freddo, quasi alla temperatura della sua balestra: stringendogli la mano o battendogli il cinque, li distingueva senza bisogno di guardare.
+Ricorda il Dottore e Amiya che si davano la buonanotte in corridoio, e Amiya che all'improvviso lo fermava per chiedergli se fosse pronto a venire a Londinium.
+Ricorda la dottoressa Kal'tsit che prendeva Amiya per mano e la portava in mezzo a loro—
+“Theresa non c'è più. D'ora in poi, sarà Amiya la leader di Rhodes Island.”
+Logos continua a precipitare—
+Finché l'acqua gelida non gli si chiude sopra la testa.
+Ricorda sé stesso, molti anni fa.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopsound(channel="1",fadetime=1.5)]
+[charslot]
+[delay(time=1)]
+[bgEffect(name="$eb_sunlight_01", layer = 1)]
+[image(image="50_i07",screenadapt="coverall",xScale=1.1, yScale=1.1,y=30)]
+[ImageTween(xScaleFrom=1.1, yScaleFrom=1.1, xScaleTo=1, yScaleTo=1, duration=30,yTo=0)]
+[PlayMusic(key="$calm_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[delay(time=1)]
+[name="Laqeramaline"]Hai già deciso.
+[name="Aefanyl"]Sì.
+[name="Aefanyl"]Resterò a Rhodes Island, e viaggerò per la terra insieme a quella nave.
+[name="Laqeramaline"]Theresa… non c'è più.
+[name="Laqeramaline"]L'ideale di Babel…
+[name="Aefanyl"]…vive ancora.
+[name="Aefanyl"]Sua Altezza ha già scelto un'erede. È ancora piccola, ma nei suoi occhi brucia un fuoco che conosco, quello di chi insegue un ideale.
+[name="Aefanyl"]E non resto a Rhodes Island soltanto per lei.
+[name="Aefanyl"]La ricerca di Sua Altezza non è finita, e non deve finire così. Finché la risposta sul futuro dei Sarkaz si troverà altrove, continuerò a mettermi in viaggio.
+[name="Aefanyl"]Questo significa che forse per molto tempo non tornerò nella Convallis.
+[name="Laqeramaline"]Ti senti in colpa… perché non puoi restare accanto a noi?
+[name="Aefanyl"]Fuori dalla Convallis non agirò come signore della Corte.
+[name="Aefanyl"]Ma molti continueranno a vedere nella mia volontà la volontà della Corte. Per questo potrebbero nutrire ostilità verso le Banshee, e io… temo che non potrò ripararvi da nessuna tempesta che venga da fuori della valle.
+[name="Laqeramaline"]Se qualche vecchio amico vorrà farmi visita, gli riserverò di sicuro una calorosa accoglienza.
+[name="Aefanyl"]Certo. Non oserei mai dubitare della passata Signora della Convallis delle Banshee…
+[name="Laqeramaline"]Anch'io e le mie sorelle siamo in pensiero per te.
+[name="Aefanyl"]……
+[name="Laqeramaline"]Perciò porta con te il nostro affetto e la nostra nostalgia.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=1, g=1, b=1, fadetime=2, block=true)]
+[charslot]
+[bgEffect]
+[Background(image="49_g12_diving",screenadapt="coverall")]
+[delay(time=1)]
+[image]
+[PlaySound(key="$d_avg_underwateramb", volume=1,loop=true,channel="1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[delay(time=1)]
+Il canto delle Banshee avvolge il giovane Signore delle Banshee.
+L'acqua si fa tiepida e, come tante mani, trattiene con dolcezza chi sta precipitando.
+Logos apre gli occhi.
+Gli sembra di vedere sua madre, e le figure di tanti suoi cari.
+“Aefanyl, il riflesso più bello della Convallis, il canto più toccante… noi dobbiamo restare qui, a guardarti partire…”
+“Ma ovunque andrai, la nostra benedizione sarà con te.”
+[name="Logos"]……
+[Dialog]
+[charslot(slot="m",name="avg_npc_1334_1#1$1",bstart=0.3,bend=0.8,duration=1.5)]
+[Delay(time=2.5)]
+[name="？？？"]Aefanyl, resisti.
+[name="？？？"]Siamo qui accanto a te… siamo sempre state con te.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[PlaySound(key="$d_avg_magic_2")]
+[Blocker(a=0.4, r=1, g=1, b=0, fadetime=0.05, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[Delay(time=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[PlaySound(key="$d_avg_magic_2")]
+[Blocker(a=0.4, r=1, g=1, b=0, fadetime=0.05, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[Delay(time=0.5)]
+[charslot]
+Il potere degli incantesimi fluisce lentamente in ogni fibra del corpo di Logos.
+Schiude di nuovo le labbra.
+Un canto carico di potere riecheggia sulla superficie del fiume, accendendo i riflessi più belli.
+Tutti gli inseguitori sono costretti a fermarsi.
+[Dialog]
+[stopsound(channel="1",fadetime=1.5)]
+[stopmusic(fadetime=1.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="50_g1_originiumcanyon",screenadapt="coverall")]
+[delay(time=1)]
+[PlayMusic(intro="$mist_intro", key="$mist_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[delay(time=1)]
+[charslot(slot="m",name="avg_npc_1339_1#1$1",bstart=0.3,bend=0.5)]
+[name="Nezzsalem"]……
+[name="Nezzsalem"]Non avrei mai pensato di sentire le Banshee cantare all'unisono in un canyon di una terra straniera.
+[name="Nezzsalem"]La nuova vita accompagna la morte…
+[name="Nezzsalem"]Giovane, perfino alla fine vuoi ancora… persuadermi con il canto?
+[charslot(slot="m",name="avg_npc_1331_1#1$1")]
+[name="Sudario"]Patriarca, è solo una formula delle Banshee.
+[name="Sudario"]Loro non sono davvero scese in campo. Il nostro nemico resta soltanto quel piccolo Banshee.
+[charslot(slot="m",name="avg_npc_1339_1#1$1",bstart=0.3,bend=0.5)]
+[name="Nezzsalem"]……
+[name="Nezzsalem"]Mh…
+[charslot(slot="m",name="avg_npc_1331_1#1$1")]
+[name="Sudario"]Le vostre ferite… sono così gravi.
+[charslot(slot="m",name="avg_npc_1339_1#1$1",bstart=0.3,bend=0.5)]
+[name="Nezzsalem"]La maledizione di Aefanyl fa sì che ciò che è marcio torni alla marcescenza. Per ora non riesco a rigenerarmi. Ma questo corpo… basterà a reggere fino alla fine di questa battaglia.
+[name="Nezzsalem"]Per ora… lascia che ascolti fino in fondo il suo canto e quello delle Banshee.
+[Dialog]
+[charslot]
+[playsound(key="$d_gen_walk_n",volume=1)]
+[Delay(time=2)]
+Senza alcuna Arte che lo faccia levitare, Nezzsalem cammina fino al bordo del precipizio.
+In questo istante, sembra più che mai un vecchio dall'aspetto comune.
+[charslot(slot="m",name="avg_npc_1339_1#1$1",bstart=0.3,bend=0.5)]
+[name="Nezzsalem"]Ti ricordi… di Buldrokkas'tee?
+[charslot(slot="m",name="avg_npc_1331_1#1$1")]
+[name="Sudario"]Sì.
+[name="Sudario"]Per voi era come un figlio.
+[charslot(slot="m",name="avg_npc_1339_1#1$1",bstart=0.3,bend=0.5)]
+[name="Nezzsalem"]Aveva un talento eccezionale: sarebbe senz'altro diventato un eroe di Kazdel.
+[name="Nezzsalem"]Era il discepolo che apprezzavo di più.
+[name="Nezzsalem"]Peccato che abbia lasciato Kazdel, per poi morire in un complotto in terra straniera.
+[name="Nezzsalem"]Per fortuna, è morto comunque da guerriero. Ha dato senso alla sua vita attraverso la guerra, e con la morte è tornato alle anime.
+[name="Nezzsalem"]E dopo… dopo di lui…
+[name="Nezzsalem"]Il prossimo eroe di Kazdel… dov'è?
+[Dialog]
+[charslot]
+Nezzsalem guarda giù dal precipizio.
+Il vento passa attraverso i fori ancora aperti nel suo torso, producendo suoni privi di senso.
+[Dialog]
+[stopmusic(fadetime=1.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="50_g18_originiumcave",screenadapt="coverall")]
+[delay(time=1)]
+[PlayMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[delay(time=1)]
+[charslot(slot="m",name="avg_npc_394_1#2$1")]
+[name="Amiya"]Il canto funebre delle anime si è fatto più lieve.
+[name="Amiya"]Il legame tra il “sangue dei Teekaz” e l'Originium… è stato soffocato per un attimo dal fischietto d'osso del signor Logos.
+[charslot(slot="m",name="avg_npc_394_1#7$1")]
+[name="Amiya"]È la nostra occasione migliore.
+[charslot(slot="m",name="avg_npc_394_1#7$1")]
+[name="Amiya"]Dottore, dottoressa Kal'tsit… questa volta non me la lascerò sfuggire.
+[Dialog]
+[stopmusic(fadetime=1.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="50_g8_altarcoreandblood",screenadapt="coverall")]
+[delay(time=1)]
+[PlayMusic(intro="$nervous_intro", key="$nervous_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[delay(time=1)]
+[playsound(key="$d_gen_walk_n",volume=1)]
+[charslot(slot="m",name="avg_npc_653_1#1$1",duration=1.5)]
+[Delay(time=2.5)]
+[name="Salus"]…Mi hanno raggiunta, eh.
+[charslot(slot="m",name="avg_npc_653_1#5$1")]
+[name="Salus"]Cara Qui'saršinnag, stai per arrivare anche tu?
+[charslot(slot="m",name="avg_npc_653_1#9$1")]
+[name="Salus"]Tu o il capo… il nostro amato padre: chi sarà… a presentarsi davanti al trono?
+[Delay]
+[charslot]
+Salus tende la mano verso la goccia di sangue sopra l'altare.
+[Dialog]
+[PlaySound(key="$fireburst", volume=0.6)]
+[CameraShake(duration=0.5, xstrength=20, ystrength=20, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.03, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.5, block=true)]
+[Delay(time=3.5)]
+L'Originium brucia, le anime ruggiscono.
+Sotto l'effetto di quella potente stregoneria, le punte delle sue dita si trasformano in fretta in cristalli neri e carbonizzati.
+[charslot(slot="m",name="avg_npc_653_1#10$1")]
+[name="Salus"]Vorrei tanto vederlo…
+[name="Salus"]L'origine è così vicina, così vicina.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="50_g7_confessariusaltar_on",screenadapt="coverall")]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[delay(time=1)]
+[charslot(slot="m",name="avg_npc_425_1#1$1")]
+[name="Guardia dei Confessarii"]Tu—
+[Dialog]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[CameraShake(duration=1, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.03, block=true)]
+[PlaySound(key="$swordtsing4", volume=1)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.5, block=true)]
+[delay(time=1)]
+[charslot]
+[playsound(key="$d_gen_walk_n",volume=1)]
+[charslot(slot="m",name="avgnew_147_shining_1#5$1",duration=1.5)]
+[Delay(time=2.5)]
+[charslot(slot="m",name="avgnew_147_shining_1#5$1")]
+[name="Shining"]Vi siete nascosti bene.
+[name="Shining"]Trovarvi… mi ha portato via troppo tempo.
+[charslot(slot="m",name="avg_npc_425_1#1$1")]
+[name="Guardia dei Confessarii"]Traditrice!
+[name="Guardia dei Confessarii"]Maledizione, quanti ne hai uccisi per arrivare fin qui?
+[charslot(slot="m",name="avgnew_147_shining_1#5$1")]
+[name="Shining"]…Non più di quanti ne ho uccisi quando sono fuggita.
+[charslot(slot="m",name="avg_npc_425_1#1$1")]
+[name="Guardia dei Confessarii"]Allora… il laboratorio sotterraneo era pieno dei cadaveri dei nostri.
+[name="Guardia dei Confessarii"]Per colpa tua, il lavoro del capo all'Accademia Reale delle Scienze è quasi andato in fumo. Con tutto quel trambusto, i Victoriani hanno rischiato di scoprire il nostro piano!
+[charslot(slot="m",name="avgnew_147_shining_1#2$1")]
+[name="Shining"]Avrei preferito che non ci fosse mai riuscito.
+[charslot(slot="m",name="avg_npc_425_1#1$1")]
+[name="Guardia dei Confessarii"]Ah… un tempo non dicevi così!
+[name="Guardia dei Confessarii"]Come fai a fare la paladina della giustizia? Allora eri tu a darci gli ordini, a farci correre di qua e di là!
+[name="Guardia dei Confessarii"]Fuori Londinium, quella grotta enorme, tutte quelle basi di ricerca… non ce n'era una che non fosse sotto la tua responsabilità!
+[name="Guardia dei Confessarii"]A quei tempi il capo stava quasi sempre a Kazdel. Eri tu a dirigere le ricerche, e con la maschera addosso sembravi in tutto e per tutto il capo—
+[charslot(slot="m",name="avgnew_147_shining_1#4$1")]
+[name="Shining"]Allora non potevo scegliere.
+[charslot(slot="m",name="avg_npc_425_1#1$1")]
+[name="Guardia dei Confessarii"]Non potevi scegliere? E le parole che ci dicesti quando ci portasti a Londinium e ci facesti indossare questa maschera?
+[name="Guardia dei Confessarii"]All'inizio eravamo solo mercenari, ma abbiamo creduto nella fede dei Confessarii, in quella che chiamavate “l'ultima e la prima via dei Sarkaz”!
+[name="Guardia dei Confessarii"]I peccati con cui siamo nati, i peccati che le altre stirpi ci hanno imposto, verranno lavati via tutti nel momento che prima o poi arriverà.
+[name="Guardia dei Confessarii"]Era tutto falso?
+[charslot(slot="m",name="avgnew_147_shining_1#2$1")]
+[name="Shining"]……
+[name="Shining"]Vorrei davvero che fosse una menzogna.
+[charslot(slot="m",name="avg_npc_425_1#1$1")]
+[name="Guardia dei Confessarii"]Era vero… non era una frottola. Ogni volta che il capo ci faceva una promessa, era sincero. Anche tu, Qui'saršinnag, anche se poi hai perso la strada…
+[name="Guardia dei Confessarii"]Il capo e il Reggente sono davvero sul punto di riuscirci.
+[name="Guardia dei Confessarii"]La libertà e il potere perduti da diecimila anni stanno per tornare nelle mani di tutti i Sarkaz.
+[charslot(slot="m",name="avgnew_147_shining_1#2$1")]
+[name="Shining"]……
+[charslot(slot="m",name="avg_npc_425_1#1$1")]
+[name="Guardia dei Confessarii"]Se vuoi uccidermi, uccidimi.
+[name="Guardia dei Confessarii"]Va' dal capo, da tuo padre.
+[name="Guardia dei Confessarii"]In fondo a quella via, lui ti aspetta. Ti aspettano tutti.
+[name="Guardia dei Confessarii"]Vedrai al posto mio, al posto di tutti noi… di tutte le anime cadute sotto la tua spada.
+[Dialog]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[CameraShake(duration=1, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.03, block=true)]
+[PlaySound(key="$e_skill_skulsrsword", volume=1)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.5, block=true)]
+[delay(time=1)]
+[PlaySound(key="$bodyfalldown1", volume=1)]
+[charslot(duration=1.5)]
+[Delay(time=2)]
+[charslot(slot="m",name="avgnew_147_shining_1#2$1")]
+[name="Shining"]……
+[Dialog]
+[charslot(slot="m",posfrom="0,0",posto="0,-50",duration=1)]
+[playsound(key="$d_avg_clothmovement",volume=1)]
+[Delay(time=1.5)]
+[charslot(slot="m",posfrom="0,-50",posto="0,0",duration=1)]
+[Delay(time=1.5)]
+Shining toglie la maschera a quella guardia.
+Ricorda bene quel volto. Era uno dei primi mercenari che i Confessarii avevano portato a Londinium.
+All'inizio non sapevano niente: si occupavano solo degli scavi tra le rovine fuori città.
+[charslot(slot="m",name="avgnew_147_shining_1#3$1")]
+Quel giovane l'aveva perfino ringraziata di persona, grato ai Confessarii per avergli dato un lavoro ben pagato e sicuro.
+Ma presto lei smise di sentir dire cose del genere.
+Il capo dei Confessarii arrivò a Londinium.
+[charslot(slot="m",name="avgnew_147_shining_1#2$1")]
+Non c'erano più mercenari che chiacchieravano, bevevano e giocavano. Tutti intorno a lei indossarono la stessa identica maschera, e se non era strettamente necessario nessuno apriva più bocca.
+Non avevano alcun sangue speciale: Qui'sartuštaj non avrebbe dovuto riuscire a controllare la loro volontà con tanta facilità.
+Eppure la parte di loro che apparteneva soltanto a loro morì davanti al grande ideale dei Confessarii.
+E la prima a ucciderli era stata lei.
+[Dialog]
+[charslot(slot="m",name="avgnew_147_shining_1#2$1")]
+[Delay(time=1.5)]
+[charslot(slot="m",name="avgnew_147_shining_1#3$1")]
+[Delay(time=1.5)]
+[charslot(slot="m",name="avgnew_147_shining_1#5$1")]
+[name="Shining"]Questo peccato…
+[name="Shining"]…non deve continuare.
+[Dialog]
+[playsound(key="$d_gen_walk_n",volume=1)]
+[charslot(duration=1.5)]
+[Delay(time=2)]
+[playsound(key="$d_avg_glassbroken",volume=1)]
+[Delay(time=2)]
+La maschera si spacca, e le schegge pungono il palmo di Shining.
+Lei riprende a salire verso la cima del monte.
+[Dialog]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=1)]
+[charslot]
+[Image]

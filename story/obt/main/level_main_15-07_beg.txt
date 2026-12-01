@@ -1,0 +1,335 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[stopmusic]
+[Dialog]
+[Image(image="avg_ac8mi_Pre",screenadapt="coverall", fadetime=0)]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[playMusic(intro="$loneliness_intro",key="$loneliness_loop", volume=0.6)]
+[Delay(time=2)]
+La scena è lì, proprio davanti ai vostri occhi, eppure, per quanto ci proviate, non riuscite in alcun modo ad avvicinarvi.
+[name="Amiya"]Dottore, chi sta parlando con quella persona… sei tu?
+[dialog]
+[Decision(options="……;Non posso dirlo con certezza.", values="1;2")]
+[Predicate(references="1;2")]
+[name="Priestess"](Lingua sconosciuta) Non credo di poter creare da sola una lingua capace di esprimere la risposta ultima.
+[name="Priestess"](Lingua sconosciuta) Se non altro, le scoperte più avanzate che la nostra gente ha condiviso in ogni campo mi hanno dato una base da cui spingermi più a fondo.
+[name="Oracolo"](Lingua sconosciuta) Anche se alla fine non ne ricavassi nulla?
+[name="Priestess"](Lingua sconosciuta) Sì. Tanto non sarebbe la prima volta.
+[name="Priestess"](Lingua sconosciuta) In questi giorni passati ad aspettare in silenzio che il buio ci inghiotta, non mi pare che abbiamo niente di meglio da fare, no?
+[name="Priestess"](Lingua sconosciuta) E poi, sono sicura che non mi dirai di no, {@nickname}.
+[name="Oracolo"]……
+[name="Oracolo"](Lingua sconosciuta) Da dove pensi di cominciare la ricerca?
+Priestess non risponde: si limita a guardare il chiarore dell'alba che s'intravede all'orizzonte. E la persona al suo fianco non la disturba.
+Restano lì, in piedi sul ponte, senza dire altro.
+Guardi la sua figura di spalle e, d'istinto, ti dici: “Sta pensando di nuovo”—
+[dialog]
+[Decision(options="……", values="1")]
+[Predicate(references="1")]
+Perché ti è venuto in mente, così all'improvviso?
+[name="Amiya"]Dottore, che succede?
+[dialog]
+[Decision(options="Niente, ho solo avuto un attimo di distrazione.", values="1")]
+[Predicate(references="1")]
+[dialog]
+[Decision(options="Credo che qui non ci siano indizi più importanti.", values="1")]
+[Predicate(references="1")]
+[name="Amiya"]Le informazioni che interessano alla dottoressa Kal'tsit non sono qui?
+[dialog]
+[Decision(options="Dev'essere un frammento di storia di prima che nascesse l'Originium.", values="1")]
+[Predicate(references="1")]
+[name="Amiya"]……？！
+[dialog]
+[Decision(options="È una deduzione basata su ciò che ho vissuto nell'Universo Interiorizzato.", values="1")]
+[Predicate(references="1")]
+[name="Amiya"]Vuoi dire che, se stiamo captando queste immagini, è per via tua, Dottore…
+[dialog]
+[Decision(options="Temo che non sia tutto.", values="1")]
+[Predicate(references="1")]
+[name="Amiya"]—Allora anche quell'enorme nave sospesa nel cielo e quella sfera immensa andata in frantumi…
+[dialog]
+[Decision(options="Non so che legame ci sia tra me e queste informazioni.", values="1")]
+[Predicate(references="1")]
+[name="Amiya"]Prima o poi lo scopriremo, Dottore.
+[name="Amiya"]Ma visto che hai stabilito che non è questo ciò che ci interessa, proseguiamo.
+[stopmusic(fadetime=2)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[charslot]
+[Image(image="60_i04",screenadapt="coverall")]
+[ImageTween( xScaleFrom=1, yScaleFrom=1, xScaleTo=1.2, yScaleTo=1.2,duration=100)]
+[CameraShake(duration=-1, xstrength=3, ystrength=2, vibrato=20, randomness=60, fadeout=true, block=false)]
+[playMusic(intro="$shatterpoint_02_intro",key="$shatterpoint_02_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[name="Amiya"]La singolarità è a un passo, ma il passaggio che ho costruito è al limite.
+[name="Amiya"]Qui la densità delle informazioni è altissima: andare avanti è come annegare in un fiume profondissimo.
+[name="Amiya"]…Come facciamo a distinguere, in tutto questo caos di informazioni, quelle che ci servono?
+[dialog]
+[Decision(options="Lascia fare a me.", values="1")]
+[Predicate(references="1")]
+Le vostre menti si avvicinano sempre più alla singolarità, schiacciate da una mole di informazioni così densa da sembrare materia…
+Tu sembri reggere senza difficoltà questa pressione, ma ti accorgi che Amiya sta resistendo a fatica.
+Non vi resta molto tempo.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[CameraShake(duration=0, xstrength=3, ystrength=2, vibrato=20, randomness=60, fadeout=true, block=false)]
+[Image(image="60_i05",screenadapt="coverall")]
+[bgeffect(name="$eb_confusion_centra",layer=1)]
+[bgeffect(name="$eb_confusion_loop",layer=3)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+Estrai ogni parola chiave pronunciata dalla “Priestess” dell'Universo Interiorizzato e la colleghi in fretta a ogni indizio lasciato da Kal'tsit.
+Calcoli in fretta un nuovo risultato, inserisci nuove condizioni… e così via, in un ciclo continuo, finché non isoli l'unica informazione che serve.
+La tua mente sembra sprofondata in un oceano sterminato di mattoncini, ma ciò che devi fare, dall'inizio alla fine, non è complicato.
+Trovare l'intruso, quello di un colore diverso, su cui sono incise con cura le parole che Kal'tsit ha lasciato per te—
+[dialog]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=1, block=true)]
+[Sticker(id="st1", text="“Non ho mai dimenticato.”", x=320,y=340, alignment="center", size=24, delay=0.001, width=700,block = true,duration=1)]
+[Sticker(id="st1",duration=1,block = false)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[dialog]
+[Decision(options="Amiya, credo che ce l'abbiamo fatta.", values="1")]
+[Predicate(references="1")]
+[stopmusic(fadetime=2)]
+[Dialog]
+[Blocker(a=1, r=1, g=1, b=1, fadetime=2, block=true)]
+[Delay(time=1)]
+[charslot]
+[image]
+[bgeffect]
+[Background(image="60_g1_rhodescorridor_bc",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[playMusic(key="$calm_loop", volume=0.6)]
+[charslot(slot="m",name="avg_1037_amiya3_1#5$2",duration=1)]
+[Delay(time=2)]
+[name="Amiya"]…Dove… dove siamo?
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Rhodes Island.;La Rhodes Island del passato.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_1037_amiya3_1#5$2")]
+[name="Amiya"]——？！
+[charslot(slot="m",name="avg_1037_amiya3_1#10$2")]
+[name="Amiya"]Ma questa e la nostra Rhodes Island—
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Sono diverse come il giorno e la notte.", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_1037_amiya3_1#7$2")]
+[name="Amiya"]La dottoressa Kal'tsit una volta ha detto che la nave madre è stata dissotterrata in Rim Billiton, e che l'hanno messa in funzione solo dopo averla restaurata.
+[name="Amiya"]Allora… che cosa ha passato Rhodes Island?
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Non ne ho la minima idea.", values="1")]
+[Predicate(references="1")]
+[charslot]
+[name="？？？"](Lingua sconosciuta) Oggi ti vedo in gran forma: a quanto pare i nostri sforzi hanno dato i loro frutti.
+[dialog]
+[charslot(slot="m",name="avg_npc_1360_1#1$1",duration=1)]
+[Delay(time=2)]
+[name="Oracolo"](Lingua sconosciuta) Ti fa paura restare in laboratorio senza nessuno?
+[charslot(slot = "m", focus = "n")]
+[name="Costrutto primitivo"](Ronzio orgoglioso)
+[charslot(slot="m",name="avg_npc_1360_1#1$1")]
+[name="Oracolo"](Lingua sconosciuta) Capiti a proposito: sto sviluppando questo modello per ridurre la perdita di metainformazioni nei mezzi speciali. Proveresti ad aiutarmi con i calcoli?
+[charslot(slot = "m", focus = "n")]
+[name="Costrutto primitivo"](Tremito agitato)
+[dialog]
+[delay(time=1.5)]
+[charslot(slot="m",name="avg_npc_1360_1#1$1")]
+[name="Oracolo"](Lingua sconosciuta) Basta così. Ho interrotto forzatamente il tuo processo.
+[name="Oracolo"](Lingua sconosciuta) Non danneggiare mai i tuoi componenti centrali, per nessun motivo, nemmeno se l'ordine viene da me o da lei.
+[name="Oracolo"](Lingua sconosciuta) Pensa a proteggerti, AMa-10. Sopravvivere è l'istinto che ogni vita possiede fin dalla nascita.
+[charslot(slot = "m", focus = "n")]
+[name="Costrutto primitivo"](Ronzio contrariato)
+[charslot(slot="m",name="avg_npc_1360_1#1$1")]
+[name="Oracolo"](Lingua sconosciuta) Ahah, se non altro il modulo emotivo si aggiorna in fretta.
+[charslot(slot="m",name="avg_1037_amiya3_1#7$2")]
+[name="Amiya"]Dottore, tu capisci questa lingua?
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="No.", values="1")]
+[Predicate(references="1")]
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Lascia perdere quella persona e la strana creatura che ha accanto.;Ciò che conta è altrove.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_1037_amiya3_1#1$2")]
+[name="Amiya"]È vero. Se la dottoressa Kal'tsit era convinta che avremmo trovato la chiave, l'ostacolo della lingua doveva averlo già previsto.
+[name="Amiya"]Dottore, guarda il vetro accanto a quella persona: è pieno di scritte.
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Formule?", values="1")]
+[Predicate(references="1")]
+[charslot]
+[charslot(slot="m",name="avg_npc_1360_1#1$1")]
+[name="Oracolo"](Lingua sconosciuta) Peccato che lo sviluppo dell'Originium non proceda come dovrebbe.
+[name="Oracolo"](Lingua sconosciuta) Ci stiamo spingendo in territori mai esplorati, e per gli altri è difficile starci dietro.
+[name="Oracolo"](Lingua sconosciuta) Io e lei discutiamo sempre più spesso, eppure gli esperimenti vanno sempre più a rilento.
+[charslot(slot = "m", focus = "n")]
+[name="Costrutto primitivo"](Consolazione premurosa)
+[charslot(slot="m",name="avg_npc_1360_1#1$1")]
+[name="Oracolo"](Lingua sconosciuta) Non preoccuparti per noi. Se l'efficienza di questo modello sarà all'altezza delle aspettative, lo sviluppo dell'Originium potrebbe fare un bel balzo in avanti.
+[name="Oracolo"](Lingua sconosciuta) Ah, a proposito: Lu ci ha mandato un messaggio. Anche sull'Albero Ceruleo c'è stata una svolta, finalmente. Presto potrà tornare a trovarci.
+[charslot(slot = "m", focus = "n")]
+[name="Costrutto primitivo"](Gioia sincera)
+[charslot(slot="m",name="avg_npc_1360_1#1$1")]
+[name="Oracolo"](Lingua sconosciuta) Vedo che lei ti piace molto.
+[dialog]
+[charslot]
+[Decision(options="Amiya, dobbiamo memorizzare quelle formule!", values="1")]
+[Predicate(references="1")]
+[charslot]
+[charslot(slot="m",name="avg_1037_amiya3_1#6$2")]
+[name="Amiya"]Ci sto provando—
+[stopmusic(fadetime=1)]
+[dialog]
+[charslot]
+[bgeffect(name="$eb_tvnoise",layer=1)]
+[CameraEffect(effect="Grayscale", fadetime=2, keep=true, initamount=0, amount=0.4, block=true)]
+[bgeffect]
+[curtain(direction = 2,fillfrom = 0,fillto = 0.15, fadetime=2)]
+[curtain(direction = 6,fillfrom = 0,fillto = 0.15, fadetime=2)]
+[CameraShake(duration=2, xstrength=15, ystrength=15, vibrato=50, randomness=90, fadeout=true, block=true)]
+[CameraShake(duration=-1, xstrength=2, ystrength=1, vibrato=30, randomness=90, fadeout=true, block=false)]
+[playMusic(intro="$snowmonster_intro",key="$snowmonster_loop", volume=0.6)]
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Che succede?;Qualcosa sta minando la stabilità del passaggio?", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_1037_amiya3_1#6$2")]
+[name="Amiya"]La signorina Theresa mi avverte che è la logica di fondo di “Civilight Eterna”: sta cercando di eliminare la falla!
+[name="Amiya"]Perché stiamo trascrivendo informazioni che vanno oltre il limite.
+[name="Amiya"]Dottore, non riesco ancora a capire il significato dei caratteri di quelle formule—
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Non cercare di capirle!;Basta memorizzarle!;Anch'io sto cercando di impararle a memoria!", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[charslot]
+[CameraEffect(effect="Grayscale", fadetime=2, keep=true, initamount=0, amount=0.8)]
+[bgeffect(name="$eb_tvnoise",layer=1)]
+[curtain(direction = 2,fillfrom = 0.15,fillto = 0.25, fadetime=2)]
+[curtain(direction = 6,fillfrom = 0.15,fillto = 0.25, fadetime=2)]
+[CameraShake(duration=2, xstrength=15, ystrength=15, vibrato=50, randomness=90, fadeout=true, block=true)]
+[CameraShake(duration=-1, xstrength=2, ystrength=1, vibrato=30, randomness=90, fadeout=true, block=false)]
+Le informazioni del confine si riorganizzano di nuovo, la falla si sta richiudendo e la scena che riuscite a vedere svanisce sempre più in fretta.
+[charslot(slot="m",name="avg_npc_1360_1#1$1")]
+[name="Oracolo"](Lingua sconosciuta) AMa-10, ho la sensazione che questo modello che abbiamo creato insieme, io e lei, funzionerà di sicuro.
+[name="Oracolo"](Lingua sconosciuta) Non vedo l'ora che arrivi il giorno in cui quella lingua verrà creata davvero—
+[charslot(slot = "m", focus = "n")]
+[name="Costrutto primitivo"](Promemoria gentile)
+[charslot(slot="m",name="avg_npc_1360_1#1$1")]
+[name="Oracolo"](Lingua sconosciuta) La sincronizzazione di DWDB-221E non è ancora terminata? Ehm, lo so benissimo. Non ho mica perso il controllo, no?
+[charslot(slot="m",afrom=1,ato=0.5,duration=1)]
+Chi parla sta svanendo.
+[charslot(slot="m",name="avg_npc_1360_1#1$1",afrom=0.5,ato=0.5)]
+[name="Oracolo"](Lingua sconosciuta, a bassa voce) Da qualunque angolo dell'universo tu venga, se la mia civiltà si sarà già addormentata per sempre, ti prego, va' a vedere al posto mio i fari che abbiamo lasciato.
+[name="Oracolo"](Lingua sconosciuta, a bassa voce) Forse saranno la nostra benedizione… e la speranza, il nostro ultimo dono.
+[charslot(slot = "m", focus = "n")]
+Hai come la sensazione che quella persona… ti stia guardando?
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="……？！", values="1")]
+[Predicate(references="1")]
+[charslot(slot = "m", focus = "n")]
+[name="Costrutto primitivo"](Ronzio sommesso e ansioso)
+[charslot(slot="m",name="avg_npc_1360_1#1$1",afrom=0.5,ato=0.5)]
+[name="Oracolo"](Lingua sconosciuta) …Lo vedremo, AMa-10. Io ci credo.
+[dialog]
+[charslot]
+[curtain(direction = 2,fillfrom = 0.25,fillto = 0.35, fadetime=2)]
+[curtain(direction = 6,fillfrom = 0.25,fillto = 0.35, fadetime=2)]
+[CameraShake(duration=2, xstrength=15, ystrength=15, vibrato=50, randomness=90, fadeout=true, block=true)]
+[CameraShake(duration=-1, xstrength=2, ystrength=1, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Amiya"]Anche le formule stanno svanendo!
+[dialog]
+[Decision(options="Ritiriamoci, finché il passaggio regge.", values="1")]
+[Predicate(references="1")]
+[charslot]
+[name="Amiya"]Ma io non ho ancora—
+[dialog]
+[Decision(options="Ci sono io!;Possiamo ricostruirle insieme.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot]
+[Dialog]
+[curtain(direction = 2,fillfrom = 0.35,fillto = 1, fadetime=1)]
+[curtain(direction = 6,fillfrom = 0.35,fillto = 1, fadetime=1)]
+[stopmusic(fadetime=2)]
+[CameraShake(duration=3, xstrength=15, ystrength=15, vibrato=50, randomness=90, fadeout=true, block=false)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[curtain]
+[Delay(time=0.5)]
+[bgeffect]
+[CameraEffect(effect="Grayscale", fadetime=0, amount=0, block=true)]
+[Background(image="bg_white",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+Subito dopo, un urto violentissimo si abbatte sulla tua mente, e ti senti precipitare.
+L'ultima cosa di cui sei cosciente è che sorreggi Amiya per allontanarla il più possibile dalla singolarità, e poi quella figura familiare—
+[Dialog]
+[charslot(slot="m",name="avg_4134_cetsyr_1#1$1",duration=1)]
+[Delay(time=2)]
+[name="Civilight Eterna"]Grazie per aver aiutato Amiya ad arrivare fin qui. Ora…
+[name="Civilight Eterna"]Andate via.
+[charslot]
+In quell'istante il legame mentale che condividi con Amiya si spezza, e la tua mente è ormai troppo esausta per ricordare qualunque cosa accada dopo.
+Tu e Amiya lasciate “Civilight Eterna”.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Delay(time=2)]
+[Background(image="60_g1_rhodescorridor_bc",screenadapt="coverall")]
+Le informazioni eruttate dalla singolarità non si fermano. Tra di esse c'è un'immagine, la più insignificante di tutte, a cui nessuno ha più avuto accesso da quando è stata registrata—
+Nel silenzio dello spazio profondo, un fascio di luce illumina una regione di stelle e, nello stesso istante, vi porta il buio, e una disperazione che non lascia dubbi.
+Quando, a decine di milioni di anni luce di distanza, i sensori captano le immagini del lontano passato di quella regione, i pianeti rischiarati da quelle stelle sono già coperti di cimiteri e rovine.
+Lui è giunto.
+[dialog]
+[Delay(time=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[playMusic(intro="$newhope01_intro",key="$newhope01_loop", volume=0.6)]
+[Delay(time=1)]
+[charslot(slot="m",name="avg_npc_1725_1#1$1")]
+[name="Raydistorter"]♫~♫~
+[name="Raydistorter"]È stata la Presenza a dirti di difenderla con queste parole?
+[charslot(slot="m",name="avg_npc_1719_1#1$1")]
+[name="Hierda"]No, Raydistorter. La Presenza non mi ha chiesto niente del genere, prima di andarsene.
+[charslot(slot="m",name="avg_npc_1725_1#1$1")]
+[name="Raydistorter"]Allora guardati da lei. Non lasciarti ammaliare.
+[name="Raydistorter"]…Abbassare la guardia per il suo fascino potrebbe metterti in pericolo: è un istinto che la sua gente ha sviluppato per cacciare.
+[name="Raydistorter"]Quanto alla persona che cerchi, Priestess, la padrona di questa nave…
+[name="Raydistorter"]…è impegnata in una ricerca cruciale, e temo che la sua coscienza si stia spostando fra i vari centri scientifici di questa regione dello spazio.
+[name="Raydistorter"]Se non è lei a volerlo, difficilmente riuscirai ad avere un po' del suo tempo.
+[charslot(slot="m",name="avg_npc_1719_1#1$1")]
+[name="Hierda"]……
+[charslot(slot="m",name="avg_npc_1725_1#1$1")]
+[name="Raydistorter"]Hierda, hai tanta fretta di trovarla solo per ringraziare chi ti ha salvata?
+[charslot(slot="m",name="avg_npc_1719_1#1$1")]
+[name="Hierda"]Ora non è più soltanto questo.
+[name="Hierda"]Ho capito di trovarmi in un luogo meraviglioso chiamato “universo”, ho capito che non è il posto in cui si arriva dopo la morte…
+[name="Hierda"]Ho persino un'ipotesi audace: che anche Terra, la mia casa, si trovi da qualche parte nell'universo.
+[name="Hierda"]Ma più cose so, più dubbi mi vengono. Vorrei chiederle—
+[charslot(slot="m",name="avg_npc_1719_1#10$1")]
+[name="Hierda"]Perché non sono morta?
+[name="Hierda"]E Terra, la mia casa… dove si trova?
+[charslot]
+Dall'oblò, la Cautus osserva sconsolata le stelle lontane nello spazio profondo.
+Forse il suo vescovo e i religiosi che ancora la portano nel cuore stanno pregando per lei, su quella terra che è soltanto sua; ma lei non può più rispondere.
+Rannicchiata contro la parete del corridoio, lascia che la luce delle stelle le scorra rapida sul viso.
+[charslot(slot="m",name="avg_npc_1719_1#10$1")]
+[name="Hierda"]Allora anche il tempo che passa si può vedere con i propri occhi.
+[charslot(duration=1)]
+Su questa nave ha incontrato per caso molte persone: il genio incappucciato che tutti rispettano e che vive nel suo laboratorio, o l'esploratrice sopravvissuta alla distruzione che continua a vagare per l'universo…
+Il loro ottimismo e la loro gentilezza hanno sciolto le paure iniziali di Hierda, ma lei sa bene che non riuscirà mai a sentirsi davvero parte di questa nave prodigiosa.
+“Mi manca Terra.”
+[Dialog]
+[Delay(time=1)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=2)]
+[Image]
+[charslot]

@@ -1,0 +1,731 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[stopmusic]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="60_g8_rhodeslowerdeck_origin",screenadapt="coverall")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Sticker(id="st1", multi = true, text="Il concetto di “vita” è così vago, eppure esercita su di noi un'attrazione fatale.", x=250,y=250, alignment="center", duration=1, size=24, delay=0.04, width=800)]
+[Sticker(id="st1", multi = true, text="\n\nCi siamo abituati a considerare vivo ogni individuo che pensa in modo simile al nostro, solo perché “ci somiglia tanto”…", block = true)]
+[Sticker(id="st1", multi = true, text="\n\nsolo perché tutti noi, pur di sopravvivere, lottiamo contro la morte a qualunque costo.", block = true)]
+[Sticker(id="st1", duration=1, block = false)]
+[delay(time=1)]
+[Sticker(id="st2", multi = true, text="Ma questa è arroganza, {@nickname}.", x=250,y=350, alignment="center", duration=1, size=24, delay=0.04, width=800)]
+[Sticker(id="st2", duration=2, block = false)]
+[StopSound(channel="en", fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[PlayMusic(intro="$normal02_intro", key="$normal02_loop", volume=0.6)]
+[PlaySound(key="$d_avg_enemyappear_weird", volume=1)]
+[charslot(slot = "m", name = "avg_npc_1727_1#1$1", duration = 1.5)]
+[delay(time=2)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[CameraShake(duration=1, xstrength=40, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.03, block=true)]
+[PlaySound(key="$d_avg_arrowtarget", volume=1)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.5, block=true)]
+[delay(time=1)]
+[PlaySound(key="$d_avg_shdwblwvr", volume=1)]
+[charslot(duration=1.5, isblock=true)]
+[delay(time=0.5)]
+[playsound(key="$d_gen_walk_n",volume=1)]
+[charslot(slot = "r", name = "avg_npc_167", posfrom="200,0", posto="0,0", duration=1, isblock=true)]
+[delay(time=0.5)]
+[name="Stormeye"]Bersaglio eliminato.
+[dialog]
+[PlaySound(key="$d_gen_transmissionget", volume=1)]
+[charslot(slot = "r", focus="n")]
+[interlude(maskid = "group_interclude_vertical_common" ,size = "290,760",tsfrom="0,1", tsto ="1,1",tsduration = 0.5, switch = true, style = 0,offset = "-250,0", channel = 3)]
+[interlude(channel = 3, switch = true, type = 3, slot = "m", pfrom = "-250,0", pto="-250,0", name = "avg_npc_1723_1#1$1", duration = 0)]
+[delay(time=0.5)]
+[name="Closure"]Stormeye, ore quattro, raffica di due colpi.
+[interlude(channel = 3, switch = false)]
+[charslot(slot = "r", focus="r")]
+[name="Stormeye"]Contro i pilastri della parete?
+[interlude(channel = 3, clear = true)]
+[charslot]
+Stormeye è perplesso, ma scocca comunque due frecce di fila senza esitare.
+[dialog]
+[PlaySound(key="$d_avg_spirlstrsndlss", volume=0.6, loop=true, channel="sp")]
+[StopSound(channel="sp", fadetime=5)]
+[Blocker(a=0, r=255,g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255,g=255, b=255, fadetime=0.03, block=true)]
+[CameraShake(duration=0.5, xstrength=40, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_avg_arrowtarget", volume=0.5)]
+[Blocker(a=0, r=255,g=255, b=255, fadetime=0.03, block=true)]
+[delay(time=0.3)]
+[Blocker(a=0, r=255,g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255,g=255, b=255, fadetime=0.03, block=true)]
+[CameraShake(duration=0.5, xstrength=40, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_avg_arrowtarget", volume=1)]
+[Blocker(a=0, r=255,g=255, b=255, fadetime=0.03, block=true)]
+[delay(time=0.3)]
+[interlude(maskid = "group_interclude_vertical_common" ,size = "290,760",tsfrom="0,1", tsto ="1,1", tsduration = 0, switch = true, style = 0,offset = "-250,0", channel = 3)]
+[interlude(channel = 3, switch = true, type = 3, slot = "m", pfrom = "-250,0", pto="-250,0", name = "avg_npc_1723_1#1$1", duration = 0)]
+[interlude(channel = 3, switch = false)]
+[charslot(slot = "r", name = "avg_npc_167", focus="r")]
+[name="Stormeye"]Il terreno è cambiato nell'istante in cui ho tirato: l'ostacolo è sparito proprio al momento giusto e ho colpito il nemico…
+[name="Stormeye"]Closure, come hai fatto?!
+[charslot(slot = "r", focus="n")]
+[interlude(channel = 3, switch = true, type = 3, slot = "m", pfrom = "-250,0", pto="-250,0", name = "avg_npc_1723_1#9$1", duration = 0)]
+[name="Closure"]Ehehe, non io: l'ha calcolato ZOOT.
+[name="Closure"]Adesso, ore sei: salta giù e basta. Non aver paura dei grappoli di cristalli di Originium in fondo alla voragine.
+[interlude(channel = 3, switch = false)]
+[charslot(slot = "r", name = "avg_npc_167", focus="r")]
+[name="Stormeye"]Ah.
+[dialog]
+[playsound(key="$transmission", volume=1)]
+[interlude(channel = 3, clear = true, tsfrom="1,1", tsto ="0,1", tsduration = 0.5)]
+[delay(time=1)]
+[playsound(key="$d_avg_clothmovement",volume=1)]
+[charslot(slot = "r", posfrom="0,0", posto="80,15", afrom=1, ato=0, duration=0.2, isblock=true)]
+[CameraShake(duration=5, xstrength=5, ystrength=5, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_avg_spirlstrsndlss", volume=1, loop=true, channel="sp")]
+[StopSound(channel="sp", fadetime=5)]
+[delay(time=2)]
+Si lancia dritto giù, e il terreno cambia di nuovo. Comincia a precipitare in una caduta senza fine, finché una fune intessuta di formule non lo afferra.
+[dialog]
+[playsound(key="$d_avg_magic_1",volume=1)]
+[playsound(key="$d_avg_strngspllstght",volume=1)]
+[charslot(slot = "m", name = "avg_4133_logos_1#1$1", duration=1, isblock=true)]
+[delay(time=0.5)]
+[name="Logos"]I calcoli di Closure sono precisi.
+[name="Logos"]Ti attendevo qui da tempo.
+[charslot(slot = "m", focus="n")]
+[name="Stormeye"]E adesso?
+[charslot(slot = "m", name = "avg_4133_logos_1#3$1")]
+[name="Logos"]Ascolta le indicazioni e procedi a occhi chiusi.
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Sticker(id="st1", multi = true, text="Lodiamo il coraggio di chi lotta, esaltiamo la virtù della ribellione.", x=250,y=300, alignment="center", duration=1, size=24, delay=0.04, width=800)]
+[Sticker(id="st1", multi = true, text="\n\nCosì, una dopo l'altra, le vite che seguono lo stesso modo di pensare si uniscono a quella schiera dalle speranze esili.", block = true)]
+[Sticker(id="st1", duration=0.5, block = false)]
+[delay(time=0.5)]
+[Sticker(id="st2", multi = true, text="Ma davanti a un vero dio, forse…", x=250,y=250, alignment="center", duration=1, size=24, delay=0.04, width=800)]
+[Sticker(id="st2", multi = true, text="\n\nai Suoi occhi tutte le nostre lotte sono come il più insignificante dei mutamenti della natura.", block = true)]
+[Sticker(id="st2", multi = true, text="\n\nForse non si è mai nemmeno accorto di noi.", block = true)]
+[Sticker(id="st2", duration=0.5, block = false)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[CameraShake(duration=1, xstrength=40, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_gen_explo_n")]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=1, block=true)]
+[Effect(name="$e_sandfall_01",layer = 1)]
+[PlaySound(key="$d_avg_erthshkng", volume=1, loop=true, channel="e")]
+[CameraShake(duration=3, xstrength=10, ystrength=10, vibrato=90, randomness=90, fadeout=true, block=false)]
+[StopSound(channel="e", fadetime=3)]
+[PlaySound(key="$d_avg_rockfall", volume=1)]
+[delay(time=2.5)]
+[charslot(slot="m",name="avg_391_rosmon_1#1$2",duration=1, isblock=true)]
+[name="Rosmontis"]Tutti i bersagli ostili nel campo visivo sono stati distrutti.
+[name="Rosmontis"]Linea di difesa della zona di quarantena stabilita.
+[charslot(slot="m", name="avg_017_huang_1#12$2")]
+[name="Blaze"]Ottimo lavoro, gattina!
+[name="Blaze"]Mh, solo che a me non ne hai lasciato quasi nessuno.
+[charslot(slot="m", name="avg_017_huang_1#1$2")]
+[name="Blaze"]Closure, e adesso?
+[dialog]
+[charslot]
+[PlaySound(key="$d_gen_transmissionget", volume=1)]
+[interlude(maskid = "group_interclude_vertical_common" ,size = "290,760",tsfrom="0,1", tsto ="1,1",tsduration = 0.5, switch = true, style = 0,offset = "0,0", channel = 3)]
+[interlude(channel = 3, switch = true, type = 3, slot = "m", pfrom = "0,0", pto="0,0", name = "avg_npc_1723_1#1$1", duration = 0)]
+[delay(time=0.5)]
+[name="Closure"]Trenta secondi.
+[name="Closure"]La prossima ondata di nemici comparirà proprio davanti a voi. Spazzatela via con tutto quello che avete.
+[name="Closure"]Lì si aprirà un nuovo passaggio verso la strada che il Dottore deve percorrere.
+[interlude(channel = 3, clear = true)]
+[charslot(slot="m", name="avg_017_huang_1#11$2")]
+[name="Blaze"]Bene! Così il responsabile di tutto questo avrà di nuovo di che piangere!
+[name="Blaze"]Gattina, stavolta comincio io, che ne dici?
+[dialog]
+[charslot(duration=0.5, isblock=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Sticker(id="st1", multi = true, text="Non sei d'accordo con me, vero, {@nickname}?", x=250,y=250, alignment="center", duration=1, size=24, delay=0.04, width=800)]
+[Sticker(id="st1", multi = true, text="\n\nNon sono sicura che sia questa la chiave per decifrare la verità; ma dopo aver capito che quella disperazione prevedibile avrebbe distrutto tutti i nostri sforzi—", block = true)]
+[Sticker(id="st1", multi = true, text="\n\nnon posso far altro che stringere forte la speranza che ho a portata di mano.", block = true)]
+[Sticker(id="st1", duration=0.5, block = false)]
+[delay(time=0.5)]
+[Sticker(id="st2", multi = true, text="Ho riversato tanto amore nel miracolo della vita che vedo sempre più chiaramente le debolezze e i difetti di cui non riusciamo a liberarci.", x=250,y=300, alignment="center", duration=1, size=24, delay=0.04, width=800)]
+[Sticker(id="st2", multi = true, text="\n\nCome posso fidarmi di ognuna delle persone che amo? Fidarmi… di te?", block = true)]
+[Sticker(id="st2", duration=0.5, block = false)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[charslot(slot="m", name="avg_npc_521_1#1$1")]
+[name="Mechanist"]Non serve a niente! Closure!
+[name="Mechanist"]Le strutture intorno a me si stanno restringendo, vogliono schiacciarmi!
+[name="Mechanist"]Nemmeno i droni che ho mandato in giro trovano un percorso praticabile, e i rinforzi non reggeranno a lungo.
+[dialog]
+[charslot]
+[PlaySound(key="$d_gen_transmissionget", volume=1)]
+[interlude(maskid = "group_interclude_vertical_common" ,size = "290,760",tsfrom="0,1", tsto ="1,1",tsduration = 0.5, switch = true, style = 0,offset = "0,0", channel = 3)]
+[interlude(channel = 3, switch = true, type = 3, slot = "m", pfrom = "0,0", pto="0,0", name = "avg_npc_1723_1#6$1", duration = 0)]
+[delay(time=0.5)]
+[name="Closure"]Sto calcolando! Sto calcolando!
+[name="Closure"]ZOOT sta elaborando un'enorme quantità di dati tutti insieme, dalle un attimo!
+[name="Closure"]6，5，4，3，2……1！
+[interlude(channel = 3, switch = true, type = 3, slot = "m", pfrom = "0,0", pto="0,0", name = "avg_npc_1723_1#7$1", duration = 0)]
+[name="Closure"]Mechanist, guarda su!
+[interlude(channel = 3, clear = true)]
+[charslot(slot="m", name="avg_npc_521_1#1$1")]
+[name="Mechanist"]……？
+[dialog]
+[CameraShake(duration=5, xstrength=5, ystrength=5, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_avg_rockfall", volume=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[charslot]
+[background]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[PlaySound(key="$d_avg_bldwhoosh", volume=1)]
+[Effect(name="$e_bladeline_01_small", x = 0, y = -26, rox = 0, roy = 0, roz = -58, layer = 1)]
+[delay(time=0.5)]
+Nell'ombra il soffitto comincia a deformarsi, e una lama dal riflesso gelido traccia un varco verso l'ignoto.
+Poi, dall'apertura, spunta una mano.
+[dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[charslot]
+[Background(image="60_g8_rhodeslowerdeck_origin",screenadapt="coverall")]
+[delay(time=0.1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[name="Voce di Misery"]Mi hanno detto che ti serve una mano.
+[name="Voce di Misery"]Il tempo stringe, tocca ricorrere a metodi straordinari.
+[name="Voce di Misery"]Tieniti forte, Mechanist!
+[name="Voce di Misery"]Ti stanno aspettando tutti.
+[dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="bg_abyss_1",screenadapt="coverall", xScale=1.08, yScale=1.08)]
+[PlaySound(key="$d_avg_energywell", volume=0, loop=true, channel="ene")]
+[SoundVolume(volume=0.6, channel="ene", fadetime=2)]
+[Delay(time=1)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=2, block=true)]
+[Sticker(id="st1", multi = true, text="Non posso stimare con precisione quando ci rivedremo—", x=250,y=250, alignment="center", duration=1, size=24, delay=0.04, width=800)]
+[Sticker(id="st1", multi = true, text="\n\nma di una cosa sono certa: a quel punto avremo perso tutto ciò che abbiamo adesso.", block = true)]
+[Sticker(id="st1", multi = true, text="\n\nNessuna vita è al riparo dalla fine, e chi se n'è andato non si ritrova alla fine del tempo.", block = true)]
+[Sticker(id="st1", multi = true, text="\n\nEppure spero ancora di poterti vedere, allora… {@nickname}.", block = true)]
+[Sticker(id="st1", duration=2, block = false)]
+[SoundVolume(volume=0.8, channel="en", fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[PlaySound(key="$d_avg_enemyappear_weird", volume=1)]
+[charslot(slot = "r", name = "avg_npc_1727_1#1$1")]
+[charslot(slot = "l", name = "avg_npc_1728_1#1$1")]
+[CameraShake(duration=4, xstrength=5, ystrength=5, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$firestorm", volume=1, loop=true, channel="fire")]
+[PlaySound(key="$d_avg_churchfire",volume=0, channel="f", loop=true)]
+[SoundVolume(volume=0.2, channel="f",fadetime=2)]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.2, r=0.92, g=0.4, b=0.3, fadetime=2, block=false)]
+[StopSound(channel="fire", fadetime=6)]
+[StopSound(channel="f", fadetime=2)]
+[delay(time=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[PlaySound(key="$d_avg_shdwblwvr", volume=1)]
+[charslot(duration=1.5, isblock=true)]
+[delay(time=0.5)]
+[CameraShake(duration=0.5, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$char_Mon3tr")]
+[charslot(slot = "m", name = "npc_10002", duration=0.5, isblock=true)]
+[name="Mon3tr"](Ruggito furioso)
+[name="Mon3tr"](Ruggisce)
+[dialog]
+[PlaySound(key="$d_avg_energygather", volume=0.5, loop=true, channel="en")]
+[StopSound(channel="en", fadetime=2)]
+[name="Mon3tr"](Accumula energia)
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$b_char_fireharm", volume=1)]
+[name="Mon3tr"](Spara un raggio incandescente)
+[dialog]
+[charslot]
+[CameraShake(duration=1, xstrength=40, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_gen_explo_n")]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=1, block=true)]
+[delay(time=1)]
+Il raggio apre uno squarcio enorme nell'accerchiamento formato dalle entità di cristallo di Originium e prosegue la sua corsa spazzando tutto fino in lontananza… abbattendone sempre di più—
+Ma all'improvviso qualcosa lo blocca.
+[dialog]
+[PlaySound(key="$d_avg_metallicclick", volume=1)]
+[name="？？？"]Che botta, niente male!
+[dialog]
+[charslot(slot = "m", name = "avg_017_huang_1#1$2", duration=1)]
+[delay(time=1.5)]
+[name="Blaze"]Però attento a non colpire il Dottore, Mon3tr.
+[charslot(slot="m", name="avg_391_rosmon_1#1$2")]
+[name="Rosmontis"]Siamo in posizione.
+[dialog]
+[charslot]
+[PlaySound(key="$d_avg_footsteps_flock", volume=1, loop=true, channel="f")]
+[StopSound(channel="f", fadetime=2)]
+[delay(time=1.5)]
+Guidi gli altri fuori dall'oscurità.
+[dialog]
+[Decision(options="Kal'tsit è qui.", values="1")]
+[Predicate(references="1")]
+[PlaySound(key="$Mon3tr_n")]
+[charslot(slot = "m", name = "npc_10002")]
+[name="Mon3tr"](Si scuote tutto, felice)
+[dialog]
+[charslot]
+[Decision(options="Supportate Mon3tr.;Ripulite dai nemici la zona intorno al Sarcofago.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot = "m", name = "avg_4132_ascln_1#1$1")]
+[name="Ascalon"]Tieniti pronto a coprirmi.
+[charslot(slot = "m", name = "avg_npc_235")]
+[name="Misery"]Contaci.
+[charslot(slot = "m", name = "avg_4133_logos_1#1$1")]
+[name="Logos"]Le mie formule vi accompagnano.
+[charslot(slot = "m", name = "avg_npc_521_1#1$1")]
+[name="Mechanist"]Quello… è il Sarcofago? È rimasto nascosto dentro la nave madre per tutto questo tempo?
+[Dialog]
+[charslot]
+[Decision(options="Il luogo del mio primo risveglio…", values="1")]
+[Predicate(references="1")]
+[PlaySound(key="$d_gen_transmissionget", volume=1)]
+[interlude(maskid = "group_interclude_vertical_common" ,size = "290,760",tsfrom="0,1", tsto ="1,1",tsduration = 0.5, switch = true, style = 0,offset = "0,0", channel = 3)]
+[interlude(channel = 3, switch = true, type = 3, slot = "m", pfrom = "0,0", pto="0,0", name = "avg_npc_1723_1#6$1", duration = 0)]
+[delay(time=0.5)]
+[name="Closure"]ZOOT rileva che il segnale di Kal'tsit si sta indebolendo!
+[name="Closure"]Dobbiamo verificare al più presto.
+[interlude(channel = 3, clear = true)]
+[charslot(slot = "m", name = "avg_npc_249_1$1")]
+[name="Touch"]Kal'tsit è là dentro?
+[name="Touch"]Da quello che dice Raidian, le sue condizioni non sono per niente buone.
+[charslot(slot = "m", name = "avg_npc_1730_1#7$1")]
+[name="Raidian"]Dr. {@nickname}, dobbiamo farla uscire da lì il prima possibile.
+[name="Raidian"]Se aspettiamo ancora, temo… per la sua incolumità.
+[charslot(slot = "m", name = "avg_npc_1310_1#1$1")]
+[name="Pith"]Non possiamo agire alla cieca: non sappiamo in che situazione siano Kal'tsit e il Sarcofago.
+[name="Pith"]Secondo i rapporti operativi di allora, anche a Chernobog qualcuno entrò in contatto con il Sarcofago, e finì per scatenare conseguenze che nessuno di noi aveva previsto.
+[dialog]
+[charslot]
+[Decision(options="Kal'tsit è diversa.", values="1")]
+[Predicate(references="1")]
+[Decision(options="Lasciate fare a me.;Copritemi.", values="1;2")]
+[Predicate(references="1;2")]
+Ti avvii verso il Sarcofago senza la minima esitazione.
+[dialog]
+[delay(time=1)]
+Sfiori la superficie gelida del Sarcofago, che… ti risponde.
+No: è Kal'tsit a risponderti.
+[dialog]
+[Decision(options="Abbiamo ancora tanta strada da fare insieme.", values="1")]
+[Predicate(references="1")]
+[StopSound(channel="ene", fadetime=2)]
+[PlaySound(key="$d_avg_stonegateopen", volume=1, loop=true, channel="sn")]
+[StopSound(channel="sn", fadetime=3)]
+[delay(time=2)]
+[charslot(slot = "m", name = "avg_1037_amiya3_1#10$3")]
+[name="Amiya"]……
+[name="Amiya"]Dottoressa Kal'tsit, tu—
+[charslot]
+[PlayMusic(intro="$warm_intro", key="$warm_loop", volume=0.6)]
+[name="Voce debole"]…Siete arrivati giusto in tempo.
+[name="Voce debole"]Come sta… Rhodes Island…
+[dialog]
+Tendi la mano verso la persona dentro il Sarcofago.
+[dialog]
+[Decision(options="Stanno tutti bene.;Grazie ai tuoi sforzi.", values="1;2")]
+[Predicate(references="1;2")]
+[Decision(options="Bentornata, Kal'tsit.", values="1")]
+[Predicate(references="1")]
+Ti prende la mano, e la senti più fragile che mai.
+[dialog]
+[Decision(options="Non hai una bella cera.;Cos'è successo?", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot = "m", name = "avg_003_kalts_1#4$1", duration=1.5, isblock=true)]
+[delay(time=0.5)]
+[name="Kal'tsit"]Non preoccuparti per me…
+[charslot(slot = "m", name = "avg_003_kalts_1#1$1")]
+[name="Kal'tsit"]Intervenire su PRTS attraverso il Sarcofago è stato difficile, ma, contro ogni previsione, ho ricevuto un dono.
+[name="Kal'tsit"]Vi trasmetterò subito altre informazioni su PRTS e su Priestess.
+[PlaySound(key="$Mon3tr_n")]
+[charslot(slot="m", name="npc_10002")]
+[name="Mon3tr"](Ruggito teso)
+[charslot(slot = "m", name = "avg_003_kalts_1#11$1")]
+[name="Kal'tsit"]Non aver paura, Mon3tr. Sono ancora qui, davanti a te.
+[name="Kal'tsit"]Non ti abbandonerò.
+[dialog]
+[delay(time=1)]
+[charslot(slot = "m", name = "avg_003_kalts_1#5$1")]
+[name="Kal'tsit"]Dr. {@nickname}, ho trovato la strada per Abyss.
+[name="Kal'tsit"]È ora di mettere fine a questo caos.
+[name="Kal'tsit"]Qui le interferenze sono fortissime: siamo vicinissimi ad Abyss.
+[charslot(slot = "m", name = "avg_1037_amiya3_1#1$3")]
+[name="Amiya"]Ma qui non c'è più nessuna strada, Abyss si nasconde completamente—
+[charslot(slot = "m", name = "avg_003_kalts_1#1$1")]
+[name="Kal'tsit"]A questa distanza, posso individuarne con chiarezza la posizione.
+[charslot]
+Kal'tsit si ferma davanti alla parete più interna e fa un respiro profondo.
+Non si era mai spinta così in profondità—
+[charslot(slot="m", name="npc_10002")]
+[name="Mon3tr"](Gemito ansioso)
+[dialog]
+[charslot]
+[PlaySound(key="$d_gen_walk_n")]
+[delay(time=1)]
+[Decision(options="Non preoccuparti, Mon3tr.;Starò con lei.", values="1;2")]
+[Predicate(references="1;2")]
+Ti metti al fianco di Kal'tsit.
+[dialog]
+[charslot(slot = "m", name = "avg_1037_amiya3_1#8$3")]
+[name="Amiya"]Ci sono anch'io, dottoressa Kal'tsit.
+[dialog]
+[charslot]
+[Decision(options="Rhodes Island affronterà unita la minaccia.", values="1")]
+[Predicate(references="1")]
+[charslot(slot = "m", name = "avg_003_kalts_1#2$1")]
+[name="Kal'tsit"]…Forse stavolta andrà davvero diversamente.
+[charslot(slot = "m", name = "avg_003_kalts_1#5$1")]
+[name="Kal'tsit"]Grazie al Sarcofago ho conservato parte delle autorizzazioni. Aprirò io un passaggio.
+[charslot]
+Kal'tsit tocca la parete che vi separa da Abyss.
+[dialog]
+[stopmusic(fadetime=2)]
+[PlaySound(key="$d_avg_erthshkng", volume=1, loop=true, channel="e")]
+[CameraShake(duration=8, xstrength=10, ystrength=10, vibrato=90, randomness=90, fadeout=true, block=false)]
+[StopSound(channel="e", fadetime=8)]
+[PlaySound(key="$d_avg_rockfall", volume=0.3)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="bg_rhodesengineeringroom",screenadapt="coverall")]
+[charslot(slot = "m", name = "avg_npc_1723_1#6$1")]
+[Delay(time=1)]
+[PlaySound(key="$d_avg_erthshkng", volume=1, loop=true, channel="e")]
+[CameraShake(duration=8, xstrength=10, ystrength=10, vibrato=90, randomness=90, fadeout=true, block=false)]
+[StopSound(channel="e", fadetime=8)]
+[PlaySound(key="$d_avg_rockfall", volume=0.3)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[PlaySound(key="$d_avg_aircraftalarm", volume=1, loop=true, channel="c")]
+[Blocker(a=0.3, r=1,g=0.2,b=0.2, fadetime=0.4, block=true)]
+[Sticker(id="st1", multi = true, text="Attenzione: rilevato flusso energetico anomalo.", x=180,y=170, alignment="left", size=24, delay=0.04, width=800, block = false)]
+[delay(time=0.6)]
+[Sticker(id="st2", multi = true, text="Attenzione: alimentazione di riserva insufficiente.", x=180,y=240, alignment="left", size=24, delay=0.04, width=800, block = false)]
+[delay(time=0.6)]
+[Sticker(id="st3", multi = true, text="Attenzione: energia dei motori insufficiente, motori spenti.", x=180,y=310, alignment="left", size=24, delay=0.04, width=800, block = false)]
+[delay(time=0.6)]
+[Sticker(id="st4", multi = true, text="Attenzione: livello energetico e di propulsione offline.", x=180,y=380, alignment="left", size=24, delay=0.04, width=800, block = false)]
+[delay(time=0.6)]
+[Sticker(id="st5", multi = true, text="Attenzione: ponte superiore offline.", x=180,y=450, alignment="left", size=24, delay=0.04, width=800, block = false)]
+[delay(time=0.6)]
+[Sticker(id="st6", multi = true, text="Attenzione: sistema di comunicazione offline.", x=180,y=520, alignment="left", size=24, delay=0.04, width=800, block = false)]
+[delay(time=0.6)]
+[Sticker(id="st7", multi = true, text="Attenzione: rilevati danni irreparabili ai componenti principali.", x=180,y=590, alignment="left", size=24, delay=0.04, width=800, block = false)]
+[delay(time=0.6)]
+[StopSound(channel="c", fadetime=2)]
+[Sticker(id="st1", duration=0.5, block = false)]
+[Sticker(id="st2", duration=0.5, block = false)]
+[Sticker(id="st3", duration=0.5, block = false)]
+[Sticker(id="st4", duration=0.5, block = false)]
+[Sticker(id="st5", duration=0.5, block = false)]
+[Sticker(id="st6", duration=0.5, block = false)]
+[Sticker(id="st7", duration=0.5, block = false)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=1, block=true)]
+[Sticker(id="st1", multi = true, text="Scusa, Clo… Closu—", x=180,y=170, alignment="left", size=24, delay=0.04, width=800, block = true)]
+[Sticker(id="st1", duration=3, block = false)]
+[PlaySound(key="$d_avg_machinedeath", volume=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=3, block=true)]
+[name="Closure"]“Serbatoio Zero”… grazie.
+[name="Closure"]E finalmente la nave madre si è fermata.
+[dialog]
+[charslot]
+[Background]
+[Background(image="bg_abyss_1",screenadapt="coverall", xScale=1.08, yScale=1.08)]
+[Delay(time=1)]
+[playMusic(intro="$kaltsitteam_intro", key="$kaltsitteam_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[charslot(slot = "m", name = "avg_003_kalts_1#5$1")]
+[name="Kal'tsit"]Mon3tr, proteggi il Dottore.
+[name="Kal'tsit"]D'ora in poi potrai decidere da solo ogni tua azione in base alle condizioni del Dottore. Proteggi il Dottore dalle minacce di nemici sconosciuti…
+[name="Kal'tsit"]e, se nel Dottore stesso dovesse manifestarsi qualcosa di anomalo, dovrai essere tu a trattenere il Dottore.
+[charslot(slot="m",name="npc_10002")]
+[playsound(key="$char_Mon3tr",volume=1)]
+[name="Mon3tr"](Ringhio fiducioso)
+[charslot(slot = "m", name = "avg_003_kalts_1#5$1")]
+[name="Kal'tsit"]Amiya, tieni sempre d'occhio le condizioni di Dr. {@nickname}.
+[name="Kal'tsit"]Una volta entrati in Abyss, tutto ciò che sappiamo della realtà potrebbe essere sconvolto.
+[name="Kal'tsit"]Il pericolo potrà presentarsi in qualsiasi momento, ma la tua incolumità e quella del Dottore avranno sempre la massima priorità. Quella minaccia finale potete affrontarla solo voi.
+[charslot(slot = "m", name = "avg_1037_amiya3_1#1$3")]
+[name="Amiya"]Sì… starò attenta.
+[dialog]
+[charslot]
+[Decision(options="C'è altro a cui devo fare attenzione?", values="1")]
+[Predicate(references="1")]
+[charslot(slot = "m", name = "avg_003_kalts_1#1$1")]
+[name="Kal'tsit"]Ti basta fidarti di ciò che senti nel profondo.
+[name="Kal'tsit"]Dr. {@nickname}, non avevo previsto che questo momento sarebbe arrivato così presto.
+[charslot(slot = "m", name = "avg_003_kalts_1#2$1")]
+[name="Kal'tsit"]Ma ciò che abbiamo vissuto nell'Universo Interiorizzato e a Trimounts mi ha fatto ripensare a molte cose: mi hai mostrato un'altra possibilità.
+[charslot(slot = "m", name = "avg_003_kalts_1#1$1")]
+[name="Kal'tsit"]Qualunque cosa accada d'ora in poi, per te, per me e per tutti a Rhodes Island, è un'incognita.
+[name="Kal'tsit"]Perciò, Dr. {@nickname}, ho bisogno che tu mi dica—
+[name="Kal'tsit"]hai ancora qualche esitazione davanti ai pericoli che potremmo incontrare?
+[dialog]
+[charslot]
+[Decision(options="Sì.;No.", values="1;2")]
+[Predicate(references="1")]
+[Decision(options="Ma non è il pericolo che ho davanti a preoccuparmi.", values="1")]
+[Predicate(references="1")]
+[Decision(options="Kal'tsit, stai ancora cercando di nascondere la tua tensione e i tuoi dubbi.", values="1")]
+[Predicate(references="1")]
+[Decision(options="Non devi sopportare tutto il peso da sola.", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="npc_10002")]
+[name="Mon3tr"](Pungola Kal'tsit, d'accordo)
+[dialog]
+[charslot]
+[Decision(options="Questa volta io e Rhodes Island siamo al tuo fianco.", values="1")]
+[Predicate(references="1")]
+[Predicate(references="2")]
+[Decision(options="Con voi accanto, il pericolo che ho davanti non mi preoccupa.", values="2")]
+[Predicate(references="2")]
+[Decision(options="Semmai, è per te che mi preoccupo.", values="2")]
+[Predicate(references="2")]
+[Decision(options="Da quando siamo in quest'area sei tesissima.", values="2")]
+[Predicate(references="2")]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[PlaySound(key="$Mon3tr_n")]
+[charslot(slot="m",name="npc_10002")]
+[name="Mon3tr"](Ringhio inquieto)
+[dialog]
+[charslot]
+[Decision(options="Kal'tsit…", values="2")]
+[Predicate(references="2")]
+[Decision(options="Credimi: io e Rhodes Island siamo con te.", values="2")]
+[Predicate(references="2")]
+[Predicate(references="1;2")]
+[Decision(options="Dimmi cosa devo fare adesso.", values="1")]
+[Predicate(references="1")]
+[charslot(slot = "m", name = "avg_003_kalts_1#1$1")]
+[name="Kal'tsit"]Ho riattivato il programma di apertura di Abyss, e l'energia necessaria ad aprire il compartimento è pronta.
+[name="Kal'tsit"]Ma non ho le autorizzazioni complete per entrare in Abyss.
+[charslot(slot="m", name="avg_017_huang_1#7$2")]
+[name="Blaze"]Eh?
+[name="Blaze"]Allora dobbiamo entrare sfondando? Magari anche Misery riesce a inventarsi qualcosa.
+[charslot(slot = "m", name = "avg_003_kalts_1#2$1")]
+[name="Kal'tsit"](Scuote la testa)
+[charslot(slot = "m", name = "avg_003_kalts_1#1$1")]
+[name="Kal'tsit"]Abyss è una delle aree più nascoste e più protette di tutta Terra. Al momento c'è una sola persona autorizzata ad aprirla.
+Senti lo sguardo di Kal'tsit posarsi su di te.
+[charslot(slot = "m", name = "avg_1037_amiya3_1#1$3")]
+[name="Amiya"]…Dottore?
+[dialog]
+[charslot]
+[Decision(options="…Se c'è bisogno di me.;Non mi tirerò indietro.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot = "m", name = "avg_003_kalts_1#1$1")]
+[name="Kal'tsit"]Diciassette anni fa, quando finalmente ritrovai la “Rhodes Island”, gran parte della sua struttura era stata corrosa e distrutta dal lungo scorrere del tempo.
+[name="Kal'tsit"]Solo Abyss, al centro, e le aree intorno erano rimaste intatte.
+[name="Kal'tsit"]Grazie a una fonte di energia sconosciuta presente in Abyss, anche PRTS continuava a funzionare regolarmente, e in seguito divenne l'ossatura del sistema di comando su cui abbiamo fatto affidamento.
+[charslot(slot = "m", name = "avg_003_kalts_1#2$1")]
+[name="Kal'tsit"]Ma nessuno ha più aperto Abyss da… oltre diecimila anni.
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="60_i11_1R", screenadapt="coverall",x=-250)]
+[BackgroundTween(xScaleFrom=1.1, yScaleFrom=1.1, xScaleTo=1, yScaleTo=1, duration=20, block=false)]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[name="Kal'tsit"]Finché tre anni fa, quando l'“Amnannam” discese del tutto, cominciai a rendermi conto che la crisi si avvicinava più in fretta di quanto avessi previsto.
+[name="Kal'tsit"]Molti di noi hanno vissuto quel caos in prima persona. Il rimpianto e il dolore sono ancora vivi nella nostra memoria.
+[name="Ascalon"]……
+Ascalon solleva in silenzio la lama celata, pronta a reagire a qualsiasi pericolo improvviso.
+Raidian percepisce il sottile turbamento di Ascalon e, per abitudine, usa le sue Arti dell'Originium per calmare lei e tutti i colleghi presenti.
+[name="Kal'tsit"]In questi tre anni abbiamo continuato a rafforzare le difese della nave madre, e ci siamo esercitati più volte ad affrontare minacce che cercassero di sgretolare Rhodes Island dall'interno.
+[name="Kal'tsit"]È grazie all'impegno comune di tutti gli operatori se, quando è scoppiato l'imprevisto, abbiamo potuto individuare in fretta l'origine della crisi.
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background(image="60_i11_1L", screenadapt="coverall",x=250)]
+[BackgroundTween(xScaleFrom=1.1, yScaleFrom=1.1, xScaleTo=1, yScaleTo=1, duration=20, block=false)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[name="Kal'tsit"]Ora, però, siamo arrivati al limite della nebbia: un passo più in là, e c'è solo l'ignoto.
+[name="Kal'tsit"]Anch'io ho esitato. Ma il Dottore ha ragione: possiamo superare questa crisi, come abbiamo fatto ogni volta.
+[name="Kal'tsit"]Perché siamo sempre stati insieme.
+La penna d'osso di Logos traccia un lieve gesto nell'aria: le parole escono dalle sue labbra, e subito dopo giunge la protezione.
+[name="Mechanist"]Era tanto che non agivamo tutti insieme, così compatti. Come ti senti, Logos?
+[name="Logos"]Concentrato.
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background]
+[Background(image="60_i11_1M",screenadapt="coverall")]
+[BackgroundTween(xScaleFrom=1.2, yScaleFrom=1.2, xScaleTo=1.05, yScaleTo=1.05, duration=20, block=false)]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[name="Amiya"]In base alle informazioni raccolte finora, in Abyss non ci sono solo i componenti centrali di PRTS.
+[name="Amiya"]È molto probabile che in un Sarcofago lì dentro dorma un individuo di nome “Priestess”.
+[name="Kal'tsit"]Se Priestess si risveglia, dovrete unire tutte le vostre forze ed eliminarla il più in fretta possibile.
+[dialog]
+[Decision(options="……", values="1")]
+[Predicate(references="1")]
+[name="Kal'tsit"]È il modo migliore per evitare imprevisti, Dr. {@nickname}.
+[name="Kal'tsit"]Appena risvegliata sarà al suo punto più debole… e le servirà anche un po' di tempo per adattarsi all'ambiente di oggi.
+[name="Amiya"]Dottore…?
+Tocchi la parete davanti a te, e quella strana sensazione sotto le dita ti fa accelerare il battito.
+Hai un presentimento: questo luogo ti stava aspettando, o meglio… esiste proprio per te.
+La parete trema. Ti sembra anche di sentire un allarme, così forte da squarciarti quasi i timpani.
+Per un istante ti perdi: quel suono lacerante viene dal presente, o dal passato?
+[name="Amiya"]Abyss sta cambiando!
+La superficie della parete comincia a muoversi in modo irregolare, e si apre una crepa.
+[dialog]
+[PlaySound(key="$d_avg_spirlstrsndlss", volume=1, loop=true, channel="sp")]
+[StopSound(channel="sp", fadetime=4)]
+[Background(image="60_i11_2M",screenadapt="coverall", xScale=1.05, yScale=1.05, fadetime=2)]
+[CameraShake(duration=4, xstrength=10, ystrength=10, vibrato=90, randomness=90, fadeout=true, block=false)]
+[StopSound(channel="e", fadetime=6)]
+[PlaySound(key="$d_avg_wind", volume=1)]
+[delay(time=2)]
+Dalla crepa erompe una corrente d'aria.
+[name="Logos"]“Velo.”
+[dialog]
+[PlaySound(key="$d_avg_magicwrite", volume=0.6,loop=true,channel="logos")]
+[StopSound(channel="logos", fadetime=6)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=0.4, r=255, g=255, b=255, fadetime=1, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=2, block=true)]
+La formula del Banshee diventa una barriera invisibile che arresta l'impeto della corrente.
+[name="Ascalon"]Indietro, Dottore.
+[name="Ascalon"]Tutti in guardia.
+[dialog]
+[PlaySound(key="$d_avg_attack_ready", volume=1)]
+[delay(time=1)]
+[CameraShake(duration=0.8, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[playsound(key="$Mon3tr_n",volume=1)]
+[name="Mon3tr"](Ruggito acuto)
+[dialog]
+[BackgroundTween(xScaleFrom=1.05, yScaleFrom=1.05, xScaleTo=1, yScaleTo=1, duration=6, block=false)]
+[curtain(direction = 0,fillfrom = 0.01,fillto = 0.33, fadetime=6)]
+[curtain(direction = 4,fillfrom = 0.01,fillto = 0.33, fadetime=6)]
+[delay(time=4)]
+[largebg(imagegroup="60_i11_2L/60_i11_2R", solidwidth="1920/1920", solidheight=720, x=-950, fadetime=4)]
+[largebgtween(duration = 4, xScaleFrom=0.36, xScaleTo=0.34, yScaleFrom=0.36, yScaleTo=0.34, block = false)]
+[delay(time=5)]
+[Background]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Sticker(id="st1", multi = true, text="……Dr.{@nickname}……", x=250,y=300, alignment="center", duration=1, size=24, delay=0.04, width=800)]
+[Sticker(id="st1", multi = true, text="\n\n…Non avrei mai pensato che stavolta sarei stata io a non voler lasciare la presa.", block = true)]
+[Sticker(id="st1", duration=0.5, block = false)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Sticker(id="st2", text="<color=#888888>Kal'tsit</color>", hidelog=true, x=170, y=158, alignment="center", duration=0.01, size=28, delay=0, width=750, block = false)]
+[Sticker(id="st3", text="Amiya, pensa a proteggere il Dottore.", x=380, y=160, alignment="center", size=24, delay=0.04, width=750)]
+[Sticker(id="st3", block=false)]
+[Sticker(id="st2", block=false)]
+[Sticker(id="st4", text="<color=#888888>Amiya</color>", hidelog=true, x=170, y=520, alignment="center", duration=0.01, size=28, delay=0, width=750, block = false)]
+[Sticker(id="st5", text="Mh.", x=300, y=522, alignment="center", size=24, delay=0.04, width=750)]
+[Sticker(id="st4", block=false)]
+[Sticker(id="st5", block=false)]
+[PlaySound(key="$d_avg_crystalmagic_loop", volume=0, loop=true, channel="cr")]
+[SoundVolume(volume=0.6, channel="cr",fadetime=2)]
+Fili rosa si avvolgono attorno al suo bastone e salgono verso l'alto, mentre sopra la sua testa compare la Corona Nera.
+[dialog]
+[PlaySound(key="$d_gen_transmissionget", volume=1)]
+[delay(time=1)]
+[Sticker(id="st2", text="<color=#888888>Raidian</color>", hidelog=true, x=470, y=158, alignment="center", duration=0.01, size=28, delay=0, width=750, block = false)]
+[Sticker(id="st3", multi = true, text="Campo di comunicazione elettromagnetico stabilito.", x=900, y=160, alignment="center", size=24, delay=0.04, width=300)]
+[Sticker(id="st3", block=false)]
+[Sticker(id="st2", block=false)]
+Anche la voce di Mantra risuona dentro di te—
+[dialog]
+[Sticker(id="st4", text="<color=#888888>Mantra</color>", hidelog=true, x=470, y=520, alignment="center", duration=0.01, size=28, delay=0, width=750, block = false)]
+[Sticker(id="st5", multi = true, text="Se vi serve aiuto, basta pensarlo. Ci siamo tutti.", x=930, y=522, alignment="center", size=24, delay=0.04, width=300)]
+[Sticker(id="st5", block=false)]
+[Sticker(id="st4", block=false)]
+[Sticker(id="st6", text="<color=#888888>Stormeye</color>", hidelog=true, x=70, y=158, alignment="left", duration=0.01, size=28, delay=0, width=750, block = false)]
+[Sticker(id="st7", multi = true, text="Che ne dici di coprirmi il fianco, Sharp?", x=240, y=160, alignment="left", size=24, delay=0.04, width=750)]
+[Sticker(id="st6", block=false)]
+[Sticker(id="st7", block=false)]
+[Sticker(id="st8", text="<color=#888888>Sharp</color>", hidelog=true, x=70, y=520, alignment="left", duration=0.01, size=28, delay=0, width=750, block = false)]
+[Sticker(id="st9", multi = true, text="Allora vedi di tenere ben saldo l'arco.", x=200, y=525, alignment="left", size=24, delay=0.04, width=750)]
+[Sticker(id="st8", block=false)]
+[Sticker(id="st9", block=false)]
+[StopSound(channel="cr", fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Sticker(id="st1", multi = true, text="Dr. {@nickname}, sono sicura che il legame tra noi supererà il tempo e lo spazio.", x=250,y=300, alignment="center", duration=1, size=24, delay=0.04, width=800)]
+[Sticker(id="st1", multi = true, text="\n\nAlla fine della civiltà, adornata di tenebre e di punti di luce stellare, ci rivedremo comunque. Di sicuro.", block = true)]
+[Sticker(id="st1", multi = true, text="\n\nAspetterò quel giorno.", block = true)]
+[Sticker(id="st1", duration=0.5, block = false)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Sticker(id="st6", text="<color=#888888>Blaze</color>", hidelog=true, x=370, y=158, alignment="left", duration=0.01, size=28, delay=0, width=750, block = false)]
+[Sticker(id="st7", multi = true, text="Gattina, se ti serve una mano, chiamami!", x=440, y=160, alignment="left", size=24, delay=0.04, width=750)]
+[Sticker(id="st6", block=false)]
+[Sticker(id="st7", block=false)]
+[Sticker(id="st4", text="<color=#888888>Rosmontis</color>", hidelog=true, x=370, y=520, alignment="center", duration=0.01, size=28, delay=0, width=750, block = false)]
+[Sticker(id="st5", multi = true, text="Ok.", x=730, y=522, alignment="center", size=24, delay=0.04, width=300)]
+[Sticker(id="st5", block=false)]
+[Sticker(id="st4", block=false)]
+[Sticker(id="st6", text="<color=#888888>Pith</color>", hidelog=true, x=170, y=158, alignment="center", duration=0.01, size=28, delay=0, width=750, block = false)]
+[Sticker(id="st7", multi = true, text="L'ambiente circostante sta sopprimendo le nostre Arti dell'Originium, ma l'Arco di Originium sembra funzionare ancora.", x=640, y=160, alignment="center", size=24, delay=0.04, width=550)]
+[Sticker(id="st6", block=false)]
+[Sticker(id="st7", block=false)]
+[Sticker(id="st8", text="<color=#888888>Touch</color>", hidelog=true, x=70, y=520, alignment="center", duration=0.01, size=28, delay=0, width=750, block = false)]
+[Sticker(id="st9", multi = true, text="Tra poco muovetevi pure senza timore.", x=300, y=522, alignment="center", size=24, delay=0.04, width=750)]
+[Sticker(id="st8", block=false)]
+[Sticker(id="st9", block=false)]
+[Sticker(id="st6", text="<color=#888888>Misery</color>", hidelog=true, x=0, y=158, alignment="center", duration=0.01, size=28, delay=0, width=750, block = false)]
+[Sticker(id="st7", multi = true, text="Dottore, posso entrare prima io a verificare la situazione—", x=380, y=160, alignment="center", size=24, delay=0.04, width=550)]
+[Sticker(id="st6", block=false)]
+[Sticker(id="st7", block=false)]
+[Decision(options="No, ho una sensazione…", values="1")]
+[Predicate(references="1")]
+[Decision(options="Qui non c'è nessuna minaccia.", values="1")]
+[Predicate(references="1")]
+[Sticker(id="st2", text="<color=#888888>Kal'tsit</color>", hidelog=true, x=170, y=158, alignment="center", duration=0.01, size=28, delay=0, width=750, block = false)]
+[Sticker(id="st3", multi = true, text="Ed è proprio questo che mi preoccupa di più.", x=380, y=160, alignment="center", size=24, delay=0.04, width=750)]
+[Sticker(id="st3", block=false)]
+[Sticker(id="st2", block=false)]
+[Decision(options="Vado avanti io, statemi dietro.", values="1")]
+[Predicate(references="1")]
+[Sticker(id="st4", text="<color=#888888>Amiya</color>", hidelog=true, x=170, y=520, alignment="center", duration=0.01, size=28, delay=0, width=750, block = false)]
+[Sticker(id="st5", multi = true, text="Vengo con te.", x=330, y=522, alignment="center", size=24, delay=0.04, width=750)]
+[Sticker(id="st4", block=false)]
+[Sticker(id="st5", block=false)]
+[playsound(key="$char_Mon3tr",volume=1)]
+[Sticker(id="st6", text="<color=#888888>Mon3tr</color>", hidelog=true, x=170, y=158, alignment="center", duration=0.01, size=28, delay=0, width=750, block = false)]
+[Sticker(id="st7", multi = true, text="(Ringhio deciso)", x=330, y=160, alignment="center", size=24, delay=0.04, width=750)]
+[Sticker(id="st6", block=false)]
+[Sticker(id="st7", block=false)]
+[Sticker(id="st2", text="<color=#888888>Kal'tsit</color>", hidelog=true, x=0, y=158, alignment="center", duration=0.01, size=28, delay=0, width=750, block = false)]
+[Sticker(id="st3", multi = true, text="Tenetevi pronti, tutti quanti: la sorte di Rhodes Island è nelle nostre mani.", x=380, y=160, alignment="center", size=24, delay=0.04, width=750)]
+[Sticker(id="st3", block=false)]
+[Sticker(id="st2", block=false)]
+[Decision(options="Insieme.", values="1")]
+[Predicate(references="1")]
+Varcate la crepa ed entrate nello spazio al di là.
+[dialog]
+[PlaySound(key="$d_avg_footsteps_flock", volume=1, loop=true, channel="f")]
+[StopSound(channel="f", fadetime=3)]
+[curtain(direction = 0, fillfrom = 0.33, fillto = 0.33, a=0, fadetime=2)]
+[curtain(direction = 4,fillfrom = 0.33, fillto = 0.33, a=0, fadetime=2)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=3, block=true)]
+[delay(time=1)]
+[charslot]
+[largebg]
+[Sticker(id="st1", multi = true, text="<color=#000000>Lo aspetterò, te lo giuro. Aspettami.</color>", x=250,y=300, alignment="center", duration=1, size=24, delay=0.04, width=800)]
+[Sticker(id="st1", multi = true, text="<color=#000000>\n\nE tu aspetta me.</color>", block = true)]
+[Sticker(id="st1", duration=2, block = false)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[subtitle]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=2, block=true)]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[stopmusic(fadetime=2)]
+[charslot]
+[Background]
+[Image]

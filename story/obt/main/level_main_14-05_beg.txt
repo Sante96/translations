@@ -1,0 +1,487 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="50_g16_scourgeswamp",screenadapt="showall")]
+[Delay(time=1)]
+[playMusic(intro="$escape_intro", key="$escape_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[charslot(slot = "m", name = "avg_npc_053", duration=0.7)]
+[Delay(time=1)]
+[charslot(slot = "m", name = "avg_npc_053",focus="m")]
+[name="Mercenario timoroso"]Paprika, Paprika!
+[charslot(slot = "m", name = "avg_4071_peper_1#5$1",focus="m")]
+[name="Paprika"]Ehi! Non andate in giro così!
+[charslot(slot = "m", name = "avg_npc_053",focus="m")]
+[name="Mercenario timoroso"]Scappiamo!
+[charslot(slot = "m", name = "avg_4071_peper_1#10$1",focus="m")]
+[name="Paprika"]Ma che dici?
+[charslot(slot = "m", name = "avg_npc_053",focus="m")]
+[name="Mercenario timoroso"]Me ne sono appena accorto: i mercenari di quella W sono usciti tutti. Dev'essere che la Commissione Militare ci sta già attaccando.
+[charslot(slot = "m", name = "avg_4071_peper_1#10$1",focus="m")]
+[name="Paprika"]A maggior ragione dovete stare nascosti, o vi beccate qualche cannonata vagante.
+[charslot(slot = "m", name = "avg_npc_053",focus="m")]
+[name="Mercenario timoroso"]Non dimenticarlo: è stata la Commissione Militare ad assoldarci!
+[name="Mercenario timoroso"]Ormai sono qui, e quelli che stanno da questa parte prima o poi sono spacciati!
+[name="Mercenario timoroso"]È l'occasione buona per salvarci la pelle. Quando vedremo il generale Manfred, potremo spiegargli tutto!
+[charslot(slot = "m", name = "avg_4071_peper_1#11$1",focus="m")]
+[name="Paprika"]Volete tornare da lui… Volete restare in Victoria ad ammazzare altra gente?
+[charslot(slot = "m", name = "avg_npc_053",focus="m")]
+[name="Mercenario timoroso"]Non posso mica pensare a tutto! Se il generale scopre che ci siamo arresi, allora sì che siamo morti!
+[name="Mercenario timoroso"]Pur di sopravvivere, se mi dicono di trasportare merci trasporto merci, e se mi dicono di ammazzare ammazzo!
+[name="Mercenario timoroso"]Se vuoi restare qui, fai come ti pare! Io me ne vado! Addio!
+[Dialog]
+[PlaySound(key="$rungeneral", volume=0.9)]
+[charslot(duration=1)]
+[Delay(time=2)]
+[playsound(key="$d_avg_grenadethrow")]
+[playsound(key="$d_gen_explo_n",delay=1)]
+[delay(time=1)]
+[CameraShake(duration=0.8,xstrength=40, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.5, block=true)]
+[delay(time=0.3)]
+[PlaySound(key="$grenade_explosion",volume=0.7)]
+[CameraShake(duration=2,xstrength=40, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_avg_explosion", volume=0.7, loop=false, channel="explo",delay=1)]
+[delay(time=2)]
+[Dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="bg_black", screenadapt="coverall", block=true)]
+[delay(time=1)]
+[playMusic(intro="$frontline_intro", key="$frontline_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=0.5)]
+Cinquanta ore dall'inizio dell'operazione
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Background(image="50_g1_originiumcanyon", screenadapt="coverall", block=true)]
+[charslot(slot = "m", name = "avg_npc_1333_1#6$1",focus="m")]
+[delay(time=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[charslot(slot = "m", name = "avg_npc_1333_1#6$1",focus="m")]
+[name="Nadine"]Lei ha davvero una gran fortuna, maggiore Ulšulah.
+[name="Nadine"]Non capita spesso di perdere un equipaggiamento bellico di importanza vitale, farsi catturare dai ribelli e poi tornare tutti interi.
+[name="Nadine"]Del resto, siete tutti mercenari dello Scar Market: lei e i suoi vecchi colleghi andate proprio d'accordo, eh.
+[charslot(slot = "m", name = "avg_npc_1067_1#5$1",focus="m")]
+[name="Ulšulah"]Chiudi il becco, piccola Nachzehrer. Non spetta a te giudicare i miei fallimenti.
+[charslot(slot = "m", name = "avg_npc_404_1#6$1",focus="m")]
+[name="Manfred"]In ogni caso, che la maggiore Ulšulah sia sopravvissuta è una buona notizia per la Commissione Militare.
+[charslot(slot = "m", name = "avg_npc_1067_1#10$1",focus="m")]
+[name="Ulšulah"]Generale Manfred, io—
+[charslot(slot = "m", name = "avg_npc_404_1#1$1",focus="m")]
+[name="Manfred"]Della caduta del Sovrano dei Vampiri sono già al corrente. Le spiegazioni possono aspettare.
+[name="Manfred"]Ma spero che, se sei qui, tu abbia portato qualcosa di valore.
+[charslot(slot = "m", name = "avg_npc_1067_1#1$1",focus="m")]
+[name="Ulšulah"]Ho portato la posizione dello scheletro… e informazioni dettagliate sui mercenari rimasti a sorvegliarlo.
+[charslot(slot = "m", name = "avg_npc_1333_1#7$1",focus="m")]
+[name="Nadine"]Tutto qui? A sentirla, sarebbe stata più utile se fosse rimasta nelle mani di quei mercenari.
+[charslot(slot = "m", name = "avg_npc_404_1#1$1",focus="m")]
+[name="Manfred"]Voglio sentire cosa ne pensi.
+[charslot(slot = "m", name = "avg_npc_1067_1#7$1",focus="m")]
+[name="Ulšulah"]Lo scheletro del Feranmut non si avvia, e quei mercenari stanno cercando in tutti i modi di rimetterlo in moto. Qualunque cosa abbiano in mente di fare, avrà a che fare con quello.
+[charslot(slot = "m", name = "avg_npc_1067_1#1$1",focus="m")]
+[name="Ulšulah"]Non conosco nei dettagli il piano di quei mercenari, ma, chissà perché, sembra che a guardia dello scheletro abbiano lasciato poca gente.
+[charslot(slot = "m", name = "avg_npc_404_1#6$1",focus="m")]
+[name="Manfred"]Anche Hoederer è tra loro?
+[charslot(slot = "m", name = "avg_npc_1067_1#10$1",focus="m")]
+[name="Ulšulah"]…Sì.
+[charslot(slot = "m", name = "avg_npc_404_1#3$1",focus="m")]
+[name="Manfred"]……
+[charslot(slot = "m", name = "avg_npc_404_1#1$1",focus="m")]
+[name="Manfred"]Date l'ordine: circondate la gola.
+[name="Manfred"]Riprendete subito la Spina, a qualsiasi costo.
+[charslot(slot = "m", name = "avg_npc_1333_1#6$1",focus="m")]
+[name="Nadine"]Sissignore!
+[charslot(slot = "m", name = "avg_npc_1067_1#1$1",focus="m")]
+[name="Ulšulah"]Generale Manfred, per la battaglia che ci aspetta—
+[charslot(slot = "m", name = "avg_npc_404_1#1$1",focus="m")]
+[name="Manfred"]Tu non ne farai parte. Resta nelle retrovie.
+[charslot(slot = "m", name = "avg_npc_1067_1#1$1",focus="m")]
+[name="Ulšulah"]Ricevuto…
+[charslot(slot = "m", name = "avg_npc_1067_1#10$1",focus="m")]
+[name="Ulšulah"]Generale… per sicurezza, vorrei comunque chiederle una cosa.
+[name="Ulšulah"]Se il nemico opponesse una resistenza accanita e non riuscissimo a prendere lo scheletro in tempi brevi, cosa dovremmo fare?
+[charslot(slot = "m", name = "avg_npc_404_1#1$1",focus="m")]
+[name="Manfred"]……
+[name="Manfred"]Non mi piace sentire ipotesi del genere, Ulšulah.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Background(image="43_g1_giantmonstercockpit", screenadapt="coverall", block=true)]
+[delay(time=1)]
+[PlaySound(key="$e_skill_explodebris",volume=0.6)]
+[CameraShake(duration=2,xstrength=25, ystrength=25, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[charslot(slot = "m", name = "avg_4088_hodrer_1#7$1",focus="m")]
+[name="Hoederer"]Le truppe di Manfred sono arrivate, e un po' prima del previsto.
+[charslot(slot = "m", name = "avg_4087_ines_1#9$1",focus="m")]
+[name="Ines"]E sulle truppe delle Corti? Ulšulah ancora non ha detto niente?
+[charslot(slot = "m", name = "avg_4088_hodrer_1#7$1",focus="m")]
+[name="Hoederer"]È scappata.
+[charslot(slot = "m", name = "avg_4088_hodrer_1#1$1",focus="m")]
+[name="Hoederer"]È stata una mia disattenzione…
+[charslot(slot = "m", name = "avg_4087_ines_1#9$1",focus="m")]
+[name="Ines"]……
+[charslot(slot = "m", name = "avg_4087_ines_1#1$1",focus="m")]
+[name="Ines"]Questo conto lo regoliamo dopo.
+[charslot(slot = "m", name = "avg_4088_hodrer_1#1$1",focus="m")]
+[name="Hoederer"]E W?
+[charslot(slot = "m", name = "avg_4087_ines_1#9$1",focus="m")]
+[name="Ines"]È uscita a controllare cosa succede sul campo di battaglia. Nel peggiore dei casi, si scontrerà con il nemico prima di noi.
+[charslot(slot = "m", name = "avg_4132_ascln_1#4$1",focus="m")]
+[name="Ascalon"]Se Ulšulah è tornata da Manfred, la nostra posizione attuale e lo schieramento delle nostre difese potrebbero essere già del tutto scoperti.
+[name="Ascalon"]Il divario di forze tra noi e il nemico è troppo grande: in una guerra di logoramento non abbiamo speranze.
+[Dialog]
+[charslot]
+[PlaySound(key="$d_avg_explosion", volume=0.3)]
+[CameraShake(duration=1,xstrength=15, ystrength=15, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Delay(time=1)]
+[charslot(slot = "m", name = "avg_4088_hodrer_1#7$1",focus="m")]
+[name="Hoederer"]Sono cinquanta ore che il Dottore e gli altri sono partiti. Qualche comunicazione?
+[charslot(slot = "m", name = "avg_4087_ines_1#9$1",focus="m")]
+[name="Ines"]Niente di niente.
+[charslot(slot = "m", name = "avg_4088_hodrer_1#7$1",focus="m")]
+[name="Hoederer"]Comunque vada, dobbiamo resistere fino all'ora stabilita.
+[charslot(slot = "m", name = "avg_4087_ines_1#9$1",focus="m")]
+[name="Ines"]Con gli uomini che abbiamo, per fermare l'esercito della Commissione Militare per un giorno intero dovremmo sperare che una Catastrofe si abbatta sulla testa di Manfred. Ma adesso le Catastrofi obbediscono pure a loro.
+[name="Ines"]La Commissione Militare non permetterà mai che un'arma capace di minacciare il suo dominio dei cieli finisca nelle nostre mani. Faranno di tutto per toglierci di mezzo.
+[charslot(slot = "m", name = "avg_4088_hodrer_1#2$1",focus="m")]
+[name="Hoederer"]…Non ci resta che scommettere.
+[charslot(slot = "m", name = "avg_4132_ascln_1#8$1",focus="m")]
+[name="Ascalon"]Cioè?
+[charslot(slot = "m", name = "avg_4088_hodrer_1#1$1",focus="m")]
+[name="Hoederer"]Scommettere che nemmeno Manfred voglia distruggere questo scheletro.
+[charslot(slot = "m", name = "avg_4087_ines_1#13$1",focus="m")]
+[name="Ines"]…Speriamo che tu conosca Manfred davvero bene quanto credi.
+[charslot(slot = "m", name = "avg_4087_ines_1#1$1",focus="m")]
+[name="Ines"]Un'ultima domanda: se arriva l'ora e dal Dottore non abbiamo ancora ricevuto notizie, che facciamo?
+[charslot(slot = "m", name = "avg_4088_hodrer_1#1$1",focus="m")]
+[name="Hoederer"]Allora abbandoniamo lo scheletro.
+[name="Hoederer"]Combattere fino alla morte non ha senso. La priorità è evacuare le persone: in qualsiasi momento, il nostro primo dovere, quello fondamentale, è che resti in vita più gente possibile.
+[charslot(slot = "m", name = "avg_4132_ascln_1#1$1",focus="m")]
+[name="Ascalon"]Valutazione ragionevole. Nessuna obiezione.
+[charslot(slot = "m", name = "avg_4088_hodrer_1#8$1",focus="m")]
+[multiline(name="Hoederer")]C'è anche un altro modo che forse potrebbe rallentare l'attacco delle truppe delle Corti…
+[charslot(slot = "m", name = "avg_4088_hodrer_1#7$1",focus="m")]
+[multiline(name="Hoederer")]Eliminare direttamente il loro comandante.
+[name="Hoederer"]Signorina Ascalon.
+[charslot(slot = "m", name = "avg_4132_ascln_1#1$1",focus="m")]
+[name="Ascalon"]…Sì.
+[charslot(slot = "m", name = "avg_4132_ascln_1#4$1",focus="m")]
+[name="Ascalon"]Lo ucciderò.
+[Dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="50_g6_sarkazancientruins", screenadapt="coverall", block=true)]
+[delay(time=1)]
+[PlayMusic(intro="$ponder_intro", key="$ponder_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=0.5)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Subtitle(text="Fa un freddo cane.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Non vorrei ammetterlo, ma sento che il cuore mi batte all'impazzata, e devo sforzarmi per non tremare.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="È identico a quella volta che ho affrontato Talulah da sola—no, è perfino peggio.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Questo tipo strano che ho davanti dev'essere il padrone dei mostri di prima, il padrone di questo posto. Non sembra ostile nei miei confronti? No, non si degna nemmeno di voltarsi a guardarmi.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Continua a battere con calma l'ascia su quelle ossa cristallizzate. Li ha uccisi tutti lui?", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Maledizione, ho il dito della mano destra sul grilletto, eppure non riesco a muovermi di un millimetro.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Datti una svegliata, W! Non ne hai già visti abbastanza, di mostri spaventosi?", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Devo capire che diavolo è, e che c'entra questa grotta con Sua Altezza. Le risposte gliele tirerò fuori di bocca a forza.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[subtitle]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[delay(time=0.5)]
+[charslot(slot = "m", name = "avg_npc_412_1#5$1",focus="m")]
+[name="W"]Ehi, pezzo di legno marcio. Ascolta, non ho tempo da perdere con te. Ho solo qualche domanda, e dalle tue risposte dipende se le mie bombe ti arriveranno in faccia o no.
+[name="W"]Questo è un altare dei Confessarii. Sei un Confessarius?
+[Dialog]
+[charslot]
+[PlaySound(key="$p_imp_axe_h", volume=0.9)]
+[PlaySound(key="$p_imp_axe_h", loop=false,channel="axe",volume=1,delay=1.2)]
+[CameraShake(duration=0.8,xstrength=15, ystrength=15, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Delay(time=1)]
+[CameraShake(duration=1,xstrength=20, ystrength=20, vibrato=30, randomness=90, fadeout=true, block=false)]
+[delay(time=1)]
+Clang— clang—
+I colpi dell'ascia non si fermano e mantengono il loro ritmo inquietante, come se fosse così dall'inizio dei tempi.
+Lo strano individuo apre lentamente bocca.
+[Dialog]
+[charslot(slot = "m", name = "avg_npc_1332_1#1$2",focus="m")]
+[name="？？？"]Io sono… servitore del Re dei Sarkaz, Qui'sartuštaj.
+[name="？？？"]La stirpe del Re dei Sarkaz si perpetua attraverso la vita e la morte.
+[name="？？？"]Se Confessarius è colui che serve il Re dei Sarkaz, allora anch'io sono… un Confessarius.
+[Dialog]
+[charslot(slot = "m", name = "avg_npc_412_1#5$1",focus="m")]
+[delay(time=0.2)]
+[playsound(key="$d_avg_gunequip",volume=0.7)]
+[delay(time=1)]
+[charslot(slot = "m", name = "avg_npc_412_1#5$1",focus="m")]
+[name="W"]Quanti giri di parole… Allora sai parlare come una persona normale.
+[name="W"]Prima che apra il fuoco, ti lascio un po' di tempo per presentarti. E poi, che diavolo di posto è questo? Che c'entra con i Confessarii?
+[charslot(slot = "m", name = "avg_npc_1332_1#1$2",focus="m")]
+[name="？？？"]Qa… lid'čoa… Qalid'čoa… la “Chiave”.
+[name="Qalid'čoa"]Ma per questa chiave non esiste più una porta da aprire. Ora non sono che il… custode di questo profondo sepolcro.
+[charslot(slot = "m", name = "avg_npc_412_1#13$1",focus="m")]
+[name="W"]Ma che stai dicendo… un sepolcro? Il sepolcro di chi?
+[charslot(slot = "m", name = "avg_npc_1332_1#1$2",focus="m")]
+[name="Qalid'čoa"]Degli innumerevoli eroi che un tempo ebbe Kazdel, e dei nemici che caddero per mano loro.
+[name="Qalid'čoa"]Il “Portatore della Lapide”, gli “Otto Campioni”, gli “Undici Prodi”… Uno dopo l'altro sono caduti nel corso della storia, e molti di loro li ho accompagnati io stesso all'ultimo congedo.
+[name="Qalid'čoa"]Qui riposano le loro armi e le loro armature: le ceneri dei giorni passati.
+[charslot(slot = "m", name = "avg_npc_412_1#13$1",focus="m")]
+[name="W"]Mi prendi in giro? Hai avuto a che fare con tutta questa gente? Non sarai mica della stessa generazione della vecchiaccia?
+[charslot(slot = "m", name = "avg_npc_412_1#12$1",focus="m")]
+[name="W"]Che noia, voi vecchi mostri, sempre aggrappati al passato. Se vi scordate cosa avete mangiato ieri sera, oggi non riuscite più a camminare?
+[charslot(slot = "m", name = "avg_npc_1332_1#1$2",focus="m")]
+[name="Qalid'čoa"]Coloro che emersero dall'Età degli Eroi furono, una volta dopo l'altra, considerati la speranza di salvezza dei Sarkaz…
+[name="Qalid'čoa"]Ma fallirono tutti, e divennero un pugno di polvere in questo sepolcro.
+[name="Qalid'čoa"]Ciò che hai sotto i piedi è la spada del Re dei Sarkaz Qui'lon, chiamata Furia Azzurra.
+[name="Qalid'čoa"]Theresis rifiutò di cingere questa spada e la lasciò qui. Ciononostante, non dovresti calpestarla.
+[charslot(slot = "m", name = "avg_npc_412_1#12$1",focus="m")]
+[multiline(name="W")]Qui'lon? Ma non è uno che esiste solo nei miti—
+[charslot(slot = "m", name = "avg_npc_412_1#12$1",focus="m")]
+[multiline(name="W")]Non mi stai prendendo per i fondelli?
+[Dialog]
+[charslot(duration=0.5)]
+[PlaySound(key="$d_avg_kneelsnow_s", volume=1)]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Subtitle(text="Maledizione, devo aver fatto un passo indietro senza accorgermene.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Perché mai dovrei credergli? E anche se fosse davvero la spada di Qui'lon, perché non potrei calpestarla?", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[subtitle]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[delay(time=1)]
+[charslot(slot = "m", name = "avg_npc_1332_1#1$2",focus="m")]
+[name="Qalid'čoa"]Alle tue domande ho risposto. Ora tocca a te rispondere… alla mia.
+[name="Qalid'čoa"]Perché hai fatto irruzione in questo luogo?
+[Dialog]
+[charslot]
+[PlaySound(key="$p_imp_axe_h", volume=1)]
+[CameraShake(duration=1,xstrength=35, ystrength=35, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Delay(time=1.5)]
+Clang—
+Cala un altro colpo d'ascia, e lo spostamento d'aria per poco non fa indietreggiare W un'altra volta.
+[charslot(slot = "m", name = "avg_npc_412_1#11$1",focus="m")]
+[name="W"]Sono venuta a dare una lezione ai Confessarii. A cosa serve quell'altare? Ti conviene dirmelo, e senza storie!
+[charslot(slot = "m", name = "avg_npc_1332_1#1$2",focus="m")]
+[name="Qalid'čoa"]……
+[name="Qalid'čoa"]L'altare ha già compiuto la sua missione. Nessuno verrà più a visitarlo, a parte gli stolti che vi capitano per errore.
+[Dialog]
+[charslot]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Subtitle(text="Quel tipo strano risponde alle mie domande con aria assente, poi si volta di nuovo, riprende l'ascia senza una parola e torna al suo misterioso lavoro.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Nessuna reazione. Tutta la mia rabbia è come un sasso gettato in uno stagno profondo, che non solleva nemmeno un'increspatura.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Che significa? Non è dalla parte dei Confessarii? Quando ho detto quella frase, non avrebbe dovuto prendere subito l'ascia e farmi a pezzi?", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[subtitle]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[delay(time=1)]
+[charslot(slot = "m", name = "avg_npc_412_1#11$1",focus="m")]
+[name="W"]Ehi, sto parlando con te—
+[Dialog]
+[charslot(slot = "m", name = "avg_npc_1332_1#1$2",focus="m")]
+[delay(time=0.2)]
+[PlaySound(key="$d_sp_ballista", volume=1)]
+[CameraShake(duration=1,xstrength=35, ystrength=35, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.7, block=true)]
+[delay(time=1)]
+[Dialog]
+[charslot]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Subtitle(text="Quando il fumo si dirada, il corpo scheletrico di quello strano tipo è ancora lì, immobile.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Non pensavo di sistemarlo con una bomba sola, ma che ne uscisse senza un graffio?", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[subtitle]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[delay(time=1)]
+[charslot(slot = "m", name = "avg_npc_1332_1#1$2",focus="m")]
+[name="Qalid'čoa"]Attaccare è inutile. Questo corpo non cambierà mai più.
+[name="Qalid'čoa"]Un ricettacolo fallito: non gli è concesso vivere in eterno come strumento per accogliere la Corona, né morire per trovare pace.
+[charslot(slot = "m", name = "avg_npc_412_1#13$1",focus="m")]
+[name="W"]Eh? Quindi anche tu sei uno scarto degli esperimenti dei Confessarii?
+[charslot(slot = "m", name = "avg_npc_412_1#12$1",focus="m")]
+[name="W"]Ti fai pena da solo? Posso liberarti io.
+[Dialog]
+[charslot]
+[PlaySound(key="$grenade_launcher_shot", volume=0.5)]
+[PlaySound(key="$grenade_launcher_shot", volume=0.6, loop=false, channel="lr",delay=0.6)]
+[PlaySound(key="$grenade_launcher_shot", volume=0.6, loop=false, channel="lr1",delay=0.9)]
+[CameraShake(duration=2.5,xstrength=25, ystrength=25, vibrato=30, randomness=90, fadeout=true, block=false)]
+[delay(time=2.5)]
+[charslot(slot = "m", name = "avg_npc_1332_1#1$2",focus="m")]
+[name="Qalid'čoa"]A che pro? È inutile.
+[Dialog]
+[PlaySound(key="$d_avg_singleblunt",volume=1)]
+[PlaySound(key="$d_avg_axeimp", volume=0.8,delay=0.3)]
+[CameraShake(duration=1.5,xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.1, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.5, block=true)]
+[delay(time=0.5)]
+[Dialog]
+[charslot]
+Lo strano individuo solleva l'ascia di pietra e, come se scacciasse un insetto fastidioso, respinge la bomba lanciata da W.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Subtitle(text="Bene, alla fine l'ho fatto arrabbiare.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Allora ho una possibilità!", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Tre, due—", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[subtitle]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[delay(time=0.5)]
+[stopmusic(fadetime=3)]
+[Dialog]
+[CameraShake(duration=4, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_sp_ballista")]
+[playsound(key="$d_avg_explosion", volume=0.8,delay=0.3)]
+[PlaySound(key="$d_avg_statuecollapse",volume=0.7,delay=1.2)]
+[bgeffect(name="$eb_dust_01",layer=1)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.1, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.5, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.1, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.7, block=true)]
+[delay(time=3)]
+[bgeffect]
+[delay(time=1)]
+[Dialog]
+[charslot]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Subtitle(text="La bomba cade quasi esattamente dove avevo calcolato: un pezzo della grotta crolla e lo schiaccia. Dev'essere stato un bel colpo, ma non abbastanza da ammazzarlo.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Gli premo la canna dell'arma contro la testa.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[subtitle]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[delay(time=1)]
+[Dialog]
+[charslot(slot = "m", name = "avg_npc_412_1#5$1",focus="m")]
+[name="W"]Non dicevi di avere un corpo indistruttibile fatto dai Confessarii? Voglio proprio vedere se a questa distanza riesco a farti esplodere la testa.
+[name="W"]Ai Confessarii, a quanto pare, piacciono tanto gli esperimenti. Anche quelle falene testone le avete plasmate voi? Questa tana che sforna mostri fa davvero schifo.
+[name="W"]Risparmiami le tue litanie incomprensibili e rispondi a quello che ti chiedo: conosci Theresa?
+[Dialog]
+[charslot]
+[name="Qalid'čoa"]Questo esule… ha avuto l'onore di vedere quel Re dei Sarkaz…
+[name="Qalid'čoa"]È qui che rinacque quel Re dei Sarkaz colmo di dolore.
+[Dialog]
+[playMusic(key="$darkness_03_loop", volume=0.6)]
+[charslot(slot = "m", name = "avg_npc_412_1#13$1",focus="m")]
+[name="W"]——！
+[name="W"]È stato qui… Loro… come ci sono riusciti?
+[Dialog]
+[charslot]
+[name="Qalid'čoa"]I Confessarii riportarono qui il corpo insanguinato del Re dei Sarkaz e ritagliarono la sua anima dalle anime dei Sarkaz, ma il cordone che la univa a esse era ormai saldissimo. Non poteva più esistere come sé stessa.
+W si volta verso l'altare al centro della caverna.
+Quella costruzione dalle forme minacciose emana un'aura inquietante, e nell'aria aleggia un vago, acre odore di sangue rappreso.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Subtitle(text="Cos'è successo qui? Che scena dev'essere stata?", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Non oso pensarci, ma non riesco a non pensarci.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[subtitle]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[delay(time=0.5)]
+[charslot(slot = "m", name = "avg_npc_412_1#3$1",focus="m")]
+[name="W"]Perché…
+[Dialog]
+[charslot]
+[name="Qalid'čoa"]Il presente dei Sarkaz aveva bisogno che lei morisse; il futuro dei Sarkaz ha bisogno che lei viva.
+[name="Qalid'čoa"]Come Re dei Sarkaz, lei ha deciso di offrire tutta sé stessa: anima e coscienza, sangue e ossa.
+[name="Qalid'čoa"]Mercenaria, tu che servisti il Re dei Sarkaz l'hai seguita fin qui. Ma lei non è più la persona che conoscevi.
+[name="Qalid'čoa"]Io l'ho vista risvegliarsi qui, con il volto pieno di tristezza; ho visto il peso delle anime che porta su di sé, e la sua anima non troverà mai pace.
+[charslot(slot = "m", name = "avg_npc_412_1#5$1",focus="m")]
+[name="W"]Basta… taci.
+[Dialog]
+[charslot]
+[name="Qalid'čoa"]Lei è un'offerta sacrificale: offerta alle anime dei Sarkaz, offerta a Kazdel, offerta a tutti i Sarkaz del passato e del futuro.
+[Dialog]
+[charslot(slot = "m", name = "avg_npc_412_1#11$1",focus="m")]
+[CameraShake(duration=0.5, xstrength=25, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="W"]Chiudi il becco!!!
+[Dialog]
+[charslot]
+[PlaySound(key="$d_avg_explosion_stone", volume=1)]
+[PlaySound(key="$grenade_explosion", volume=1,delay=0.5)]
+[PlaySound(key="$d_sp_ballista", volume=1,delay=1)]
+[CameraShake(duration=4,xstrength=35, ystrength=35, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.5, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.3, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.6, block=true)]
+[Dialog]
+[Background(image="bg_black", screenadapt="coverall", block=true)]
+[delay(time=0.5)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=2.5, block=true)]
+[Delay(time=1)]
+[Subtitle(text="Ne ho abbastanza…", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Kal'tsit, Dottore, Theresis… tutti voi.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Non avete tutti i vostri grandiosi progetti, non siete tutti così in gamba?", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="E alla fine cos'è cambiato? La gente continua a morire: chi se lo meritava, chi non se lo meritava poi tanto, e chi meno di tutti doveva morire. E voi non la lasciate nemmeno riposare in pace?!", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Fanculo le anime dei Sarkaz, fanculo le sofferenze dei Sarkaz. Che motivo c'è di scaricare tutto questo sulle spalle di una sola persona?", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Crepate tutti!", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Farò saltare in aria questo posto che l'ha profanata, fino all'ultima pietra.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[subtitle]
+[delay(time=1)]
+[Dialog]
+[stopmusic(fadetime=1)]
+[PlaySound(key="$e_skill_explodebris",volume=0.7)]
+[CameraShake(duration=2.5, xstrength=40,ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Background(image="50_g6_sarkazancientruins", fadetime=0,screenadapt="coverall", block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=3, block=true)]
+[delay(time=1)]
+[charslot(slot = "m", name = "avg_npc_412_1#5$1",focus="m")]
+[name="W"]Hff… hff…
+[Dialog]
+[charslot]
+Nubi di polvere invadono tutta la caverna. Le esplosioni non bastano a sfogare la sua rabbia, e i vecchi arredi decrepiti sono ormai ridotti a un cumulo di macerie.
+In fondo alla caverna resta ancora un altare, a forma di porta.
+[Dialog]
+[PlaySound(key="$d_avg_deathmumble", volume=0, loop=true, channel="det")]
+[SoundVolume(volume=0.7, channel="det",fadetime=3)]
+[delay(time=2)]
+[name="Sussurri eterei"]……
+[charslot(slot = "m", name = "avg_npc_412_1#3$1",focus="m")]
+[name="W"]E questo… cos'è?
+[Dialog]
+[charslot]
+[name="Sussurri eterei"]Io…
+[charslot(slot = "m", name = "avg_npc_412_1#3$1",focus="m")]
+[name="W"]Altezza?
+[Dialog]
+[PlaySound(key="$d_avg_open_door", volume=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=3, block=true)]
+[charslot]
+[Background(image="bg_black", screenadapt="coverall", block=true)]
+[Delay(time=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+W apre la porta con una spinta.
+[Dialog]
+[stopSound(channel="det", fadetime=3.5)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[image]

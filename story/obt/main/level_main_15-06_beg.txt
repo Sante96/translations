@@ -1,0 +1,457 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[stopmusic]
+[Dialog]
+[Background(image="bg_ceo",screenadapt="coverall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[playMusic(key="$calm_loop", volume=0.6)]
+[Delay(time=2)]
+[charslot(slot="m",name="avg_1037_amiya3_1#1$2",duration=1)]
+[Delay(time=2)]
+[name="Amiya"]Dottore, non ho mai provato a usare la Corona Nera per entrare in contatto con la tua mente—
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Non agitarti, Amiya.;Ti ho già aperto completamente il mio cuore e la mia mente.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_1037_amiya3_1#1$2")]
+[name="Amiya"]…Va bene.
+[charslot(duration=1)]
+Guarda accanto a sé: un fascio di luce bianca, gentile, le tiene piano la mano.
+Chiude gli occhi e fa un lungo sospiro.
+[dialog]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Subtitle(text="“Insieme, Amiya.”", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[subtitle]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[charslot(slot="m",name="avg_1037_amiya3_1#6$2")]
+[name="Amiya"]Dottore, non so dove ci porterà questo viaggio, ma ti proteggerò.
+[Dialog]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Subtitle(text="“Anch'io ti proteggerò, Amiya.”", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[subtitle]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+Sotto lo sguardo del “Re dei Sarkaz”, ti sfiora piano la fronte—
+[dialog]
+[charslot(slot="m",name="avg_1037_amiya3_1#3$2")]
+[focusout(duration=3, type="bg", from=0, to=1, block=true)]
+[name="Amiya"]I tuoi ricordi e le tue emozioni stanno fluendo verso di me.
+[name="Amiya"]…È una sensazione strana.
+[name="Amiya"]Eppure le loro onde sono così calme e miti, eppure la fine dei ricordi non è lontana…
+[name="Amiya"]Che cosa avrà visto allora la signorina Theresa—
+[charslot(slot = "m", focus = "n")]
+Amiya vede te, vede Kal'tsit, vede se stessa, e tantissime persone di Rhodes Island.
+Si spinge sempre più in profondità, e il confine di quei ricordi è ormai a portata di mano. “Curiosità” e “preoccupazione” le fanno quasi dimenticare il suo obiettivo: vuole toccare quel confine…
+vuole toccare l'inizio dei tuoi ricordi. Chernobog, il Sarcofago, e tu che tendi debolmente la mano—
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[focusout(duration=0, type="bg", from=1, to=0, block=true)]
+[charslot]
+[Image(image="avg_0_1", fadetime=2,block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Subtitle(text="“Dottore… afferra la mia mano!!”", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[subtitle]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Delay(time=1)]
+[name="Amiya"]……
+[name="Amiya"]Sembra che ci siano anche altri ricordi? Perché sono così confusi?
+[dialog]
+[Delay(time=2)]
+[MusicVolume(volume=0, fadetime=1)]
+[PlaySound(key="$d_avg_signlntrfrnc", volume=1)]
+[bgeffect(name="$eb_signalInterference",layer=1)]
+[Delay(time=1)]
+[focusout(duration=0, type="cg", from=0, to=1)]
+[Image(image="avg_8_9", fadetime=0,block=true)]
+[bgeffect(name="$eb_signalInterference",layer=2)]
+[Delay(time=0.5)]
+[focusout(duration=0, type="cg", from=1, to=0)]
+[Image(image="avg_0_1", fadetime=0,block=true)]
+[Delay(time=1.5)]
+[name="Amiya"]——？！
+[name="Amiya"]Quello è—
+[dialog]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Subtitle(text="“Amiya!”", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[subtitle]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Dialog]
+[MusicVolume(volume=0.6, fadetime=3)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[image]
+[charslot]
+[charslot(slot="m",name="avg_1037_amiya3_1#5$2")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[charslot(slot = "m", focus = "n")]
+La tua mano afferra Amiya.
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="…Ti eri persa?", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_1037_amiya3_1#7$2")]
+[name="Amiya"]Io, io non lo so. È la prima volta che entro così a fondo nella mente di qualcun altro, è una sensazione… stranissima.
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Ma per fortuna ci sei riuscita.", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_1037_amiya3_1#8$2")]
+[name="Amiya"]Sì, Dottore. Adesso sento ogni tua minima emozione.
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Anch'io sento te.", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_1037_amiya3_1#11$2")]
+[name="Amiya"]Oh, adesso non hai neanche un filo d'ansia!
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Con Amiya qui, non ho niente di cui preoccuparmi.", values="1")]
+[Predicate(references="1")]
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="E adesso, cosa dobbiamo fare?", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_1037_amiya3_1#8$2")]
+[name="Amiya"]Dottore, tienimi forte la mano.
+[name="Amiya"]Lungo la strada che ci aspetta, ti proteggerò io. Tutto ciò che riguarda il Re dei Sarkaz, la signorina Theresa me l'ha insegnato quel giorno.
+[name="Amiya"]In fondo a quella strada, “lei” ci sta già aspettando.
+[stopmusic(fadetime=2)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="bg_black",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[playMusic(key="$desolate_loop", volume=0.6)]
+[Subtitle(text="……", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[subtitle]
+[Delay(time=0.5)]
+[Sticker(id="st1",multi = true,text="Capisco le tue ragioni, ma non posso fornirtelo: la tua richiesta va contro la logica di base di DWDB-221E.", x=250,y=300, alignment="left", size=24, delay=0.04, width=820,block=true)]
+[Sticker(id="st1",multi = true, text="\nPerò posso offrirti un modo per aggirare le restrizioni, Kal'tsit—", alignment="left", size=24, delay=0.04,block=true)]
+[Sticker(id="st1", multi = true,text="\nl'“Immersione profonda”.",  alignment="left", duration=1, size=24, delay=0.04,block=true)]
+[Sticker(id="st1", multi = true,text="\nPurtroppo nemmeno Theresa è riuscita ad arrivare così lontano: i rischi andavano ben oltre ciò che era in grado di sopportare—", size=24, delay=0.04,block=true)]
+[Sticker(id="st1", multi = true,text="\nNon pretendi di avere risposte da me? Allora perché insisti tanto a chiedermi di accedere a dati che non ti servono a nulla?",  size=24, delay=0.04,block=true)]
+[Sticker(id="st1")]
+[PlaySound(key="$d_avg_signlntrfrnc", volume=1)]
+[bgeffect(name="$eb_signalInterference",layer=1)]
+[Delay(time=3)]
+[charslot(slot="m",name="avg_4134_cetsyr_1#1$1",duration=2)]
+[Delay(time=3)]
+[name="Civilight Eterna"]“Non so se un giorno Amiya ti farà la stessa domanda. Ma spero che, nell'oscurità, trovi la direzione che ho illuminato per lei.”
+[name="Civilight Eterna"]Così mi ha risposto Kal'tsit, Amiya.
+[charslot(slot = "m", focus = "n")]
+[name="Amiya"]…Per favore, potrebbe mostrarci tutti i registri di accesso della dottoressa Kal'tsit?
+[charslot(slot="m",name="avg_4134_cetsyr_1#1$1")]
+[name="Civilight Eterna"]Certo.
+[name="Civilight Eterna"]Ogni suo dubbio, ogni sua ostinazione, e ogni volta che se n'è andata delusa: vi mostrerò tutto, senza riserve.
+[name="Civilight Eterna"]Amiya, anche tu ti sei già addentrata in “Civilight Eterna”, ma stavolta ciò che cerchi si trova ben oltre i confini.
+[name="Civilight Eterna"]È un regno in cui la vita di Terra, per ora, non può mettere piede; ma forse tu avrai l'occasione di accedere a conoscenze che non vi appartengono.
+[name="Civilight Eterna"]Grazie a chi ti accompagna: Dr. {@nickname}.
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="…Io?", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_4134_cetsyr_1#1$1")]
+[name="Civilight Eterna"]Presto capirai cosa intendo, Dr. {@nickname}.
+[name="Civilight Eterna"]Seguimi, Amiya, fino alla—
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="60_g6_crownboundary",screenadapt="coverall",xScale=1.3, yScale=1.3,x=60)]
+[backgroundTween( duration=30, xTo=-20,block=false)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+“Singolarità della civiltà”.
+Un immenso corridoio candido gira attorno al punto centrale, inafferrabile: la “Singolarità”.
+Dalla Singolarità trabocca senza sosta un flusso di informazioni immenso e caotico; quelle che riuscite a cogliere sono tutte conoscenze alla vostra portata.
+Amiya non vede la strada da cui siete arrivati. Ma se continuasse a percorrere il corridoio, dopo un tempo incalcolabile tornerebbe al punto di partenza.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[charslot]
+[Background(image="60_g6_crownboundary",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[Delay(time=1)]
+[charslot(slot="m",name="avg_4134_cetsyr_1#1$1",duration=1)]
+[Delay(time=2)]
+[name="Civilight Eterna"]Te ne sei accorta, Amiya.
+[name="Civilight Eterna"]Il ristagno di una civiltà non significa che resti ferma: il tempo continua ad avanzare, irreversibile, lungo la sua traiettoria lineare.
+[name="Civilight Eterna"]Ma tutto ciò che la vita crea e scopre finisce intrappolato in un ciclo da cui non può uscire.
+[name="Civilight Eterna"]Matematica, fisica, filosofia, teologia: nessuna teoria, nessuna pratica riesce più a creare speranza.
+[name="Civilight Eterna"]La spirale ascendente ha smesso di funzionare, e la vita sprecherà il proprio futuro su una strada che ha perso la direzione.
+[charslot(slot="m",name="avg_1037_amiya3_1#1$2")]
+[name="Amiya"]Quindi… questo è già il confine?
+[charslot(slot="m",name="avg_4134_cetsyr_1#1$1")]
+[name="Civilight Eterna"]È solo il confine delle conoscenze che Terra può toccare per ora. È un limite, ma anche una protezione.
+[charslot(slot="m",name="avg_1037_amiya3_1#1$2")]
+[name="Amiya"]Una protezione?
+[Dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Una sorta di protezione cognitiva…", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_1037_amiya3_1#7$2")]
+[name="Amiya"]Cognitiva?
+[Dialog]
+[charslot]
+[Decision(options="Come non possiamo costringere le bestioline delle sabbie a calcolare l'andamento delle correnti marine?", values="1")]
+[Predicate(references="1")]
+[Dialog]
+[Decision(options="Anche se dessimo loro tutti i dati e le formule…", values="1")]
+[Predicate(references="1")]
+[Dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="a forzarle faremmo solo male alle loro testoline.", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_4134_cetsyr_1#1$1")]
+[name="Civilight Eterna"]Il tuo intuito è acuto, Dottore, ma non del tutto esatto.
+[charslot(slot="m",name="avg_4134_cetsyr_1#7$1")]
+[name="Civilight Eterna"]DWDB-221E guida la vita verso il futuro a passo costante: non si limita a mostrare frammenti del futuro a chi cerca, provocando salti evolutivi che violano le leggi della natura e l'etica.
+[name="Civilight Eterna"]Amiya, la conoscenza è irreversibile. Gli idealisti che hanno intravisto il vero cielo non si rassegnano più a dormire nell'ignoranza sulla terra.
+[name="Civilight Eterna"]E le informazioni che superano i limiti cognitivi di una civiltà diventano soltanto un veleno, che la spinge a ignorare la realtà e la attira in una trappola mortale, fino a trascinarla nell'abisso.
+[name="Civilight Eterna"]Così è nato il confine.
+[charslot(slot="m",name="avg_1037_amiya3_1#1$2")]
+[name="Amiya"]Ma perché il confine sembra… una prigione costruita con un enorme server di dati?
+[charslot(slot="m",name="avg_4134_cetsyr_1#7$1")]
+[name="Civilight Eterna"]Si presenta nella forma che sei in grado di accettare, proprio come DWDB-221E, nel mondo materiale, ti accompagna sotto forma di una corona nera.
+[name="Civilight Eterna"]Per una minuscola formica, il confine può essere un fiume impetuoso che si chiude su se stesso e non sfocia mai nel mare.
+[name="Civilight Eterna"]Per un corpo celeste che vive migliaia di miliardi di anni, invece, il confine può essere il campo gravitazionale che lo accompagna per tutta la vita: inafferrabile, inevitabile.
+[charslot]
+[playsound(key="$d_gen_walk_n", volume=0.7)]
+Ti avvicini a un bordo che dista un solo passo dal vuoto; lontana, al centro, la “Singolarità” ti attira.
+Le informazioni ti sfiorano come onde leggere, ma bastano a farti intravedere molte scene sorprendenti.
+Sono frammenti fugaci del tuo passato: una vita che hai perduto, e poi dimenticato.
+Il miraggio di un'“epoca sconosciuta”.
+[Dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="……", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_1037_amiya3_1#6$2")]
+[name="Amiya"]Dottore, attenzione!
+[charslot(slot = "m", focus = "n")]
+Amiya ti afferra la mano, preoccupata.
+[charslot(slot="m",name="avg_1037_amiya3_1#6$2")]
+[name="Amiya"]Non sappiamo cosa succederebbe a cadere giù dal confine—
+[charslot(slot="m",name="avg_1037_amiya3_1#5$2")]
+[name="Amiya"]Queste sono… le cose che vedi…?
+[Dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="…Le nostre menti sono collegate…;…Puoi vedere ciò che vedo io…", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_1037_amiya3_1#5$2")]
+[name="Amiya"]—“L'ooteca della lumaca di Originium”, “la passerella che attraversa le stelle”—
+[charslot(slot="m",name="avg_1037_amiya3_1#9$2")]
+[name="Amiya"]…Tutte quelle storie erano vere.
+[Dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="“L'ooteca della lumaca di Originium”?;“La passerella che attraversa le stelle”?", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_1037_amiya3_1#1$2")]
+[name="Amiya"]……
+[charslot(slot="m",name="avg_1037_amiya3_1#8$2")]
+[name="Amiya"]Quando ero molto, molto piccola, ho incontrato una persona a cui tenevo tantissimo.
+[name="Amiya"]Quella persona era fragilissima, eppure si ostinava a portarmi sulle spalle lungo sentieri pieni di schegge di Originium.
+[name="Amiya"]Quando avevo la febbre ed ero intontita, ma avevo paura degli incubi e non osavo dormire, quella persona mi raccontava instancabilmente storie che non avevo mai sentito.
+[name="Amiya"]Nelle gallerie anguste e buie della miniera, quella persona non esitava a spaccare i campioni di minerale che aveva faticato tanto a trovare—
+[name="Amiya"]e poi incastonava quei sassolini luminosi nelle pareti di roccia tutt'intorno, e mi raccontava delle stelle e del paradiso che sta sopra le nuvole.
+[Dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="……", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_1037_amiya3_1#8$2")]
+[name="Amiya"]Dottore, vuoi sentire le storie che quella persona mi raccontava?
+[Dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="……;Certo.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_1037_amiya3_1#1$2")]
+[name="Amiya"]C'era una volta qualcuno che, senza nessuno accanto, guidava uno strano veicolo a forma di ooteca di lumaca di Originium lungo la passerella che attraversa le stelle.
+[name="Amiya"]Nelle notti più silenziose, c'erano anche delle guide che prendevano in prestito le nuvole luminose dalle stelle più anziane e ne facevano specchi rotondi per illuminare la strada.
+[name="Amiya"]E all'altro capo della passerella, guglie che apparivano e sparivano tra le maree dell'atmosfera, e ghirlande di fiori posate sulla fronte delle stelle.
+[name="Amiya"]Atterrando su una di quelle ghirlande, si scopriva che era un parco giochi grandissimo, dove i bambini buoni e carini si radunavano a giocare a più non posso.
+[name="Amiya"]Ma chi guidava il veicolo non riusciva quasi mai a fermarsi…
+[name="Amiya"]Poi passava a bordo di un veicolo ancora più straordinario, e lo guidava attraverso lunghissimi anni…
+[name="Amiya"]E alla fine di quegli anni, non c'era più nessuno.
+[charslot(slot="m",name="avg_1037_amiya3_1#2$2")]
+[name="Amiya"]Nessuno, a parte chi guidava.
+[Dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Parli… di me?;Chi ti raccontava le storie… ero io?", values="1;2")]
+[Predicate(references="1;2")]
+Amiya ti stringe forte la mano.
+[charslot(slot="m",name="avg_1037_amiya3_1#1$2")]
+[name="Amiya"]Sì.
+[name="Amiya"]Per colpa dell'infezione, a quei tempi facevo fatica a ricordare tante cose, e tante cose delle storie non riuscivo a capirle.
+[name="Amiya"]Ma mi sforzerò di pensarci, farò di tutto per ricordare ogni storia che mi hai raccontato.
+[name="Amiya"]Perché sono storie mie, storie che mi hai regalato tu.
+[name="Amiya"]…Non voglio dimenticarle.
+[charslot(slot="m",name="avg_1037_amiya3_1#8$2")]
+[name="Amiya"]Dottore, non avrei mai pensato che oggi, finalmente, avrei potuto condividere con te questi regali che mi hai fatto.
+[name="Amiya"]Questa volta li abbiamo visti con i nostri occhi, insieme. Sia io sia tu abbiamo riscoperto quella vita perduta.
+[Dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Grazie, Amiya…", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_1037_amiya3_1#8$2")]
+[name="Amiya"]Dottore, la sogni una vita così?
+[Dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Sì, la sogno.;No, non la sogno.", values="1;2")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_1037_amiya3_1#8$2")]
+[name="Amiya"]Non c'è da stupirsi. Anch'io, come te, la prima volta che ho pensato a quella vita meravigliosa l'ho sognata.
+[name="Amiya"]È una vita che io non potrò mai toccare davvero, in nessun modo.
+[name="Amiya"]Non resistevo e la raccontavo di nascosto alla signorina Theresa, e noi due ci aggiungevamo un sacco di dettagli strampalati—
+[name="Amiya"]finché diventava irriconoscibile, e sempre più irraggiungibile…
+[name="Amiya"]Ma adesso che ne ho intravisto un pezzetto con i miei occhi, mi sembra quasi che la tua vita passata non sia più così lontana da me.
+[name="Amiya"]Dr. {@nickname}, credi che un giorno anche questa nostra terra diventerà così bella?
+[Dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Ci credo.;Quel giorno arriverà.;Forse sarà ancora più bella…", values="1;1;1")]
+[Predicate(references="1;1;1")]
+[charslot(slot="m",name="avg_1037_amiya3_1#8$2")]
+[name="Amiya"]Sì, lo vedremo.
+[name="Amiya"]Rhodes Island lo vedrà.
+[Predicate(references="2")]
+[charslot(slot="m",name="avg_1037_amiya3_1#7$2")]
+[name="Amiya"]Non la sogni? Strano, una vita così è davvero bellissima, no?
+[charslot(slot="m",name="avg_1037_amiya3_1#1$2")]
+[name="Amiya"]Senza il dolore dell'oripatia, senza conflitti né guerre, con i bambini liberi di essere felici…
+[Dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Forse non volevo condividere con te il lato più crudele.;Ho sempre creduto che ogni vita abbia il suo rovescio, Amiya.", values="2;2")]
+[Predicate(references="2;2")]
+[charslot(slot="m",name="avg_1037_amiya3_1#3$2")]
+[name="Amiya"]Forse. La crudeltà dietro la felicità, la gioia dietro il dolore: le abbiamo provate davvero entrambe.
+[charslot(slot="m",name="avg_1037_amiya3_1#1$2")]
+[name="Amiya"]Però quelle storie meravigliose le ho raccontate di nascosto anche alla signorina Theresa, e anche lei ne è rimasta stupita.
+[name="Amiya"]Ha sempre desiderato che Kazdel… no, che ogni persona di questa terra avesse l'occasione di vivere una vita così. Ed è per questo che non ha mai smesso di impegnarsi.
+[charslot(slot="m",name="avg_1037_amiya3_1#8$2")]
+[name="Amiya"]Non possiamo restare indietro, Dottore.
+[name="Amiya"]Forse un giorno anche Rhodes Island potrà vedere una vita così su questa terra.
+[Predicate(references="1;2")]
+[Dialog]
+[charslot]
+[Decision(options="……", values="1")]
+[Predicate(references="1")]
+[Dialog]
+[Decision(options="Cosa dobbiamo fare adesso?", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_4134_cetsyr_1#1$1")]
+[name="Civilight Eterna"]“Immersione profonda”.
+[name="Civilight Eterna"]I dati completi custoditi in DWDB-221E verranno decodificati dalla Singolarità, che ne trarrà informazioni ragionevoli e adeguate.
+[name="Civilight Eterna"]Con le sole forze di Amiya non è possibile superare i limiti della logica di base di DWDB-221E.
+[Dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="…Sono un'eccezione?", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_4134_cetsyr_1#1$1")]
+[name="Civilight Eterna"]Non lo so ancora, ma la possibilità esiste.
+[charslot(slot="m",name="avg_1037_amiya3_1#1$2")]
+[name="Amiya"]Ma come possiamo avvicinarci a quelle informazioni?
+[charslot(slot="m",name="avg_4134_cetsyr_1#10$1")]
+[name="Civilight Eterna"]Mi dispiace, Amiya, al riguardo non ho dati più utili.
+[name="Civilight Eterna"]Ma posso continuare a cercare tra le tracce lasciate da Kal'tsit, e ordinare le informazioni che potrebbero servirvi in modo che siano più facili da trovare.
+[Dialog]
+[charslot]
+[Decision(options="Forse si potrebbe costruire un ponte?", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_1037_amiya3_1#1$2")]
+[name="Amiya"]Un ponte?
+[Dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Un ponte verso la Singolarità.;Un ponte verso la conoscenza.;Kal'tsit non ci ha già indicato la strada?", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[charslot(slot="m",name="avg_1037_amiya3_1#1$2")]
+[name="Amiya"]Qualcuno l'ha mai fatto?
+[charslot(slot="m",name="avg_4134_cetsyr_1#7$1")]
+[name="Civilight Eterna"]Nei registri non ci sono precedenti.
+[charslot(slot="m",name="avg_1037_amiya3_1#6$2")]
+[name="Amiya"]…In ogni caso, vale la pena provare.
+[charslot(slot="m",name="avg_4134_cetsyr_1#10$1")]
+[name="Civilight Eterna"]Dovete conoscere i rischi: più vi avvicinerete alla Singolarità, più le informazioni diventeranno dense, ed è molto probabile che arriviate perfino a sentirne la massa.
+[charslot(slot="m",name="avg_1037_amiya3_1#5$2")]
+[name="Amiya"]Le informazioni hanno una massa?
+[charslot(slot="m",name="avg_4134_cetsyr_1#10$1")]
+[name="Civilight Eterna"]Qui, sì.
+[name="Civilight Eterna"]E le informazioni non del tutto filtrate potrebbero travolgere e distruggere le vostre menti come una piena.
+[charslot(slot="m",name="avg_4134_cetsyr_1#3$1")]
+[name="Civilight Eterna"]E l'annientamento della mente significa…
+[Dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="La morte.", values="1")]
+[Predicate(references="1")]
+[stopmusic(fadetime=2)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[charslot]
+[charslot(slot="m",name="avg_npc_1719_1#1$1")]
+[Background(image="60_g2_rhodeslivingroom_bc",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[playMusic(key="$saferoom_loop", volume=0.6)]
+[charslot(slot="m",focus="n")]
+[name="Voce interiore"](Lingua sconosciuta) Viaggiatrice, sto solo assistendo all'ennesima distruzione.
+[name="Voce interiore"](Lingua sconosciuta) Hierda, ti chiami così, vero?
+[charslot(slot="m",name="avg_npc_1719_1#1$1")]
+[name="Hierda"]Mi stai chiamando per nome?
+[name="Hierda"]Non capisco la tua lingua. E poi, come fai a sapere—
+[charslot(slot = "m", focus = "n")]
+Dall'oblò, la Cautus vede la figura nello spazio avvicinarsi lentamente alla nave su cui si trova, e poi sparire dalla sua vista.
+[charslot(slot="m",name="avg_npc_1719_1#1$1")]
+[name="Hierda"]Raydistorter, mi scusi, chi è quella figura?
+[dialog]
+[charslot(slot="m",name="avg_npc_1725_1#1$1")]
+[charslot(slot = "m", action="jump",posto = "0,0",power=50,times=1,duration = 0.8)]
+[Delay(time=1)]
+[name="Raydistorter"](Canto concitato) ♪—♪—♪—
+[charslot(slot="m",name="avg_npc_1719_1#9$1")]
+[name="Hierda"]—Che le succede?!
+[charslot(slot="m",name="avg_npc_1725_1#1$1")]
+[name="Raydistorter"]Pochissimi di noi la sopportano!
+[name="Raydistorter"]Scusa, viaggiatrice, ma proprio non riesco a stare nella stessa stanza con lei.
+[name="Raydistorter"]Se gli altri miei amici mi vedessero, mi guarderebbero storto anche solo per questo.
+[dialog]
+[charslot(slot = "m",posfrom = "0,0", posto = "-200,0",duration = 1)]
+[charslot(duration=1)]
+[Delay(time=2)]
+[charslot]
+Quando la Cautus, confusa, torna in sé, nella cabina non c'è più nessuno a parte lei. Tutti se ne sono andati prima ancora che arrivasse qualcuno di sgradito, come se l'avessero previsto.
+[dialog]
+[charslot(slot="m",name="avg_npc_1720_1#1$1",duration=1.5)]
+[Delay(time=1)]
+[playsound(key="$d_avg_cosmicelfvoice")]
+[Delay(time=2)]
+[charslot(slot = "m", focus = "n")]
+Poi la Cautus la vede.
+[charslot(slot="m",name="avg_npc_1720_1#2$1")]
+[name="Elfo misterioso"]Non c'è da stupirsi: ho imparato la tecnica per comunicare tramite risonanza a distanza.
+[name="Elfo misterioso"]Se non altro, prima di annientare quella strana specie, ho conservato il particolare modello linguistico che aveva sviluppato.
+[charslot(slot="m",name="avg_npc_1719_1#1$1")]
+[name="Hierda"]…A-annientare?
+[charslot(slot="m",name="avg_npc_1720_1#1$1")]
+[name="Elfo misterioso"](Sospira)
+[name="Elfo misterioso"]Ospite appena arrivata, anche tu disprezzi la distruzione?
+[charslot(slot="m",name="avg_npc_1719_1#4$1")]
+[name="Hierda"]Io… non so bene cosa sia successo.
+[charslot(slot="m",name="avg_npc_1720_1#1$1")]
+[name="Elfo misterioso"]Non è complicato: un tempo la mia gente viveva divorando le stelle. Quello che gli altri detestano non è altro che l'istinto da cui dipendeva la nostra sopravvivenza.
+[name="Elfo misterioso"]Ma oggi il nostro passato non è che una storia dell'orrore che passa di bocca in bocca.
+[name="Elfo misterioso"]La mia gente è quasi estinta: temo di essere l'ultima.
+[name="Elfo misterioso"]Heh, vivevamo di distruzione, e quando alla fine la vera distruzione si è presentata davanti a noi, non abbiamo potuto fare niente…
+[name="Elfo misterioso"]Da allora, sopravvivendo come posso, con l'aiuto di alcuni geni ho cambiato il modo in cui assumo l'energia necessaria a vivere—
+[charslot(slot="m",name="avg_npc_1719_1#1$1")]
+[name="Hierda"]A sentirla… anche lei sta cercando di adattarsi a un'altra vita.
+[name="Hierda"]Quindi poco fa, mentre nello spazio fissava quel pianeta morto, stava ricordando con rimpianto la distruzione che ha vissuto?
+[charslot(slot="m",name="avg_npc_1720_1#1$1")]
+[name="Elfo misterioso"]Con rimpianto?
+[name="Elfo misterioso"]Ahah, niente affatto.
+[charslot(slot="m",name="avg_npc_1720_1#3$1")]
+[name="Elfo misterioso"]Qui tutti accettano con serenità e ottimismo che la distruzione ci raggiunga.
+[charslot(slot="m",name="avg_npc_1719_1#10$1")]
+[name="Hierda"]——？！
+[Dialog]
+[Delay(time=1)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=2)]
+[Image]
+[charslot]

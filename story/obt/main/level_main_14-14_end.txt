@@ -1,0 +1,854 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[stopmusic]
+[Dialog]
+[Background(image="bg_corridor_2",screenadapt="coverall", block=true)]
+[cameraEffect(effect="Grayscale", keep=true, amount=0.7, fadetime=0)]
+[charslot(slot = "m", name = "avg_npc_1343_1#7$1")]
+[Delay(time=1)]
+[playMusic(intro="$dignified_intro", key="$dignified_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=0.5)]
+[charslot(slot = "m", name = "avg_npc_1343_1#7$1",focus="m")]
+[name="W"]Dici che non opporrete resistenza—
+[name="W"]Che volete liberarvi con la morte—
+[name="W"]Non ci credo.
+[Dialog]
+[charslot(slot="m",name="avg_npc_1307_1#1$1",focus="m")]
+[delay(time=0.2)]
+[PlaySound(key="$d_avg_knife", volume=1)]
+[PlaySound(key="$d_avg_blddpgrn",volume=1,delay=0.5)]
+[CameraShake(duration=0.5, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, r=1,g=0.2, b=0.2, fadetime=0, block=true)]
+[Blocker(a=0.6, r=1,g=0.2, b=0.2, fadetime=0.03, block=true)]
+[Blocker(a=0, r=1,g=0.2, b=0.2, fadetime=0.5, block=true)]
+[delay(time=0.5)]
+[PlaySound(key="$bodyfalldown2", volume=1)]
+[charslot(duration=0.7)]
+[delay(time=1)]
+[name="Assassino morente"]……
+Affonda il pugnale nel petto dell'assassino, evitando di proposito i punti vitali.
+Vuole sentire i lamenti del vigliacco nascosto sotto la maschera.
+Rigira lentamente il pugnale. Anche solo un gemito di paura…
+Brama sentirlo.
+Ma niente.
+[name="Assassino morente"]……
+[charslot(slot = "m", name = "avg_npc_1343_1#11$1",focus="m")]
+[name="W"]Non morirai adesso. Morire così facilmente…
+[name="W"]Voi… vi siete portati via Sua Altezza—
+[name="W"]La morte è troppo facile…
+[name="W"]Dici che quando avete accettato la missione avevate già messo in conto di non sopravvivere—
+[charslot(slot = "m", name = "avg_npc_1343_1#7$1",focus="m")]
+[name="W"]Non ci credo.
+[name="W"]Anche tu vuoi vivere, vero? Non vuoi scappare?
+[Dialog]
+[charslot]
+Vuole che scappino. Brama che scappino.
+Solo così potrà inseguirli, cacciarli, farli morire in una disperazione senza fine.
+Vuole abbeverarsi della loro disperazione.
+Ma non basta nemmeno questo. Non basta affatto. Cosa potrebbe mai bastare?
+[charslot(slot = "m", name = "avg_npc_1343_1#11$1",focus="m")]
+[name="W"]Tieni, prendi questa granata. Sta per esplodere.
+[name="W"]Io resto qui accucciata. Dimostramelo.
+[name="W"]Puoi anche buttarla via.
+[name="W"]Buttala, e vivrai.
+[name="W"]Non ti ucciderò. Ti lascerò andare.
+[Dialog]
+[charslot]
+[name="Assassino morente"]……
+[charslot(slot = "m", name = "avg_npc_1343_1#7$1",focus="m")]
+[name="W"]……
+[charslot(slot = "m", name = "avg_npc_1343_1#3$1",focus="m")]
+[CameraShake(duration=0.5,xstrength=25,ystrength=25, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="W"]Buttala!
+[Dialog]
+[charslot]
+[name="Assassino morente"]……
+[name="Assassino morente"]Quando questa esplode, di me non resterà niente, giusto?
+[charslot(slot = "m", name = "avg_npc_1343_1#7$1",focus="m")]
+[name="W"]……
+[Dialog]
+[charslot]
+[name="Assassino morente"]Bene.
+[name="Assassino morente"]Faresti meglio ad allontanarti.
+Non ci crede. Vuole trovare in quell'uomo un segno che stia fingendo.
+Basta che esiti. Basta che voglia vivere—
+[Dialog]
+[PlaySound(key="$grenade_explosion",volume=0.7)]
+[CameraShake(duration=-1,xstrength=40,ystrength=40, vibrato=30, randomness=90, fadeout=false, block=false)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=2, block=true)]
+[delay(time=1)]
+[CameraShake(duration=0.1,xstrength=40,ystrength=40, vibrato=30, randomness=90, fadeout=true, block=true)]
+Una luce bianca le esplode davanti: l'esplosione parte da quella mano che stringe forte la granata.
+Le fiamme le sfiorano il viso, ma lei non prova la minima soddisfazione.
+[Dialog]
+[delay(time=1)]
+Non basta affatto…
+[Dialog]
+[PlaySound(key="$d_gen_explo_n", volume=1)]
+[delay(time=2)]
+[Decision(options="Basta, W!;È già ridotto in cenere!", values="1;2")]
+[Predicate(references="1;2")]
+No, non basta ancora.
+Non basta affatto.
+Ho preparato ancora tanta altra roba—
+[Dialog]
+[PlaySound(key="$d_avg_explosion_stone", volume=0.8)]
+[PlaySound(key="$d_avg_explosion", volume=0.7,delay=1)]
+[delay(time=2)]
+[Decision(options="W！;……W。", values="1;2")]
+[Predicate(references="1;2")]
+[Dialog]
+[delay(time=1)]
+[stopmusic(fadetime=2)]
+[Background(image="bg_black", screenadapt="coverall", block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=2, block=true)]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Background(image="37_g9_airshipdockcorridor", screenadapt="coverall", block=true)]
+[cameraEffect(effect="Grayscale", keep=true, amount=0, fadetime=0)]
+[charslot(slot="m",name="avg_1035_wisdel_1#15$1",focus="m")]
+[delay(time=0.5)]
+[playMusic(intro="$ponder_intro", key="$ponder_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=0.5)]
+[charslot(slot="m",name="avg_1035_wisdel_1#15$1",focus="n")]
+Vede la marea nera ribollire tra le ceneri dell'esplosione, e poi ritirarsi.
+E quell'uomo? Non ne è rimasta più nessuna traccia?
+[charslot(slot="m",name="avg_1035_wisdel_1#15$1",focus="m")]
+[name="W"]…Non è che ho usato troppa della mia scorta in un colpo solo?
+[charslot(slot="m",name="avg_1035_wisdel_1#14$1",focus="m")]
+[name="W"]Chi se ne frega. Lo spreco vero è tenerla da parte senza usarla.
+[charslot(slot="m",name="avg_1035_wisdel_1#12$1",focus="m")]
+[name="W"]Stai bene?
+[Dialog]
+[charslot(slot="m",name="avg_1035_wisdel_1#12$1",focus="n")]
+[Decision(options="Sto… bene.", values="1")]
+[Predicate(references="1")]
+[Decision(options="Prima… che ti è preso?", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_1035_wisdel_1#12$1",focus="m")]
+[name="W"]Niente. Non ti stavo salvando?
+[charslot(slot="m",name="npc_10002",focus="m")]
+[PlaySound(key="$Mon3tr_n")]
+[name="Mon3tr"](Stridio cupo)
+[charslot(slot="m",name="avg_1035_wisdel_1#12$1",focus="m")]
+[name="W"]Mostriciattolo, te li ricordi questi, vero?
+[name="W"]Questi fantasmi che sarebbero dovuti morire tutti tanto tempo fa…
+[charslot(slot="m",name="npc_10002",focus="m")]
+[PlaySound(key="$p_skill_Mon3trburst", volume=0.4)]
+[name="Mon3tr"](Ruggito acuto e furioso)
+[Dialog]
+[charslot]
+[Decision(options="…Persone che sarebbero dovute morire tanto tempo fa?;Conosci questi… fantasmi?", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_1035_wisdel_1#12$1",focus="m")]
+[name="W"]Tu no?
+[Dialog]
+[charslot(slot="m",name="avg_1035_wisdel_1#12$1",focus="n")]
+[Decision(options="Dovrei… conoscerli?;Sei così calma… che mi fai un po' paura.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_1035_wisdel_1#12$1",focus="m")]
+[name="W"]……
+[charslot(slot="m",name="avg_1035_wisdel_1#1$1",focus="m")]
+[name="W"]Heh. Meglio per te se non li conosci.
+[charslot(slot="m",name="avg_1035_wisdel_1#9$1",focus="m")]
+[name="W"]Non so che razza di trucco sia questo dell'Anima morta.
+[name="W"]E proprio su questa nave, dove c'è Sua Altezza—
+[name="W"]Ma tanto è spacciato.
+[Dialog]
+[charslot(slot="m",name="avg_1035_wisdel_1#9$1",focus="n")]
+[Decision(options="Temo che non sia così semplice…;Ho la sensazione che ne arriveranno altri…", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_1035_wisdel_1#11$1",focus="m")]
+[name="W"]Non chiedo di meglio.
+[name="W"]Questa operazione comincia a interessarmi sempre di più.
+[charslot(slot="m",name="avg_1035_wisdel_1#12$1",focus="m")]
+[name="W"]Andiamo. È da questa parte?
+[Dialog]
+[charslot(slot="m",name="avg_1035_wisdel_1#12$1",focus="n")]
+[Decision(options="Sì, di qua.;No, di là.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_1035_wisdel_1#12$1",focus="m")]
+[name="W"]Tu vai avanti.
+[charslot(slot="m",name="avg_1035_wisdel_1#1$1",focus="m")]
+[name="W"]Di che hai paura? Questo mostriciattolo verrà con te.
+[name="W"]Resta nel mio campo visivo, così posso reagire in qualsiasi momento.
+[Dialog]
+[charslot(slot="m",name="avg_1035_wisdel_1#1$1",focus="n")]
+[Decision(options="……;…E va bene.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_1035_wisdel_1#1$1",focus="m")]
+[name="W"]Lavorare con me non è poi così difficile, vero?
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Background(image="37_g9_airshipdockcorridor",screenadapt="coverall", block=true)]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=0.5)]
+Il corridoio è impregnato di odore di morte. Un silenzio di tomba, nauseante.
+Non ha bisogno dell'aiuto di nessuno per capire che si stanno avvicinando sempre di più al nucleo dell'Anima morta.
+Come può Sua Altezza voler stare in un posto del genere?
+Ci sarà anche Sua Altezza, laggiù?
+Altezza, si ricorda ancora di me?
+Ha tante domande, ma più ci pensa, più l'entusiasmo le si spegne.
+Non può farsi vedere da Sua Altezza così abbattuta…
+Sua Altezza le diceva sempre, sorridendo, che quando sorrideva era molto più carina. Se lo ricorda benissimo—
+[stopmusic(fadetime=1)]
+[charslot(slot="m",name="avg_1035_wisdel_1#13$1",focus="m")]
+[name="W"]Stavo giusto pensando a voi, bastardi.
+[Dialog]
+[charslot]
+[playMusic(intro="$frontline_intro", key="$frontline_loop", volume=0.6)]
+[charslot(slot="l",name="avg_npc_1307_1#1$1",duration=0.7)]
+[charslot(slot="r",name="avg_npc_1307_1#1$1",duration=0.7)]
+[Delay(time=1)]
+[charslot(slot="l",name="avg_npc_1307_1#1$1",focus="all")]
+[name="Il ‘Fantasma’ dell’aeronave"]Finisce qui.
+[name="Il ‘Fantasma’ dell’aeronave"]Finisce qui…
+[name="Il ‘Fantasma’ dell’aeronave"]Di qui non si passa.
+[Dialog]
+[charslot]
+[charslot(slot="m",name="avg_1035_wisdel_1#9$1",focus="m")]
+[name="W"]{@nickname}, non fermarti.
+[name="W"]In fondo al corridoio c'è di sicuro quello che cerchiamo.
+[name="W"]Tu devi solo aggrapparti al mostriciattolo, al resto non pensare.
+[name="W"]Ti garantisco che diventeranno tutti cenere prima di sfiorarti.
+[Dialog]
+[charslot]
+[PlaySound(key="$grenade_explosion")]
+[PlaySound(key="$d_sp_ballista",volume=0.6,delay=0.2)]
+[CameraShake(duration=1,xstrength=40, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.5, block=true)]
+[Delay(time=0.5)]
+[charslot(slot="l",name="avg_npc_1307_1#1$1",focus="all")]
+[charslot(slot="r",name="avg_npc_1307_1#1$1",focus="all")]
+[name="Il ‘Fantasma’ dell’aeronave"]Da sola non puoi pensare a tutto.
+[Dialog]
+[charslot(slot="l",name="avg_npc_1307_1#1$1",focus="all")]
+[Delay(time=0.2)]
+[PlaySound(key="$d_avg_shdwblwvr", volume=0.6)]
+[charslot(slot="r",name="avg_npc_1307_1#1$1",afrom=1,ato=0,duration=0.5)]
+[Delay(time=0.7)]
+[charslot]
+[charslot(slot="m",name="avg_1035_wisdel_1#9$1",focus="m")]
+[name="W"]——？
+[Dialog]
+[charslot(slot="m",name="npc_10002",focus="m")]
+[Delay(time=0.2)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[PlaySound(key="$e_skill_skulsrsword",volume=0.8)]
+[PlaySound(key="$swordtsing5", volume=0.9,delay=0.2)]
+[CameraShake(duration=1, xstrength=25, ystrength=25, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Effect(name="$e_spark_02_large",layer = 2)]
+[Effect(name="$e_spark_01_mid",roy=-90,layer = 3)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.5, block=true)]
+[Delay(time=0.5)]
+[charslot(slot="m",name="npc_10002",focus="m")]
+[PlaySound(key="$p_skill_Mon3trburst", volume=0.4)]
+[name="Mon3tr"](Ruggito furioso)
+[Dialog]
+[charslot]
+[Decision(options="Mon3tr, sto bene!", values="1")]
+[Predicate(references="1")]
+[Decision(options="W, fammi guadagnare ancora un po' di tempo, ho un'idea per risolvere la cosa!", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_1035_wisdel_1#4$1",focus="m")]
+[name="W"]Non sono la coniglietta! Non serve che tu mi dica cosa fare!
+[name="W"]Qualunque cosa tu voglia fare, falla e basta, senza chiacchiere.
+[Dialog]
+[charslot]
+[Decision(options="…Mi fido di te.;D'accordo, vado avanti.", values="1;2")]
+[Predicate(references="1;2")]
+[PlaySound(key="$d_avg_humanchange", volume=1)]
+[charslot(slot="l",name="avg_npc_1307_1#1$1",duration=1)]
+[charslot(slot="r",name="avg_npc_1307_1#1$1",duration=1)]
+[Delay(time=1.5)]
+[Dialog]
+[charslot]
+[charslot(slot="m",name="avg_npc_1307_1#1$1",focus="m")]
+[name="Il ‘Fantasma’ dell’aeronave"]Voi, occupatevi del Dottore.
+[charslot(slot="m",name="avg_1035_wisdel_1#9$1",focus="m")]
+[name="W"]Ehi, non crederete davvero che lascerei quella persona lì così, senza muovere un dito?
+[charslot(slot="m",name="avg_npc_1307_1#1$1",focus="m")]
+[name="Il ‘Fantasma’ dell’aeronave"]……
+[charslot(slot="m",name="avg_1035_wisdel_1#9$1",focus="m")]
+[name="W"]A stare troppo con quel vecchio rudere impazzito dell'Anima morta vi si è fuso il cervello?
+[charslot(slot="m",name="avg_1035_wisdel_1#13$1",focus="m")]
+[name="W"]Mi sono premurata di lasciare un bel po' di regalini addosso al Dottore.
+[name="W"]Chiudi bene gli occhi, {@nickname}—
+[name="W"]“Bum”!
+[Dialog]
+[charslot]
+[PlaySound(key="$e_skill_explodebris",volume=0.8)]
+[CameraShake(duration=-1,xstrength=40,ystrength=40, vibrato=30, randomness=90, fadeout=false, block=false)]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0, block=true)]
+[Blocker(a=1, r=0.95, g=0.95, b=0.95, fadetime=0.05, block=true)]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0.05, block=true)]
+[Blocker(a=1, r=0.95, g=0.95, b=0.95, fadetime=0.8, block=true)]
+[delay(time=0.5)]
+[CameraShake(duration=0.1,xstrength=40,ystrength=40, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Decision(options="Ahia… lo sapevo che non me la raccontavi giusta.;Lo sapevo, mi avevi lasciato addosso un'“assicurazione”…", values="1;2")]
+[Predicate(references="1;2")]
+[name="W"]Risparmiati i complimenti. Volevo fare una sorpresina alla vecchiaccia quando l'avremmo ritrovata, e invece è andato tutto sprecato.
+[name="Il ‘Fantasma’ dell’aeronave"]Attenti.
+[name="W"]Eccovi altri regalini!
+[name="W"]Vi ho illuminato ogni angolino: vediamo se così crepate più in fretta—
+[Dialog]
+[PlaySound(key="$d_avg_explosion", volume=1)]
+[CameraShake(duration=2.5, xstrength=40,ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=1, r=0.95, g=0.95, b=0.95, fadetime=0.05, block=true)]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0.05, block=true)]
+[Blocker(a=1, r=0.95, g=0.95, b=0.95, fadetime=0.05, block=true)]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=1, block=true)]
+[delay(time=0.5)]
+[PlaySound(key="$d_avg_humanchange", volume=1)]
+[charslot(slot="l",name="avg_npc_1307_1#1$1",duration=0.7)]
+[charslot(slot="r",name="avg_npc_1307_1#1$1",duration=0.7)]
+[Delay(time=1)]
+[Dialog]
+[charslot]
+[charslot(slot="m",name="avg_1035_wisdel_1#9$1",focus="m")]
+[name="W"]Pff, non serve? Allora tocca il vecchio metodo: farli a pezzi un'altra volta, tutti quanti.
+[charslot(slot="m",name="npc_10002",focus="m")]
+[PlaySound(key="$Mon3tr_n")]
+[name="Mon3tr"](Approva con entusiasmo)
+[charslot(slot="m",name="avg_1035_wisdel_1#9$1",focus="m")]
+[name="W"]Tu pensa solo a tenere in vita quella persona.
+[charslot(slot="m",name="npc_10002",focus="m")]
+[PlaySound(key="$p_skill_Mon3trburst", volume=0.4)]
+[name="Mon3tr"](Ringhio scontento)
+[charslot(slot="m",name="avg_1035_wisdel_1#9$1",focus="m")]
+[name="W"]……
+[Dialog]
+[charslot]
+I fantasmi continuano a uscire dal buio in fondo al corridoio, come se non si potessero mai sterminare del tutto.
+Un'ondata dopo l'altra, senza paura della morte.
+Proprio come allora—
+[Dialog]
+[stopmusic(fadetime=1.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Background(image="bg_corridor_2",screenadapt="coverall", block=true)]
+[cameraEffect(effect="Grayscale", keep=true, amount=0.7, fadetime=0)]
+[delay(time=1)]
+[PlaySound(key="$e_skill_skulsrsword", volume=0.2)]
+[PlaySound(key="$d_avg_metallicclick", volume=0.4,delay=0.3)]
+[delay(time=1)]
+[PlaySound(key="$swordtsing3", volume=1)]
+[PlaySound(key="$swordtsing5", volume=1,delay=0.2)]
+[CameraShake(duration=0.7,xstrength=35,ystrength=35, vibrato=30, randomness=90, fadeout=true, block=false)]
+[playMusic(intro="$nervous_intro", key="$nervous_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=1)]
+[charslot(slot = "m", name = "avg_npc_1343_1#7$1",focus="m")]
+[name="W"]Chi vi sta aiutando?
+[charslot(slot="m",name="avg_npc_1307_1#1$1",focus="m")]
+[name="Silent Assassin"]……
+[charslot(slot = "m", name = "avg_npc_1343_1#7$1",focus="m")]
+[name="W"]……
+[Dialog]
+[charslot(slot="m",name="avg_npc_1307_1#1$1",focus="m")]
+[delay(time=0.2)]
+[PlaySound(key="$d_avg_daggerslow", volume=1)]
+[delay(time=2)]
+[PlaySound(key="$bodyfalldown1", volume=1)]
+[charslot(duration=1)]
+[delay(time=2)]
+[PlaySound(key="$rungeneral", volume=0.9)]
+[delay(time=1)]
+Non riceve alcuna risposta.
+Questo corridoio che sembra non finire mai è pieno dei cadaveri degli assassini: perché allora non riesce a mettere insieme una risposta completa su quel tradimento?
+Ma è certa che la verità sia nascosta qui.
+Nascosta a Babel, in ogni missione apparentemente insignificante registrata dal sistema PRTS.
+Forse perfino… in fondo a questo corridoio.
+[name="？？？"]Qui…
+[Dialog]
+[PlaySound(key="$d_avg_runstop", volume=1)]
+[charslot(slot = "m", name = "avg_npc_1343_1#4$1",duration=0.3)]
+[delay(time=0.5)]
+[charslot(slot = "m", name = "avg_npc_1343_1#4$1",focus="m")]
+[name="W"]——？
+[charslot(slot = "m", name = "avg_npc_1343_1#4$1",focus="n")]
+[name="？？？"]Sono qui… sotto questi cadaveri.
+[Dialog]
+[charslot(slot = "m", name = "avg_npc_1343_1#4$1",focus="m")]
+[delay(time=0.2)]
+[PlaySound(key="$d_avg_clothmovementsp", volume=1)]
+[charslot(duration=0.5)]
+[delay(time=1)]
+[PlaySound(key="$d_avg_cloakmovement", volume=1)]
+[charslot(slot = "m", name = "avg_npc_1308_1#1$1",duration=1)]
+[delay(time=1.5)]
+[charslot(slot = "m", name = "avg_npc_1308_1#1$1",focus="m")]
+[name="Membro di Babel"]Sei tornata come rinforzo…? Va' a salvare Sua Altezza…
+[charslot(slot = "m", name = "avg_npc_1343_1#7$1",focus="m")]
+[name="W"]……
+[name="W"]Che ci fai qui…
+[charslot(slot = "m", name = "avg_npc_1308_1#1$1",focus="m")]
+[name="Membro di Babel"]Volevo proteggere Sua Altezza, ma qualcuno mi ha messo fuori combattimento, non so chi.
+[name="Membro di Babel"]Siamo riusciti a salvare Sua Altezza?
+[charslot(slot = "m", name = "avg_npc_1343_1#7$1",focus="m")]
+[name="W"]Li hai visti, gli assassini?
+[charslot(slot = "m", name = "avg_npc_1308_1#1$1",focus="m")]
+[name="Membro di Babel"]Le difese della nave madre sono saltate all'improvviso, e poi un sacco di gente si è riversata dentro…
+[name="Membro di Babel"]Volevamo tutti proteggere Sua Altezza, i fratelli che erano con me—
+[charslot(slot = "m", name = "avg_npc_1343_1#7$1",focus="m")]
+[name="W"]Sono questi i tuoi fratelli? Sono morti.
+[name="W"]Ma tu sei vivo.
+[charslot(slot = "m", name = "avg_npc_1308_1#1$1",focus="m")]
+[name="Membro di Babel"]……
+[charslot(slot = "m", name = "avg_npc_1343_1#7$1",focus="m")]
+[name="W"]Sua Altezza è morta.
+[charslot(slot = "m", name = "avg_npc_1308_1#1$1",focus="m")]
+[name="Membro di Babel"]……
+[charslot(slot = "m", name = "avg_npc_1343_1#1$1",focus="m")]
+[name="W"]Heh. Proteggere Sua Altezza.
+[name="W"]Prendi questa granata, e continua a proteggere Sua Altezza.
+[Dialog]
+[charslot]
+Si trattiene. Se solo allora fosse rimasta qui.
+Se fosse rimasta… sarebbe cambiato qualcosa?
+Scavalca i cadaveri e prosegue lungo il corridoio.
+E alle sue spalle il boato dell'esplosione tarda ad arrivare.
+[charslot(slot = "m", name = "avg_npc_1343_1#7$1",focus="m")]
+[name="W"]Buono a nulla. Vigliacco.
+[Dialog]
+[charslot]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+Quando, coperta di sangue, arriva alla porta dell'ufficio della Presidente, i cadaveri degli assassini sono ammucchiati davanti all'ingresso, e lei non vuole andare oltre.
+Senza aver ucciso i traditori, che diritto ha di piangere Sua Altezza?
+Su chi abbia orchestrato tutto questo, nel suo cuore si è già data una risposta.
+È stata quella persona a guidare tutti gli assassini, a stare qui, a condurre la morte fino a Sua Altezza.
+Dopo aver ucciso tutti quelli che hanno preso parte a questo misfatto, chiederà conto a quella persona.
+Sarà il suo ultimo bersaglio…
+[Dialog]
+[stopmusic(fadetime=2)]
+[charslot]
+[Background(image="bg_black",screenadapt="coverall", block=true)]
+[cameraEffect(effect="Grayscale", keep=true, amount=0, fadetime=0)]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[playsound(key="$char_Mon3tr",volume=0.5)]
+[delay(time=1)]
+[Decision(options="W, dobbiamo andare!;La porta è aperta, dentro, adesso!", values="1;2")]
+[Predicate(references="1;2")]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Background(image="37_g9_airshipdockcorridor",screenadapt="coverall", block=true)]
+[charslot(slot="m",name="avg_1035_wisdel_1#5$1",focus="m")]
+[delay(time=1)]
+[PlayMusic(intro="$warchaos_intro", key="$warchaos_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[charslot(slot="m",name="avg_1035_wisdel_1#5$1",focus="m")]
+[name="W"]…Tu—
+[Dialog]
+[charslot]
+Ti guarda.
+Sei in piedi nel buio in fondo al corridoio.
+Il corpo massiccio di Mon3tr blocca tutti i fantasmi che si avventano su di te.
+[Dialog]
+[Decision(options="Li ho attirati fuori tutti!;Mon3tr non resisterà a lungo!", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="npc_10002",focus="m")]
+[PlaySound(key="$p_skill_Mon3trburst", volume=0.4)]
+[name="Mon3tr"](Ruggito possente)
+[charslot(slot="m",name="avg_1035_wisdel_1#9$1",focus="m")]
+[name="W"]……
+[charslot(slot="m",name="avg_1035_wisdel_1#1$1",focus="m")]
+[name="W"]Mostriciattolo, tieni duro!
+[Dialog]
+[charslot]
+Lancia diverse bombe nel punto dove si ammassano i fantasmi neri.
+[Dialog]
+[PlaySound(key="$d_gen_explo_n",volume=0.7)]
+[PlaySound(key="$d_sp_ballista", volume=1,delay=0.2)]
+[PlaySound(key="$e_skill_explodebris",volume=0.7,delay=0.4)]
+[CameraShake(duration=1,xstrength=50,ystrength=50, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0, block=true)]
+[Blocker(a=1, r=0.95, g=0.95, b=0.95, fadetime=0.05, block=true)]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0.05, block=true)]
+[Blocker(a=1, r=0.95, g=0.95, b=0.95, fadetime=0.05, block=true)]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0.05, block=true)]
+[Blocker(a=1, r=0.95, g=0.95, b=0.95, fadetime=0.05, block=true)]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0.7, block=true)]
+[delay(time=0.5)]
+[charslot(slot="m",name="npc_10002",focus="m")]
+[playsound(key="$char_Mon3tr",volume=0.5)]
+[name="Mon3tr"](Ruggito furioso)
+[charslot(slot="m",name="avg_1035_wisdel_1#9$1",focus="m")]
+[name="W"]Tsk.
+[Dialog]
+[PlaySound(key="$rungeneral", volume=0.9)]
+[charslot(duration=1)]
+[delay(time=2)]
+Senza esitare, W si tuffa dritta nell'onda d'urto dell'esplosione.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Background(image="bg_black",screenadapt="coverall", block=true)]
+[delay(time=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+Passa tra i nemici e Mon3tr, attraversa le fiamme, mentre l'aria le scoppia nelle orecchie senza sosta.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Background(image="50_g10_airshipwitchcraftcore",screenadapt="coverall", block=true)]
+[focusout(duration=1, type="bg", from=0, to=1, block=true)]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+W arriva dall'altra parte della porta.
+Si volta a guardare—
+La persona ancora nel corridoio sta premendo la mano sul comando del portellone, mentre alle sue spalle sembra che innumerevoli fantasmi cerchino di riversarsi fuori.
+Nei suoi ricordi, questa scena non c'è mai stata.
+Ma di quell'assassinio su cui ha fatto congetture infinite volte, c'è un'immagine possibile che non riesce mai a scacciare dalla mente—
+Anche quello “spirito maligno” si era trovato così davanti a Sua Altezza?
+Anche alle spalle di quello “spirito maligno” si erano riversati gli innumerevoli colpevoli che avevano tolto la vita a Sua Altezza?
+Era stato proprio quello “spirito maligno” ad aprire, alla fine, la porta dell'ufficio della Presidente?
+[Dialog]
+[charslot(slot="m",name="avg_1035_wisdel_1#15$1",focus="m")]
+[name="W"]……
+[Dialog]
+[charslot]
+[Decision(options="Mon3tr, torna indietro! Chiudo la porta!", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="npc_10002",focus="m")]
+[PlaySound(key="$p_skill_Mon3trburst", volume=0.4)]
+[name="Mon3tr"](Ruggito eccitato)
+[Dialog]
+[charslot]
+[Decision(options="W, un'altra bomba per prendere tempo!", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_1035_wisdel_1#15$1",focus="m")]
+[delay(time=1)]
+[charslot(slot="m",name="avg_1035_wisdel_1#5$1",focus="m")]
+[delay(time=0.5)]
+[charslot(slot="m",name="avg_1035_wisdel_1#9$1",focus="m")]
+[name="W"]……
+[Dialog]
+[charslot]
+Non obietta, e d'istinto lancia l'esplosivo che ha con sé.
+[Dialog]
+[PlaySound(key="$d_avg_explosion",volume=0.7)]
+[PlaySound(key="$d_avg_metaldoorclose", volume=1,delay=0.2)]
+[CameraShake(duration=-1, xstrength=40, ystrength=40, vibrato=30, randomness=90, fadeout=false, block=false)]
+[delay(time=1.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[StopSound(channel="a", fadetime=1.5)]
+[stopmusic(fadetime=1.5)]
+[CameraShake(duration=0.1, xstrength=40, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[charslot]
+[Background(image="50_g10_airshipwitchcraftcore",screenadapt="coverall", block=true)]
+[focusout(duration=0.5, type="bg", from=0, to=1, block=true)]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot(slot="m",name="npc_10002",focus="m")]
+[PlaySound(key="$Mon3tr_n")]
+[name="Mon3tr"](Ti solleva con entusiasmo)
+[Dialog]
+[charslot]
+[Decision(options="Ahi, ahi, ahi!;La mia schiena ha appena preso una botta!", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_1035_wisdel_1#15$1",focus="m")]
+[name="W"]……
+[Dialog]
+[charslot]
+Ti guarda come se cercasse in te l'ombra di qualcuno che un tempo conosceva bene.
+[Dialog]
+[Decision(options="…Perché mi guardi… in quel modo?", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_1035_wisdel_1#5$1",focus="m")]
+[name="W"]……
+[charslot(slot="m",name="avg_1035_wisdel_1#14$1",focus="m")]
+[name="W"]E basta questo per essere sicuri che non entrino? Una cosa così semplice… sarebbe il tuo piano geniale?
+[Dialog]
+[charslot(slot="m",name="avg_1035_wisdel_1#14$1",focus="n")]
+[Decision(options="Semplice… dici?;Le soluzioni semplici sono sempre le più efficaci.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_1035_wisdel_1#5$1",focus="m")]
+[name="W"]Aspetta, quella è… cristallizzazione?
+[Dialog]
+[charslot(slot="m",name="avg_1035_wisdel_1#5$1",focus="n")]
+[Decision(options="A quanto pare te ne sei accorta.;Ho notato che l'aeronave si stava cristallizzando non appena ho messo piede qui.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_1035_wisdel_1#5$1",focus="m")]
+[name="W"]Quindi, prima che quella porta si cristallizzasse del tutto, era la nostra ultima occasione…
+[name="W"]Fin dall'inizio avevi messo in conto di bloccare la porta senza nessun altro?
+[Dialog]
+[charslot(slot="m",name="avg_1035_wisdel_1#5$1",focus="n")]
+[Decision(options="Non c'eravate anche tu e Mon3tr?;Mi fido di te e di Mon3tr.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_1035_wisdel_1#12$1",focus="m")]
+[name="W"]……
+[charslot(slot="m",name="avg_1035_wisdel_1#1$1",focus="m")]
+[name="W"]Fidarti… di me? Heh.
+[name="W"]Finché non avrò chiarito quella faccenda, io—
+[Dialog]
+[charslot]
+[Decision(options="Guarda, questo… dovrebbe essere il posto che cerchiamo.;I miei calcoli erano giusti, come previsto.", values="1;2")]
+[Predicate(references="1;2")]
+[Dialog]
+[PlayMusic(key="$m_bat_act37d0d0_01_loop", volume=0.6)]
+[PlaySound(key="$d_avg_energywell", volume=0, loop=true, channel="ghost")]
+[SoundVolume(volume=1, channel="ghost",fadetime=1.5)]
+[focusout(duration=1.5, type="bg", from=1, to=0, block=true)]
+[delay(time=2)]
+Nelle profondità del compartimento, i motori ruggiscono.
+Le anime bruciano, e ciò che erompe quando sono consumate è dolore e rabbia.
+Il nucleo dell'aeronave si mostra davanti a voi.
+[Dialog]
+[Decision(options="I motori dell'aeronave… bruciano l'Anima morta?!", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_1035_wisdel_1#6$1",focus="m")]
+[name="W"](Sua Altezza… non è qui.)
+[charslot(slot="m",name="avg_1035_wisdel_1#9$1",focus="m")]
+[name="W"]Qualunque cosa sia, facendola saltare questa carretta si bloccherà di sicuro.
+[name="W"]Sbrighiamoci a chiudere qui, ho cose più importanti da fare.
+[name="W"]Tu verrai con me a vedere Sua Altezza.
+[Dialog]
+[charslot(slot="m",name="avg_1035_wisdel_1#9$1",focus="n")]
+[Decision(options="……;…D'accordo, te lo prometto.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_1035_wisdel_1#1$1",focus="m")]
+[name="W"]Ehi, vecchio rudere, so che ci sei.
+[name="W"]Ti ho messo sotto il letto, con le mie mani, un regalo speciale preparato apposta per te.
+[charslot(slot="m",name="avg_1035_wisdel_1#13$1",focus="m")]
+[name="W"]Preparati a ricevere il regalo!
+[Dialog]
+[charslot]
+[PlaySound(key="$p_skill_explocar", volume=0.5)]
+[CameraShake(duration=1.5, xstrength=40, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, r=255,g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255,g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255,g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=1, r=255,g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255,g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=1, r=255,g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255,g=255, b=255, fadetime=1, block=true)]
+[StopSound(channel="ghost", fadetime=1.5)]
+[delay(time=1.5)]
+[Decision(options="C'è qualcosa che non va…;La bomba non ha funzionato?", values="1;2")]
+[Predicate(references="1;2")]
+[musicvolume(volume=0, fadetime=2)]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Subtitle(text="Come osate venire qui!", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[Subtitle(text="Sangue straniero!", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[Subtitle(text="E tu! Sarkaz!", x=300, y=370, alignment="center", size=26, delay=0.04, width=700)]
+[subtitle]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[delay(time=0.5)]
+Il nucleo in fiamme si blocca all'istante, e le fiamme sparse cominciano di colpo a rifluire al suo interno.
+Il fuoco che accende la vita si affievolisce a poco a poco.
+Ogni rumore svanisce, e resta solo un silenzio in cui si sente battere il cuore.
+[Dialog]
+[PlaySound(key="$d_avg_erthshkng",loop=true,channel="sk",volume=1)]
+[PlaySound(key="$d_avg_underwateramb", channel="bw", loop=true,volume=0.4)]
+[SoundVolume(volume=0.5, fadetime=1.5,channel="bw")]
+[CameraShake(duration=-1,xstrength=20,ystrength=20, vibrato=30, randomness=90, fadeout=false, block=false)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[Background(image="bg_black",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+L'enorme compartimento viene lentamente avvolto dal buio.
+Le ombre colano giù dal nucleo, confluiscono in un fiume, sempre più impetuoso…
+finché un'onda nera, abbastanza grande da inghiottire l'intero compartimento, si abbatte su di voi.
+[charslot(slot="m",name="avg_1035_wisdel_1#9$1",focus="m")]
+[name="W"]——！
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[stopSound(channel="bw", fadetime=1.5)]
+[charslot]
+[Background(image="37_g9_airshipdockcorridor",screenadapt="coverall", block=true)]
+[CameraShake(duration=3.5,xstrength=20,ystrength=20, vibrato=30, randomness=90, fadeout=true, block=false)]
+[charslot(slot="m",name="avg_npc_394_1#13$1")]
+[delay(time=1)]
+[stopSound(channel="sk", fadetime=2.5)]
+[musicvolume(volume=0.6, fadetime=2)]
+[Blocker(a=0.3, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=1)]
+[charslot(slot="m",name="avg_npc_394_1#13$1",focus="m")]
+[name="Amiya"]——！
+[name="Amiya"]Un dolore e una rabbia così intensi…
+[Dialog]
+[charslot]
+[delay(time=0.5)]
+[charslot(slot="m",name="avg_npc_1340_1#1$1",duration=1)]
+[delay(time=1.5)]
+[charslot(slot="m",name="avg_npc_1340_1#1$1",focus="m")]
+[name="Ombra"]Re dei Sarkaz di sangue straniero, non sprecherò più parole con te!
+[name="Ombra"]Solo per Theresa ho tollerato una dopo l'altra le vostre offese.
+[name="Ombra"]Lo sapete che cosa state cercando di fermare?
+[name="Ombra"]Ai Sarkaz non serve soltanto questa guerra!
+[name="Ombra"]Quella che volete spegnere è la fiamma capace di cambiare il nostro destino!
+[name="Ombra"]Non ci riuscirete—
+[Dialog]
+[charslot]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1.5, block=true)]
+La marea nera che aveva sommerso Amiya si ritira, e la forza che la trascinava nell'ombra si indebolisce a poco a poco.
+[Dialog]
+[charslot(slot="m",name="avg_npc_394_1#13$1",focus="m")]
+[name="Amiya"]Sta richiamando a sé le proprie forze?
+[Dialog]
+[charslot(slot="m",name="avg_npc_1340_1#1$1",focus="m")]
+[delay(time=0.2)]
+[Effect(name="$e_amiya_atk_01", layer = 1)]
+[PlaySound(key="$p_skill_chimera", volume=1)]
+[PlaySound(key="$d_avg_shdwblwvr", volume=0.7,delay=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.8, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.4, block=true)]
+[charslot(duration=0.7)]
+[delay(time=1)]
+[charslot(slot="m",name="avg_npc_394_1#15$1",focus="m")]
+[name="Amiya"]Tutte le ombre… si sono dissolte?
+[name="Amiya"]Sembra che qualcun altro abbia trovato prima di me il covo dell'Anima morta.
+[charslot(slot="m",name="avg_npc_394_1#18$1",focus="m")]
+[name="Amiya"]Il Dottore starà bene? Chissà dove sono adesso la dottoressa Kal'tsit e la signorina W…
+[name="Amiya"]Riesco a percepire il punto in cui la rabbia è più violenta: dev'essere lì che dobbiamo andare.
+[name="Amiya"]Dottore, dottoressa Kal'tsit, resistete…
+[charslot(slot="m",name="avg_npc_394_1#7$1",focus="m")]
+[name="Amiya"]Sto arrivando!
+[Dialog]
+[PlaySound(key="$rungeneral", volume=0.9)]
+[charslot(duration=0.7)]
+[delay(time=1.5)]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Background(image="37_g9_airshipdockcorridor",screenadapt="coverall", block=true)]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=0.5)]
+[PlaySound(key="$d_avg_runstop", volume=1)]
+[charslot(slot="m",name="avg_npc_394_1#13$1",duration=0.3)]
+[delay(time=0.5)]
+[charslot(slot="m",name="avg_npc_394_1#13$1",focus="m")]
+[multiline(name="Amiya")]Questi segni di esplosioni…
+[charslot(slot="m",name="avg_npc_394_1#7$1",focus="m")]
+[multiline(name="Amiya")]La signorina W è passata di qui di sicuro!
+[charslot(slot="m",name="avg_npc_394_1#13$1",focus="m")]
+[name="Amiya"]Questi sono… i graffi di Mon3tr?! Vuol dire che il Dottore è con la signorina W—
+[Dialog]
+[PlaySound(key="$e_skill_skulsrsword", volume=1)]
+[PlaySound(key="$d_avg_runstop", volume=1,delay=0.2)]
+[charslot(duration=0.3)]
+[CameraShake(duration=0.5, xstrength=30,ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.03, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.5, block=true)]
+[delay(time=1)]
+[charslot(slot="m",name="avg_npc_394_1#13$1",duration=0.7)]
+[delay(time=1)]
+[charslot(slot="m",name="avg_npc_394_1#13$1",focus="m")]
+[name="Amiya"]——！
+[Dialog]
+[charslot]
+Dall'ombra in fondo al corridoio emergono persone che Amiya non avrebbe mai pensato di incontrare qui.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[musicvolume(volume=0.3, fadetime=1.5)]
+[charslot]
+[Image(image="49_i01",screenadapt="coverall",block=true)]
+[cameraEffect(effect="Grayscale", keep=true, amount=0.7, fadetime=0)]
+[delay(time=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[delay(time=1)]
+Amiya non ha mai dimenticato quell'incubo di tanti anni fa.
+Ricorda Theresa, ricorda la lunga spada nera che le trafisse il petto…
+Ricorda quegli assassini dalle lunghe vesti nere.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[image]
+[charslot]
+[Background(image="37_g9_airshipdockcorridor",screenadapt="coverall", block=true)]
+[cameraEffect(effect="Grayscale", keep=true, amount=0, fadetime=0)]
+[charslot(slot="m",name="avg_npc_394_1#13$1",focus="m")]
+[delay(time=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[musicvolume(volume=0.6, fadetime=1)]
+[delay(time=0.5)]
+[charslot(slot="m",name="avg_npc_394_1#13$1",focus="m")]
+[name="Amiya"]Impossibile…
+[name="Amiya"]Voi… dovreste essere tutti morti.
+[name="Amiya"]La signorina Ascalon l'aveva verificato…
+[charslot(slot="m",name="avg_npc_1307_1#1$1",focus="m")]
+[name="Il ‘Fantasma’ dell’aeronave"]…“Re dei Sarkaz”.
+[name="Il ‘Fantasma’ dell’aeronave"]Sei arrivata con un passo di ritardo. Lei sapeva che saresti venuta.
+[charslot(slot="m",name="avg_npc_394_1#15$1",focus="m")]
+[name="Amiya"]Signorina Theresa…
+[charslot(slot="m",name="avg_npc_1307_1#1$1",focus="m")]
+[name="Il ‘Fantasma’ dell’aeronave"]Amiya, le persone che stai cercando moriranno, non c'è dubbio.
+[charslot(slot="m",name="avg_npc_394_1#13$1",focus="m")]
+[name="Amiya"]——？！
+[charslot(slot="m",name="avg_npc_394_1#4$1",focus="m")]
+[name="Amiya"]Toglietevi di mezzo.
+[Dialog]
+[charslot]
+[PlaySound(key="$d_gen_soldiersrun", volume=0.6)]
+[charslot(slot="l",name="avg_npc_1307_1#1$1",duration=1)]
+[charslot(slot="r",name="avg_npc_1307_1#1$1",duration=1)]
+[delay(time=1.5)]
+[PlaySound(key="$p_skill_spiritexplo", volume=1)]
+[CameraShake(duration=2, xstrength=10, ystrength=8, vibrato=20, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.8, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[Blocker(a=0, r=1, g=1, b=1, fadetime=0.4, block=true)]
+[Blocker(a=0.8, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[Blocker(a=0, r=1, g=1, b=1, fadetime=0.5, block=true)]
+[delay(time=1)]
+[charslot]
+[charslot(slot="m",name="avg_npc_394_1#12$1",focus="m")]
+[name="Amiya"]Voi…
+[Dialog]
+[charslot]
+[charslot(slot="l",name="avg_npc_1307_1#1$1",focus="all")]
+[charslot(slot="r",name="avg_npc_1307_1#1$1",focus="all")]
+[name="Il ‘Fantasma’ dell’aeronave"]Risparmiati la fatica di leggere le nostre emozioni.
+[name="Il ‘Fantasma’ dell’aeronave"]O ti fermi qui…
+[name="Il ‘Fantasma’ dell’aeronave"]…o passi sui nostri cadaveri.
+[Dialog]
+[charslot]
+[charslot(slot="m",name="avg_npc_394_1#7$1",focus="m")]
+[name="Amiya"]Vedo le immagini frammentate nelle vostre menti—
+[name="Amiya"]Com'è possibile…
+[charslot(slot="m",name="avg_npc_394_1#20$1",focus="m")]
+[name="Amiya"]Venite da Babel?!
+[Dialog]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=2)]
+[charslot]
+[Image]

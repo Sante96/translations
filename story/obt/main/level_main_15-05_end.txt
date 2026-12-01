@@ -1,0 +1,257 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[stopmusic]
+[Dialog]
+[Background(image="bg_ceo",screenadapt="coverall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[playMusic(intro="$darkness01_intro",key="$darkness01_loop", volume=0.6)]
+[Delay(time=2)]
+[charslot(slot="r",name="avg_1037_amiya3_1#1$2",duration=1)]
+[charslot(slot="l",name="avg_003_kalts_1#1$1",duration=1)]
+[delay(time=1.5)]
+[charslot(slot="r",name="avg_1037_amiya3_1#1$2",focus="r")]
+[name="Amiya"]Dottore, anche la signora Mantra e le altre sono tornate alla nave madre.
+[charslot(slot="r",name="avg_1037_amiya3_1#6$2",focus="r")]
+[name="Amiya"]Avevi visto giusto: qualcuno sta davvero prendendo di mira le nostre missioni.
+[name="Amiya"]…Questo strumento… viene da Ægir?
+[charslot]
+[charslot(slot="m",name="avg_npc_1401_1#1$1",focus="n")]
+[name="Broken Little Handy"]……
+[charslot]
+[charslot(slot="l",name="avg_003_kalts_1#1$1",focus="r")]
+[charslot(slot="r",name="avg_1037_amiya3_1#1$2",focus="r")]
+[name="Amiya"]Dottoressa Kal'tsit, possiamo scoprire qualcosa da quello che ne resta?
+[charslot(slot="l",name="avg_003_kalts_1#1$1",focus="l")]
+[name="Kal'tsit"]No. L'Accademia di Tecnologia di Ægir ha messo un impegno enorme in questo raffinato strumento, e orgogliosi come sono, non permetterebbero mai che un loro Piccolo Aiutante venisse decifrato da altri ricercatori.
+[name="Kal'tsit"]Ma la sola comparsa di un Piccolo Aiutante dice già moltissimo.
+[name="Kal'tsit"]Dottore, ti ricordi del Fronte congiunto di mare e terra?
+[dialog]
+[charslot(slot="m",focus="n")]
+[Decision(options="Certo.;Hai preso contatto con i Consoli di Ægir proprio per favorire la collaborazione.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="l",name="avg_003_kalts_1#1$1",focus="l")]
+[name="Kal'tsit"]Sia Iberia sia Rim Billiton hanno risposto ufficialmente al nostro appello. Il problema è che, una volta avviata la collaborazione, gli sviluppi successivi potrebbero andare ben oltre le nostre previsioni.
+[name="Kal'tsit"]Negli ultimi tempi la flotta di Ægir non solo ha costruito dei porti in Iberia, ma ha anche realizzato degli approdi lungo la costa a sud di Rim Billiton.
+[name="Kal'tsit"]Gli Ægir venuti dagli abissi non hanno fretta di sbarcare sulla terraferma: in poco tempo, col pretesto del sostegno tecnologico, hanno avviato una serie di attività, tra cui i rilievi idrografici.
+[name="Kal'tsit"]In più, tra assunzioni e collaborazioni ufficiali, hanno messo in piedi in fretta una “Pattuglia di terra”, appoggiandosi a intermediari dalla posizione più neutrale per collaborare più facilmente con la terraferma.
+[dialog]
+[charslot(slot="m",focus="n")]
+[Decision(options="Vuoi dire che gli aggressori sono la “Pattuglia di terra”.", values="1")]
+[Predicate(references="1")]
+[charslot(slot="l",name="avg_003_kalts_1#1$1",focus="l")]
+[name="Kal'tsit"]Sono solo deduzioni e ipotesi. Ma stando agli indizi che abbiamo, solo la “Pattuglia di terra” soddisfa così tante condizioni.
+[charslot(slot="r",name="avg_1037_amiya3_1#1$2",focus="r")]
+[name="Amiya"]Dottoressa Kal'tsit, so che alcuni Consoli non condividono del tutto le idee di Clementia, ma basta questo a dire che gli incidenti avvenuti nello stesso momento in regioni diverse siano opera di Ægir?
+[charslot(slot="l",name="avg_003_kalts_1#1$1",focus="l")]
+[name="Kal'tsit"]No, credo piuttosto che qualcuno abbia sfruttato i contrasti interni di Ægir.
+[name="Kal'tsit"]La “Pattuglia di terra” vicino al confine di Iberia, la nave mineraria presa in consegna in Rim Billiton, i mercenari al confine di Kazdel…
+[name="Kal'tsit"]La vastità delle loro manovre e quanto conoscono a fondo le missioni segrete di Rhodes Island bastano a dimostrare che dietro a tutto questo non c'è affatto Ægir.
+[charslot(slot="r",name="avg_1037_amiya3_1#6$2",focus="r")]
+[name="Amiya"]…Ma è impossibile che qualcuno di Rhodes Island ci abbia traditi.
+[dialog]
+[charslot(slot="m",focus="n")]
+[Decision(options="Non ci credo nemmeno io.", values="1")]
+[Predicate(references="1")]
+[charslot(slot="l",name="avg_003_kalts_1#1$1",focus="l")]
+[name="Kal'tsit"]Dottore, a parte noi, credi che a Rhodes Island ci sia qualcun altro in grado di fare una cosa del genere?
+[dialog]
+[charslot(slot="m",focus="n")]
+[Decision(options="……;Nessuno.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="l",name="avg_003_kalts_1#1$1",focus="l")]
+[name="Kal'tsit"]Già, nessuno.
+[dialog]
+[charslot(slot="r",name="avg_1037_amiya3_1#3$2")]
+[charslot(slot="l",name="avg_003_kalts_1#14$1")]
+[Delay(time=1.5)]
+[charslot(slot="r",name="avg_1037_amiya3_1#6$2",focus="r")]
+[name="Amiya"]Dottoressa Kal'tsit, le minacce che Rhodes Island sta affrontando sono del tutto imprevedibili.
+[name="Amiya"]Anche la dottoressa Warfarin ci ha avvertiti più volte che le condizioni di quei pazienti speciali che segue stanno peggiorando senza controllo.
+[name="Amiya"]Che sia per salvare i nostri pazienti o per affrontare potenziali crisi, ci servono contromisure più drastiche.
+[name="Amiya"]Ho consultato i dati che la signorina Theresa ha lasciato nella Corona Nera: anche lei, grazie a “Civilight Eterna”, aveva fatto enormi passi avanti.
+[name="Amiya"]Posso accedere a “Civilight Eterna” per cercare un aiuto, come fece la signorina Theresa a suo tempo.
+[charslot(slot="l",name="avg_003_kalts_1#14$1",focus="l")]
+[name="Kal'tsit"]Dobbiamo valutare con attenzione i rischi che comporta, Amiya.
+[dialog]
+[charslot(slot="m",focus="n")]
+[Decision(options="Amiya, sei sicura di farcela?;Kal'tsit, al momento ci sono altri mezzi più efficaci?", values="1;2")]
+[Predicate(references="1")]
+[charslot(slot="r",name="avg_1037_amiya3_1#8$2",focus="r")]
+[name="Amiya"]Dottore, non posso darti una risposta sicura.
+[name="Amiya"]Ma non rinuncerò a tentare: qualsiasi minimo vantaggio riesca a conquistare potrebbe aiutare Rhodes Island ad andare più lontano.
+[name="Amiya"]Voglio provarci.
+[Predicate(references="2")]
+[charslot(slot="l",name="avg_003_kalts_1#1$1",focus="l")]
+[name="Kal'tsit"]…Con la situazione ancora così incerta, nemmeno io sono in grado di proporre mezzi più efficaci.
+[charslot(slot="l",name="avg_003_kalts_1#1$1",focus="l")]
+[name="Kal'tsit"]Ma addentrarsi alla cieca in “Civilight Eterna” non porterà per forza ai risultati che speriamo, Dottore.
+[Predicate(references="1;2")]
+[dialog]
+[charslot(slot="m",focus="n")]
+[Decision(options="Posso entrare insieme ad Amiya.", values="1")]
+[Predicate(references="1")]
+[charslot(slot="r",name="avg_1037_amiya3_1#5$2",focus="r")]
+[name="Amiya"]——？！
+[charslot(slot="l",name="avg_003_kalts_1#5$1",focus="l")]
+[name="Kal'tsit"]Dottore, non posso approvare un gesto così rischioso.
+[dialog]
+[charslot(slot="m",focus="n")]
+[Decision(options="“Civilight Eterna” può collegarsi alla mia mente?", values="1")]
+[Predicate(references="1")]
+[charslot(slot="r",name="avg_1037_amiya3_1#6$2",focus="r")]
+[name="Amiya"]…Dottore, è troppo pericoloso, nessuno l'ha mai fatto! Sono d'accordo con la dottoressa Kal'tsit, non devi correre rischi.
+[charslot(slot="m",focus="n")]
+Kal'tsit ripensa a ciò che aveva vissuto un tempo la sua cara amica: un ricordo su cui non vorrebbe mai tornare.
+[charslot(slot="l",name="avg_003_kalts_1#1$1",focus="l")]
+[name="Kal'tsit"]“Civilight Eterna” può farlo.
+[charslot(slot="l",name="avg_003_kalts_1#2$1",focus="l")]
+[name="Kal'tsit"]Lei l'ha già fatto.
+[charslot(slot="r",name="avg_1037_amiya3_1#5$2",focus="r")]
+[name="Amiya"]……？！
+[dialog]
+[charslot(slot="m",focus="n")]
+[Decision(options="……;Theresa.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="l",name="avg_003_kalts_1#5$1",focus="l")]
+[name="Kal'tsit"]Dottore, la tua mente è estremamente complessa. I rischi non riguardano soltanto te: anche Amiya potrebbe subire contraccolpi del tutto imprevedibili.
+[name="Kal'tsit"]Non approverò una decisione tanto assurda.
+[charslot(slot="r",name="avg_1037_amiya3_1#1$2",focus="r")]
+[name="Amiya"]Dottoressa Kal'tsit…
+[charslot(slot="l",name="avg_003_kalts_1#5$1",focus="l")]
+[name="Kal'tsit"]Amiya, questa è la mia opinione. Non posso interferire con la decisione finale che prenderete tu e il Dottore, ma spero che capiate la mia posizione.
+[dialog]
+[playsound(key="$d_gen_walk_n")]
+[charslot(slot="l",name="avg_003_kalts_1#5$1",afrom=1,ato=0,duration=1)]
+[Delay(time=2)]
+[dialog]
+[charslot(slot="m",focus="n")]
+[Decision(options="Amiya, posso aprirti completamente la mia mente.;Non serve riuscirci per forza al primo colpo, possiamo fare più tentativi.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="r",name="avg_1037_amiya3_1#1$2",focus="r")]
+[name="Amiya"]Ma la dottoressa Kal'tsit…
+[dialog]
+[charslot(slot="m",focus="n")]
+[Decision(options="Quando sarà finita, andremo insieme a chiederle scusa.;Non è al piano in sé che si oppone.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="r",name="avg_1037_amiya3_1#1$2",focus="r")]
+[name="Amiya"]Dottore, farò come dici tu.
+[dialog]
+[charslot(slot="m",focus="n")]
+[Decision(options="Lascio interamente a te la decisione di quando fermarci.", values="1")]
+[Predicate(references="1")]
+[dialog]
+[charslot(slot="m",focus="n")]
+[Decision(options="Cominciamo appena avrò assegnato i compiti di difesa.", values="1")]
+[Predicate(references="1")]
+[stopmusic(fadetime=2)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="bg_rhodescom",screenadapt="coverall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[playMusic(intro="$storyendjp_intro",key="$storyendjp_loop", volume=0.6)]
+[Delay(time=1)]
+[charslot(slot="r",name="npc_10002",duration=1)]
+[charslot(slot="l",name="avg_003_kalts_1#1$1",duration=1)]
+[delay(time=1.5)]
+[playsound(key="$Mon3tr_n")]
+[charslot(slot="r",name="npc_10002",focus="r")]
+[name="Mon3tr"](Ruggito sommesso)
+[charslot(slot="l",name="avg_003_kalts_1#1$1",focus="l")]
+[name="Kal'tsit"]Sei in pensiero per me? Non sono arrabbiata.
+[name="Kal'tsit"]È solo che, alla fine, ci troviamo di nuovo davanti a una svolta. E l'ultima volta Babel è andata incontro alla fine che meno avrei voluto vedere.
+[name="Kal'tsit"]I fatti hanno dimostrato che non posso garantire che ogni cosa segua la sua traiettoria ideale, Mon3tr.
+[charslot(slot="r",name="npc_10002",focus="r")]
+[name="Mon3tr"](Alza un artiglio)
+[name="Mon3tr"](Si strofina con dolcezza)
+[charslot(slot="l",name="avg_003_kalts_1#1$1",focus="l")]
+[name="Kal'tsit"]I nostri stessi limiti cominciano a ridurre la nostra utilità nelle questioni più importanti.
+[name="Kal'tsit"]Anche se possiamo assistere all'evoluzione delle galassie e delle ere primordiali, davanti a una vera crisi non siamo diversi da nessun'altra creatura di questa terra.
+[charslot(slot="r",name="npc_10002",focus="r")]
+[name="Mon3tr"](Brontolio scontento)
+[charslot(slot="l",name="avg_003_kalts_1#11$1",focus="l")]
+[name="Kal'tsit"]Grazie per il conforto, sento quello che provi.
+[charslot(slot="r",name="npc_10002",focus="r")]
+[name="Mon3tr"](Ringhio agitato)
+[charslot(slot="l",name="avg_003_kalts_1#1$1",focus="l")]
+[name="Kal'tsit"]Sì, ormai Amiya e il Dottore avranno già cominciato a prepararsi per addentrarsi in “Civilight Eterna”.
+[name="Kal'tsit"]Non mi imporrò sulla decisione di Amiya: è abbastanza matura per fare la scelta giusta.
+[name="Kal'tsit"]E nel Dottore… anche nel Dottore molte cose sono cambiate.
+[name="Kal'tsit"]Forse dentro di me resta ancora un filo di speranza. Forse, stavolta, la fine sarà davvero diversa.
+[charslot(slot="r",name="npc_10002",focus="r")]
+[name="Mon3tr"](Si china, con aria abbattuta)
+[charslot(slot="l",name="avg_003_kalts_1#1$1",focus="l")]
+[name="Kal'tsit"]…È vero, la ragione continua a mettermi in guardia.
+[name="Kal'tsit"]Toccare di nuovo la mente del Dottore attraverso “Civilight Eterna” non è affatto una decisione prudente, ma Amiya ha ragione: non ci restano molte alternative.
+[playsound(key="$Mon3tr_n")]
+[charslot(slot="r",name="npc_10002",focus="r")]
+[name="Mon3tr"](Grido fiero)
+[charslot(slot="l",name="avg_003_kalts_1#1$1",focus="l")]
+[name="Kal'tsit"]Proteggerò il Dottore e Amiya, Mon3tr.
+[stopmusic(fadetime=2)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=3, block=true)]
+[Delay(time=1)]
+[charslot]
+[curtain(direction = 0,fillfrom = 0.1,fillto = 0.17, fadetime=0.1)]
+[curtain(direction = 4,fillfrom = 0.1,fillto = 0.17, fadetime=0.1)]
+[Image(image="60_i03", xScale=1.5, yScale=1.5,screenadapt="coverall",y=150)]
+[ImageTween(duration=20, block=false,yTo=80)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[playMusic(intro="$act18d0d0_intro",key="$act18d0d0_loop", volume=0.6)]
+[Delay(time=3)]
+In questo momento Mon3tr riesce a percepire anche la più piccola emozione di Kal'tsit.
+Da quando Kal'tsit si è risvegliata di nuovo, Mon3tr non ha mai lasciato il suo fianco.
+Mon3tr le cammina accanto, è il simbionte che lei stessa guida… anzi, è lei stessa.
+[Dialog]
+[Delay(time=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[curtain]
+[Delay(time=0.2)]
+[Image(image="60_i03", xScale=1, yScale=1,screenadapt="coverall")]
+[dialog]
+[bgeffect(name="$eb_steam_kal",layer=1)]
+[playsound(key="$d_avg_kwriterecord_loop", loop=true, channel="c",volume=0)]
+[SoundVolume(volume=0.7, channel="c",fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[name="Mon3tr"](Mormorio affettuoso)
+[name="Kal'tsit"]Ti sbagli. Non sono disperata, Mon3tr.
+[name="Kal'tsit"]Ho gioito quando gli Antichi hanno rovesciato il dominio dei Divini, e mi sono entusiasmata quando Lugalszargus ha fissato l'inizio del tempo per una civiltà nascente.
+[name="Kal'tsit"]Anch'io ho commesso errori per arroganza, e ho ritrovato fiducia incontrando chi mi capiva davvero.
+[name="Kal'tsit"]Forse la nostra struttura di base resterà sempre estranea a questa terra, ma questo non significa che il nostro destino sia camminare in solitudine.
+[name="Kal'tsit"]Ho trovato il posto a cui appartengo: a Rhodes Island, su questa terra.
+[name="Kal'tsit"]Ho realizzato ciò che quella persona sperava per me, Mon3tr: ho imparato ad amare, ho trovato me stessa.
+[name="Mon3tr"](Si muove con aria confusa)
+[name="Mon3tr"](Avvolge la coda attorno a Kal'tsit)
+[name="Kal'tsit"]Devo proteggere Amiya e il Dottore.
+[name="Kal'tsit"]Proteggere la vera variabile… un futuro che nemmeno io riesco a vedere fino in fondo.
+[name="Kal'tsit"]Anch'io ho comunicato con “Civilight Eterna”, ma non sono mai riuscita a superare i miei limiti.
+[name="Kal'tsit"]Ma Amiya può farcela, e lo sapevamo bene sia io che Theresa.
+[name="Kal'tsit"]Sono certa che saprà trovare il punto chiave in quell'enorme groviglio di informazioni. Con la benedizione di Theresa… ce la può fare.
+[name="Kal'tsit"]Del resto, è Amiya. Una leader che ho visto crescere con i miei occhi.
+[name="Kal'tsit"]Seguendo le mie orme, forse troverà le poche parole che quella persona ha lasciato.
+[name="Kal'tsit"]In un passato in cui l'Originium non aveva ancora preso forma, in un'epoca in cui i geni facevano a gara per tenere testa al loro tempo, le idee meravigliose nate per celebrare e salvare la vita non sono mai scomparse…
+[name="Kal'tsit"]La speranza non si è mai spenta, Mon3tr: Terra ha ancora l'occasione di tenere in vita quell'esile possibilità—
+[playsound(key="$Mon3tr_n")]
+[name="Mon3tr"](Ruggito eccitato)
+[name="Kal'tsit"]Io? No, Mon3tr, io sono più brava a ricordare: a ricordare la storia che ho visto con i miei occhi, e che il tempo ha consumato.
+[name="Kal'tsit"]Non ho niente di speciale.
+Con calma, Kal'tsit continua a incidere informazioni importanti nel midollo spinale di Mon3tr.
+[name="Kal'tsit"]Se accadesse davvero ciò che meno vorrei vedere, se la persona che meno vorrei rivedere tornasse a ergersi davanti a noi—
+[name="Kal'tsit"]Proteggi il Dottore, proteggi Amiya.
+[name="Kal'tsit"]È l'unica istruzione che inciderò nelle tue strategie comportamentali di base.
+[name="Mon3tr"](Ruggito eccitato)
+[name="Kal'tsit"]Andiamo, Mon3tr, abbiamo ancora molto lavoro da fare.
+[name="Kal'tsit"]Se la minaccia arriverà davvero, devo far sì che Rhodes Island sia l'avamposto di Terra contro la crisi.
+[name="Kal'tsit"]…Sarò la vostra ultima garanzia.
+[Dialog]
+[Delay(time=1)]
+[StopSound(channel="c", fadetime=2)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[bgeffect]
+[stopmusic(fadetime=2)]
+[Image]
+[charslot]

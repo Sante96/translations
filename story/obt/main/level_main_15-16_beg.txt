@@ -1,0 +1,498 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[stopmusic]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[PlaySound(key="$d_avg_drkcludsthdr", volume=0, loop=true, channel="d")]
+[SoundVolume(volume=1, channel="d",fadetime=2)]
+[Background(image="60_g13_rhodesdeck_origin",screenadapt="coverall")]
+[PlayMusic(key="$m_bat_act37d0d0_01_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+Non hai ancora avuto il tempo di capire che cosa sia appena successo, e Kal'tsit è già sparita del tutto dalla tua vista…
+Sul ponte resta solo quel cappotto.
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$Mon3tr_n")]
+[name="Mon3tr"](Stridio di dolore)
+Subito dopo la scomparsa di Kal'tsit, anche l'enorme corpo di Mon3tr comincia a contrarsi, fino a diventare un “bozzolo” nero e cristallino.
+[dialog]
+[charslot(slot = "m", name = "avg_npc_1718_1#2$1", duration=1.5, isblock=true)]
+[name="Priestess"]AMa-10 era una creazione di cui andavo fiera.
+[name="Priestess"]Non è il risultato che speravo.
+[dialog]
+[charslot(slot = "m", focus="n")]
+[Decision(options="Aveva un nome tutto suo.;Si chiamava “Kal'tsit”.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot = "m", name = "avg_npc_1718_1#3$1")]
+[name="Priestess"]Aveva già un suo nome in codice. Non vedo che senso abbia dargliene un altro.
+[dialog]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[charslot(duration=1.5, isblock=true)]
+[Delay(time=0.5)]
+Priestess si avvicina al bozzolo rimasto sul ponte.
+[charslot(slot = "m", name = "avg_1037_amiya3_1#6$3")]
+[name="Amiya"]—Dottore, indietro! Devo proteggere Mon3tr!
+[dialog]
+[charslot]
+[PlaySound(key="$d_avg_spelldfns_1", volume=1)]
+[Blocker(a=0, r=255,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.4, r=255,g=0, b=0, fadetime=0.03, block=true)]
+[PlaySound(key="$d_avg_spellattack_2", volume=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2,block=false)]
+[delay(time=2)]
+[PlaySound(key="$d_avg_spiritwhoosh")]
+[PlaySound(key="$p_aoe_nmag_h")]
+[delay(time=0.3)]
+[PlaySound(key="$p_imp_amiyamag_h", volume=0.9)]
+[PlaySound(key="$d_gen_thunders_amb", volume=0.5)]
+[PlaySound(key="$b_char_defboost", volume=0.5, Delay=0.4)]
+[PlaySound(key="$d_gen_thunders_amb", volume=0.2, Delay=0.7)]
+[PlaySound(key="$flashback", volume=0.2, Delay=0.7)]
+[PlaySound(key="$d_avg_attack_heavy", volume=0.9)]
+[CameraShake(duration=0.5, xstrength=10, ystrength=12, vibrato=30, randomness=90, block=false)]
+[Blocker(a=0.3, r=1, g=0.4, b=0.4, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[Blocker(a=0.3, r=1, g=0.4, b=0.4, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[Blocker(a=0.1, r=1, g=0.4, b=0.1, afrom=1, rfrom=1, gfrom=0.4, bfrom=0.4, fadetime=0.2, block=true)]
+[Blocker(a=0.1, r=0, g=0, b=0, afrom=0.8, rfrom=1, gfrom=1, bfrom=1, fadetime=0.3, block=true)]
+[Blocker(a=0.1, r=0, g=0, b=0, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.3, block=true)]
+[Blocker(a=0.1, fadetime=2, block=true)]
+Dal bastone di Amiya si dipanano fili che cercano di sbarrare il passo a Priestess…
+Ma l'Originium del suolo riesce sempre a spuntare dalle angolazioni più impensate, assorbendo tutte le Arti di Amiya.
+Vedi bene che Amiya fa una gran fatica.
+Davanti a voi, una Priestess quasi impossibile da contrastare, e l'unica cosa rimasta di Kal'tsit—
+[dialog]
+[charslot(slot = "m", name = "avg_npc_1718_1#1$1")]
+[name="Priestess"]Vuoi salvarlo?
+[dialog]
+[charslot(slot = "m", focus="n")]
+[Decision(options="……", values="1")]
+[Predicate(references="1")]
+[charslot(slot = "m", name = "avg_npc_1718_1#8$1")]
+[name="Priestess"]Anch'io voglio ripararlo, proprio come te.
+[name="Priestess"]AMa-10 non incarna soltanto le speranze che nutrivamo insieme: custodisce anche una registrazione per me della massima importanza.
+[charslot]
+Lo shock di poco fa è ancora lì, dentro di te.
+Davanti alla minaccia che hai di fronte, non hai nemmeno la forza di provare dolore.
+Che cosa farà ancora Priestess? E tu come puoi proteggere Amiya…
+E Priestess ha chiaramente intuito i tuoi pensieri—
+[charslot(slot = "m", name = "avg_npc_1718_1#6$1")]
+[name="Priestess"]Dr. {@nickname}, perché… hai paura di me?
+[charslot]
+Si avvicina sempre di più.
+[dialog]
+[Decision(options="(…Trova una soluzione.);(Trova una soluzione, presto!)", values="1;2")]
+[Predicate(references="1;2")]
+L'Originium che dilaga sotto i vostri piedi immobilizza del tutto te e Amiya.
+Per la prima volta la vedi così da vicino.
+[dialog]
+[stopmusic(fadetime=0.5)]
+[StopSound(channel="d", fadetime=0.5)]
+[musicvolume(volume=0.2, fadetime=2)]
+[PlaySound(key="$flashback", volume=0.8)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.5, block=true)]
+[charslot]
+[Background(image="bg_graduate",screenadapt="coverall")]
+[charslot(slot = "m", name = "avg_003_kalts_1#1$1")]
+[CameraEffect(effect="Grayscale", amount=0.8, keep=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Delay(time=1)]
+[Decision(options="Che cosa vuoi fare, insomma?!", values="1")]
+[Predicate(references="1")]
+[charslot(slot = "m", name = "avg_003_kalts_1#1$1")]
+[name="Kal'tsit"]…Proteggerti.
+[name="Kal'tsit"]Come ho promesso.
+[name="Kal'tsit"]Ho promesso che avrei protetto Amiya, e anche te.
+[name="Kal'tsit"]Ti proteggerò fino all'ultimo istante della tua vita, Dottore. È il mio dovere.
+[name="Kal'tsit"]Ma non smetterò di odiarti. Non sono in condizione di fare la morale a Rosmontis o di rimproverarla, perché anch'io temo di non riuscire a trattenermi dal vendicarmi di te.
+[dialog]
+[charslot]
+[Decision(options="…Tu…", values="1")]
+[Predicate(references="1")]
+Una scena simile, parole simili: sentimenti diversi ed epoche diverse gettano un ponte sul vuoto della tua memoria.
+[charslot(slot = "m", name = "avg_003_kalts_1#1$1")]
+[name="Kal'tsit"]……
+[charslot(slot = "m", name = "avg_003_kalts_1#6$1")]
+[name="Kal'tsit"]Ti… è tornato in mente qualcosa?
+[dialog]
+[PlaySound(key="$d_avg_humanchange", volume=1)]
+[delay(time=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Background]
+[charslot]
+[CameraEffect(effect="Grayscale", amount=0.8, keep=true)]
+[Image(image="avg_8_9", screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+“Priestess”.
+[dialog]
+[Decision(options="……", values="1")]
+[Predicate(references="1")]
+No, questa volta ti è tornata in mente prima lei. Kal'tsit.
+[dialog]
+[PlaySound(key="$d_avg_humanchange", volume=1)]
+[delay(time=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Background]
+[charslot]
+[Image(image="avg_ac8mi_melancholic_kalts", screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+La dottoressa di cui ti fidavi sembra ancora qui.
+Ricordi quando la tua mente cercava, dentro “Civilight Eterna”, gli indizi che Kal'tsit vi aveva lasciato…
+…e ricordi la frase che Kal'tsit ti aveva lasciato, apparsa quando tutti i tasselli erano andati al loro posto—
+“Non ho mai dimenticato.”
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[image]
+[Background(image="60_g1_rhodescorridor_bc",screenadapt="coverall",xScale=1.2, yScale=1.2, y=-50)]
+[backgroundTween(xFrom = 100, xTo = -100, duration=20, block=false)]
+[focusout(type="bg", id="60_g1_rhodescorridor_bc", from=0, to=1, duration=0.1, block=false)]
+[PlaySound(key="$d_avg_drkcludsthdr", volume=0, loop=true, channel="d")]
+[SoundVolume(volume=0.3, channel="d",fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[name="Oracolo"](Lingua sconosciuta, a bassa voce) Da qualunque angolo dell'universo tu venga, se la mia civiltà si sarà già addormentata per sempre, ti prego, va' a vedere al posto mio i fari che abbiamo lasciato.
+[name="Oracolo"](Lingua sconosciuta, a bassa voce) Forse saranno la nostra benedizione… e la speranza, il nostro ultimo dono.
+Ora non hai più dubbi: quella persona ti stava davvero guardando, al di là della distanza del tempo.
+[dialog]
+[stopmusic(fadetime=1)]
+[PlaySound(key="$flashback", volume=0.8)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.5, block=true)]
+[focusout(type="bg", id="60_g13_rhodesdeck_origin", from=1, to=0, duration=0, block=false)]
+[Background(image="60_g13_rhodesdeck_origin",screenadapt="coverall")]
+[PlaySound(key="$d_avg_drkcludsthdr", volume=0, loop=true, channel="d")]
+[SoundVolume(volume=1, channel="d",fadetime=0.5)]
+[CameraEffect(effect="Grayscale", amount=0, keep=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Delay(time=1)]
+[Decision(options="(Quelle formule…);(Quel dono…)", values="1;2")]
+[Predicate(references="1;2")]
+[StopSound(channel="d", fadetime=1)]
+[PlayMusic(key="$m_bat_theresa_loop", volume=0.6)]
+[Decision(options="Amiya, le formule!", values="1")]
+[Predicate(references="1")]
+[charslot(slot = "m", name = "avg_1037_amiya3_1#5$3")]
+[name="Amiya"]Le formule—?!
+[name="Amiya"]La dottoressa Kal'tsit aveva detto che servono a ridurre la perdita di metainformazioni durante la trasmissione attraverso mezzi speciali…
+[dialog]
+[charslot(slot = "m", focus="n")]
+[Decision(options="Invertile.", values="1")]
+[Predicate(references="1")]
+[Decision(options="Ostacola la trasmissione delle informazioni nell'Originium!", values="1")]
+[Predicate(references="1")]
+[charslot(slot = "m", name = "avg_1037_amiya3_1#6$3")]
+[name="Amiya"]Come devo fare?
+[dialog]
+[charslot(slot = "m", focus="n")]
+[Decision(options="Collegati alla mia mente!", values="1")]
+[Predicate(references="1")]
+[charslot(slot = "m", name = "avg_1037_amiya3_1#3$3")]
+[PlaySound(key="$d_avg_magic_1", volume=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.2, r=1, g=1, b=1, fadetime=1, block=true)]
+[charslot(duration=1.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+Non c'è tempo per esitare: Amiya è già entrata in azione.
+Ancora una volta condividi la tua mente con Amiya, e tutto ciò che hai studiato riaffiora nei tuoi pensieri.
+Affidandoti all'intuito e ai risultati delle tue ricerche, provi a scomporre quelle formule, a tradurle, e poi a invertirle…
+Sai bene che non funzionerà fino in fondo, ma ora puoi solo pregare che serva a qualcosa—
+Per Kal'tsit.
+[dialog]
+[Decision(options="Memorizza quello che ho in testa, Amiya!", values="1")]
+[Predicate(references="1")]
+[charslot(slot = "m", name = "avg_1037_amiya3_1#6$3")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[name="Amiya"]Ricevuto, Dottore!
+[name="Amiya"]Basta intrecciarle nelle mie Arti, come mi ha insegnato Logos—
+[name="Amiya"]E poi—
+[charslot(slot = "m", name = "avg_1037_amiya3_1#6$3")]
+[name="Amiya"]Fermati!
+[dialog]
+[charslot]
+[PlaySound(key="$d_avg_icecrystlncrse", volume=1)]
+[PlaySound(key="$p_skill_chimera", volume=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.8, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.4, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=1)]
+[PlaySound(key="$d_avg_phntsmbrek", volume=1)]
+[PlaySound(key="$d_avg_phntsmglsbrek", volume=1)]
+[PlaySound(key="$d_avg_erthshkng", volume=1, loop=true, channel="e")]
+[CameraShake(duration=4, xstrength=5, ystrength=5, vibrato=90, randomness=90, fadeout=true, block=false)]
+[StopSound(channel="e", fadetime=6)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.03, block=true)]
+[charslot]
+[background]
+[Image(image="60_i13_1", screenadapt="coverall", xScale=1.1, yScale=1.1, fadetime=0)]
+[ImageTween(xScaleFrom=1.1, yScaleFrom=1.1, xScaleTo=1, yScaleTo=1, duration=20, block=false)]
+[PlaySound(key="$d_avg_rockfall", volume=0.6)]
+[delay(time=0.2)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=3, block=true)]
+L'onda d'urto delle Arti di Amiya respinge l'Originium che cercava di imprigionarvi.
+[name="Priestess"]Questo…?
+L'Originium che cerca di intrappolarvi di nuovo non riesce quasi più ad avanzare, e in innumerevoli facce di cristallo si riflette la figura di Amiya.
+[dialog]
+[Decision(options="Funziona?!", values="1")]
+[Predicate(references="1")]
+[PlaySound(key="$d_avg_scrystalroad", volume=1, loop=true, channel="sc")]
+[delay(time=1.5)]
+[StopSound(channel="sc", fadetime=6)]
+[name="Amiya"]…Sto cercando di resistere—
+[name="Amiya"]Ma l'Originium preme sempre più in fretta…
+[name="Amiya"]Devo… sforzarmi di più! Posso farcela!
+Vedi lo sguardo risoluto di Amiya, ma nel tuo cuore resta una profonda inquietudine.
+[name="Priestess"]Non capisci che genere di potere stai maneggiando.
+[dialog]
+[Decision(options="……", values="1")]
+[Predicate(references="1")]
+[name="Amiya"]Sembra che per ora le mie Arti non solo li stiano bloccando, ma percepiscano anche le sue condizioni…
+[name="Amiya"]Non è invincibile come pensavo—
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[image]
+[PlaySound(key="$d_gen_surfacefrozen", volume=0, loop=true, channel="sur")]
+[SoundVolume(volume=0.6, channel="sur",fadetime=2)]
+[Image(image="60_i13_1", screenadapt="coverall", xScale=1.6, yScale=1.6, y=-200)]
+[ImageTween(xFrom=-300, xTo=-380, duration=8, block=false)]
+[Delay(time=0.1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[PlaySound(key="$d_avg_stonegrowing", volume=1)]
+[Image(image="60_i13_2", screenadapt="coverall", xScale=1.6, yScale=1.6, y=-200, fadetime=2)]
+[ImageTween(xFrom=-320, xTo=-380, duration=6, block=false)]
+[delay(time=1)]
+[name="Priestess"]È vero, mi sono svegliata troppo presto: l'Originium non ha assimilato questo pianeta alla velocità che mi aspettavo.
+[name="Priestess"]E per colpa dell'avventatezza di quei due abitanti di Terra, non posso usare l'Originium come avevo previsto…
+[name="Priestess"]Ma questo non significa che, usando con tanta leggerezza la tecnologia che abbiamo sviluppato noi, possiate cambiare ciò che è già stabilito.
+[dialog]
+[Decision(options="Amiya!", values="1")]
+[Predicate(references="1")]
+[PlaySound(key="$d_avg_spellattack_1", volume=1)]
+[PlaySound(key="$d_avg_crystalmagic_intro", volume=1)]
+[Image(image="60_i13_2", screenadapt="coverall", xScale=1.6, yScale=1.6, x=-380, y=-200, fadetime=0.5)]
+[ImageTween(xFrom=-380, xTo=100, duration=0.5, block=false)]
+[delay(time=0.5)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[PlaySound(key="$d_avg_crystalmagic_loop", volume=1, loop=true, channel="a")]
+[SoundVolume(volume=1, channel="sur",fadetime=2)]
+[Image(image="60_i13_2", screenadapt="coverall")]
+[ImageTween(xScaleFrom=1.2, yScaleFrom=1.2, xScaleTo=1, yScaleTo=1, duration=30, block=false)]
+[cgitem(image="cgitem_60_i13_2", style="cg", sfrom=1.2, sto=1, sduration=30, layer = 1)]
+[cgitem(image="cgitem_60_i13_1", style="cg", sfrom=1, sto=1.5, sduration=30, layer = 2)]
+[CameraShake(duration=1.5, xstrength=5, ystrength=5, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_avg_phntsmbrek", volume=1, channel="1")]
+[PlaySound(key="$d_avg_phntsmglsbrek", volume=1, channel="2")]
+[PlaySound(key="$d_avg_land_impact", volume=1, channel="3")]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=2, block=true)]
+Fili rosa scaturiscono dal bastone di Amiya e danzano nello spazio chiuso dall'Originium.
+Ma ti rendi perfettamente conto che Amiya sta sopportando una pressione enorme.
+Anche la figura di Priestess è ormai del tutto nascosta dall'Originium…
+In ogni frammento di Originium, su ogni sua faccia, vedete chiaramente gli occhi di Priestess.
+È come se…
+[dialog]
+[Decision(options="È… ovunque.", values="1")]
+[Predicate(references="1")]
+[name="Amiya"]Dottore, la signorina Theresa mi sta insegnando a usare queste nuove Arti in modo più efficace!
+[name="Amiya"]Sono sicura di aver indebolito, per ora, il controllo di Priestess sull'Originium. Dovrei riuscire a trattenerla ancora per un po'—
+[dialog]
+Mentre le Arti di Amiya esplodono con tutta la loro forza, nella tua mente risuona una voce che ti rianima.
+[SoundVolume(volume=0.2, channel="a",fadetime=2)]
+[SoundVolume(volume=0.2, channel="sur",fadetime=2)]
+[name="Mantra"]Dottore, Amiya, siamo entrati in Abyss. Un attimo fa, per un istante, l'interferenza dell'Originium si è indebolita.
+[name="Amiya"]…È stato poco fa…
+[name="Mantra"]Raidian ha subito ristabilito il collegamento, ma la situazione è difficile: riesco a stento, con le mie Arti dell'Originium, ad aiutarla a mantenere la comunicazione.
+[name="Mantra"]Inoltre, non riesce a rilevare i segnali biologici della dottoressa Kal'tsit.
+[name="Mantra"]Dove siete? Com'è la situazione?
+[dialog]
+[Decision(options="Siamo sul ponte di Rhodes Island!", values="1")]
+[Predicate(references="1")]
+[Decision(options="Abbiamo davanti Priestess!", values="1")]
+[Predicate(references="1")]
+[Decision(options="Contatta Warfarin.", values="1")]
+[Predicate(references="1")]
+[Decision(options="Presto: tutto il personale deve abbandonare subito la nave.", values="1")]
+[Predicate(references="1")]
+[StopSound(channel="sur", fadetime=2)]
+[StopSound(channel="a", fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[image]
+[hidecgitem(image="cgitem_60_i13_2")]
+[hidecgitem(image="cgitem_60_i13_1")]
+[charslot]
+[Background(image="bg_infirmary",screenadapt="coverall")]
+[Delay(time=0.1)]
+[charslot(slot = "m", name = "avg_171_bldsk_1#1$1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[name="Warfarin"]Avete sentito il Dottore.
+[name="Warfarin"]Niente paura: Lancet-2 vi aiuterà a monitorare i vostri parametri.
+[charslot(slot = "m", name = "char_285_medic2_1")]
+[name="Lancet-2"]OK! Non ti deluderò, dottoressa Warfarin!
+[charslot(slot = "m", name = "avg_171_bldsk_1#5$1")]
+[name="Warfarin"]Ricordate: una volta fuori, seguite il piano originale di Kal'tsit e stabilite un nuovo cordone di isolamento all'esterno. Non deve uscire neanche una di quelle maledette cose!
+[charslot(slot = "m", name = "char_285_medic2_1")]
+[name="Lancet-2"]La dottoressa Warfarin non viene via con noi?
+[charslot(slot = "m", name = "avg_171_bldsk_1#1$1")]
+[name="Warfarin"]I miei pazienti sono ancora qui. Li porterò fuori io stessa.
+[name="Warfarin"]Non preoccuparti per me.
+[charslot(slot = "m", name = "avg_171_bldsk_1#10$1")]
+[name="Warfarin"](Kal'tsit, perché non ho tue notizie…)
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, style = "slider", inverse = true, fadetime=1.5, block=true)]
+[charslot]
+[Background(image="bg_rhodesengineeringroom",screenadapt="coverall")]
+[Delay(time=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, style = "slider", inverse = true, fadetime=1.5, block=true)]
+[PlaySound(key="$d_gen_transmissionget", volume=1)]
+[Decision(options="—Bzz— Prepararsi ad abbandonare la nave madre.", values="1")]
+[Predicate(references="1")]
+[Decision(options="Fate il backup di tutti i dati—Bzz—", values="1")]
+[Predicate(references="1")]
+[charslot(slot = "m", name = "avg_npc_1723_1#6$1")]
+[name="Closure"]Ci sto già lavorando, mi serve solo un altro po' di tempo!
+[name="Closure"]E c'è una cosa ancora più importante: dopo aver spento PRTS, bisogna scaricarne i dati centrali—
+[name="Closure"]Kal'tsit ci ha già predisposto una backdoor.
+[name="Closure"]Sarà la chiave per eliminare una volta per tutte la minaccia della nave madre.
+[charslot(slot = "m", focus="n")]
+[name="Mantra"]Mechanist ha ricevuto il messaggio.
+[name="Mantra"]Stiamo procedendo dentro Abyss.
+[charslot(slot = "m", name = "avg_npc_1723_1#6$1")]
+[name="Closure"]Conto su di voi!
+[charslot(slot = "m", name = "avg_npc_1723_1#11$1")]
+[name="Closure"]Dottore, Kal'tsit è ferita?
+[name="Closure"]Perché non la sento?
+[dialog]
+[charslot(slot = "m", focus="n")]
+[Decision(options="……;Sta facendo di tutto per farci guadagnare tempo.", values="1;2")]
+[Predicate(references="1;2")]
+[Decision(options="Anche io e Amiya resisteremo fino all'ultimo.", values="1")]
+[Predicate(references="1")]
+[Decision(options="Rhodes Island…", values="1")]
+[Predicate(references="1")]
+[Decision(options="…conto su di voi.", values="1")]
+[Predicate(references="1")]
+[PlaySound(key="$transmission", volume=1)]
+[stopmusic(fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background]
+[Background(image="60_g15_rhodesabyss_off",screenadapt="coverall")]
+[PlaySound(key="$d_avg_energywell", volume=0, loop=true, channel="en")]
+[SoundVolume(volume=0.8, channel="en",fadetime=2)]
+[Delay(time=1)]
+[Blocker(a=0.5, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[PlaySound(key="$d_avg_footsteps_flock", volume=1, loop=true, channel="f")]
+[StopSound(channel="f", fadetime=4)]
+[animtext(id = "at1", name = "group_location_stamp", style="avg_both", pos = "-400,-200", block = false)]<p=1>Dentro Abyss</><p=2>Nello stesso momento</>
+[delay(time=3)]
+[animtextclean]
+[delay(time=1)]
+[charslot(slot = "m", name = "avg_npc_1730_1#3$1")]
+[name="Raidian"]Il collegamento con il Dottore è ristabilito.
+[name="Raidian"]Procediamo secondo il piano.
+[charslot(slot = "m", name = "avg_391_rosmon_1#1$2")]
+[name="Rosmontis"]Non percepisco altri nemici.
+[charslot(slot = "m", name = "avg_npc_1730_1#2$1")]
+[name="Raidian"]E nemmeno io rilevo nuove trasmissioni di dati dal nucleo di PRTS.
+[charslot(slot = "m", name = "avg_4133_logos_1#7$1")]
+[name="Logos"]Troppo silenzio.
+[charslot(slot = "m", name = "avg_4132_ascln_1#1$1")]
+[name="Ascalon"]Raidian, condividi la posizione del nucleo, per favore.
+[dialog]
+[charslot]
+[PlaySound(key="$transmission", volume=1)]
+[delay(time=1.5)]
+[charslot(slot = "m", name = "avg_npc_1730_1#3$1")]
+[name="Raidian"]Sincronizzata.
+[charslot(slot = "m", name = "avg_4132_ascln_1#1$1")]
+[name="Ascalon"]Continuiamo ad avanzare verso il nucleo e proviamo a disattivarlo.
+[charslot(slot = "m", name = "avg_017_huang_1#11$2")]
+[name="Blaze"]Vado avanti io! PRTS ci manderà di sicuro contro un'altra ondata di nemici.
+[charslot(slot = "m", name = "avg_npc_521_1#1$1")]
+[name="Mechanist"]All'analisi del nucleo ci penso io.
+[charslot(slot = "m", name = "avg_4133_logos_1#3$1")]
+[name="Logos"]“Aurora.”
+[name="Logos"]Un barlume a guidare il cammino—
+[dialog]
+[PlaySound(key="$d_avg_magic_2", volume=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[background]
+[charslot]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[name="Logos"]——？
+[name="Mechanist"]Che c'è, Logos?
+[name="Logos"]Quella non è la mia luce…
+[dialog]
+[playMusic(intro="$lab_intro",key="$lab_loop", volume=0.6)]
+[cgitem(image="cgitem_60_i16", style="cg",sfrom = 1, sto = 1.5, sduration = 0.01, pfrom = "0,0",pto = "-55,-300", pduration = 0.01, rfrom=-11, rto=-11, rduration=0.1, afrom = 0, ato = 1, aduration = 0.5, layer = 1)]
+[Delay(time=2)]
+Nel buio, un alone a rombo sospeso in alto oscilla appena.
+Come un occhio gelido che scruta dall'alto tutti i presenti.
+[name="Ascalon"]In guardia…
+[name="Blaze"]…È la “Priestess” di cui parlava la dottoressa Kal'tsit?
+[name="Raidian"]Temo di no.
+[name="Raidian"]Ho appena rilevato un'improvvisa massa di segnali caotici, ma familiari.
+[name="Raidian"]Vengono da Rhodes Island stessa.
+[dialog]
+[StopSound(channel="en", fadetime=4)]
+[cgitem(image="cgitem_60_i16", style="cg",sfrom = 1.5, sto = 1.2, sduration = 4, pfrom = "-55,-300",pto = "-70,-45", pduration = 4, rfrom=-11, rto=0, rduration=4, layer = 1)]
+[Delay(time=3)]
+[PlaySound(key="$d_avg_systemstart_weird", volume=1)]
+[Delay(time=1)]
+[cgitem(image="cgitem_60_i16", style="cg",sfrom = 1.2, sto = 1, sduration = 22, pfrom = "-70,-45",pto = "-55,0", pduration = 22, layer = 1)]
+[Image(image="60_i16", screenadapt="coverall", xScale=1.2, yScale=1.2, y=-50, fadetime=0.5)]
+[ImageTween(xScaleFrom=1.2, yScaleFrom=1.2, xScaleTo=1, yScaleTo=1, yFrom=-50, yTo=0, duration=20, block=false)]
+[Delay(time=1)]
+[name="Misery"]E questo… cos'è?
+Nel rumore bianco senza fine, un'enorme struttura meccanica affiora lentamente davanti a tutti—
+I componenti che ne formano il corpo sono familiari a tutti i presenti.
+Closure li ha mostrati a tutti tante volte: sono i pezzi che ha usato per modificare i vari moduli di Rhodes Island, e alcuni componenti speciali sono stati realizzati addirittura dagli operatori d'élite.
+[name="Touch"]PRTS ha riassemblato le apparecchiature di Rhodes Island per farne un'arma.
+[name="Touch"]Ma… da dove saltano fuori questi pezzi? In Abyss non c'erano…
+[name="Ascalon"]Originium.
+Grappoli di cristalli di Originium ricoprono in modo irregolare questa macchina dalla forma singolare.
+Non si limitano più a divorare: hanno cominciato a creare.
+[name="Misery"]Aspetta, l'Originium può riprodurre le cose di Rhodes Island?
+Logos ripensa alla torre dell'Universo Interiorizzato, e a Sua Altezza.
+[name="Logos"]Non è così semplice.
+[name="Logos"]PRTS non è in grado di decodificare i dati dell'Originium: qualcun altro deve essere intervenuto.
+[name="Ascalon"]Priestess.
+[name="Raidian"]I suoi dati sono collegati al nucleo di PRTS in un modo che non riesco a capire. Questa cosa è diversa dalle entità di cristallo di Originium di prima!
+[name="Blaze"]Comunque sia, sembra proprio che toccherà fare a botte.
+[name="Stormeye"]Non c'è davvero altra scelta.
+[name="Stormeye"]Pronti?
+[dialog]
+[PlaySound(key="$d_avg_attack_ready", volume=1)]
+[Delay(time=1.5)]
+[name="Rosmontis"]Possiamo cominciare.
+In quel momento, l'occhio a rombo brilla ancora più intenso.
+La macchina mimetica, plasmata e controllata da PRTS, comincia ad accumulare energia…
+[dialog]
+[PlaySound(key="$d_avg_energygather", volume=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Sticker(id="st1", multi = true, text="Bersagli: nessun limite. Stile di combattimento decifrato.", x=180,y=170, alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\n\nUso dell'energia: nessun limite.",block = true)]
+[Sticker(id="st1", multi = true, text="\n\nProtocollo di epurazione finale di PRTS caricato—",block = true)]
+[Sticker(id="st1", duration=0.5, block = false)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=2)]
+[charslot]
+[Background]
+[Image]

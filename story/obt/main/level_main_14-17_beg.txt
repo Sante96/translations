@@ -1,0 +1,474 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[stopmusic]
+[Dialog]
+[Background(image="bg_abyss_1",screenadapt="coverall", xScale=1.08, yScale=1.08,block=true)]
+[focusout(duration=0.5, type="bg", from=0, to=1, block=true)]
+[Delay(time=1)]
+[PlayMusic(key="$babel_loop", volume=0.8)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=0.5)]
+Forse non ricordi bene cosa significhi questo giorno per te.
+E questo potrebbe metterti in una situazione molto pericolosa.
+……
+No.
+Devi ricordare.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Background(image="bg_black", screenadapt="coverall", block=true)]
+[delay(time=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[name="Voce lontana"]…Condizioni… stabili…
+[name="Voce lontana"]…Scusa…
+[name="Voce lontana"]Ti ho fatto soffrire di nuovo.
+[Dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Image(image="avg_8_9",screenadapt="coverall")]
+[focusout(duration=0.5, type="cg" , from=0, to=1, block=true)]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[name="？？？"]……
+[name="？？？"]Dottore, tieniti forte alla mia mano.
+[name="？？？"]La prossima volta, ti prego, non andartene di nuovo senza dirmi niente.
+[Dialog]
+[focusout(duration=1.5, type="cg" , from=1, to=0, block=true)]
+[delay(time=0.5)]
+[name="？？？"]Neanche tu accetteresti più una cosa del genere, vero?
+[name="？？？"]Mh… che c'è, Dr. {@nickname}…
+[name="？？？"]Perché mi guardi come se fossi un'estranea?
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[bgeffect(name="$eb_dim_openeye",layer=1)]
+[image]
+[charslot]
+[Background(image="bg_abyss_1",screenadapt="coverall", xScale=1.08, yScale=1.08,block=true)]
+[focusout(duration=0.1, type="bg", from=1, to=0, block=true)]
+[charslot(slot="m",name="avg_npc_083")]
+[delay(time=1)]
+[playMusic(intro="$mist_intro", key="$mist_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=2)]
+[bgeffect]
+[charslot(slot="m",name="avg_npc_083",focus="n")]
+[Decision(options="(“Lingua sconosciuta”) Pries… tess…?", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_npc_083",focus="m")]
+[name="Priestess"]Eh, e adesso dove l'hai imparata una lingua così strana?
+[name="Priestess"]Durante questa ibernazione hai di nuovo caricato di nascosto la tua mente in qualche civiltà all'estremità di un braccio della galassia?
+[name="Priestess"]Bene, controlliamo di nuovo come si sono riprese le tue funzioni linguistiche.
+[name="Priestess"]Non dirmi che dopo una dormita così lunga hai dimenticato persino il mio nome.
+[name="Priestess"]Su, ripeti il mio nome: il database analizzerà tutti i tuoi dati vocali.
+[Dialog]
+[charslot(slot="m",name="avg_npc_083",focus="n")]
+[Decision(options="Pries… tess…", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_npc_083",focus="m")]
+[name="Priestess"]Il recupero è stato rapido, eh, {@nickname}.
+[name="Priestess"]Ma il tuo corpo si è appena risvegliato, non si è ancora riabituato del tutto.
+[name="Priestess"]Se ti agiti troppo presto, occhio: NX-07 potrebbe rimetterti a letto di forza. Le sue nuove istruzioni sono difficili da annullare, nemmeno io posso farci niente.
+[Dialog]
+[charslot(slot="m",name="avg_npc_083",focus="n")]
+[Decision(options="Tu… dove mi trovo?", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_npc_083",focus="m")]
+[name="Priestess"]Sulla “Rhodes Island”, naturalmente. Casa nostra.
+[Dialog]
+[charslot(slot="m",name="avg_npc_083",focus="n")]
+[Decision(options="Ci sono… solo io?;E gli altri… di Rhodes Island…", values="1;2")]
+[Predicate(references="1;2")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_npc_083",focus="m")]
+[name="Priestess"]Come solo tu? Ci sono anch'io, no?
+[Predicate(references="2")]
+[charslot(slot="m",name="avg_npc_083",focus="m")]
+[name="Priestess"]…Lo sapevo che me l'avresti chiesto comunque.
+[Predicate(references="1;2")]
+[name="Priestess"]È successo tutto molto in fretta. La matrice difensiva ha subito danni oltre il novanta per cento, e con queste condizioni estreme anche le unità di riparazione faticano a tornare operative a breve.
+[name="Priestess"]Poco dopo l'inizio della tua ibernazione, molti colleghi se ne sono andati, uno dopo l'altro… Tutti volevano godersi il tempo che restava prima che le stelle cadessero. Li capisco bene.
+[name="Priestess"]Adesso, in effetti, ci siamo solo noi due. Certo, c'è ancora AMa-10, ed è in gran forma, vivacissima.
+[name="Priestess"]Non preoccuparti, ciò che resta di Rhodes Island riesce ancora a mantenere le funzioni di base. Abbiamo ancora un po' di tempo.
+[name="Priestess"]{@nickname}, quando sei accanto a me, non ho paura della fine.
+[name="Priestess"]Che la materia dei nostri corpi si disgreghi, che le nostre coscienze smettano di mutare, o che le leggi dell'universo si capovolgano, posso accettarlo con serenità.
+[name="Priestess"]Mi basta che tu resti al mio fianco.
+[Dialog]
+[charslot(slot="m",name="avg_npc_083",focus="n")]
+[Decision(options="……", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_npc_083",focus="m")]
+[name="Priestess"]Sei ancora con la testa altrove. Il sogno non ti ha ancora lasciato andare, {@nickname}?
+[Dialog]
+[PlaySound(key="$d_avg_cloakmovement", volume=1)]
+[Delay(time=1.5)]
+[charslot(slot="m",name="avg_npc_083",focus="n")]
+Ti prende la mano e se la posa sulla guancia.
+Il contatto con la sua pelle è caldo e reale, e ti strappa al sogno riportandoti alla realtà.
+[charslot(slot="m",name="avg_npc_083",focus="m")]
+[name="Priestess"]Se è così, vorrei conoscere il tuo sogno.
+[name="Priestess"]Però sarebbe meglio se ci fossi anch'io.
+[stopmusic(fadetime=2)]
+[Dialog]
+[charslot]
+[Decision(options="……;…Un sogno…?;…Un sogno molto lungo…?", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Dialog]
+[focusout(duration=2, type="bg", from=0, to=1, block=true)]
+[delay(time=1)]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[cameraEffect(effect="Grayscale", keep=true, amount=0.8, fadetime=0)]
+[Image(image="avg_9_2",x=50, y=30,xScale=1.15, yScale=1.15, fadetime=0)]
+[focusout(duration=0.1, type="cg", from=0, to=1, block=true)]
+[delay(time=1)]
+[PlayMusic(key="$memory_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[focusout(duration=1.5, type="cg", from=1, to=0, block=false)]
+[delay(time=2)]
+“Terra”.
+Quella terra… le Catastrofi… l'oripatia…
+Eppure hai camminato su quella terra per anni, ed era tutto così vero.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[cameraEffect(effect="Grayscale", keep=true, amount=0.8, fadetime=0)]
+[Image(image="avg_8_15",screenadapt="coverall")]
+[focusout(duration=0.1, type="bg", from=1, to=0, block=true)]
+[delay(time=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=1)]
+Le grida di gioia della folla ti risuonano ancora nelle orecchie.
+Le Catastrofi non hanno mai distrutto la speranza: sotto le ferite della sofferenza, puoi ancora sfiorare quel calore che resiste al tempo.
+Calore. Commozione. Intorno a te si stringe una folla gentile…
+“Rhodes Island”.
+Rhodes Island, che non dimenticherai mai.
+Rhodes Island, che ha curato le tue ferite… Rhodes Island, che ti ha lasciato dei rimpianti…
+Non sei forse ancora qui?
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+Insieme a loro hai visitato terre coperte di ghiaccio e neve.
+[Dialog]
+[image]
+[cameraEffect(effect="Grayscale", keep=true, amount=0.8, fadetime=0)]
+[Background(image="24_g1_snowyforest", screenadapt="coverall", block=true)]
+[delay(time=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=2)]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+E hai sentito la morbidezza della sabbia.
+[Dialog]
+[image]
+[cameraEffect(effect="Grayscale", keep=true, amount=0.8, fadetime=0)]
+[largebg(imagegroup="bg_beach_1/bg_beach_2", solidwidth="920/920", solidheight=720,x=-180)]
+[delay(time=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=2)]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+Li hai visti vivere…
+[Dialog]
+[largebg]
+[cameraEffect(effect="Grayscale", keep=true, amount=0.8, fadetime=0)]
+[Image(image="46_i01",screenadapt="coverall")]
+[delay(time=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=2)]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+Li hai visti andarsene…
+[Dialog]
+[image]
+[cameraEffect(effect="Grayscale", keep=true, amount=0.8, fadetime=0)]
+[Image(image="avg_6_13",screenadapt="coverall")]
+[delay(time=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=2)]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+Grazie a loro hai capito—
+…che in una terra ingiusta, che meriterebbe di bruciare, gli ideali possono essere anche una fede.
+[Dialog]
+[charslot]
+[image]
+[cameraEffect(effect="Grayscale", keep=true, amount=0.8, fadetime=0)]
+[Background(image="bg_23_G08", screenadapt="coverall", block=true)]
+[delay(time=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=2)]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+Hai accompagnato gli idealisti attraverso la calura, che il calore ti bruciasse o no.
+[Dialog]
+[charslot]
+[image]
+[cameraEffect(effect="Grayscale", keep=true, amount=0.8, fadetime=0)]
+[Background(image="bg_topburning", screenadapt="coverall", block=true)]
+[delay(time=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=2)]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+Hai visto le bassezze degli imperi, e hai provato la tristezza di chi non può ribellarsi al destino…
+[Dialog]
+[charslot]
+[image]
+[cameraEffect(effect="Grayscale", keep=true, amount=0.8, fadetime=0)]
+[Background(image="32_g1_lentiavenue", screenadapt="coverall", block=true)]
+[delay(time=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=2)]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+Non dimenticherai…
+[Dialog]
+[charslot]
+[image]
+[cameraEffect(effect="Grayscale", keep=true, amount=0.8, fadetime=0)]
+[Image(image="avg_ac8mi_melancholic_kalts",screenadapt="coverall")]
+[delay(time=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+—lei.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+Non si è mai allontanata da te.
+[Dialog]
+[charslot]
+[image]
+[cameraEffect(effect="Grayscale", keep=true, amount=0.8, fadetime=0)]
+[Image(image="avg_0_1",screenadapt="coverall")]
+[delay(time=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+Nessuna di loro se n'è mai andata.
+[Dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[image]
+[Background(image="bg_black", screenadapt="coverall", block=true)]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+“Dottore…”
+“Dottore!”
+[Dialog]
+[Decision(options="(“Lingua sconosciuta”) Amiya…", values="1")]
+[Predicate(references="1")]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[image]
+[charslot]
+[Background(image="bg_abyss_1",screenadapt="coverall", xScale=1.08, yScale=1.08,block=true)]
+[cameraEffect(effect="Grayscale", keep=true, amount=0, fadetime=0)]
+[charslot(slot="m",name="avg_npc_083")]
+[delay(time=0.5)]
+[PlayMusic(intro="$loneliness_intro", key="$loneliness_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=0.5)]
+[charslot(slot="m",name="avg_npc_083",focus="m")]
+[name="Priestess"]Dottore!
+[name="Priestess"]Hai la testa tra le nuvole, e hai ricominciato a borbottare in queste lingue che non ci appartengono.
+[Dialog]
+[charslot(slot="m",name="avg_npc_083",focus="n")]
+[Decision(options="Quelle esperienze… erano molto vere.;Non era un sogno.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_npc_083",focus="m")]
+[name="Priestess"]E non è normale?
+[name="Priestess"]Il potere di decidere cosa sia sogno e cosa realtà è sempre stato nelle nostre mani, {@nickname}.
+[name="Priestess"]Quando le nostre menti viaggiano per l'universo attraverso miliardi di anni luce e partecipano a riti che, in distese ghiacciate, offrono la vita a una nana bianca, come definiamo esperienze del genere?
+[name="Priestess"]E una volta che la tua mente è tornata in questo corpo, come distingui se informazioni che verranno captate solo tra miliardi di anni sono sogno o realtà?
+[Dialog]
+[charslot(slot="m",name="avg_npc_083",focus="n")]
+[Decision(options="……", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_npc_083",focus="m")]
+[name="Priestess"]Aspetta, non ci starai pensando sul serio?
+[Dialog]
+[charslot(slot="m",name="avg_npc_083",focus="n")]
+[Decision(options="Priestess…", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_npc_083",focus="m")]
+[name="Priestess"]Che c'è, {@nickname}?
+[Dialog]
+[charslot(slot="m",name="avg_npc_083",focus="n")]
+[Decision(options="Non ti ho mai vista, eppure perché il tuo nome mi viene alle labbra da solo?", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_npc_083",focus="m")]
+[name="Priestess"]Mai vista… Allora l'hai capito.
+[name="Priestess"]Sono felice di sentirtelo dire: vuol dire che ti manca poco per trovare la vera me.
+[name="Priestess"]Eppure non posso fare a meno di sentirmi un po' delusa.
+[name="Priestess"]Per via di quel piccolo incidente, la tua memoria… ha subito danni irreversibili, e nemmeno io posso farci niente.
+[Dialog]
+[charslot(slot="m",name="avg_npc_083",focus="n")]
+[Decision(options="Anche questo… è Rhodes Island?;Conosco già questo posto?", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_npc_083",focus="m")]
+[name="Priestess"]Questo posto… è “l'Inconoscibile”.
+[name="Priestess"]Quando lo abbiamo costruito insieme, abbiamo espresso un desiderio comune.
+[name="Priestess"]Il giorno in cui l'ultimo calore delle stelle si sarà spento e la rete del tempo sarà sprofondata nel caos, lasceremo che il buio ci faccia da coperta, a te e a me.
+[Dialog]
+[charslot(slot="m",name="avg_npc_083",focus="n")]
+[Decision(options="…Sembra quasi una tomba.", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_npc_083",focus="m")]
+[name="Priestess"]Quando questo mondo e questo cielo stellato arriveranno al loro ultimo istante… il nostro universo diventerà comunque un'immensa tomba.
+[name="Priestess"]Non c'è speranza nascosta in nessun angolo di nessun pianeta. Se anche su un solo granello di detrito cosmico si fosse nascosta la risposta per la salvezza, l'avremmo già ripescata.
+[name="Priestess"]Ogni ribellione è finita in una distruzione anticipata, ogni esplorazione ha portato solo a una disperazione più profonda…
+[name="Priestess"]La conclusione è semplicissima. Nessuna forma di vita basata sulla materia ordinaria può sfuggire. Nessuna tecnologia conoscibile può vincere quella fine assoluta.
+[name="Priestess"]Scusami, {@nickname}…
+[name="Priestess"]È solo che era tanto tempo che non potevo confidarmi con te.
+[Dialog]
+[charslot(slot="m",name="avg_npc_083",focus="n")]
+[Decision(options="Tra noi c'era… un rapporto intimo?", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_npc_083",focus="m")]
+[name="Priestess"]Intimo? Non userei mai questa parola per descrivere il nostro rapporto.
+[name="Priestess"]Sarebbe sminuire tutto quello che abbiamo vissuto.
+[Dialog]
+[charslot(slot="m",name="avg_npc_083",focus="n")]
+[Decision(options="Non ricordo.", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_npc_083",focus="m")]
+[name="Priestess"]Non importa, non sono arrabbiata.
+[name="Priestess"]Anche se il tuo cervello non ricorda più, nel profondo della tua coscienza, in quei luoghi che nessuno strumento può captare… sono certa che c'è ancora una traccia di me.
+[name="Priestess"]Altrimenti… perché mi lasceresti continuare a tenerti la mano così?
+[Dialog]
+[charslot(slot="m",name="avg_npc_083",focus="n")]
+[Decision(options="Mh…;Lo facevamo spesso anche in passato?", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_npc_083",focus="m")]
+[name="Priestess"]“Tenersi per mano”… sì, avevamo tanti modi diversi di “tenerci per mano”. Spesso non serviva nemmeno usare una parte precisa del corpo.
+[name="Priestess"]Al nostro primo incontro… stavo volando attorno a un pianeta oceanico. Usavo la stella come àncora immobile e seguivo la linea tra il giorno e la notte, un giro dopo l'altro.
+[name="Priestess"]La morte della stella arrivò in fretta. L'oceano sotto di me si dissociò quasi all'istante, mettendo a nudo lo scheletro rosso scuro del pianeta.
+[name="Priestess"]Qualcuno mi afferrò da dietro e mi trascinò in una nebulosa più tranquilla.
+[name="Priestess"]Quella persona mi spiegò che sapeva che molto probabilmente non correvo alcun pericolo, ma che non aveva fatto in tempo a verificare in quale campo stellare si trovasse il mio corpo originale, e così aveva potuto solo recuperare con la sua nave il mio faro di coscienza.
+[name="Priestess"]Fu la prima volta che salii su quella nave a forma di uovo. Non era grande, ma era molto agile, ed era già stata in innumerevoli sistemi stellari.
+[name="Priestess"]Portai la nave su un pianeta piuttosto tranquillo. Mostrai a chi la pilotava il mio piccolo laboratorio affacciato sul mare, e mi avvicinai.
+[name="Priestess"]Proprio così… presi la sua mano nella mia.
+[name="Priestess"]“Mi chiamo Priestess, sono una linguista. Studio le ultime onde sonore che emettono i pianeti quando muoiono. Amo stare sola, in silenzio, ma vorrei anche esplorare l'universo con la persona giusta.”
+[name="Priestess"]E adesso…
+[name="Priestess"]Tocca a te.
+[Dialog]
+[charslot(slot="m",name="avg_npc_083",focus="n")]
+[Decision(options="Io? Devo presentarmi?", values="1")]
+[Predicate(references="1")]
+[Decision(options="Io sono… {@nickname}.", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_npc_083",focus="m")]
+[name="Priestess"]Che bello, abbiamo fatto conoscenza un'altra volta.
+[name="Priestess"]Ah, sì, anche allora esitasti un po'. In quell'epoca… le persone si avvicinavano sempre meno in questo modo.
+[name="Priestess"]Per fortuna siamo fatti della stessa pasta. Condividesti con me i tuoi racconti di viaggio senza riserve, e mi facesti un invito.
+[name="Priestess"]Saltavamo attraverso il tempo e lo spazio, verso ogni angolo dell'universo. A volte a bordo della tua nave, più spesso viaggiando con la coscienza.
+[name="Priestess"]Mi descrivevi l'ascesa e il declino di civiltà diverse, le leggi nascoste nella nascita e nella morte delle stelle.
+[name="Priestess"]Scontrandosi, i nostri pensieri si evolvevano senza fine, finché, voltandoci a guardare, scoprimmo di aver lasciato tutti gli altri molto, molto indietro…
+[Dialog]
+[charslot]
+Con un gesto della mano fa comparire un cristallo di una purezza assoluta.
+[Dialog]
+[Decision(options="…Originium.", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_npc_083",focus="m")]
+[name="Priestess"]Il cristallo dei nostri dibattiti e dei nostri scontri, in cui si condensano le verità lasciate da innumerevoli pionieri che hanno vegliato sull'universo.
+[name="Priestess"]È così bello…
+[charslot(slot="m",name="avg_npc_083",focus="n")]
+Ti posa delicatamente l'Originium in mano, poi stringe la tua mano, e insieme reggete quella meravigliosa creazione.
+[charslot(slot="m",name="avg_npc_083",focus="m")]
+[name="Priestess"]Tutti dicevano che ero io ad aver creato l'Originium e il futuro, come una sorta di “divinità”.
+[name="Priestess"]Ma io ho sempre saputo che il vero genio eri tu, {@nickname}.
+[Dialog]
+[charslot(slot="m",name="avg_npc_083",focus="n")]
+[Decision(options="……", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_npc_083",focus="m")]
+[name="Priestess"]L'hai dimenticato… ma non avresti dovuto.
+[name="Priestess"]Sulla strada per crearlo, ho sempre cercato di starti dietro.
+[name="Priestess"]Avevo paura di restare indietro in uno dei nostri dibattiti, paura che scoprissi che non ero alla tua altezza.
+[name="Priestess"]No, forse l'avevi capito… forse anche tu hai rallentato il passo per aspettarmi, finché non ti raggiungevo.
+[name="Priestess"]Ma ora non saprò mai la risposta…
+[Dialog]
+[charslot(slot="m",name="avg_npc_083",focus="n")]
+[Decision(options="Ci tieni… tanto?", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_npc_083",focus="m")]
+[name="Priestess"]Sì, ma accetto la realtà. Anzi, mi rende felice.
+[name="Priestess"]Nascondi ancora tanti segreti che mi affascinano.
+[name="Priestess"]E poi, ai tuoi occhi, adesso lo stesso vale per me.
+[name="Priestess"]Non è così, {@nickname}?
+[Dialog]
+[charslot(slot="m",name="avg_npc_083",focus="n")]
+[Decision(options="Io… ho ancora molti dubbi, in effetti.", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_npc_083",focus="m")]
+[name="Priestess"]Allora continua a cercare le risposte qui.
+[name="Priestess"]È la nostra creazione comune, il nostro passato comune, e custodisce i nostri segreti comuni.
+[name="Priestess"]Basta che tu cammini con me—
+[Dialog]
+[charslot(slot="m",name="avg_npc_083",focus="n")]
+[Decision(options="Scusa, ma adesso c'è qualcosa che mi preme di più.;Prima devo accertarmi di cose più importanti.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_npc_083",focus="m")]
+[name="Priestess"]……
+[name="Priestess"]Volevo condividere con te alcune cose che ho conservato per te in tutto questo tempo.
+[name="Priestess"]Le idee e i sogni che un tempo mi descrivevi e che ora hai dimenticato del tutto…
+[name="Priestess"]Volevo farti sapere cosa siamo riusciti a realizzare.
+[name="Priestess"]Forse così avresti ricordato il passato, avresti ricordato me—
+[name="Priestess"]Ma io vedo ciò che pensi, sento ciò che provi.
+[name="Priestess"]Come adesso: la tua mente è ancora affollata di dubbi infiniti…
+[name="Priestess"]“Amiya”, “Kal'tsit”—
+[Dialog]
+[charslot(slot="m",name="avg_npc_083",focus="n")]
+[Decision(options="——！", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_npc_083",focus="m")]
+[name="Priestess"]Io… non voglio metterti in difficoltà. Rispetto la tua scelta.
+[Dialog]
+[charslot(duration=1)]
+[delay(time=1)]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+La sua mano sfiora l'oscurità—
+[Dialog]
+[Image(image="50_i16",screenadapt="coverall",block=true)]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[delay(time=1)]
+[name="Priestess"]Ma di una cosa sono certa… {@nickname}…
+[name="Priestess"]Quando tutto ti sembrerà davvero incomprensibile, ti ricorderai che la risposta è sempre stata qui.
+[name="Priestess"]Io sono qui.
+[Dialog]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=3, block=true)]
+[image]
+[Background(image="bg_white", screenadapt="coverall")]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.5, block=true)]
+[Subtitle(text="<color=#000000>Va', “Dottore”, va' a sciogliere i tuoi dubbi.</color>", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="<color=#000000>Ogni tuo desiderio, io posso esaudirlo.</color>", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="<color=#000000>E quando ogni grande pulsazione e ogni piccolo palpito si saranno spenti nel silenzio—</color>", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="<color=#000000>sarà al mio fianco che farai ritorno.</color>", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[subtitle]
+[delay(time=1)]
+[Dialog]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=2)]
+[charslot]
+[Image]

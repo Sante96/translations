@@ -1,0 +1,435 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[stopmusic]
+[Dialog]
+[Background(image="bg_black",screenadapt="coverall", block=true)]
+[Delay(time=1)]
+[PlayMusic(key="$memory_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[Sticker(id="st1", multi = true, text="Dopo la morte di Yliš, Re dei Sarkaz, l'ho rivisto ancora molte volte.", x=300,y=270, alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nLe emozioni e le esperienze che ha lasciato nel “Re dei Sarkaz” sono molto diverse dai ricordi che ho di lui.",block = true)]
+[Sticker(id="st1", multi = true, text="\nNella mia memoria sedeva sempre al centro della sala del consiglio, a testa china, senza dire una parola mentre i membri delle Corti litigavano attorno a lui.",block = true)]
+[Sticker(id="st1", multi = true, text="\nDuq'arael e Nezzsalem lo ritenevano troppo debole, e gli dicevano in faccia che la Corona Nera aveva sbagliato ancora una volta a scegliere il suo erede. Lui non ribatteva: si limitava a fissare, assorto, il fumo denso delle fornaci oltre la finestra.",block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="Solo più tardi ho saputo che Yliš era un incantatore e un artigiano straordinario. Aveva studiato senza sosta Arti capaci di migliorare le condizioni di vita, e aveva immaginato molte strade perché Kazdel entrasse nell'Era del Cristallo.", x=300,y=270, alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nAveva viaggiato per molti anni e, tornato a Kazdel, aveva convinto le Anime morte e si preparava a innalzare nel cuore della città la fornace più grande di tutte.",block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="Ma da quando la corona gli si è posata sul capo, il nuovo Re dei Sarkaz è diventato sempre più silenzioso. ", x=300,y=270, alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nRicevere di colpo un tale carico di emozioni e ricordi è un dolore senza misura. Molti dei prescelti dalla corona non hanno fatto in tempo a lasciare il proprio nome: sono morti, sprofondati nella follia.",block = true)]
+[Sticker(id="st1", multi = true, text="\nYliš invece non è impazzito: ha retto tutto. E proprio perché restava lucido, si faceva sempre più disperato.",block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="La Corona Nera ha rivelato a lui, e poi a me, una verità— ", x=300,y=270, alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nIl futuro che immaginavamo per i Sarkaz, con ogni probabilità, non era che la ripetizione di un capitolo già scritto della loro storia.",block = true)]
+[Sticker(id="st1", multi = true, text="\nTutto ciò che viene costruito, prima o poi, finisce in rovina.",block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="La guerra farà a pezzi la sua Kazdel. La guerra lo ucciderà.", x=300,y=330, alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nLa guerra ucciderà me.",block = true)]
+[Sticker(id="st1")]
+[delay(time=1)]
+[Dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="50_g2_mainbattlefield", screenadapt="coverall", block=true)]
+[delay(time=1.5)]
+[PlaySound(key="$d_avg_battlefield_environment", volume=0.4, loop=true, channel="bat")]
+[PlayMusic(intro="$warchaos_intro", key="$warchaos_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=0.5)]
+[charslot(slot="m",name="avg_npc_1341_1#1$1",focus="m")]
+[name="Guerriero sarkaz"](Ruggisce)
+[charslot(slot="m",name="avg_npc_408_1#1$1",focus="m")]
+[name="Soldato di Victoria"]È allo stremo!
+[name="Soldato di Victoria"]Forza, abbattetelo e quell'altare di stregoneria non servirà più a niente!
+[Dialog]
+[charslot(slot="m",name="avg_npc_1341_1#1$1",focus="m")]
+[delay(time=0.2)]
+[PlaySound(key="$d_avg_arrow_rain", volume=1)]
+[PlaySound(key="$p_imp_arrow_h", volume=1,delay=0.4)]
+[CameraShake(duration=1.5, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=1, g=1, b=1, fadetime=0.03, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Delay(time=0.5)]
+[charslot(slot="m",name="avg_npc_1341_1#1$1",focus="n")]
+Un dardo di balestra si conficca nel petto del Sarkaz.
+Lui non ci bada e cerca di continuare ad avanzare.
+“Bip bip” “bip bip”.
+Abbassa lo sguardo e vede che l'impennaggio del dardo piantato nel suo petto si sta illuminando.
+[Dialog]
+[charslot(slot="m",name="avg_npc_1341_1#1$1",focus="m")]
+[delay(time=0.2)]
+[PlaySound(key="$d_gen_explo_n",volume=0.7)]
+[PlaySound(key="$d_sp_ballista", volume=1,delay=0.2)]
+[PlaySound(key="$e_skill_explodebris",volume=0.7,delay=0.4)]
+[PlaySound(key="$bodyfalldown2", volume=1,delay=0.7)]
+[CameraShake(duration=2,xstrength=50,ystrength=50, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0, block=true)]
+[Blocker(a=1, r=0.95, g=0.95, b=0.95, fadetime=0.1, block=true)]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0.1, block=true)]
+[Blocker(a=1, r=0.95, g=0.95, b=0.95, fadetime=0.1, block=true)]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0.1, block=true)]
+[Blocker(a=1, r=0.95, g=0.95, b=0.95, fadetime=0.1, block=true)]
+[charslot(duration=0.7)]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0.7, block=true)]
+[delay(time=1)]
+Le munizioni a grappolo esplodono nella carne del Sarkaz.
+Un'esplosione dopo l'altra, fitte, a raffica: nemmeno la stregoneria più potente può risanare ferite simili così in fretta.
+[charslot(slot="m",name="avg_npc_408_1#1$1",focus="m")]
+[name="Soldato di Victoria"]…Ce l'abbiamo fatta?
+[name="Soldato di Victoria"]Ah ah, è crollato davvero! Saltato in aria, non restano che schegge d'ossa! Questo metodo funziona sul serio, non dobbiamo più avere paura di questi mostri!
+[name="Soldato di Victoria"]Aspetta—
+[Dialog]
+[charslot]
+I resti del Sarkaz si stanno illuminando.
+I soldati cominciano d'istinto a indietreggiare, ma è ormai troppo tardi.
+[Dialog]
+[PlaySound(key="$p_skill_explocar_cast", volume=0.8)]
+[PlaySound(key="$d_avg_explosion", volume=0.8,delay=2)]
+[Delay(time=2)]
+[CameraShake(duration=2, xstrength=40,ystrength=40,ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=1, block=true)]
+[Delay(time=1)]
+Un'eruzione di fiamme e polvere di Originium inghiotte un angolo del campo di battaglia.
+[Dialog]
+[SoundVolume(channel="bat", volume=0, fadetime=1.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="50_g3_mainbattlefield_ex", screenadapt="coverall", block=true)]
+[delay(time=1)]
+[SoundVolume(channel="bat", volume=0.4, fadetime=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[charslot(slot="m",name="avg_npc_1339_1#1$1",focus="m")]
+[name="Nezzsalem"]……
+[charslot(slot="m",name="avg_npc_1331_1#1$1",focus="m")]
+[name="Sudario"]Patriarca! Il suo corpo…
+[charslot(slot="m",name="avg_npc_1339_1#1$1",focus="m")]
+[name="Nezzsalem"]Non mi impedisce di combattere.
+[charslot(slot="m",name="avg_npc_1331_1#1$1",focus="m")]
+[name="Sudario"]I Victoriani… attaccano con ferocia.
+[name="Sudario"]Si adattano in fretta… hanno quasi trovato il modo di contrastarci.
+[name="Sudario"]Le nostre perdite crescono sempre di più.
+[charslot(slot="m",name="avg_npc_1339_1#1$1",focus="m")]
+[name="Nezzsalem"]I nostri guerrieri, non si arrenderanno.
+[name="Nezzsalem"]La nostra linea, regge ancora.
+[charslot(slot="m",name="avg_npc_1331_1#1$1",focus="m")]
+[name="Sudario"]Sì.
+[charslot(slot="m",name="avg_npc_1339_1#1$1",focus="m")]
+[name="Nezzsalem"]Tanto basta.
+[name="Nezzsalem"]Io credo in Theresis, e in Theresa.
+[name="Nezzsalem"]Ancora oggi… non è cambiato.
+[Dialog]
+[stopmusic(fadetime=2)]
+[StopSound(channel="bat", fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="bg_black", screenadapt="coverall", block=true)]
+[delay(time=1)]
+[PlayMusic(key="$memory_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[Sticker(id="st1", multi = true, text="Ho parlato molte volte con Theresis di Gul'dul, il “Costruttore di città”.", x=300,y=270, alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nI clan dei Figli della Terra e della Pietra si erano dispersi da tempo, e io non potevo, come Gul'dul, comandare ai Gargoyle di usare il loro dono unico per innalzare mura in un batter d'occhio. Eppure ho imparato molto dalla sua tenacia e dal suo modo di guidare.",block = true)]
+[Sticker(id="st1", multi = true, text="\nLa sarta e il Costruttore di città.",block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="Una volta, scherzando, ho detto a Theresis che forse io e Gul'dul ci somigliavamo davvero.", x=300,y=270, alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nTheresis si è fatto serissimo all'improvviso: ha detto che non mi avrebbe mai lasciata percorrere la stessa strada di Gul'dul, morire tradita dalle persone più vicine.",block = true)]
+[Sticker(id="st1", multi = true, text="\nNon potevo condividere fino in fondo con Theresis ciò che Gul'dul aveva pensato e provato.",block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="Ma le emozioni di Gul'dul in punto di morte mi sono rimaste impresse a fuoco nella mente. L'ultima cosa che ha visto non è stato il Diαblo che lo aveva tradito, ma la città che lui e innumerevoli compatrioti avevano costruito con le proprie mani.", x=300,y=270, alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nSapevamo entrambi che Gul'dul non sarebbe stato l'ultimo Re dei Sarkaz ucciso dalle persone più care, e che la sua città non sarebbe stata di certo l'ultima Kazdel.",block = true)]
+[Sticker(id="st1", multi = true, text="\nFinché ci sarà qualcuno che desidera tornare a casa, Kazdel rinascerà sempre dalle ceneri.",block = true)]
+[Sticker(id="st1")]
+[Delay(time=1)]
+[Dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="50_g25_wildbattlefield_ex", screenadapt="coverall", block=true)]
+[delay(time=1)]
+[playMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=0.5)]
+[charslot(slot="r",name="avg_npc_411_1#11$1",focus="r")]
+[name="Closure"]Le vie BM e TAA per ora sono libere, potete passare! Per i prossimi quindici minuti i cristalli di Originium non arriveranno fin lì.
+[name="Closure"]La I9 no, Feist, occhio al cambio di colore del segnalatore. La montagna di Originium lì vicino rischia di crollare.
+[Dialog]
+[charslot(slot="r",name="avg_npc_411_1#11$1",focus="n")]
+[PlaySound(key="$d_gen_transmissionget",volume=1)]
+[CharacterCutin(widgetID="1", name="avg_1036_fang2_1#6$1", style="cutin", fadestyle= "horiz_expand_center", fadetime=0.5, offsetx=-300, width=200, block=true)]
+[name="Fang"]—Closure, siamo al punto di ricognizione I903! Ci sono dei feriti, sembrano civili.
+[charslot(slot="r",name="avg_npc_411_1#8$1",focus="r")]
+[name="Closure"]Visto, visto, c'è un carrellino per strada. Occhio a prenderlo al volo: tirate fuori protezioni e medicine, poi lui sa già dove andare.
+[name="Closure"]Ah, giusto, verso di voi stanno arrivando anche due droni.
+[name="Closure"]Quando si alza la nebbia, guarda il colore della luce di segnalazione: se è verde, la strada è libera. Quelli dell'Armata Esemplare vi verranno incontro alla I901.
+[charslot(slot="r",name="avg_npc_411_1#8$1",focus="n")]
+[CharacterCutin(widgetID="1", name="avg_1036_fang2_1#6$1", style="cutin", fadestyle= "horiz_expand_center", fadetime=0, offsetx=-300, width=200, block=true)]
+[name="Fang"]Non riesco a non chiedermelo… Closure, ma quante paia di mani stai manovrando tutte insieme?
+[charslot(slot="r",name="avg_npc_411_1#1$1",focus="r")]
+[multiline(name="Closure")]Mah, non tante, sette, otto…
+[charslot(slot="r",name="avg_npc_411_1#6$1",focus="r")]
+[multiline(name="Closure")]Mh, diciamo una decina abbondante. Di occhi qualcuno in più.
+[charslot(slot="r",name="avg_npc_411_1#8$1",focus="r")]
+[name="Closure"]La situazione è più complicata della stragrande maggioranza delle missioni di soccorso nelle Catastrofi di Rhodes Island. Fang…
+[charslot(slot="r",name="avg_npc_411_1#8$1",focus="n")]
+[CharacterCutin(widgetID="1", name="avg_1036_fang2_1#8$1", style="cutin", fadestyle= "horiz_expand_center", fadetime=0, offsetx=-300, width=200, block=true)]
+[name="Fang"]Tranquilla, non abbasserò la guardia.
+[name="Fang"]Closure, anche tu devi… zzzzt…
+[Dialog]
+[PlaySound(key="$transmission",volume=0.6)]
+[CharacterCutin(widgetID="1",fadetime=0.2,block=true)]
+[delay(time=0.6)]
+[charslot(slot="r",name="avg_npc_411_1#5$1",focus="r")]
+[name="Closure"]…Interferenze nelle comunicazioni?
+[charslot(slot="r",name="avg_npc_411_1#11$1",focus="r")]
+[name="Closure"]Persi i segnali dei droni 176 e 178.
+[name="Closure"]……
+[Dialog]
+[charslot]
+[charslot(slot="m",name="avg_npc_054",focus="m")]
+[PlaySound(key="$d_gen_transmissionget",volume=1)]
+[delay(time=0.5)]
+[name="Mercenario sarkaz"]…Trovato un deposito di provviste.
+[name="Mercenario sarkaz"]Medicine, roba da mangiare, c'è di tutto. Niente armi utili, però.
+[charslot(slot="m",name="avg_npc_411_1#10$1",focus="m")]
+[name="Closure"]Una parte di medicine e cibo ve la posso dare. Ma non prendete di più, eh.
+[charslot(slot="m",name="avg_npc_054",focus="m")]
+[name="Mercenario sarkaz"]Tu, a mani nude, pensi di fermarci… eh? Una Vampira?
+[charslot(slot="m",name="avg_npc_411_1#10$1",focus="m")]
+[name="Closure"]Mh.
+[name="Closure"]Niente paura, non ho niente a che fare con le Corti, e non conosco nemmeno quelle Arti che vi prosciugano il sangue in un attimo.
+[charslot(slot="m",name="avg_npc_054",focus="m")]
+[name="Mercenario sarkaz"]Puah, se stessi davvero con quei vecchi bastardi, ti avrei già trapassato il collo con un dardo!
+[charslot(slot="m",name="avg_npc_411_1#8$1",focus="m")]
+[name="Closure"]…Non siete qui per una missione. Manfred non manderebbe mai una squadra che non riconosce nemmeno il nostro simbolo.
+[charslot(slot="m",name="avg_npc_411_1#11$1",focus="m")]
+[name="Closure"]So che dirvelo probabilmente non servirà a molto… ma questo punto sta per saltare in aria.
+[charslot(slot="m",name="avg_npc_411_1#4$1",focus="m")]
+[CameraShake(duration=0.3, xstrength=20,ystrength=20,ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Closure"]Potreste, per favore, non intralciarmi il lavoro?
+[charslot(slot="m",name="avg_npc_054",focus="m")]
+[name="Mercenario sarkaz"]Ugh—!
+[Dialog]
+[charslot]
+[bgeffect(name="$eb_sand",layer=1)]
+[playsound(key="$d_avg_sandstorm", loop=true, channel="a",volume=0)]
+[SoundVolume(volume=0.2,channel="a",fadetime=3)]
+[delay(time=2)]
+[charslot(slot="m",name="avg_npc_054",focus="m")]
+[name="Mercenario sarkaz"]Ma perché sta tornando questa maledetta Catastrofe? Che diavolo hanno combinato quei vecchi rottami delle Corti? In questo posto infernale non ci si può più stare!
+[name="Mercenario sarkaz"]Ehi, qui è il 467, dove siete finiti? Dico—
+[Dialog]
+[charslot]
+[delay(time=0.2)]
+[charslot(slot="m",name="avg_npc_235",duration=0.7)]
+[delay(time=1)]
+[charslot(slot="m",name="avg_npc_235",focus="m")]
+[name="Misery"]I mercenari che hanno attaccato il campo sono stati tutti neutralizzati.
+[name="Misery"]Closure, andiamo. Dobbiamo spostarci al prossimo punto sicuro.
+[charslot(slot="m",name="avg_npc_411_1#1$1",focus="m")]
+[name="Closure"]Mh, grazie mille, maestro assassino.
+[charslot(slot="m",name="avg_npc_054",focus="m")]
+[name="Mercenario sarkaz"]……
+[charslot(slot="m",name="avg_npc_411_1#1$1",focus="m")]
+[name="Closure"]Ti arrendi?
+[name="Closure"]Se ti arrendi, puoi venire via con noi.
+[charslot(slot="m",name="avg_npc_054",focus="m")]
+[name="Mercenario sarkaz"]…Mi avete preso, che scelta ho?
+[charslot(slot="m",name="avg_npc_235",focus="m")]
+[name="Misery"]A questo punto della guerra, i mercenari sparsi per il campo di battaglia non potranno che aumentare. Oltre a eseguire gli ordini della Commissione Militare, torneranno anche al loro vecchio mestiere.
+[name="Misery"]Quindi subiremo molti altri attacchi come questo.
+[charslot(slot="m",name="avg_npc_411_1#8$1",focus="m")]
+[name="Closure"]Ai tempi… non ce la siamo cavata così anche noi?
+[charslot(slot="m",name="avg_npc_235",focus="m")]
+[name="Misery"]…Già.
+[name="Misery"]Che si tratti di attraversare una Catastrofe, o di farsi strada tra altri nemici…
+[name="Misery"]Faremo di tutto perché quante più persone possibile tra quelle che vogliono tornare a casa… tornino a casa.
+[Dialog]
+[stopSound(channel="a", fadetime=1)]
+[bgeffect(fade = true, fadetime = 1.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Background(image="49_g2_kazdelstreet_d", screenadapt="coverall", block=true)]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[charslot(slot="m",name="avg_npc_932_1#1$1",focus="m")]
+[name="Civile sarkaz"]La Commissione Militare ha mandato altre notizie?
+[name="Civile sarkaz"]Ho sentito che hanno appena fatto fuori un granduca di Victoria, e che presto toccherà al secondo e al terzo!
+[name="Civile sarkaz"]Coff, coff… Ce l'hai ancora, ehm, qualche medicina buona? Vorrei curarmi questa gamba malandata, anche solo per avere qualche sasso in meno e correre un po' più svelto in battaglia…
+[charslot(slot="m",name="avg_4131_odda_1#2$1",focus="m")]
+[name="Odda"]……
+[name="Odda"]Vai anche tu a Londinium?
+[charslot(slot="m",name="avg_npc_932_1#1$1",focus="m")]
+[name="Civile sarkaz"]A Londinium? Io? Figurati se ci arrivo. E anche se volessi andarci, il Reggente non saprebbe che farsene di uno come me.
+[name="Civile sarkaz"]Ma questa guerra… prima o poi arriverà fino a Kazdel, no? Quei Victoriani, quelli di Leithanien… figurati se ci lasceranno in pace così facilmente.
+[name="Civile sarkaz"]Senti, piccoletto, faresti bene a prepararti anche tu. Affila ancora un po' la tua arma, e ripassa come si uccide…
+[Dialog]
+[PlaySound(key="$d_gen_walk_n",volume=0.6)]
+[charslot(duration=1)]
+[Delay(time=2)]
+[charslot(slot="m",name="avg_4131_odda_1#4$1",focus="m")]
+[name="Odda"]…La Commissione Militare.
+[name="Odda"]Dopo tutti questi anni, la nostra città, davvero di nuovo…
+[Dialog]
+[charslot]
+[name="？？？"]Uff… ah… finalmente ti ho raggiunto.
+[charslot(slot="m",name="avg_4131_odda_1#2$1",focus="m")]
+[name="Odda"]Ehm, tu sei…
+[Dialog]
+[charslot]
+[charslot(slot = "m", name = "avg_npc_869_1#9$1",duration=1)]
+[Delay(time=1.5)]
+[charslot(slot = "m", name = "avg_npc_869_1#9$1",focus="m")]
+[name="Ermengarde"]Mh… una tua collega?
+[charslot(slot="m",name="avg_4131_odda_1#8$1",focus="m")]
+[name="Odda"]……
+[charslot(slot = "m", name = "avg_npc_869_1#1$1",focus="m")]
+[name="Ermengarde"]Nel senso che anch'io faccio la messaggera!
+[charslot(slot = "m", name = "avg_npc_869_1#6$1",focus="m")]
+[name="Ermengarde"]Ah, sono passati così tanti anni in un lampo che Kazdel ormai la conosco poco. Mi hanno detto che a queste coordinate avrei trovato la persona che cerco.
+[charslot(slot = "m", name = "avg_npc_869_1#9$1",focus="m")]
+[name="Ermengarde"]Potresti dirmi… come si arriva al luogo dove sorgeva “Babel”?
+[Dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="bg_black", screenadapt="coverall", block=true)]
+[delay(time=1)]
+[PlayMusic(key="$memory_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[Sticker(id="st1", multi = true, text="Il lavoro di Babel procedeva, come previsto, tra mille ostacoli.", x=300,y=270, alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nNon ho mai temuto il fallimento: ciò che meno di tutto volevo vedere era che queste persone piene di speranza ricadessero nel circolo della disperazione.",block = true)]
+[Sticker(id="st1", multi = true, text="\nMi sono immersa sempre più a fondo nel “Re dei Sarkaz”.",block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="Kal'tsit mi aveva avvertita che avrebbe potuto essere un peso per il mio corpo. Ma il tempo stringeva: dovevo mobilitare tutte le risorse possibili.", x=300,y=270, alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nAlla fine ho trovato l'“Inseguitore dell'orizzonte”, il primo Re dei Sarkaz.",block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="Ho intravisto una guerra che travolgeva il cielo e la terra, una folla di persone sempre più disperate e poi… non saprei dire se fosse Originium. Era molto diverso dai cristalli neri che conosciamo, e scintillava di una luce limpida.", x=300,y=270, alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nIl nostro Re dei Sarkaz, il custode della prima Kazdel, gli ha offerto il proprio sangue e la propria anima.",block = true)]
+[Sticker(id="st1", multi = true, text="\nPoi è scesa una notte senza fine. Suoni e luce sono svaniti da noi senza lasciare traccia.",block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="L'“Inseguitore dell'orizzonte” ha rinunciato a lasciare il proprio nome, e nemmeno nel “Re dei Sarkaz” ha lasciato molte emozioni. Credo che l'abbia fatto apposta. Ha abbracciato l'oscurità per conto di tutti i Sarkaz, e così ha sepolto nell'oscurità anche sé stesso.", x=300,y=270, alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1", multi = true, text="\nQuella in cui ero entrata era una tomba fredda e silenziosa.",block = true)]
+[Sticker(id="st1", multi = true, text="\nVagavo per il sepolcro, rimuginando senza sosta nel silenzio.",block = true)]
+[Sticker(id="st1")]
+[Sticker(id="st1", multi = true, text="Finché, a un certo punto, mi sono accorta che l'oscurità non era vuota.", x=300,y=330, alignment="left", size=24, delay=0.04, width=700,block = true)]
+[Sticker(id="st1")]
+[Delay(time=1)]
+[Dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Image(image="50_i19",screenadapt="coverall",block=true)]
+[delay(time=1)]
+[playMusic(intro="$ghosthunter_intro", key="$ghosthunter_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[Delay(time=1)]
+Una torre.
+Basta costruire una torre abbastanza alta per raggiungere l'oscurità sopra di noi.
+Certo, tutto ciò che costruiamo crollerà in rovina e sarà sepolto dalle sabbie.
+Ma la nostra volontà, il nostro anelito, risorgeranno dalla polvere infinite volte.
+Salire.
+Salire.
+Sempre più in alto, oltre la nostra ignoranza.
+Fino a oltrepassare l'oscurità.
+[name="Amiya"]……
+[name="Amiya"]Ecco perché… qui c'è una torre.
+[name="W"]Comunque sia, sembra che siamo finalmente in cima.
+[name="W"]Ma quanto ci abbiamo messo a salire? Mi sembra di aver vissuto un sacco di vite!
+[name="Amiya"]Già, forse… anche di più.
+[name="W"]Coniglietta! Che hai da startene imbambolata?
+[name="Amiya"]Sto ascoltando.
+[name="W"]…Le chiacchiere di quei vecchi morti che non hanno nemmeno un gran vocabolario? Non ti sei ancora stufata?
+[name="Amiya"]Mh…
+[Dialog]
+[charslot]
+Amiya sa di chi è la voce che ha sentito.
+Il Re dei Sarkaz è tra le anime.
+Le anime vogliono che il Re dei Sarkaz ascolti.
+Amiya non riesce a trattenersi: vorrebbe seguire quella voce nelle profondità del “Re dei Sarkaz” e cercare a tentoni tra gli innumerevoli frammenti di tempo e spazio.
+Gli anelli le premono contro il palmo.
+Basterebbe toglierli… e tutti i segreti, dall'antichità a oggi, ogni causa e ogni conseguenza, le si riverserebbero nella mente.
+[name="Kal'tsit"]Amiya, non adesso.
+[name="Amiya"]Dottoressa Kal'tsit…
+[name="Kal'tsit"]La volontà delle anime ti sta influenzando: non vedono l'ora che tu accetti la loro scelta.
+[name="Amiya"]Voglio capire… le sue emozioni.
+[name="Kal'tsit"]Allora devi affrontarla. Dobbiamo farlo tutti.
+[Dialog]
+[charslot]
+[Decision(options="È così, Amiya.;Lo faremo insieme.", values="1;2")]
+[Predicate(references="1;2")]
+[name="Amiya"]Lo so.
+[name="Amiya"]A parte le anime… sento chiaramente la voce del cuore del Dottore, della dottoressa Kal'tsit e della signorina W.
+[name="W"]Di solito, chi osa usare le Arti dell'Originium per sbirciare nei miei pensieri non fa una bella fine.
+[name="W"]Però… ah, scommetto che noi che siamo arrivati fin qui la pensiamo tutti più o meno allo stesso modo.
+[Dialog]
+[charslot]
+Urgenza, tensione, e un'attesa trepidante.
+Emozioni vive, di questo preciso istante, ben diverse dagli echi di un passato immerso in un silenzio di morte.
+[name="Amiya"]Saliamo insieme, manca solo l'ultimo tratto.
+[name="W"]Vediamo un po', come si smonta questo soffitto trasparente?
+[name="Amiya"]Forse…
+[name="Amiya"]…me l'ha già detto lei.
+[Dialog]
+[charslot]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[image]
+[charslot]
+Sospeso sopra le loro teste, un occhio nell'oscurità.
+Un rombo.
+Sembra l'unica fonte di luce nell'oscurità, eppure anche il colpevole che ha divorato lo splendore di ogni cosa—
+[Dialog]
+[Background(image="50_g20_babeltop_ex3", screenadapt="coverall", block=true)]
+[Dialog]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[Delay(time=1)]
+Amiya alza la testa.
+Ogni Re dei Sarkaz tra le anime alza la testa.
+Amiya tende la mano verso il rombo.
+Ogni Re dei Sarkaz tra le anime tende la mano.
+[Dialog]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=2.5, block=true)]
+[Background(image="50_g12_babeltop_ex", screenadapt="coverall", block=true)]
+[Delay(time=1)]
+Queste sono le uniche parole che il primo Re dei Sarkaz mi ha lasciato—
+“La pietra che ci avvolge come la notte è la nostra sofferenza, ma ancor più una speranza.”
+Ed è proprio per la speranza che siamo qui.
+In questo istante, l'“Inseguitore dell'orizzonte”, il “Costruttore di città”, la “Furia Azzurra”… tutti i Re dei Sarkaz sono con me. Perfino Yliš ha ripreso in mano il suo bastone.
+Combattono al mio fianco.
+Per una stessa missione.
+La missione dei Re dei Sarkaz.
+Il futuro dei Sarkaz sarà svelato qui.
+[Dialog]
+[stopmusic(fadetime=3)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=3, block=true)]
+[Delay(time=1)]
+Cielo e terra, alto e basso, luce e tenebra, futuro e passato—
+Tutto si capovolge in un istante.
+In cima alla torre che ne è anche la base, al traguardo che è anche il punto di partenza, Amiya sente un sospiro.
+[name="？？？"]Ti stavamo aspettando…
+[name="？？？"]…“Re dei Sarkaz”.
+[Dialog]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=4, block=true)]
+[stopmusic(fadetime=2)]
+[charslot]
+[image]
