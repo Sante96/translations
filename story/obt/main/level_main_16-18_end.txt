@@ -1,0 +1,805 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[stopmusic]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[PlaySound(key="$d_avg_airridsrn", volume=1, loop=true, channel="ai")]
+[Delay(time=1.5)]
+[SoundVolume(volume=0.2, channel="ai",fadetime=4)]
+[PlaySound(key="$d_avg_telegraph_loop", volume=1, loop=true, channel="e")]
+[PlaySound(key="$d_avg_recorderglitch", volume=1)]
+[Delay(time=1)]
+“Qui centrale operativa.”
+“Bersaglio agganciato, si sta spostando in direzione del lago Neva.”
+“Tutte le unità sospendano il fuoco e circondino le coordinate come da piano.”
+“Coordinate inviate ai terminali.”
+……
+[dialog]
+[StopSound(channel="e", fadetime=3)]
+[StopSound(channel="ai", fadetime=3)]
+[PlayMusic(key="$darkness_03_loop", volume=0.6)]
+[Background(image="bg_newiceforest_2",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[charslot(slot = "m", name = "avg_1037_amiya3_1#6$1", duration=1, isblock=true)]
+[name="Amiya"]Raidian, siete riusciti ad attraversare il bosco?
+[dialog]
+[charslot(slot = "m", focus="n")]
+[playsound(key="$d_gen_transmissionget", volume=1)]
+[interlude(maskid = "group_interclude_square_common", char = "Raidian", switch = true, style = 1,offset = "-450,125", channel = 3)]
+[interlude(channel = 3, type = 3, slot = "m", switch = true, pfrom = "-450,20", pto="-435,20", name = "avg_npc_1730_1#5$1", duration = 0)]
+[Delay(time=0.5)]
+[name="Raidian"]L'avanguardia ha raggiunto il punto di raccolta.
+[dialog]
+[interlude(channel = 3, switch = false)]
+[playsound(key="$d_gen_transmissionget", volume=1)]
+[interlude(maskid = "group_interclude_square_common", char = "Eloysius", switch = true, style = 1,offset = "450,125", channel = 4)]
+[interlude(channel = 4, type = 3, slot = "m", switch = true, pfrom = "480,-80", pto="480,-80", name = "avg_npc_1966_1#4$1", duration = 0)]
+[Delay(time=0.5)]
+[name="Eloysius"]Sono arrivati i primi veicoli di recupero, ma per gli altri ci vorrà ancora un po'.
+[dialog]
+[name="Eloysius"]Mi dispiace, non avevo previsto che la situazione si sarebbe fatta così critica.
+[interlude(channel = 4, switch = false)]
+[charslot(slot = "m", name = "avg_1037_amiya3_1#6$1")]
+[name="Amiya"]Raidian, hai rilevato altri movimenti delle Armate?
+[charslot(slot = "m", focus="n")]
+[interlude(channel = 3, type = 3, slot = "m", switch = true, pfrom = "-450,20", pto="-435,20", name = "avg_npc_1730_1#3$1", duration = 0)]
+[name="Raidian"]Non ancora… Da quando abbiamo trasmesso il messaggio su tutta la regione, le frequenze militari delle Armate tacciono. Devono aver preso delle contromisure: per ora non abbiamo modo di seguire i loro movimenti.
+[name="Raidian"]Tutto questo silenzio, invece di rassicurarmi, mi mette a disagio…
+[interlude(channel = 3, type = 3, slot = "m", switch = true, pfrom = "-450,20", pto="-435,20", name = "avg_npc_1730_1#2$1", duration = 0)]
+[name="Raidian"]Amiya, mi raccomando, non fatevi scoprire.
+[interlude(channel = 3, switch = false)]
+[charslot(slot = "m", name = "avg_1037_amiya3_1#6$1")]
+[name="Amiya"]Ricevuto, staremo attenti.
+[charslot(slot = "m", focus="n")]
+[interlude(channel = 3, type = 3, slot = "m", switch = true, pfrom = "-450,20", pto="-435,20", name = "avg_npc_1730_1#4$1", duration = 0)]
+[name="Raidian"]Bene, restiamo in contatto. Come sta Mantra?
+[interlude(channel = 3, switch = false)]
+[charslot(slot = "m", name = "avg_1037_amiya3_1#6$1")]
+[name="Amiya"]La signora Mantra è ancora senza forze, e mentalmente non si è ripresa. Vetochki e gli altri hanno dato una mano a montare una barella improvvisata—
+[charslot(slot = "m", focus="n")]
+[interlude(channel = 3, switch = false)]
+[name="Mantra"]Amiya.
+[charslot(slot = "m", name = "avg_1037_amiya3_1#5$1")]
+[name="Amiya"]Signora Mantra! Non dovrebbe continuare a “parlare”…
+[charslot(slot = "m", focus="n")]
+[name="Mantra"]Sono lucida. Per favore, di' a Elysium che posso alzarmi e camminare da sola.
+[charslot(slot = "m", name = "avg_1037_amiya3_1#5$1")]
+[name="Amiya"]No, non può.
+[charslot(slot = "m", focus="n")]
+[name="Elysium"]Lo dicevo io che non poteva!
+[interlude(channel = 3, type = 3, slot = "m", switch = true, pfrom = "-450,20", pto="-435,20", name = "avg_npc_1730_1#6$1", duration = 0)]
+[name="Raidian"]Mantra, ti ricordi l'ultima volta, quando Blaze si è ferita in missione e ha dovuto stare a letto mezzo mese? Non le abbiamo fatto toccare terra con la punta dei piedi neanche per un secondo.
+[name="Raidian"]E adesso non pensarci nemmeno tu.
+[interlude(channel = 3, switch = false)]
+[name="Mantra"]…È diverso.
+[interlude(channel = 3, type = 3, slot = "m", switch = true, pfrom = "-450,20", pto="-435,20", name = "avg_npc_1730_1#5$1", duration = 0)]
+[name="Raidian"]Mh. Oppure veniamoci incontro: quando avrete attraversato il bosco, sceglierai tra me ed Elysium chi ti farà da stampella.
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, style = "slider", inverse = true, fadetime=2, block=true)]
+[interlude(channel = 3, clear = true)]
+[interlude(channel = 4, clear = true)]
+[charslot]
+[charslot(slot = "r", name = "avg_npc_1969_1#1$1")]
+[Blocker(a=0, r=0, g=0, b=0, style = "slider", inverse = true, fadetime=2, block=true)]
+[delay(time=0.5)]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[charslot(slot = "l", name = "avg_4207_branch_1#1$1", posfrom="-200,0", posto="0,0", duration=1.5, isblock=true)]
+[delay(time=0.5)]
+[charslot(slot = "l", name = "avg_4207_branch_1#10$1", focus="l")]
+[name="Vetochki"]Attraversare, il lago, ghiacciato, e dall'altra parte c'è… Grypherburg?
+[name="Vetochki"]Ho sentito che, gli infetti… non possono entrare, nelle città mobili.
+[charslot(slot = "r", name = "avg_npc_1969_1#1$1", focus="r")]
+[name="Minatrice"]Prima di essere infettato, neanch'io ero mai stato in una città mobile. Prima di finire in miniera stavo al villaggio, finché non è arrivata la Catastrofe e ha trasformato in infetti quasi tutti.
+[name="Minatrice"]Ma quelli non avevano detto che non serve andarci a piedi? Verranno dei veicoli a prenderci, come quelli che avevamo trovato prima.
+[name="Minatrice"]Mi pare che quel ragazzo, Nikto, venisse proprio da Grypherburg. Peccato che adesso non sia qui.
+[name="Minatrice"]Vetochki, secondo te cosa staranno facendo adesso Nikto, Rankin e gli altri? Sono partiti prima di noi: magari sono già arrivati a quella fattoria, come si chiamava?
+[delay(time=0.5)]
+[charslot(slot = "l", name = "avg_4207_branch_1#2$1", focus="l")]
+[name="Vetochki"]F-forse… sì.
+[name="Vetochki"]Spero, che sia così.
+[dialog]
+[charslot]
+[stopmusic(fadetime=2)]
+[PlaySound(key="$d_avg_drone", volume=0.5)]
+[Delay(time=0.5)]
+[PlaySound(key="$d_avg_tankbiggun", volume=0.3)]
+[Delay(time=0.5)]
+[PlaySound(key="$d_avg_tankbiggun", volume=0.5)]
+[Delay(time=1.5)]
+[name="Mantra"]…Tutti quanti, al riparo più vicino e a terra, subito!
+[dialog]
+[CameraShake(duration=1, xstrength=10, ystrength=10, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_gen_explo_n", volume=0.8)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.1, block=true)]
+[CameraShake(duration=1, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_avg_explosion_stone", volume=1)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=1, block=true)]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="bg_wilderness_n",screenadapt="coverall")]
+[PlayMusic(intro="$shatterpoint_01_intro", key="$shatterpoint_01_loop", volume=0.6)]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[charslot(slot = "r", name = "avg_npc_1730_1#6$1", focus="r")]
+[charslot(slot = "l", name = "avg_npc_1966_1#1$1", focus="n")]
+[name="Raidian"]——！
+[charslot(slot = "l", name = "avg_npc_1966_1#11$1", focus="l")]
+[name="Eloysius"]Un bombardamento… dalla parte del bosco! È arrivata l'Armata?!
+[charslot(slot = "r", name = "avg_npc_1730_1#6$1", focus="r")]
+[name="Raidian"]L'ho rilevato… proprio adesso un altro esercito ha attaccato da est.
+[name="Raidian"]Sembra che conoscano la nostra posizione… Vogliono spingerci verso il lago Neva.
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[charslot(slot = "l", name = "avg_npc_1966_1#6$1", focus="l")]
+[name="Eloysius"]Sono impazziti! Questo è già territorio della regione centrale: le Armate non possono non sapere che cosa significa!
+[dialog]
+[PlaySound(key="$d_avg_recorderglitch", volume=1)]
+[Delay(time=1)]
+[SoundVolume(volume=0.2, channel="sn",fadetime=2)]
+[charslot(slot = "r", name = "avg_npc_1730_1#6$1", focus="r")]
+[name="Raidian"]“La sicurezza di Grypherburg è minacciata… le Armate… stanno per annientare il nemico.”
+[name="Raidian"]È una trasmissione pubblica: continuano a mandare segnali a Grypherburg, sostenendo che si tratta di un'operazione per stroncare una rivolta!
+[charslot(slot = "l", name = "avg_npc_1966_1#1$1", focus="l")]
+[name="Eloysius"]No… no no no… ah… quindi, quindi è così…
+[charslot(slot = "l", name = "avg_npc_1966_1#5$1", focus="l")]
+[name="Eloysius"]Massacri, rastrellamenti… Le Armate vogliono schierarsi sotto le mura di Grypherburg con la scusa di sedare la rivolta, puntare i cannoni contro le porte della città e poi trattare con il Consiglio imperiale!
+[name="Eloysius"]È questo il loro scopo… è questo il risultato che vogliono ottenere con la vita di centinaia di migliaia di persone del lontano nord.
+[dialog]
+[charslot(slot = "l", focus="n")]
+[PlaySound(key="$transmission", volume=1)]
+[Delay(time=1)]
+[charslot(slot = "r", name = "avg_npc_1730_1#6$1", focus="r")]
+[name="Raidian"]Amiya, mi senti?
+[name="Raidian"]Ci sono truppe delle Armate a est di voi, cercate di evitarle—
+[dialog]
+[charslot(slot = "l", focus="n")]
+[PlaySound(key="$d_avg_telegraph_loop", volume=1, loop=true, channel="e")]
+[PlaySound(key="$d_avg_recorderglitch", volume=1)]
+[StopSound(channel="e", fadetime=4)]
+[Delay(time=2)]
+[charslot(slot = "r", name = "avg_npc_1730_1#6$1", focus="r")]
+[name="Raidian"]…La tempesta magnetica è troppo forte, a questa distanza non riesco a tenere un collegamento stabile.
+[name="Raidian"]Eloysius, il grosso del gruppo arriverà a breve. Ho bisogno che tu resti qui a coordinare la gente, perché salga sui veicoli e venga evacuata in ordine.
+[charslot(slot = "l", name = "avg_npc_1966_1#11$1", focus="l")]
+[name="Eloysius"]E lei, signora?
+[charslot(slot = "r", name = "avg_npc_1730_1#6$1", focus="r")]
+[name="Raidian"]Devo tornare indietro, a indicare loro la direzione per l'evacuazione.
+[charslot(slot = "l", name = "avg_npc_1966_1#11$1", focus="l")]
+[name="Eloysius"]Vuoi lasciarmi qui con questi veicoli? Non hai paura che vi pianti in asso e me ne torni di corsa a Grypherburg?
+[charslot(slot = "r", name = "avg_npc_1730_1#5$1", focus="r")]
+[name="Raidian"]Se alla fine decidessi così, vorrei almeno che me lo dicessi prima.
+[name="Raidian"]Rhodes Island troverà un'altra soluzione.
+[charslot(slot = "l", name = "avg_npc_1966_1#11$1", focus="l")]
+[name="Eloysius"]Tu…
+[charslot(slot = "l", name = "avg_npc_1966_1#1$1", focus="l")]
+[name="Eloysius"]Ah… in quel posto chiamato Rhodes Island, sono tutti come te?
+[charslot(slot = "r", name = "avg_npc_1730_1#1$1", focus="r")]
+[name="Raidian"]…Sono tutte persone molto più coraggiose di me.
+[name="Raidian"]Qui il comando passa a te, “sergente”.
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="bg_newiceforest_2",screenadapt="coverall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[CameraShake(duration=1, xstrength=15, ystrength=15, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_gen_explo_n", volume=0.6)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.1, block=true)]
+[CameraShake(duration=3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_avg_explosion_stone", volume=1)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=1, block=true)]
+[Delay(time=1)]
+[PlaySound(key="$rungeneral", volume=1, loop=true, channel="r")]
+[StopSound(channel="r", fadetime=0.5)]
+[charslot(slot = "m", name = "avg_npc_1969_1#1$1", posfrom="-200,0", posto="0,0", duration=0.5, isblock=true)]
+[name="Minatrice"]Ma che diavolo è quella cosa che ci insegue? Sembra sbucata dal nulla—
+[charslot]
+[name="Mantra"](Barcolla)
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[charslot(slot = "m", name = "char_401_elysm_na_1#6")]
+[name="Elysium"]Attenta, caposquadra!
+[charslot(slot = "m", name = "char_401_elysm_na_1#8")]
+[name="Elysium"]Le Armate stanno bombardando alla cieca: non dovremmo cambiare strada?
+[charslot]
+[charslot(slot = "l", name = "avg_1037_amiya3_1#6$1")]
+[name="Amiya"]Signor Elysium, riesci a metterti in contatto con Raidian? L'avanguardia potrebbe trovarsi in una situazione ancora più pericolosa della nostra!
+[dialog]
+[charslot(slot = "l", focus="n")]
+[PlaySound(key="$d_gen_transmissionget", volume=1)]
+[interlude(maskid = "group_interclude_vertical_common" ,size = "290,760", style=0 ,switch = true, offset = "250,0", channel = 3,tsfrom = "0,1", tsto="1,1",tsduration = 0.5)]
+[interlude(channel = 3, type = 3, slot = "m", switch = true, pfrom = "260,0", pto="260,0", name = "avg_npc_1730_1#6$1", duration = 1)]
+[Delay(time=0.5)]
+[name="Raidian"]Amiya! Dove siete?
+[interlude(channel = 3, switch = false)]
+[charslot(slot = "l", name = "avg_1037_amiya3_1#4$1", focus="l")]
+[name="Amiya"]Siamo ancora nel bosco sulla sponda orientale del lago Neva! Le Armate ci stanno bombardando—
+[charslot(slot = "l", focus="n")]
+[interlude(channel = 3, type = 3, slot = "m", switch = true, pfrom = "260,0", pto="260,0", name = "avg_npc_1730_1#6$1", duration = 0)]
+[name="Raidian"]Le Armate hanno mandato rinforzi a est, ora non ci resta che attraversare il lago Neva il prima possibile! Attraversato il lago… c'è Grypherburg.
+[name="Raidian"]Le Armate non possono mettere piede sulla sponda occidentale del lago Neva senza autorizzazione: è il loro ultimo limite, e per noi l'unica via di salvezza.
+[name="Raidian"]Amiya, in ogni caso dobbiamo attraversare il lago Neva prima che le Armate completino l'accerchiamento—
+[dialog]
+[PlaySound(key="$transmission", volume=1)]
+[interlude(channel = 3, clear = true, tsto="0,1", tsduration=0.5)]
+[Delay(time=1)]
+[charslot(slot = "l", name = "avg_1037_amiya3_1#4$1", focus="l")]
+[name="Amiya"]Raidian？Raidian？！
+[dialog]
+[charslot(slot = "l", focus="n")]
+[PlaySound(key="$d_avg_recorderglitch", volume=1)]
+[Delay(time=1)]
+[name="Raidian"]Tempesta magnetica— comunicazioni—
+[name="Raidian"]—verso sud-ovest— il ghiaccio—
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="66_g8_farnorthtundra_aurora",screenadapt="coverall")]
+[bgeffect(name="$eb_blizzard",layer=1)]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[charslot(slot = "m", name = "avg_1037_amiya3_1#6$1")]
+[name="Amiya"]Per favore, nessuno usi luci di alcun tipo: dobbiamo avanzare al buio e attraversare il ghiaccio il più in fretta possibile.
+[name="Amiya"]Sempre verso sud-ovest… vi indicherò io la direzione.
+[charslot(slot = "m", name = "avg_4207_branch_1#4$1")]
+[name="Vetochki"]Ho capito. Guardando, le stelle, si trova la direzione—
+[dialog]
+[charslot]
+[CameraShake(duration=1, xstrength=15, ystrength=15, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_gen_explo_n", volume=0.6)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.1, block=true)]
+[CameraShake(duration=3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_avg_explosion_stone", volume=1)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=1, block=true)]
+[Delay(time=1)]
+Le prime granate isolate cominciano a cadere come tuoni e poi esplodono in mezzo alla folla. Le schegge volano ovunque, e l'onda d'urto spezza in due la colonna come niente.
+[charslot(slot = "m", name = "avg_4207_branch_1#6$1")]
+[name="Vetochki"]Zio Volya—!
+[dialog]
+[charslot]
+[PlaySound(key="$d_gen_surfacefrozen", volume=1)]
+[delay(time=1)]
+In mezzo, il ghiaccio spaccato, e i compagni che non hanno fatto in tempo a reagire e ci sono precipitati dentro.
+[dialog]
+[PlaySound(key="$d_avg_crwddiscuss_outside", volume=1, loop=true, channel="cr")]
+[StopSound(channel="cr", fadetime=6)]
+[name="Minatore nel panico"]Aaah!!
+[name="Minatore nel panico"]Il ghiaccio continua a spaccarsi… non riusciamo a passare!
+[charslot(slot = "m", name = "avg_1037_amiya3_1#4$1")]
+[name="Amiya"]Correte dall'altra parte! Non venite qui!
+[charslot(slot = "m", name = "char_401_elysm_na_1#8")]
+[name="Elysium"]Amiya, sono sempre più vicini!
+[charslot(slot = "m", name = "avg_1037_amiya3_1#6$1")]
+[name="Amiya"]Signor Elysium, riesci a contattare Raidian?!
+[name="Amiya"]Il gruppo si è diviso, ci sono dei minatori rimasti isolati da recuperare, a nord-ovest del punto in cui sono cadute le granate—
+[dialog]
+[charslot]
+[playsound(key="$d_gen_transmissionget", volume=1)]
+[interlude(maskid = "group_interclude_vertical_common" ,size = "290,760", style=0 ,switch = true, offset = "0,0", channel = 3,tsfrom = "0,1", tsto="1,1",tsduration = 0.5)]
+[interlude(channel = 3, type = 3, slot = "m", switch = true, pfrom = "10,0", pto="10,0", name = "avg_npc_1730_1#6$1", duration = 1)]
+[Delay(time=0.5)]
+[name="Raidian"]Ricevuto.
+[name="Raidian"]Sto arrivando.
+[interlude(channel = 3, clear = true)]
+[charslot(slot = "m", name = "avg_npc_1970_1#1$1")]
+[name="Minatore stordito"]Sss… uhh…
+[charslot(slot = "m", name = "avg_4207_branch_1#7$1")]
+[name="Vetochki"]Darya, la tua gamba, sanguina… ti aiuto, a fermare il sangue!
+[dialog]
+[charslot]
+[PlaySound(key="$rungeneral", volume=1)]
+[charslot(slot = "m", name = "avg_npc_501_1#1$1", posfrom="-200,0", posto="0,0", duration=1)]
+[Delay(time=1.5)]
+[name="Operatore medico"]Lascia, ti aiuto io—
+[charslot(slot = "m", name = "avg_npc_1970_1#1$1")]
+[name="Minatore stordito"]Fiuu… no. Vetochki, lasciami qui.
+[name="Minatore stordito"]Ho ancora la pietra focaia. Lasciami un pezzo di legna secca e andate. Quelli li attiro io lontano da voi: ogni minuto in più è tanto di guadagnato.
+[charslot(slot = "m", name = "avg_4207_branch_1#5$1")]
+[name="Vetochki"]Darya, ti sorreggo io. Ce la faccio, a sorreggerti!
+[name="Vetochki"]Non… non arrenderti.
+[charslot(slot = "m", name = "avg_1037_amiya3_1#6$1")]
+[name="Amiya"]Sì, non arrenderti! Il sangue si fermerà a momenti, e appena saremo sui veicoli potremo medicarti meglio—
+[charslot(slot = "m", name = "avg_npc_1970_1#1$1")]
+[name="Minatore stordito"]Ma quelli che continuano a lanciare bombe di Originium non aspetteranno! Ci stanno spingendo come si fa con i dilaniatori selvatici: non ve ne siete accorti?
+[name="Minatore stordito"]Se volessero soltanto ucciderci, gli basterebbe dare fuoco a ogni posto da cui passiamo e ridurlo in macerie a suon di bombe.
+[name="Minatore stordito"]Non credo proprio che non ne siano capaci.
+[charslot(slot = "m", name = "avg_1037_amiya3_1#6$1")]
+[name="Amiya"]…Ma non è un buon motivo per arrenderci…
+[charslot(slot = "m", name = "avg_npc_1970_1#1$1")]
+[name="Minatore stordito"]Tu non capisci. Prima che mi buttassero in miniera ero una cacciatrice, e so qual è la battuta di caccia preferita di certa gente di città.
+[name="Minatore stordito"]Gli piace radunare le prede, abbatterne una o due, e poi godersi lo spettacolo delle altre che si dibattono disperate dentro l'accerchiamento.
+[name="Minatore stordito"]A dire il vero, non sono nemmeno sicura di riuscire a distrarli anche solo per un po', ma devo provarci.
+[name="Minatore stordito"]Ho solo un buco nella gamba, niente di grave. Anche strisciando verso est, qualche decina di metri riesco a farla.
+[name="Minatore stordito"]Quindi non perdete altro tempo: lasciate qui la legna e voi… andate, svelti.
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Minatore stordito"]Andate!
+[dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background]
+[bgeffect]
+[PlaySound(key="$d_avg_snowstormflp", volume=0, loop=true, channel="sn")]
+[SoundVolume(volume=1, channel="sn",fadetime=2)]
+[verticalbg(imagegroup="66_i15_4/66_i15_3/66_i15_2/66_i15_1", solidwidth=1280, solidheight="720/720/720/625", y=540)]
+[largebgtween(duration = 30, yFrom = 1800, yTo = 800, block = false)]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[Delay(time=1)]
+[name="Operatore in ansia"]Per favore, salite sui veicoli in ordine! Resteremo qui quindici minuti, non c'è bisogno di—
+[name="Operatore in ansia"]—spingere…
+La voce dell'operatrice si affievolisce di colpo: si accorge che nella colonna nessuno fa ressa, nessuno spinge.
+La folla si limita ad avanzare in silenzio, senza fermarsi.
+[dialog]
+[PlaySound(key="$d_avg_footsteps_flock", volume=1)]
+[SoundVolume(volume=0.2, channel="sn",fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=3, block=true)]
+[verticalbg]
+[Background(image="bg_wilderness_n",screenadapt="coverall")]
+[Delay(time=1)]
+[SoundVolume(volume=1, channel="sn",fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[charslot(slot = "m", name = "avg_npc_1966_1#4$1")]
+[name="Eloysius"]…Devo dire che non ho mai visto un'evacuazione così silenziosa e ordinata.
+[name="Eloysius"]Forse non ci riuscirebbe neanche la Prima Armata, famosa per la sua disciplina ferrea.
+[charslot(slot = "m", name = "avg_npc_1560_1#1$1")]
+[name="Operatore in ansia"]È una cosa buona, no?
+[charslot(slot = "m", name = "avg_npc_1966_1#4$1")]
+[name="Eloysius"]Eppure è un po' strano, non trovi? È come se il loro istinto di sopravvivenza non funzionasse.
+[charslot(slot = "m", name = "avg_npc_1966_1#3$1")]
+[name="Eloysius"]Lascia stare, forse mi faccio troppi pensieri.
+[name="Eloysius"]La tua caposquadra è ancora in fondo a chiudere la fila. Non sei preoccupata?
+[charslot(slot = "m", name = "avg_npc_1560_1#1$1")]
+[name="Operatore in ansia"]Fra tutti noi, la caposquadra è quella con più esperienza nei soccorsi.
+[charslot]
+L'operatrice si alza in punta di piedi e solleva lo sguardo oltre la folla, che si confonde con il ghiaccio nero come la pece, cercando di scorgere la sua caposquadra.
+Ma tutto ciò che vede è un rosso abbagliante, laggiù in lontananza.
+[charslot(slot = "m", name = "avg_npc_1560_1#1$1")]
+[name="Operatore in ansia"]Possibile che si siano fermati davvero là…
+[dialog]
+[charslot]
+[PlaySound(key="$d_sp_ballista",volume=0.3)]
+[delay(time=0.5)]
+[PlaySound(key="$d_avg_explosion_stone",volume=0.3)]
+[delay(time=1)]
+[playsound(key="$d_gen_transmissionget", volume=1)]
+[Delay(time=1)]
+[name="Raidian"]Il nemico ha cominciato a bombardare il ghiaccio!
+[name="Raidian"]Non sono riuscita a contattare la conducente: serve qualcuno lì vicino che vada a dirle di tenere il veicolo acceso, pronto a partire in qualsiasi momento.
+[name="Raidian"]Rispondete!
+[charslot(slot = "m", name = "avg_npc_1560_1#1$1")]
+[name="Operatore in ansia"]R-ricevuto!
+[name="Operatore in ansia"]Signorina Eloysius, salga lei sul veicolo, qui ci penso io—
+[charslot(slot = "m", name = "avg_npc_1966_1#1$1")]
+[name="Eloysius"]No, sali tu per prima, e parla con la conducente per conto della tua caposquadra.
+[charslot(slot = "m", name = "avg_npc_1966_1#3$1")]
+[name="Eloysius"]Io—
+[name="Eloysius"]Io resto qui.
+[dialog]
+[StopSound(channel="sn", fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background]
+[curtain(direction = 2,fillfrom = 0.01,fillto = 0.2, fadetime=0.1)]
+[curtain(direction = 6,fillfrom = 0.01,fillto = 0.2, fadetime=0.1)]
+[verticalbg(imagegroup="66_i16_4/66_i16_3/66_i16_2/66_i16_1", solidwidth=1280, solidheight="720/720/720/625", xScale=0.9, yScale=0.9)]
+[largebgtween(duration = 20, yFrom = 600, yTo = 750, block = false)]
+[Delay(time=1)]
+[PlayMusic(key="$m_avg_ursusspecial_loop", volume=0.6)]
+[PlaySound(key="$d_avg_cndlbrn", volume=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=4, block=true)]
+A distogliere l'attenzione della guardia dell'Impero è un fuoco.
+All'inizio è uno solo: il fuoco alzato da qualcuno in fondo alla colonna.
+Nessuno ha sentito se abbia detto qualcosa, e nessuno sa perché l'abbia fatto. Sembra soltanto che si sia fermato, abbia alzato il fuoco e abbia cominciato a tornare indietro.
+[name="Minatrice"]Chi ha acceso un fuoco? Non avevano detto niente luci—
+[name="Minatrice"]È Kian.
+[name="Minatrice"]Kian? Quello che faceva le pietre focaie per tutti? Prima ha anche dato della legna secca a Darya.
+[name="Minatrice"]Sì, è lui. Sta tornando indietro, ma a est è pieno di soldati! Vuole andare a farsi ammazzare anche lui?
+[name="Minatrice"]Vuole fare la stessa cosa di Darya.
+[name="Minatrice"]Ma ormai siamo a un passo dalla salvezza—
+[name="Minatrice"]Anch'io ho la pietra focaia, e anche la legna secca.
+[name="Minatrice"]Che vuoi fare?
+[name="Minatrice"]Stanno bombardando il ghiaccio, non ci lasceranno andare. Se non facciamo niente, di questo passo…
+[name="Minatrice"]Non sopravvivrà nessuno.
+[name="Minatrice"]Ma io voglio vivere, voglio andare a Grypherburg!
+[name="Minatrice"]Ma saremmo morti comunque in miniera, ricordi? Come tutti gli infetti di Ursus.
+[name="Minatrice"]E se adesso riuscissimo a far sopravvivere gli altri compagni in testa alla colonna, e quei ragazzi venuti a salvarci…
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[curtain(direction = 2,fillfrom = 0.01,fillto = 0.2, fadetime=0.1)]
+[curtain(direction = 6,fillfrom = 0.01,fillto = 0.2, fadetime=0.1)]
+[verticalbg(imagegroup="66_i17_4/66_i17_3/66_i17_2/66_i17_1", solidwidth=1280, solidheight="720/720/720/625", xScale=0.9, yScale=0.9)]
+[largebgtween(duration = 20, yFrom = 1100, yTo = 1300, block = false)]
+[PlaySound(key="$d_avg_cndlbrn", volume=0.2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[PlaySound(key="$d_avg_cndlbrn", volume=0.5)]
+[Delay(time=0.5)]
+[PlaySound(key="$d_avg_cndlbrn", volume=1)]
+[name="Minatrice"]Ci sarà qualcuno che si ricorderà di quello che è successo qui, più a lungo e più chiaramente di noi vecchi rottami.
+Il fuoco passa dalla cima di una torcia alla cima di un'altra.
+Una persona rinuncia alla salvezza, poi una seconda, una terza, una quarta…
+Sempre più minatori, fra quelli che non sono ancora saliti sui veicoli, alzano il fuoco e cominciano a tornare indietro.
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=3, block=true)]
+[curtain]
+[verticalbg(imagegroup="66_i18_4/66_i18_3/66_i18_2/66_i18_1", solidwidth=1280, solidheight="720/720/720/720",y=2160)]
+[largebgtween(duration = 50, yFrom = 2160, yTo = 0, block = false)]
+[delay(time=1)]
+[PlaySound(key="$d_avg_bionicuavs", volume=0, loop=true, channel="bi")]
+[SoundVolume(volume=0.2, channel="bi",fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=4, block=true)]
+[Delay(time=1)]
+[PlaySound(key="$d_avg_footsteps_flock", volume=1)]
+Vanno verso Kian, verso Darya, verso tutte le impronte lasciate alle loro spalle, e verso la minaccia che si fa sempre più vicina.
+[name="Vetochki"]Non possono… più… seppellirci.
+[name="Vetochki"]Non possono.
+[name="Minatrice"]Esatto, non possono più seppellirci senza che nessuno se ne accorga, né sotto la neve, né in miniera, né in fondo al lago!
+[name="Minatrice"]Prendiamo il fuoco dalle mani dei nostri fratelli e delle nostre sorelle, accendiamo la luce, illuminiamo la strada…
+[name="Minatrice"]Siamo qui perché tutta Ursus veda—
+[name="Minatrice"]Veda che anche noi siamo stati vivi.
+[dialog]
+I minatori che hanno scelto di restare indietro alzano le torce, uno dopo l'altro, nella notte gelida.
+Scelgono di rivelare la propria posizione, e sul ghiaccio formano una striscia di fuoco nitida e salda.
+“Ursus non potrà seppellire questa notte come ha sempre fatto”: ne sono fermamente convinti.
+[dialog]
+[SoundVolume(volume=0.5, channel="bi",fadetime=2)]
+[PlaySound(key="$d_avg_erthshkng", volume=1, loop=true, channel="e")]
+[CameraShake(duration=4, xstrength=5, ystrength=5, vibrato=90, randomness=90, fadeout=true, block=false)]
+[StopSound(channel="e", fadetime=6)]
+[PlaySound(key="$d_avg_shipwhistle", volume=1)]
+[delay(time=2)]
+E in fondo a quella luce di fuoco, gli occhi rossi non smettono di osservare.
+[dialog]
+[PlaySound(key="$d_avg_mechwarrior", volume=1)]
+[Delay(time=1.5)]
+[PlaySound(key="$d_avg_tankbiggun", volume=0.5)]
+[Delay(time=1)]
+[PlaySound(key="$d_avg_tankbiggun", volume=0.8)]
+[stopmusic(fadetime=2)]
+[StopSound(channel="bi", fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[verticalbg]
+[curtain]
+[PlaySound(key="$d_avg_snowstormflp", volume=1, loop=true, channel="sn")]
+[Background(image="66_g8_farnorthtundra_aurora",screenadapt="coverall")]
+[bgeffect(name="$eb_blizzard",layer=1)]
+[Delay(time=1)]
+[CameraShake(duration=1, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_gen_explo_n")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[CameraShake(duration=1, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_gen_explo_n")]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=1, block=true)]
+[CameraShake(duration=1, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_avg_explosion_stone")]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=1, block=true)]
+[StopSound(channel="sn", fadetime=2)]
+[PlayMusic(intro="$m_avg_prts_intro", key="$m_avg_prts_loop", volume=0.6)]
+[PlaySound(key="$d_avg_erthshkng", volume=1, loop=true, channel="e")]
+[CameraShake(duration=4, xstrength=10, ystrength=10, vibrato=90, randomness=90, fadeout=true, block=false)]
+[StopSound(channel="e", fadetime=6)]
+[PlaySound(key="$d_gen_surfacefrozen", volume=1)]
+[delay(time=2)]
+Il bombardamento continua, il ghiaccio continua a spaccarsi, e c'è sempre qualcuno che precipita in quelle bocche spalancate.
+Fino all'ultimo secondo, prima di essere inghiottiti, gridano e tengono alte le torce accese; solo un tremito appena percettibile nella voce tradisce la loro paura.
+Impossibile non avere paura, impossibile non tirarsi indietro.
+Ma continuano a tenere alto il fuoco, cercando di comprare con la propria morte la vita di chi sta dietro di loro.
+Anche se quelli di Rhodes Island cercano di fermarli, nessuno dà loro ascolto.
+[charslot(slot = "m", name = "char_401_elysm_na_1#8")]
+[name="Elysium"]Amiya, il bombardamento continua! I veicoli di Eloysius sono già pieni, e per i prossimi ci vuole ancora tempo—
+[charslot(slot = "m", name = "char_401_elysm_na_1#7")]
+[name="Elysium"]Amiya!
+[charslot(slot = "m", name = "avg_1037_amiya3_1#10$1")]
+[name="Amiya"]Perché… perché lo fanno…
+[name="Amiya"]Dobbiamo continuare a fermarli, non possiamo andare avanti così—
+[charslot(slot = "m", name = "avg_4204_mantra_1#3$1")]
+[name="Mantra"]Nelle condizioni in cui sono, non riesco a fermare così tante persone.
+[name="Mantra"]Ma Amiya, ci dev'essere qualcosa che possiamo fare.
+[charslot(slot = "m", name = "avg_1037_amiya3_1#2$1")]
+[name="Amiya"]Signora Mantra…!
+[name="Amiya"]Lo sento, sento la loro…
+[name="Amiya"]La loro… rabbia.
+[name="Amiya"]È un sentimento così forte… come se quella rabbia dovesse ridurre in cenere anche loro.
+[charslot(slot = "m", name = "avg_1037_amiya3_1#6$1")]
+[name="Amiya"]…Non…
+[name="Amiya"]Non si può andare avanti così.
+[charslot(slot = "m", name = "avg_1037_amiya3_1#4$1")]
+[name="Amiya"]Bisogna—
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Amiya"]Questo massacro deve finire!
+[charslot]
+Rabbia, una rabbia simile.
+È il sentimento che Amiya si è sempre sforzata di trattenere, quello a cui non si abbandonerebbe mai.
+Come una scintilla negli occhi, la rabbia accende il cuore di Amiya e scorre fino alla punta delle sue dita.
+[dialog]
+[musicvolume(volume=0.2, fadetime=0.5)]
+[PlaySound(key="$d_avg_humanchange", volume=1)]
+[delay(time=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Subtitle(text="“Anche se non mi vendico e non serbo rancore, ho il diritto di restare in collera per sempre!”", x=300, y=350, alignment="center", size=24, delay=0.04, width=700)]
+[subtitle]
+La lunga spada azzurra e nera, la spada affilata dalla collera, ricompare come lei desiderava nella sua mano.
+[dialog]
+[image]
+[curtain(direction = 0,fillfrom = 0.01,fillto = 0.2, fadetime=0.1)]
+[curtain(direction = 4,fillfrom = 0.01,fillto = 0.2, fadetime=0.1)]
+[Background(image="66_g8_farnorthtundra_aurora", screenadapt="coverall", xScale=1.4, yScale=1.4, y=-200, fadetime=0)]
+[focusout(type="bg", id="66_g8_farnorthtundra_aurora", from=0, to=1, duration=0.1, block=false)]
+[charslot(slot = "m", name = "avg_1037_amiya3_1#4$1", posfrom="60,-30", posto="60,-30", duration=0)]
+[charslot(slot = "m", action="zoom", poszoom = "0.5,0.5", scale=1.6, duration = 0)]
+[PlaySound(key="$d_avg_humanchange", volume=1)]
+[delay(time=0.4)]
+[musicvolume(volume=0.6, fadetime=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[name="Amiya"]Ying Xiao—
+[dialog]
+[PlaySound(key="$firestorm", volume=1)]
+[PlaySound(key="$d_sp_chixiaobadao", volume=1)]
+[Blocker(a=0, r=255,g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255,g=255, b=255, fadetime=0.03, block=true)]
+[bgeffect(name="$eb_hoshiguma_boost_down",layer=2)]
+[backgroundTween(yFrom=0, yTo=150, duration=10)]
+[charslot(slot = "m", name = "avg_1037_amiya3_1#4$4", duration=0)]
+[charslot(slot = "m", posfrom="0,350", posto="0,420", duration=10)]
+[charslot(slot = "m", action="zoom", poszoom = "0.5,0.5", scale=1.6, duration = 0)]
+[Blocker(a=0, r=255,g=255, b=255, fadetime=2, block=true)]
+[Delay(time=3)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[bgeffect]
+[charslot]
+[curtain]
+[Background]
+[focusout(type="bg", id="66_g8_farnorthtundra_aurora", from=1, to=0, duration=0.1, block=false)]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[PlaySound(key="$d_avg_tswordlight", volume=1)]
+[PlaySound(key="$d_avg_swrdgnlght", volume=1)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Image(image="66_i24", screenadapt="coverall")]
+[ImageTween(xScaleFrom=1.1, yScaleFrom=1.1, xScaleTo=1, yScaleTo=1, duration=20, block=false)]
+[PlaySound(key="$d_avg_firerockfall", volume=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[Delay(time=0.5)]
+[PlaySound(key="$d_avg_mgctrntsrkshld", volume=1)]
+[Delay(time=0.5)]
+[PlaySound(key="$d_avg_erthshkng", volume=1, loop=true, channel="e")]
+[CameraShake(duration=4, xstrength=10, ystrength=10, vibrato=90, randomness=90, fadeout=true, block=false)]
+[StopSound(channel="e", fadetime=6)]
+[PlaySound(key="$d_avg_drkcludsthdr", volume=0, loop=true, channel="dr")]
+[SoundVolume(volume=1, channel="dr",fadetime=2)]
+[playsound(key="$d_avg_churchfire", loop=true, channel="f", volume=0)]
+[SoundVolume(volume=0.4, fadetime=2,channel="f")]
+[delay(time=2)]
+Al gesto della spada, fiamme azzurre erompono dalla lama; un fascio di energia altamente concentrata traccia in un istante sul ghiaccio un muro di fuoco, che è anche una linea di confine lunga e netta.
+Da una parte, il ghiaccio con le crepe che si allargano e le granate fermate oltre il muro di fuoco.
+Dall'altra, la piccola Cautus e gli infetti con il fuoco in mano.
+[name="Amiya"]Voi…
+Poi Amiya punta la spada verso l'altra riva, verso l'origine di tutto, verso chi incalza e massacra le persone come bestiame: le Armate.
+[dialog]
+[SoundVolume(volume=0.2, channel="f",fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[Sticker(id="st1", multi = true, text="“Fermatevi qui.”", x=300, y=350, alignment="center", duration=1, size=28, delay=0.04, width=700)]
+[Sticker(id="st1", duration=1, block = false)]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[SoundVolume(volume=0.4, channel="f",fadetime=2)]
+[PlaySound(key="$d_gen_thunders_amb", volume=1)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.03, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.5, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.03, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+La lama scintilla, le fiamme azzurre si innalzano: così ammonisce i carnefici del massacro, che siano cannoni, soldati o le stesse navi da guerra. Finché la collera non si sarà placata e ogni tradimento non sarà stato pagato…
+quella linea non la potranno mai oltrepassare.
+[dialog]
+[StopSound(channel="f", fadetime=2)]
+[PlaySound(key="$d_avg_firerockfall", volume=1)]
+[Delay(time=1)]
+[PlaySound(key="$d_avg_erthshkng", volume=1, loop=true, channel="e")]
+[CameraShake(duration=4, xstrength=5, ystrength=5, vibrato=90, randomness=90, fadeout=true, block=false)]
+[StopSound(channel="e", fadetime=6)]
+[SoundVolume(volume=0.4, channel="dr",fadetime=2)]
+[musicvolume(volume=0.2, fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[image]
+[charslot]
+[verticalbg(imagegroup="66_i18_4/66_i18_3/66_i18_2/66_i18_1", solidwidth=1280, solidheight="720/720/720/625")]
+[largebgtween(duration = 0, yFrom = 1240, yTo = 0, block = false)]
+[Delay(time=1)]
+[PlaySound(key="$d_avg_bionicuavs", volume=0, loop=true, channel="bi")]
+[SoundVolume(volume=1, channel="bi",fadetime=2)]
+[PlaySound(key="$d_avg_warning_scifi", volume=1)]
+[CameraShake(duration=4, xstrength=5, ystrength=5, vibrato=90, randomness=90, fadeout=true, block=false)]
+[StopSound(channel="e", fadetime=6)]
+[musicvolume(volume=0.6, fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+“Rapporto: rilevata più avanti una reazione di Originium ad alta energia, di origine sconosciuta.”
+“…Osservate con cautela, sospendete l'avanzata.”
+“Ricevuto.”
+[dialog]
+[StopSound(channel="dr", fadetime=2)]
+[StopSound(channel="bi", fadetime=2)]
+[musicvolume(volume=0.2, fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=4, block=true)]
+[verticalbg]
+[bgeffect(name="$eb_blizzard",layer=1)]
+[Background(image="66_g8_farnorthtundra_aurora",screenadapt="coverall")]
+[PlaySound(key="$d_avg_snowstormflp", volume=0, loop=true, channel="sn")]
+[SoundVolume(volume=1, channel="sn",fadetime=2)]
+[Delay(time=1)]
+[PlaySound(key="$d_avg_tankbiggun", volume=0.5)]
+[musicvolume(volume=0.4, fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=false)]
+[Delay(time=1.5)]
+[PlaySound(key="$d_avg_tankbiggun", volume=0.2)]
+[Delay(time=1)]
+[charslot(slot = "m", name = "char_401_elysm_na_1#6")]
+[name="Elysium"]…Stanno cessando il fuoco?
+[dialog]
+[PlaySound(key="$transmission", volume=1)]
+[interlude(maskid = "group_interclude_square_common", char = "Raidian", switch = true, style = 1,offset = "-450,125", channel = 3)]
+[interlude(channel = 3, type = 3, slot = "m", switch = true, pfrom = "-450,20", pto="-435,20", name = "avg_npc_1730_1#3$1", duration = 0)]
+[Delay(time=0.5)]
+[charslot(slot = "m", focus="n")]
+[name="Raidian"]No, il bombardamento continua, solo che è meno frequente.
+[interlude(channel = 3, type = 3, slot = "m", switch = true, pfrom = "-450,20", pto="-435,20", name = "avg_npc_1730_1#6$1", duration = 0)]
+[name="Raidian"]Amiya, sei riuscita a fermare parte dell'attacco: torna al gruppo il prima possibile.
+[interlude(channel = 3, switch = false)]
+[charslot(slot = "m", name = "char_401_elysm_na_1#8")]
+[name="Elysium"]I veicoli di supporto dovrebbero arrivare a breve, prepariamoci a evacuare!
+[charslot(slot = "m", name = "avg_1037_amiya3_1#6$4")]
+[name="Amiya"]…No.
+[name="Amiya"]Resto per ultima, finché non se ne saranno andati tutti.
+[charslot(slot = "m", name = "char_401_elysm_na_1#6")]
+[name="Elysium"]Un momento… c'è una novità!
+[name="Elysium"]Da ovest c'è un veicolo che accelera verso di noi, ma non è uno dei nostri… sembra un camion!
+[name="Elysium"]Sono saliti dritti sul ghiaccio!
+[charslot(slot = "m", focus="n")]
+[interlude(channel = 3, type = 3, slot = "m", switch = true, pfrom = "-450,20", pto="-435,20", name = "avg_npc_1730_1#6$1", duration = 0)]
+[name="Raidian"]Tutti all'erta—
+[dialog]
+[StopSound(channel="sn", fadetime=2)]
+[interlude(channel = 3, switch = false)]
+[PlaySound(key="$transmission", volume=1)]
+[interlude(maskid = "group_interclude_square_common", char = "Mon3tr", switch = true, style = 1,offset = "450,125", channel = 4)]
+[interlude(channel = 4, type = 3, slot = "m", switch = true, pfrom = "455,-20", pto="455,-20", name = "avg_4179_monstr_1#10$1", duration = 0)]
+[Delay(time=0.5)]
+[name="Mon3tr"]Raidian! Finalmente quest'aggeggio è servito a qualcosa: siamo noi! Io, il Dottore e Ksenia—
+[dialog]
+[charslot(slot = "m", focus="n")]
+[interlude(channel = 3, switch = false)]
+[interlude(channel = 4, switch = false)]
+[Decision(options="E Lyudmila.;E l'operatrice Crownslayer.", values="1;2")]
+[Predicate(references="1;2")]
+[Decision(options="Rhodes Island…;Pronti a ricongiungerci.", values="1;2")]
+[Predicate(references="1;2")]
+[musicvolume(volume=0.2, fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[interlude(channel = 4, clear = true)]
+[interlude(channel = 3, clear = true)]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[PlaySound(key="$rungeneral", volume=1, loop=true, channel="r")]
+[StopSound(channel="r", fadetime=1)]
+[charslot(slot = "m", name = "avg_4179_monstr_1#12$1", posfrom="-200,0", posto="0,0", duration=0.5, isblock=true)]
+[Delay(time=0.5)]
+[name="Mon3tr"]Amiya!
+[charslot(slot = "m", name = "avg_1037_amiya3_1#5$4")]
+[name="Amiya"]Dottore! Mon3tr! Come avete fatto a—
+[name="Amiya"]E c'è anche l'operatrice Crownslayer…?
+[dialog]
+[charslot]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[charslot(slot = "m", name = "avg_1502_crosly_1#1$1", duration=1.5, isblock=true)]
+[Delay(time=0.5)]
+[name="Crownslayer"]Per strada non c'era tempo per chiacchierare, e anch'io ho un sacco di domande da fare.
+[name="Crownslayer"]Ma adesso salite, prima di tutto.
+[dialog]
+[charslot]
+[Decision(options="Dobbiamo ringraziare l'Associazione di mutuo soccorso dei camionisti.;Te lo racconto dopo.", values="1;2")]
+[Predicate(references="1;2")]
+[Decision(options="State tutti bene?", values="1")]
+[Predicate(references="1")]
+[charslot(slot = "m", name = "avg_4204_mantra_1#8$1")]
+[name="Mantra"]Non ti deluderemo.
+[dialog]
+[charslot]
+[PlaySound(key="$transmission", volume=1)]
+[Delay(time=1.5)]
+[name="Raidian"]Stiamo bene. I racconti possono aspettare: dobbiamo evacuare al più presto.
+[dialog]
+[Decision(options="Sì. Insomma, operatrice Mon3tr, operatrice Crownslayer…;E {@nickname}: di ritorno in squadra.", values="1;2")]
+[Predicate(references="1;2")]
+Dopo aver spazzato rapidamente i sopravvissuti sul ghiaccio, tutti i fasci di luce di sorveglianza del posto di guardia sulla sponda sud-occidentale del lago Neva si puntano sulle Armate dell'altra riva.
+La luce bianca si diffonde e fronteggia in silenzio quella rossa; poi il bombardamento si dirada ancora.
+[dialog]
+[PlaySound(key="$d_avg_telegraph_loop", volume=1, loop=true, channel="e")]
+[PlaySound(key="$d_gen_transmissionget", volume=1)]
+[Delay(time=1.5)]
+“A tutte le unità, qui centrale operativa.”
+“Su richiesta urgente di Grypherburg, tutte le unità cessino immediatamente il fuoco.”
+“Ripeto, tutte le unità cessino immediatamente il fuoco.”
+“Rispondete.”
+“……”
+“……”
+“……”
+“Ricevuto.”
+[StopSound(channel="e", fadetime=3)]
+[charslot(slot = "m", name = "char_401_elysm_na_1#9")]
+[name="Elysium"]Stavolta sembra che… abbiano smesso davvero.
+[charslot(slot = "m", name = "avg_1037_amiya3_1#8$4")]
+[name="Amiya"]E siamo di nuovo tutti insieme.
+[charslot(slot = "m", name = "avg_1037_amiya3_1#9$4")]
+[name="Amiya"]Meno male…
+[dialog]
+[charslot]
+[Decision(options="Sì…", values="1")]
+[Predicate(references="1")]
+[Decision(options="Sembra che ce l'abbiamo fatta tutti in tempo.", values="1")]
+[Predicate(references="1")]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[bgeffect]
+[stopmusic(fadetime=2)]
+[charslot]
+[Background]
+[Image]

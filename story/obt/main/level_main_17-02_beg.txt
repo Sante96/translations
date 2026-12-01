@@ -1,0 +1,1227 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[stopmusic]
+[Dialog]
+[Background(image="72_g1_sjbstreet_d",screenadapt="coverall", block=true)]
+[curtain(direction = 0,fillfrom = 0.01,fillto = 0.13, fadetime=0.01)]
+[curtain(direction = 4,fillfrom = 0.01,fillto = 0.13, fadetime=0.01)]
+[Delay(time=1)]
+[playMusic(key="$m_avg_ursusdaily_loop", volume=0.6)]
+[PlaySound(key="$d_avg_drtywndblw", volume=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[playsound(key="$d_avg_carriage_loop", loop=true, channel="car",volume=0)]
+[SoundVolume(volume=0.7, channel="car",fadetime=2)]
+[delay(time=1.2)]
+[PlaySound(key="$d_avg_carriagebell",volume=1)]
+[delay(time=1)]
+[Decision(options="Sss… fff…;…Che freddo…", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot = "m", name = "avg_1037_amiya3_1#16$1", duration=1)]
+[delay(time=1.5)]
+[charslot(slot="m",name="avg_1037_amiya3_1#16$1",focus="m")]
+[name="Amiya"]Dottore, hai ancora freddo…? Ah, avrei dovuto ricordarmi di dirti di coprirti di più.
+[Dialog]
+[charslot]
+Amiya ti stringe forte la punta delle dita, anche se senti chiaramente che pure il palmo della sua mano è gelido.
+[charslot(slot = "m", name = "avg_npc_1966_1#1$1", focus="m")]
+[name="Eloysius"]Resistete ancora un po': quando saremo dentro il distretto di Tsarevgrad andrà molto meglio.
+[Dialog]
+[charslot(slot = "m", name = "avg_npc_1966_1#1$1", focus="n")]
+[Decision(options="Pensavo che anche stavolta all'udienza avrebbero ammesso soltanto me.;Pensavo che anche Sua Maestà l'imperatore sarebbe stato molto diffidente con noi.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot = "m", name = "avg_npc_1966_1#1$1", focus="m")]
+[name="Eloysius"]Al contrario. Quando ha saputo di ciò che Rhodes Island ha fatto nei distretti minerari del lontano nord, Sua Maestà ne ha lodato molto il coraggio, e desidera davvero conoscervi.
+[name="Eloysius"]Soprattutto da quando ha saputo che a guidare Rhodes Island è una ragazza così giovane.
+[charslot(slot="m",name="avg_1037_amiya3_1#16$1",focus="m")]
+[name="Amiya"]No… in realtà, io non ho fatto granché…
+[charslot(slot = "m", name = "avg_npc_1966_1#1$1", focus="m")]
+[name="Eloysius"]Non è il momento di fare la modesta. Dovresti far tesoro di questa buona prima impressione: ti sarà molto utile nell'incontro che ci aspetta.
+[name="Eloysius"]Prima di incontrare Sua Maestà, è bene che sappiate alcune cose su Grypherburg.
+[charslot(slot = "m", name = "avg_npc_1966_1#3$1", focus="m")]
+[name="Eloysius"]Innanzitutto… immagino abbiate già un'idea del motivo per cui Sua Maestà vuole ricevervi.
+[Dialog]
+[charslot(slot = "m", name = "avg_npc_1966_1#3$1", focus="n")]
+[Decision(options="Per quanto Sua Maestà abbia fama di essere clemente—;Difficilmente ci permetterebbe di mettere mano alle ricerche sul Sarcofago senza un motivo.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot = "m", name = "avg_npc_1966_1#20$1", focus="m")]
+[name="Eloysius"]Voi volete svelare i segreti più profondi del Sarcofago, e Ursus vuole lo stesso.
+[name="Eloysius"]Perciò spero che possiate considerare questo incontro come una collaborazione vantaggiosa per entrambe le parti.
+[multiline(name="Eloysius")]Saprete anche voi qual è il problema più urgente che Ursus…
+[charslot(slot = "m", name = "avg_npc_1966_1#3$1", focus="m")]
+[multiline(name="Eloysius")]…o per meglio dire Grypherburg, deve affrontare in questo momento.
+[name="Eloysius"]Il grosso della Quarta Armata preme su Grypherburg da più di due mesi, e ora fronteggia la Seconda Armata sulla sponda orientale del lago Neva. Gli scontri non mancano.
+[name="Eloysius"]Per il momento non riescono ad avanzare di un passo, ma la situazione non è certo rosea.
+[name="Eloysius"]Nel frattempo continuano a presentare istanze al Consiglio imperiale, pretendendo che Ursus sostenga in tutto e per tutto la guerra che stanno per scatenare.
+[Dialog]
+[charslot(slot = "m", name = "avg_npc_1966_1#3$1", focus="n")]
+[Decision(options="È davvero curioso.", values="1")]
+[Predicate(references="1")]
+[Decision(options="Se il vero scopo della Quarta Armata fosse muovere guerra all'estero—;In questo momento dovrebbero trovarsi ai confini di Ursus, non fuori dalle mura di Grypherburg.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot = "m", name = "avg_npc_1966_1#1$1", focus="m")]
+[name="Eloysius"]Heh… Tutti sanno cosa vuole davvero quella banda di traditori, che non sono meglio dei briganti. Per quello che si è visto finora, stanno solo cercando in ogni modo di colpire il Consiglio nella maniera più vile.
+[charslot(slot = "m", name = "avg_npc_1966_1#20$1", focus="m")]
+[name="Eloysius"]Tempo fa, il giorno dopo la disfatta della Prima Divisione della Quarta Armata, il presidente Witte ha subìto un attentato. Il modo in cui l'assassino si è infiltrato e ha colpito porta dritto alla Quarta Armata.
+[name="Eloysius"]Ma la cosa strana è che, davanti a una provocazione così palese, le guardie imperiali presenti non sono riuscite né a catturare né a uccidere l'assassino.
+[name="Eloysius"]E abbiamo motivo di credere che, ancora adesso, in città si nascondano dei complici dell'assassino: una spia, o più d'una.
+[Dialog]
+[charslot(slot = "m", name = "avg_npc_1966_1#20$1", focus="n")]
+[Decision(options="La Quarta Armata è solo il problema più immediato.;Prima o poi Ursus dovrà fare i conti con l'esaurimento delle vene.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot = "m", name = "avg_npc_1966_1#1$1", focus="m")]
+[name="Eloysius"]Hai ragione. Per la maggior parte della gente, davanti a Ursus ci sono solo due strade, la guerra o la pace, ma nessuna delle due è abbastanza convincente da mettere tutti d'accordo.
+[charslot(slot = "m", name = "avg_npc_1966_1#3$1", focus="m")]
+[name="Eloysius"]Sua Maestà nutre ancora una speranza… il “Sarcofago”, che al momento è nelle mani della Prima Armata.
+[name="Eloysius"]Se le ricerche portassero a una svolta, forse potrebbero davvero tirare Ursus fuori da questa impasse. L'assurdo è che sembra proprio l'ultima speranza che le resta.
+[charslot(slot = "m", name = "avg_npc_1966_1#2$1", focus="m")]
+[name="Eloysius"]Ma anche così…
+[Dialog]
+[charslot(slot = "m", name = "avg_npc_1966_1#2$1", focus="n")]
+[Decision(options="Le ricerche sul Sarcofago, evidentemente, non stanno andando bene.;Oltre ai progressi delle ricerche, il Consiglio deve avere anche altri problemi.", values="1;2")]
+[Predicate(references="1;2")]
+[Decision(options="Non ci hanno invitato per fare ricerca sul Sarcofago.;A invitarci è stato il Consiglio, non la Prima Armata.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot = "m", name = "avg_npc_1966_1#2$1", focus="m")]
+[name="Eloysius"]…Hai sempre il solito acume, Dr. {@nickname}.
+[charslot(slot = "m", name = "avg_npc_1966_1#20$1", focus="m")]
+[name="Eloysius"]Però ti sconsiglio vivamente di sfoggiare questo acume quando tra poco incontrerai Sua Maestà.
+[name="Eloysius"]Da quanto risulta finora, la Prima Armata nasconde davvero qualcosa… Ma per i dettagli è meglio aspettare che sia Sua Maestà in persona a raccontarteli.
+[Dialog]
+[charslot(slot = "m", name = "avg_npc_1966_1#20$1", focus="n")]
+[Decision(options="Secondo te, che tipo di persona è Sua Maestà?", values="1")]
+[Predicate(references="1")]
+[charslot(slot = "m", name = "avg_npc_1966_1#1$1", focus="m")]
+[name="Eloysius"]Ha… Anche in un contesto così riservato, una domanda del genere farebbe sospettare che tu stia tramando qualcosa.
+[Dialog]
+[charslot(slot = "m", name = "avg_npc_1966_1#1$1", focus="n")]
+[Decision(options="Voglio solo sentire la tua opinione.;Voglio solo prepararmi.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot = "m", name = "avg_npc_1966_1#1$1", focus="m")]
+[name="Eloysius"]Lo so, avrete già sentito voci su Sua Maestà da più parti. Io non posso far cambiare idea a nessuno: posso solo rispondere con sincerità.
+[charslot(slot = "m", name = "avg_npc_1966_1#3$1", focus="m")]
+[name="Eloysius"]Se c'è qualcuno che combatterà per questo paese fino all'ultimo istante, quello è di sicuro Sua Maestà.
+[name="Eloysius"]Perché, a parte “Ursus”, non ha niente.
+[Dialog]
+[charslot(duration=0.5)]
+[delay(time=0.7)]
+[stopsound(channel="car", fadetime=2)]
+[PlaySound(key="$d_avg_carriagegoaway",channel="step2",loop=false, volume=1)]
+[stopsound(channel="step2",fadetime=2)]
+[PlaySound(key="$d_avg_carriagebell",volume=1)]
+[delay(time=2)]
+[PlaySound(key="$d_avg_crwddiscuss_outside", volume=0, loop=true, channel="c")]
+[SoundVolume(volume=0.2, channel="c",fadetime=2)]
+[delay(time=2.5)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[curtain]
+[Background(image="72_g1_sjbstreet_d",screenadapt="coverall", block=true)]
+[SoundVolume(volume=0.5, channel="c",fadetime=1.5)]
+[Delay(time=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, style = "slider", inverse = true, fadetime=1.5, block=true)]
+[Delay(time=0.5)]
+[charslot(slot = "l", name = "avg_npc_2170_1#1$1", posfrom="-150,0",posto="-150,0",duration=0.5)]
+[charslot(slot = "r", name = "avg_npc_2170_1#1$1",posfrom="150,0", posto="150,0",duration=0.5)]
+[charslot(slot = "m", name = "avg_npc_2170_1#1$1",duration=0.5)]
+[Delay(time=0.7)]
+[charslot(slot = "m", name = "avg_npc_2170_1#1$1", focus="m")]
+[name="Poliziotto"]…Vietato l'accesso…
+[name="Poliziotto"]Più avanti l'accesso è vietato, smettetela di accalcarvi qui!
+[Dialog]
+[charslot]
+[charslot(slot = "m", name = "avg_npc_2174_1#1$1", focus="m")]
+[name="Cittadino preoccupato"]Signore, mi guardi, non sono infetto! E il nuovo lasciapassare… guardi, guardi! Il lasciapassare l'abbiamo comprato anche noi, siamo tutti bravi cittadini, eppure…
+[name="Cittadino preoccupato"]Ma se queste merci non le consegniamo subito, scadranno i termini. E a quel punto, anche se la roba fosse intatta, i signori che abitano al Villaggio Imperiale non la vorranno più, e ci rimetteremo fino all'ultimo soldo!
+[charslot(slot = "m", name = "avg_npc_2175_1#1$1", focus="m")]
+[name="Cittadino afflitto"]Non possiamo più permetterci il riscaldamento, e il bambino è malato a letto… Signore, la prego, abbia pietà, ci lasci passare—
+[Dialog]
+[charslot]
+[charslot(slot = "l", name = "avg_npc_2170_1#1$1", posfrom="-150,0",posto="-150,0",focus="m")]
+[charslot(slot = "r", name = "avg_npc_2170_1#1$1", posfrom="150,0", posto="150,0",focus="m")]
+[charslot(slot = "m", name = "avg_npc_2170_1#1$1", focus="m")]
+[name="Poliziotto"]È una situazione d'emergenza: l'accesso al distretto di Tsarevgrad è vietato a tutti, e non servirebbe nemmeno un lasciapassare d'oro massiccio.
+[name="Poliziotto"]Riprendete la vostra roba, tornate indietro e aspettate disposizioni.
+[Dialog]
+[StopSound(channel="c", fadetime=1.5)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Background(image="72_g1_sjbstreet_d",screenadapt="coverall", block=true)]
+[curtain(direction = 0,fillfrom = 0.01,fillto = 0.13, fadetime=0.01)]
+[curtain(direction = 4,fillfrom = 0.01,fillto = 0.13, fadetime=0.01)]
+[Delay(time=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, style = "slider", inverse = true, fadetime=1.5, block=true)]
+[Delay(time=0.5)]
+[charslot(slot = "m", name = "avg_npc_1966_1#4$1", focus="m")]
+[name="Eloysius"]……
+[charslot(slot="m",name="avg_1037_amiya3_1#1$1",focus="m")]
+[name="Amiya"]Mh? Sembra che più avanti non si possa passare…
+[charslot(slot = "m", name = "avg_npc_1966_1#20$1", focus="m")]
+[name="Eloysius"]Voi non scendete dal mezzo, vado a vedere io.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[curtain]
+[Background(image="72_g1_sjbstreet_d",screenadapt="coverall", block=true)]
+[charslot(slot = "m", name = "avg_npc_2170_1#1$1", focus="m")]
+[Delay(time=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, style = "slider", inverse = true, fadetime=1.5, block=true)]
+[Delay(time=0.5)]
+[charslot(slot = "m", name = "avg_npc_2170_1#1$1", focus="m")]
+[name="Poliziotto"]Vi ho detto che è vietato, non avete sentito—
+[Dialog]
+[charslot(slot = "m", name = "avg_npc_2170_1#1$1", focus="n")]
+[PlaySound(key="$d_avg_snowbootwalk", volume=1)]
+[Delay(time=1)]
+[charslot(slot = "m", name = "avg_npc_2170_1#1$1", focus="m")]
+[name="Poliziotto"]…Ehm.
+[Dialog]
+[charslot]
+[Delay(time=0.2)]
+[charslot(slot = "m", name = "avg_npc_1966_1#13$1",duration=0.7)]
+[Delay(time=1)]
+[charslot(slot = "m", name = "avg_npc_1966_1#13$1", focus="m")]
+[name="Eloysius"]Salve.
+[charslot(slot = "m", name = "avg_npc_2170_1#1$1", focus="m")]
+[name="Poliziotto"](Fa il saluto militare)
+[name="Poliziotto"]Di cosa ha bisogno?
+[charslot(slot = "m", name = "avg_npc_1966_1#1$1", focus="m")]
+[name="Eloysius"]Devo portare a Sua Maestà le persone che desidera vedere.
+[charslot(slot = "m", name = "avg_npc_2170_1#1$1", focus="m")]
+[name="Poliziotto"]Il distretto di Tsarevgrad adesso è completamente chiuso, in entrata e in uscita: anche per i beni di prima necessità, deve venire qualcuno da dentro a prenderli in consegna.
+[name="Poliziotto"]È un ordine di Sua Maestà.
+[charslot(slot = "m", name = "avg_npc_1966_1#1$1", focus="m")]
+[name="Eloysius"]Capisco, stai solo facendo il tuo dovere.
+[name="Eloysius"]Però perdona la mia curiosità. Vorrei sapere una cosa: quando gli ordini di Sua Maestà si contraddicono tra loro, voi come vi regolate?
+[name="Eloysius"]Perché, vedi, anch'io ho qui un ordine di Sua Maestà. Anzi, scritto di suo pugno.
+[Dialog]
+[PlaySound(key="$d_avg_scroll", volume=1)]
+[Delay(time=1)]
+[charslot]
+La giovane ufficiale della Guardia dell'Impero srotola davanti all'agente il foglio che tiene in mano. In basso a destra spicca un sigillo rosso vivo.
+È il sigillo amministrativo dell'imperatore.
+[charslot(slot = "m", name = "avg_npc_2170_1#1$1", focus="m")]
+[name="Poliziotto"]Ma…
+[charslot(slot = "m", name = "avg_npc_1966_1#1$1", focus="m")]
+[name="Eloysius"]Capisco. Se ti mette ancora in difficoltà, possiamo aspettare un altro pochino.
+[charslot(slot = "m", name = "avg_npc_2170_1#1$1", focus="m")]
+[name="Poliziotto"]Glielo dico chiaro, signora: aspettare non serve. Finché non si trova il colpevole, temo che la situazione non cambierà.
+[Dialog]
+[charslot]
+Eloysius si trattiene dall'alzare gli occhi al cielo. Ripone l'ordine, sposta di lato la spada che porta al fianco e cambia posizione.
+Quando rialza la testa, anche la sua espressione è cambiata di colpo.
+[charslot(slot = "m", name = "avg_npc_1966_1#4$1", focus="m")]
+[name="Eloysius"]Il Dipartimento di polizia di Grypherburg dipende dalla Guarnigione della capitale: di sicuro anche i vostri hanno qualcuno di stanza dentro Tsarevgrad.
+[name="Eloysius"]Adesso devi solo avvisare i tuoi superiori che gli ospiti di Sua Maestà hanno bisogno di qualcuno che li scorti dentro. Il resto non è più di tua competenza.
+[charslot(slot = "m", name = "avg_npc_2170_1#1$1", focus="m")]
+[name="Poliziotto"]Ma—
+[charslot(slot = "m", name = "avg_npc_1966_1#5$1", focus="m")]
+[name="Eloysius"]“La tenente Eloysius Gorchekova, in forza al Battaglione della Corona della Guardia dell'Impero, per eseguire gli ordini di Sua Maestà si dichiara disposta a sottoporsi a qualunque controllo della Guarnigione della capitale e a risponderne, se necessario.”
+[name="Eloysius"]Riferisci così ai tuoi superiori.
+[charslot(slot = "m", name = "avg_npc_1966_1#6$1", focus="m")]
+[name="Eloysius"]Te lo ricorderai?
+[charslot(slot = "m", name = "avg_npc_2170_1#1$1", focus="m")]
+[name="Poliziotto"]…Me lo ricorderò.
+[name="Poliziotto"]Prego, attenda qui un momento, tenente.
+[charslot(slot = "m", name = "avg_npc_1966_1#4$1", focus="m")]
+[name="Eloysius"]Ancora una cosa.
+[name="Eloysius"]Anche quella coppia di poco fa, con le merci, è con noi.
+[name="Eloysius"]Tutta quella roba va portata in dono a Sua Maestà, quindi, mi raccomando, riferisci anche questo.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Background(image="72_g1_sjbstreet_d",screenadapt="coverall", block=true)]
+[curtain(direction = 0,fillfrom = 0.01,fillto = 0.13, fadetime=0.01)]
+[curtain(direction = 4,fillfrom = 0.01,fillto = 0.13, fadetime=0.01)]
+[Delay(time=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, style = "slider", inverse = true, fadetime=1.5, block=true)]
+[Delay(time=0.5)]
+[charslot(slot = "m", name = "avg_npc_1966_1#1$1", focus="m")]
+[name="Eloysius"]Fatto.
+[charslot(slot="m",name="avg_1037_amiya3_1#10$1",focus="m")]
+[name="Amiya"]Questa strada è chiusa?
+[charslot(slot = "m", name = "avg_npc_1966_1#1$1", focus="m")]
+[name="Eloysius"]Aperta, certo che è aperta. Ma solo per noi.
+[charslot(slot = "m", name = "avg_npc_1966_1#20$1", focus="m")]
+[name="Eloysius"]Approfittiamone… Andiamo.
+[Dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[curtain]
+[Background(image="bg_black",screenadapt="coverall", block=true)]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=0.5)]
+[PlaySound(key="$doorknockquite", volume=1)]
+[delay(time=1)]
+[name="Voce da dentro"]Avanti.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[charslot]
+[Background(image="73_g14_prolocutoroffice",screenadapt="coverall", block=true)]
+[delay(time=0.5)]
+[playMusic(intro="$loading_intro",key="$loading_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=0.5)]
+[charslot(slot = "m", name = "avg_npc_1982_1#1$1", focus="m")]
+[name="Servitore rispettoso"]Attenda qui con gli ospiti, tenente Eloysius.
+[charslot(slot = "m", name = "avg_npc_1966_1#1$1", focus="m")]
+[name="Eloysius"]Grazie.
+[Dialog]
+[charslot(slot = "m", name = "avg_npc_1982_1#1$1", focus="m")]
+[delay(time=0.3)]
+[PlaySound(key="$d_gen_walk_n",volume=0.6)]
+[charslot(duration=1)]
+[delay(time=3)]
+[Background(image="73_g14_prolocutoroffice",screenadapt="coverall",x=-120,xScale=1.3, yScale=1.3,fadetime=2,block=false)]
+[backgroundTween(xFrom=-120, xTo=120, duration=30, block=false)]
+[delay(time=3)]
+Mentre i passi del valletto si allontanano, ti guardi intorno.
+Rispetto allo sfarzo che hai visto lungo il tragitto, l'arredamento di questa stanza si potrebbe quasi definire sobrio, eppure ogni dettaglio lascia intendere la posizione particolare del suo proprietario.
+Le tende tirate anche in pieno giorno, le numerose lampade elettriche accese senza badare a spese, le pile ordinate di documenti su un carrello… e i segni di una riparazione in oro sull'angolo della scrivania.
+[Dialog]
+[Background(image="73_g14_prolocutoroffice",screenadapt="coverall",fadetime=1.5,block=true)]
+[delay(time=1)]
+[Decision(options="Questo ufficio dev'essere usato spesso.;E ci hai fatto entrare così, senza tante storie?", values="1;2")]
+[Predicate(references="1")]
+[charslot(slot = "m", name = "avg_npc_1966_1#20$1", focus="m")]
+[name="Eloysius"]…Come l'hai capito?
+[charslot(slot = "m", name = "avg_npc_1966_1#1$1", focus="m")]
+[name="Eloysius"]Per ragioni di sicurezza, al Palazzo d'Ambra ci sono molte stanze arredate allo stesso modo: probabilmente questa è solo una delle tante.
+[name="Eloysius"]Meglio non tirare a indovinare.
+[Predicate(references="2")]
+[charslot(slot = "m", name = "avg_npc_1966_1#1$1", focus="m")]
+[name="Eloysius"]E come, se no? Cosa credevi che servisse?
+[charslot(slot = "m", name = "avg_npc_1966_1#3$1", focus="m")]
+[name="Eloysius"]Siamo in un periodo particolare, d'accordo, ma a Tsarevgrad il rango è il miglior lasciapassare, anche senza tutte quelle medaglie inutili appuntate sul petto.
+[charslot(slot = "m", name = "avg_npc_1966_1#1$1", focus="m")]
+[name="Eloysius"]Però, di solito, a entrare e uscire dal Palazzo d'Ambra sono soltanto i consiglieri più vicini a Sua Maestà, o chi ha un permesso speciale, come te e me.
+[name="Eloysius"]Perciò è meglio mantenere un contegno rispettoso. Conversare normalmente è permesso, ma evita i commenti a sproposito.
+[Predicate(references="1;2")]
+[Dialog]
+[charslot(slot = "m", name = "avg_npc_1966_1#1$1", focus="n")]
+[Decision(options="Scusa, non volevo mancare di rispetto.", values="1")]
+[Predicate(references="1")]
+[charslot(slot = "m", name = "avg_npc_1966_1#1$1", focus="m")]
+[name="Eloysius"]Lo so.
+[charslot(slot = "m", name = "avg_npc_1966_1#1$1", focus="m")]
+[multiline(name="Eloysius")]Insomma, porta pazienza come l'ultima volta. Aspettiamo che Sua Maestà abbia finito con…
+[charslot(slot = "m", name = "avg_npc_1966_1#3$1", focus="m")]
+[multiline(name="Eloysius")]…le faccende che gli stanno dando tanto filo da torcere.
+[Dialog]
+[charslot]
+[delay(time=0.3)]
+[PlaySound(key="$d_avg_walkingstick_slow", volume=1)]
+[charslot(slot = "m", name = "avg_npc_1984_1#1$1", duration=1)]
+[delay(time=2)]
+[charslot(slot = "m", name = "avg_npc_1966_1#11$1", focus="m")]
+[name="Eloysius"]—Presidente? Come mai lei qui?
+[name="Eloysius"]Non doveva restare a casa a rimettersi dalle ferite? La sua salute—
+[charslot(slot = "m", name = "avg_npc_1984_1#1$1", focus="m")]
+[name="Witte"]Sua Maestà deve occuparsi di questioni più urgenti, quindi sono dovuto venire io al suo posto.
+[charslot(slot = "m", name = "avg_npc_1984_1#2$1", focus="m")]
+[name="Witte"]Grazie dei tuoi servigi, tenente. Ora lasciami parlare da solo con questi due ospiti.
+[name="Witte"]A proposito, ho visto tuo padre. È preoccupato perché sei sempre così occupata, e spera che, se trovi un momento, tu faccia un salto a casa.
+[charslot(slot = "m", name = "avg_npc_1966_1#20$1", focus="m")]
+[name="Eloysius"]…La ringrazio per il pensiero, signor presidente.
+[charslot(slot = "m", name = "avg_npc_1966_1#20$1", focus="m")]
+[name="Eloysius"]Allora, con permesso, mi congedo.
+[Dialog]
+[PlaySound(key="$d_avg_armyboots_walk", volume=1, loop=true, channel="ar")]
+[StopSound(channel="ar", fadetime=2)]
+[charslot(duration=1)]
+[delay(time=2)]
+La giovane batte i tacchi, fa un saluto militare impeccabile, poi si volta e se ne va.
+L'uomo chiamato presidente la segue con lo sguardo, e si volta solo quando il portone si è richiuso del tutto.
+[Dialog]
+[Decision(options="Buongiorno, signor presidente.;Ho sentito molto parlare di lei, presidente Witte.", values="1;2")]
+[Predicate(references="1")]
+[charslot(slot = "m", name = "avg_npc_1984_1#2$1", focus="m")]
+[name="Witte"]Salve, ospiti che venite da tanto lontano. Vi ringrazio per aver trovato il tempo di accettare il mio invito.
+[Predicate(references="2")]
+[charslot(slot = "m", name = "avg_npc_1984_1#1$1", focus="m")]
+[name="Witte"]Mh… A quanto pare ci conosciamo già, ciascuno a modo suo.
+[Predicate(references="1;2")]
+[charslot(slot = "m", name = "avg_npc_1984_1#2$1", focus="m")]
+[name="Witte"]Ad ogni modo, prego, accomodatevi.
+[name="Witte"]Non abbiamo più tempo da sprecare in convenevoli: parliamoci con franchezza.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Background(image="72_g7_ballroom",screenadapt="coverall", block=true)]
+[charslot(slot = "m", name = "avg_npc_1977_1#1$1", focus="m")]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=1)]
+[charslot(slot = "m", name = "avg_npc_1977_1#1$1", focus="m")]
+[name="Ufficiale altezzoso"]Vostra Maestà, è un onore per me riferirle oggi i progressi della Prima Armata sul “Progetto Zero”.
+[name="Ufficiale altezzoso"]La maresciallo sa bene quanto gli affari di Stato e le mosse dei traditori stiano angustiando Vostra Maestà. Spero che le notizie che le porto oggi possano dissipare le sue preoccupazioni.
+[charslot(slot = "m", name = "avg_npc_2155_1#7$2", focus="m")]
+[name="Fyodor"]…Dove si trova adesso la maresciallo Buterina?
+[charslot(slot = "m", name = "avg_npc_1977_1#1$1", focus="m")]
+[name="Ufficiale altezzoso"]Al suo quartier generale.
+[charslot(slot = "m", name = "avg_npc_2155_1#7$2", focus="m")]
+[name="Fyodor"]È lei la responsabile del Progetto Zero, ed è lei che dovrebbe riferire direttamente a me.
+[name="Fyodor"]Perché allora qui davanti a me ci sei tu?
+[charslot(slot = "m", name = "avg_npc_1977_1#1$1", focus="m")]
+[name="Ufficiale altezzoso"]Oh, Vostra Maestà, mi perdoni se non l'ho ancora spiegato.
+[name="Ufficiale altezzoso"]Pochi giorni fa l'amato figlio della maresciallo, Anatoliy, è stato aggredito, ed è tuttora gravemente ferito. Per punire i colpevoli, riordinare le truppe e prevenire altri disordini, la maresciallo deve restare di persona al quartier generale.
+[name="Ufficiale altezzoso"]Dopotutto, noi non siamo come la Quarta Armata: non tolleriamo il minimo segno di ribellione, né all'interno né all'esterno.
+[charslot(slot = "m", name = "avg_npc_2155_1#7$2", focus="m")]
+[name="Fyodor"]E io non ne sapevo nulla?
+[charslot(slot = "m", name = "avg_npc_1977_1#1$1", focus="m")]
+[name="Ufficiale altezzoso"]Mi permetta di essere franco, Maestà: si tratta pur sempre di una faccenda familiare della maresciallo.
+[name="Ufficiale altezzoso"]Se non ha altre domande, proseguirei.
+[charslot(slot = "m", name = "avg_npc_2169_1#1$1", focus="m")]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Servitore stizzito"]Come osi parlare così a Sua Maestà! Insolente che non sei altro—
+[charslot(slot = "m", name = "avg_npc_1977_1#1$1", focus="m")]
+[name="Ufficiale altezzoso"]Mi limito a esporre i fatti, mentre la sua è un'accusa piuttosto grave. Io rispondo di ogni parola che dico. E lei, signore?
+[charslot(slot = "m", name = "avg_npc_2169_1#1$1", focus="m")]
+[name="Servitore stizzito"]Tu…!
+[charslot(slot = "m", name = "avg_npc_2155_1#1$2", focus="m")]
+[name="Fyodor"]Basta così… prosegui, capitano.
+[name="Fyodor"]Devo dirlo: Grypherburg ha già investito troppe risorse nel Progetto Zero. Se continuerò a non vedere alcun progresso concreto…
+[charslot(slot = "m", name = "avg_npc_2155_1#2$2", focus="m")]
+[name="Fyodor"]Allora dovrò chiedere conto a chi di dovere.
+[charslot(slot = "m", name = "avg_npc_1977_1#1$1", focus="m")]
+[name="Ufficiale altezzoso"]Stia tranquillo, Maestà: non la deluderemo di certo.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Background(image="73_g14_prolocutoroffice",screenadapt="coverall", block=true)]
+[charslot(slot = "m", name = "avg_npc_1984_1#9$1", focus="m")]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=1)]
+[charslot(slot = "m", name = "avg_npc_1984_1#9$1", focus="m")]
+[name="Witte"]Prima di cominciare, permettetemi di togliermi una curiosità.
+[name="Witte"]Mi è giunta voce che Rhodes Island abbia attraversato mezzo mondo per raggiungere i distretti minerari del lontano nord di Ursus e soccorrere i minatori infetti.
+[name="Witte"]Posso chiedervi per quale motivo l'avete fatto?
+[charslot(slot="m",name="avg_1037_amiya3_1#1$1",focus="m")]
+[name="Amiya"]Rhodes Island è un'azienda medica specializzata nella lotta all'oripatia: il nostro impegno è curare tutti gli infetti che hanno bisogno di aiuto.
+[name="Amiya"]Dal punto di vista di Ursus, ogni gesto di bontà verso gli infetti va messo in dubbio?
+[Dialog]
+[charslot]
+Tiri Amiya per un lembo del vestito.
+[charslot(slot = "m", name = "avg_npc_1984_1#1$1", focus="m")]
+[name="Witte"]…Infetta, Cautus, alla guida di Rhodes Island.
+[charslot(slot = "m", name = "avg_npc_1984_1#2$1", focus="m")]
+[name="Witte"]Lei è la signorina Amiya, giusto?
+[name="Witte"]Non mi fraintenda: non sto mettendo sotto accusa gli scopi di Rhodes Island.
+[name="Witte"]La tenente Eloysius ha un'ottima opinione di voi. È una militare capace, e credo che il suo giudizio nasca da un'osservazione sufficientemente obiettiva.
+[name="Witte"]Spero non vi offendiate se lo dico apertamente: vi sono molto grato per quello che avete fatto nei distretti minerari del lontano nord. È proprio su questo che si fonda il nostro colloquio di oggi.
+[Dialog]
+[charslot]
+[Decision(options="Lo ripeto: non volevamo mancarle di rispetto, illustre presidente.", values="1")]
+[Predicate(references="1")]
+[Decision(options="Mi permetta di presentarmi.", values="1")]
+[Predicate(references="1")]
+[Decision(options="Sono Dr. {@nickname}.", values="1")]
+[Predicate(references="1")]
+[Decision(options="Mi occupo di consulenza medica per Rhodes Island.;Specialista di Originium di Rhodes Island.", values="1;2")]
+[Predicate(references="1")]
+[charslot(slot = "m", name = "avg_npc_1984_1#4$1", focus="m")]
+[name="Witte"]Consulenza medica?
+[charslot(slot = "m", name = "avg_npc_1984_1#2$1", focus="m")]
+[name="Witte"]Se chi si occupa di consulenza medica può presentarsi qui in rappresentanza di Rhodes Island, evidentemente lei a Rhodes Island ha molte responsabilità.
+[Predicate(references="2")]
+[charslot(slot = "m", name = "avg_npc_1984_1#1$1", focus="m")]
+[name="Witte"]Mh, specialista di Originium… La sua presenza potrebbe avere per Ursus anche un altro valore.
+[Predicate(references="1;2")]
+[charslot(slot = "m", name = "avg_npc_1984_1#1$1", focus="m")]
+[name="Witte"]Ad ogni modo, prego, parli pure, Dottore di Rhodes Island.
+[Dialog]
+[charslot(slot = "m", name = "avg_npc_1984_1#1$1", focus="n")]
+[Decision(options="Sappiamo che Ursus sta cercando Kal'tsit.", values="1")]
+[Predicate(references="1")]
+[charslot(slot = "m", name = "avg_npc_1984_1#1$1", focus="m")]
+[multiline(name="Witte")]“Kal'tsit”…
+[charslot(slot = "m", name = "avg_npc_1984_1#3$1", focus="m")]
+[multiline(name="Witte")]Come pensavo. Forse dovremmo davvero lasciar perdere le formalità.
+[Dialog]
+[charslot]
+Noti che batte piano il bastone a terra, poi, con discrezione, sposta il peso da una gamba all'altra.
+Sta soppesando la risposta da dare.
+[charslot(slot = "m", name = "avg_npc_1984_1#1$1", focus="m")]
+[name="Witte"]Se non fosse per la corruzione della Terza Sezione, ramificata e radicata da tempo, la nostra polizia segreta avrebbe scoperto questo nome molto prima, invece di notare l'anomalia solo di recente, rovistando tra vecchie carte.
+[name="Witte"]È un ottimo punto di partenza. Ne avete parlato di vostra iniziativa, senza cercare di nasconderlo: significa che forse possiamo trovare un accordo.
+[Dialog]
+[charslot(slot = "m", name = "avg_npc_1984_1#1$1", focus="n")]
+[Decision(options="Cercate Kal'tsit per aprire il Sarcofago?", values="1")]
+[Predicate(references="1")]
+[charslot(slot = "m", name = "avg_npc_1984_1#1$1", focus="m")]
+[name="Witte"]Evidentemente sì, proprio come vi ha detto Elotta.
+[Dialog]
+[charslot(slot = "m", name = "avg_npc_1984_1#1$1", focus="m")]
+[delay(time=1)]
+Fa una pausa eloquente e vi lancia una breve occhiata.
+[charslot(slot = "m", name = "avg_npc_1984_1#1$1", focus="m")]
+[name="Witte"]Per varie ragioni, siamo stati costretti a ripianificare le nostre fonti di energia: è questa l'origine delle difficoltà in cui si trova oggi Ursus.
+[name="Witte"]Ursus ha ripreso le ricerche sul Sarcofago, ma non procedono bene.
+[charslot(slot = "m", name = "avg_npc_1984_1#3$1", focus="m")]
+[name="Witte"]Ci servono le conoscenze di Kal'tsit, la ricercatrice di Chernobog, per aiutare la popolazione a superare questo inverno.
+[charslot(slot="m",name="avg_1037_amiya3_1#6$1",focus="m")]
+[name="Amiya"]Studiando il Sarcofago, come un tempo all'istituto di ricerca di Chernobog?
+[charslot(slot = "m", name = "avg_npc_1984_1#1$1", focus="m")]
+[name="Witte"]Vedo che sapete anche voi che è la via più rapida.
+[name="Witte"]A questo proposito, potreste dirmi dove si trova ora Kal'tsit?
+[charslot(slot="m",name="avg_1037_amiya3_1#7$1",focus="m")]
+[name="Amiya"]……
+[Dialog]
+[charslot]
+[Decision(options="Perché me lo chiede?;Non si fida di quello che le ha detto la tenente.", values="1;2")]
+[Predicate(references="1")]
+[charslot(slot = "m", name = "avg_npc_1984_1#1$1", focus="m")]
+[name="Witte"]Non se la prenda: lo chiedo solo per prudenza.
+[charslot(slot = "m", name = "avg_npc_1984_1#2$1", focus="m")]
+[name="Witte"]Dopotutto, sappiamo bene che negli anni in cui la polizia segreta la credeva morta, Kal'tsit in realtà ha continuato a darsi da fare da qualche parte, non è vero?
+[name="Witte"]Vorrei soltanto che il nostro colloquio non poggiasse su inganni inutili.
+[Predicate(references="2")]
+[charslot(slot = "m", name = "avg_npc_1984_1#1$1", focus="m")]
+[name="Witte"]Più che non fidarmi di quello che dice Elotta, ho bisogno di accertarmi che la Rhodes Island di oggi sia ancora in grado di aiutare Ursus nelle ricerche sul Sarcofago.
+[name="Witte"]Posso certo accettare che un partner tenga per sé qualche segreto, ma a patto che rispondiate apertamente alle domande necessarie.
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_1037_amiya3_1#1$1",focus="m")]
+[name="Amiya"]La dottoressa Kal'tsit… non può essere presente, signor presidente.
+[name="Amiya"]E, mi perdoni, ma anche noi nutriamo dei dubbi su questa collaborazione.
+[name="Amiya"]Vorremmo sapere anche noi se le attuali ricerche di Ursus sul Sarcofago rischiano di provocare una tragedia come quella di Chernobog.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Background(image="72_g7_ballroom",screenadapt="coverall", block=true)]
+[charslot(slot = "m", name = "avg_npc_1977_1#1$1", focus="m")]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=1)]
+[charslot(slot = "m", name = "avg_npc_1977_1#1$1", focus="m")]
+[name="Ufficiale altezzoso"]…Questo è il rapporto militare aggiornato a ieri. In sintesi, al momento la Prima Armata intende restare sulle sue posizioni e continuare a presidiare il sud-ovest.
+[name="Ufficiale altezzoso"]Per verificare i progressi, qualche giorno fa le nostre forze hanno sganciato su un punto preciso delle lande della regione centrale alcuni proiettili sperimentali alimentati con l'energia del Progetto Zero.
+[name="Ufficiale altezzoso"]Il risultato: la devastazione inflitta alla zona ha subito intimorito la Terza Armata.
+[name="Ufficiale altezzoso"]Non esagero, Maestà: quest'arma ribalterà completamente lo stallo sul fronte settentrionale.
+[charslot(slot = "m", name = "avg_npc_2169_1#1$1", focus="m")]
+[name="Servitore stizzito"]Ma è un'azione arbitraria! Non solo non hanno chiesto il consenso a Vostra Maestà e al Consiglio, non hanno nemmeno avvisato i civili della zona perché evacuassero: hanno sganciato un'arma così spaventosa senza il minimo preavviso—
+[charslot(slot = "m", name = "avg_npc_1977_1#1$1", focus="m")]
+[name="Ufficiale altezzoso"]Sono morti solo un po' di vagabondi, e si è ripulita una landa di terra sterile e piena di erbacce: il posto ideale per verificare la potenza dell'arma. Perché se la prende tanto, signore?
+[charslot(slot = "m", name = "avg_npc_2169_1#1$1", focus="m")]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Servitore stizzito"]Erano sudditi di Sua Maestà, e quella è terra di Sua Maestà!
+[charslot(slot = "m", name = "avg_npc_2155_1#8$2", focus="m")]
+[name="Fyodor"]……
+[charslot(slot = "m", name = "avg_npc_2155_1#2$2", focus="m")]
+[name="Fyodor"]Il rapporto dettagliato?
+[charslot(slot = "m", name = "avg_npc_1977_1#1$1", focus="m")]
+[name="Ufficiale altezzoso"]Eccolo.
+[Dialog]
+[charslot]
+Il valletto, trattenendo il disappunto, si fa avanti, prende il rapporto e lo porta all'imperatore, in fondo alla sala.
+[Dialog]
+[PlaySound(key="$d_avg_paper1",volume=1)]
+[PlaySound(key="$d_avg_paper2",volume=1,delay=2)]
+[delay(time=1)]
+Fyodor legge e rilegge quei pochi fogli leggeri, lasciando che il tempo scorra nel silenzio, un secondo dopo l'altro.
+Un odore di mandorle amare aleggia, costante, nella sala deserta.
+[charslot(slot = "m", name = "avg_npc_2169_1#1$1", focus="m")]
+[name="Servitore stizzito"]Maestà…
+[charslot(slot = "m", name = "avg_npc_2155_1#8$2", focus="m")]
+[name="Fyodor"](Alza una mano)
+[charslot(slot = "m", name = "avg_npc_2155_1#1$2", focus="m")]
+[name="Fyodor"]Riferisci alla vostra maresciallo che sono soddisfatto di questo risultato. Quanto alle richieste avanzate nel rapporto, cioè i documenti andati dispersi a Chernobog e un maggiore sostegno energetico…
+[name="Fyodor"]Per il momento Grypherburg non è in grado di soddisfarle. 
+[name="Fyodor"]Per il Progetto Zero, la priorità assoluta è capire come estrarre l'energia del Sarcofago in modo stabile: è il problema che l'istituto di ricerca di Chernobog non è mai riuscito a risolvere, ed è ciò di cui Ursus ha più urgente bisogno.
+[charslot(slot = "m", name = "avg_npc_2155_1#7$2", focus="m")]
+[name="Fyodor"]Voi, invece, avete scelto di usare per prima cosa i risultati degli esperimenti per fare del Sarcofago un'arma.
+[name="Fyodor"]Non è questo il risultato che speravo di vedere quando ho deciso di mettere le forze dell'intero paese al servizio del Progetto Zero.
+[charslot(slot = "m", name = "avg_npc_1977_1#1$1", focus="m")]
+[name="Ufficiale altezzoso"]Maestà, la maresciallo è pronta a sconfiggere i nemici che hanno tradito Ursus.
+[name="Ufficiale altezzoso"]Se Vostra Maestà non la sostiene, intende forse restare a guardare mentre quei traditori aprono le porte di Grypherburg e saccheggiano le ricchezze di Ursus?
+[charslot(slot = "m", name = "avg_npc_2169_1#1$1", focus="m")]
+[CameraShake(duration=0.4, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Servitore stizzito"]Insolente!! Come osi rivolgerti a Sua Maestà in questo modo!
+[charslot(slot = "m", name = "avg_npc_2155_1#4$2", focus="m")]
+[name="Fyodor"]……
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Background(image="73_g14_prolocutoroffice",screenadapt="coverall", block=true)]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=1)]
+[charslot(slot="m",name="avg_1037_amiya3_1#1$1",focus="m")]
+[name="Amiya"]Devo essere sincera, signor presidente. Rhodes Island possiede davvero tutti i rapporti di ricerca della dottoressa Kal'tsit sul Sarcofago e i relativi documenti…
+[name="Amiya"]Ma prima di avviare una collaborazione, dobbiamo avere la certezza che la sicurezza di Rhodes Island sia garantita.
+[Dialog]
+[charslot]
+[Decision(options="Amiya—", values="1")]
+[Predicate(references="1")]
+Amiya gira appena la testa e ti fa l'occhiolino. Capisci che ha un piano tutto suo, e lasci cadere il discorso.
+[charslot(slot = "m", name = "avg_npc_1984_1#7$1", focus="m")]
+[name="Witte"]Dovrebbe essere uno scambio equo… certo.
+[charslot(slot = "m", name = "avg_npc_1984_1#1$1", focus="m")]
+[name="Witte"]Ho lavorato per molti anni per un'Ursus più civile. Se ancora oggi resto saldamente al fianco di Sua Maestà, con cui condivido questo ideale, è per realizzare questo desiderio che coltivo da tanto tempo.
+[name="Witte"]Mi creda: non rinuncerò alle mie convinzioni, né ai limiti che mi sono imposto, solo per inseguire una soluzione facile. Soprattutto quando abbiamo entrambi altre possibilità.
+[charslot(slot="m",name="avg_1037_amiya3_1#1$1",focus="m")]
+[name="Amiya"]Mi scusi, signor presidente, non era mia intenzione.
+[charslot(slot = "m", name = "avg_npc_1984_1#2$1", focus="m")]
+[name="Witte"]Capisco, è solo prudente. È una dote che si vede di rado in una persona giovane come lei.
+[charslot(slot = "m", name = "avg_npc_1984_1#1$1", focus="m")]
+[name="Witte"]Ah, per oggi risparmiamoci questi giri di parole. Ditemi: che condizioni chiedete per questa collaborazione?
+[charslot(slot="m",name="avg_1037_amiya3_1#1$1",focus="m")]
+[name="Amiya"]Vorremmo prendere in prestito il Sarcofago.
+[charslot(slot = "m", name = "avg_npc_1984_1#4$1", focus="m")]
+[name="Witte"]“In prestito”?
+[charslot(slot = "m", name = "avg_npc_1984_1#9$1", focus="m")]
+[name="Witte"]Fino a che punto? Come intendete usarlo, di preciso? E… a quale scopo?
+[Dialog]
+[charslot(slot="m",name="avg_1037_amiya3_1#1$1",focus="m")]
+[PlaySound(key="$d_avg_pcket", volume=1)]
+[delay(time=1)]
+[name="Amiya"]Ecco, il nostro piano è tutto qui.
+[name="Amiya"]In breve, vorremmo entrare nella struttura del Sarcofago per verificare una sua funzione ancora sconosciuta, di cui la dottoressa Kal'tsit parla nei documenti che ha sigillato.
+[charslot(slot = "m", name = "avg_npc_1984_1#9$1", focus="m")]
+[name="Witte"]Una funzione sconosciuta?
+[charslot(slot="m",name="avg_1037_amiya3_1#1$1",focus="m")]
+[name="Amiya"]Non possiamo garantire che esista davvero, ma possiamo garantire che gli esperimenti per verificarla non danneggeranno il Sarcofago.
+[charslot(slot="m",name="avg_1037_amiya3_1#7$1",focus="m")]
+[name="Amiya"]Secondo i documenti della dottoressa Kal'tsit, potrebbe aiutare Rhodes Island nelle ricerche sui nuovi sintomi degli infetti. Questo significa anche che il Sarcofago potrebbe servire a qualcosa di più che fornire energia.
+[charslot(slot="m",name="avg_1037_amiya3_1#1$1",focus="m")]
+[name="Amiya"]Naturalmente, se le ricerche successive potranno andare avanti dipenderà anche dalle decisioni di Ursus.
+[charslot(slot = "m", name = "avg_npc_1984_1#9$1", focus="m")]
+[name="Witte"]E Rhodes Island condividerebbe con noi questa funzione che forse esiste, e forse no.
+[charslot(slot="m",name="avg_1037_amiya3_1#1$1",focus="m")]
+[name="Amiya"]Dopotutto, fa parte delle ricerche della dottoressa Kal'tsit.
+[charslot(slot = "m", name = "avg_npc_1984_1#3$1", focus="m")]
+[name="Witte"]……
+[Dialog]
+[PlaySound(key="$d_avg_paper2", volume=1)]
+[delay(time=1.5)]
+[charslot(slot = "m", name = "avg_npc_1984_1#9$1", focus="m")]
+[name="Witte"]Quindi…
+[name="Witte"]Tutto ciò che chiedete è di andare in cerca di una soluzione che non sapete nemmeno se esista.
+[charslot(slot="m",name="avg_1037_amiya3_1#1$1",focus="m")]
+[name="Amiya"]Forse per altri non conta, ma per Rhodes Island è di vitale importanza.
+[charslot(slot = "m", name = "avg_npc_1984_1#1$1", focus="m")]
+[name="Witte"]E se quella funzione non esistesse?
+[charslot(slot="m",name="avg_1037_amiya3_1#1$1",focus="m")]
+[name="Amiya"]Il nostro scambio resterebbe valido.
+[charslot(slot = "m", name = "avg_npc_1984_1#1$1", focus="m")]
+[name="Witte"]Anche se diventasse un affare con grandi investimenti e zero guadagni?
+[charslot(slot="m",name="avg_1037_amiya3_1#6$1",focus="m")]
+[name="Amiya"]Abbiamo previsto anche questo.
+[charslot(slot = "m", name = "avg_npc_1984_1#7$1", focus="m")]
+[name="Witte"]……
+[charslot(slot = "m", name = "avg_npc_1984_1#9$1", focus="m")]
+[name="Witte"]Sentiamo, allora: che cosa avete previsto?
+[dialog]
+[musicvolume(volume=0.3, fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[charslot]
+[Background(image="21_G9_rhodes_xqoffice",screenadapt="coverall", block=true)]
+[CameraEffect(effect="Grayscale", amount=0.7, keep=true)]
+[bgeffect(name="$eb_blackmask",layer=1)]
+[Delay(time=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Delay(time=1)]
+[charslot(slot="m",name="avg_1037_amiya3_1#3$1",focus="m")]
+[name="Amiya"]Se dobbiamo collaborare con il governo di Ursus, che tipo di piano potrebbe convincerli?
+[charslot(slot="m",name="avg_4179_monstr_1#1$1",focus="m")]
+[name="Mon3tr"]Conservo ancora tutti i documenti con cui Kal'tsit ha sigillato il Sarcofago: potrebbero aiutare Ursus a riattivarne il nucleo energetico.
+[name="Mon3tr"]Dottore, però devi essere tu a decidere se rimettere davvero nelle mani di Ursus il potere di aprire il Sarcofago.
+[dialog]
+[charslot]
+[Decision(options="Amiya, tu che ne pensi?;Mon3tr, tu cosa ne dici?;Closure, hai qualche idea?", values="1;2;3")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_1037_amiya3_1#16$1",focus="m")]
+[name="Amiya"]Dottore… se dovessi decidere io, non vorrei che il Sarcofago finisse nelle mani di nessun governo.
+[charslot(slot="m",name="avg_1037_amiya3_1#1$1",focus="m")]
+[name="Amiya"]Però adesso che l'Originium di Ursus si sta esaurendo, tantissime persone hanno davvero bisogno dell'energia del Sarcofago…
+[name="Amiya"]E anche noi abbiamo bisogno del miracolo che il Sarcofago può portare…
+[Predicate(references="2")]
+[charslot(slot="m",name="avg_4179_monstr_1#1$1",focus="m")]
+[name="Mon3tr"]Dottore, a dire il vero, non lo so nemmeno io.
+[charslot(slot="m",name="avg_4179_monstr_1#9$1",focus="m")]
+[name="Mon3tr"]Ho visto con i miei occhi la tragedia dell'istituto di ricerca: nessuno può garantire che non si ripeta.
+[name="Mon3tr"]Ma all'epoca Kal'tsit scelse di sigillare il Sarcofago, non di distruggerlo. Doveva crederci ancora… che, al momento giusto, il Sarcofago potesse servire alla gente di Terra.
+[Predicate(references="3")]
+[charslot(slot="m",name="avg_4228_closur_1#9$1",focus="m")]
+[name="Closure"]Eh? Chiedi a me?
+[charslot(slot="m",name="avg_4228_closur_1#11$1",focus="m")]
+[name="Closure"]Uuh… trattare con Ursus fa davvero paura. Però, per riportare indietro Kal'tsit, un po' di rischio dobbiamo correrlo, no?
+[charslot(slot="m",name="avg_4228_closur_1#4$1",focus="m")]
+[name="Closure"]Magari posso mettere un'altra protezione su questi dati. Prima li usiamo per strappare a Ursus un accordo, e poi, quando avremo la certezza che è il momento giusto, li sblocchiamo. Che ne dite?
+[Predicate(references="1;2;3")]
+[dialog]
+[charslot]
+[Decision(options="La situazione è urgente.", values="1")]
+[Predicate(references="1")]
+[Decision(options="Per noi come per Ursus.", values="1")]
+[Predicate(references="1")]
+[Decision(options="Dobbiamo scegliere la collaborazione e non lo scontro, per quanto possibile.;Dobbiamo tutti concedere un po' di fiducia.", values="1;2")]
+[Predicate(references="1;2")]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[charslot]
+[bgeffect]
+[Background(image="73_g14_prolocutoroffice",screenadapt="coverall", block=true)]
+[CameraEffect(effect="Grayscale", amount=0, keep=true)]
+[charslot(slot="m",name="avg_1037_amiya3_1#1$1",focus="m")]
+[Delay(time=0.5)]
+[musicvolume(volume=0.6, fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Delay(time=1)]
+[charslot(slot="m",name="avg_1037_amiya3_1#1$1",focus="m")]
+[name="Amiya"]I dati che offriamo in cambio si apriranno un po' alla volta su un terminale fornito da noi, e saranno sbloccati del tutto solo quando avremo lasciato Zelgrad in sicurezza.
+[name="Amiya"]Inoltre, condivideremo con lei le informazioni che Rhodes Island raccoglierà a Zelgrad.
+[charslot(slot = "m", name = "avg_npc_1984_1#4$1", focus="m")]
+[multiline(name="Witte")]Capisco…
+[charslot(slot = "m", name = "avg_npc_1984_1#1$1", focus="m")]
+[multiline(name="Witte")]Avevate davvero preparato tutto da tempo.
+[name="Witte"]E, a quanto sembra, sapete già dove si trova ora il Sarcofago.
+[charslot(slot="m",name="avg_1037_amiya3_1#1$1",focus="m")]
+[name="Amiya"]Se accetta lo scambio, la posizione del Sarcofago non dovrebbe comunque far parte di ciò che Grypherburg ci promette?
+[name="Amiya"]Abbiamo solo fatto qualche indagine in anticipo…
+[charslot(slot = "m", name = "avg_npc_1984_1#3$1", focus="m")]
+[name="Witte"]Mh… Sapete parecchie cose. Questo mi risparmia la fatica di spiegarvele.
+[charslot(slot = "m", name = "avg_npc_1984_1#1$1", focus="m")]
+[name="Witte"]Ma le informazioni in vostro possesso comportano anche rischi che non posso controllare. Se la situazione di Ursus non fosse così disperata, non prenderei nemmeno in considerazione una collaborazione con voi.
+[name="Witte"]Ospiti di Rhodes Island, potreste rispondere a un'ultima domanda?
+[charslot(slot = "m", name = "avg_npc_1984_1#9$1", focus="m")]
+[name="Witte"]Kal'tsit, questa misteriosa studiosa, venne a Ursus da molto lontano e guidò in prima persona sia le ricerche sul Sarcofago sia la sua chiusura.
+[name="Witte"]Non era una suddita di Ursus, né una sua nemica… E poi c'è un'organizzazione medica chiamata Rhodes Island, che ne ha seguito le orme fino ad arrivare qui: voi.
+[name="Witte"]Qual è, in fondo, il vostro scopo?
+[charslot(slot="m",name="avg_1037_amiya3_1#1$1",focus="m")]
+[name="Amiya"]Sarebbe disposto a credere a una semplice spiegazione a parole?
+[charslot(slot = "m", name = "avg_npc_1984_1#9$1", focus="m")]
+[name="Witte"]Sì. Voglio solo sentire la risposta dalla vostra bocca.
+[dialog]
+[charslot(slot = "m", name = "avg_npc_1984_1#9$1", focus="n")]
+[Decision(options="In termini di interessi, la risposta di Rhodes Island non è credibile.;Speriamo che voglia crederci in nome dell'idealismo.", values="1;2")]
+[Predicate(references="1;2")]
+[Decision(options="Speriamo che sia disposto a crederci.", values="1")]
+[Predicate(references="1")]
+[Decision(options="Che su questa terra c'è ancora chi è pronto a battersi per una giustizia che non conosce confini.;Che su questa terra c'è ancora chi vuole salvare un futuro per tutti.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot = "m", name = "avg_npc_1984_1#2$1", focus="m")]
+[name="Witte"]Mh. Sono davvero… parole toccanti.
+[dialog]
+[charslot]
+[PlaySound(key="$doorknockquite", volume=1)]
+[delay(time=1)]
+[PlaySound(key="$d_avg_walk_stage", volume=1,loop="false", channel="nw")]
+[stopsound(fadetime=2.5, channel="nw")]
+[charslot(slot = "m", name = "avg_npc_1982_1#1$1", duration=1)]
+[delay(time=1.5)]
+Da un'altra porta della stanza esce un valletto. Si avvicina al presidente e si china per chiedergli una cosa.
+[charslot(slot = "m", name = "avg_npc_1982_1#1$1", focus="m")]
+[name="Servitore"]Eccellenza, devo servire del vino agli ospiti?
+[charslot(slot = "m", name = "avg_npc_1984_1#2$1", focus="m")]
+[name="Witte"]L'estate scorsa a Taman c'è stato un bel sole: porta un po' del loro rosso leggero.
+[dialog]
+[charslot(slot = "m", name = "avg_npc_1982_1#1$1", focus="m")]
+[delay(time=0.3)]
+[PlaySound(key="$d_avg_walk_stage", volume=1,loop="false", channel="nw1")]
+[stopsound(fadetime=2, channel="nw1")]
+[charslot(duration=0.7)]
+[delay(time=1.5)]
+[charslot(slot = "m", name = "avg_npc_1984_1#6$1", focus="m")]
+[name="Witte"]…Ho capito.
+[charslot(slot = "m", name = "avg_npc_1984_1#2$1", focus="m")]
+[name="Witte"]Ursus ha notato il nome di Rhodes Island molto tempo fa, e ha svolto parecchie indagini…
+[name="Witte"]Con le sue azioni, Rhodes Island si è guadagnata questa occasione di collaborare.
+[name="Witte"]Per prima cosa, redigerò a nome di Sua Maestà un salvacondotto per entrare e uscire da Zelgrad. Per ora è l'unica cosa che posso fare per voi.
+[charslot(slot="m",name="avg_1037_amiya3_1#8$1",focus="m")]
+[name="Amiya"]Grazie per la sua comprensione.
+[charslot(slot = "m", name = "avg_npc_1984_1#2$1", focus="m")]
+[name="Witte"]Un'altra cosa: per capire quanto disti Zelgrad da Grypherburg, in realtà, non c'era bisogno di violare i siti del governo.
+[name="Witte"]Oggi Zelgrad è il vanto di Ursus, la “città verde”. Una “città del domani”. Oggettivamente parlando, accoglie chiunque.
+[name="Witte"]Vi auguro di cuore di trovare là ciò che cercate.
+[Dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="72_g7_ballroom",screenadapt="coverall", block=true)]
+[charslot(slot = "m", name = "avg_npc_2155_1#7$2")]
+[delay(time=1)]
+[playMusic(key="$saferoom_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=1)]
+[charslot(slot = "m", name = "avg_npc_2155_1#7$2", focus="m")]
+[name="Fyodor"]……
+[Dialog]
+[charslot]
+Fyodor torna a fissare in silenzio il rapporto che ha in mano, dimenticando di non lasciar trasparire le emozioni dal volto.
+L'ufficiale che ha fatto rapporto resta calmo come sempre: il silenzio di questo imperatore non lo intimorisce.
+[charslot(slot = "m", name = "avg_npc_1982_1#1$1", focus="m")]
+[name="Servitore cortese"]Maestà, è seduto qui da molto: desidera qualcosa da bere?
+[charslot(slot = "m", name = "avg_npc_2155_1#4$2", focus="m")]
+[name="Fyodor"]Mh… Che vino c'è?
+[charslot(slot = "m", name = "avg_npc_1982_1#1$1", focus="m")]
+[name="Servitore cortese"]Un rosso leggero di Taman. L'anno scorso, laggiù, l'uva era di ottima qualità.
+[charslot(slot = "m", name = "avg_npc_2155_1#2$2", focus="m")]
+[name="Fyodor"]Bene, allora ne prendo un po'.
+[Dialog]
+[charslot(slot = "m", name = "avg_npc_1982_1#1$1", focus="m")]
+[delay(time=0.3)]
+[PlaySound(key="$d_avg_walk_stage", volume=1, loop=true, channel="c")]
+[StopSound(channel="c", fadetime=2)]
+[charslot(duration=1)]
+[delay(time=2.5)]
+[charslot(slot = "m", name = "avg_npc_1977_1#1$1", focus="m")]
+[name="Ufficiale altezzoso"]Maestà.
+[charslot(slot = "m", name = "avg_npc_2155_1#2$2", focus="m")]
+[name="Fyodor"]Non lo dico per biasimare la maresciallo Buterina. La ricerca della forza, i soldati di Ursus ce l'hanno quasi nel sangue. E poi questo risultato ha davvero intimorito i ribelli.
+[name="Fyodor"]Ma ricorda alla maresciallo Buterina il compito che Ursus le ha affidato: una forza militare potente è necessaria, ma da sola non può aiutare un popolo che soffre la fame e il freddo.
+[charslot(slot = "m", name = "avg_npc_2155_1#1$2", focus="m")]
+[name="Fyodor"]…Continuerò a garantire i rifornimenti a Zelgrad.
+[name="Fyodor"]Inoltre, darò ordine di distaccare alcuni membri dell'Accademia imperiale di scienze energetiche e di mandarli a Zelgrad, perché vi assistano nella ricerca energetica del Progetto Zero.
+[name="Fyodor"]Spero che otteniate presto progressi analoghi anche su quel fronte.
+[charslot(slot = "m", name = "avg_npc_1977_1#1$1", focus="m")]
+[name="Ufficiale altezzoso"]……
+[charslot(slot = "m", name = "avg_npc_2169_1#1$1", focus="m")]
+[name="Servitore stizzito"]Hmph. E adesso perché taci? Forse porti rancore a Sua Maestà?
+[charslot(slot = "m", name = "avg_npc_1977_1#1$1", focus="m")]
+[name="Ufficiale altezzoso"]…La Prima Armata non tradirà la sua fiducia.
+[charslot(slot = "m", name = "avg_npc_2155_1#4$2", focus="m")]
+[name="Fyodor"]Naturalmente.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Background(image="72_g7_ballroom",screenadapt="coverall", block=true)]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=1)]
+[charslot(slot = "m", name = "avg_npc_2155_1#4$2", focus="m")]
+[name="Fyodor"]……
+[charslot(slot = "m", name = "avg_npc_2169_1#1$1", focus="m")]
+[name="Servitore stizzito"]Maestà.
+[charslot(slot = "m", name = "avg_npc_2155_1#1$2", focus="m")]
+[name="Fyodor"]Sono stanco, Saveliy. E Witte? È ancora a colloquio con quegli ospiti?
+[charslot(slot = "m", name = "avg_npc_2169_1#1$1", focus="m")]
+[name="Servitore stizzito"]Forse hanno già finito: ha mandato a dire di essere giunto a una conclusione.
+[charslot(slot = "m", name = "avg_npc_2155_1#2$2", focus="m")]
+[PlaySound(key="$d_avg_chairrub", volume=1)]
+[name="Fyodor"]È una questione urgente, devo vederlo al più presto, devo…
+[Dialog]
+[PlaySound(key="$d_avg_clothmovement_heavy2", volume=0.8)]
+[CameraShake(duration=0.7, xstrength=10, ystrength=25, vibrato=30, randomness=90, fadeout=true, block=false)]
+[charslot(duration=1)]
+[delay(time=0.5)]
+[name="Fyodor"]Ugh—
+Fyodor cerca di alzarsi, ma un capogiro lo fa vacillare e per poco non ricade a sedere.
+Con un gesto rifiuta l'aiuto del servitore, e si massaggia lentamente la fronte, tra le sopracciglia.
+[charslot(slot = "m", name = "avg_npc_2169_1#1$1", focus="m")]
+[name="Servitore stizzito"]Dev'essere colpa di quel maledetto zoticone che le ha mancato di rispetto!
+[name="Servitore stizzito"]Passi che la loro maresciallo abbia liquidato l'errore della leva forzata come un “eccesso di vigilanza”, ma che nella Prima Armata perfino un semplice capitano si permetta una simile arroganza!
+[name="Servitore stizzito"]Maestà, mi perdoni la franchezza: per quanto ancora dovremo sopportare?
+[Dialog]
+[charslot]
+[name="Fyodor"]No…
+[name="Fyodor"](Sottovoce) Non è ancora il momento.
+[charslot(slot = "m", name = "avg_npc_2169_1#1$1", focus="m")]
+[name="Servitore stizzito"]Come dice?
+[Dialog]
+[charslot]
+[name="Fyodor"]L'odore sta svanendo, Saveliy. Non sento più quel profumo amaro.
+[charslot(slot = "m", name = "avg_npc_2169_1#1$1", focus="m")]
+[name="Servitore stizzito"]Ah, vado subito ad aggiungerne dell'altro—
+[Dialog]
+[charslot]
+[delay(time=0.3)]
+[PlaySound(key="$d_avg_clothtrailground", volume=1)]
+[charslot(slot = "m", name = "avg_npc_2155_1#3$2", duration=1)]
+[delay(time=1.5)]
+[charslot(slot = "m", name = "avg_npc_2155_1#3$2", focus="m")]
+[name="Fyodor"]Lascia stare.
+[charslot(slot = "m", name = "avg_npc_2155_1#1$2", focus="m")]
+[name="Fyodor"]Mi pare che ci sia qualcuno che aspetta fuori. Sono i rappresentanti dei cittadini venuti dal… distretto di Odoyev? Falli entrare tutti, e mi raccomando, di' loro di mettersi a proprio agio.
+[charslot(slot = "m", name = "avg_npc_2169_1#1$1", focus="m")]
+[name="Servitore stizzito"]Forse potrebbe riposarsi un momento, prima. Sono qui fuori, e nel corridoio il riscaldamento è acceso: aspettare ancora un po' non li farà certo congelare.
+[charslot(slot = "m", name = "avg_npc_2155_1#1$2", focus="m")]
+[name="Fyodor"]Non è giusto. Non è giusto che io inviti delle persone e poi le lasci aspettare tanto.
+[name="Fyodor"]Se voglio conoscere ciò che pensano davvero, devo prima far sì che si fidino di me, e non soltanto che mi temano o mi venerino.
+[Dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="72_g1_sjbstreet_d",screenadapt="coverall", block=true)]
+[delay(time=1)]
+[PlayMusic(intro="$m_dia_street_intro", key="$m_dia_street_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=0.5)]
+[charslot(slot = "m", name = "avg_npc_1966_1#1$1", focus="m")]
+[name="Eloysius"]Oh, eccovi.
+[name="Eloysius"]Com'è andata col presidente? Mh… dalle vostre facce si capisce, più o meno.
+[Dialog]
+[charslot]
+[PlaySound(key="$d_avg_pcket", volume=1)]
+Tiri fuori il salvacondotto che hai appena ottenuto.
+[Dialog]
+[Decision(options="Abbiamo raggiunto un accordo col presidente.;Abbiamo l'occasione di avvicinarci al Sarcofago.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot = "m", name = "avg_npc_1966_1#1$1", focus="m")]
+[name="Eloysius"]Ve l'avevo detto che non vi sarebbe successo niente, ma i vostri compagni proprio non volevano crederci.
+[Dialog]
+[charslot]
+[delay(time=0.5)]
+[charslot(slot = "l", name = "avg_4228_closur_1#1$1", posfrom="-150,0",posto="-150,0",duration=0.7)]
+[delay(time=1)]
+[charslot(slot = "l", name = "avg_4228_closur_1#1$1", focus="l")]
+[multiline(name="Closure")]Non avevo mai visto il palazzo imperiale di Ursus, volevo vederlo anch'io…
+[charslot(slot = "l", name = "avg_4228_closur_1#2$1", focus="l")]
+[multiline(name="Closure")]Se facessi volare un drone qui, lo prenderebbero per un atto ostile, vero…?
+[Dialog]
+[charslot(slot = "m", name = "avg_4179_monstr_1#6$1", duration=0.7)]
+[delay(time=1)]
+[charslot(slot = "m", name = "avg_4179_monstr_1#6$1", focus="m")]
+[name="Mon3tr"](Si guarda intorno con circospezione)
+[Dialog]
+[charslot(slot = "r", name = "avg_npc_1730_1#4$1",posfrom="150,0",posto="150,0", duration=0.7)]
+[delay(time=1)]
+[charslot(slot = "r", name = "avg_npc_1730_1#4$1", focus="r")]
+[name="Raidian"]Dottore, Amiya, il presidente Witte ci permette di entrare a Zelgrad… Avrà posto anche altre condizioni, immagino?
+[Dialog]
+[charslot]
+[Decision(options="In cambio dobbiamo condividere parte delle informazioni.;Hanno bisogno di qualcuno che li aiuti a svelare i segreti del Sarcofago.", values="1;2")]
+[Predicate(references="1;2")]
+[Decision(options="Il presidente Witte non è ostile nei nostri confronti.;Amiya si è comportata da vera diplomatica.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_1037_amiya3_1#16$1",focus="m")]
+[name="Amiya"]Dottore… guarda che prima ero agitatissima!
+[charslot(slot="m",name="avg_1037_amiya3_1#8$1",focus="m")]
+[name="Amiya"]Ora che abbiamo il permesso, è meglio partire il prima possibile.
+[charslot(slot = "m", name = "avg_npc_1966_1#1$1", focus="m")]
+[name="Eloysius"]Personalmente verrei volentieri con voi, ma purtroppo in questo periodo ho anch'io degli impegni da cui non posso sottrarmi.
+[name="Eloysius"]Lo dico solo per scrupolo… Dopo la vostra partenza, avrete ancora abbastanza personale per presidiare il centro di cura per infetti di Grypherburg?
+[Dialog]
+[charslot]
+[Decision(options="Qualcuno minaccia la sicurezza dei minatori infetti?", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_1037_amiya3_1#1$1",focus="m")]
+[name="Amiya"]Signorina Eloysius, ci avevi promesso che a Grypherburg sarebbero stati al sicuro.
+[charslot(slot = "m", name = "avg_npc_1966_1#20$1", focus="m")]
+[name="Eloysius"]Per Ursus, ufficialmente, al sicuro lo sono davvero. Ma, come vi dicevo prima… in questo momento Grypherburg non è un posto tranquillo.
+[charslot(slot = "m", name = "avg_npc_1966_1#20$1", focus="m")]
+[name="Eloysius"]Farò il possibile per proteggerli, ma vi consiglio di prepararvi a eventuali imprevisti.
+[Dialog]
+[charslot]
+[delay(time=0.3)]
+[charslot(slot = "m", name = "avg_188_helage_1#2$1", duration=0.7)]
+[delay(time=1)]
+[charslot(slot = "m", name = "avg_188_helage_1#2$1",focus="m")]
+[name="Hellagur"]Ci sono io.
+[name="Hellagur"]Visto chi sono, non è opportuno che accompagni il Dottore a Zelgrad. Ma vegliare sui pazienti di Rhodes Island è un compito che mi assumo ben volentieri.
+[charslot(slot = "m", name = "avg_npc_1966_1#11$1", focus="m")]
+[multiline(name="Eloysius")]Ah…
+[charslot(slot = "m", name = "avg_npc_1966_1#1$1", focus="m")]
+[multiline(name="Eloysius")]Mi ero dimenticata di lei. Bene, così sono molto più tranquilla.
+[charslot(slot = "m", name = "avg_npc_1966_1#20$1", focus="m")]
+[name="Eloysius"]Un'ultima raccomandazione.
+[name="Eloysius"]Avrete pure il permesso del Consiglio, ma non aspettatevi che a Zelgrad le cose filino lisce.
+[Dialog]
+[charslot(slot = "m", name = "avg_npc_1966_1#20$1", focus="n")]
+[Decision(options="Per noi non è una novità.;Cosa cambia, stavolta?", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot = "m", name = "avg_npc_1966_1#3$1", focus="m")]
+[name="Eloysius"]L'ho saputo anch'io solo adesso: qualche giorno fa, la Prima Armata ha dato il cambio alla guarnigione di Zelgrad.
+[name="Eloysius"]Ora a presidiare Zelgrad c'è l'unico, adorato figlio della maresciallo Buterina: il generale Anatoliy.
+[Dialog]
+[charslot(slot = "m", name = "avg_npc_1966_1#3$1", focus="n")]
+[Decision(options="È un tipo pericoloso?;È un tipo inflessibile?", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot = "m", name = "avg_npc_1966_1#1$1", focus="m")]
+[name="Eloysius"]Se chiedessi di lui negli ambienti altolocati di Grypherburg, con ogni probabilità ti risponderebbero… “matto”.
+[charslot(slot = "m", name = "avg_npc_1966_1#20$1", focus="m")]
+[name="Eloysius"]A giudicare dalle assurdità che ho sentito sul suo conto, non è affatto un comandante all'altezza, e nemmeno un soldato all'altezza…
+[name="Eloysius"]Sua madre, invece, la maresciallo Buterina, a capo della Prima Armata, è senz'altro una persona molto intelligente.
+[name="Eloysius"]Non può non conoscere l'importanza strategica di Zelgrad: è difficile credere che una nomina del genere, proprio adesso, serva solo a procurare al figlio un po' di gloria militare.
+[Dialog]
+[charslot(slot = "m", name = "avg_npc_1966_1#20$1", focus="n")]
+[Decision(options="Faremo attenzione.", values="1")]
+[Predicate(references="1")]
+[charslot(slot = "m", name = "avg_npc_1966_1#1$1", focus="m")]
+[name="Eloysius"]Insomma, spero che troviate quello che vi serve, e che riusciate anche ad aiutare Ursus a risolvere questo problema.
+[Dialog]
+[charslot(slot = "m", name = "avg_npc_1966_1#1$1", focus="n")]
+[Decision(options="Il Sarcofago sarebbe un “problema”?;Non dovrebbe essere una “speranza”?", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot = "m", name = "avg_npc_1966_1#20$1", focus="m")]
+[name="Eloysius"]Speranza, problema… perché non potrebbe essere “entrambe le cose”?
+[charslot(slot = "m", name = "avg_npc_1966_1#1$1", focus="m")]
+[name="Eloysius"]Ma, da estranea alla faccenda, non dovrei continuare a dar retta alle chiacchiere.
+[name="Eloysius"]Ancora una volta, abbiate cura di voi, Dottore.
+[Dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="73_g18_ursuswarshipdeck_n",screenadapt="coverall", block=true)]
+[charslot(slot = "m", name = "avg_npc_2235_1#4$1", focus="m")]
+[delay(time=1)]
+[playMusic(key="$monastery_sad_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=0.5)]
+[charslot(slot = "m", name = "avg_npc_2235_1#4$1", focus="n")]
+[PlaySound(key="$d_avg_walk_stage")]
+[delay(time=1.5)]
+[charslot(slot = "m", name = "avg_npc_2235_1#4$1", focus="m")]
+[name="Anatoliy"]Detesto chi mi si apposta alle spalle di soppiatto.
+[Dialog]
+[charslot]
+[delay(time=0.3)]
+[charslot(slot = "m", name = "avg_npc_2246_1#8$1", duration=0.7)]
+[delay(time=1)]
+[charslot(slot = "m", name = "avg_npc_2246_1#8$1", focus="m")]
+[name="Hierda"]…Mi scusi.
+[charslot(slot = "m", name = "avg_npc_2235_1#1$1", focus="m")]
+[name="Anatoliy"]È stata mia madre a mandarti a farmi da balia, vero?
+[name="Anatoliy"]Ma guardati: un'infetta gracile. Non è una decisione ridicola? Va' a sapere, magari in caso di pericolo dovrò essere io a proteggere te.
+[charslot(slot = "m", name = "avg_npc_2246_1#2$1", focus="m")]
+[name="Hierda"]Se dovesse succedere, non si preoccupi per me.
+[charslot(slot = "m", name = "avg_npc_2235_1#1$1", focus="m")]
+[name="Anatoliy"]Hmph, ci mancherebbe!
+[name="Anatoliy"]Ma fino ad allora ti concedo di restarmi accanto.
+[charslot(slot = "m", name = "avg_npc_2246_1#2$1", focus="m")]
+[name="Hierda"]Quando partiamo?
+[charslot(slot = "m", name = "avg_npc_2235_1#9$1", focus="m")]
+[name="Anatoliy"]Lascia perdere. Ho delle domande: prima rispondimi.
+[name="Anatoliy"]Perché queste pietre non sono sparite dal mio corpo e dalla mia pelle, eppure non sento più dolore?
+[charslot(slot = "m", name = "avg_npc_2235_1#4$1", focus="m")]
+[name="Anatoliy"]All'improvviso non fa più male… Non è strano?
+[charslot(slot = "m", name = "avg_npc_2246_1#8$1", focus="m")]
+[name="Hierda"]Perché io mi sono limitata a lenire il dolore, a liberarci dall'angoscia continua della morte, e così a cancellarne la paura. All'inizio ci si sente storditi, sembra di non essere nella realtà…
+[charslot(slot = "m", name = "avg_npc_2235_1#9$1", focus="m")]
+[name="Anatoliy"]A quante persone hai concesso questa grazia?
+[charslot(slot = "m", name = "avg_npc_2246_1#1$1", focus="m")]
+[name="Hierda"]Innumerevoli.
+[charslot(slot = "m", name = "avg_npc_2235_1#1$1", focus="m")]
+[name="Anatoliy"]Cioè a tutti quelli che ti hanno chiesto aiuto.
+[charslot(slot = "m", name = "avg_npc_2246_1#2$1", focus="m")]
+[name="Hierda"]Cioè a tutti quelli che soffrono.
+[charslot(slot = "m", name = "avg_npc_2235_1#6$1", focus="m")]
+[name="Anatoliy"]Allora l'hanno visto tutti? Quel fiume dorato, sconfinato… Vuol dire che in realtà non sono speciale?
+[charslot(slot = "m", name = "avg_npc_2235_1#9$1", focus="m")]
+[name="Anatoliy"]Perché sei comparsa, dicendo di non poter curare l'oripatia, e poi mi hai tolto il dolore? Che cosa mi hai fatto vedere?
+[multiline(name="Anatoliy")]Dimmelo—
+[charslot(slot = "m", name = "avg_npc_2235_1#7$1", focus="m")]
+[PlaySound(key="$d_avg_clothmovement_heavy1", volume=0.8)]
+[CameraShake(duration=0.5, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[multiline(name="Anatoliy")]Dimmelo!
+[Dialog]
+[charslot]
+Il ragazzo si volta di scatto e afferra Hierda per le spalle esili. Stringe con tanta forza, come se bastasse questo per strapparle di bocca la risposta che vuole.
+Ma Hierda non capisce subito che cosa lo abbia agitato tanto all'improvviso.
+[charslot(slot = "m", name = "avg_npc_2246_1#2$1", focus="m")]
+[name="Hierda"]Come… dice?
+[charslot(slot = "m", name = "avg_npc_2235_1#6$1", focus="m")]
+[name="Anatoliy"]Il fiume dorato, immobile! Un fiume a perdita d'occhio: è quello che ho visto mentre mi guarivi!
+[charslot(slot = "m", name = "avg_npc_2246_1#2$1", focus="m")]
+[name="Hierda"]Lei ha visto—
+[charslot(slot = "m", name = "avg_npc_2235_1#4$1", focus="m")]
+[name="Anatoliy"]L'ho intravisto solo per un istante, ma proprio nel momento in cui ogni dolore del corpo mi abbandonava. Deve significare qualcosa.
+[name="Anatoliy"]Era quella la terra eterna di cui parli? Tutti hanno il diritto di andarci? Ma se è così…
+[name="Anatoliy"]Che differenza c'è tra questa cosiddetta terra eterna e la terra che abbiamo sotto i piedi?
+[charslot(slot = "m", name = "avg_npc_2246_1#1$1", focus="m")]
+[name="Hierda"]Non so con certezza che cosa abbia visto, ma se le dà pace, se non prova più paura né rancore, allora forse è quella la sua terra eterna.
+[name="Hierda"]Sono felice che l'abbia vista.
+[charslot(slot = "m", name = "avg_npc_2235_1#4$1", focus="m")]
+[name="Anatoliy"]…Averla vista non basta.
+[charslot(slot = "m", name = "avg_npc_2235_1#9$1", focus="m")]
+[name="Anatoliy"]Dimmi: come possiamo arrivarci?
+[Dialog]
+[charslot]
+[PlaySound(key="$d_avg_footsteps_flock", volume=0.6, loop=true, channel="f")]
+[StopSound(channel="f", fadetime=2)]
+[delay(time=1.5)]
+[name="Voce lontana"]—Giovane generale—
+[name="Voce lontana"]L'avete trovato?
+[name="Voce lontana"]Maledizione, dovevamo partire il prima possibile e all'ultimo momento sono spariti tutti e due—
+[name="Voce lontana"]…Forse sono di là? Tu, va' a vedere.
+[charslot(slot = "m", name = "avg_npc_2235_1#5$1", focus="m")]
+[name="Anatoliy"]Dimmelo…
+[charslot(slot = "m", name = "avg_npc_2246_1#1$1", focus="m")]
+[name="Hierda"]Mi sembra che qualcuno ci stia cercando.
+[name="Hierda"]Intanto mettiamoci in viaggio, va bene? Lungo la strada le racconterò tutto quello che vuole sapere.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[charslot]
+[Background(image="bg_black",screenadapt="coverall", block=true)]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[PlaySound(key="$d_avg_footstep_stonestep",volume=0.6,channel="step",loop=false)]
+[stopsound(channel="step",fadetime=3)]
+[PlaySound(key="$d_avg_walk_stage", volume=1,loop="false", channel="step2")]
+[stopsound(channel="step",fadetime=3)]
+[delay(time=2)]
+[name="Guardia premurosa"]—Ecco l'interno degli alloggi collettivi: la maggior parte dei suoi compagni è stata sistemata qui. Anche se siamo ai margini della città satellite, i servizi sono completi quanto quelli del centro.
+[name="Guardia premurosa"]Vuole entrare a dare un'occhiata?
+[name="Hierda"]Certo. Grazie per avermi fatto strada…
+[Dialog]
+[PlaySound(key="$dooropenquite", volume=1)]
+[Background(image="73_g3_exurbroom",screenadapt="coverall", fadetime=1.5,block=true)]
+[delay(time=1)]
+[charslot(slot = "m", name = "avg_npc_2259_1#1$1", focus="m")]
+[name="Vagabondo sorpreso"]Chi è—
+[name="Vagabondo sorpreso"]Signora Hierda?
+[charslot(slot = "m", name = "avg_npc_2246_1#3$1", focus="m")]
+[name="Hierda"]Zaya! Ci siete tutti?
+[charslot(slot = "m", name = "avg_npc_2260_1#1$1", focus="m")]
+[name="Vagabondo cordiale"]Quei soldati ci hanno spinti in questo palazzo, e chissà cosa ci aspettavamo… Invece, anche se sembra cadere a pezzi, c'è tutto quello che serve…
+[name="Vagabondo cordiale"]Non si preoccupi per noi!
+[charslot(slot = "m", name = "avg_npc_2246_1#1$1", focus="m")]
+[name="Hierda"]Come potrei non preoccuparmi?
+[name="Hierda"]In questi giorni non facevo che chiedermi dove foste, se soffriste il freddo. Ma ora vedo che va tutto bene, anzi, meglio di quanto immaginassi.
+[Dialog]
+Hierda si volta verso il soldato che l'ha accompagnata dentro.
+[charslot(slot = "m", name = "avg_npc_2246_1#9$1", focus="m")]
+[multiline(name="Hierda")]Signore, porga i miei ringraziamenti alla maresciallo.
+[charslot(slot = "m", name = "avg_npc_2246_1#1$1", focus="m")]
+[multiline(name="Hierda")]Le dica che le sono grata per aver accolto i miei compagni, e per aver dato loro un tetto che li ripari dal vento e dalla neve—
+[Dialog]
+[charslot]
+[PlaySound(key="$d_avg_runstop", volume=0.8)]
+[delay(time=1)]
+[charslot(slot = "m", name = "avg_npc_2235_1#3$1", duration=0.5)]
+[delay(time=0.7)]
+[charslot(slot = "m", name = "avg_npc_2235_1#3$1", focus="m")]
+[name="Anatoliy"]Invece di ringraziare lei, faresti meglio a ringraziare me.
+[charslot(slot = "m", name = "avg_npc_2246_1#1$1", focus="m")]
+[name="Hierda"]Ringrazio anche lei.
+[charslot(slot = "m", name = "avg_npc_2235_1#1$1", focus="m")]
+[name="Anatoliy"]…Non hai la minima idea del perché dovresti ringraziarmi, vero?
+[charslot(slot = "m", name = "avg_npc_2246_1#1$1", focus="m")]
+[name="Hierda"]Senza il suo permesso, non avrei potuto venire qui per prima cosa a trovare i miei compagni.
+[charslot(slot = "m", name = "avg_npc_2235_1#3$1", focus="m")]
+[name="Anatoliy"]Hmph. Giusto.
+[Dialog]
+[charslot]
+Anatoliy si guarda intorno, poi all'improvviso si china verso Hierda e abbassa la voce.
+[charslot(slot = "l", name = "avg_npc_2235_1#9$1", focus="l")]
+[charslot(slot = "r", name = "avg_npc_2246_1#1$1", focus="l")]
+[name="Anatoliy"]Quindi anche loro sono come me.
+[charslot(slot = "r", name = "avg_npc_2246_1#1$1", focus="r")]
+[name="Hierda"]Sì, siamo tutti uguali. Alla fine, in una felicità serena, giungeremo tutti alla stessa meta.
+[charslot(slot = "l", name = "avg_npc_2235_1#9$1", focus="l")]
+[name="Anatoliy"]La “terra eterna”?
+[charslot(slot = "r", name = "avg_npc_2246_1#9$1", focus="r")]
+[name="Hierda"]Esatto, la terra eterna. Proprio come gliel'ho descritta durante il viaggio.
+[charslot(slot = "l", name = "avg_npc_2235_1#4$1", focus="l")]
+[name="Anatoliy"]“Tutti tornano a un'unica pace”…
+[Dialog]
+[charslot]
+[charslot(slot = "m", name = "avg_npc_2260_1#1$1", focus="m")]
+[name="Vagabondo cordiale"]Signora Hierda, anche questo signore che è con lei è uno dei nostri?
+[Dialog]
+[charslot]
+D'istinto Hierda alza lo sguardo e guarda Anatoliy negli occhi.
+[Dialog]
+[charslot(slot = "l", name = "avg_npc_2235_1#4$1", focus="r")]
+[charslot(slot = "r", name = "avg_npc_2246_1#2$1", focus="r")]
+[name="Hierda"]Lui—
+[charslot(slot = "l", name = "avg_npc_2235_1#4$1", focus="l")]
+[name="Anatoliy"]…Hmph.
+[charslot(slot = "r", name = "avg_npc_2246_1#1$1", focus="r")]
+[name="Hierda"]Certo… certo che è uno dei nostri.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Background(image="73_g3_exurbroom",screenadapt="coverall", block=true)]
+[charslot(slot = "l", name = "avg_npc_2260_1#1$1")]
+[charslot(slot = "r", name = "avg_npc_2246_1#8$1")]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=1)]
+[charslot(slot = "r", name = "avg_npc_2246_1#8$1", focus="r")]
+[name="Hierda"]……
+[charslot(slot = "l", name = "avg_npc_2260_1#1$1", focus="l")]
+[name="Vagabondo cordiale"]Quando potremo andarcene di qui, signora?
+[charslot(slot = "r", name = "avg_npc_2246_1#2$1", focus="r")]
+[name="Hierda"]Come?
+[charslot(slot = "l", name = "avg_npc_2260_1#1$1", focus="l")]
+[name="Vagabondo cordiale"]Voglio dire, non possiamo restare qui per sempre, no? Qui c'è tutto quello che serve, ma là fuori ci sono tanti altri infetti che hanno bisogno del suo aiuto.
+[charslot(slot = "r", name = "avg_npc_2246_1#8$1", focus="r")]
+[name="Hierda"]Sì, certo che non resteremo qui per sempre, ma per ora…
+[Dialog]
+[charslot]
+Hierda alza lo sguardo verso la figura magra del ragazzo, di spalle nel corridoio. Le sembra di sentire ancora nelle narici il denso odore di sangue della sala di comando.
+Ripensa alle parole che le è capitato di sentire per caso sulla nave e, assorta, stringe le mani a pugno.
+[charslot(slot = "l", name = "avg_npc_2260_1#1$1", focus="r")]
+[charslot(slot = "r", name = "avg_npc_2246_1#2$1", focus="r")]
+[name="Hierda"]Adesso siamo tutti sotto il controllo dell'esercito di stanza qui, e il giovane generale non ci lascerà andare facilmente. E poi ho promesso a sua madre di badare a lui in questo periodo.
+[charslot(slot = "l", name = "avg_npc_2260_1#1$1", focus="l")]
+[name="Vagabondo cordiale"]Vuole dire che—
+[charslot(slot = "r", name = "avg_npc_2246_1#2$1", focus="r")]
+[name="Hierda"](Sottovoce) Finché non potremo andarcene in sicurezza, mi affido a te e a Zaya.
+[name="Hierda"](Sottovoce) Io devo tenere d'occhio questo… ragazzo, perché la sua indole impulsiva non finisca per ferire non solo lui, ma anche molte altre persone.
+[Dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="bg_black",screenadapt="coverall", block=true)]
+[delay(time=1)]
+[PlayMusic(intro="$mist_intro", key="$mist_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=0.5)]
+[name="？？？"]…Dovrebbe essere… qui…
+[name="？？？"]Nei giorni del blackout ho avvolto Nina in questo cappotto. Dev'esserci qualcosa che non va in questo cappotto, se le sono spuntate addosso quelle cose strane—
+[name="？？？"]Ma l'ho indossato solo per andare a lavare i vestiti di quei camici bianchi—
+[name="？？？"]……
+[name="？？？"]No, avrei dovuto bruciarlo e basta. Una volta bruciato non ci sarebbero stati problemi, come si fa con le cose contaminate dalla polvere di Originium…
+[name="？？？"]Ma questi puntini verdi luminosi non hanno niente a che vedere con la polvere di Originium—
+[Dialog]
+[playsound(key="$d_avg_button",volume=1)]
+[Background(image="49_g13_smallroom",screenadapt="coverall", fadetime=1,block=true)]
+[delay(time=1)]
+[charslot(slot = "m", name = "avg_npc_2228_1#4$1", focus="m")]
+[name="Operaio cordiale"]Ah, eccoti! Ti eri nascosta qui?
+[charslot(slot = "m", name = "avg_npc_2228_1#1$1", focus="m")]
+[name="Operaio cordiale"]Per domani ci sono ancora due posti per andare a lavare i panni, ci vieni? Se ci vieni, scrivo subito il tuo nome—
+[charslot(slot = "m", name = "avg_npc_2228_1#7$1", focus="m")]
+[name="Operaio cordiale"]Ehi, ma come ti sei conciata? Vai a lavorare alla fabbrica di prodotti di Originium? Ma non hanno chiuso tutte?
+[Dialog]
+[charslot]
+[delay(time=0.5)]
+[charslot(slot = "m", name = "avg_4225_tanya_1#1$2", duration=1)]
+[delay(time=1.5)]
+[charslot(slot = "m", name = "avg_4225_tanya_1#1$2", focus="m")]
+[name="？？？"]No… non ci vado…
+[name="？？？"]Nina è ancora all'ambulatorio, ho da fare.
+[charslot(slot = "m", name = "avg_npc_2228_1#6$1", focus="m")]
+[name="Operaio cordiale"]Ah, capisco, va bene. La salute della famiglia viene prima di tutto.
+[charslot(slot = "m", name = "avg_npc_2228_1#7$1", focus="m")]
+[name="Operaio cordiale"]Però, non è che ti sei ammalata anche tu? Prima, anche con mille cose da fare, riuscivi a fare tre lavori al giorno, e adesso ti lasci scappare un lavoro che rende bene. Strano davvero.
+[charslot(slot = "m", name = "avg_4225_tanya_1#1$2", focus="m")]
+[name="？？？"]…No…
+[name="？？？"]Devo andare. Poi ricordati di lavare più volte il cappotto che porti per fare il bucato, di pulirlo per bene, oppure—
+[name="？？？"]Oppure bruciarlo e basta…
+[charslot(slot = "m", name = "avg_npc_2228_1#7$1", focus="m")]
+[name="Operaio cordiale"]Cosa—
+[Dialog]
+[charslot(slot = "m", name = "avg_4225_tanya_1#1$2", focus="m")]
+[delay(time=0.2)]
+[PlaySound(key="$d_gen_walk_n",volume=0.6)]
+[charslot(duration=0.7)]
+[delay(time=1)]
+[charslot(slot = "m", name = "avg_npc_2228_1#7$1", focus="m")]
+[name="Operaio cordiale"]…Ehi, che vuol dire? Perché dovrei bruciare i vestiti?
+[name="Operaio cordiale"]Da quando in città gli infetti aumentano, quella lì è sempre più strana…
+[charslot(slot = "m", name = "avg_npc_2228_1#6$1", focus="m")]
+[name="Operaio cordiale"]Mah, comunque non sono affari miei.
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=2)]
+[charslot]
+[Image]

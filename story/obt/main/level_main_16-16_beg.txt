@@ -1,0 +1,892 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[playsound(key="$d_avg_snowstormflp", loop=true, channel="sw")]
+[Background(image="66_g11_abandonedsentry",screenadapt="coverall")]
+[bgeffect(name="$eb_lightsnow",layer=3)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=2)]
+[charslot(slot = "left", name = "avg_npc_1976_1#1$1",duration = 1)]
+[charslot(slot = "right", name = "avg_npc_1976_1#1$1",duration = 1)]
+[delay(time=2)]
+[charslot(slot = "l",focus="l")]
+[name="Soldato irrequieto"](Sbadiglia)
+[charslot(slot = "r",focus="r")]
+[name="Soldato prudente"]Sveglia, mancano ancora due ore al cambio.
+[charslot(slot = "l",focus="l")]
+[name="Soldato irrequieto"]*Parolaccia di Ursus*… Con tutto questo ghiaccio e questa neve, non si vede nemmeno un dilaniatore.
+[dialog]
+[charslot(slot = "r",focus="r")]
+[Delay(time=1)]
+[name="Soldato prudente"]Aspetta… hai sentito qualcosa?
+[charslot(slot = "l",focus="l")]
+[name="Soldato irrequieto"]Cosa—
+[dialog]
+[charslot(slot = "m", focus = "all")]
+[SoundVolume(volume=0.4, fadetime=1,channel="sw")]
+[playsound(key="$d_avg_arrowshot")]
+[playsound(key="$knifegore",channel="2",delay=0.5)]
+[delay(time=0.5)]
+[CameraShake(duration=0.3, xstrength=15, ystrength=15, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.2, r=1, g=0, b=0, fadetime=0.3, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5)]
+[delay(time=0.51)]
+[charslot(slot = "r",posfrom = "0,0", posto = "0,-60",duration = 0.5,afrom=1,ato=0)]
+[delay(time=0.3)]
+[CameraShake(duration=0.2, xstrength=5, ystrength=5, vibrato=10, randomness=90, fadeout=true, block=false)]
+[playsound(key="$bodyfalldown1")]
+[delay(time=1)]
+[charslot(slot = "m", focus = "n")]
+Il soldato si volta, sta per dire qualcosa, quando un dardo di balestra trapassa la testa del suo compagno.
+[charslot(slot = "l",focus="l")]
+[multiline(name="Soldato irrequieto")]Eh?
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[multiline(name="Soldato irrequieto")]Ah, aaah—!
+[dialog]
+[charslot]
+[playMusic(intro="$chernobog_intro",key="$chernobog_loop", volume=0.6)]
+[PlaySound(key="$d_avg_explosion_stone", volume=1)]
+[CameraShake(duration=1, xstrength=10, ystrength=10, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.8, r=1, g=1, b=1, fadetime=0.5, block=true)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot(slot="m",name="avg_npc_1969_1#1$1",duration=0.5)]
+[delay(time=1)]
+[name="Minatore entusiasta"]Rankin! Quelli di sotto li abbiamo sistemati tutti! Adesso saliamo!
+[charslot(slot="m",name="avg_npc_1963_1#5$1")]
+[name="Rankin"]Aspettate! Non siate avventati! Tornate indietro!
+[dialog]
+[charslot]
+[playsound(key="$alarmenter")]
+[Blocker(a=0.3, r=1,g=0.2,b=0.2, fadetime=0.7, block=true)]
+[Blocker(a=0, r=1,g=0.2,b=0.2, fadetime=0.7, block=true)]
+[playsound(key="$alarmenter")]
+[Blocker(a=0.3, r=1,g=0.2,b=0.2, fadetime=0.7, block=true)]
+[Blocker(a=0, r=0,g=0,b=0, fadetime=0.7, block=true)]
+I minatori si radunano ai piedi del posto di guardia, gli occhi inchiodati sulle luci d'allarme che lampeggiano sopra le loro teste.
+[charslot(slot="m",name="avg_npc_1963_1#5$1")]
+[name="Rankin"]Attenti agli attacchi dall'alto!
+[dialog]
+[charslot]
+[playsound(key="$d_avg_arrow_rain")]
+[Blocker(a=0.8, r=1, g=1, b=1, fadetime=0.3, block=true)]
+[charslot(slot="l",name="avg_npc_1969_1#1$1")]
+[charslot(slot="r",name="avg_npc_1969_1#1$1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=false)]
+[delay(time=0.3)]
+[playsound(key="$d_avg_bulletshtland",volume=0.8,channel="a1")]
+[charslot(slot ="l", action="shake", power=7, times=50, duration=0.3)]
+[delay(time=0.3)]
+[playsound(key="$d_avg_bulletshtland",volume=0.8,channel="a2")]
+[charslot(slot ="r", action="shake", power=7, times=50, duration=0.3)]
+[charslot(slot = "l",posfrom = "0,0", posto = "0,-60",duration = 0.5,afrom=1,ato=0)]
+[delay(time=0.3)]
+[charslot(slot = "r",posfrom = "0,0", posto = "0,-60",duration = 0.5,afrom=1,ato=0)]
+[CameraShake(duration=0.2, xstrength=5, ystrength=5, vibrato=10, randomness=90, fadeout=true, block=false)]
+[playsound(key="$bodyfalldown1")]
+[delay(time=0.3)]
+[CameraShake(duration=0.2, xstrength=5, ystrength=5, vibrato=10, randomness=90, fadeout=true, block=false)]
+[playsound(key="$bodyfalldown1",channel="d")]
+[name="Minatore A e minatore B"]Ngh! Ugh!
+[charslot]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[charslot(slot="m",name="avg_npc_1969_1#1$1")]
+[name="Minatore entusiasta"]Ci hanno scoperti! Stanno tirando su le scale!
+[charslot(slot="m",name="avg_npc_1963_1#10$1")]
+[name="Rankin"]Non ci resta che sfondare frontalmente.
+[name="Rankin"]Terza squadra, prendete tutto l'esplosivo e seguitemi. Il nostro unico obiettivo è sfondare il portone del posto di guardia.
+[name="Rankin"]Se cado, non fermatevi: prendete il mio posto e andate avanti.
+[name="Rankin"]Quarta e quinta squadra, continuate a tirare con le balestre e copriteci!
+[name="Rankin"]Tutti gli altri mantengano l'accerchiamento: non lasciate scappare neanche un soldato.
+[charslot]
+[charslot(slot = "left", name = "avg_npc_1970_1#1$1")]
+[charslot(slot = "right", name = "avg_npc_1969_1#1$1")]
+[name="Minatore C e minatore D"]Sì!
+[charslot]
+[charslot(slot="m",name="avg_npc_1963_1#5$1")]
+[name="Rankin"]Al mio ordine—
+[dialog]
+[charslot]
+[PlaySound(key="$d_avg_spotlightc")]
+[Blocker(a=0.2, r=1, g=1, b=1, fadetime=0.3, block=true)]
+[PlaySound(key="$d_avg_arrowshot", volume=1)]
+[delay(time=0.5)]
+[playsound(key="$d_avg_mgcbttlfld", loop=true, channel="bgs",volume=0)]
+[SoundVolume(volume=0.3, channel="bgs",fadetime=2)]
+[CameraShake(duration=2, xstrength=10, ystrength=10, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_avg_arrow_rain", volume=1,channel="2",delay=1)]
+I fasci dei riflettori colgono i loro movimenti, e subito dopo si abbatte su di loro una pioggia di colpi.
+Rankin continua ad avanzare schivando, per avvicinarsi il più possibile al posto di guardia; alza la balestra e prende la mira su quel riflettore letale sopra le loro teste.
+[dialog]
+[CameraShake(duration=0.3, xstrength=10, ystrength=10, vibrato=20, randomness=50, fadeout=true, block=false)]
+[PlaySound(key="$d_avg_USB_explode", volume=0.7)]
+[Blocker(a=0.1, r=1, g=0, b=0, fadetime=0.3, block=true)]
+[name="Rankin"]Argh—!
+[Dialog]
+[StopSound(channel="bgs", fadetime=1.5)]
+[PlaySound(key="$d_gen_heartbeat",channel="ht",loop=false, volume=0.8)]
+[stopsound(channel="ht",fadetime=2)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+All'improvviso Rankin sente una fitta alla fronte, e un velo rosso gli copre l'occhio sinistro.
+[playsound(key="$d_avg_tinnitus")]
+Il sangue gli cola lentamente dalla fronte; nella testa sente un ronzio.
+[dialog]
+[playsound(key="$d_avg_mgcbttlfld", loop=true, channel="bgs",volume=0)]
+[SoundVolume(volume=0.3, channel="bgs",fadetime=2)]
+[delay(time=1.5)]
+[name="Minatore preoccupato"]Rankin? Rankin!
+[name="Minatore risoluto"]Non possiamo ritirarci! Chi è rimasto venga con me, avanti!
+[name="Minatore irritato"]Cazzo, tanto ormai è morte da tutte e due le parti: se devo crepare, me ne porto dietro qualcuno!
+Le grida intorno a lui sembrano vicine e lontane insieme; sente i dardi di balestra conficcarsi nella carne, sente gente cadere intorno a sé, una dopo l'altra.
+Non può cadere. Non può cadere così vicino alla vittoria.
+[dialog]
+[bgeffect(name="$eb_scorchedearth",layer=1,y=-100)]
+[Background(image="66_g11_abandonedsentry",screenadapt="coverall")]
+[Blocker(a=0.2, r=1, g=1, b=1, fadetime=2, block=true)]
+[delay(time=1)]
+Con le ultime forze che gli restano ordina alle sue membra di muoversi; alza di nuovo la balestra, punta quel bagliore accecante lassù e preme il grilletto.
+[dialog]
+[playsound(key="$d_avg_arrow")]
+[playsound(key="$d_avg_glass_break",channel="2",delay=1)]
+[delay(time=1)]
+[SoundVolume(volume=0.2, fadetime=1,channel="bgs")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[delay(time=0.5)]
+[charslot(slot="m",name="avg_npc_1970_1#1$1",duration=0.5)]
+[delay(time=1)]
+[name="Minatrice calma"]Il loro fuoco si sta indebolendo! Presto, avanti!
+[name="Minatrice calma"]Adesso, pronti—
+[dialog]
+[charslot]
+[CameraShake(duration=1, xstrength=20, ystrength=20, vibrato=30, randomness=50, fadeout=true, block=false)]
+[playsound(key="$d_avg_explosion_stone",channel="x")]
+[playsound(key="$grenade_explosion",channel="c")]
+[Blocker(a=1, r=1, g=1, b=1, fadetime=0.5,block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1.5,block=true)]
+[charslot(slot="m",name="avg_npc_1969_1#1$1",duration=0.5)]
+[delay(time=1)]
+[name="Minatore risoluto"]Il portone è saltato! Tutti con me, alla carica!
+[charslot]
+[playsound(key="$d_avg_crwdcheerup")]
+[playsound(key="$d_avg_crwdcheerup",delay=0.1,channel="v")]
+Le voci dei minatori si fanno sempre più lontane; Rankin deve sforzarsi per stare al loro passo.
+E in una lotta per la vita e la morte, nessuno si accorge che c'è qualcosa che non va in lui.
+[dialog]
+[focusout(duration=1, type="bg", from=0, to=0.5, block=true)]
+[playsound(key="$d_avg_armyboots_walk", loop=true, channel="f")]
+[StopSound(channel="f", fadetime=0.7)]
+[CameraShake(duration=0.2, xstrength=3, ystrength=10, vibrato=10, randomness=50, fadeout=true, block=false)]
+[backgroundTween(yFrom=0,  yTo=-12, xScaleFrom=1, yScaleFrom=1, xScaleTo=1.03, yScaleTo=1.03, duration=0.5, block=true)]
+Appoggiandosi ai muri sventrati dalle esplosioni, sale verso l'alto, un passo alla volta.
+[focusout(duration=1.5, type="bg", from=0.5, to=0)]
+La coscienza ritorna a poco a poco, e il corpo sembra abituarsi lentamente al dolore.
+[playsound(key="$d_avg_armyboots_walk", loop=true, channel="f")]
+[StopSound(channel="f", fadetime=0.7)]
+[CameraShake(duration=0.2, xstrength=3, ystrength=10, vibrato=10, randomness=50, fadeout=true, block=false)]
+[backgroundTween(yFrom=-12,  yTo=-24, xScaleFrom=1.03, yScaleFrom=1.03, xScaleTo=1.06, yScaleTo=1.06, duration=0.5, block=false)]
+Scavalca un'infinità di corpi che fino a un attimo prima erano vivi. La scala a chiocciola sale fino all'uscita più in alto, dove quella piccola apertura incornicia la più bella aurora della notte polare di Ursus.
+Nello stordimento, ripensa alla miniera: anche quando risaliva con l'ascensore, guardava così l'unica luce sopra la sua testa.
+[dialog]
+[playsound(key="$d_avg_armyboots_walk", loop=true, channel="f")]
+[StopSound(channel="f", fadetime=0.7)]
+[CameraShake(duration=0.2, xstrength=3, ystrength=10, vibrato=10, randomness=50, fadeout=true, block=false)]
+[backgroundTween(yFrom=-24,  yTo=-36, xScaleFrom=1.06, yScaleFrom=1.06, xScaleTo=1.09, yScaleTo=1.09, duration=0.5, block=false)]
+[delay(time=1)]
+Superato l'ultimo gradino, si ritrova in mezzo all'aurora, sotto le stelle, di nuovo tra i suoi compagni.
+[dialog]
+[StopSound(channel="bgs", fadetime=2)]
+[delay(time=2)]
+[charslot(slot="m",name="avg_npc_1970_1#1$1")]
+[name="Minatrice calma"]Rankin, tutto bene?!
+[charslot(slot="m",name="avg_npc_1963_1#3$1")]
+[name="Rankin"]…Niente, sto bene.
+[charslot(slot = "m", focus = "n")]
+Rankin si asciuga il sangue che gli cola dalla fronte e guarda i fratelli e le sorelle intorno a lui.
+[charslot(slot="m",name="avg_npc_1963_1#1$1")]
+[name="Rankin"]Siamo rimasti la metà…
+[charslot(slot="m",name="avg_npc_1969_1#1$1")]
+[name="Minatore risoluto"]…Ma ce l'abbiamo fatta.
+[charslot(slot="m",name="avg_npc_1963_1#1$1")]
+[name="Rankin"]Ce l'abbiamo fatta…
+[charslot]
+Lontano, dalla parte di Grypherburg, l'orizzonte è ancora nascosto da fitte file di conifere, e l'immensa distesa di ghiaccio sembra deridere la sfida che hanno lanciato.
+[charslot(slot="m",name="avg_npc_1963_1#2$1")]
+[name="Rankin"]Siamo risaliti dalle miniere buie fino in superficie, e adesso siamo in piedi su un posto di guardia dell'Armata.
+[name="Rankin"]Ora attraverseremo il lago gelato, passeremo i boschi, e pianteremo la nostra bandiera in molti altri posti.
+[charslot(slot = "m", focus = "n")]
+Lo sguardo di Rankin arde come una torcia: vuole trasmettere la sua fede a ognuno di loro.
+Anche sui volti di tutti si legge la gioia della vittoria: hanno aspettato questo giorno troppo, troppo a lungo.
+[charslot(slot="m",name="avg_npc_1963_1#2$1")]
+[name="Rankin"]Finalmente, Nikto—
+[charslot(slot = "m", focus = "n")]
+Rankin si gira d'istinto, ma accanto a sé non vede quella figura familiare.
+[charslot(slot="m",name="avg_npc_1963_1#6$1")]
+[name="Rankin"]…Nikto?
+[stopmusic(fadetime=2)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[bgeffect]
+[bgeffect(name="$eb_lightsnow",layer=3)]
+[delay(time=1)]
+[Background(image="66_g8_farnorthtundra_aurora",screenadapt="coverall")]
+[playsound(key="$d_avg_snowrun")]
+[CameraShake(duration=-1, xstrength=1, ystrength=2, vibrato=5, randomness=50, fadeout=true, block=false)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[playMusic(intro="$loneliness_intro",key="$loneliness_loop", volume=0.6)]
+[name="Nikto"]Hah… hah…
+Al primo dardo di balestra, sono scappato.
+Avere paura non è una vergogna: solo i più stupidi tra gli stupidi non conoscono la paura.
+Rankin è un pazzo, e lo è anche chi lo segue.
+Volevo tirarli fuori dai guai, ma se proprio vogliono andare a farsi ammazzare, che vadano pure.
+Ma io non posso ancora morire.
+Da ciabattino a precettore, e poi figlio adottivo di un conte: non ho fatto tutta questa strada per buttare via la vita in un posto del genere.
+Da morti, non resta più niente.
+Devo trovare il modo di sopravvivere.
+[dialog]
+[CameraShake(duration=1, xstrength=1, ystrength=1, vibrato=10, randomness=50, fadeout=true, block=false)]
+[delay(time=1)]
+[playsound(key="$d_avg_snowbootwalk")]
+[delay(time=0.5)]
+[charslot(slot="m",name="avg_npc_1967_1#1$1",duration=1)]
+[delay(time=1.5)]
+[name="Nikto"]Più avanti… più avanti c'è Volgrad…
+[name="Nikto"]…Ricomincia da capo, Nikto.
+[dialog]
+[charslot]
+[playsound(key="$d_avg_shipwhistle")]
+[delay(time=2)]
+[charslot(slot="m",name="avg_npc_1967_1#4$1")]
+[name="Nikto"]*Parolaccia di Ursus*…
+[name="Nikto"]Quello… che diavolo è quello…
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[delay(time=1)]
+[Background(image="66_g11_abandonedsentry",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[charslot(slot="m",name="avg_npc_1969_1#1$1")]
+[name="Minatore risoluto"]Ah, giusto, le torce!
+[name="Minatore risoluto"]Dobbiamo accendere le torce, per far sapere agli altri che ce l'abbiamo fatta! Così ci raggiungono!
+[charslot(slot="m",name="avg_npc_1963_1#1$1")]
+[name="Rankin"]Sì… giusto.
+[name="Rankin"]Accendete il fuoco.
+[dialog]
+[playsound(key="$d_avg_cndlbrn")]
+[charslot(duratio=0.5)]
+[delay(time=1.5)]
+[playsound(key="$d_avg_shipwhistle",volume=0.5)]
+[delay(time=1.5)]
+Da lontano giunge un suono sordo e cupo, che rimbomba su tutte le distese ghiacciate e fa tremare i timpani e il cuore di ognuno.
+[charslot(slot="m",name="avg_npc_1970_1#1$1")]
+[name="Minatrice calma"]Cos'è questo rumore?!
+[charslot(slot="m",name="avg_npc_1969_1#1$1")]
+[name="Minatore risoluto"]G-guardate laggiù…!
+[stopmusic(fadetime=2)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[delay(time=1)]
+[Background]
+[Image(image="66_i14",screenadapt="coverall",x=-250, y=100, xScale=1.4, yScale=1.4)]
+[ImageTween( yFrom=100, yTo=50, duration=10)]
+[bgeffect(name="$eb_blizzard",layer=3)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[delay(time=1)]
+[playMusic(intro="$shatterpoint_intro",key="$shatterpoint_loop", volume=0.6)]
+Tutti si voltano dove indica il minatore: un'immensa nave da guerra veloce sta emergendo lentamente dall'orizzonte, così enorme che quasi non si capisce se sia una nave o una gigantesca città mobile.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background]
+[Image(image="66_i14",  screenadapt="coverall",x=130, y=-50, xScale=1.2, yScale=1.2)]
+[ImageTween( xFrom=130, xTo=80, duration=10)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=2)]
+La foresta di conifere di poco prima viene spazzata via come nuvole al vento, e le stelle scompaiono dietro un bagliore rosso.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background]
+[Image(image="66_i14",  screenadapt="coverall", xScale=1.1, yScale=1.1)]
+[ImageTween(duration=15,xScaleFrom=1.1, yScaleFrom=1.1, xScaleTo=1, yScaleTo=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=2)]
+Neve e tronchi d'albero vengono scagliati in aria tutti insieme: in quell'istante non c'è più alcuna differenza tra loro, tutto viene fatto a pezzi e sollevato.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[image]
+[delay(time=1)]
+[bgeffect]
+[playsound(key="$d_avg_armywalking", loop=true, channel="a")]
+[delay(time=0.9)]
+[Image(image="66_i12",screenadapt="coverall", xScale=1.2, yScale=1.2)]
+[curtain(direction = 2,fillfrom = 0.01,fillto = 0.65,block=true)]
+[curtain(direction = 6,fillfrom = 0.01,fillto = 0.05,block=true)]
+[CameraShake(duration=0.3, xstrength=5, ystrength=10, vibrato=15, randomness=50, fadeout=true, block=false)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[delay(time=0.3)]
+[Image(fadetime=0.5, block=true)]
+[delay(time=0.4)]
+[curtain(direction = 2,fillfrom = 0.01,fillto = 0.05,block=true)]
+[curtain(direction = 6,fillfrom = 0.01,fillto = 0.65,block=true)]
+[CameraShake(duration=0.3, xstrength=5, ystrength=10, vibrato=15, randomness=50, fadeout=true, block=false)]
+[Image(image="66_i12",screenadapt="coverall", xScale=1.2, yScale=1.2,fadetime=0.5, block=true)]
+[delay(time=0.4)]
+[Image(fadetime=0.5, block=true)]
+[delay(time=0.5)]
+[curtain(direction = 2,fillfrom = 0.01,fillto = 0.2,block=true)]
+[curtain(direction = 6,fillfrom = 0.01,fillto = 0.2,block=true)]
+[CameraShake(duration=0.3, xstrength=5, ystrength=10, vibrato=15, randomness=50, fadeout=true, block=false)]
+[Image(image="66_i12",screenadapt="coverall", xScale=1.2, yScale=1.2,fadetime=0.5, block=false)]
+[ImageTween(duration=20,xScaleFrom=1.2, yScaleFrom=1.2, xScaleTo=1, yScaleTo=1)]
+[delay(time=0.8)]
+[CameraShake(duration=0.3, xstrength=5, ystrength=10, vibrato=15, randomness=50, fadeout=true, block=false)]
+[curtain(direction = 2,fillfrom = 0.2,fillto = 0,fadetime=0.5)]
+[curtain(direction = 6,fillfrom = 0.2,fillto = 0,block=true,fadetime=0.5)]
+[delay(time=2)]
+Solo adesso…
+…capiscono che cosa hanno di fronte.
+Ursus.
+Questa è Ursus.
+[Dialog]
+[StopSound(channel="a", fadetime=2)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[image]
+[bgeffect(name="$eb_blizzard",layer=3)]
+[charslot(slot="m",name="avg_npc_1963_1#7$1")]
+[Background(image="66_g11_abandonedsentry",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[name="Rankin"]Allora…
+[charslot(slot="m",name="avg_npc_1963_1#8$1")]
+[name="Rankin"]Heh, ecco come stanno le cose…
+[dialog]
+[delay(time=1.5)]
+[PlaySound(key="$d_avg_explosion_stone", volume=1)]
+[CameraShake(duration=2, xstrength=10, ystrength=10, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.8, r=1, g=1, b=1, fadetime=0.5, block=true)]
+[stopmusic(fadetime=2)]
+[StopSound(channel="sw", fadetime=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[bgeffect]
+[delay(time=3)]
+[Background(image="66_g15_ursusvillage_ruins",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[CameraShake(duration=0.3, xstrength=15, ystrength=15, vibrato=30, randomness=50, fadeout=true, block=false)]
+[charslot(slot="m",name="avg_npc_1730_1#2$1")]
+[name="Raidian"]——！
+[charslot(slot="m",name="avg_1037_amiya3_1#5$1")]
+[name="Amiya"]Raidian……？
+[playMusic(intro="$batmeeting_intro",key="$batmeeting_loop", volume=0.6)]
+[charslot(slot="m",name="avg_npc_1730_1#2$1")]
+[name="Raidian"]Ho appena ricevuto un messaggio su un canale pubblico.
+[name="Raidian"]Dice che le vene di Ursus si stanno esaurendo ovunque…
+[name="Raidian"]Le Armate vogliono insabbiare del tutto la notizia, e almeno un esercito è già arrivato nel lontano nord…!
+[charslot(slot="m",name="avg_1037_amiya3_1#6$1")]
+[name="Amiya"]……！
+[name="Amiya"]Questo messaggio l'ha mandato il gruppo del Dottore?
+[charslot(slot="m",name="avg_npc_1730_1#2$1")]
+[name="Raidian"]Non ne sono sicura, ma è molto probabile. È un avvertimento del Dottore per noi.
+[charslot(slot="m",name="avg_1037_amiya3_1#6$1")]
+[name="Amiya"]L'esaurimento delle vene… Possibile che…
+[name="Amiya"]Però non capisco: Ursus vuole insabbiare del tutto questa notizia? Vogliono forse eliminare chiunque, nel lontano nord, ne sia al corrente?!
+[charslot(slot="m",name="avg_npc_1966_1#4$1")]
+[name="Eloysius"]…Lo sapevo.
+[charslot(slot="m",name="avg_npc_1966_1#5$1")]
+[name="Eloysius"]Le voci sull'esaurimento delle vene erano vere… Allora tutte le anomalie che si sono verificate nel lontano nord avevano una spiegazione: è questo che hanno sempre cercato di nascondere!
+[charslot(slot="m",name="avg_npc_1730_1#5$1")]
+[name="Raidian"]Sembra quasi che te lo aspettassi?
+[charslot(slot="m",name="avg_npc_1966_1#4$1")]
+[name="Eloysius"]Fino a un attimo fa era soltanto l'ipotesi più pessimistica.
+[name="Eloysius"]Ma adesso ho motivo di credere che la notizia sia vera, e non dubito affatto che una parte delle Armate sia capace di una cosa del genere…
+[name="Eloysius"]In questo momento non c'è posto più pericoloso del lontano nord in tutta la terra: dobbiamo andarcene subito.
+[charslot(slot="m",name="avg_1037_amiya3_1#6$1")]
+[name="Amiya"]Ma non siamo ancora riusciti a metterci in contatto con il Dottore—
+[charslot(slot="m",name="avg_npc_1966_1#4$1")]
+[name="Eloysius"]Però abbiamo ricevuto il loro avvertimento: vuol dire che, almeno quanto a informazioni, si trovano in una posizione di vantaggio rispetto a noi.
+[name="Eloysius"]E poi, se tornassimo indietro adesso, non è nemmeno detto che riusciremmo a trovarli: perderemmo solo tempo.
+[charslot(slot="m",name="avg_npc_1730_1#2$1")]
+[name="Raidian"]Amiya, Mon3tr può proteggere il Dottore. E rispetto al grosso del gruppo, è persino più difficile che diventino un bersaglio.
+[name="Raidian"]Però, “sergente” Eloysius, se le Armate sono qui per insabbiare la notizia per conto di Ursus, come possiamo fidarci di te quando dici che Grypherburg è un posto sicuro?
+[charslot(slot="m",name="avg_npc_1966_1#4$1")]
+[name="Eloysius"]Non vi fidate ancora di me.
+[charslot(slot="m",name="avg_1037_amiya3_1#6$1")]
+[name="Amiya"]…Dobbiamo davvero essere sicuri che…
+[charslot(slot="m",name="avg_npc_1966_1#2$1")]
+[name="Eloysius"]……
+[charslot(slot="m",name="avg_npc_1966_1#3$1")]
+[name="Eloysius"]“Kal'tsit”.
+[charslot(slot="m",name="avg_1037_amiya3_1#5$1")]
+[name="Amiya"]——！
+[charslot(slot="m",name="avg_npc_1730_1#2$1")]
+[name="Raidian"]……
+[charslot(slot="m",name="avg_npc_1966_1#10$1")]
+[name="Eloysius"]Non molto tempo fa, Ursus è tornata a interessarsi a questo nome. Le tracce che questa misteriosa signora ha lasciato in Ursus, e anzi in tutta la terra, sono troppo bizzarre.
+[name="Eloysius"]Per Ursus, le informazioni che la riguardano sono ormai quasi segreto di Stato, ed è proprio per questo che c'è chi spera che lei possa dare una risposta ad alcuni dei problemi che Ursus si trova ad affrontare oggi.
+[charslot(slot="m",name="avg_1037_amiya3_1#6$1")]
+[name="Amiya"]Chi è lei, davvero…? Qual è il suo ruolo?
+[charslot(slot="m",name="avg_npc_1966_1#4$1")]
+[name="Eloysius"]Allora lasciate che mi presenti di nuovo…
+[name="Eloysius"]Eloysius Vasilyevna Gorchekova, tenente del Battaglione della Corona della Guardia dell'Impero di Ursus. Tra i miei superiori… c'è il presidente Witte.
+[name="Eloysius"]Sono venuta nel lontano nord con due incarichi: indagare sugli infetti mutati del distretto minerario centrale e sulle anomalie collegate, e…
+[name="Eloysius"]…mettermi in contatto con Rhodes Island.
+[charslot(slot="m",name="avg_1037_amiya3_1#6$1")]
+[name="Amiya"]……
+[charslot(slot="m",name="avg_npc_1966_1#4$1")]
+[name="Eloysius"]Lo so, è una sincerità tardiva, e devo ammettere che avevo pensato di tenere questo segreto fino all'ultimo.
+[name="Eloysius"]Che ci crediate o no, se avessi avuto intenzioni ostili sareste finiti in cella già a Bresk.
+[charslot(slot="m",name="avg_1037_amiya3_1#6$1")]
+[name="Amiya"]Rhodes Island non ama questo genere di collaborazione, ma posso comunque capire la sua posizione.
+[name="Amiya"]Mettiamo da parte le divergenze, per ora… Signorina Eloysius, qual è il piano di evacuazione che ha preparato?
+[charslot(slot="m",name="avg_npc_1966_1#4$1")]
+[name="Eloysius"]Sulla sponda sud-occidentale del lago Neva, a circa dieci chilometri da qui, ci sono dei veicoli che ho fatto preparare in anticipo.
+[name="Eloysius"]Non sono moltissimi, ma dovrebbero bastare a portare via tutti quelli che sono qui.
+[name="Eloysius"]Posso prima nascondere tutti in un villaggio fuori Grypherburg, e poi trovare il modo di farvi entrare in città sotto la protezione di Grypherburg.
+[charslot(slot="m",name="avg_1037_amiya3_1#6$1")]
+[name="Amiya"]La signora Mantra dice che qui sono ancora tutti sotto l'influsso del folle santo: prima dobbiamo liberarli dal suo controllo.
+[charslot(slot="m",name="avg_npc_1966_1#4$1")]
+[name="Eloysius"]…È riuscita a scovare il folle santo, ma non sa come risolvere la cosa?
+[charslot(slot="m",name="avg_npc_1966_1#5$1")]
+[name="Eloysius"]Signorina Amiya, non ho nessuna intenzione di restare a guardare mentre si consuma una tragedia, ma non dimentico nemmeno la mia missione. Devo assicurarmi che almeno uno di noi riporti la notizia a Grypherburg, vivo.
+[name="Eloysius"]Se vi ostinate a voler proteggere tutti e portarli via insieme…
+[name="Eloysius"]…vi aspetterò al massimo un'ora.
+[stopmusic(fadetime=2)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[PlaySound(key="$d_gen_transmissionget")]
+[delay(time=1.5)]
+[name="Mantra"]Ricevuto, farò in fretta.
+[name="Mantra"]Credo di aver trovato il punto debole.
+Mantra proietta con cura la propria percezione in ogni angolo del luogo.
+Mentre quasi tutti i pensieri sono sprofondati in un torpore immobile, lei coglie una minuscola differenza.
+[Dialog]
+[charslot]
+[delay(time=1)]
+[Background(image="bg_ibindoor",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[playMusic(intro="$distressed_intro",key="$distressed_loop", volume=0.6)]
+[charslot(slot="m",name="avg_4207_branch_1#9$1",duration=1.5)]
+[delay(time=2)]
+[name="Vetochki"]…Nonna…
+[name="Vetochki"]Andiamo… via? Lontano, da qui, va bene?
+[name="Vetochki"]Se voi, vi alzate, tutti… verranno, con voi.
+[name="Vetochki"]Andiamo, a sud, a Grypherburg, o… dovunque. Basta che non sia…
+[name="Vetochki"]…qui.
+[name="Vetochki"]…Va bene?
+[charslot(slot = "m", focus = "n")]
+Vetochki mette un ginocchio a terra davanti alla figura evanescente che crede sua nonna. Le prende le mani, che agli occhi di Mantra non esistono, e vi preme forte contro la guancia.
+Solo quando vede una lacrima rigare il viso della ragazza, Mantra si rende conto di quanto sia agghiacciante quella fiducia: anche senza ricevere alcuna risposta, la ragazza continua a farlo.
+[charslot]
+[charslot(slot="m",name="avg_4204_mantra_1#1$1")]
+[name="Mantra"]……
+[charslot(slot = "m", focus = "n")]
+Mantra ripensa alle parole che Raidian le ha detto poco fa.
+“I genitori di Vetochki sono stati condannati a morte per aver organizzato uno sciopero; la nonna è l'unica famiglia che le resta.”
+“A quanto pare, nel distretto minerario tutti conoscevano Nadia, persino le guardie.”
+“Si rivolgevano a lei più spesso che alla squadra medica itinerante. Cercavano conforto quando stavano male, consiglio quando avevano il cuore a pezzi, e alla fine trovavano tutti, nelle sue parole, una strana pace.”
+“…Avrei dovuto accorgermi prima che c'era qualcosa che non andava. Pensavo davvero che fosse solo un'anziana molto stimata.”
+[charslot]
+[charslot(slot="m",name="avg_4207_branch_1#9$1")]
+[name="Vetochki"]Nonna, vi prego…
+[charslot(slot="m",name="avg_4204_mantra_1#3$1")]
+[name="Mantra"]……
+[charslot(slot = "m", focus = "n")]
+Mantra osserva la ragazza davanti a sé, e lascia che la propria voce affiori lentamente nella sua mente.
+[Dialog]
+[MusicVolume(volume=0.4, fadetime=3)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="bg_black",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+Lei pensa che qui possiate trovare la pace.
+Dopo che ogni speranza è svanita.
+[charslot]
+[name="Vetochki"]Chi—
+Vetochki.
+[Dialog]
+[charslot]
+[charslot(slot="m",name="avg_4204_mantra_1#1$1",duration=1,glitch=true)]
+[delay(time=2)]
+[charslot(slot = "m", focus = "n")]
+Vetochki si volta, e vede soltanto la Phidia in piedi alle sue spalle.
+[name="Vetochki"]Le-lei, sa, come mi chiamo? Ma io non gliel'ho… mai detto…
+[charslot(slot="m",name="avg_4204_mantra_1#10$1",glitch=true)]
+[name="Mantra"]Almeno qui, dovresti riuscire a esprimerti con chiarezza.
+[name="Mantra"]E invece parli come sempre: vuol dire che l'influsso che hai subito non è profondo…
+[charslot(slot="m",name="avg_4204_mantra_1#1$1",glitch=true)]
+[name="Mantra"]Forse puoi ancora svegliarti.
+[charslot(slot = "m", focus = "n")]
+[name="Vetochki"]Cosa?
+[charslot(slot="m",name="avg_4204_mantra_1#1$1",glitch=true)]
+[name="Mantra"]Nadia è una tua parente?
+[charslot(slot = "m", focus = "n")]
+[name="Vetochki"]Sì, lei è… mia nonna.
+[name="Vetochki"]E anche, la mia, unica famiglia.
+[charslot(slot="m",name="avg_4204_mantra_1#2$1",glitch=true)]
+[name="Mantra"]Ne sei sicura?
+[charslot(slot = "m", focus = "n")]
+[name="Vetochki"]Lei è, mia nonna, certo, che ne sono sicura.
+[charslot(slot="m",name="avg_4204_mantra_1#1$1",glitch=true)]
+[name="Mantra"]Quindi tua nonna chiederebbe a tutti di sopportare il dolore.
+[name="Mantra"]Così che non abbiano più voglia di vivere, ma che non scelgano nemmeno di morire per mettere fine al dolore.
+[charslot(slot = "m", focus = "n")]
+[name="Vetochki"]No, non è vero— La nonna non l'ha fatto!
+[name="Vetochki"]Lei è solo, stanca. Come tutti… tutti sono solo, stanchi.
+[name="Vetochki"]Noi vogliamo vivere. Certo che vogliamo! Ma c'è sempre qualcuno, che non ce lo permette…
+[name="Vetochki"]C'è sempre qualcuno…
+[charslot(slot="m",name="avg_4204_mantra_1#1$1",glitch=true)]
+[name="Mantra"]Chi?
+[charslot(slot = "m", focus = "n")]
+[name="Vetochki"]Il, il Corpo di vigilanza.
+[charslot(slot="m",name="avg_4204_mantra_1#1$1",glitch=true)]
+[name="Mantra"]Il Corpo di vigilanza l'avete respinto.
+[charslot(slot = "m", focus = "n")]
+[name="Vetochki"]Ci sono ancora, le guardie e… quelli, dell'istituto.
+[charslot(slot="m",name="avg_4204_mantra_1#1$1",glitch=true)]
+[name="Mantra"]Neanche loro sono qui.
+[charslot(slot = "m", focus = "n")]
+[name="Vetochki"]Io, io—
+[charslot(slot="m",name="avg_4204_mantra_1#1$1",glitch=true)]
+[name="Mantra"]Chi altro non vi permette di vivere?
+[charslot(slot = "m", focus = "n")]
+[name="Vetochki"]Il mostro… tutto nero…
+[name="Vetochki"]E poi… e poi…
+[name="Vetochki"]Strano… Non mi ricordo… Non mi viene in mente.
+[charslot(slot="m",name="avg_4204_mantra_1#4$1",glitch=true)]
+[name="Mantra"]Te lo chiedo di nuovo.
+[name="Mantra"]La persona a cui stringi le mani è una tua parente?
+[charslot(slot = "m", focus = "n")]
+[name="Vetochki"]——？
+[Dialog]
+[MusicVolume(volume=0.6, fadetime=3)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[playsound(key="$d_avg_messageconverge_loop", loop=true, channel="my",volume=0)]
+[SoundVolume(volume=0.8, channel="my",fadetime=2)]
+[bgeffect(name="$eb_originiumcast_mantra",layer=1)]
+[Background(image="bg_black",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[name="Mantra"]Voltati, Vetochki.
+[charslot]
+Vetochki non vuole voltarsi. Finché non si gira, quelle mani fredde e rinsecchite che stringe forte resteranno per sempre come le ricorda.
+[name="Mantra"]Dimmi. Che cosa vedi?
+Non voltarti. Non voltarti. Non voltarti.
+Continua a ripeterselo.
+Ma alla fine si volta.
+[Dialog]
+[StopSound(channel="my", fadetime=2)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[bgeffect]
+[avgdisplay(id = "1", style = "bgeffect", name = "$eb_originiumcast_mantra", slot = "bgover", layer = 2)]
+[charslot(slot="m",name="avg_npc_1964_1#1$1",focus="n")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+La nonna è davanti a lei. La nonna che canta la ninna nanna.
+[name="Vetochki"]Vedo… nonna Nadia.
+[name="Mantra"]No. Guarda bene.
+La nonna è davanti a lei. La nonna con le mani fredde.
+[name="Vetochki"]Io… io…
+[dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[bgeffect]
+[avgdisplay(id = "1")]
+[Image(image="66_i09",screenadapt="coverall",xScale=1.5, yScale=1.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[name="Mantra"]E adesso, cosa vedi?
+[name="Vetochki"]Vedo… un cerchio. E vedo anche—
+[dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[image]
+[Background(image="66_g4_miningarea_polluted",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Image(image="66_i01",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Image(image="66_i08_1",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[name="Vetochki"]—il rosso.
+Vetochki scuote la testa senza sosta.
+[name="Vetochki"]Perché…
+[name="Vetochki"]…sempre il rosso?
+[dialog]
+[Image(image="66_i08_2",screenadapt="coverall",fadetime=5)]
+[focusout(duration=5, type="cg", from=0, to=1)]
+[Blocker(a=0.5, r=0.9, g=0, b=0, fadetime=5, block=true)]
+La nonna seduta, la nonna in piedi, la nonna dai colori cangianti e inquietanti.
+[dialog]
+[curtain(direction = 0,fillfrom = 0.1,fillto = 0.2, fadetime=3,grad=true)]
+[curtain(direction = 4,fillfrom = 0.1,fillto = 0.2, fadetime=3,grad=true)]
+[Blocker(a=1, r=0.9, g=0, b=0, fadetime=3, block=true)]
+La nonna che ha deciso che ormai poteva morire, riversa in una pozza di sangue.
+[stopmusic(fadetime=2)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[image]
+[focusout(duration=0, type="cg", from=0, to=0)]
+[curtain]
+[CameraEffect(effect="Grayscale", fadetime=0, keep=true, initamount=0, amount=0.7, block=true)]
+[delay(time=1)]
+[Background(image="66_g3_miningarea",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[playMusic(intro="$storyendjp_intro",key="$storyendjp_loop", volume=0.6)]
+[charslot(slot="m",name="avg_npc_175",duration=1)]
+[delay(time=2)]
+[name="Donna pignola"]Brr, che tempo da cani c'è in Ursus, si gela! Altro che autunno…
+[name="Donna pignola"]Un ricevimento all'aperto, senza un prato, senza tavoli da picnic? Me lo dica lei: ci ha invitati fin qui per ammirare che cosa, esattamente?
+[dialog]
+[charslot]
+[charslot(slot="m",name="avg_npc_177",duration=1)]
+[delay(time=2)]
+[name="Uomo servizievole"]Uno spettacolo che a Kazimierz non ti puoi comprare a nessun prezzo. Aspetta e vedrai.
+[charslot(slot="m",name="avg_npc_175")]
+[name="Donna pignola"]Hmph, sarà la solita messinscena di vita e di morte. Con quei minatori che abbiamo visto per strada? Tutti timorosi e impacciati: temo che come spettacolo non valgano nemmeno la metà dei tornei cavallereschi.
+[charslot(slot="m",name="avg_npc_177")]
+[name="Uomo servizievole"]I tornei cavallereschi ci sono tutti gli anni, e tutti gli anni li vediamo. Ma sotto il governo di questa granduchessa, a Breskenoy non si emette una condanna a morte da più di dieci anni! Stavolta possiamo dire di averne vista una.
+[charslot(slot="m",name="avg_npc_175")]
+[name="Donna pignola"]Una condanna a morte? E per chi?
+[charslot(slot="m",name="avg_npc_177")]
+[name="Uomo servizievole"]Una coppia di minatori che tramava per organizzare uno sciopero degli infetti. Sono stati colti sul fatto, mentre davano il via alla rivolta.
+[charslot(slot="m",name="avg_npc_175")]
+[name="Donna pignola"]Oh, ma è davvero…
+[charslot(slot="m",name="avg_npc_177")]
+[name="Uomo servizievole"]Eh già, un caso gravissimo. Dicono che la granduchessa abbia persino versato qualche lacrima mentre firmava la condanna a morte.
+[name="Uomo servizievole"]Però qui gli infetti non sono mai stati giustiziati in modo umano: non ci sono precedenti. Fare due passi e buttarli dritti nella palude, certo, si potrebbe, ma non sarebbe uno spreco, con una condanna a morte così rara?
+[name="Uomo servizievole"]Ed eccoci qui.
+[name="Uomo servizievole"]Secondo la procedura, si comincia con la fustigazione; pare che noi ospiti, che abbiamo pagato il biglietto, possiamo persino scegliere la frusta: con o senza lame, intinta o no nell'acqua salata…
+[charslot(slot="m",name="avg_npc_175")]
+[name="Donna pignola"]E se esagerano con la forza, e quelli muoiono all'improvviso, e la roccia che hanno addosso ci esplode davanti? Questo vestito me lo sono fatto fare apposta per il viaggio.
+[charslot(slot="m",name="avg_npc_177")]
+[name="Uomo servizievole"]Nessun pericolo! L'infezione non è ancora così avanzata: se non avessero combinato guai, avrebbero avuto ancora parecchi anni prima di morire di malattia.
+[name="Uomo servizievole"]Quanto al ricevimento e al picnic di cui parlavi, ci sarà tutto quello che serve. Lo vedrai tra poco.
+[name="Uomo servizievole"]Adesso andiamo a scaldarci un po' vicino al fuoco.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[charslot(slot="l",name="avg_npc_1973_1#1$1",duration=1)]
+[delay(time=2)]
+[name="Guardia spazientita"]Respirano ancora?
+[dialog]
+[charslot(slot="r",name="avg_npc_1972_1#1$1",duration=1)]
+[delay(time=2)]
+[charslot(slot = "m", focus = "r")]
+[name="Guardia in servizio"]La, la donna continua a dire cose sovversive…
+[charslot(slot = "m", focus = "l")]
+[name="Guardia spazientita"]L'uomo è già morto?
+[charslot(slot = "m", focus = "r")]
+[name="Guardia in servizio"]La lingua gliel'abbiamo tagliata ieri.
+[charslot(slot = "m", focus = "l")]
+[name="Guardia spazientita"]E perché alla donna no?
+[charslot(slot = "m", focus = "r")]
+[name="Guardia in servizio"]Gli ospiti di ieri, non, non hanno voluto.
+[name="Guardia in servizio"]Volevano sentirla urlare—
+[charslot(slot = "m", focus = "l")]
+[name="Guardia spazientita"]E ha urlato?
+[charslot(slot = "m", focus = "r")]
+[name="Guardia in servizio"]No, no! Neanche una volta. Continuava a ripetere quelle sue “rivendicazioni”, diceva “per gli altri bambini morti nelle miniere”…
+[name="Guardia in servizio"]Non ci ho capito una parola! È pazza di sicuro.
+[charslot(slot = "m", focus = "l")]
+[name="Guardia spazientita"]Se non fosse pazza, non le sarebbe venuto in mente di far scioperare tutti.
+[name="Guardia spazientita"]Uff, tagliate la lingua anche a quella donna.
+[charslot(slot = "m", focus = "r")]
+[name="Guardia in servizio"]Sissignore!
+[charslot(slot = "m", focus = "l")]
+[name="Guardia spazientita"]E quella bambina? Mi pare che fosse lì anche ieri.
+[charslot(slot = "m", focus = "r")]
+[name="Guardia in servizio"]Sì. Il commissario le ha ordinato di restare lì a guardare finché i suoi genitori non esalano l'ultimo respiro.
+[charslot(slot = "m", focus = "l")]
+[name="Guardia spazientita"]Allora, quando i genitori avranno esalato l'ultimo respiro, riportatela al dormitorio dei minatori.
+[charslot(slot = "m", focus = "r")]
+[name="Guardia in servizio"]È nata in miniera, quindi è una minatrice. Quando suo padre e sua madre avranno tirato le cuoia, dovrà prendere la lampada e il numero di matricola della madre e continuare a scendere in miniera.
+[charslot(slot = "m", focus = "l")]
+[name="Guardia spazientita"]…Ce l'ha in mano, la lampada? L'hai vista con una lampada da minatore in mano?
+[charslot(slot = "m", focus = "r")]
+[name="Guardia in servizio"]N-no!
+[charslot(slot = "m", focus = "l")]
+[name="Guardia spazientita"]E allora, *parolaccia di Ursus*, quando è finita riportala al dormitorio!
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="bg_indoor_f",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[charslot(slot="m",name="avg_npc_1970_1#1$1",duration=1)]
+[delay(time=2)]
+[name="Minatrice"]Vetochki… piccola, prendi. Prendi questi. Burro, carne tritata, cioccolato… Brava.
+[name="Minatrice"]Ehm…
+[name="Minatrice"]N-non fraintendermi! Mio marito non ha venduto i tuoi genitori, te lo giuro! Questa roba me la sono guadagnata io, scendendo in miniera e spingendo i carrelli!
+[name="Minatrice"]Adesso a casa siete rimaste solo tu e tua nonna: devi trattarla bene, hai capito?
+[name="Minatrice"]Poco fa mi ha chiesto in prestito le forbici: non serve che me le restituisca. Se avete qualche difficoltà, venite da me…
+[name="Minatrice"]Farò tutto quello che posso.
+[charslot]
+[name="Vetochki"]……
+[charslot(slot="m",name="avg_npc_1970_1#1$1")]
+[name="Minatrice"]Uff. Se la mia bambina fosse ancora viva, avrebbe la tua età.
+[charslot]
+Poi disse anche altre cose, ma io non risposi.
+Perché in quel momento non riuscivo a parlare, o perché me n'ero già andata ed ero tornata a casa?
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="bg_black",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+Comunque, poi vidi il rosso—
+Il rosso che colava sulla plastica di un bianco ingrigito.
+Pensai di essere tornata fuori, su quello spiazzo… Ma no, non era così.
+Era la nonna.
+[dialog]
+[playsound(key="$d_avg_walkfast")]
+[delay(time=2)]
+[name="Vetochki"]Ah— aaah!
+[name="Vetochki"]Ah…
+Dopo ieri, e dopo oggi, sapevo che il rosso dentro il corpo delle persone non è infinito. Si esaurisce, fa soffrire, porta la morte.
+Così cercai di trattenere con le mani quel rosso che si allargava tutt'intorno, come nel gioco che facevo da piccola con i miei amici.
+“Guarda: chi raccoglie più acqua tra le mani avrà più felicità.”
+“Chi chiude nel sacco più vento avrà più libertà.”
+[name="Vetochki"]Uuh, uuh—
+[CameraShake(duration=0.4, xstrength=20, ystrength=20, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Vetochki"]No— no, no!
+Non riesco a trattenerlo.
+Devo trattenerlo.
+Non riesco a—
+[name="Vetochki"]Nonna…
+[name="Vetochki"]Nonna.
+Il corpo ormai freddo sprofondò davanti ai miei occhi nella plastica, nel fango. Alzai lo sguardo. Vidi “quella cosa”.
+Una figura pallida, evanescente, in piedi.
+Gridai—
+[dialog]
+[delay(time=1.5)]
+[Sticker(id="st1", text="“Nonna Nadia?”", x=300,y=340, alignment="center", size=24, delay=0.001, width=700,block = true,duration=1.5)]
+[Sticker(id="st1",duration=1,block = false)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[delay(time=2)]
+[CameraEffect(effect="Grayscale", fadetime=0, amount=0, block=true)]
+[Image(image="66_i10_1",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3,block=true)]
+[delay(time=1)]
+[name="Nadia?"]Sono qui.
+[name="Vetochki"]…Una volta mi avete detto, di sopportare, e di perdonare.
+[name="Nadia?"]Per vivere, sì.
+[name="Vetochki"]Ma ora, dobbiamo ancora… sopportare?
+[name="Vetochki"]Ora… sopportare, e condividere, il dolore degli altri, porta solo alla morte, solo alla morte.
+[name="Vetochki"]Allora sopportare, in realtà, serve solo… a non avere niente?
+[name="Nadia?"]Desiderare di possedere qualcosa genera soltanto peccato. La tua anima sofferente ha bisogno, ora più che mai, della pace eterna.
+[name="Nadia?"]Bambina, vieni tra le mie braccia.
+[name="Vetochki"]…Allora, anche voi avete perdonato?
+[name="Nadia?"]Ho perdonato.
+[name="Nadia?"]Dobbiamo accettare la vita che Ursus ci concede, così come accettiamo la morte che Ursus ci concede. Senza scegliere, senza lottare.
+[name="Vetochki"]Hanno ucciso la mamma, hanno ucciso il papà… hanno ucciso il sangue, del tuo sangue. E tu hai perdonato?
+[name="Nadia?"]Sì, io perdono.
+[name="Vetochki"]“Io perdono”?
+[name="Vetochki"]…No…
+[name="Vetochki"]Allora… non sei.
+[name="Vetochki"]Tu non sei, la nonna Nadia.
+[name="Vetochki"]La nonna non perdonerebbe, così. Non perdonerebbe, per avere, la pace.
+[name="Vetochki"]Lei non perdona, lei non sopporta. Lei è morta, sepolta… nella terra.
+[stopmusic(fadetime=2)]
+[Dialog]
+[delay(time=2)]
+[name="Vetochki"]Tu non sei lei.
+[Dialog]
+[delay(time=1)]
+[playsound(key="$d_avg_signlntrfrnc")]
+[bgeffect(name="$eb_transition",layer=1)]
+[Image(image="66_i10_2",screenadapt="coverall",fadetime=0.5,block=true)]
+[Image(image="66_i10_1",screenadapt="coverall",fadetime=1,block=true)]
+[delay(time=1)]
+[playMusic(intro="$m_act1mainss_bat1_intro",key="$m_act1mainss_bat1_loop", volume=0.6)]
+[name="Nadia?"]Lo sono.
+[name="？？？"]Io sono—
+[Dialog]
+[delay(time=1)]
+[bgeffect(name="$eb_transition",layer=1)]
+[playsound(key="$d_avg_signlntrfrnc")]
+[Image(image="66_i10_2",screenadapt="coverall",fadetime=1)]
+[delay(time=3)]
+[name="？？？"]Io sono?
+[name="？？？"]■■, chi non si sottomette a ■■…
+[name="？？？"]…allora… ■■ annientamento.
+[name="？？？"]■■。
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Mantra"]Vetochki, indietro!
+[name="Vetochki"]Signora, non è lei! Lei non è, la nonna Nadia.
+[name="Mantra"]Sì, non lo è.
+[name="Vetochki"]…Ma se lei, non è, la nonna…
+[name="Vetochki"]Allora chi è?
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=3, block=true)]
+[charslot]
+[delay(time=1)]
+[image]
+[bgeffect(name="$eb_066cg_mantracloseup",layer=1)]
+[Background(image="bg_black",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+Intorno a Mantra fluttua la luce particolare delle Arti dell'Originium; con il suo aiuto, il nemico rivela il suo vero aspetto.
+[Dialog]
+[cgitem(image="cgitem_66_i21_1", style="cg",pfrom = "0,-250",pto = "0,-250",pduration = 0, layer = 2,afrom = 0, ato = 1, aduration = 2)]
+[cgitem(image="cgitem_66_i21_2", style="cg",pfrom = "0,260",pto = "0,260",pduration = 0, layer = 3,afrom = 0, ato = 1, aduration = 2)]
+[Image(image="66_i21",screenadapt="coverall",fadetime=2)]
+[delay(time=3)]
+Ma non è ancora finita. Deve costruire una barriera nello spazio della coscienza, per isolare sé stessa e l'essere che ha davanti dalle persone comuni intorno.
+Mentre la completa, continua a rivelare la verità.
+[Dialog]
+[bgeffect(name="$eb_066cg_mantrasoundonly",layer=1)]
+[delay(time=1)]
+[playsound(key="$d_avg_OriginiumArts_heart_1")]
+[delay(time=2)]
+[ImageTween(xScaleFrom=1.05, yScaleFrom=1.05, xScaleTo=1, yScaleTo=1, duration=1)]
+[Image(image="66_i21",screenadapt="coverall",fadetime=1)]
+[CameraShake(duration=1, xstrength=5, ystrength=5, vibrato=30, randomness=90, fadeout=true, block=true)]
+[delay(time=2)]
+[name="Mantra"]“Folle santo”.
+[name="Mantra"]È il folle santo di cui chiedevi: una creazione demoniaca che porta questo nome.
+[name="Mantra"]Forse un tempo era umano, ma ormai con quel concetto ha ben poco a che vedere.
+[name="Vetochki"]Non capisco…
+[name="Mantra"]Non serve che tu capisca.
+[name="Mantra"]Anche se una volta ho avuto una possibilità su diecimila di diventare come lui, non ne ho mai compreso la natura.
+[name="Mantra"]E tu l'hai solo visto nel momento sbagliato, e l'hai chiamato. Tutto qui.
+[name="Vetochki"]Il momento sbagliato?
+[name="Vetochki"]Allora… era tutto sbagliato, fin dall'inizio?
+[name="？？？"]■■■，■■……■■。
+[name="Mantra"]Non è colpa tua, Vetochki.
+[name="Mantra"]Da adesso in poi, ci penso io.
+[Dialog]
+[Delay(time=2)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=2)]
+[bgeffect]
+[Delay(time=2)]
+[hidecgitem]
+[Image]
+[charslot]  

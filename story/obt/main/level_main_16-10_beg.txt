@@ -1,0 +1,652 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[stopmusic]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[playsound(key="$d_avg_churchfire", loop=true, channel="f",volume=0)]
+[SoundVolume(volume=1, fadetime=2,channel="f")]
+[bgeffect(name="$eb_burn", layer=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[SoundVolume(volume=0.4, fadetime=6,channel="f")]
+[Subtitle(text="Neve, neve, neve.", x=300, y=350, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="La neve gli cade sulla testa.", x=300, y=350, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Diventa acqua bollente, diventa un grido senza fine, diventa il peso dei morti.", x=300, y=350, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Nessuna mano fa in tempo a scrollarla via. È umida, pesante, continua a sprofondare…", x=300, y=350, alignment="center", size=24, delay=0.04, width=700)]
+[subtitle]
+[Sticker(id="st1", multi = true, text="Finché non schiaccia chi vi si trova dentro, chi è ancora vivo.", x=300, y=350, alignment="center", duration=2, size=24, delay=0.04, width=700)]
+[Sticker(id="st1", duration=2, block = false)]
+[StopSound(channel="f", fadetime=4)]
+[Delay(time=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[bgeffect]
+[Background(image="66_g15_ursusvillage_ruins",screenadapt="coverall")]
+[Delay(time=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[PlayMusic(intro="$loneliness_intro", key="$loneliness_loop", volume=0.6)]
+[bgeffect(name="$eb_snowpowder",fade = true, fadetime = 3, layer=1)]
+[Delay(time=3)]
+[charslot(slot = "r", name = "avg_4207_branch_1#10$1", duration=1)]
+[charslot(slot = "l", name = "avg_npc_1964_1#1$1", duration=1, isblock=true)]
+[Delay(time=0.5)]
+[charslot(slot = "l", name = "avg_npc_1964_1#1$1", focus="l")]
+[name="Nadia"](Canticchia una melodia)
+[charslot(slot = "r", name = "avg_4207_branch_1#10$1", focus="r")]
+[name="Vetochki"]Nonna, come vi, sentite…?
+[charslot(slot = "l", name = "avg_npc_1964_1#1$1", focus="l")]
+[name="Nadia"](Canticchia una melodia)
+[charslot(slot = "r", name = "avg_4207_branch_1#10$1", focus="r")]
+[name="Vetochki"]…Tic, tac.
+[charslot(slot = "r", name = "avg_4207_branch_1#3$1", focus="r")]
+[name="Vetochki"]Tic, tac.
+[charslot(slot = "l", name = "avg_npc_1964_1#1$1", focus="l")]
+[name="Nadia"](Canticchia una melodia)
+[charslot(slot = "r", name = "avg_4207_branch_1#3$1", focus="r")]
+[name="Vetochki"]L'orologio, fa, tic tac.
+[name="Vetochki"]L'orologio, non aspetta, nessuno.
+[charslot(slot = "r", name = "avg_4207_branch_1#10$1", focus="r")]
+[name="Vetochki"]…Ma noi, non dovremmo, cantare?
+[name="Vetochki"]Andiamo… andiamo via.
+[dialog]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[charslot(slot = "r", posfrom="0,0", posto="200,0", afrom=1, ato=0, duration=1.5)]
+[Delay(time=1)]
+[charslot(slot = "l", posfrom="0,0", posto="200,0", afrom=1, ato=0, duration=1.5)]
+[Delay(time=2)]
+[name="Minatore stanco"]Qui non ci sono più sopravvissuti.
+[name="Minatore stanco"]Ugh, credo di non riuscire più ad alzarmi. Lidiya, ci sei ancora? Forse serve qualcuno che mi dia una mano—
+[name="Minatore stanco"]Lidiya?
+[dialog]
+[PlaySound(key="$d_avg_snowbootwalk", volume=1, loop=true, channel="sn")]
+[StopSound(channel="sn", fadetime=2)]
+[charslot(slot = "m", name = "avg_npc_1970_1#1$1", duration=1.5, isblock=true)]
+[Delay(time=0.5)]
+[name="Minatrice calma"]Guarda là.
+[name="Minatrice calma"]Arriva qualcuno.
+[dialog]
+[charslot]
+[charslot(slot = "r", name = "avg_npc_1963_1#1$1")]
+[Delay(time=0.5)]
+[PlaySound(key="$d_avg_snowbootwalk", volume=1, loop=true, channel="sn")]
+[StopSound(channel="sn", fadetime=2)]
+[charslot(slot = "l", name = "avg_npc_1967_1#1$1", posfrom="-200,0", posto="0,0", duration=1.5)]
+[Delay(time=2)]
+[charslot(slot = "l", name = "avg_npc_1967_1#6$1", focus="l")]
+[name="Nikto"]Rankin…
+[charslot(slot = "r", name = "avg_npc_1963_1#1$1", focus="r")]
+[name="Rankin"]Il fuoco si è spento.
+[charslot(slot = "l", name = "avg_npc_1967_1#1$1", focus="l")]
+[name="Nikto"]Sì, si è spento da un pezzo, e qualche paesano sopravvissuto ci ha già trovati. Dobbiamo fare qualcosa.
+[charslot(slot = "l", name = "avg_npc_1967_1#5$1", focus="l")]
+[name="Nikto"]E poi, hai intenzione di lasciare Hawley inginocchiato qui per sempre? Anche se è impazzito e ha fatto una cosa del genere, non c'è bisogno di punirlo in un modo così crudele.
+[name="Nikto"]Spento il fuoco, la temperatura continua a scendere: di questo passo morirà.
+[charslot(slot = "r", name = "avg_npc_1963_1#3$1", focus="r")]
+[name="Rankin"]Sì, morirà. Ma…
+[charslot(slot = "r", name = "avg_npc_1963_1#1$1", focus="r")]
+[name="Rankin"]No, non adesso.
+[dialog]
+[charslot]
+Rankin guarda verso l'ingresso del villaggio.
+Un tempo lì c'era una fila ordinata di staccionate, messe solo per tenere lontane le bestie zannute in cerca di cibo: non avrebbero fermato nessun viandante deciso a entrare, che avesse buone intenzioni o tramasse qualcosa.
+Dietro i resti della staccionata cominciano a comparire figure sparse.
+[dialog]
+[PlaySound(key="$d_avg_snowbootwalk", volume=0.5, loop=true, channel="sn")]
+[StopSound(channel="sn", fadetime=1.5)]
+[charslot(slot = "l", name = "avg_npc_092#3", posfrom="-200,0", posto="0,0", duration=1.5)]
+[Delay(time=0.5)]
+[charslot(slot = "r", name = "avg_npc_093#2", posfrom="-200,0", posto="0,0", duration=1.5)]
+[Delay(time=2.5)]
+[PlaySound(key="$d_avg_snowbootwalk", volume=1, loop=true, channel="sn")]
+[StopSound(channel="sn", fadetime=2)]
+[charslot(slot = "r", posfrom="0,0", posto="200,0", afrom=1, ato=0, duration=1.5)]
+[Delay(time=0.5)]
+[charslot(slot = "l", posfrom="0,0", posto="200,0", afrom=1, ato=0, duration=1.5)]
+[Delay(time=2)]
+[charslot]
+Guardano tremanti, poi si allontanano intimorite.
+Il tono di Rankin è quasi quello di chi parla da solo—
+[charslot(slot = "r", name = "avg_npc_1963_1#3$1", focus="r")]
+[charslot(slot = "l", name = "avg_npc_1967_1#1$1", focus="n")]
+[name="Rankin"]Ho sbagliato, Nikto.
+[charslot(slot = "l", name = "avg_npc_1967_1#4$1", focus="l")]
+[name="Nikto"]Che cosa dici?
+[charslot(slot = "r", name = "avg_npc_1963_1#3$1", focus="r")]
+[name="Rankin"]Ho sbagliato.
+[charslot(slot = "l", name = "avg_npc_1967_1#1$1", focus="l")]
+[name="Nikto"]Cioè…?
+[charslot(slot = "r", name = "avg_npc_1963_1#1$1", focus="r")]
+[name="Rankin"]Hawley non era impazzito. Quelle parole che ha gridato in mezzo al fuoco non erano rivolte alla nonna di Vetochki, né a suo figlio morto, ma a me.
+[name="Rankin"]“…Con questo, ho commesso il peccato di uccidere, non per il cibo, non per l'acqua pulita, non per una casa calda.”
+[name="Rankin"]“Ma soltanto per tutti coloro che camminano con me, perché le loro anime trovino la salvezza.”
+[charslot(slot = "l", name = "avg_npc_1967_1#1$1", focus="l")]
+[name="Nikto"]Io non ho sentito niente. E anche se l'avesse detto, sono solo le preghiere che recitano sempre Vetochki e sua nonna.
+[name="Nikto"]Non è da ieri che credono nel folle santo, nell'imperatore e in tutte quelle cose.
+[charslot(slot = "r", name = "avg_npc_1963_1#3$1", focus="r")]
+[name="Rankin"]Il “folle santo”? L'“imperatore”? Non c'entra niente tutta quella roba campata in aria: c'è solo il fatto che l'ho costretto a uccidere suo figlio, e lui voleva comunque salvare la mia anima.
+[name="Rankin"]Ma che cos'è, poi, quest'anima? Chi può dimostrare che esista? E poi, sarebbe più preziosa della vita su questa terra? Ridicolo… ridicolo!
+[name="Rankin"]Non avrei dovuto costringerlo, non avrei dovuto, ma ormai il peggio è successo. Se allora lo ha fatto per realizzare la mia speranza, anche questo fuoco che ha appiccato deve avere avuto lo stesso scopo.
+[charslot(slot = "l", name = "avg_npc_1967_1#5$1", focus="l")]
+[name="Nikto"]No, ascoltami, non ha nessun senso—
+[charslot(slot = "r", name = "avg_npc_1963_1#1$1", focus="r")]
+[name="Rankin"]Quindi, questo fuoco l'ho appiccato anch'io.
+[name="Rankin"]Devo pagare.
+[dialog]
+[PlaySound(key="$d_avg_snowbootwalk", volume=0.5, loop=true, channel="sn")]
+[StopSound(channel="sn", fadetime=1.5)]
+[charslot(slot = "r", afrom=1, ato=0, duration=1.5)]
+[delay(time=1.5)]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[charslot(slot = "l", name = "avg_npc_1967_1#5$1", focus="l")]
+[name="Nikto"]Rankin, non fare stupidaggini!
+[dialog]
+[charslot]
+[charslot(slot = "m", name = "avg_npc_092#2", duration=1)]
+[delay(time=1.5)]
+[name="Abitante sopravvissuto"]……
+[charslot(slot = "m", name = "avg_npc_1967_1#1$1")]
+[name="Nikto"]……！
+[charslot(slot = "m", name = "avg_npc_1963_1#1$1")]
+[name="Rankin"]Cercherò di essere breve.
+[charslot(slot = "m", name = "avg_npc_092#2")]
+[name="Abitante sopravvissuto"]Voi… cos'altro avete da dire?
+[name="Abitante sopravvissuto"]Vi abbiamo dato del cibo e dell'acqua pulita.
+[name="Abitante sopravvissuto"]E questo è il vostro modo di ripagarci?
+[charslot(slot = "m", name = "avg_npc_1963_1#1$1")]
+[name="Rankin"]Assolutamente no.
+[charslot(slot = "m", name = "avg_npc_092#2")]
+[name="Abitante sopravvissuto"]Allora, se adesso ti piazzi qui davanti, è per cacciarci o per continuare quello che avete cominciato?
+[charslot(slot = "m", name = "avg_npc_1963_1#1$1")]
+[name="Rankin"]Voglio che siate testimoni della fine che merita il colpevole.
+[charslot(slot = "m", name = "avg_npc_092")]
+[multiline(name="Abitante sopravvissuto")]Heh… heh heh…
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[multiline(name="Abitante sopravvissuto",end=true)]Ahahahahah…
+[name="Abitante sopravvissuto"]Il colpevole? La fine che merita? Pensi forse di prendere tutti quelli che appiccano incendi, che uccidono, che saccheggiano, e di ammazzarli?
+[charslot(slot = "m", name = "avg_npc_092#2")]
+[name="Abitante sopravvissuto"]Non ci riusciresti, altrimenti non verresti a parlarmi con un'arma in mano.
+[name="Abitante sopravvissuto"]Facciamo finta che tu non abbia detto niente. Se non vuoi continuare a sterminarci, vattene da qui.
+[name="Abitante sopravvissuto"]E non farti più vedere.
+[dialog]
+[charslot]
+[PlaySound(key="$d_avg_axeimp", volume=1)]
+[delay(time=1)]
+Rankin posa a terra il piccone, si toglie di dosso tutte le armi, poi alza le mani per farsi vedere da chi ha davanti.
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[charslot(slot = "m", name = "avg_npc_1967_1#5$1")]
+[name="Nikto"]Rankin!
+[charslot(slot = "m", name = "avg_npc_1963_1#10$2")]
+[name="Rankin"]Togliti di mezzo, Nikto.
+[charslot(slot = "m", name = "avg_npc_092#2")]
+[name="Abitante sopravvissuto"]Ma voi, avete ancora le Arti dell'Originium…
+[charslot(slot = "m", name = "avg_npc_1963_1#1$2")]
+[name="Rankin"]Proprio qui, vi consegnerò direttamente il colpevole: fatene quello che volete.
+[charslot(slot = "m", name = "avg_npc_092#5")]
+[name="Abitante sopravvissuto"]…Cosa?
+[charslot(slot = "m", name = "avg_npc_1963_1#1$2")]
+[name="Rankin"]Ho già deposto le armi, e non userò le Arti dell'Originium.
+[name="Rankin"]Puoi fare quello che vuoi.
+[charslot(slot = "m", name = "avg_npc_092#2")]
+[name="Abitante sopravvissuto"]Ho capito. Vuoi offrire te stesso, una persona sola, per coprire tanti altri.
+[name="Abitante sopravvissuto"]Non sarò bravo con i conti… però lo capisco anch'io che non è un buon affare.
+[charslot(slot = "m", name = "avg_npc_1963_1#1$2")]
+[name="Rankin"]Non opporrò resistenza, sono qui.
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[charslot(slot = "m", name = "avg_npc_092#2")]
+[name="Abitante sopravvissuto"]Ma io non voglio te, noi non vogliamo te! Quando è scoppiato l'incendio tu non c'eri nemmeno!
+[name="Abitante sopravvissuto"]Io voglio quello che ha appiccato il primo fuoco, voglio quello che ne ha approfittato per saccheggiare, voglio quello che ha distrutto la mia casa—
+[name="Abitante sopravvissuto"]Voglio quello che ha ucciso mia moglie!
+[charslot(slot = "m", name = "avg_npc_1963_1#10$2")]
+[name="Rankin"]Anche se la radice della sua violenza sono io?
+[name="Rankin"]È per la mia presunzione che il gruppo si è ritrovato in questa situazione disperata, ed è perché l'ho messo con le spalle al muro che lui ha scelto una via così brutale.
+[name="Rankin"]Dovresti uccidere me.
+[charslot(slot = "m", name = "avg_npc_092#2")]
+[name="Abitante sopravvissuto"]No.
+[charslot(slot = "m", name = "avg_npc_1963_1#10$2")]
+[name="Rankin"]Ascoltami—
+[charslot(slot = "m", name = "avg_npc_092#2")]
+[name="Abitante sopravvissuto"]A parte quell'uomo, non vogliamo nessun altro.
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, style = "slider", inverse = true, fadetime=2, block=true)]
+[charslot]
+[Background(image="66_g15_ursusvillage_ruins",screenadapt="coverall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, style = "slider", inverse = true, fadetime=2, block=true)]
+Tra le macerie è stato ripulito uno spiazzo, dove avrà luogo un'esecuzione.
+La gente vi si raduna attorno senza volerlo, come ci si stringe attorno a un fuoco in una notte gelida, temendo però di restarne scottata.
+[dialog]
+[PlaySound(key="$d_avg_snowbootwalk", volume=1, loop=true, channel="sn")]
+[StopSound(channel="sn", fadetime=2)]
+[charslot(slot = "m", name = "avg_npc_1969_1#1$1", duration=1)]
+[delay(time=1.5)]
+[name="Minatore stanco"]Ancora non capisco, perché Hawley avrebbe dovuto appiccare il fuoco?
+[name="Minatore stanco"]Fare una cosa del genere a un villaggio che ci aveva aiutati…
+[charslot(slot = "m", name = "avg_npc_1970_1#1$1")]
+[name="Minatrice calma"]È impazzito.
+[name="Minatrice calma"]Da quando è morto suo figlio non è più stato lo stesso.
+[dialog]
+[charslot]
+[charslot(slot = "m", name = "avg_npc_1971_1#7$2", duration=1)]
+[delay(time=1.5)]
+[name="Hawley"]……
+[charslot(slot = "m", name = "avg_npc_1969_1#1$1")]
+[name="Minatore stanco"]Però, e se… e se il fuoco in realtà non l'avesse appiccato lui? Rankin voleva solo dare una risposta a quella gente, e Hawley guarda caso era molto malato.
+[name="Minatore stanco"]L'Hawley che conoscevo non farebbe mai una cosa del genere…
+[charslot(slot = "m", name = "avg_npc_1970_1#1$1")]
+[name="Minatrice calma"]Non lo so, ma io mi fido di Rankin. Non lo sai? Si è persino battuto per Hawley: voleva offrire sé stesso al suo posto.
+[name="Minatrice calma"]Per fortuna quei paesani hanno insistito per avere il vero colpevole, e non un brav'uomo disposto a pagare per lui.
+[charslot(slot = "m", name = "avg_npc_1969_1#1$1")]
+[name="Minatore stanco"]…Comunque, io non voglio guardare, anche se non è ancora cominciato…
+[name="Minatore stanco"]Io, io me ne vado. Devo riposarmi un po'.
+[charslot(slot = "m", name = "avg_npc_1970_1#1$1")]
+[name="Minatrice calma"]Fermo, Rankin sta per parlare.
+[charslot(slot = "m", name = "avg_npc_1963_1#1$2")]
+[name="Rankin"]Ci siamo quasi tutti.
+[charslot(slot = "m", name = "avg_npc_1971_1#7$2")]
+[name="Hawley"](A bassa voce) …condividere…
+[name="Hawley"](A bassa voce) …il dolore…
+[charslot(slot = "m", name = "avg_npc_1963_1#1$2")]
+[name="Rankin"]Prima di uccidere quest'uomo, ho ancora qualcosa da dire: non per difendere il colpevole, né per chiedere perdono per lui alle vittime.
+[charslot(slot = "m", name = "avg_npc_092#2")]
+[name="Abitante sopravvissuto"]……
+[charslot(slot = "m", name = "avg_npc_1963_1#10$2")]
+[name="Rankin"]Merita di morire, sì.
+[name="Rankin"]Ha calpestato la bontà e la fiducia, ha messo tutti in pericolo. Ha tradito lo scopo per cui ci sforziamo di sopravvivere, e ha fatto del male a degli innocenti.
+[name="Rankin"]Lo so: sulla strada che abbiamo scelto la morte è inevitabile, ma non dovrebbe arrivare in questo modo, né per ragioni simili.
+[charslot(slot = "m", name = "avg_npc_1963_1#1$2")]
+[name="Rankin"]Ora, vi chiedo di guardare bene. Ricordate la sua lezione, e ricordate anche che chi sta per togliergli la vita è proprio la persona che meno di tutti ne avrebbe il diritto.
+[name="Rankin"]Ho scelto di ucciderlo sia perché me lo chiedono le vittime, sia per mio giudizio.
+[charslot(slot = "m", name = "avg_npc_1963_1#3$2")]
+[name="Rankin"]E questa sarà l'ultima volta che prendo una decisione come vostro capo. Nessuno dovrebbe portare la colpa di aver ucciso un compagno, perciò…
+[charslot(slot = "m", name = "avg_npc_1971_1#6$2")]
+[name="Hawley"]Pentirsi…
+[name="Hawley"]…dei peccati.
+[dialog]
+[charslot]
+La neve si è accumulata in uno strato spesso sulle spalle di Hawley. Come se non avesse sentito nulla, torna a inginocchiarsi, giunge le mani con devozione e le porta al petto.
+Alza la testa e offre il collo al boia.
+[charslot(slot = "m", name = "avg_npc_1963_1#3$2")]
+[name="Rankin"]…Sì. Visto che da tempo anch'io devo pentirmi dei miei peccati, allora sarò io a farlo.
+[charslot(slot = "m", name = "avg_npc_1963_1#1$2")]
+[name="Rankin"](Sottovoce) A presto, Hawley.
+[dialog]
+[charslot]
+[Blocker(a=0, r=255,g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255,g=255, b=255, fadetime=0.03, block=true)]
+[CameraShake(duration=0.5, xstrength=20, ystrength=20, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_avg_punch02")]
+[Blocker(a=0, r=255,g=255, b=255, fadetime=0.5, block=true)]
+[PlaySound(key="$bodyfalldown3", volume=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[charslot]
+[Background(image="66_g15_ursusvillage_ruins",screenadapt="coverall")]
+[Delay(time=2)]
+[PlaySound(key="$d_avg_phntsmglsbrek")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Delay(time=1)]
+[charslot(slot = "m", name = "avg_npc_1967_1#4$1")]
+[name="Nikto"]Ahi!
+[name="Nikto"]Maledizione… pensavo almeno di riuscire a rimettere insieme questo specchio, e invece si è rotto in pezzi ancora più piccoli.
+[charslot(slot = "m", name = "avg_npc_1967_1#1$1")]
+[name="Nikto"]Pessimo segno.
+[dialog]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[charslot(duration=1.5, isblock=true)]
+[Delay(time=0.5)]
+[name="Minatore stanco"]Rankin, non possiamo nemmeno portarci via il corpo di Hawley?
+[charslot(slot = "m", name = "avg_npc_1963_1#1$2")]
+[name="Rankin"]No.
+[charslot(slot = "m", focus="n")]
+[name="Minatore stanco"]A loro un cadavere non serve a niente… Vogliono forse lasciare Hawley a marcire all'aperto…
+[charslot(slot = "m", name = "avg_npc_1963_1#3$2")]
+[name="Rankin"]Il problema è che non siamo nella posizione di trattare.
+[name="Rankin"]E poi, se continuerete a seguirmi, è molto probabile che farete la stessa fine.
+[charslot(slot = "m", focus="n")]
+[name="Minatore stanco"]Che vuoi dire?
+[name="Minatore stanco"]Se non seguiamo te, chi dovremmo seguire? Non è il momento di scherzare, Rankin.
+[charslot(slot = "m", name = "avg_npc_1963_1#1$2")]
+[name="Rankin"]Non è uno scherzo, è una decisione.
+[name="Rankin"]Una decisione di cui ho appena parlato.
+[dialog]
+[charslot]
+[PlaySound(key="$d_avg_snowbootwalk", volume=1, loop=true, channel="sn")]
+[StopSound(channel="sn", fadetime=2)]
+[charslot(slot = "l", name = "avg_npc_1969_1#1$1", posfrom="300,0", posto="0,0", duration=1.5)]
+[Delay(time=0.5)]
+[charslot(slot = "r", name = "avg_npc_1970_1#1$1", posfrom="300,0", posto="0,0", duration=1.5)]
+[Delay(time=2)]
+[charslot(slot = "m", focus="n")]
+Quando Rankin si volta, la folla dai volti sporchi e stremati gli si raccoglie di nuovo intorno, come chi ha avvistato un faro, solo perché lui è lì.
+Guardano il loro capo, in attesa smarrita delle prossime istruzioni.
+[charslot(slot = "r", name = "avg_npc_1970_1#1$1", focus="r")]
+[name="Minatore stordito"]Continuiamo verso sud, Rankin?
+[name="Minatore stordito"]Non ho più forze. Volevo solo un tetto che mi riparasse dalla neve e dal vento, ma qui non c'è più nemmeno quello, vero?
+[name="Minatore stordito"]Andare avanti vuol dire morire…
+[name="Minatore stordito"]E restare, anche.
+[charslot(slot = "l", name = "avg_npc_1969_1#1$1", focus="l")]
+[name="Minatore triste"]Rankin, non li ho trovati.
+[name="Minatore triste"]Pavel e Bogina… non li ho trovati, nemmeno i corpi. Mi dispiace.
+[name="Minatore triste"]Quei paesani non volevano che mi avvicinassi, nemmeno dopo che ho posato il piccone. Hanno paura, si capisce anche senza guardarli.
+[name="Minatore triste"]Non voglio minacciarli. Andiamo, Rankin.
+[name="Minatore triste"]Portaci via.
+[charslot]
+Lo sguardo di Rankin scorre su ogni volto, che abbia parlato o no.
+[charslot(slot = "m", name = "avg_npc_1963_1#3$2")]
+[name="Rankin"]……
+[name="Rankin"]Mi dispiace, compagni.
+[charslot(slot = "m", name = "avg_npc_1969_1#1$1")]
+[name="Minatore triste"]Rankin?
+[charslot(slot = "m", name = "avg_npc_1963_1#3$2")]
+[name="Rankin"]La strada da qui in poi non sarò io a deciderla per voi.
+[name="Rankin"]Come ho detto prima, quello che andava punito non era Hawley, ma io.
+[name="Rankin"]Sono io la causa della sua brutalità e della sua follia; sono le decisioni che ho preso lungo tutto il cammino ad averlo spinto in quella situazione disperata.
+[name="Rankin"]Prima che succedesse, non mi ero nemmeno reso conto che non tutti erano pronti a guardare la morte in faccia.
+[charslot(slot = "m", name = "avg_npc_1963_1#1$2")]
+[name="Rankin"]I fatti hanno dimostrato che non ho la capacità di decidere da solo per tutti, perciò l'ultima e la più saggia decisione che posso prendere è rinunciare al posto di chi decide…
+[name="Rankin"]…e restituire a voi la scelta.
+[charslot]
+Silenzio.
+Un lungo silenzio.
+Nessuno risponde, nessuno si muove neanche un po', nemmeno l'espressione dei loro volti cambia di un soffio.
+Tutti quelli che hanno sentito questa decisione restano in silenzio, finché una voce tremante non si leva dal fondo della folla.
+[charslot(slot = "m", name = "avg_4207_branch_1#7$1")]
+[name="Vetochki"]Tu vuoi… abbandonare… noi?
+[charslot(slot = "m", name = "avg_npc_1963_1#1$2")]
+[name="Rankin"]Non è così, Vetochki.
+[charslot(slot = "m", name = "avg_4207_branch_1#10$1")]
+[name="Vetochki"]E allora, cos'è? Quello che, hai detto… in che altro, modo… si può capire?
+[charslot]
+La folla si apre da sola, lasciando un varco a chi ha fatto la domanda.
+Vetochki non si fa avanti. Resta dov'è, stringendo i pugni con tanta forza che le nocche diventano bianche.
+[charslot(slot = "m", name = "avg_4207_branch_1#10$1")]
+[name="Vetochki"]Tu dici, “non decido”! Proprio ora che, siamo arrivati… così lontano?
+[name="Vetochki"]Tu vuoi, abbandonarci. Vuoi abbandonare, noi, tutti quanti.
+[charslot(slot = "m", name = "avg_npc_1963_1#1$2")]
+[name="Rankin"]Non è vero! Devo farlo, per non fare ancora più danni a tutti voi.
+[charslot(slot = "m", name = "avg_npc_1963_1#3$2")]
+[name="Rankin"]Non posso accettare altre morti inutili per colpa delle mie decisioni arbitrarie. Non siamo fuggiti dal distretto minerario, da quella terra di morti, per arrivare a questo.
+[charslot(slot = "m", name = "avg_4207_branch_1#10$1")]
+[name="Vetochki"]“Terra”… “di morti”? Ma, quella è, casa mia.
+[charslot(slot = "m", name = "avg_npc_1963_1#6$2")]
+[name="Rankin"]Che cosa dici?
+[charslot(slot = "m", name = "avg_4207_branch_1#10$1")]
+[name="Vetochki"]Il distretto, le miniere, sono… casa mia.
+[name="Vetochki"]Casa, di tante, persone. Lo era.
+[charslot(slot = "m", name = "avg_npc_1963_1#6$2")]
+[name="Rankin"]…“Casa”? Pensavo che voleste tutti fuggire di vostra volontà, come me.
+[charslot(slot = "m", name = "avg_4207_branch_1#10$1")]
+[name="Vetochki"]Era tutto, per, fiducia. Fiducia in te, fiducia in… Rankin.
+[name="Vetochki"]Allora, tu non… non l'avevi capito?
+[charslot(slot = "m", name = "avg_npc_1963_1#6$2")]
+[name="Rankin"]Pensavo che aveste scelto di andarvene perché lo volevate da tempo.
+[charslot(slot = "m", name = "avg_4207_branch_1#10$1")]
+[name="Vetochki"]Hai ucciso, l'insetto nero, ti sei alzato, e hai detto: “Andiamocene—via!” Allora… ce ne siamo, andati.
+[name="Vetochki"]Hai preso, Hawley, l'hai ucciso, e poi hai detto: “Portarvi, via, è stato un errore!” E dici anche che questa è, una “scelta”!
+[name="Vetochki"]Io, io non… non capisco! Cosa siamo, noi… per te?
+[charslot(slot = "m", name = "avg_npc_1963_1#3$2")]
+[name="Rankin"]Amici importanti, una famiglia… è troppo complicato, è difficile da definire. Ma proprio perché siete importanti per me—
+[charslot(slot = "m", name = "avg_4207_branch_1#10$1")]
+[name="Vetochki"]E poi questo, questo posto è, la casa, dei paesani.
+[name="Vetochki"]Forse il villaggio, si può, ricostruire. E noi? Noi dove… do-dove andremo?
+[name="Vetochki"]Tu, ci hai portati… così lontano. Se adesso, smetti, di farlo…
+[name="Vetochki"]Come facciamo, a tor… tornare indietro?
+[charslot(slot = "m", name = "avg_npc_1963_1#3$2")]
+[name="Rankin"]……
+[charslot(slot = "m", name = "avg_4207_branch_1#10$1")]
+[name="Vetochki"]Rankin, dimmelo…
+[name="Vetochki"]Come facciamo, a sopravvivere?
+[charslot(slot = "m", name = "avg_npc_1963_1#3$2")]
+[name="Rankin"]Vetochki.
+[charslot(slot = "m", name = "avg_4207_branch_1#6$1")]
+[name="Vetochki"]No. Mi chiami, con quel tono. Vuoi di nuovo, abbindolarmi. Non sono più… non sono, una bambina.
+[charslot(slot = "m", name = "avg_npc_1963_1#1$2")]
+[name="Rankin"]……
+[charslot(slot = "m", name = "avg_4207_branch_1#10$1")]
+[name="Vetochki"]Non, non ribatti.
+[charslot(slot = "m", name = "avg_npc_1963_1#1$2")]
+[name="Rankin"]Le tue parole confermano quello che sospettavo.
+[charslot(slot = "m", name = "avg_4207_branch_1#10$1")]
+[name="Vetochki"]Cosa?
+[charslot(slot = "m", name = "avg_npc_1963_1#1$2")]
+[name="Rankin"]Finora non ho fatto altro che imporvi le mie idee e andare avanti per la mia strada. Così non avete capito i miei piani, né il senso nascosto delle mie azioni.
+[name="Rankin"]Vi siete fidati di me, non delle vostre scelte. Ma se io non ci fossi più? Che cosa fareste?
+[name="Rankin"]Vi sono grato per la vostra fiducia, ma così non va.
+[charslot(slot = "m", name = "avg_npc_1963_1#5$2")]
+[name="Rankin"]Perciò ora vi spiegherò chiaramente come stanno le cose, e poi sarete voi a scegliere.
+[charslot]
+Rankin guarda di nuovo ogni volto davanti a sé, per assicurarsi di avere l'attenzione di tutti.
+[charslot(slot = "m", name = "avg_npc_1963_1#1$2")]
+[name="Rankin"]Raggiungere il confine tra Ursus e Kazimierz e cercare la fattoria degli infetti resta il nostro obiettivo finale, ma lungo la strada dobbiamo anche fare di questo viaggio l'occasione perché Ursus ci guardi in faccia.
+[charslot(slot = "m", name = "avg_npc_1963_1#3$2")]
+[name="Rankin"]Il problema è che così ci esporremo per forza a un pericolo estremo, perché vorrà dire cercare di scuotere Ursus.
+[name="Rankin"]C'è già chi l'ha fatto, e poi è sparito nel nulla, lasciando solo un simbolo e un nome che si tramandano su questa tundra coperta di neve sporca e di paludi.
+[charslot(slot = "m", name = "avg_npc_1963_1#1$2")]
+[name="Rankin"]E se adesso vi dicessi che seguirmi potrebbe significare fare la loro stessa fine? A chiunque voglia vivere e ragioni con la propria testa, non consiglierei mai di scegliere così.
+[name="Rankin"]…Ma a Hawley non ho nemmeno lasciato la possibilità di scegliere. E così, è morto.
+[name="Rankin"]Mi ha fatto capire che devo restituirvi la scelta.
+[dialog]
+[charslot]
+[PlaySound(key="$d_avg_crwddiscuss_outside", volume=0.5, loop=true, channel="cr")]
+[StopSound(channel="cr", fadetime=3)]
+[delay(time=2)]
+La folla non risponde, ma dopo un vago brusio comincia a poco a poco a dividersi.
+All'inizio la differenza non si nota. Alcuni vanno a mettersi accanto a Rankin o dietro di lui, altri restano fermi davanti a lui.
+[dialog]
+[PlaySound(key="$d_avg_footsteps_flock", volume=0.5, loop=true, channel="f")]
+[StopSound(channel="f", fadetime=1.5)]
+[delay(time=2)]
+[name="Minatrice calma"]Rankin, quando partiamo?
+[charslot(slot = "m", name = "avg_npc_1963_1#1$2")]
+[name="Rankin"]Appena tutti avranno deciso, ci metteremo subito in cammino.
+[dialog]
+[charslot]
+[PlaySound(key="$d_avg_footsteps_flock", volume=1)]
+[delay(time=1.5)]
+Sempre più persone vanno verso Rankin. La differenza si fa evidente, e a Vetochki quei passi suonano come la campana di fine turno battuta in ritardo.
+Uno, due, tre… a ogni conto sbagliato, forse, un'altra persona inghiottita dalla miniera.
+[charslot(slot = "m", name = "avg_4207_branch_1#10$1")]
+[name="Vetochki"]Chi… non vuole, vivere?
+[name="Vetochki"]Perché, bisogna, scegliere?
+[name="Vetochki"]Io, io…
+[charslot]
+Vetochki sente quelle persone allontanarsi sempre di più.
+Vorrebbe aggrapparsi a qualcosa, e senza rendersene conto fa un passo avanti, ma subito sente qualcuno trattenerla, e si ferma.
+[dialog]
+[PlaySound(key="$d_avg_snowbootwalk", volume=1, loop=true, channel="sn")]
+[StopSound(channel="sn", fadetime=1.5)]
+[charslot(slot = "m", name = "avg_npc_1730_1#5$1", duration=1)]
+[delay(time=1.5)]
+[name="Raidian"]—Vetochki.
+[charslot(slot = "m", name = "avg_4207_branch_1#7$1")]
+[name="Vetochki"]So… sorellona?
+[name="Vetochki"]Anche tu, vai con loro? Prima… dov'eri? Non, non so, cosa…
+[charslot(slot = "m", name = "avg_4207_branch_1#10$1")]
+[name="Vetochki"]…Loro… loro se ne vanno, tutti! Ci lasciano, per andare a morire!
+[charslot(slot = "m", name = "avg_npc_1730_1#7$1")]
+[name="Raidian"]Va tutto bene, va tutto bene. Ero andata a medicare Nikto, si è tagliato con i pezzi di uno specchio—
+[charslot(slot = "m", name = "avg_npc_1730_1#5$1")]
+[name="Raidian"]No, non ha importanza. Comunque, ho sentito la seconda parte della vostra conversazione. Tu vuoi solo vivere, e non c'è niente di sbagliato in questo: non sei obbligata a percorrere una strada in cui non credi. E io non andrò con loro.
+[charslot(slot = "m", name = "avg_4207_branch_1#7$1")]
+[name="Vetochki"]Tu non… non vai? Non, te ne vai?
+[charslot(slot = "m", name = "avg_npc_1730_1#1$1")]
+[name="Raidian"]No, io e la mia squadra continueremo ad aiutare i feriti. E anche Nikto non se ne andrà, vero?
+[name="Raidian"]…Nikto?
+[dialog]
+[charslot]
+Anche se la folla si è divisa in due, c'è ancora un gran via vai, e Raidian non riesce a vedere Nikto. Comincia a cercare con le Arti dell'Originium una specifica banda di segnali elettrici, e ben presto trova la direzione.
+[charslot(slot = "m", name = "avg_npc_1730_1#1$1")]
+[name="Raidian"]È in fondo alla nostra fila, non se ne andrà—
+[dialog]
+[charslot]
+[PlaySound(key="$d_avg_snowbootwalk", volume=1, loop=true, channel="sn")]
+[StopSound(channel="sn", fadetime=2)]
+[charslot(slot = "m", name = "avg_npc_1967_1#3$1", duration=1)]
+[delay(time=1.5)]
+[name="Nikto"]…Mi dispiace, signora Serafina.
+[charslot(slot = "m", name = "avg_4207_branch_1#7$1")]
+[name="Vetochki"]Nikto—
+[charslot(slot = "m", name = "avg_npc_1967_1#1$1")]
+[name="Nikto"]Scusami, Vetochki.
+[name="Nikto"]Non posso tornare indietro. Lo sai che vengo da Grypherburg: il distretto minerario non è mai stato casa mia.
+[name="Nikto"]E poi, andare avanti non vuol dire per forza morire. Con me a tenere d'occhio quel tipo, forse le cose non andranno così male come dice lui. Dopotutto…
+[charslot(slot = "m", name = "avg_npc_1967_1#2$1")]
+[name="Nikto"]Le occasioni le creano le persone, no?
+[dialog]
+[PlaySound(key="$d_avg_snowbootwalk", volume=1, loop=true, channel="sn")]
+[StopSound(channel="sn", fadetime=2)]
+[charslot(duration=1.5, isblock=true)]
+[delay(time=0.5)]
+[charslot(slot = "m", name = "avg_4207_branch_1#5$1")]
+[name="Vetochki"]No. No, no, no!
+[name="Vetochki"]Perché… perché?
+[charslot(slot = "m", name = "avg_4207_branch_1#10$1")]
+[name="Vetochki"]Perché, deve, andare così?
+[name="Vetochki"]Perché… sempre…
+[name="Vetochki"]…separarsi?
+[dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=3, block=true)]
+[charslot]
+[bgeffect(fade = true, fadetime = 0.5, layer=1)]
+[PlaySound(key="$d_avg_snowstormflp", volume=0, loop=true, channel="sn")]
+[SoundVolume(volume=1, channel="sn",fadetime=2)]
+[bgeffect(name="$eb_wind", layer=2)]
+[Background(image="66_g3_miningarea",screenadapt="coverall")]
+[CameraEffect(effect="Grayscale", amount=0.8, keep=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[name="Voce gentile"]Su, torna a casa, Vetochki, o ti prenderai un raffreddore.
+[name="Voce gentile"]Quando ti sarai addormentata e ti sveglierai, mamma e papà saranno tornati a casa.
+[name="Voce gentile"]Se fai la brava bambina, senza fare capricci né chiasso, e persino la nonna ti dice brava… quando ti svegli troverai un pezzo di cioccolato sul cuscino!
+[name="Voce indistinta"]…Sciopero…
+[name="Voce indistinta"]Rivendicare i diritti… nessuna… risposta…
+[name="Voce indistinta"]…Pena di morte…
+[dialog]
+[StopSound(channel="sn", fadetime=0.5)]
+[PlaySound(key="$flashback", volume=0.8)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.5, block=true)]
+[charslot]
+[bgeffect]
+[Background(image="66_g4_miningarea_polluted",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Delay(time=1)]
+[name="Voce strana"]“Mamma.”
+[name="Voce strana"]“Papà.”
+[name="Voce strana"]“Bimbo.”
+[name="Voce strana"]…“Nonna”?
+[dialog]
+[PlayMusic(key="$monastery_sad_loop", volume=0.6)]
+[PlaySound(key="$d_avg_oldman_walk", volume=1)]
+[charslot(slot = "m", name = "avg_npc_1964_1#1$1", bstart=0.2,bend=0.7, duration=1.5)]
+[Delay(time=2)]
+[name="‘Nonnina’"](Canticchia sottovoce)
+[charslot(slot = "m", focus="n")]
+[name="Voce ansiosa"]Una parola! Basta una sua parola!
+[name="Voce ansiosa"]Basta una parola, e l'anima mia… sarà guarita!
+[charslot(slot = "m", focus="m")]
+[name="‘Nonnina’"](Canticchia sottovoce)
+[charslot(slot = "m", focus="n")]
+[name="Voce ansiosa"]Io… io—
+[name="Voce ansiosa"]—La supplico… di perdonarmi… il peccato… di aver ucciso…
+[name="Voce ansiosa"]…il suo bambino…
+[charslot(slot = "m", focus="m")]
+[name="‘Nonnina’"]“Io voglio…”
+[dialog]
+[charslot(duration=1.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[Subtitle(text="“Io voglio meditare e condividere il tuo dolore.”", x=300, y=350, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="“Per te, per lui. Che tutti noi possiamo pentirci sinceramente dei peccati commessi.”", x=300, y=350, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="“Che la Sua grazia si diffonda in terra, così come in cielo.”", x=300, y=350, alignment="center", size=24, delay=0.04, width=700)]
+[subtitle]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background]
+[playsound(key="$d_avg_warmbonfire_loop", loop=true, channel="a",volume=0)]
+[SoundVolume(volume=1, fadetime=2,channel="a")]
+[Image(image="cg_bonfire", screenadapt="coverall")]
+[bgeffect(name="$eb_dim_openeye",layer=1)]
+[ImageTween(xScaleFrom=1.3, yScaleFrom=1.3, xScaleTo=1, yScaleTo=1, duration=30, block=false)]
+[CameraEffect(effect="Grayscale", fadetime=4, keep=true, initamount=1, amount=0, block=false)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[name="Vetochki"]…Nonna?
+[dialog]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[Subtitle(text="Bimbo, bimbo♪", x=300, y=350, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Chiudi gli occhi adesso♪", x=300, y=350, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="C'è qualcuno là fuori♪", x=300, y=350, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Che bussa alla porta♪", x=300, y=350, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Bimbo, bimbo♪", x=300, y=350, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Trattieni il respiro♪", x=300, y=350, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="C'è chi si infila una pelle♪", x=300, y=350, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Ed entra in casa♪", x=300, y=350, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Sta arrivando♪", x=300, y=350, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Sta arrivando♪", x=300, y=350, alignment="center", size=24, delay=0.04, width=700)]
+[subtitle]
+[SoundVolume(volume=0.5, channel="a",fadetime=2)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Image(image="66_i08_1", screenadapt="coverall", xScale=1.05, yScale=1.05, fadetime=0)]
+[ImageTween(xScaleFrom=1.05, yScaleFrom=1.05, xScaleTo=1, yScaleTo=1, duration=20, block=false)]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=4, block=true)]
+[name="Nadia"](Canticchia sottovoce)
+[name="Vetochki"]…Nonna…
+[name="Nadia"](Canticchia sottovoce)
+[name="Vetochki"]Nonna, c'è qualcuno… alla porta?
+[name="Nadia"]Nessuno si ferma, nessuno aspetta.
+[name="Vetochki"]Loro… se ne sono andati.
+[name="Vetochki"]Piangevano, vi baciavano, la mano, dicevano, “Non vogliamo separarci”, e invece… si sono separati.
+[name="Nadia"]Ognuno ha la propria strada da percorrere.
+[name="Vetochki"]…Quindi, è inevitabile? Ma, perché…
+[name="Nadia"]Anima sofferente, tu ne conosci il motivo.
+[name="Vetochki"]Rankin… non mi ha ancora in-insegnato, a leggere… quell'orologio.
+[name="Vetochki"]Il cronometro, l'orologio…? La campana, la sento.
+[name="Nadia"]Come sempre.
+[name="Vetochki"]Nonna, la vostra mano… perché, è gelata?
+[name="Nadia"]È il fuoco a essere rovente.
+[name="Vetochki"]Anch'io, ho freddo, e mi fa, tanto male…
+[name="Vetochki"]…Ma non è, per… il fuoco.
+[name="Vetochki"]Non capisco…
+[name="Nadia"]Non importa, quasi tutti vivono così, senza capire nulla.
+[name="Vetochki"]Fino… alla morte?
+[name="Nadia"]Sì, fino alla morte.
+[dialog]
+[Image(image="66_i08_2", screenadapt="coverall", fadetime=1.5)]
+[Delay(time=2)]
+[name="Nadia"](Canticchia sottovoce)
+[name="Vetochki"]…Nonna, cos'è… quello che cantate?
+[name="Nadia"]L'amore.
+[name="Vetochki"]Ma io… soffro?
+[name="Nadia"]Perché tu ami.
+[name="Nadia"]L'amore fa soffrire, fa sopportare, rende docili.
+[name="Nadia"]E allo stesso modo rende forti, rende ricchi, rende nobili.
+[name="Nadia"]Tu ami, perciò soffri; io ti amo, perciò condivido il tuo dolore.
+[name="Vetochki"]……
+Vetochki non parla più. Chiude forte gli occhi e si rannicchia ancora di più, ma non osa più toccare la mano che, come sempre, le accarezza la guancia.
+Queste parole le aveva già sentite in passato, quando non aveva bisogno di cercare tra i cocci argomenti che le reggessero; ma ora non ne è più sicura.
+Se si vive senza capire nulla, come si può essere più ricchi e più nobili di principi e aristocratici?
+Se non si ha alcun potere, come si può essere più forti dell'autorità che brandisce il bastone?
+Il fuoco è lì davanti, e dovrebbe scaldare, eppure Vetochki sente il freddo penetrarle in ogni fibra del corpo—
+—attraverso quella mano gelida e rinsecchita.
+[dialog]
+[StopSound(channel="a", fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[image]
+[name="Nadia"]“Io voglio meditare e condividere il tuo dolore.”
+[name="Nadia"]“Che tutti noi…”
+[name="Nadia"]“…possiamo pentirci sinceramente dei peccati commessi.”
+Questa voce non fa che ripetere, questa voce non è che un'eco.
+E quest'eco… indica la rovina.
+[dialog]
+[stopmusic(fadetime=2)]
+[charslot]
+[Background]
+[Image]

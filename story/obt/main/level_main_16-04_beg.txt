@@ -1,0 +1,404 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[Background(image="bg_black",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=2)]
+[name="Guardia"]Illustre ospite, grazie per la pazienza. Prego, mi segua.
+[Dialog]
+[delay(time=1)]
+Come ti ha chiesto la guardia, attendi pazientemente nell'atrio che il colloquio tra Eloysius e la granduchessa di cui tanto si parla giunga a una conclusione.
+Nella sala chiusa e silenziosa non c'è alcun congegno che permetta di conoscere l'ora, quasi che ai visitatori fosse deliberatamente negato il diritto di tenere il conto del tempo.
+Nella noia più totale, ripensi alla conversazione di poco fa—
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[CameraEffect(effect="Grayscale", fadetime=0, keep=true, initamount=0, amount=0.7, block=true)]
+[Background(image="66_g1_bleskstreet",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[playMusic(intro="$loading_intro",key="$loading_loop", volume=0.6)]
+[delay(time=1)]
+[charslot(slot = "left", name = "avg_1037_amiya3_1#1$1",duration = 1)]
+[charslot(slot = "right", name = "avg_4179_monstr_1#1$1",duration = 1)]
+[delay(time=2)]
+[charslot(slot = "left", name = "avg_1037_amiya3_1#5$1",focus="l")]
+[name="Amiya"]Solo il Dottore può andare all'incontro?
+[charslot(slot = "r", name = "avg_4179_monstr_1#5$1",focus="r")]
+[name="Mon3tr"]Anche secondo me è una richiesta irragionevole. Se succede qualcosa, né io né Amiya potremo proteggerti subito.
+[Dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Dopotutto, siamo in casa d'altri.;Sembra che dall'altra parte non intendano lasciarci margini di trattativa.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot = "left", name = "avg_1037_amiya3_1#7$1",focus="l")]
+[name="Amiya"]La signorina Eloysius ha detto che è disposta a presentarci alla granduchessa, ma ancora non sappiamo perché voglia aiutarci…
+[charslot(slot = "r", name = "avg_4179_monstr_1#4$1",focus="r")]
+[name="Mon3tr"]Nemmeno nella mia memoria c'è traccia di una giovane nobile di Ursus come lei.
+[charslot(slot = "r", name = "avg_4179_monstr_1#2$1",focus="r")]
+[name="Mon3tr"]Però chi può fare da inviata speciale e conosce di persona la granduchessa non può certo essere una persona qualunque.
+[Dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="È evidente che nasconde ancora molti segreti.;I rapporti tra un'inviata di Grypherburg e la nobiltà locale sono davvero delicati.", values="1;2")]
+[Predicate(references="1;2")]
+[Decision(options="Però ha detto chiaramente che ha bisogno che entriamo con lei nel distretto minerario.", values="1")]
+[Predicate(references="1")]
+[Decision(options="In ogni caso, collaborare con lei è necessario.;Per ora è la nostra unica occasione di entrare nel distretto minerario.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot = "left", name = "avg_1037_amiya3_1#1$1",focus="l")]
+[name="Amiya"]Ma Rhodes Island in passato è già finita nel mirino delle autorità di Ursus, e per ora non possiamo sapere che atteggiamento abbiano nei nostri confronti i governanti di qui.
+[Dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Dal passato ho imparato qualcosa.;Situazioni come questa non mi sono del tutto nuove…", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot = "left", name = "avg_1037_amiya3_1#6$1",focus="l")]
+[name="Amiya"]Dottore, appoggerò la tua decisione, ma ti prego, fa' molta attenzione.
+[charslot(slot = "r", name = "avg_4179_monstr_1#6$1",focus="r")]
+[name="Mon3tr"]Porta con te il terminale di comunicazione! Se succede qualcosa di strano avvisaci subito: dovessimo sfondare questo palazzo, entreremo all'istante a tirarti fuori, Dottore!
+[Dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Mi regolerò a seconda della situazione.;Farò il possibile perché non succeda…", values="1;2")]
+[Predicate(references="1;2")]
+[Decision(options="Solo che…", values="1")]
+[Predicate(references="1")]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[CameraEffect(effect="Grayscale", fadetime=0, amount=0, block=true)]
+[Background(image="bg_black",screenadapt="coverall")]
+Che cosa vogliono nascondere chiudendo il distretto minerario…?
+[Dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[PlaySound(key="$d_avg_openftstpwalk")] 
+[delay(time=1.5)]
+Come le strade di questa città, anche i corridoi di questo edificio sono stranamente deserti.
+La tua guida ti accompagna fin qui, accenna un saluto col capo e se ne va subito, senza aver detto una parola per tutto il tempo.
+Sembra certo che tu sappia trovare d'istinto la stanza giusta; o forse è solo abituato a mettere alla prova i visitatori.
+Per fortuna hai riconosciuto il caldo profumo di legno di melo bruciato che emanava da quel valletto, ed è stato quel profumo a condurti all'unica porta da cui proviene un odore simile.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Image(image="66_i05", fadetime=0, xScale=1, yScale=1,screenadapt="coverall")]
+[Background(image="bg_black",screenadapt="coverall")]
+[PlaySound(key="$d_avg_gateopen")]
+[playsound(key="$d_avg_woodcracle", loop=true, channel="bgs",volume=0)]
+[SoundVolume(volume=0.7, channel="bgs",fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[delay(time=1)]
+[playMusic(key="$m_avg_ursusdaily_loop", volume=0.6)]
+È una stanza silenziosa e appartata.
+[ImageTween( xScaleFrom=1, yScaleFrom=1, xScaleTo=1.3, yScaleTo=1.3, duration=60)]
+È come se enormi pareti di pietra, mute, avessero ritagliato in questa città gelida e cupa uno spazio che nessuno può disturbare.
+Fin dove arriva lo sguardo, c'è soltanto un'elegante figura grigio-azzurra, in piedi in fondo alla stanza spoglia.
+[Dialog]
+[Decision(options="Buongiorno.", values="1")]
+[Predicate(references="1")]
+[Decision(options="Altezza, granduchessa Elisaveta Konstantinovna Lacitsara: i miei omaggi.;……", values="1;2")]
+[Predicate(references="1")]
+[name="Granduchessa Elisa"]Sento il suo rispetto. Ma non serve tanta formalità: può chiamarmi granduchessa Elisa, come fanno i miei amici.
+[name="Granduchessa Elisa"]Ho la sensazione che lei sia una persona di mente acuta.
+[Predicate(references="2")]
+[name="Eloysius"]Puoi rivolgerti a lei come granduchessa Elisa.
+[name="Eloysius"]…Le chiedo scusa, Altezza. Avrei dovuto ricordare a chi mi accompagna le regole dell'etichetta.
+[name="Granduchessa Elisa"]Che importanza ha?
+[name="Granduchessa Elisa"]La sincera benevolenza non ha bisogno dell'etichetta. Lasciamo che chi ci fa visita si rilassi un po'.
+[Predicate(references="1;2")]
+È una voce dolce e ingenua, che non ti aspettavi.
+La padrona di casa si volta lentamente.
+[Dialog]
+[SoundVolume(volume=0.4, channel="bgs",fadetime=2)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[delay(time=1)]
+[image]
+[Background(image="66_g2_farnorthgovernment",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[charslot(slot="m",name="avg_npc_1962_1#3$1",duration=1.5)]
+[delay(time=2.5)]
+[name="Granduchessa Elisa"]Do il benvenuto a ogni ospite che visita Bresk…
+[name="Granduchessa Elisa"]Elotta, non dovresti presentarmi chi ti accompagna?
+[charslot(slot="m",name="avg_npc_1966_1#1$1")]
+[name="Eloysius"]Oh, certo… Ecco il Dottore di Rhodes Island Pharmaceuticals di cui le parlavo poco fa—
+[Dialog]
+[charslot]
+[Decision(options="Mi chiamo {@nickname}.;Può chiamarmi Dr. {@nickname}.", values="1;2")]
+[Predicate(references="1;2")]
+[Decision(options="È un onore poter essere al suo cospetto.;Spero che la mia visita non sia inopportuna.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_npc_1962_1#3$1")]
+[name="Granduchessa Elisa"]Non sia così formale. Venga avanti, prego, si sieda più vicino al camino. Un servitore porterà subito del tè caldo.
+[name="Granduchessa Elisa"]Chi viene da lontano forse fatica ad abituarsi a Bresk in questa stagione. Ma, per quanto sia remota, anche questa città conosce giorni miti e piacevoli.
+[name="Granduchessa Elisa"]Allora, il suo viaggio fin qui è andato bene?
+[Dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Temo che “bene” non sia la parola giusta…;A Bresk l'ordine pubblico è davvero impeccabile.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_npc_1962_1#1$1")]
+[name="Granduchessa Elisa"]Mi creda: tutto ciò che ha visto qui ha il solo scopo di preservare la pace che questa città ha conquistato con fatica.
+[name="Granduchessa Elisa"]Elotta mi ha già illustrato a fondo le straordinarie competenze in fatto di oripatia della persona che ha appena conosciuto: proprio il genere di talento di cui questa città oggi ha un gran bisogno.
+[Dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Qui c'è bisogno di esperti di oripatia?;Ursus… ha bisogno di esperti di oripatia?", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_npc_1962_1#1$1")]
+[name="Granduchessa Elisa"]Il nostro giovane imperatore desidera far scendere la sua grazia in egual misura su ogni suddito dell'Impero; non vuole nemmeno che essere infetti o no diventi un criterio per distinguere i suoi sudditi.
+[name="Granduchessa Elisa"]Per questo si sobbarca fatiche immense, al punto da spezzare il cuore a qualunque suo ministro lo veda.
+[name="Granduchessa Elisa"]Ma pochi capiscono davvero che tesoro prezioso sia un animo puro come quello di Sua Maestà. Noi che lo seguiamo dobbiamo impegnarci a mettere in pratica la sua volontà.
+[name="Granduchessa Elisa"]Bresk confina con il più grande distretto minerario del lontano nord, ma le cure per l'oripatia di cui disponiamo qui non sono ancora all'altezza degli ideali di Sua Maestà. Per questo abbiamo bisogno di medici capaci.
+[charslot(slot="m",name="avg_npc_1966_1#1$1")]
+[name="Eloysius"]Se lo scopo è questo, qui non troverà nessuno che possa collaborare con lei meglio di Dr. {@nickname}.
+[name="Eloysius"]Ho visto con i miei occhi gli imponenti lavori scientifici pubblicati da Rhodes Island: a differenza di quei pedanti tarlati delle università imperiali, capaci solo di rimasticare le idee altrui, Rhodes Island possiede conoscenze d'avanguardia sull'oripatia.
+[charslot(slot="m",name="avg_npc_1962_1#3$1")]
+[name="Granduchessa Elisa"]Oh… non avevo mai sentito questa giovane e orgogliosa ufficiale esprimere ammirazione per qualcuno, in nessuna occasione.
+[name="Granduchessa Elisa"]È stato il lavoro a Grypherburg a cambiarti il carattere? Ricordo ancora bene tuo padre che si lamentava di come lo mettessi in imbarazzo, una volta dopo l'altra, ai banchetti del duca.
+[charslot(slot="m",name="avg_npc_1966_1#1$1")]
+[name="Eloysius"]Mi fa arrossire, Altezza.
+[name="Eloysius"]Mi conceda comunque una giustificazione un po' presuntuosa: ho sempre ammirato chi ha vero talento, come lei, e come Dr. {@nickname}, qui al mio fianco.
+[name="Eloysius"]La ringrazio di ricordarsi di mio padre: per poco dimenticavo di porgerle i suoi saluti.
+[charslot(slot="m",name="avg_npc_1962_1#3$1")]
+[name="Granduchessa Elisa"]Se non altro, le sue fabbriche producono ancora le migliori uniformi per ogni soldato del lontano nord, e il suo nome si sente ancora a ogni banchetto della frontiera.
+[name="Granduchessa Elisa"]…Ma torniamo a chi abbiamo qui con noi.
+[charslot(slot="m",name="avg_npc_1962_1#1$1")]
+[name="Granduchessa Elisa"]Parliamo con franchezza: che intenzioni ha Rhodes Island qui a Bresk?
+[Dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Speriamo che ci permetta di entrare nei distretti minerari del lontano nord.;Abbiamo perso i contatti con una nostra squadra medica itinerante nel distretto minerario centrale.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_npc_1962_1#2$1")]
+[delay(time=1.5)]
+[charslot(slot = "m", focus = "n")]
+Alle tue parole, la granduchessa lascia trasparire per un istante una certa sorpresa, senza però perdere il contegno.
+Guarda verso Eloysius, e tu cogli con precisione lo sguardo sfuggente della giovane della Guardia dell'Impero.
+La granduchessa emette un lungo sospiro, come se fosse sinceramente afflitta.
+[charslot(slot="m",name="avg_npc_1962_1#4$1")]
+[name="Granduchessa Elisa"]Ah… Dr. {@nickname}… è così che devo chiamarla, giusto?
+[name="Granduchessa Elisa"]Se questa giovane le ha fatto credere qualcosa che non doveva, me ne rammarico.
+[name="Granduchessa Elisa"]Saremmo lieti se Rhodes Island aprisse un ufficio a Bresk, e sono disposta a offrirle tutto l'aiuto che posso…
+[name="Granduchessa Elisa"]Ma i distretti minerari del lontano nord, al momento, non sono un posto da visitare.
+[name="Granduchessa Elisa"]Se i suoi compagni si sono persi nel distretto minerario, mi lasci le ultime informazioni sui loro spostamenti e una descrizione del loro aspetto: manderò tutti gli uomini necessari ad aiutarla a ritrovarli.
+[Dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Mi perdoni, ma credo che dovremmo parlarne ancora con attenzione…", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_npc_1962_1#4$1")]
+[name="Granduchessa Elisa"]Temo che…
+[charslot(slot="m",name="avg_npc_1966_1#1$1")]
+[name="Eloysius"]Altezza.
+[name="Eloysius"]E se fossi io a invitarli a venire con me, a nome mio?
+[charslot(slot="m",name="avg_npc_1962_1#4$1")]
+[name="Granduchessa Elisa"]Oh, Elotta… sempre con questi tuoi piccoli giochetti birichini.
+[name="Granduchessa Elisa"]Sai benissimo che Bresk ha bisogno di medici specializzati in oripatia.
+[name="Granduchessa Elisa"]Sai benissimo che basterebbe una tua raccomandazione, e non lo considererei nemmeno un favore: permetterei ai tuoi amici di lavorare qui.
+[name="Granduchessa Elisa"]E invece guarda cosa stai facendo. Vuoi trascinare i nostri preziosi ospiti in un pasticcio di fango e neve?
+[name="Granduchessa Elisa"]Elotta… stai complicando le cose.
+[charslot(slot="m",name="avg_npc_1966_1#1$1")]
+[name="Eloysius"]Non è una faccenda complicata… mi perdoni, Altezza.
+[name="Eloysius"]Non ho mai nascosto il motivo per cui sono venuta qui.
+[name="Eloysius"]Che l'imperatore mi sia testimone: a Grypherburg non c'è anima viva che tema per la stabilità della Bresk che lei governa.
+[name="Eloysius"]Ma su questo distretto minerario, chiuso proprio adesso, e sulle mutazioni degli infetti, i curiosi non sono pochi.
+[name="Eloysius"]Chi arriva qui potrebbe essere qualche giovane sfaccendato della nuova nobiltà, o un esperto di oripatia. Ma potrebbe anche essere il capitano di qualche Armata, o un pezzo grosso del Consiglio imperiale.
+[charslot(slot = "m", focus = "n")]
+Il tono della giovane della Guardia dell'Impero resta leggero, al punto che è quasi impossibile capire se l'asprezza delle sue parole sia la sfrontatezza di chi non conosce le buone maniere o una provocazione dal significato più profondo.
+La granduchessa Elisa socchiude gli occhi.
+[charslot(slot="m",name="avg_npc_1962_1#1$1")]
+[name="Granduchessa Elisa"]Se hanno dei dubbi, che vengano pure con i loro dubbi.
+[name="Granduchessa Elisa"]Per le Armate sono una banderuola che strizza l'occhio ai nuovi nobili, per il Consiglio imperiale una granduchessa di frontiera: ormai sono abituata ai dubbi e alla curiosità morbosa di tutti nei confronti di Bresk.
+[name="Granduchessa Elisa"]Dunque, cara Elotta, a nome di chi sei venuta a chiedermi conto?
+[charslot(slot="m",name="avg_npc_1966_1#11$1")]
+[name="Eloysius"]No, no, no! Lei ha di sicuro frainteso!
+[charslot(slot="m",name="avg_npc_1966_1#1$1")]
+[name="Eloysius"]Lo sa bene: venire in visita nei suoi possedimenti, per me, è l'incarico più comodo che ci sia.
+[name="Eloysius"]Sono qui solo per chiederle se può permettere a questi esperti di oripatia di venire con me nel distretto minerario, a far luce sulle anomalie degli infetti.
+[charslot(slot="m",name="avg_npc_1962_1#1$1")]
+[name="Granduchessa Elisa"]……
+[Dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Mi permettete di intervenire?", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_npc_1962_1#1$1")]
+[name="Granduchessa Elisa"]Mi perdoni, illustre ospite. Prego, parli pure.
+[Dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Vorrei chiarire la posizione di Rhodes Island.", values="1")]
+[Predicate(references="1")]
+[Decision(options="Rhodes Island è solo un'azienda farmaceutica che cerca di risolvere i problemi degli infetti.;Siamo in pensiero per i nostri amici scomparsi, e dobbiamo ritrovarli al più presto.", values="1;2")]
+[Predicate(references="1;2")]
+[Decision(options="In tutto il resto, Rhodes Island non intende intromettersi, né potrebbe farlo.", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_npc_1962_1#1$1")]
+[name="Granduchessa Elisa"]Prima non gliel'ho chiesto, ma non posso fare a meno di domandarmelo—
+[name="Granduchessa Elisa"]Perché i suoi compagni erano andati nel distretto minerario centrale?
+[Dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Erano andati a raccogliere casi di oripatia.;Sono gente di Ursus.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_npc_1962_1#1$1")]
+[name="Granduchessa Elisa"]Oh…
+[Dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Gli scopi di Rhodes Island sono limpidi.", values="1")]
+[Predicate(references="1")]
+[Decision(options="Dopotutto, dietro Rhodes Island non c'è nessuna potenza.;Dopotutto, Rhodes Island non sa niente di questo posto.", values="1;2")]
+[Predicate(references="1")]
+Appena hai finito di parlare, ti rendi conto che parole troppo dirette rischiano di rendere la promessa poco credibile; ma una dichiarazione così avventata rende anche difficile sospettare che nasconda secondi fini.
+Sul volto della granduchessa compare un'espressione incuriosita.
+[Predicate(references="2")]
+La granduchessa, che fino a quel momento ha seguito con attenzione le tue parole, finalmente lascia trasparire un leggero cedimento.
+Il cambiamento sul suo viso è molto controllato, ma ti sembra che il suo sguardo si sia davvero addolcito un poco.
+[Predicate(references="1;2")]
+[Dialog]
+[Decision(options="Insomma, vogliamo soltanto ritrovare i nostri compagni.;È la nostra unica richiesta.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_npc_1962_1#1$1")]
+[name="Granduchessa Elisa"]Da una parte una giovane a cui tengo, dall'altra dei medici esperti di oripatia che vogliono solo ritrovare i loro compagni…
+[name="Granduchessa Elisa"]Se rifiutassi ancora, non sembrerei troppo insensibile?
+[charslot(slot="m",name="avg_npc_1966_1#1$1")]
+[name="Eloysius"]Lo capisco bene: era solo preoccupata per i nostri amici venuti da lontano, temeva che finissero in pericolo.
+[charslot(slot="m",name="avg_npc_1962_1#1$1")]
+[name="Granduchessa Elisa"]Certo che non voglio che nessuno su questa terra vada incontro a sventure. Se avessi abbastanza tempo, manderei una stufa a ogni persona che vive sulle distese ghiacciate.
+[name="Granduchessa Elisa"]Elotta, mi prometti che farai di tutto per garantire la sicurezza dei nostri amici?
+[charslot(slot="m",name="avg_npc_1966_1#1$1")]
+[name="Eloysius"]…La prego, abbia fiducia in me.
+[charslot(slot="m",name="avg_npc_1962_1#1$1")]
+[name="Granduchessa Elisa"]Bene, bene. Dr. {@nickname}, vada pure, vada a ritrovare i suoi compagni.
+[name="Granduchessa Elisa"]Concedo a Rhodes Island il permesso di accedere ai distretti minerari del lontano nord.
+[Dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Grazie per la sua misericordia.", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_npc_1962_1#1$1")]
+[name="Granduchessa Elisa"]Vorrei davvero essere misericordiosa, ma in verità ben pochi ringraziano qualcuno per la sua misericordia.
+[name="Granduchessa Elisa"]La gente teme e venera chi le strappa di mano i suoi diritti, e poi si profonde in ringraziamenti verso chi gliene restituisce una parte. Ma credo che questo, comunque lo si guardi, non si possa chiamare misericordia.
+[name="Granduchessa Elisa"]Il vento del lontano nord è gelido: si procuri abiti pesanti, Dr. {@nickname}.
+[stopmusic(fadetime=2)]
+[Dialog]
+[StopSound(channel="bgs", fadetime=2)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[delay(time=1)]
+[Background(image="66_g1_bleskstreet",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[playMusic(intro="$darkness01_intro",key="$darkness01_loop", volume=0.6)]
+[charslot(slot = "m", name = "avg_1037_amiya3_1#8$1",duration=0.5)]
+[delay(time=1)]
+[name="Amiya"]Dottore, eccovi qui!
+[charslot(slot="m",name="avg_npc_1966_1#1$1")]
+[name="Eloysius"]Ehm… non c'è bisogno di agitarsi tanto, signorina Amiya.
+[name="Eloysius"]Questo è il centro amministrativo di Bresk, mica un covo di demoni. La nostra chiacchierata è andata piuttosto bene, giusto?
+[Dialog]
+[charslot(slot = "m", focus = "n")]
+[Dialog]
+[Decision(options="Benissimo.;Con qualche imprevisto.", values="1;2")]
+[Predicate(references="1;2")]
+[Decision(options="Continui a nascondere qualcosa.;A noi come alla granduchessa.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_npc_1966_1#2$1")]
+[name="Eloysius"]E va bene, lo ammetto.
+[charslot(slot="m",name="avg_npc_1966_1#1$1")]
+[name="Eloysius"]Ma era davvero la migliore occasione di dialogo che potessi creare. Quanto al risultato, non male, no?
+[Dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="La granduchessa…", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_npc_1966_1#1$1")]
+[name="Eloysius"]Sì?
+[Dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="È un po' diversa da come me l'aspettavo.", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_npc_1966_1#1$1")]
+[name="Eloysius"]Oh? E come te l'aspettavi?
+[Dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Più spietata.;Più difficile da convincere.", values="1;2")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_npc_1966_1#1$1")]
+[name="Eloysius"]Se ti riferisci solo ai metodi con cui gestisce le emergenze, allora non hai torto.
+[charslot(slot="m",name="avg_npc_1966_1#3$1")]
+[name="Eloysius"]Dopo le mutazioni, gli infetti coinvolti sono stati subito mandati all'istituto di ricerca del distretto minerario per essere tenuti sotto controllo, e lei ha preteso che i ricercatori ne scoprissero la causa entro una settimana, pena l'esilio o l'espulsione.
+[name="Eloysius"]Poi ha dichiarato la legge marziale in tutto il lontano nord, ha rinchiuso tutti i minatori nel distretto minerario e ha bloccato ogni mezzo di comunicazione, perché all'esterno non trapelasse la minima notizia.
+[name="Eloysius"]Efficiente, ma anche spietata.
+[Predicate(references="2")]
+[charslot(slot="m",name="avg_npc_1966_1#1$1")]
+[name="Eloysius"]Basta che tu sappia individuare con precisione ciò che lei vuole evitare o nascondere, e convincerla non è poi difficile.
+[charslot(slot="m",name="avg_npc_1966_1#3$1")]
+[name="Eloysius"]Il problema è che, il più delle volte, ti terrà all'oscuro, e non troverai nessun punto da cui attaccare.
+[name="Eloysius"]Prendi gli infetti, per esempio. Le loro mutazioni sono patologiche, sono un nuovo sintomo dell'oripatia, o qualcos'altro?
+[name="Eloysius"]Non ci sono altri dettagli, ed è questo il problema. Le notizie arrivate a Grypherburg si fermano qui: appena un infetto muta, viene subito mandato all'istituto di ricerca del distretto minerario e tenuto sotto controllo.
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_npc_1966_1#4$1")]
+[name="Eloysius"]Ho letto l'articolo che avete pubblicato sui cambiamenti dell'Originium e sui nuovi sintomi dell'oripatia, e anche gli istituti di ricerca di tutta Ursus hanno già avviato progetti partendo da quell'articolo.
+[name="Eloysius"]Se si trattasse delle mutazioni descritte nell'articolo, non ci sarebbe stata una reazione del genere.
+[name="Eloysius"]Le mutazioni degli infetti nel distretto minerario significano, con ogni probabilità, una minaccia del tutto nuova.
+[charslot(slot = "m", name = "avg_1037_amiya3_1#6$1")]
+[name="Amiya"]Una minaccia del tutto nuova…
+[charslot(slot="m",name="avg_npc_1966_1#4$1")]
+[name="Eloysius"]L'istituto indaga sulle cause, il distretto minerario è sotto legge marziale, tutti i minatori sono isolati.
+[name="Eloysius"]Così tutti pensano che il problema sia risolto. Ma in realtà?
+[name="Eloysius"]Da quando è successo, il lavoro nelle miniere si è fermato, le comunicazioni sono interrotte, e le richieste di chiarimenti da Grypherburg restano senza risposta. Nessuno può, né osa, andare a fondo della questione.
+[Dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Ma se la granduchessa volesse davvero nascondere qualcosa…;Allora fin dall'inizio non ci avrebbe lasciato entrare a Bresk.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_npc_1966_1#4$1")]
+[name="Eloysius"]L'hai già incontrata, e forse ora pensi che sia davvero un'amministratrice “misericordiosa”.
+[name="Eloysius"]Certo che vi ha fatto entrare: dopotutto questa è “la terra più amica degli infetti di tutta Ursus”, la “Perla del lontano nord”, il “paradiso del nord di Ursus”—
+[name="Eloysius"]Bresk, capoluogo di Breskenoy.
+[name="Eloysius"]A parte il fatto che sembra poco popolata, in questi due giorni non avete notato niente di strano in città: è così che lei governa il lontano nord.
+[charslot(slot="m",name="avg_npc_1966_1#5$1")]
+[name="Eloysius"]Proprio come, da quando è diventata governatrice, nel suo territorio nessuno è mai stato condannato a morte. Ma sono forse diminuite, qui, le morti ingiuste? Per niente.
+[Dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Sembra che tu abbia parecchio da ridire su di lei.", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_npc_1966_1#1$1")]
+[name="Eloysius"]Oh, qui mi fai un torto. Giuro che il giudizio di poco fa non ha niente di personale: ho solo risposto alle domande.
+[charslot(slot="m",name="avg_npc_1966_1#1$1")]
+[name="Eloysius"]Dopotutto dobbiamo collaborare, no?
+[charslot(slot = "m", name = "avg_1037_amiya3_1#1$1")]
+[name="Amiya"]Ho capito, signorina Eloysius. Allora questi infetti mutati sono ancora sotto il controllo dell'istituto di ricerca del distretto minerario?
+[charslot(slot="m",name="avg_npc_1966_1#1$1")]
+[name="Eloysius"]Esatto. Per la precisione, sono all'istituto di ricerca del distretto minerario centrale del lontano nord.
+[Dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Ma quello non è…?;……", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot = "m", name = "avg_1037_amiya3_1#5$1")]
+[name="Amiya"]È anche la prima tappa del nostro viaggio.
+[charslot(slot="m",name="avg_npc_1966_1#1$1")]
+[name="Eloysius"]Davvero? Se la destinazione è la stessa, tanto meglio.
+[charslot(slot="m",name="avg_npc_1966_1#1$1")]
+[name="Eloysius"]Avete qualche altra domanda?
+[Dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Sei molto sincera.;Hai molta fretta.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_npc_1966_1#1$1")]
+[name="Eloysius"]Esatto, per questo fin dall'inizio non avevo intenzione di girarci intorno con voi.
+[charslot(slot = "m", name = "avg_1037_amiya3_1#1$1")]
+[name="Amiya"]Signorina Eloysius, ho ancora una domanda.
+[charslot(slot="m",name="avg_npc_1966_1#1$1")]
+[name="Eloysius"]Prego.
+[charslot(slot = "m", name = "avg_1037_amiya3_1#1$1")]
+[name="Amiya"]Prima, a casa della sua amica, la nostra conversazione è finita in fretta. È una domanda che avrei dovuto farle fin dall'inizio, ma non ne ho mai avuto l'occasione.
+[charslot(slot = "m", name = "avg_1037_amiya3_1#6$1")]
+[name="Amiya"]Lei, personalmente, che risultato vuole ottenere da questa indagine?
+[charslot(slot="m",name="avg_npc_1966_1#1$1")]
+[name="Eloysius"]…Vuoi la risposta seria?
+[Dialog]
+[charslot(slot="m",name="avg_npc_1966_1#3$1")]
+[delay(time=1.5)]
+[charslot(slot="m",name="avg_npc_1966_1#10$1")]
+[name="Eloysius"]Voglio la verità. La verità sulle mutazioni degli infetti del distretto minerario centrale.
+[charslot(slot="m",name="avg_npc_1966_1#4$1")]
+[name="Eloysius"]Non voglio che i minatori infetti soffrano senza motivo, e non voglio che il popolo di Ursus resti all'oscuro di un disastro che potrebbe abbattersi su di lui.
+[Dialog]
+[Delay(time=2)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=2)]
+[hidecgitem]
+[Image]
+[charslot] 

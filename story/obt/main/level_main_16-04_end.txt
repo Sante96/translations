@@ -1,0 +1,830 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[Background(image="66_g3_miningarea",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=2)]
+[dialog]
+[animtext(id = "at1", name = "group_location_stamp", style="avg_only_heavy", pos = "-400,-200", block = false)]<p=1>Ursus, distretto minerario centrale del lontano nord</>
+[delay(time=3)]
+[animtextclean]
+[delay(time=1)]
+[playMusic(intro="$mist_intro",key="$mist_loop", volume=0.6)]
+[playsound(key="$d_avg_snowcrwdmarch", loop=true, channel="f")]
+[delay(time=1)]
+[charslot(slot = "m", name = "avg_1037_amiya3_1#1$1",duration = 1)]
+[StopSound(channel="f", fadetime=2)]
+[delay(time=2)]
+[name="Amiya"]Ormai siamo vicini all'istituto di ricerca.
+[charslot(slot = "m", name = "avg_1037_amiya3_1#7$1")]
+[name="Amiya"]Però per tutta la strada c'è stato un gran silenzio… Qui intorno ci abita davvero qualcuno?
+[charslot(slot="m",name="avg_npc_1966_1#1$1")]
+[name="Eloysius"]Tre giorni fa la granduchessa ha ordinato all'improvviso a tutti gli abitanti nel raggio di trenta chilometri dal distretto minerario centrale di andarsene entro ventiquattr'ore.
+[name="Eloysius"]È vero che il lontano nord è già di per sé vasto e poco popolato, ma evacuare in così poco tempo un'area tanto grande non è affatto un'impresa da poco.
+[name="Eloysius"]Per non parlare del fatto che, mentre li si evacuava, bisognava anche convincerli tutti a tenere la bocca chiusa…
+[charslot(slot="m",name="avg_npc_1966_1#3$1")]
+[name="Eloysius"]Però si dice che questa granduchessa abbia sempre avuto il controllo assoluto su ogni faccenda del lontano nord. C'è persino chi sostiene che qui il suo prestigio superi addirittura quello di…
+[charslot(slot="m",name="avg_npc_1966_1#1$1")]
+[name="Eloysius"]Sua Maestà mi perdoni, non avrei dovuto dirlo.
+[Dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Alla fine ci ha dato il via libera…;Vuol dire che le nostre indagini non la preoccupano affatto.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_npc_1966_1#1$1")]
+[name="Eloysius"]Non è detto.
+[name="Eloysius"]Davanti a una della Guardia dell'Impero venuta da Grypherburg, la granduchessa non può certo opporsi apertamente.
+[name="Eloysius"]A essere obiettivi, in questi anni la granduchessa ha sempre fatto da cuscinetto tra le Armate del nord e il Consiglio imperiale, impedendo che i vecchi rancori tra le due parti sfociassero in uno scontro aperto.
+[name="Eloysius"]Bisogna ammetterlo: per riuscirci ci vuole una notevole abilità.
+[name="Eloysius"]Si è guadagnata la fiducia di entrambe le parti, ma proprio per questo non può mai mostrarsi di parte con nessuna delle due.
+[Dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Non ti fai problemi a parlare di questi argomenti.;Credevo che in Ursus non se ne potesse parlare liberamente.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_npc_1966_1#13$1")]
+[name="Eloysius"]Ah ah… Ti sorprende? Dr. {@nickname}, forse hai qualche idea sbagliata su Ursus.
+[charslot(slot="m",name="avg_npc_1966_1#1$1")]
+[name="Eloysius"]Quello che ho detto sono solo chiacchiere che si sentono a qualunque banchetto nobiliare di Grypherburg.
+[name="Eloysius"]Però, se non conosci a menadito le storie di cui si chiacchiera, come fai a prendere parte alle conversazioni a tavola?
+[name="Eloysius"]Naturalmente, una cosa sono le chiacchiere. Se poi qualcuno crede davvero che basti questo per trovare il modo di fare carriera, e prova pure a metterlo in pratica, allora è tutto un altro discorso.
+[Dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Un punto di vista interessante.", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_npc_1966_1#1$1")]
+[name="Eloysius"]Ad ogni modo, che la granduchessa non abbia davvero niente da nascondere o che sia convinta di aver coperto bene ogni traccia…
+[charslot(slot="m",name="avg_npc_1966_1#4$1")]
+[name="Eloysius"]In un istituto incaricato di studiare gli infetti mutati qualcosa dev'essere rimasto per forza.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[playsound(key="$d_avg_riot", loop=true, channel="bgs",volume=0)]
+[SoundVolume(volume=0.1, channel="bgs",fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[charslot(slot="m",name="avg_1037_amiya3_1#7$1",duration=1)]
+[delay(time=2)]
+[name="Amiya"]Sentite… non vi sembrano rumori di combattimento?
+[charslot(slot="m",name="avg_1037_amiya3_1#10$1")]
+[name="Amiya"]Laggiù… sono minatori e vigilanti?
+[charslot]
+[Dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Non possiamo restare a guardare.;Tutti pronti a prestare soccorso.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="char_401_elysm_na_1#8",duration=0.5)]
+[delay(time=1)]
+[name="Elysium"]A-aspettate un attimo!
+[name="Elysium"]Io ho la vista più buona, li vedo bene!
+[charslot(slot="m",name="char_401_elysm_na_1#6")]
+[name="Elysium"]Quelli che le stanno prendendo… sono del Corpo di vigilanza?
+[charslot(slot="m",name="avg_npc_1966_1#11$1")]
+[name="Eloysius"]…Come?
+[charslot(duration=0.5)]
+Seguendo il dito di Elysium, vedete in lontananza due gruppi che si azzuffano, e vi trovate davanti a una scena piuttosto assurda—
+Una squadra di vigilanti viene inseguita e malmenata da minatori infetti molto più numerosi di loro.
+L'equipaggiamento dei vigilanti, tutt'altro che di prima qualità, non serve a nulla: i bastoni e i picconi dei minatori si abbattono su di loro un colpo dopo l'altro.
+[charslot(slot="m",name="avg_4179_monstr_1#5$1")]
+[name="Mon3tr"]Ehm…
+[name="Mon3tr"]Dottore, in una situazione così… dobbiamo comunque andare a salvarli?
+[charslot]
+[Dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Prima di tutto evitiamo che la situazione degeneri.;Cerchiamo di capire meglio cosa succede.", values="1;2")]
+[Predicate(references="1;2")]
+[stopmusic(fadetime=2)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[charslot]
+[SoundVolume(volume=0.3, channel="bgs",fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[delay(time=0.5)]
+[playMusic(intro="$tense_intro",key="$tense_loop", volume=0.6)]
+[charslot(slot="m",name="avg_npc_082",duration=0.5)]
+[delay(time=0.7)]
+[charslot(slot ="m", action="shake", power=10, times=50, duration=0.5)]
+[delay(time=1)]
+[name="Vigilante nel panico"]Basta! Fermi, fermatevi!
+[name="Vigilante nel panico"]Che volete fare? Volete ammazzarci davvero? *Parolaccia di Ursus*, Ursus non ve la farà passare liscia!
+[dialog]
+[charslot]
+[charslot(slot="m",name="avg_npc_1969_1#1$1",duration=0.5)]
+[delay(time=1)]
+[name="Minatore irritato"]Ah… ah…
+[name="Minatore irritato"]E allora… e allora? Ci avete mai trattati da esseri umani? Non siamo forse persone anche noi…
+[multiline(name="Minatore irritato")]Tanto per noi non c'è comunque scampo… Crepate anche voi…
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[multiline(name="Minatore irritato")]Crepa!
+[dialog]
+[charslot(slot = "m",action="zoom", poszoom = "0.5,0.5", scale=1.1,duration = 0.2)]
+[Blocker(a=0, r=0, g=0, b=0, afrom=0.8, rfrom=1, gfrom=1, bfrom=1, fadetime=0.3, block=false)]
+[CameraShake(duration=0.2, xstrength=15, ystrength=15, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$swordtsing4")]
+[delay(time=0.2)]
+[charslot(slot = "m",action="zoom", poszoom = "0.5,0.5", scale=1,duration = 0.2)]
+[delay(time=0.5)]
+[name="Minatore irritato"]La mia mano—
+[name="Minatore irritato"]Ma tu… tu da dove sbuchi? Che razza di mostro sei!
+[dialog]
+[charslot]
+[charslot(slot="m",name="avg_4179_monstr_1#11$2",duration=1)]
+[delay(time=1.5)]
+[name="Mon3tr"]Mostro? Ah ah, non mi dispiace mica che mi chiamino così.
+[charslot(slot="m",name="avg_4179_monstr_1#2$2")]
+[name="Mon3tr"]Mi scusi, signore, può fermarsi un attimo? Avremmo bisogno di qualche informazione da voi…
+[charslot(slot="m",name="avg_npc_1969_1#1$1")]
+[name="Minatore irritato"]Perché? Vuoi proteggere queste bestie dei vigilanti? Sei venuta anche tu a prenderci?
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Minatore irritato"]*Parolaccia di Ursus*, mai! Non torneremo mai più indietro con voi buoni buoni!
+[charslot(slot = "m", focus = "n")]
+Il minatore, furioso, è sempre più agitato e solleva in alto il piccone.
+[dialog]
+[playsound(key="$d_avg_OriginiumArts_heart_1")]
+[stopmusic(fadetime=2)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Subtitle(text="“Fermati.”", x=300, y=370, alignment="center", size=26, delay=0.04, width=700, block=false)]
+[Subtitle]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[StopSound(channel="bgs", fadetime=2)]
+Una voce di provenienza ignota gli risuona nella mente: il minatore sente l'arma che stringe farsi all'improvviso pesantissima, e le gambe come incatenate; per quanto ci provi, non riesce più a muoverle.
+[charslot(slot="m",name="avg_npc_1969_1#1$1")]
+[name="Minatore irritato"]Ma che— Maledizione! Che Arti sono queste?
+[dialog]
+[charslot]
+[playMusic(intro="$darkness02_intro",key="$darkness02_loop", volume=0.6)]
+[playsound(key="$d_avg_snowbootwalk")]
+[charslot(slot="m",name="avg_1037_amiya3_1#1$1",duration=1)]
+[delay(time=2)]
+[name="Amiya"]Signore… potrebbe concederci un momento per parlare?
+[charslot(slot = "m", focus = "n")]
+Amiya si fa avanti e tende la mano destra verso il minatore, scoprendo i cristalli di Originium sul polso, prima nascosti dalla manica.
+[charslot(slot="m",name="avg_1037_amiya3_1#1$1")]
+[name="Amiya"]Come vede, sono infetta. Anche la squadra alle mie spalle è formata in gran parte da infetti.
+[name="Amiya"]La prego di credermi: non abbiamo alcuna cattiva intenzione.
+[charslot(slot="m",name="avg_npc_1969_1#1$1")]
+[name="Minatore tornato calmo"]Infetti… anche voi siete infetti.
+[name="Minatore tornato calmo"]E con delle Arti fortissime…
+[name="Minatore tornato calmo"]Voi… voi siete “Reunion”, vero?!
+[charslot(slot="m",name="avg_4179_monstr_1#8$1")]
+[name="Mon3tr"]…Eh?
+[charslot(slot="m",name="avg_1037_amiya3_1#5$1")]
+[name="Amiya"]No… non siamo Reunion.
+[charslot(slot="m",name="avg_1037_amiya3_1#1$1")]
+[name="Amiya"]Veniamo da Rhodes Island, una compagnia farmaceutica…
+[charslot(slot="m",name="avg_npc_1969_1#1$1")]
+[name="Minatore tornato calmo"]Tsk… e io che credevo di aver incontrato quelli della leggendaria Reunion.
+[name="Minatore tornato calmo"]Lo sapevo… Un'organizzazione di infetti uniti tra loro? Comunque la si guardi, è una favola.
+[Dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Posso chiedervi…", values="1")]
+[Predicate(references="1")]
+[Dialog]
+[Decision(options="Dove avete sentito parlare di “Reunion”?;Cosa avete sentito dire su “Reunion”?", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_npc_1969_1#1$1")]
+[name="Minatore tornato calmo"]Rankin, ce l'ha detto Rankin.
+[name="Minatore tornato calmo"]Al sud, quasi al confine con Kazimierz, c'è un gruppo di infetti che ha un territorio tutto suo: accolgono gli infetti che vanno a chiedere aiuto e cacciano chiunque voglia fare del male agli infetti.
+[name="Minatore tornato calmo"]Rankin non dice mai bugie, e spero anch'io che sia vero! Ma… Kazimierz, è lontanissimo, come diavolo ci si arriva?
+[charslot(slot="m",name="avg_1037_amiya3_1#1$1")]
+[name="Amiya"]Questo “Rankin” fa parte di Reunion?
+[charslot(slot="m",name="avg_npc_1969_1#1$1")]
+[name="Minatore tornato calmo"]Chissà, non lo so nemmeno io.
+[name="Minatore tornato calmo"]Però qui è il nostro grande eroe: quando c'è lui, i vigilanti non osano mai darci fastidio. Dicono che le persone portate all'istituto di ricerca le abbia salvate tutte lui—
+[dialog]
+[charslot]
+[charslot(slot="m",name="avg_npc_1970_1#1$1",duration=0.5)]
+[delay(time=0.8)]
+[name="Minatore in ansia"]Ehi! Che bisogno c'è di raccontargli tutto? Non sappiamo nemmeno cosa sono venuti a fare!
+[charslot(slot="m",name="avg_npc_1969_1#1$1")]
+[name="Minatore tornato calmo"]Uhm… hai ragione.
+[name="Minatore tornato calmo"]Ehi, voi, ma cosa siete venuti a fare qui?
+[charslot(slot="m",name="avg_1037_amiya3_1#1$1")]
+[name="Amiya"]Abbiamo perso i contatti con dei nostri compagni, qui nei dintorni.
+[name="Amiya"]Per caso avete visto una squadra medica itinerante? Sono in nove, hanno sui vestiti il nostro stesso simbolo e distribuiscono medicine da queste parti…
+[charslot(slot="m",name="avg_npc_1969_1#1$1")]
+[name="Minatore tornato calmo"]Distribuire medicine a noi… come il Babbo Natale delle fiabe?
+[charslot(slot = "m", focus = "n")]
+I minatori si guardano in faccia, come se avessero sentito la barzelletta del secolo; ma è una barzelletta che non fa ridere per niente.
+[Dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Ma cosa sta succedendo in questa zona mineraria?;(Indicare i vigilanti che tremano lì accanto)", values="1;2")]
+[Predicate(references="1;2")]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[charslot(slot="m",name="avg_npc_1969_1#1$1")]
+[name="Minatore irritato"]*Violenta parolaccia di Ursus*! Sono degli assassini, vogliono ammazzarci! Ci hanno rinchiusi tutti insieme senza darci da mangiare, volevano farci morire di fame!
+[name="Minatore irritato"]Solo perché non riusciamo più a tirare fuori minerale, non ci danno neanche un boccone? Maledetti! Chissà cos'è successo alla vena, l'Originium è sparito all'improvviso!
+[name="Minatore irritato"]Non ce la facevamo più, dovevamo scappare, altrimenti saremmo morti tutti!
+[charslot(slot="m",name="avg_1037_amiya3_1#6$1")]
+[name="Amiya"]…È vero?
+[charslot(slot="m",name="avg_npc_082")]
+[name="Vigilante agitato"]Ch-che hai da guardarmi? Che vuoi fare?
+[name="Vigilante agitato"]Nel distretto minerario mancano i rifornimenti già da un pezzo! Quante pagnotte ci hanno dato in tutto questo mese? Vorremmo saperlo anche noi, cosa sta succedendo!
+[name="Vigilante agitato"]Non ci credi? Santo cielo, Sua Maestà ci assista, chi ha tempo da perdere a prendersela con questa gente? Se li facciamo crepare, poi in miniera chi ci va, noi?
+[dialog]
+[charslot(slot="m",name="avg_4179_monstr_1#7$2")]
+[delay(time=0.5)]
+[playsound(key="$Mon3tr_n")]
+[CameraShake(duration=0.5, xstrength=20, ystrength=20, vibrato=30, randomness=90, fadeout=true, block=true)]
+[delay(time=1)]
+[charslot(slot="m",name="avg_npc_082")]
+[charslot(slot = "m", action="shake", power=10, times=30,random=30, duration=0.3)]
+[delay(time=0.5)]
+[name="Vigilante agitato"]Iiih—! Ma che diavolo sei?! Va bene, va bene! Sto zitto, sto zitto!
+[charslot(slot="m",name="avg_npc_1969_1#1$1")]
+[name="Minatore irritato"]Non è una cosa di una o due miniere… Tutto il lontano nord, tutti i distretti minerari, tutti noi: ci hanno abbandonati.
+[name="Minatore irritato"]Abbiamo sentito che Rankin è stato il primo a ribellarsi: ha fatto fuori le guardie e se n'è andato con qualche centinaio di persone.
+[name="Minatore irritato"]Poi siamo scappati anche noi. Volevamo raggiungere il gruppo di Rankin e andarcene con loro, ma ormai sono lontani.
+[name="Minatore irritato"]Basta, vi abbiamo detto anche troppo. Visto che siete infetti anche voi, levatevi di mezzo e lasciateci ammazzare questi qui!
+[dialog]
+[charslot]
+[charslot(slot="m",name="avg_npc_1966_1#1$1",duration=0.5)]
+[delay(time=1)]
+[name="Eloysius"]Scusate… permettetemi di essere franca.
+[name="Eloysius"]Posso chiudere un occhio sul motivo per cui avete lasciato la vostra miniera: diciamo pure che l'avete fatto per mettervi in salvo.
+[name="Eloysius"]Ma se ammazzate davvero questi poveri disgraziati di vigilanti, allora sarà difficile uscirne in modo pulito.
+[charslot(slot="m",name="avg_1037_amiya3_1#10$1")]
+[name="Amiya"](Signorina Eloysius! Non si può parlare così!)
+[charslot(slot="m",name="avg_npc_1969_1#1$1")]
+[name="Minatore irritato"]E qui c'è pure un pezzo grosso tutto in ghingheri? Maledizione, non avrei mai dovuto credere alle vostre fandonie!
+[charslot]
+[dialog]
+[charslot(slot = "right", name = "avg_npc_1969_1#1$1",posfrom = "200,0", posto = "0,0",duration = 0.5)]
+[charslot(slot = "l", name = "avg_npc_1970_1#1$1",posfrom = "-200,0", posto = "0,0",duration = 0.5)]
+[playsound(key="$d_avg_attack_ready", loop=true, channel="a",volume=0)]
+[delay(time=0.5)]
+[SoundVolume(volume=1, channel="a",fadetime=0.1)]
+[delay(time=0.5)]
+[StopSound(channel="a", fadetime=0.2)]
+[delay(time=0.5)]
+[charslot(slot = "m", focus = "n")]
+La comparsa di una militare della Guardia dell'Impero accende all'istante la rabbia dei minatori, che sollevano le armi e vi si stringono attorno; ma, intimoriti dalle vostre Arti, non osano fare mosse avventate.
+[charslot]
+[dialog]
+[charslot(slot = "m", name = "avg_npc_1966_1#1$1")]
+[delay(time=0.5)]
+[charslot(slot = "r", name = "avg_npc_082",posfrom = "0,0", posto = "-100,0",duration = 0.5,focus="m")]
+[charslot(slot = "l", name = "avg_npc_082",posfrom = "0,0", posto = "100,0",duration = 0.5,focus="m")]
+[delay(time=1)]
+[charslot(slot = "m", focus = "n")]
+I vigilanti, che fino a un attimo prima scappavano a gambe levate, alla vista di Eloysius sembrano aver trovato la salvezza e corrono a nascondersi alle sue spalle.
+[charslot]
+Per un momento la situazione si fa imbarazzante e senza via d'uscita.
+[charslot(slot="m",name="avg_npc_1966_1#1$1")]
+[name="Eloysius"]A quanto pare, se non sistemiamo questa faccenda, non potremo proseguire, giusto?
+[Dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Visto come si sono messe le cose, non abbiamo molta scelta.", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_npc_1966_1#1$1")]
+[name="Eloysius"]E va bene…
+[charslot(slot = "m", focus = "n")]
+[playsound(key="$d_avg_penrustle")]
+La militare tira fuori carta e penna, scrive in fretta qualche riga, infila il foglio in un'elegante busta e la porge al minatore che guida il gruppo.
+[charslot(slot="m",name="avg_npc_1966_1#1$1")]
+[name="Eloysius"]Ascoltate, posso proporvi una soluzione che va bene per tutti.
+[name="Eloysius"]Prendete questa lettera: il sigillo vi garantisce che i vigilanti non vi daranno più fastidio. A patto che non siate voi a provocarli.
+[name="Eloysius"]Andate a nord, al posto di guardia di Bresk, e consegnate la lettera alle sentinelle: vi porteranno a un centro di accoglienza provvisorio… Per il resto, se ne riparlerà a suo tempo.
+[name="Eloysius"]Credetemi, per ora è l'unico modo di risolvere la cosa pacificamente. In cambio, potreste risparmiare questi poveri disgraziati?
+[charslot(slot="m",name="avg_npc_1969_1#1$1")]
+[name="Minatore esitante"]……
+[charslot(slot="m",name="avg_npc_082")]
+[name="Vigilante agitato"]N-no, non si può!
+[name="Vigilante agitato"]Se non li riportiamo indietro, ci puniranno comunque!
+[charslot(slot="m",name="avg_npc_1966_1#1$1")]
+[name="Eloysius"]Ma andiamo… stavate per lasciarci la pelle.
+[charslot(slot="m",name="avg_npc_1969_1#1$1")]
+[name="Minatore esitante"]…E perché dovremmo fidarci di te?
+[charslot(slot="m",name="avg_npc_1966_1#1$1")]
+[name="Eloysius"]Forse perché non avete nessun altro di cui fidarvi?
+[charslot(slot="m",name="avg_1037_amiya3_1#5$1")]
+[name="Amiya"]Signorina Eloysius…!
+[charslot(slot="m",name="avg_npc_1969_1#1$1")]
+[name="Minatore esitante"]Noi…
+[name="Minatore esitante"]Se andiamo in quel centro di accoglienza che dici, ci sarà abbastanza pane?
+[charslot(slot="m",name="avg_npc_1966_1#1$1")]
+[name="Eloysius"]Tranquilli. Se si tratta solo di pane, ce ne sarà in abbondanza.
+[charslot(slot="m",name="avg_npc_1969_1#1$1")]
+[name="Minatore esitante"]……
+[playsound(key="$d_avg_paper1")]
+[charslot(slot = "m", focus = "n")]
+Il minatore che guida il gruppo prende la busta e si volta a discutere sottovoce con gli altri.
+[charslot(duration=1)]
+[playsound(key="$d_avg_snowcrwdmarch")]
+Sembrano mettersi d'accordo in fretta: senza esitazioni né ripensamenti, i minatori si mettono in fila ordinatamente e si avviano verso nord, come hanno fatto innumerevoli volte per scendere in miniera.
+La folla di minatori scompare lentamente nello stretto passaggio tra le baracche, e Amiya continua a guardare nella direzione in cui si sono allontanati.
+[Dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Per ora è il risultato migliore che potessimo ottenere.", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_1037_amiya3_1#1$1")]
+[name="Amiya"]Lo so, Dottore.
+[charslot(slot="m",name="avg_1037_amiya3_1#3$1")]
+[name="Amiya"]Non possiamo salvare… non possiamo aiutare tutte le persone che incontriamo.
+[charslot(slot="m",name="avg_1037_amiya3_1#6$1")]
+[name="Amiya"]Ma Rhodes Island non smetterà mai di provarci… con tutte le sue forze.
+[charslot]
+Ti volti verso la militare alle tue spalle, che sembra frivola ma interviene sempre di sua iniziativa e con grande acume.
+[Dialog]
+[Decision(options="Non avevamo mai sentito parlare di una carenza di rifornimenti nella zona mineraria.;Queste non sono normali misure di controllo.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_npc_1966_1#1$1")]
+[name="Eloysius"]D'accordo… so cosa vuoi chiedermi. Credimi, non ne so più di te: sono perplessa quanto te.
+[name="Eloysius"]L'istituto di ricerca è poco più avanti. Andiamo a cercare lì le risposte.
+[charslot(slot="m",name="avg_1037_amiya3_1#1$1")]
+[name="Amiya"]Dottore, andiamo.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[delay(time=1)]
+[Background(image="66_g9_institutecorridor",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[dialog]
+[animtext(id = "at1", name = "group_location_stamp", style="avg_only_heavy", pos = "-400,-200", block = false)]<p=1>Ursus, istituto di ricerca del distretto minerario centrale del lontano nord</>
+[delay(time=3)]
+[animtextclean]
+[delay(time=1)]
+[playsound(key="$d_avg_openftstpwalk")]
+Il fondo del corridoio, lontano a perdita d'occhio, inghiotte ogni eco dei passi.
+Le pareti di pietra, inclinate, incombono su tutto ciò che sta a terra con una maestà fredda e severa, tanto che chi vi si trova non può fare a meno di abbassare la voce, e poi abbassarla ancora.
+[charslot(slot="m",name="avg_1037_amiya3_1#1$1")]
+[name="Amiya"](Sottovoce) Che silenzio, qui…
+[charslot(slot="m",name="avg_npc_1966_1#10$1")]
+[name="Eloysius"]Direi piuttosto che qui non sembra essere rimasto nessun infetto. Né anima viva, a dire il vero.
+[Dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Cosa intendi?", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_npc_1966_1#4$1")]
+[name="Eloysius"]Sono stata in alcuni degli istituti di ricerca che dipendono dalle Armate: un continuo andirivieni, un caos totale. Le brande che non entrano nelle stanze stanno di traverso nei corridoi, sembrano proprio ospedali da campo.
+[name="Eloysius"]Gli infetti là dentro urlano, gridano, soffrono, però almeno sono vivi, c'è vita. Ma qui…
+[name="Eloysius"]Tsk. Qui è tutta un'altra cosa.
+[Dialog]
+[charslot]
+[Decision(options="Nel corridoio ci sono segni di lotta.;L'istituto è stato saccheggiato?", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_1037_amiya3_1#6$1")]
+[name="Amiya"]Da quello che abbiamo visto da quando siamo entrati nella zona mineraria, l'intero distretto è nel caos più totale.
+[name="Amiya"]Se gli infetti mutati dell'istituto sono tutti fuggiti…
+[charslot(slot="m",name="avg_npc_1966_1#4$1")]
+[name="Eloysius"]I soldati del distretto sono venuti gravemente meno ai loro doveri, e chi li comanda non potrà lavarsene le mani.
+[name="Eloysius"]Chissà, forse su tutta Breskenoy sta per cambiare il vento…
+[Dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Se i minatori sono passati di qui, avranno lasciato qualche traccia.;Dobbiamo trovare il modo di capire com'è fatto l'istituto.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_npc_1966_1#1$1")]
+[name="Eloysius"]Non abbiamo una pianta precisa, ma questo tipo di edifici segue più o meno sempre lo stesso modello.
+[name="Eloysius"]Salvo sorprese, ci sarà un corridoio ad anello che collega file di stanze identiche sui quattro lati, e ogni piano avrà una sala d'osservazione chiusa, per tenere d'occhio la zona mineraria.
+[name="Eloysius"]Avete la posizione precisa di quel “segnale vitale” di cui parlavate?
+[charslot(slot="m",name="avg_4204_mantra_1#1$1")]
+[name="Mantra"](Silenzio)
+[charslot(slot="m",name="char_401_elysm_na_1#1")]
+[name="Elysium"]Mi dispiace, signora: se le serve la posizione della fonte del segnale precisa fino alla singola stanza di questo edificio, non possiamo dargliela.
+[name="Elysium"]Possiamo solo confermare che in una certa area ci sono fluttuazioni del segnale: per capirne la causa bisogna arrivare sul posto e controllare, proprio come adesso.
+[charslot(slot="m",name="avg_npc_1966_1#1$1")]
+[name="Eloysius"]Fa niente, era solo per chiedere.
+[name="Eloysius"]L'istituto è grande, io intanto vado a dare un'occhiata di sotto. Per fare prima, che ne dite di dividerci?
+[Dialog]
+[charslot]
+[Decision(options="Qui non è molto sicuro muoversi ognuno per conto suo.;(Lanciare un'occhiata ad Amiya)", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_1037_amiya3_1#5$1")]
+[name="Amiya"]——！
+[charslot(slot="m",name="avg_1037_amiya3_1#8$1")]
+[name="Amiya"]Signorina Eloysius, vengo con lei.
+[charslot(slot="m",name="avg_npc_1966_1#1$1")]
+[name="Eloysius"]Oh, d'accordo. Un aiuto in più non mi dispiace di certo.
+[Dialog]
+[charslot]
+[Decision(options="Allora io e Mon3tr perlustriamo i piani di sopra.;Mantra, tu e la tua squadra controllate il piano d'ingresso.", values="1;2")]
+[Predicate(references="1;2")]
+[Dialog]
+[charslot]
+[Decision(options="Restiamo sempre in contatto.;Tutti quanti, prima di tutto pensate alla vostra sicurezza.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_4204_mantra_1#1$1")]
+[name="Mantra"](Annuisce)
+[charslot(slot="m",name="char_401_elysm_na_1#1")]
+[name="Elysium"]Ho come l'impressione che questo posto sia parecchio sinistro. E poi è un istituto di ricerca di Ursus, chissà quali cose strane ci nascondono: magari esperimenti umani per cucire insieme persone e bestie da soma…
+[name="Elysium"]Mon3tr, se c'è qualche problema prendi il Dottore e scappa, niente colpi di testa!
+[charslot(slot="m",name="avg_4179_monstr_1#8$1")]
+[name="Mon3tr"]…Lo so!
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[playsound(key="$transmission")]
+[delay(time=1)]
+[Decision(options="Mantra。;Fate rapporto.", values="1;2")]
+[Predicate(references="1;2")]
+[playsound(key="$d_gen_transmissionget")]
+[delay(time=0.5)]
+[interlude(maskid = "group_interclude_vertical_common" ,size = "290,760", style=0 , offset = "0,0" ,channel = 3,tsfrom = "0,1", tsto="1,1",tsduration = 0.5)]
+[interlude(channel = 3, type = 3, slot = "m", pfrom = "30,0", pto="30,0", name = "avg_4204_mantra_1#1$1",duration = 0.5)]
+[interlude(channel = 3, type = 3, slot = "m", switch = true)]
+[Delay(time=1)]
+[name="Mantra"]Sono qui.
+[name="Mantra"]Nella nostra posizione non abbiamo trovato niente di particolare.
+[name="Mantra"]Riesco a seguire Amiya: è al sicuro.
+[Dialog]
+[interlude(channel = 3, type = 3, slot = "m", switch = false)]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="A proposito di quel “segnale vitale”.;In realtà possiamo localizzarlo con più precisione, vero?", values="1;2")]
+[Predicate(references="1;2")]
+[interlude(channel = 3, type = 3, slot = "m", switch = true)]
+[name="Mantra"]Quarto piano, sul lato del pozzo. Il bersaglio non si muove.
+[dialog]
+[interlude(channel = 3, clear = true,tsto="0,1",tsduration=0.3)]
+[delay(time=0.5)]
+[playsound(key="$d_gen_transmissionget")]
+[delay(time=0.5)]
+[interlude(maskid = "group_interclude_vertical_common" ,size = "290,760", style=0 , offset = "0,0" ,channel = 3,tsfrom = "0,1", tsto="1,1",tsduration = 0.5)]
+[interlude(channel = 3, type = 3, slot = "m", pfrom = "0,0", pto="0,0", name = "char_401_elysm_na_1#10",duration = 0.5)]
+[interlude(channel = 3, type = 3, slot = "m", switch = true)]
+[delay(time=0.5)]
+[name="Elysium"]Eh?
+[name="Elysium"]Caposquadra, l'hai tenuto nascosto persino a me!
+[interlude(channel = 3, type = 3, slot = "m", switch = false)]
+[Dialog]
+[charslot]
+[Decision(options="Dobbiamo guardarci da qualcun altro.;Recitare non è il tuo forte.", values="1;2")]
+[Predicate(references="1;2")]
+[Decision(options="Spero che sia la Ksenia di cui parlava Mon3tr.", values="1")]
+[Predicate(references="1")]
+[interlude(maskid = "group_interclude_vertical_common" ,size = "290,760", style=0 , offset = "0,0" ,channel = 3,tsfrom = "0,1", tsto="1,1")]
+[interlude(channel = 3, type = 3, slot = "m", pfrom = "30,0", pto="30,0", name = "avg_4204_mantra_1#1$1")]
+[interlude(channel = 3, type = 3, slot = "m", switch = true)]
+[name="Mantra"]Dottore, dobbiamo sbrigarci: le condizioni vitali del bersaglio non sono stabili.
+[stopmusic(fadetime=2)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[interlude(channel = 3, clear = true)]
+[playsound(key="$d_avg_openftstpwalk")]
+[playsound(key="$d_avg_churchfootstep",delay=0.3,volume=0.5,channel="2")]
+[playMusic(intro="$chenandwei_intro",key="$chenandwei_loop", volume=0.6)]
+[name="Amiya"]Signorina Eloysius, lei sembra molto sicura che troveremo qualcosa quaggiù—
+[name="Eloysius"]Per “pigrizia”, in Ursus molti edifici pubblici seguono lo stesso modello.
+[name="Eloysius"]Se questo istituto somiglia davvero a quelli in cui sono stata, soprattutto nella suddivisione degli spazi, nel seminterrato qualcosa dovrebbe essere rimasto.
+[name="Eloysius"]Del resto, chi è già morto non può certo rialzarsi e scappare.
+[name="Amiya"]—Vuole dire che il seminterrato è un obitorio?
+[name="Eloysius"]Un obitorio provvisorio, con anche gli inceneritori per i resti degli infetti gravi.
+[dialog]
+[charslot]
+[delay(time=1)]
+[Background(image="bg_Morgue",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[delay(time=1)]
+[charslot(slot="m",name="avg_npc_1966_1#1$1",duration=1)]
+[delay(time=2)]
+[name="Eloysius"]Ah.
+[name="Eloysius"]Proprio come pensavo.
+[charslot(slot = "m", focus = "n")]
+Anche se l'energia per refrigerare i corpi non arriva più, nel seminterrato fa ancora più freddo che fuori, dove cade una neve leggera.
+La giovane militare sfiora le bare con la mano, e i polpastrelli raccolgono uno strato di brina.
+[charslot(slot="m",name="avg_npc_1966_1#1$1")]
+[name="Eloysius"]Queste bare sono state tutte usate: devono averle staccate dall'alimentazione poco prima dell'evacuazione. Signorina Amiya, ti spiace cominciare da quel lato a destra? Le apriamo una per una e controlliamo—
+[charslot(slot="m",name="avg_1037_amiya3_1#6$1")]
+[name="Amiya"]Signorina Eloysius!
+[charslot(slot="m",name="avg_npc_1966_1#11$1")]
+[name="Eloysius"]Che c'è?
+[charslot(slot="m",name="avg_npc_1966_1#1$1")]
+[name="Eloysius"]Oh, che sbadata, forse non hai mai visto un cadavere… Facciamo così: sali a chiamare gli altri perché vengano a darci una mano, va bene lo stesso. Non sforzarti.
+[charslot(slot="m",name="avg_1037_amiya3_1#6$1")]
+[name="Amiya"]No, non è questo il punto!
+[name="Amiya"]I resti degli infetti sono pericolosissimi: se si sono disgregati, aprendo i coperchi delle bare, che servono a isolarli, tutta la stanza potrebbe trasformarsi di colpo in un ambiente saturo di polvere di Origin—
+[dialog]
+[charslot]
+[CameraShake(duration=1, xstrength=5, ystrength=5, vibrato=40, randomness=90, fadeout=true, block=false)]
+[playsound(key="$d_avg_pushcoffinlid")]
+[delay(time=2)]
+Amiya non ha ancora finito di parlare che la militare la precede e solleva il coperchio di una bara.
+Nessuna polvere si sparge nell'aria, eppure l'espressione di Eloysius si fa cupa.
+[charslot(slot="m",name="avg_1037_amiya3_1#6$1")]
+[name="Amiya"]Che succede…
+[charslot(slot="m",name="avg_npc_1966_1#10$1")]
+[name="Eloysius"]……
+[playsound(key="$d_avg_pushcoffinlid")]
+[charslot(slot = "m", focus = "n")]
+Eloysius non dice nulla: si volta e scoperchia una bara dopo l'altra.
+[charslot(slot="m",name="avg_npc_1966_1#10$1")]
+[name="Eloysius"]I corpi conservati qui…
+[name="Eloysius"]Nessuno di loro è infetto.
+[charslot(slot="m",name="avg_1037_amiya3_1#6$1")]
+[name="Amiya"]……
+[charslot(slot="m",name="avg_npc_1966_1#5$1")]
+[name="Eloysius"]Aspetta, non avvicinarti, signorina Amiya.
+[name="Eloysius"]Qui dev'essere stato condotto qualche esperimento umano sui non infetti. È tutto quello che posso capire, ed è tutto quello che ti serve sapere.
+[charslot(slot="m",name="avg_npc_1966_1#4$1")]
+[name="Eloysius"]Non c'è bisogno… che tu venga a vedere di persona.
+[charslot(slot="m",name="avg_1037_amiya3_1#2$1")]
+[name="Amiya"]La ringrazio per la premura, ma credo… di dover vedere con i miei occhi.
+[charslot(duration=1)]
+Amiya se l'aspettava. In realtà, fin dal momento in cui ha messo piede nell'istituto, la tristezza le ha avvolto il cuore.
+Gelida, viscosa. La sofferenza si aggrappa a ogni parete: le fragili unghie umane non possono lasciare alcun segno sulla pietra e sull'acciaio, e nemmeno il sangue; l'unica cosa che può restare è l'odio.
+Solo l'odio.
+Amiya cerca con tutte le forze di ignorare le membra invisibili che si protendono verso di lei, e sente il proprio cuore rimbombarle nel petto, nel silenzio.
+[dialog]
+[playsound(key="$d_avg_openftstpwalk")]
+[BackgroundTween(duration=3,xScaleFrom=1, yScaleFrom=1, xScaleTo=1.1, yScaleTo=1.1,block=false, yTo=50)]
+[curtain(direction = 0,fillfrom = 0.01,fillto = 0.2, fadetime=3)]
+[curtain(direction = 4,fillfrom = 0.01,fillto = 0.2, fadetime=3)]
+[Delay(time=4)]
+[focusout(duration=0.5, type="bg", from=0, to=0.5)]
+[CameraShake(duration=0.5, xstrength=10, ystrength=10, vibrato=10, randomness=90, fadeout=true, block=false)]
+[Background(image="bg_Morgue",screenadapt="coverall",xScale=1.15, yScale=1.15,fadetime=1, y=50)]
+[PlaySound(key="$d_gen_heartbeat",channel="h",loop=true, volume=0.5)]
+[Blocker(a=0.1, r=0.7, g=0, b=0, fadetime=1)]
+[Delay(time=1.7)]
+[Background(image="bg_Morgue",screenadapt="coverall",xScale=1.1, yScale=1.1,fadetime=1, y=50)]
+[CameraShake(duration=0.5, xstrength=10, ystrength=10, vibrato=10, randomness=90, fadeout=true, block=false)]
+[Delay(time=2)]
+[name="Amiya"]……
+[charslot(slot = "m", focus = "n")]
+Più di una decina di corpi, tutti nelle stesse condizioni strazianti.
+Ogni corpo è contorto in forme inconcepibili: la pelle squarciata, organi e ossa esposti, quasi non hanno più un aspetto umano.
+È come se nei loro corpi fosse stata iniettata una forza incomprensibile, che li ha deformati e distrutti dall'interno verso l'esterno.
+Nessuno sa quanto sia durato tutto questo, nessuno sa quali sofferenze abbiano patito prima di morire…
+[name="Amiya"]……
+[stopsound(channel="h",fadetime=2)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[curtain]
+[Background(image="bg_Morgue",screenadapt="coverall")]
+[focusout(duration=0, type="bg", from=1, to=0)]
+[charslot(slot="m",name="avg_npc_1966_1#4$1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[name="Eloysius"]Ti… ti senti bene?
+[dialog]
+[charslot(slot="m",name="avg_1037_amiya3_1#6$1")]
+[Delay(time=1.5)]
+[charslot(slot = "m", focus = "n")]
+Amiya non ha paura.
+Rabbia.
+Quello che prova è soltanto rabbia.
+[dialog]
+[charslot(slot="m",name="avg_1037_amiya3_1#6$1")]
+[playsound(key="$transmission")]
+[Delay(time=1.5)]
+[name="Amiya"]…Signora Mantra…
+[charslot(slot = "m", focus = "n")]
+Quasi all'istante, una voce familiare le risponde.
+[playsound(key="$d_gen_transmissionget")]
+[name="Mantra"]Sono qui.
+[name="Mantra"]Amiya, hai trovato qualcosa?
+[charslot(slot="m",name="avg_1037_amiya3_1#6$1")]
+[name="Amiya"]Io e la signorina Eloysius siamo nell'obitorio del seminterrato dell'istituto. Possiamo confermare che qui sono stati condotti moltissimi esperimenti umani. Metodi impiegati: sconosciuti…
+[name="Amiya"]Finora le vittime che abbiamo trovato sono tutte non infette. Per il momento, nessuna traccia che spieghi le mutazioni degli infetti…
+[charslot(slot = "m", focus = "n")]
+[name="Mantra"]……
+[name="Mantra"]Ricevuto. Informerò il Dottore.
+[name="Mantra"]Fate attenzione e restiamo in contatto.
+[charslot(slot="m",name="avg_1037_amiya3_1#6$1")]
+[name="Amiya"]Direi che ormai i nostri timori di prima si sono in gran parte confermati.
+[name="Amiya"]La situazione qui, anzi in tutto il lontano nord, è peggiore di quanto dicessero le informazioni.
+[name="Amiya"]Le emozioni violente che mi hanno assalita nell'istituto, quello che abbiamo visto lungo la strada… gli infetti che pestavano in massa i vigilanti, la contaminazione lasciata dalla guardia imperiale…
+[name="Amiya"]Tutto dimostra che qui i guai vanno ben oltre le sole mutazioni degli infetti.
+[stopmusic(fadetime=2)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[delay(time=1)]
+[Background(image="66_g9_institutecorridor",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[playsound(key="$transmission")]
+[delay(time=1.5)]
+[playMusic(intro="$loneliness_intro",key="$loneliness_loop", volume=0.6)]
+[Decision(options="Amiya ha scoperto qualcosa.", values="1")]
+[Predicate(references="1")]
+[Decision(options="In questo istituto sono stati davvero condotti esperimenti umani illegali.;Ma non sappiamo ancora perché compaiano gli infetti mutati.", values="1;2")]
+[Predicate(references="1;2")]
+[Decision(options="Chiunque sia il nostro bersaglio, qualcosa dovrebbe saperlo.", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_4179_monstr_1#5$1")]
+[name="Mon3tr"]Mh… ma quella persona, dov'è?
+[name="Mon3tr"]Abbiamo aperto e controllato tutte le stanze sul lato del pozzo: nessuno.
+[Dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="E le stanze chiuse a chiave?", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_4179_monstr_1#2$1")]
+[name="Mon3tr"]Uguale. Sulle porte ci sono solo serrature vecchio stampo, si forzano facilmente.
+[name="Mon3tr"]Chiuse o no, nella maggior parte delle stanze non c'è niente, a parte telai di letti vuoti, armadietti o fogli pieni di calcoli.
+[charslot(slot="m",name="avg_4179_monstr_1#4$1")]
+[name="Mon3tr"]Quella persona se ne sarà già andata?
+[Dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Oppure abbiamo solo cercato nel posto sbagliato.", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_4179_monstr_1#1$1")]
+[name="Mon3tr"]Che vuoi dire?
+[Dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Eloysius ha detto che a ogni piano dell'istituto c'è una sala d'osservazione chiusa.", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_4179_monstr_1#5$1")]
+[name="Mon3tr"]Io non l'ho trovata—
+[charslot(slot="m",name="avg_4179_monstr_1#4$1")]
+[name="Mon3tr"]No, non può essere. Sui quattro lati del corridoio ci sono solo stanze, e le abbiamo aperte tutte: in questo strano edificio non c'è proprio spazio per una sala d'osservazione!
+[Dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Allora forse, nelle stanze rivolte verso il pozzo…;C'è una porta segreta che non abbiamo trovato.", values="1;2")]
+[Predicate(references="1;2")]
+[Decision(options="Una stanza dentro una stanza.", values="1")]
+[Predicate(references="1")]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[playsound(key="$d_avg_blurryvoice_loop", loop=true, channel="hv",volume=0)]
+[SoundVolume(volume=0.4, channel="hv",fadetime=2)]
+[name="Voce indistinta"]……？……
+La voce arriva all'improvviso, roca, spezzata: risale dalle caviglie di chi ascolta fino al collo, e si ferma, gelida, dietro la nuca.
+Sembra emessa da un essere umano, eppure è davvero difficile riconoscerla.
+[name="Voce indistinta"]……
+[dialog]
+[Decision(options="Mon3tr, l'hai sentita?;C'è una voce.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_4179_monstr_1#1$1")]
+[name="Mon3tr"](Sottovoce) L'ho sentita anch'io. È più avanti, mi ricordo quella stanza.
+[name="Mon3tr"]Lì dentro la luce è rotta. Dottore, stammi dietro.
+[stopmusic(fadetime=2)]
+[Dialog]
+[playsound(key="$dooropenquite")]
+[StopSound(channel="hv", fadetime=2)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background]
+La seconda porta, nascosta dietro la prima, non è chiusa a chiave. Se mai la maniglia ha trattenuto il calore di una mano, ormai si è dissolto del tutto: è tornata gelida.
+Mon3tr spinge la piccola porta leggera. Nel buio, la fiamma fioca di una candela balza all'improvviso agli occhi dei visitatori.
+[dialog]
+[Image(image="66_i04", xScale=1.2, yScale=1.2,screenadapt="coverall")]
+[ImageTween(xFrom=120, xTo=50, duration=60, block=false,yFrom=-20, yTo=-20)]
+[cgitem(image="cgitem_66_i04", style="cg",layer = 1,afrom = 0, ato = 1, aduration = 0, pfrom = "0,-100",pto = "50,-100", pduration = 60,sfrom = 1.01, sto = 1.07, sduration = 0.1)]
+[playsound(key="$d_avg_waxoildrop", loop=true, channel="bgs")]
+[delay(time=0.3)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+La stanza è piena della luce delle candele, e la prima cosa che si coglie non è una voce umana, ma il rumore di un liquido denso.
+La cera fusa cola, cola, e si mescola alle macchie disordinate sul pavimento, di un rosso scuro che vira al nero, imbrattando i fogli sparsi.
+Su quei fogli… accanto ad alcune impronte di mani, sono allineate formule scritte in modo confuso, come urla di paura e di rabbia tracciate con mano tremante.
+[playMusic(key="$monastery_sad_loop", volume=0.6)]
+[name="Voce stordita"]Non ha senso, niente… ha senso.
+[name="Voce stordita"]La grande Ursus possiede ogni cosa, eppure sulla sua vasta terra non c'è nulla…
+[name="Voce stordita"]Nient'altro che catastrofi su catastrofi, totali, assolute.
+[name="Voce stordita"]Ah… professor Ilia…
+[name="Voce stordita"]Adesso finalmente lo so: aveva ragione lei!
+[name="Voce stordita"]Aveva ragione, ragione da vendere! Ma adesso dov'è? Dov'è finito?
+[name="Voce stordita"]Ci ho provato… ci ho provato! Ma alla fine non sono riuscita a fare niente!
+[name="Voce stordita"]Volevo venire a cercarvi, volevo davvero. Ma adesso posso solo portare via tutto con me, tutto quanto… via.
+[name="Voce stordita"]E poi…
+[name="Voce stordita"]…verrò a cercarvi.
+[name="Mon3tr"]……
+[StopSound(channel="bgs", fadetime=2.5)]
+[Dialog]
+[StopSound(channel="hv", fadetime=2)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[hidecgitem]
+[image]
+[delay(time=1)]
+[Background(image="66_g10_instituteinterior",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[PlaySound(key="$d_avg_burnpaper")]
+La donna allunga una mano, prende un foglio e lo avvicina alla fiamma.
+La lingua di fuoco divora in fretta metà del foglio; lei fissa la fiamma con uno sguardo quasi avido, senza accorgersi di avere ora “compagnia” accanto a sé.
+[dialog]
+[PlaySound(key="$d_avg_walkfast")]
+[delay(time=0.5)]
+[charslot(slot="m",name="avg_4179_monstr_1#8$1",duration=0.5)]
+[delay(time=1)]
+[name="Mon3tr"]Ksenia!
+[name="Mon3tr"]Tu sei Ksenia, vero?
+[charslot(slot = "m", focus = "n")]
+[PlaySound(key="$d_avg_rollpaper")]
+Mon3tr si slancia in avanti e stringe nel pugno il foglio in fiamme, soffocando a mani nude un incendio.
+Solo quando le è vicina si accorge, sbigottita, che tutt'intorno alla donna accasciata a terra corrono dei cavi.
+Dove portano quei cavi? Se nessuno fosse intervenuto in tempo, cosa avrebbero provocato quelle fiamme?
+[Dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Ha nominato “Ilia”?", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_4179_monstr_1#8$1")]
+[name="Mon3tr"]L'ho sentito anch'io!
+[charslot(slot="m",name="avg_4179_monstr_1#5$1")]
+[name="Mon3tr"]Ksenia, sei tu? Sei cresciuta, sei cambiata…
+[name="Mon3tr"]Perché non te ne sei andata con gli altri?
+[dialog]
+[charslot]
+[delay(time=1)]
+[charslot(slot="m",name="avg_4208_wintim_1#1$2",duration=1.5)]
+[delay(time=2.5)]
+[name="Ksenia?"]……
+[charslot(slot="m",name="avg_4179_monstr_1#9$1")]
+[name="Mon3tr"]Sembra non reagire ai suoni esterni, forse è in uno stato dissociativo.
+[dialog]
+[Dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Spostala da una parte e continua a chiamarla per nome.", values="1")]
+[Predicate(references="1")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[charslot]
+[PlaySound(key="$d_avg_clothmovement")]
+[charslot(slot = "left", name = "avg_4208_wintim_1#1$2")]
+[charslot(slot = "right", name = "avg_4179_monstr_1#5$1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=0.5)]
+[charslot(slot = "right", name = "avg_4179_monstr_1#5$1",focus="r")]
+[name="Mon3tr"]Ksenia! Noi siamo—
+[charslot(slot = "right", name = "avg_4179_monstr_1#9$1",focus="r")]
+[name="Mon3tr"]—Io sono…
+[charslot(slot = "left", name = "avg_4208_wintim_1#1$2",focus="l")]
+[name="Ksenia?"]Io…
+[name="Ksenia?"]…verrò a cercarvi…
+[dialog]
+[charslot]
+[delay(time=0.5)]
+[Decision(options="Questi fogli per terra…?", values="1")]
+[Predicate(references="1")]
+[PlaySound(key="$d_avg_paper1")]
+[PlaySound(key="$d_avg_paper2",channel="2",delay=1)]
+Raccogli tutti i fogli ai suoi piedi e li sfogli uno per uno alla luce delle candele.
+Non sono come immaginavi: non ci sono formule sbagliate, e non sono nemmeno fogli bianchi. Le frasi hanno un senso chiaro e sono scritte nella lingua di Ursus, con una grammatica impeccabile.
+[dialog]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[Sticker(id="st1", text="Ciò che sto per scrivere non è destinato a nessuno di coloro che sono ancora in vita.", multi = true, x=200,y=220, alignment="left", size=24, delay=0.04, width=900,block = true)]
+[Sticker(id="st1", text="\nPerché, per me come per tutto ciò che ho amato, lasciare parole non ha alcun senso. Scrivo queste righe solo per portare nella tomba i miei ricordi e il mio pentimento.", x=300,y=300, alignment="left", multi = true, size=24, delay=0.04, width=900,block = true)]
+[Sticker(id="st1", text="\nCredevo che la ricerca sul Sarcofago fosse un grande progetto, che un'energia pulita in grado di migliorare la vita di centinaia di migliaia di persone fosse a portata di mano. Ma la scintilla della speranza è stata infine soffocata dalle divisioni tra gli uomini stessi.", x=300,y=340, alignment="left", multi = true, size=24, delay=0.04, width=900,block = true)]
+[Sticker(id="st1", text="\nPerché sapevo poco, ho avuto la fortuna di sfuggire a quell'ingiusto massacro; ma anche la mia fortuna è stata un'ingiustizia, e il prezzo è stato passare il resto della vita tra lo sgomento e la mediocrità.", x=300,y=380, alignment="left", size=24, multi = true, delay=0.04, width=900,block = true)]
+[Sticker(id="st1", text="\nNon ho un posto dove andare, né una casa a cui tornare; il talento di cui andavo fiera non serve a nulla, la mia vita non ha portato a niente.", x=300,y=380, alignment="left", size=24, multi = true, delay=0.04, width=900,block = true)]
+[Sticker(id="st1", duration=1)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[Decision(options="……", values="1")]
+[Predicate(references="1")]
+[name="Mon3tr"]…Ksenia.
+[name="Mon3tr"]Sono Mon3tr, ti ricordi… ti ricordi di Kal'tsit? Io sono…
+[name="Mon3tr"]Ksenia!
+[dialog]
+[PlaySound(key="$d_avg_paper2",channel="2")]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[Sticker(id="st1", text="Sembra che, davanti alle occasioni che precorrono i tempi, finiamo sempre per esitare, per un motivo o per l'altro.", multi = true, x=200,y=220, alignment="left", size=24, delay=0.04, width=900,block = true)]
+[Sticker(id="st1", text="\nI lunghi giorni trascorsi a sopravvivere senza combinare nulla mi hanno fatto capire fino in fondo certe parole che lessi da giovane in un libro, e di cui allora mi feci beffe:", x=300,y=300, alignment="left", multi = true, size=24, delay=0.04, width=900,block = true)]
+[Sticker(id="st1", text="\n“Se in Ursus ogni cosa è da sempre così piena di dolore e ingiustizia, è solo perché sotto molti aspetti siamo molto più arretrati degli altri paesi.”", x=300,y=340, alignment="left", multi = true, size=24, delay=0.04, width=900,block = true)]
+[Sticker(id="st1", text="\n“Qualunque verità avremmo potuto scoprire, qualunque traguardo avremmo potuto raggiungere, questa arretratezza soffocherà senza pietà la fiamma dell'ispirazione.”", x=300,y=380, alignment="left", size=24, multi = true, delay=0.04, width=900,block = true)]
+[Sticker(id="st1", duration=1)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[Decision(options="Sembra una lettera d'addio.", values="1")]
+[Predicate(references="1")]
+[name="Mon3tr"]Ancora non reagisce. C'è scritto dov'è finito il Sarcofago dopo essere stato portato via da Chernobog?
+[dialog]
+[Decision(options="No, ma parla della ricerca su una certa sostanza.;Sembra che descriva le mutazioni degli infetti di Ursus.", values="1;2")]
+[Predicate(references="1;2")]
+[PlaySound(key="$d_avg_paper2",channel="2")]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[Sticker(id="st1", text="L'“Oka” avrebbe dovuto essere proprio una di quelle svolte, e invece, come tutte le altre occasioni che mi sono scivolate via nella vita, è svanito in un attimo…", multi = true, x=200,y=220, alignment="left", size=24, delay=0.04, width=900,block = true)]
+[Sticker(id="st1", text="\nHo sbagliato di nuovo direzione di ricerca? Oppure questa sostanza miracolosa, comparsa inspiegabilmente nella miniera, non ha davvero niente di speciale?", x=300,y=300, alignment="left", multi = true, size=24, delay=0.04, width=900,block = true)]
+[Sticker(id="st1", text="\nÈ chiaro che non contiene energia, eppure tormenta crudelmente i malati, già provati dalle sofferenze della malattia, fino a farli impazzire, a spingerli a comportamenti insoliti, perfino a compiere imprese impossibili.", x=300,y=300, alignment="left", multi = true, size=24, delay=0.04, width=900,block = true)]
+[Sticker(id="st1")]
+[delay(time=0.5)]
+[Sticker(id="st2", text="Non lo so, ma non voglio essere io a rendere ancora più atroci le loro sofferenze! Per fortuna non devo più andare avanti… finisce qui. Posso solo fare congetture metafisiche, come un poeta—", x=200,y=220, alignment="left", multi = true, size=24, delay=0.04, width=900,block = true)]
+[Sticker(id="st2", text="\nL'“Oka” forse è solo quella parte dell'essenza di Ursus sepolta in fondo agli strati della terra. Si compiace del dolore di chi disprezza, mostrando un volto maestoso e innocuo.", x=300,y=340, alignment="left", multi = true, size=24, delay=0.04, width=900,block = true)]
+[Sticker(id="st2", text="\nBasta: smettila di aggiungere false idee su te stessa a una catastrofe causata dagli uomini, Ksenia.", x=300,y=380, alignment="left", size=24, multi = true, delay=0.04, width=900,block = true)]
+[Sticker(id="st2")]
+[delay(time=0.5)]
+[PlaySound(key="$d_avg_paper1",channel="1")]
+[Sticker(id="st3", text="Sei solo sopravvissuta di nuovo, in modo spregevole. In realtà saresti dovuta morire già vent'anni fa, per mano di quei soldati, o per mano degli infetti inferociti.", multi = true, x=200,y=220, alignment="left", size=24, delay=0.04, width=900,block = true)]
+[Sticker(id="st3", text="\nChe finisca qui.", x=300,y=300, alignment="left", multi = true, size=24, delay=0.04, width=900,block = true)]
+[Sticker(id="st3", duration=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[delay(time=0.5)]
+[charslot(slot = "left", name = "avg_4208_wintim_1#1$2",focus="r")]
+[charslot(slot = "right", name = "avg_4179_monstr_1#9$1",focus="r")]
+[name="Mon3tr"]…Ksenia…
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Ora non ci sono più dubbi: è Ksenia.", values="1")]
+[Predicate(references="1")]
+[Decision(options="Cos'è l'“Oka”?", values="1")]
+[Predicate(references="1")]
+[charslot(slot = "left", name = "avg_4208_wintim_1#1$2",focus="l")]
+[name="Ksenia"]“Oka”…
+[charslot(slot = "right", name = "avg_4179_monstr_1#8$1",focus="r")]
+[name="Mon3tr"]Ksenia?
+[charslot(slot = "left", name = "avg_4208_wintim_1#1$2",focus="l")]
+[name="Ksenia"]…Può uccidere… una guardia imperiale…
+[name="Ksenia"]Pericoloso.
+[Dialog]
+[Delay(time=2)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=2)]
+[hidecgitem]
+[Image]
+[charslot] 

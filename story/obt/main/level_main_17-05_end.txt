@@ -1,0 +1,789 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[stopmusic]
+[Dialog]
+[Background(image="bg_black",screenadapt="coverall", block=true)]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=0.5)]
+[name="Soldato"]Questo è l'ultimo avvertimento, signorina Tonya.
+[name="Soldato"]Se la sorprendiamo di nuovo a diffondere false voci e a seminare il panico, prenderemo provvedimenti più severi. Ci rifletta bene!
+[Dialog]
+[PlaySound(key="$d_gen_doorclose",volume=1)]
+[Delay(time=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Dialog]
+[charslot]
+[Background(image="73_g3_exurbroom",screenadapt="coverall")]
+[PlayMusic(intro="$m_dia_street_intro", key="$m_dia_street_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[animtext(id = "at1", name = "group_location_stamp", style="avg_both", pos = "-400,-200", block = false)]<p=1>Alloggi collettivi di Zelgrad, distretto 1</><p=2>20 gennaio 1102, 17:40</>
+[delay(time=3)]
+[animtextclean]
+[delay(time=1)]
+[charslot(slot="m",name="avg_4225_tanya_1#8$1",focus="m")]
+[name="Tonya"]……
+[charslot(slot="m",name="avg_4225_tanya_1#2$1",focus="m")]
+[name="Tonya"]Se nemmeno di giorno funziona, allora non resta che…
+[charslot(slot="m",name="avg_npc_2227_1#6$1",focus="m")]
+[name="Abitante volenteroso"]Tutto bene, Tonya?
+[charslot(slot="m",name="avg_4225_tanya_1#4$1",focus="m")]
+[name="Tonya"]Mark? Mi stavate aspettando?
+[charslot(slot="m",name="avg_npc_2228_1#3$1",focus="m")]
+[name="Abitante premuroso"]Abbiamo visto tutti come ti ha strattonata quella guardia, qui sotto. Sei appena uscita di nuovo dalla cella?
+[name="Abitante premuroso"]Secondo me non dovresti andare avanti così… pensa alla tua famiglia.
+[name="Abitante premuroso"]Le cose di cui parli tutti i giorni sono solo voci senza fondamento.
+[charslot(slot="m",name="avg_npc_2227_1#3$1",focus="m")]
+[name="Abitante volenteroso"]Già, Tonya, e soprattutto: ti ha fatto male? Sono appena tornato dall'ambulatorio, se ti sei ferita mi tocca farci un'altra corsa.
+[charslot(slot="m",name="avg_4225_tanya_1#1$1",focus="m")]
+[name="Tonya"]Sto bene. Mark, sei stato all'ambulatorio? Cosa ha detto la signora Nadezhda? Mia sorella sta un po' meglio?
+[charslot(slot="m",name="avg_npc_2227_1#6$1",focus="m")]
+[name="Abitante volenteroso"]Per adesso le condizioni di tua sorella non sono peggiorate, non preoccuparti troppo.
+[charslot(slot="m",name="avg_4225_tanya_1#5$1",focus="m")]
+[name="Tonya"]È colpa mia, ho voluto portare a casa la giacca da lavoro per lavarla, ed è così che lei si è presa quella strana malattia. Come ho potuto—
+[charslot(slot="m",name="avg_npc_2228_1#6$1",focus="m")]
+[name="Abitante premuroso"]Lascia stare, Tonya. Se c'è davvero una strana malattia, che ci perdano il sonno quei pezzi grossi del municipio: noi dobbiamo solo pensare a noi stessi.
+[charslot(slot="m",name="avg_npc_2228_1#1$1",focus="m")]
+[name="Abitante premuroso"]Tra qualche giorno, quando tua sorella starà meglio, andiamo tutti insieme a farci una grigliata, eh? Facciamo una bella festa!
+[charslot(slot="m",name="avg_npc_2227_1#1$1",focus="m")]
+[name="Abitante volenteroso"]Sì, ho appena preparato una partita di salsicce!
+[charslot(slot="m",name="avg_npc_2228_1#2$1",focus="m")]
+[name="Abitante premuroso"]Finalmente! Ne avevo voglia dal secondo giorno che sono arrivato a Zelgrad, e non sono mai riuscito a mangiarne—
+[charslot(slot="m",name="avg_4225_tanya_1#4$1",focus="m")]
+[name="Tonya"]Ma non ho ancora trovato Kirill…
+[charslot(slot="m",name="avg_npc_2227_1#1$1",focus="m")]
+[name="Abitante volenteroso"]Visto? Visto? È roba di prima scelta: ne ho appena tagliate due e mi sono ritrovato le mani tutte unte.
+[charslot(slot="m",name="avg_npc_2228_1#2$1",focus="m")]
+[name="Abitante premuroso"]Se le mettiamo nella zuppa, mmh, ho già l'acquolina in bocca…
+[charslot(slot="m",name="avg_4225_tanya_1#12$1",focus="m")]
+[name="Tonya"]Ragazzi! Kirill è sparito, sono giorni che non lo vedo, busso alla sua porta e nessuno risponde. Nemmeno voi l'avete visto, no?
+[name="Tonya"]Non sto scherzando, questo non è affatto il momento di rilassarsi!
+[charslot(slot="m",name="avg_npc_2227_1#6$1",focus="m")]
+[name="Abitante volenteroso"]…Non te l'abbiamo già detto, Tonya?
+[name="Abitante volenteroso"]Ti stai mettendo troppa pressione addosso.
+[charslot(slot="m",name="avg_4225_tanya_1#4$1",focus="m")]
+[name="Tonya"]Io—
+[charslot(slot="m",name="avg_npc_2228_1#3$1",focus="m")]
+[name="Abitante premuroso"]A quanto pare te ne sei dimenticata. Qualche tempo fa la famiglia di Kirill ha avuto una disgrazia, ha perso moglie e figlio: restare in questo posto probabilmente gli avrebbe dato solo dolore.
+[name="Abitante premuroso"]Magari ha lasciato Zelgrad ed è tornato al suo paese, no?
+[charslot(slot="m",name="avg_npc_2228_1#6$1",focus="m")]
+[name="Abitante premuroso"]È vero che è strano che non ci abbia salutati, ma non puoi dare per scontato che sia sparito, o che tutta questa storia abbia a che fare con la strana malattia di tua sorella…
+[name="Abitante premuroso"]Se ci fosse davvero qualcosa che non va, non verrebbe la polizia a bussare alla porta?
+[charslot(slot="m",name="avg_4225_tanya_1#12$1",focus="m")]
+[name="Tonya"]E quindi dovremmo fare finta di niente? L'avete visto anche voi, quelle strane macchie e quei lividi sul corpo di Nina—
+[charslot(slot="m",name="avg_npc_2227_1#6$1",focus="m")]
+[name="Abitante volenteroso"]Appunto. Questa tua “strana malattia” si riduce a un po' di sfoghi e di macchie: con questo tempo e in questo ambiente, a chi non spunta qualcosa sulla pelle? Basta un po' di riposo.
+[charslot(slot="m",name="avg_npc_2227_1#1$1",focus="m")]
+[name="Abitante volenteroso"]Continui a dire che c'è qualcosa che non va nei vestiti di quei camici bianchi, ma anch'io, come te, sono andato a lavarglieli, e non mi è successo niente, no?
+[charslot]
+Finisce di parlare con un sorriso e, con naturalezza, appoggia una mano sulla spalla di Tonya; sotto la fitta peluria s'intravedono delle macchie livide.
+Tonya fa un balzo indietro; sul momento non sa come spiegare la propria reazione, e tutti restano lì impietriti a guardarsi in faccia.
+[charslot(slot="m",name="avg_npc_2227_1#4$1",focus="m")]
+[name="Abitante volenteroso"]…Tonya?
+[charslot(slot="m",name="avg_npc_2228_1#3$1",focus="m")]
+[name="Abitante premuroso"]Lascia perdere, non metterle altra pressione.
+[name="Abitante premuroso"]Tonya, lo so che ti preoccupi per la sicurezza di tutti, e te ne siamo grati, ma faresti meglio a smetterla con queste storie strampalate.
+[charslot(slot="m",name="avg_npc_2228_1#2$1",focus="m")]
+[name="Abitante premuroso"]Che fortuna è poter vivere qui! In confronto al resto di Ursus, Zelgrad è come stare in primavera: non dovremmo tenercela stretta?
+[name="Abitante premuroso"]Domani andiamo a trovare Nina tutti insieme, poi passiamo a prendere gli altri piccoli a scuola, ci facciamo una bella mangiata e beviamo quanto ci pare, e ci dimentichiamo di queste cose, va bene?
+[charslot(slot="m",name="avg_4225_tanya_1#1$1",focus="m")]
+[name="Tonya"]……
+[charslot(slot="m",name="avg_npc_2227_1#2$1",focus="m")]
+[name="Abitante volenteroso"]Proprio così, Tonya.
+[name="Abitante volenteroso"]Andrà tutto bene.
+[Dialog]
+[stopmusic(fadetime=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Dialog]
+[charslot]
+[Background(image="bg_oldwarehouse_n",screenadapt="coverall")]
+[Delay(time=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+Di notte, la città sprofonda in un silenzio immobile.  
+Un'ombra scavalca il muro di cinta e atterra in un magazzino abbandonato da tempo. In punta di piedi, schiva con destrezza le cianfrusaglie sparse ovunque.
+[Dialog]
+[PlaySound(key="$d_avg_glassclink",volume=1)]
+[Delay(time=1)]
+[charslot(slot="m",name="avg_4225_tanya_1#1$1",focus="m")]
+[name="Tonya"]…Meno male, la roba c'è tutta.
+[charslot(slot="m",name="avg_4225_tanya_1#2$1",focus="m")]
+[name="Tonya"]Non posso più aspettare, domani devo—
+[Dialog]
+[charslot]
+[PlaySound(key="$d_avg_shoeswalkglass",volume=1)]
+[Delay(time=1)]
+[charslot(slot="m",name="avg_1502_crosly_1#2$1",bstart=0.2,bend=0.5,afrom=0, ato=1,duration=1.5)]
+[delay(time=2)]
+[name="？？？"]Devi fare cosa?
+[charslot(slot="m",name="avg_4225_tanya_1#4$1",focus="m")]
+[name="Tonya"]—Chi c'è?!
+[Dialog]
+[charslot]
+[PlaySound(key="$d_avg_glass_break",volume=1)]
+[CameraShake(duration=0.3, xstrength=40, ystrength=40, vibrato=50, randomness=70, fadeout=true, block=false)]
+[Delay(time=0.5)]
+[PlaySound(key="$d_avg_clothmovement", volume=1)]
+[Delay(time=0.5)]
+[PlayMusic(intro="$ponder_intro", key="$ponder_loop", volume=0.6)]
+[name="Tonya"]…Ma chi diavolo… ugh—
+[charslot(slot="m",name="avg_1502_crosly_1#1$1",focus="m")]
+[name="Crownslayer"]Abbassa la voce, a meno che tu non voglia una spalla rotta.
+[charslot(slot="m",name="avg_4225_tanya_1#12$1",focus="m")]
+[name="Tonya"]…Ch-chi sei? Cosa sai?
+[charslot(slot="m",name="avg_4225_tanya_1#7$1",focus="m")]
+[name="Tonya"]Tu… tu stai ostacolando un'operazione di Reunion, i miei compagni non te la faranno passare liscia!
+[charslot(slot="m",name="avg_1502_crosly_1#1$1",focus="m")]
+[name="Crownslayer"]……
+[charslot(slot="m",name="avg_1502_crosly_1#1$1",focus="m")]
+[name="Crownslayer"]Non serve bluffare. Ti seguo da un pezzo, e so che né tu né i tuoi “compagni” avete niente a che fare con Reunion.
+[name="Crownslayer"]Cinque bottiglie di liquido infiammabile e un fascio di esplosivo di Originium, e con questa roba pensi di assaltare un portone sorvegliato dalla Prima Armata… Reunion non è ancora così stupida.
+[charslot(slot="m",name="avg_4225_tanya_1#12$1",focus="m")]
+[name="Tonya"]…Non ho mai creduto di poterli colpire con questo, ma le cose strane successe in questi giorni hanno di sicuro a che fare con gli esperimenti che fanno chiusi dietro quel muro di pietra.
+[charslot(slot="m",name="avg_1502_crosly_1#1$1",focus="m")]
+[name="Crownslayer"]Quindi vuoi aprire una breccia in quel muro, appiccare un bell'incendio e attirare tutti a guardare.
+[charslot(slot="m",name="avg_1502_crosly_1#5$1",focus="m")]
+[name="Crownslayer"]Basta fare abbastanza rumore, e quelle cose strane che secondo te l'esercito nasconde nei laboratori dovranno per forza venire a galla, giusto?
+[charslot(slot="m",name="avg_1502_crosly_1#7$1",focus="m")]
+[name="Crownslayer"]Ma tutta la tua preparazione si riduce a queste quattro bottiglie e barattoli…
+[name="Crownslayer"]Non hai nemmeno studiato di che cosa sia fatto quel dannato muro.
+[charslot(slot="m",name="avg_4225_tanya_1#7$1",focus="m")]
+[name="Tonya"]Un muro è solo un muro: di pietra, d'acciaio, cos'altro può essere? Se l'hanno costruito delle persone, un punto debole ce l'ha di sicuro.
+[charslot(slot="m",name="avg_1502_crosly_1#1$1",focus="m")]
+[name="Crownslayer"]…Ti ho inchiodata a terra da sola, e pensi di riuscire a piazzare degli esplosivi sotto il naso delle guardie di pattuglia?
+[charslot(slot="m",name="avg_4225_tanya_1#7$1",focus="m")]
+[name="Tonya"]Mi sono esercitata, non sono impreparata!
+[charslot(slot="m",name="avg_1502_crosly_1#5$1",focus="m")]
+[name="Crownslayer"]Ti sei esercitata sul posto? Sei sicura di poter piazzare la carica e farla esplodere con precisione, da una distanza tale che non ti scoprano?
+[charslot(slot="m",name="avg_4225_tanya_1#3$1",focus="m")]
+[name="Tonya"]Tu non capisci! Non hai visto… non sai che noi di Zelgrad siamo tutti esposti a un pericolo sconosciuto, devo provare ad attirare l'attenzione, anche se—
+[charslot(slot="m",name="avg_1502_crosly_1#8$1",focus="m")]
+[name="Crownslayer"]Ancora non hai capito?
+[name="Crownslayer"]Davanti a te c'è la Prima Armata. Da sola, con le tue sole forze, non hai la minima possibilità di affrontarla.
+[name="Crownslayer"]Quei “compagni” che sembrano aiutarti in realtà sono solo gente comune che non ha ancora aperto gli occhi. Nessuno sta davvero dalla tua parte.
+[charslot(slot="m",name="avg_1502_crosly_1#7$1",focus="m")]
+[name="Crownslayer"]E poi, come puoi essere sicura che la causa di queste anomalie siano per forza gli esperimenti dietro il muro? Sai che gli esperimenti esistono, ma dei dettagli non hai la minima idea…
+[name="Crownslayer"]E dopo aver fatto un gran baccano, che cosa racconterai alla gente di cui avrai attirato l'attenzione?
+[charslot(slot="m",name="avg_4225_tanya_1#12$1",focus="m")]
+[name="Tonya"]…Almeno, prima devo fargli alzare la testa, fargli guardare…
+[charslot(slot="m",name="avg_1502_crosly_1#7$1",focus="m")]
+[name="Crownslayer"]Vuoi che guardino? Allora per prima cosa guardiamo com'è la situazione adesso. Lasciamo stare i tuoi vicini: persino la tua famiglia, le persone a te più care, crede davvero fino in fondo a quello che dici?
+[Dialog]
+[PlaySound(key="$flashback", volume=0.8)]
+[Blocker(a=0, r=1, g=1, b=1, fadetime=0, block=true)]
+[Blocker(a=1, r=1, g=1, b=1, fadetime=1, block=true)]
+[charslot]
+[Background(image="bg_school",screenadapt="coverall")]
+[CameraEffect(effect="Grayscale", amount=0.8, keep=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[name="Ragazza in lacrime"]Sorellona, oggi vieni a prendermi?
+[name="Ragazza in lacrime"]Non voglio più stare a casa dello zio Mark, quella non è casa mia, e non voglio dargli fastidio…
+[charslot(slot="m",name="avg_4225_tanya_1#9$1",focus="m")]
+[name="Tonya"]…Quando questo periodo sarà passato, Nina si sarà rimessa e arriverà la primavera, vi porto a fare una gita in campagna, va bene?
+[charslot]
+[name="Ragazza in lacrime"]Nina sta meglio? Sorellona, sei troppo stanca, a parte quando dormi non ti vediamo mai.
+[charslot]
+[charslot(slot="m",name="avg_4225_tanya_1#4$1",focus="m")]
+[name="Tonya"]……
+[charslot]
+[name="Ragazza in lacrime"]Anche quando sei a casa è come se non ci fossi, per farti rispondere bisogna chiamarti un sacco di volte. Non sei a tavola, non sei sul cuscino—
+[name="Ragazza in lacrime"]Non ci abbracci nemmeno più, perché, sorellona?
+[name="Ragazza in lacrime"]Sorellona, ma che cosa stai facendo…
+[Dialog]
+[PlaySound(key="$flashback", volume=0.8)]
+[Blocker(a=0, r=1, g=1, b=1, fadetime=0, block=true)]
+[Blocker(a=1, r=1, g=1, b=1, fadetime=1, block=true)]
+[charslot]
+[Background(image="bg_oldwarehouse_n",screenadapt="coverall")]
+[CameraEffect(effect="Grayscale", fadetime=0, amount=0, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[PlaySound(key="$d_avg_clothmovement", volume=1)]
+[charslot(slot="m",name="avg_4225_tanya_1#6$1",posfrom="0,-200", posto="0,0",afrom=0, ato=1,duration=1.5)]
+[Delay(time=2)]
+[name="Tonya"]……
+[name="Tonya"]Ma a parte questo, cos'altro posso fare? Io…
+[name="Tonya"]Ci ho provato, ho provato quasi tutto. Nina è ancora all'ambulatorio, magari quegli strani lividi si sono già estesi, non ho nemmeno il coraggio di andarla a trovare—
+[charslot(slot="m",name="avg_4225_tanya_1#6$1",focus="m")]
+[name="Tonya"]Che altro posso fare…
+[charslot(slot="m",name="avg_1502_crosly_1#1$1",focus="m")]
+[name="Crownslayer"]Ti sei calmata?
+[charslot(slot="m",name="avg_4225_tanya_1#1$1",focus="m")]
+[name="Tonya"]Tu… sembri conoscere bene Reunion.
+[charslot(slot="m",name="avg_1502_crosly_1#2$1",focus="m")]
+[name="Crownslayer"]Non ha importanza.
+[charslot(slot="m",name="avg_1502_crosly_1#1$1",focus="m")]
+[name="Crownslayer"]Vuoi sapere cosa puoi fare adesso? Quello che puoi fare, in realtà, è sempre stata una cosa sola—
+[name="Crownslayer"]Raccogliere altre prove.
+[charslot(slot="m",name="avg_4225_tanya_1#4$1",focus="m")]
+[name="Tonya"]Altre…
+[charslot(slot="m",name="avg_1502_crosly_1#1$1",focus="m")]
+[name="Crownslayer"]Ti servono più fatti, per dimostrare che la malattia di tua sorella non è un caso isolato: che la causa potrebbe colpire chiunque.
+[name="Crownslayer"]Prima fagli capire che è in gioco la loro vita, la loro sicurezza: solo allora prenderanno in considerazione quello che proponi.
+[charslot(slot="m",name="avg_4225_tanya_1#2$1",focus="m")]
+[name="Tonya"]……
+[Dialog]
+[stopmusic(fadetime=1.5)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Dialog]
+[charslot]
+[Background(image="72_g12_ursusroom",screenadapt="coverall")]
+[Delay(time=2)]
+[PlayMusic(intro="$suspenseful_intro", key="$suspenseful_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[charslot(slot="m",name="avg_npc_328_1$1",focus="m")]
+[name="Red"]……
+[charslot]
+[name="Giovane dai modi calmi"]……
+[charslot(slot="m",name="avg_npc_328_1$1",focus="m")]
+[name="Red"]Valiya, molla.
+[name="Red"](A bassa voce) Dietro di loro c'è una guardia.
+[charslot]
+[Dialog]
+[PlaySound(key="$d_avg_clothmovement", volume=1)]
+[Delay(time=1)]
+[charslot(slot="m",name="avg_npc_2225_1#1$1",focus="m")]
+[name="Giovane dai modi calmi"]Grazie…
+[Dialog]
+[charslot]
+[PlaySound(key="$d_gen_walk_n",volume=1)]
+[charslot(slot="m",name="avg_npc_2223_1#1$1",afrom=0, ato=1,duration=1.5)]
+[delay(time=2)]
+[name="Guardia seria"]Che succede—
+[name="Guardia seria"]Ah, questo è il primo piano, a quanto pare ci abita già qualcuno. Me n'ero dimenticata.
+[name="Guardia seria"]Sbrigatevi, salite con me.
+[charslot(slot="m",name="avg_npc_328_1$1",focus="m")]
+[name="Red"]Anche voi siete infetti arrivati oggi a Zelgrad?
+[charslot(slot="m",name="avg_npc_2225_1#1$1",focus="m")]
+[name="Giovane dai modi calmi"]Noi—
+[charslot(slot="m",name="avg_npc_2223_1$1",focus="m")]
+[name="Guardia seria"]Basta, non c'è tempo per mettervi a chiacchierare qui.
+[name="Guardia seria"]Poi lavorerete nello stesso polo industriale, e allora avrete tutto il tempo per parlare. Muoversi.
+[charslot(slot="m",name="avg_npc_328_1$1",focus="m")]
+[name="Red"]……
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Dialog]
+[charslot]
+[Background(image="73_g3_exurbroom",screenadapt="coverall")]
+[Delay(time=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[charslot(slot="m",name="avg_npc_2223_1$1",focus="m")]
+[name="Guardia seria"]Chi di voi scende con me a registrarsi?
+[charslot(slot="m",name="avg_npc_2225_1#1$1",focus="m")]
+[name="Giovane dai modi calmi"]No, aspetti un momento, ho ancora una domanda… Se il primo piano è occupato da altri, e al pianterreno ci sono la sicurezza e gli spazi comuni, noialtri dove dovremmo stare?
+[charslot(slot="m",name="avg_npc_1970_1#1$1",focus="m")]
+[name="Minatore in ansia"]Tre di noi non hanno ancora un alloggio.
+[charslot(slot="m",name="avg_npc_2223_1$1",focus="m")]
+[name="Guardia seria"]Riuscite a stringervi un po'? Oppure li porto a sistemarsi per adesso in un altro edificio.
+[name="Guardia seria"]Però, magari tra qualche giorno qui si libera di nuovo qualche posto…
+[charslot(slot="m",name="avg_npc_2225_1#10$1",focus="m")]
+[name="Giovane dai modi calmi"](“Tra qualche giorno”…?)
+[charslot(slot="m",name="avg_npc_2223_1$1",focus="m")]
+[name="Guardia seria"]Allora?
+[charslot]
+La giovane figura scambia un'occhiata con chi ha accanto e scuote la testa verso la guardia.
+[charslot(slot="m",name="avg_npc_2225_1#1$1",focus="m")]
+[name="Giovane dai modi calmi"]Ci stringeremo un po', in qualche modo.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Dialog]
+[charslot]
+[PlaySound(key="$doorknockquite",volume=1)]
+[Delay(time=1)]
+[name="Giovane dai modi calmi"]“Il sapone fa schiuma?”
+[Dialog]
+[PlaySound(key="$doorknockquite",volume=1)]
+[Delay(time=1)]
+[name="？？？"]“La lama è ancora calda.”
+[Dialog]
+[Background(image="bg_ibindoor",screenadapt="coverall")]
+[Delay(time=2)]
+[PlaySound(key="$doorclosequite",volume=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[animtext(id = "at1", name = "group_location_stamp", style="avg_both", pos = "-400,-200", block = false)]<p=1>Periferia di Zelgrad, case abbandonate</><p=2>20 gennaio 1102, 23:15</>
+[delay(time=3)]
+[animtextclean]
+[delay(time=1)]
+[PlaySound(key="$d_avg_clothmovement", volume=1)]
+[charslot(slot="m",name="avg_npc_1969_1#1$1",afrom=0, ato=1,duration=1.5)]
+[delay(time=1)]
+[name="Operaio ritardatario"]Permesso… permesso, scusate.
+[name="Operaio ritardatario"]Quei tizi erano proprio delle piattole. Scusate! Adesso la squadra uno dovrebbe esserci al completo.
+[name="Operaio ritardatario"]Ah, caposquadra Pavel!
+[charslot]
+L'uomo rivolge al minatore in prima fila un saluto militare piuttosto maldestro.
+[charslot(slot="m",name="avg_npc_1979_1#1$1",focus="m")]
+[name="Pavel"](Annuisce)
+[charslot(slot="m",name="avg_npc_2225_1#3$1",focus="m")]
+[name="Giovane dai modi calmi"]Grazie a tutti, so che è stata dura.
+[charslot(slot="m",name="avg_npc_1979_1#1$1",focus="m")]
+[name="Pavel"]Prof, come da piano, una volta dentro ci siamo divisi, e solo dopo aver trovato un punto di raccolta adatto ci siamo accorti di aver perso il contatto con voi. Se non avessi trovato il modo di ristabilire i collegamenti…
+[charslot(slot="m",name="avg_npc_2225_1#1$1",focus="m")]
+[name="Giovane dai modi calmi"]Per fortuna avevamo un piano d'emergenza: l'importante è che il contatto sia ripristinato. Com'è la situazione di questo punto di raccolta?
+[charslot(slot="m",name="avg_npc_1979_1#1$1",focus="m")]
+[name="Pavel"]È solo temporaneo. Abbiamo già scoperto che il livello abitativo collega gli alloggi collettivi e una parte dei poli industriali. Nella città satellite ogni metro vale oro, e a giudicare dalla frequenza delle pattuglie, questo posto non resterà abbandonato a lungo.
+[name="Pavel"]Non possiamo trattenerci. Ho un'idea di cosa vuoi fare, e ti appoggio, ma prima spiegalo bene anche agli altri. Facciamo in fretta.
+[charslot(slot="m",name="avg_npc_2225_1#3$1",focus="m")]
+[name="Giovane dai modi calmi"]D'accordo.
+[charslot(slot="m",name="avg_npc_2225_1#1$1",focus="m")]
+[name="Giovane dai modi calmi"]Ascoltatemi, tutti.
+[name="Giovane dai modi calmi"]Lo scopo principale per cui siamo entrati in città è capire la situazione qui, e poi cercare di ritrovare gli infetti entrati prima di noi, dei quali non abbiamo più avuto notizie.
+[charslot(slot="m",name="avg_npc_2225_1#9$1",focus="m")]
+[name="Giovane dai modi calmi"]È evidente che questo posto è strano. Ogni angolo è sorvegliato da vicino, la situazione è ancora più grave dell'ultima volta che siamo entrati in una città mobile.
+[name="Giovane dai modi calmi"]Ci vorrà qualche altro giorno di osservazione per ricostruire i percorsi delle pattuglie, ma ormai abbiamo capito meglio che gli infetti entrati nella città satellite vengono tutti alloggiati separatamente.
+[name="Giovane dai modi calmi"]E questo porta a un punto dubbio di cui voglio discutere con voi: siamo passati da tante città, villaggi e borghi, ed è la prima volta che vediamo guardie aggirarsi tra le strade e le case, con pattuglie così fitte.
+[charslot(slot="m",name="avg_npc_1970_1#1$1",focus="m")]
+[name="Minatore perplesso"]Lungo la strada dall'ingresso della città, per le vie non c'erano tante guardie quante ce ne sono vicino ai nostri alloggi. Già questo è parecchio sospetto, no?
+[charslot(slot="m",name="avg_npc_2225_1#1$1",focus="m")]
+[name="Giovane dai modi calmi"]Esatto. Per questo, prima che facesse buio, ho voluto metterli alla prova.
+[Dialog]
+[PlaySound(key="$flashback", volume=0.8)]
+[Blocker(a=0, r=1, g=1, b=1, fadetime=0, block=true)]
+[Blocker(a=1, r=1, g=1, b=1, fadetime=1, block=true)]
+[charslot]
+[Background(image="73_g1_exurbstreet_d",screenadapt="coverall")]
+[CameraEffect(effect="Grayscale", amount=0.8, keep=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[PlaySound(key="$d_gen_walk_n",volume=1)]
+[charslot(slot="m",name="avg_npc_2225_1#1$1",afrom=0, ato=1,duration=1.5)]
+[delay(time=2)]
+[charslot(slot="m",name="avg_npc_1976_1#1$1",focus="m")]
+[name="Guardia nervosa"]Ultimo avvertimento, non fare un passo di più!
+[charslot(slot="m",name="avg_npc_2225_1#5$1",focus="m")]
+[multiline(name="Giovane dai modi calmi")]Mi scusi, signore, non è che volessi—
+[charslot(slot="m",name="avg_npc_2225_1#1$1",focus="m")]
+[multiline(name="Giovane dai modi calmi")]Contando i presenti ho notato che alcuni compagni non ci avevano seguiti. Se se ne vanno in giro per la città, rischiano di cacciarsi nei guai.
+[charslot(slot="m",name="avg_npc_1976_1#1$1",focus="m")]
+[name="Guardia nervosa"]In ogni caso, di qui non passi! Dammi i nomi e le descrizioni, e l'Armata li troverà.
+[charslot(slot="m",name="avg_npc_2225_1#5$1",focus="m")]
+[name="Giovane dai modi calmi"]Aspetti… laggiù mi sembra—
+[charslot(slot="m",name="avg_npc_2225_1#6$1",focus="m")]
+[name="Giovane dai modi calmi"]Karl, sei tu? Karl!
+[charslot]
+La guardia si blocca e d'istinto lancia un'occhiata verso il punto del richiamo; intanto chi gli sta davanti, all'apparenza così gracile, si abbassa appena e, con un guizzo agile e leggero, gli sguscia di fianco, mettendo in pochi passi un po' di distanza tra loro.
+[charslot(slot="m",name="avg_npc_1976_1#1$1",focus="m")]
+[name="Guardia nervosa"]*Parolaccia di Ursus*, venite tutti qui, fermatelo!
+[charslot]
+Le grida si susseguono, il pesante rumore degli stivali militari arriva da ogni direzione, e in un attimo un cerchio di cappotti militari neri circonda la giovane figura.
+Diverse mani si allungano per bloccare quelle braccia esili, ma nessuna delle guardie, per quanto abbia l'aria feroce, estrae un'arma.
+[Dialog]
+[PlaySound(key="$flashback", volume=0.8)]
+[Blocker(a=0, r=1, g=1, b=1, fadetime=0, block=true)]
+[Blocker(a=1, r=1, g=1, b=1, fadetime=1, block=true)]
+[charslot]
+[Background(image="bg_ibindoor",screenadapt="coverall")]
+[CameraEffect(effect="Grayscale", fadetime=0, amount=0, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[charslot(slot="m",name="avg_npc_1970_1#1$1",focus="m")]
+[name="Minatore in ansia"]È troppo pericoloso! La prossima volta, prima di rischiare, devi parlarne con noi.
+[charslot(slot="m",name="avg_npc_2225_1#3$1",focus="m")]
+[name="Giovane dai modi calmi"]Grazie, ma se ho corso un rischio del genere è proprio perché avevo notato che nessuna di quelle guardie aveva armi letali.
+[name="Giovane dai modi calmi"]E infatti, com'era prevedibile, non ne avevano: immagino che non possano nemmeno trattarmi troppo male.
+[charslot(slot="m",name="avg_npc_1970_1#1$1",focus="m")]
+[name="Minatore perplesso"]Vuoi dire… che vogliono solo tenerci sotto controllo, ma senza farci del male?
+[name="Minatore perplesso"]Praticamente una prigione un po' più comoda.
+[charslot(slot="m",name="avg_npc_2225_1#9$1",focus="m")]
+[name="Giovane dai modi calmi"]No, in realtà è peggio di una prigione. Al posto dei secondini c'è l'esercito, e delle intenzioni dell'Armata non sappiamo assolutamente niente.
+[name="Giovane dai modi calmi"]O forse… sono proprio le loro intenzioni il motivo per cui hanno aperto all'improvviso le porte agli infetti.
+[charslot(slot="m",name="avg_npc_1970_1#1$1",focus="m")]
+[name="Minatore perplesso"]Questo—
+[charslot(slot="m",name="avg_npc_1969_1#1$1",focus="m")]
+[name="Minatore esitante"]…Io sto in un alloggio insieme a degli infetti del posto, e dopo un pomeriggio intero di insistenze sono riuscito a sapere qualcosa.
+[name="Minatore esitante"]Mi hanno detto che adesso la stragrande maggioranza degli infetti è assistita dall'esercito e sistemata negli alloggi che ha assegnato.
+[name="Minatore esitante"]Ma prima molti andavano a radunarsi in un ambulatorio del posto: lì i medici non badano a chi è infetto e chi no, e accettano persino i “buoni di fabbrica”, che fuori dai poli industriali non circolano.
+[charslot(slot="m",name="avg_npc_2225_1#1$1",focus="m")]
+[name="Giovane dai modi calmi"]Intendi quelle lamine di metallo, sottili come la carta, che si vedono solo qui?
+[charslot(slot="m",name="avg_npc_1969_1#1$1",focus="m")]
+[name="Minatore esitante"]Sì. Noi siamo entrati prima, e ieri alcuni li hanno già ritirati. A dirla tutta è strano anche questo: qui la paga la danno giorno per giorno…
+[name="Minatore esitante"]Ma sto divagando. Insomma, da quando a Zelgrad è stata introdotta la nuova politica sugli infetti, tutti pensano che quell'ambulatorio collabori per forza con l'esercito.
+[name="Minatore esitante"]Magari in realtà ha sempre raccolto dati per loro, per studiare l'oripatia, no? Se l'esercito ci tiene davvero rinchiusi come prigionieri, allora il cosiddetto ambulatorio…
+[charslot(slot="m",name="avg_npc_2225_1#8$1",focus="m")]
+[name="Giovane dai modi calmi"]…Ho capito, avete fatto tutti un ottimo lavoro.
+[charslot(slot="m",name="avg_npc_2225_1#1$1",focus="m")]
+[name="Giovane dai modi calmi"]Un ambulatorio come quello di cui parla sembra davvero molto sospetto: dovremmo andare a dare un'occhiata.
+[charslot(slot="m",name="avg_npc_2225_1#1$1",focus="m")]
+[name="Giovane dai modi calmi"]Voi intanto tornate a prepararvi, e aspettate un mio segnale. Quando spostate le armi, attenti a non lasciare tracce e a non fare troppo rumore.
+[charslot]
+[name="Tutti"]Sì!
+[Dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Dialog]
+[charslot]
+[Background(image="bg_deluxeroom",screenadapt="coverall")]
+[Delay(time=2)]
+[PlayMusic(intro="$mist_intro", key="$mist_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[Decision(options="Hai finito i controlli, Closure?;Prima accertiamoci che la stanza sia sicura, poi parliamo.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_4228_closur_1#1$1",focus="m")]
+[name="Closure"]Tutto a posto: in questa stanza non c'è nessun microfono né telecamera, pulita pulita.
+[charslot(slot="m",name="avg_4228_closur_1#1$1",focus="m")]
+[name="Closure"]Per sicurezza ho anche attaccato dei disturbatori lungo le pareti: sono monouso, ma almeno funzioneranno finché non se ne accorgono.
+[charslot(slot="m",name="avg_1037_amiya3_1#1$1",focus="m")]
+[name="Amiya"]Le guardie dicono che la maresciallo della Prima Armata ha riservato a Rhodes Island un'accoglienza di altissimo livello: non solo ci ha fatto dare le stanze migliori, ma ha anche disposto parecchie guardie per proteggerci…
+[charslot(slot="m",name="avg_4228_closur_1#4$1",focus="m")]
+[name="Closure"]Detto in altre parole: sorveglianza.
+[charslot(slot="m",name="avg_4179_monstr_1#5$1",focus="m")]
+[name="Mon3tr"]Quindi tutte quelle guardie intorno all'albergo…
+[Dialog]
+[charslot(slot="m",name="avg_4179_monstr_1#5$1",focus="n")]
+[Decision(options="Probabilmente sono qui anche per sorvegliarci.;Di sicuro hanno qualche segreto da nascondere.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_4228_closur_1#4$1",focus="m")]
+[name="Closure"]Proprio così. Da quando siamo qui, ho la sensazione che ogni cosa abbia un che di inquietante.
+[charslot(slot="m",name="avg_4228_closur_1#12$1",focus="m")]
+[name="Closure"]Per esempio quella donna che oggi ci ha sbarrato la strada alla zona di attracco!
+[charslot(slot="m",name="avg_4228_closur_1#12$1",focus="n")]
+[Dialog]
+[Decision(options="Ha parlato di una “polvere” mai vista, che ti “infetta” se la tocchi.", values="1")]
+[Predicate(references="1")]
+[Decision(options="Ma qui di infetti ne vivono già tantissimi.", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_1037_amiya3_1#1$1",focus="m")]
+[name="Amiya"]A meno che… a meno che quella persona non parlasse della polvere di Originium, né dell'oripatia.
+[charslot(slot="m",name="avg_1037_amiya3_1#2$1",focus="m")]
+[name="Amiya"]Se su questa terra esistesse un'altra malattia grave che ancora non conosciamo…
+[charslot(slot="m",name="avg_4228_closur_1#4$1",focus="m")]
+[name="Closure"]Non potrebbe essere un nuovo sintomo dell'oripatia? Mi ricordo che nel suo rapporto Raidian aveva avanzato un'ipotesi sul perché le notizie sulle mutazioni degli infetti fossero partite proprio dal lontano nord.
+[charslot(slot="m",name="avg_4228_closur_1#13$1",focus="m")]
+[name="Closure"]Anche se poi abbiamo scoperto che con ogni probabilità era una messinscena della granduchessa, chi ci si trovava in mezzo non avrebbe concluso, come chiunque, che i sintomi degli infetti erano mutati?
+[charslot(slot="m",name="avg_1037_amiya3_1#1$1",focus="m")]
+[name="Amiya"]Come l'altra volta, finché non avremo più informazioni non possiamo trarre conclusioni.
+[charslot(slot="m",name="avg_4179_monstr_1#9$1",focus="m")]
+[name="Mon3tr"]Oggi per strada ho provato a fare domande alla gente del posto, ma sembra che nessuno voglia dire niente.
+[charslot(slot="m",name="avg_4179_monstr_1#4$1",focus="m")]
+[name="Mon3tr"]O meglio: finché si parla del più e del meno è tutto normale, ma appena chiedi “In città è successo qualcosa di strano?”, o ignorano la domanda e continuano a chiacchierare, oppure si zittiscono e basta.
+[charslot(slot="m",name="avg_1037_amiya3_1#3$1",focus="m")]
+[name="Amiya"]Anche l'ufficiale che ci ha fatto da guida era così, e a me ha pure raccomandato di non avere troppi contatti con la gente del posto.
+[charslot(slot="m",name="avg_1037_amiya3_1#7$1",focus="m")]
+[name="Amiya"]Chissà se l'ha detto per la nostra sicurezza, o per qualche altro motivo…
+[Dialog]
+[charslot(slot="m",name="avg_1037_amiya3_1#7$1",focus="n")]
+[Decision(options="Vi ricordate quegli edifici nascosti dietro il muro alto?;Quello che l'esercito nasconde dev'essere negli edifici dietro il muro.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_4179_monstr_1#8$1",focus="m")]
+[name="Mon3tr"]Nemmeno la gente del posto sa cosa ci sia dietro il muro, come se per loro fosse tutta un'altra città.
+[charslot(slot="m",name="avg_4179_monstr_1#5$1",focus="m")]
+[name="Mon3tr"]È davvero strano. A quanto pare la Prima Armata, per le sue ricerche sul Sarcofago, non si serve degli infetti accolti qui come manodopera: e allora perché lo fa?
+[charslot(slot="m",name="avg_1037_amiya3_1#1$1",focus="m")]
+[name="Amiya"]Le zone di Zelgrad aperte al pubblico sembrano uguali a quelle di qualsiasi città mobile: l'istituto di ricerca sul Sarcofago della Prima Armata può trovarsi soltanto dietro quel muro alto.
+[charslot(slot="m",name="avg_1037_amiya3_1#6$1",focus="m")]
+[name="Amiya"]Ma, a giudicare dalla reazione dell'ufficiale che ci ha fatto da guida, il lasciapassare che ci ha dato il presidente Witte non basta per farci superare quel muro.
+[name="Amiya"]E della maresciallo che avrebbe dovuto riceverci, poi, non si sa ancora niente.
+[Dialog]
+[charslot(slot="m",name="avg_1037_amiya3_1#6$1",focus="n")]
+[Decision(options="Grypherburg non ha motivo di tenderci una trappola.;Grypherburg non può tenere a freno la Prima Armata.", values="1;2")]
+[Predicate(references="1;2")]
+[Decision(options="Ci avete fatto caso?", values="1")]
+[Predicate(references="1")]
+[Decision(options="A Zelgrad sembra fare particolarmente caldo.;Sembra quasi primavera.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_4179_monstr_1#8$1",focus="m")]
+[name="Mon3tr"]Eh, davvero? Io non ci ho fatto molto caso.
+[charslot(slot="m",name="avg_1037_amiya3_1#6$1",focus="m")]
+[name="Amiya"]L'ho notato anch'io… Un'anomalia di temperatura di questa portata non ha nessuna spiegazione normale.
+[name="Amiya"]Dottore, ti ricordi la misteriosa bomba di nuovo tipo comparsa sul campo di battaglia, di cui ci ha parlato il signor Hellagur?
+[name="Amiya"]Ho paura che possa avere un legame con il Sarcofago… Dobbiamo trovare il modo di intercettare altre informazioni il prima possibile.
+[charslot(slot="m",name="avg_4228_closur_1#14$1",focus="m")]
+[name="Closure"]È il momento che entri in scena la nostra maestra dell'intelligence, no? Raidian, te la senti?
+[charslot(slot="m",name="avg_npc_1730_1#1$1",focus="m")]
+[name="Raidian"]Mh, con le mie Arti dovrei riuscire a intercettare alcune delle comunicazioni là dentro.
+[name="Raidian"]Il codice di identificazione che ci ha passato Dur-nar, quello ottenuto dal Gruppo di autogoverno, non è proprio quello usato dalle grandi installazioni militari? I segnali elettrici che escono da strutture del genere hanno di solito una frequenza particolare.
+[charslot(slot="m",name="avg_npc_1730_1#8$1",focus="m")]
+[name="Raidian"]Che ne dici, Dottore?
+[Dialog]
+[charslot(slot="m",name="avg_npc_1730_1#8$1",focus="n")]
+[Decision(options="Prova, Raidian.;Stai attenta.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_npc_1730_1#1$1",focus="m")]
+[name="Raidian"]Bene, allora comincio—
+[charslot]
+[Dialog]
+[stopmusic(fadetime=1.5)]
+[PlaySound(key="$d_avg_sprkbrst", volume=1)]
+[Delay(time=1)]
+[PlaySound(key="$d_avg_sprkbrst", volume=1)]
+Un crepitio: lo schiocco dell'elettricità statica risuona stridente nel silenzio della stanza…
+Anche se le Arti di Raidian non sono certo una novità, nella stanza si trattiene il fiato, gli occhi fissi sulla sua fronte che si aggrotta sempre di più e sulle labbra che tremano appena.
+[charslot(slot="l",name="avg_4179_monstr_1#5$1",focus="l")]
+[charslot(slot="r",name="avg_4228_closur_1#1$1",focus="n")]
+[name="Mon3tr"](Sottovoce) Raidian, sei sicura che vada tutto bene?
+[charslot(slot="r",name="avg_4228_closur_1#15$1",focus="r")]
+[name="Closure"](Sottovoce) Ehm, fidati di lei. In queste cose è una mae—
+[charslot]
+[PlaySound(key="$d_avg_shortcircuit", volume=1,channel="short")]
+[name="Raidian"]Ugh… ah!
+[Delay(time=1)]
+[Dialog]
+[PlaySound(key="$bodyfalldown2", volume=1,channel="fall")]
+[Delay(time=1)]
+[PlaySound(key="$d_avg_sprkbrst", volume=1)]
+Raidian barcolla di un passo e crolla di colpo a terra.
+[CameraShake(duration=0.2, xstrength=30, ystrength=30, vibrato=40, randomness=50, fadeout=true, block=false)]
+[name="Tutti"]Raidian——
+[charslot(slot="m",name="avg_1037_amiya3_1#15$1",focus="m")]
+[name="Amiya"]Reazione da sovraccarico…! Ho con me dei farmaci d'emergenza, Raidian, resisti!
+[charslot]
+[PlaySound(key="$d_avg_sprkbrst", volume=1)]
+[name="Raidian"]Ugh…
+[name="Raidian"]Qui… radiazioni… elettromagnetiche…
+[charslot(slot="m",name="avg_1037_amiya3_1#15$1",focus="m")]
+[name="Amiya"]Raidian！
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Dialog]
+[charslot]
+[Background(image="73_g2_exurbstreet_n",screenadapt="coverall")]
+[Delay(time=2)]
+[PlayMusic(intro="$suspenseful_intro", key="$suspenseful_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[animtext(id = "at1", name = "group_location_stamp", style="avg_both", pos = "-400,-200", block = false)]<p=1>Centro urbano di Zelgrad, per strada</><p=2>20 gennaio 1102, 23:01</>
+[delay(time=3)]
+[animtextclean]
+[delay(time=1)]
+Nella notte, immobile come acqua stagnante, si sente soltanto un rumore di passi cadenzati che si avvicina da lontano. Il vuoto tutt'intorno lo amplifica, e diventa impossibile ignorarlo.
+Prima del cambio di turno della pattuglia responsabile di questa zona, nella saletta di riposo accanto al posto di guardia sono già pronti cibo e acqua pulita: un privilegio di cui nessun'altra squadra ha mai goduto.
+Da quando il giovane generale è tornato a Zelgrad, il loro orario di servizio a volte si accorcia di un'ora o due. Nella saletta ci sono provviste in più, che possono persino portare a casa alle loro famiglie.
+Nessuno sa il perché, e nessuno va a indagare. Del resto, non è certo una brutta cosa.
+E, naturalmente, nessuno sospetta che qualcuno ci abbia messo le mani. Dopo la solita abbuffata, qualcuno si è assicurato che stanotte, per un bel po', da quella saletta non escano.
+[charslot(slot="m",name="avg_npc_2249_1#1$1",focus="m")]
+[name="Sirka"](Secondo i percorsi delle pattuglie, la squadra che dà loro il cambio comparirà tra circa quattro minuti.)
+[name="Sirka"](Anche se Anatoliy in persona non si facesse vedere, ci sarebbero comunque i membri della sua guardia personale. “Pattugliare al posto suo”… mi pare che dicessero così.)
+[Dialog]
+[PlaySound(key="$flashback", volume=0.8)]
+[Blocker(a=0, r=1, g=1, b=1, fadetime=0, block=true)]
+[Blocker(a=1, r=1, g=1, b=1, fadetime=1, block=true)]
+[charslot]
+[Background(image="72_g12_ursusroom",screenadapt="coverall")]
+[CameraEffect(effect="Grayscale", amount=0.8, keep=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[name="Soldato in preda al panico"]Mmh— mmh mmh!
+[charslot(slot="m",name="avg_npc_2249_1#6$1",focus="m")]
+[name="Sirka"]Ci hai pensato bene? Se ci hai pensato, ti lascio parlare. Altrimenti farai la stessa fine dei tuoi compagni stesi a terra qui accanto.
+[charslot(slot="m",name="avg_npc_2249_1#6$1",focus="n")]
+[name="Soldato in preda al panico"](Annuisce con forza)
+[Dialog]
+[charslot(slot="m",name="avg_npc_2249_1#8$1",focus="m")]
+[Sticker(id="st1", multi = true, text="Sirka", hidelog=true, x=240, y=625, alignment="left", size=31, delay=0.04, width=700, duration=0.01, block = false)]
+[spellsticker(id="spell2", action="show", style="fire", x=-255, y=283, xScale=1, yScale=1, angle=0, alpha=1, block=true)]<p=1>“Suono, ritorna.”</><p=2>“Звук вернись.”</>
+[Sticker(id="st1")]
+[spellstickerclear(block=false)]
+[Delay(time=1)]
+[Dialog]
+[charslot(slot="m",name="avg_npc_2249_1#8$1",focus="n")]
+[name="Soldato in preda al panico"]Fiuu… ha—
+[charslot(slot="m",name="avg_npc_2249_1#8$1",focus="m")]
+[name="Sirka"]Quelli che vi hanno dato il cambio oggi erano gli uomini del giovane generale?
+[charslot(slot="m",name="avg_npc_2249_1#8$1",focus="n")]
+[name="Soldato in preda al panico"]I-io non li ho mai visti. Non lo so—
+[charslot(slot="m",name="avg_npc_2249_1#6$1",focus="m")]
+[name="Sirka"](Alza una mano)
+[charslot(slot="m",name="avg_npc_2249_1#6$1",focus="n")]
+[name="Soldato in preda al panico"]Nessuno di noi sa chi ci dia il cambio! Ogni volta il superiore ci ordina soltanto di fermarci al posto di guardia e ci dice che dopo arriverà qualcuno a sostituirci, ma nessuno ci ha mai detto chi.
+[name="Soldato in preda al panico"]Ma se fosse davvero il giovane generale, tutto avrebbe senso…
+[charslot(slot="m",name="avg_npc_2249_1#6$1",focus="m")]
+[name="Sirka"]E se non fosse lui?
+[charslot(slot="m",name="avg_npc_2249_1#6$1",focus="n")]
+[name="Soldato in preda al panico"]Allora sarebbe di sicuro un'altra squadra di pattuglia. Ma i turni di tutti noi sono pieni ogni giorno, nessuno può coprire due zone nella stessa fascia oraria.
+[name="Soldato in preda al panico"]A meno che non ci sia una nuova squadra che non compare nei turni: cioè la guardia personale del giovane generale.
+[charslot(slot="m",name="avg_npc_2249_1#5$1",focus="m")]
+[name="Sirka"]Che vuoi dire?
+[charslot(slot="m",name="avg_npc_2249_1#5$1",focus="n")]
+[name="Soldato in preda al panico"]A darci il cambio può essere solo la guardia personale che si è portato dietro. In quei momenti, anche se lui non si fa vedere, di sicuro è la sua guardia personale a pattugliare al posto suo.
+[Dialog]
+[PlaySound(key="$flashback", volume=0.8)]
+[Blocker(a=0, r=1, g=1, b=1, fadetime=0, block=true)]
+[Blocker(a=1, r=1, g=1, b=1, fadetime=1, block=true)]
+[charslot]
+[Background(image="73_g2_exurbstreet_n",screenadapt="coverall")]
+[CameraEffect(effect="Grayscale", fadetime=0, amount=0, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[PlaySound(key="$d_gen_walk_n",volume=1)]
+[Delay(time=1.5)]
+[charslot(slot="m",name="avg_npc_2249_1#3$1",focus="m")]
+[name="Sirka"]……
+[charslot(slot="m",name="avg_npc_2249_1#5$1",focus="m")]
+[name="Sirka"](A bassa voce) Eccolo.
+[Dialog]
+[charslot(slot="m",name="avg_npc_2249_1#5$1",afrom=1, ato=0,duration=1.5)]
+[Delay(time=2)]
+[name="Voce giovane"]…Come procede la preparazione del combustibile?
+[name="Voce cupa"]Esattamente secondo i suoi ordini.
+[name="Voce giovane"]Questa partita è sufficiente?
+[name="Voce cupa"]Finora non abbiamo ricevuto segnalazioni di carenze.
+[name="Voce giovane"]Teneteli d'occhio: ogni fase deve passare per le mani dei nostri. Non tollero la minima svista…
+[name="Voce giovane"]Dovresti saperlo.
+[charslot]
+Mentre parlano, il padrone della voce giovane entra a poco a poco nel campo visivo di Sirka.
+[Dialog]
+[PlaySound(key="$d_gen_walk_n",volume=1)]
+[charslot(slot="m",name="avg_npc_2235_1#1$1",afrom=0, ato=1,duration=1.5)]
+[Delay(time=2)]
+[charslot(slot="m",name="avg_npc_2235_1#1$1",focus="n")]
+Non ha mai visto con i propri occhi questo “giovane generale”, eppure ora è inspiegabilmente certa che sia lui l'uomo che sta cercando.
+Il “tiranno” di Zelgrad, l'unico figlio della maresciallo della Prima Armata…
+[charslot(slot="m",name="avg_npc_2249_1#6$1",focus="m")]
+[name="Sirka"](A bassa voce) Anatoliy Svetlanov Buterin.
+[charslot]
+Osservando quell'espressione torva e stizzosa che il riflettore illumina a tratti, e quel volto così somigliante ai ritratti della maresciallo da giovane, Sirka alza il pugnale e si nasconde in un'oscurità ancora più profonda.
+Le guardie che lo circondano non contano; la ragazza sconosciuta al suo fianco non conta; conta soltanto il punto in cui basta un colpo solo per uccidere: il collo, il cuore, o qualunque arteria principale—
+Per lei è ordinaria amministrazione, è pronta a tutto. Ma non si aspettava che, proprio mentre il cacciatore sta per scattare, la preda si accorgesse di colpo di lei.
+[charslot(slot="l",name="avg_npc_2235_1#6$1",focus="l")]
+[charslot(slot="r",name="avg_npc_2246_1#3$1",focus="n")]
+[name="Anatoliy"]—Chi c'è?!
+[charslot(slot="r",name="avg_npc_2246_1#3$1",focus="r")]
+[name="Hierda"]Mh?
+[charslot]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Dialog]
+[charslot]
+[Background(image="bg_black",screenadapt="coverall")]
+[Sticker(id="st1", multi = true, text="<color=#888888>Sirka</color>", hidelog=true, x=240, y=625, alignment="left", size=31, delay=0.04, width=700, duration=0.01, block = false)]
+[spellsticker(id="spell2", action="show", style="fire", x=-240, y=283, xScale=1, yScale=1, angle=0, alpha=1, block=true)]<p=1>“La neve notturna non lascia traccia: silenzio.”</><p=2>“Hoчной снег без следа, молчи.”</>
+[Sticker(id="st1")]
+[spellstickerclear(block=false)]
+[PlaySound(key="$d_avg_OriginiumArts_soundwave",volume=1)]
+[Dialog]
+[PlaySound(key="$d_avg_spellattack_1",volume=1)]
+[stopmusic(fadetime=0.1)]
+[Delay(time=1)]
+[name="Hierda"]！
+[name="Hierda"]Anatoliy—
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0,fadetime=0, block=true)]
+[Image(image="73_i05",xScale=1.5, yScale=1.5, x=-300,y=170,screenadapt="coverall")]
+[imageTween(xTo = 200,yTo=130, duration=0.3, block=false)]
+[focusout(duration=0.3, type="cg", from=0, to=0.5, block=true)]
+[focusout(duration=0.3, type="cg", from=0.5, to=0, block=true)]
+[Delay(time=0.6)]
+Ma le Arti hanno già preparato per l'assassina un ambiente quasi perfetto, e il breve risveglio della preda non basta a fermare la mano dell'omicida.
+Un vento venuto da chissà dove fa schioccare le vesti, coprendo il rumore dei passi che si avvicinano rapidi, del salto, e della lama che squarcia l'aria—
+[Dialog]
+[Image(image="73_i05",xScale=1.5, yScale=1.5,x=-100,y=-160,screenadapt="coverall",fadetime=0.8, block=false)]
+[Delay(time=1)]
+[name="Sirka"]Mi dispiace, “giovane generale”.
+[name="Sirka"]Devo prendere in prestito la tua vita: mi serve per un altro scopo.
+[Image(image="73_i05",xScale=1, yScale=1,screenadapt="coverall",fadetime=0.8)]
+[name="Anatoliy"]——！
+[Delay(time=1)]
+[Dialog]
+[PlaySound(key="$d_avg_throatslitting",volume=1)]
+[ImageTween(xScaleFrom=1, yScaleFrom=1, xScaleTo=1.2, yScaleTo=1.2, duration=0.5)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.4, block=true)]
+[Image]
+[ImageTween]
+[charslot]
+[Background(image="73_g2_exurbstreet_n",screenadapt="coverall")]
+[Delay(time=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+Anche senza sentire alcun suono, le guardie si sono già accorte dell'intrusa piombata all'improvviso.
+Ma ormai l'arma ha già trapassato il collo del bersaglio, ed è stata estratta con un gesto pulito.
+Sirka non ha fretta di fuggire. Ha appena deciso, quasi senza esitare, di vibrare il colpo successivo, quando si accorge che dalla prima ferita non sgorga nemmeno una goccia di sangue.
+[charslot(slot="m",name="avg_npc_2249_1#9$1",focus="m")]
+[name="Sirka"]Co—
+[charslot]
+Le sembra di aver soltanto “tagliato” una sostanza dorata e dura.
+Non sembra nemmeno qualcosa che possa far parte di un corpo umano.
+[PlayMusic(intro="$plot_intro", key="$plot_loop", volume=0.6)]
+[name="Anatoliy"]Ugh…
+[charslot(slot="m",name="avg_npc_2249_1#4$1",focus="m")]
+[name="Sirka"]Che cos'è… questo?
+[charslot(slot="m",name="avg_npc_2249_1#9$1",focus="m")]
+[name="Sirka"]Perché? Io ero sicura di—
+[charslot(slot="m",name="avg_npc_1976_1#1$1",focus="m")]
+[name="Soldato esaltato"]L'assassina… è ancora lì, prendetela!!
+[charslot(slot="m",name="avg_npc_2249_1#7$1",focus="m")]
+[name="Sirka"]……
+[Dialog]
+[PlaySound(key="$rungeneral", volume=1,channel="1")]
+[charslot(slot="m",afrom=1, ato=0,duration=1.5)]
+[stopsound(channel="1",fadetime=1.5)]
+[delay(time=1.6)]
+[charslot]
+[name="Anatoliy"]Inseguitela… muovetevi a—
+[name="Anatoliy"]Inseguitela!!!
+[charslot(slot="m",name="avg_npc_1976_1#1$1",focus="m")]
+[name="Soldato esaltato"]Inseguitela! Non lasciatela scappare!
+[name="Soldato esaltato"]Due di voi restino qui a proteggere il giovane generale e la signorina Hierda, tutti gli altri con me!
+[Dialog]
+[PlaySound(key="$rungeneral", volume=1,channel="2")]
+[charslot(slot="m",afrom=1, ato=0,duration=1.5)]
+[stopsound(channel="2",fadetime=1.5)]
+[delay(time=2)]
+[charslot]
+[charslot(slot="m",name="avg_npc_2232_1#1$1",focus="m")]
+[name="Soldato composto"]Giovane generale, la sua ferita—
+[charslot(slot="m",name="avg_npc_2246_1#2$1",focus="m")]
+[name="Hierda"]…Lasciate fare a me, per favore.
+[charslot(slot="m",name="avg_npc_2246_1#10$1",focus="m")]
+[name="Hierda"]Fatemi vedere la sua ferita…
+[charslot]
+La ragazza posa le mani sul collo del giovane.
+Lì, nascosta dal colletto, c'era già un'intera placca di cristallo di Originium, che a quest'ora dovrebbe essere stata squarciata insieme alla carne, con un taglio così profondo da lasciar vedere l'osso.
+Eppure, sotto i suoi palmi, la situazione reale non è grave come ci si aspetterebbe.
+[charslot(slot="m",name="avg_npc_2246_1#1$1",focus="m")]
+[name="Hierda"]…Fiuu. Forse l'Originium ha già cominciato a riparare la ferita da solo, non c'è da preoccuparsi troppo.
+[charslot(slot="m",name="avg_npc_2246_1#1$1",focus="n")]
+[name="Anatoliy"]Che cosa hai detto?
+[charslot(slot="m",name="avg_npc_2246_1#3$1",focus="m")]
+[name="Hierda"]Ho detto che forse è l'Originium che sta riparando da solo la tua ferita. Senti dolore?
+[charslot(slot="m",name="avg_npc_2246_1#3$1",focus="n")]
+[multiline(name="Anatoliy")]Non sento niente. Eppure quella puttana mi ha trapassato il collo—
+[multiline(name="Anatoliy")]Questo sì che l'ho sentito!
+[name="Anatoliy"]In quel momento non riuscivo a parlare, non riuscivo a emettere un suono… mi è sembrato di morire.
+[charslot(slot="m",name="avg_npc_2246_1#10$1",focus="m")]
+[name="Hierda"]Forse ha solo scalfito il cristallo di Originium sulla superficie del tuo corpo. Scusami, non sono riuscita a fermare quella signorina assassina…
+[charslot(slot="m",name="avg_npc_2246_1#10$1",focus="n")]
+[name="Anatoliy"]No, no, no. Cosa avresti potuto fare? Con quel fisico, non basteresti nemmeno a farmi da scudo contro un colpo di spada.
+[name="Anatoliy"]Forse poco fa mi ha ucciso davvero. Se non fosse per te… per il tuo “miracolo”, adesso sarei un cadavere—
+[name="Anatoliy"]La differenza tra farsi trapassare l'arteria del collo e farsi graffiare la pelle la so ancora riconoscere.
+[charslot(slot="m",name="avg_npc_2246_1#8$1",focus="m")]
+[name="Hierda"]Non è un “miracolo”… ah.
+[charslot(slot="m",name="avg_npc_2246_1#8$1",focus="n")]
+[name="Anatoliy"]Voglio solo sapere cosa significa. Significa che non morirò, vero? Anche se provassero ad assassinarmi altre mille, diecimila volte… non morirei.
+[name="Anatoliy"]E tutto questo solo grazie a te. Tu che dici di poter cancellare il mio dolore, ma non di potermi salvare.
+[name="Anatoliy"]Tu sei “autentica”, amica mia. Mi hai salvato, per la seconda volta…
+[name="Anatoliy"]Sss…
+[charslot]
+Passata l'esaltazione iniziale, la voce del ragazzo si fa a poco a poco più debole. Forse il lavoro di riparazione della ferita sta già assorbendo troppe delle sue energie.
+[charslot(slot="m",name="avg_npc_2246_1#2$1",focus="m")]
+[name="Hierda"]Hai bisogno di riposare.
+[charslot(slot="m",name="avg_npc_2246_1#2$1",focus="n")]
+[name="Anatoliy"]Dimmi, come potrò mai sdebitarmi…
+[name="Anatoliy"]…con te…
+[Dialog]
+[charslot]
+Ben presto perde i sensi.
+[charslot(slot="m",name="avg_npc_2246_1#8$1",focus="m")]
+[name="Hierda"]…Non ho bisogno di essere ripagata, Anatoliy.
+[charslot(slot="m",name="avg_npc_2246_1#2$1",focus="m")]
+[name="Hierda"]Quello che faccio non ha mai bisogno di essere ripagato…
+[charslot]
+Hierda alza la testa e guarda nella direzione in cui gli altri si sono lanciati all'inseguimento, quella in cui è fuggita l'assassina.
+Ripensa a quegli occhi. Gli occhi che ha visto nell'oscurità: luminosi, calmi.
+Ma anche occhi senza via d'uscita, pericolosi.
+[charslot(slot="m",name="avg_npc_2246_1#10$1",focus="m")]
+[name="Hierda"]Anche lei è un'infetta…
+[name="Hierda"]Come si è arrivati a questo punto? E c'è qualcosa che io possa fare?
+[Dialog]
+[Delay(time=1)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[bgeffect]
+[gridbg]
+[stopmusic(fadetime=2)]
+[Image]
+[charslot]

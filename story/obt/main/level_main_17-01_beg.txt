@@ -1,0 +1,500 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[Background(image="bg_23_G09",screenadapt="coverall")]
+[PlayMusic(intro="$tense_intro", key="$tense_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[animtext(id = "at1", name = "group_location_stamp", style="avg_both", pos = "-400,-200", block = false)]<p=1>Quartier generale degli Adeptus Sprawiedliwi di Kazimierz</><p=2>Novembre 1101</>
+[delay(time=3)]
+[animtextclean]
+[delay(time=1)]
+[charslot(slot="m",name="avg_npc_210_1#5",duration=2)]
+[Delay(time=2.5)]
+[name="Russell"]Ho capito la situazione.
+[name="Russell"]Ora mi preme sapere una cosa: mentre tu sei qui, queste stesse informazioni staranno arrivando anche sulle scrivanie della Camera di Commercio Generale?
+[charslot(slot="m",name="avg_npc_624_1#1$1",focus="m")]
+[name="Messaggero degli Adeptus"]Credo di sì, Gran Maestro. Un evento di questa portata non si può nascondere del tutto: la Camera di Commercio Generale ne verrà di sicuro a conoscenza.
+[name="Messaggero degli Adeptus"]Da notizie giunte da più fonti, possiamo dirci quasi certi che nella vena madre di Kolossal si sia verificata qualche anomalia, e che Ursus stia affrontando una gravissima crisi energetica.
+[name="Messaggero degli Adeptus"]Anche le manovre sospette della Prima Armata al confine, nelle ultime settimane, sembrano confermarlo… È impossibile non preoccuparsi.
+[name="Messaggero degli Adeptus"]Non sappiamo se un'anomalia energetica simile possa estendersi ad altre regioni, né come reagirà Ursus.
+[charslot(slot="m",name="avg_npc_210_1#5",focus="m")]
+[name="Russell"]Fino a oggi abbiamo ricevuto qualche comunicazione ufficiale da Grypherburg?
+[name="Russell"]Davanti a una crisi del genere, la prima reazione di Ursus è stata nascondere la verità invece di cercare collaborazione all'estero: il loro atteggiamento è già fin troppo chiaro.
+[name="Russell"]È la bestia morente a sferrare l'attacco più feroce. Anche ora che ha perso il vantaggio delle risorse, Ursus resta la macchina da guerra più temibile di questa terra.
+[name="Russell"]Abbiamo sconfitto molti nemici e non temiamo nessuna guerra in campo aperto. Ma le minacce che vengono dall'interno richiedono una vigilanza ancora maggiore.
+[charslot(slot="m",name="avg_npc_624_1#1$1",focus="m")]
+[name="Messaggero degli Adeptus"]Lei teme che la Camera di Commercio Generale approfitti della situazione per minacciare gli Adeptus?
+[name="Messaggero degli Adeptus"]Persino loro dovrebbero sapere a quale minaccia andremmo incontro, se Ursus si espandesse proprio adesso! Kazimierz non può permettersi altri imprevisti!
+[charslot(slot="m",name="avg_npc_210_1#5",focus="m")]
+[name="Russell"]Non sottovalutare mai l'avidità dei mercanti. Mai, in nessun caso.
+[name="Russell"]Si sono già mossi. Questa guerra senza cannoni è cominciata il giorno in cui il primo cavaliere da guerra è finito in prigione per una loro falsa accusa.
+[name="Russell"]…Di' a Liam di venire da me. Il prima possibile.
+[name="Russell"]E poi, quella giovane di casa Nearl… dove si trova adesso?
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="66_g5_deepmine", screenadapt="coverall", block=true)]
+[Delay(time=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[animtext(id = "at1", name = "group_location_stamp", style="avg_both", pos = "-400,-200", block = false)]<p=1>Base della Quinta Armata, miniere orientali</><p=2>Dicembre 1101</>
+[delay(time=3)]
+[animtextclean]
+[delay(time=1)]
+[PlaySound(key="$d_avg_explosion_stone",volume=1)]
+[CameraShake(duration=0.5, xstrength=50, ystrength=50, vibrato=30, randomness=90, fadeout=true, block=false)]
+[delay(time=0.5)]
+[CameraShake(duration=4, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_sp_ballista")]
+[playsound(key="$d_avg_explosion", volume=0.8,delay=0.3)]
+[PlaySound(key="$d_avg_statuecollapse",volume=0.7,delay=1.2)]
+[bgeffect(name="$eb_dust_01",layer=1)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.1, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.5, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.1, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.7, block=true)]
+[delay(time=2)]
+[CameraShake(duration=4, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[playsound(key="$d_avg_explosion", volume=1)]
+[bgeffect]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[playsound(key="$smallearthquake", channel="1",volume=0.6)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.1, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.5, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.1, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.7, block=true)]
+[delay(time=3.5)]
+[charslot(slot="m",name="avg_npc_1976_1#1$1",focus="m")]
+[name="Soldato allo stremo"]Basta, smettetela di far saltare tutto! Se andate avanti così, viene giù la montagna!
+[name="Soldato allo stremo"]Ma non l'hai ancora capito, cazzo? Qui non c'è niente! Neanche una scheggia di Originium! La miniera è esaurita! Esaurita del tutto!
+[charslot(slot="m",name="avg_npc_1977_1#1$1",focus="m")]
+[name="Sottufficiale disperato"]Chiudi il becco! Si scava lo stesso! Questo non è il lontano nord… il minerale dell'est non è sparito! Dobbiamo solo tirarlo fuori tutto—
+[name="Sottufficiale disperato"]“Trovate l'Originium”: è un ordine, cazzo, un ordine militare!
+[charslot(slot="m",name="avg_npc_1976_1#1$1",focus="m")]
+[name="Soldato allo stremo"]Allora impicca pure tutti i soldati che hai qui! Il tuo ordine non ce la fanno più a eseguirlo!
+[name="Soldato allo stremo"]Ivan è diventato cieco, io ho un orecchio andato per le esplosioni: impiccami adesso, prima che le bombe mi spappolino le budella!
+[name="Soldato allo stremo"]Facci diventare tutti infetti, trasformaci in pietra e seppelliscici nella montagna: magari così l'Originium ricresce!
+[name="Soldato allo stremo"]Sua Maestà ci assista… salvi noi poveri disgraziati… salvi Ursus…
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="34_g10_tent_inside", screenadapt="coverall", block=true)]
+[Delay(time=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[animtext(id = "at1", name = "group_location_stamp", style="avg_both", pos = "-400,-200", block = false)]<p=1>Postazione al fronte della Seconda Armata</><p=2>Gennaio 1102</>
+[delay(time=3)]
+[animtextclean]
+[delay(time=1)]
+[charslot(slot="m",name="avg_npc_082",focus="m")]
+[name="Soldato"]Questo è quanto.
+[name="Soldato"]Secondo le comunicazioni interne che abbiamo intercettato, anche la Terza Armata ha ricevuto la notizia e ha dichiarato una tregua temporanea con la Settima; restano in allerta soltanto le unità mobili.
+[charslot(slot="m",name="avg_npc_1977_1#1$1",focus="m")]
+[name="Comandante"]Dove è avvenuta, esattamente, l'esplosione?
+[charslot(slot="m",name="avg_npc_082",focus="m")]
+[name="Soldato"]Nelle terre selvagge della regione centrale, a circa duemilatrecento chilometri in linea d'aria dalla nostra prima linea con la Quarta Armata. Nei dintorni non c'erano città mobili in navigazione invernale.
+[name="Soldato"]Ma gli insediamenti sparsi nella zona non erano stati evacuati. Si dice che persone e animali siano stati polverizzati sul colpo, e che sul posto siano rimaste solo cenere e terra di uno strano colore… Una potenza davvero spaventosa.
+[charslot(slot="m",name="avg_npc_1977_1#1$1",focus="m")]
+[name="Comandante"]……
+[charslot(slot="m",name="avg_npc_082",focus="m")]
+[name="Soldato"]Possibile che la Prima Armata abbia davvero messo a punto un'arma così tremenda?
+[charslot(slot="m",name="avg_npc_1977_1#1$1",focus="m")]
+[name="Comandante"]Finché non arrivano ordini dal comando, tutti restino in attesa sulle loro posizioni.
+[name="Comandante"]Sono certo che il comandante in capo prenderà la decisione più opportuna. Fino ad allora, i soldati del 6° reggimento d'artiglieria della 2ª divisione della Seconda Armata…
+[name="Comandante"]…continueranno a sbarrare la strada ai traditori fuori da Grypherburg, fino alla morte.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="73_g12_ursuswarshipdeck_a", screenadapt="coverall", block=true)]
+[Delay(time=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[animtext(id = "at1", name = "group_location_stamp", style="avg_both", pos = "-400,-200", block = false)]<p=1>Quarta Armata, ponte della nave ammiraglia della flotta principale</><p=2>12 gennaio 1102</>
+[delay(time=3)]
+[animtextclean]
+[delay(time=1)]
+[charslot(slot="m",name="avg_npc_1973_1#1$1",focus="m")]
+[name="Messaggero"]…Questa è la risposta di Sua Altezza la granduchessa.
+[name="Messaggero"]L'ultimo carico di rifornimenti è stato consegnato, e le informazioni in nostro possesso sulla nuova arma della Prima Armata sono riportate nella lettera.
+[name="Messaggero"]Sua Altezza desidera farle sapere che l'aiuto che il governo del lontano nord può offrire alla Quarta Armata finisce qui.
+[name="Messaggero"]Noi abbiamo mantenuto la nostra promessa, e confidiamo che nemmeno lei, Eccellenza, dimentichi il suo obiettivo iniziale, anche ora che il grosso delle truppe è in stallo con la Seconda Armata.
+[charslot(slot="m",name="avg_npc_2236_1#1$1",focus="m")]
+[name="Soldato cupo"]……
+[charslot(slot="m",name="avg_npc_2236_1#6$1",focus="m")]
+[name="Soldato cupo"]Ho capito. Ma spero che la granduchessa si renda conto di come stanno le cose.
+[charslot(slot="m",name="avg_npc_2236_1#1$1",focus="m")]
+[name="Soldato cupo"]Quei parrucconi tengono ancora saldamente in pugno il Consiglio imperiale, e adesso, forti delle ricerche della Prima Armata, respingono le nostre legittime richieste: le richieste di chi vuole rendere di nuovo forte questo paese.
+[name="Soldato cupo"]Il tempo è prezioso. Se la Quarta Armata tarderà a ottenere i risultati sperati, consegneremo loro il paese su un piatto d'argento, e allora temo che nemmeno Bresk potrà chiamarsene fuori.
+[charslot(slot="m",name="avg_npc_1973_1#1$1",focus="m")]
+[name="Messaggero"]Non ho l'autorità per rispondere al posto di Sua Altezza, ma le prometto che riferirò fedelmente il suo parere.
+[name="Messaggero"]Oltre a questo, forse potrei raccontarle un'antica favola al posto suo.
+[name="Messaggero"]La tramontana e il sole fecero una scommessa: chi dei due sarebbe riuscito a far togliere il cappotto a un viandante—
+[charslot(slot="m",name="avg_npc_2236_1#3$1",focus="m")]
+[name="Soldato cupo"]……
+[charslot(slot="m",name="avg_npc_2236_1#1$1",focus="m")]
+[name="Soldato cupo"]Qualcuno accompagni fuori questa illustre messaggera.
+[name="Soldato cupo"]Scortatela fuori dalla base sana e salva, e assicuratevi che il mio messaggio torni a Bresk parola per parola.
+[charslot(slot="m",name="avg_npc_1973_1#1$1",focus="m")]
+[name="Messaggero"]Non serve. In questo viaggio ho un'altra questione importante da sbrigare, e non tornerò subito a Bresk.
+[name="Messaggero"]Abbiate cura di voi, signori. Tutto per la gloria di Ursus.
+[charslot(slot="m",name="avg_npc_2236_1#1$1",focus="m")]
+[name="Soldato cupo"]……
+[charslot(slot="m",name="avg_npc_2236_1#6$1",focus="m")]
+[name="Soldato cupo"]Per la gloria di Ursus.
+[Dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="bg_black", screenadapt="coverall", block=true)]
+[Delay(time=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[name="Voce roca"]Andatevene…
+[name="Voce roca"]Levatevi dai piedi, tutti quanti!
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[PlaySound(key="$d_avg_piercechest",volume=1)]
+[Blocker(a=1, r=1, g=1, b=1, fadetime=0.05, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[PlaySound(key="$d_avg_spurtblood",volume=1)]
+[cgitem(image="cgitem_70_i02_3", style="cg",pfrom = "900,-300",pto = "900,-300", sfrom=1.5, sto=2, sduration=0, afrom = 0, ato = 1, aduration = 2, pduration = 0, layer = 3)]
+[Blocker(a=0.4, r=1, g=0, b=0, fadetime=0.5, block=true)]
+[hidecgitem(image="cgitem_70_i02_3", fadetime=1.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[charslot]
+[playMusic(intro="$plot_intro", key="$plot_loop", volume=0.6)]
+[Background(image="73_g13_ursuswscommandroom", screenadapt="coverall", fadetime=2,block=true)]
+[Delay(time=2)]
+[animtext(id = "at1", name = "group_location_stamp", style="avg_only_heavy", pos = "-400,-200", block = false)]<p=1>Base della Prima Armata</>
+[delay(time=3)]
+[animtextclean]
+[delay(time=1)]
+[charslot(slot="m",name="avg_npc_2235_1#1$2",duration=1.5)]
+[PlaySound(key="$d_gen_walk_n",volume=0.6)]
+[Delay(time=2.5)]
+[name="Ragazzo dalla voce roca"]Heh… Te la sei cercata.
+[name="Ragazzo dalla voce roca"]Se vuoi prendertela con qualcuno, prenditela con te stesso, che non conosci i tuoi limiti.
+[Dialog]
+[charslot]
+[PlaySound(key="$d_avg_punch",volume=1)]
+[CameraShake(duration=0.5, xstrength=10, ystrength=10, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Delay(time=0.5)]
+Il ragazzo scosta con un calcio la guardia a cui ha appena squarciato la gola con un solo colpo, e si addentra nella sala di comando.
+Con la lama si è aperto un varco fino al ponte; sul pavimento giacciono sparsi corpi ancora scossi dagli spasmi, grondanti di sangue. Di quelli rimasti in piedi, nessuno osa più farsi avanti.
+[Dialog]
+[charslot(slot="m",name="avg_npc_2231_1#1$1",duration=1.5)]
+[PlaySound(key="$d_gen_walk_n",volume=0.6)]
+[Delay(time=2.5)]
+[name="Soldato solenne"]……
+[name="Soldato solenne"]Anatoliy.
+[Dialog]
+[charslot]
+[PlaySound(key="$d_gen_soldiersrun",volume=1)]
+[Delay(time=3.5)]
+Risuonano dei passi. La folla arretra in fretta e si disperde.
+Un paio di stivali militari avanza controcorrente, sguazzando nel sangue, e si ferma solo quando risuona il cozzare del metallo contro la punta di una lama.
+La figura in divisa china appena il capo e fissa il ragazzo.
+[charslot(slot="m",name="avg_npc_2231_1#1$1",focus="m")]
+[name="Soldato solenne"]Ti sei divertito abbastanza?
+[charslot(slot="m",name="avg_npc_2235_1#8$2",focus="m")]
+[name="Ragazzo dalla voce roca"]……
+[charslot(slot="m",name="avg_npc_2231_1#1$1",focus="m")]
+[name="Soldato solenne"]Allora posa la spada.
+[charslot(slot="m",name="avg_npc_2231_1#7$1",focus="m")]
+[name="Soldato solenne"]Te l'ho già detto: punire qualcuno che ti ha fatto infuriare non è un problema. Ma mostrare davanti a tutti una rabbia così sfrenata significa soltanto esibire la tua debolezza.
+[name="Soldato solenne"]È indecoroso, Anatoliy.
+[charslot(slot="m",name="avg_npc_2235_1#7$2",focus="m")]
+[name="Anatoliy"]Ma è lei che mi tiene chiuso qui dentro. Proprio ora che soffro e la vita non ha più nessun sapore, lei mi tiene chiuso qui dentro!
+[name="Anatoliy"]Non mi ha nemmeno permesso di assistere alla nascita della “Kushkina”.
+[charslot(slot="m",name="avg_npc_2231_1#1$1",focus="m")]
+[name="Soldato solenne"]È per la tua sicurezza.
+[charslot(slot="m",name="avg_npc_2235_1#2$2",focus="m")]
+[name="Anatoliy"]Sicurezza? Ah ah, sicurezza!
+[charslot(slot="m",name="avg_npc_2235_1#8$2",focus="m")]
+[name="Anatoliy"]Sono nel suo territorio, grande maresciallo Svetlana! Nel cuore della Prima Armata: quale posto di questa terra potrebbe essere più sicuro?
+[name="Anatoliy"]Eppure non mi lascia fare un passo fuori di qui, non mi è permesso nemmeno salire sul ponte…
+[name="Anatoliy"]Solo perché ho preso l'oripatia sono diventato il suo prigioniero? Non sono più suo figlio, non sono più un glorioso soldato di Ursus?
+[charslot(slot="m",name="avg_npc_2231_1#10$1",focus="m")]
+[name="Svetlana"]Non sei cambiato affatto, Anatoliy. E io ti tratto esattamente come prima.
+[charslot(slot="m",name="avg_npc_2235_1#7$2",focus="m")]
+[name="Anatoliy"]Allora mi lasci andare! Voglio andare a Zelgrad, voglio tornare a pattugliare come prima, a vegliare sulla sicurezza della mia città… Me l'ha promesso!
+[charslot(slot="m",name="avg_npc_2231_1#10$1",focus="m")]
+[name="Svetlana"]……
+[charslot(slot="m",name="avg_npc_2235_1#1$2",focus="m")]
+[name="Anatoliy"]Ecco, di nuovo il silenzio. Ci ha ripensato, ne sono sicuro.
+[charslot(slot="m",name="avg_npc_2231_1#1$1",focus="m")]
+[name="Svetlana"]Yasha, fai venire qualcuno a pulire. La procedura è la solita.
+[charslot(slot="m",name="avg_npc_1982_1#1$1",focus="m")]
+[name="Servitore svelto"]Sì, signora.
+[charslot(slot="m",name="avg_npc_2235_1#7$2",focus="m")]
+[name="Anatoliy"]Madre!
+[charslot(slot="m",name="avg_npc_2231_1#1$1",focus="m")]
+[name="Svetlana"]Sì, figlio mio, te l'ho promesso. Zelgrad sarà la tua città, ma più avanti, non adesso.
+[name="Svetlana"]Finché le tue condizioni non si saranno stabilizzate, non ti perderò di vista. Sono stata chiara?
+[charslot(slot="m",name="avg_npc_2235_1#7$2",focus="m")]
+[name="Anatoliy"]No, non è chiaro per niente!
+[name="Anatoliy"]Se non mi lascia andare, non mi resta che continuare così, con la spada che lei stessa mi ha regalato, e uccidere finché non resterà più nessuno a sorvegliarmi. Tanto questi imbecilli non osano alzare un dito contro di me—
+[charslot(slot="m",name="avg_npc_2231_1#10$1",focus="m")]
+[name="Svetlana"]Ho detto: finché le tue condizioni non si saranno stabilizzate. Una volta stabili, naturalmente potrai andartene e fare ciò che vuoi.
+[charslot(slot="m",name="avg_npc_2235_1#1$2",focus="m")]
+[name="Anatoliy"]Heh, adesso anche lei si mette a giocare con le parole. Quei bei funzionari venuti da Grypherburg le hanno fatto davvero cambiare idea sulle chiacchiere melliflue?
+[name="Anatoliy"]Avrei dovuto ammazzarli tutti.
+[charslot(slot="m",name="avg_npc_2231_1#1$1",focus="m")]
+[name="Svetlana"]Ho catturato quella Cautus che sostiene di saper curare l'oripatia.
+[charslot(slot="m",name="avg_npc_2235_1#6$2",focus="m")]
+[name="Anatoliy"]…Cosa?
+[charslot(slot="m",name="avg_npc_2231_1#3$1",focus="m")]
+[name="Svetlana"]Proprio come dicono le voci, quelli che viaggiano con lei sono tutti malati di oripatia, eppure non sentono alcun dolore e non mostrano più segni della malattia.
+[name="Svetlana"]Credo che, anche se fosse solo un'impostora, valga comunque la pena di vederla.
+[charslot(slot="m",name="avg_npc_2235_1#9$2",focus="m")]
+[name="Anatoliy"]Vuole che io mostri la mia debolezza e il mio dolore a un'impostora.
+[charslot(slot="m",name="avg_npc_2231_1#3$1",focus="m")]
+[name="Svetlana"]Come puoi pensarlo?
+[Dialog]
+[charslot]
+[PlaySound(key="$d_avg_clothmovement",volume=1)]
+[Delay(time=1.5)]
+La donna in divisa sfiora con il polpastrello la punta della lama che le preme contro il petto. Tremando, il ragazzo finalmente abbassa piano la spada.
+Poi la madre stringe a sé il figlio in un abbraccio.
+[Dialog]
+[name="Svetlana"]Se è davvero un'impostora, né lei né i suoi compagni usciranno vivi da qui. Ma se riuscirà davvero a stabilizzare le tue condizioni, o persino a guarirti…
+[name="Svetlana"]…allora la abbraccerò, così come adesso abbraccio te.
+[name="Svetlana"]Una misera Cautus venuta dal nulla entrerà a far parte della gloriosa Prima Armata, solo per averti aiutato, Anatoliy.
+[name="Anatoliy"]…Madre…
+[Dialog]
+[charslot(slot="m",name="avg_npc_2231_1#2$1",duration=1.5)]
+[PlaySound(key="$d_avg_clothmovement",volume=1)]
+[Delay(time=2.5)]
+[name="Svetlana"]Perciò asciugati le lacrime, figlio mio. La nostra ospite sta per arrivare.
+[charslot(slot="m",name="avg_npc_2231_1#2$1",focus="m")]
+[name="Svetlana"]Yasha, falla portare qui.
+[Dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="73_g13_ursuswscommandroom", screenadapt="coverall", block=true)]
+[Delay(time=2)]
+[playMusic(key="$darkness_03_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+Figure vanno e vengono; il sangue sparso tutt'intorno viene ripulito in fretta, e il pavimento torna lucido come nuovo.
+Poi si avvicina un rumore di passi pesanti e cadenzati; in mezzo a quelli, un passo incerto e leggero, fuori tempo, fa alzare la testa a tutti i presenti.
+Chi muove quei passi compare davanti a tutti.
+[Dialog]
+[charslot(slot="m",name="avg_npc_2245_1#12$1",duration=1.5)]
+[Delay(time=2.5)]
+[name="Cautus"]……
+[charslot(slot="m",name="avg_npc_2235_1#9$2",focus="m")]
+[name="Anatoliy"]Ma che—
+[Dialog]
+[charslot]
+Non è il cencioso uomo di mezza età, sedicente devoto, che si erano figurati, e nemmeno un raffinato maestro della truffa dall'aria distinta.
+È solo una ragazzina esile, con gli occhi spalancati e smarriti, spinta avanti come una bestia da soma fin sul tappeto scuro.
+[charslot(slot="m",name="avg_npc_2245_1#12$1",focus="m")]
+[name="Cautus"]Mi scusi…
+[charslot(slot="m",name="avg_npc_2235_1#9$2",focus="m")]
+[name="Anatoliy"]È lei?
+[name="Anatoliy"]Sembra che basti un soffio di vento a buttarla giù: che cosa potrebbe mai fare una così? Anche a bruciarla come legna da ardere, non scalderebbe nessuno.
+[charslot(slot="m",name="avg_npc_2231_1#1$1",focus="m")]
+[name="Svetlana"]Giudicare dalle apparenze non è saggio. È lei, senza alcun dubbio, a guidare quella massa di vagabondi.
+[name="Svetlana"]Quando la mia guardia personale l'ha trovata, i vagabondi le si stringevano attorno per farle da scudo: esattamente come al processo di Grypherburg di oltre due anni fa.
+[name="Svetlana"]Tanto che portarla via da quella folla è sembrato un gesto spudorato e assurdo quanto quel processo.
+[charslot(slot="m",name="avg_npc_2235_1#6$2",focus="m")]
+[name="Anatoliy"]La paragona a un folle santo?
+[charslot(slot="m",name="avg_npc_2231_1#3$1",focus="m")]
+[name="Svetlana"]…Lascia perdere, Anatoliy. Purché possa aiutarti, non m'importa che cosa sia. Pezzente o folle santa, non ha alcuna importanza.
+[charslot(slot="m",name="avg_npc_2231_1#1$1",focus="m")]
+[name="Svetlana"]Tu. Fatti avanti.
+[Dialog]
+[charslot]
+La ragazza scuote la testa, esitante, e resta dov'è.
+[charslot(slot="m",name="avg_npc_2245_1#12$1",focus="m")]
+[name="Cautus"]Mi scusi…
+[name="Cautus"]Mi scusi… i compagni che sono venuti con me sono stati sistemati come si deve?
+[name="Cautus"]Devo esserne sicura.
+[charslot(slot="m",name="avg_npc_2231_1#1$1",focus="m")]
+[name="Svetlana"]Hai del fegato.
+[charslot(slot="m",name="avg_npc_2245_1#12$1",focus="m")]
+[name="Cautus"]Voglio solo proteggere chi viaggia con me.
+[charslot(slot="m",name="avg_npc_2231_1#1$1",focus="m")]
+[name="Svetlana"]Ma devi anche saper guardare in faccia la realtà: non sei nella posizione di contrattare.
+[name="Svetlana"]Ti concedo un'altra possibilità. Fatti avanti, signorina.
+[charslot(slot="m",name="avg_npc_2245_1#12$1",focus="m")]
+[name="Cautus"]……
+[Dialog]
+[charslot]
+La Cautus sembra aver capito come stanno le cose. Obbedisce e si fa avanti, ma un istante dopo Anatoliy comincia a indietreggiare, sempre di più.
+[charslot(slot="m",name="avg_npc_2231_1#4$1",focus="m")]
+[name="Svetlana"]Anatoliy?
+[charslot(slot="m",name="avg_npc_2235_1#9$2",focus="m")]
+[name="Anatoliy"]È un'infetta! Se sa guarire gli infetti, perché non comincia da sé stessa?
+[name="Anatoliy"]Madre, è solo un'impostora. Non voglio sprecare altre energie in tentativi inutili. Non mi resta molto tempo—
+[charslot(slot="m",name="avg_npc_2231_1#8$1",focus="m")]
+[name="Svetlana"]Rimangiatelo.
+[charslot(slot="m",name="avg_npc_2235_1#6$2",focus="m")]
+[name="Anatoliy"]Madre?
+[charslot(slot="m",name="avg_npc_2231_1#5$1",focus="m")]
+[CameraShake(duration=0.5, xstrength=10, ystrength=10, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Svetlana"]Rimangiatelo! Non devi più dire cose simili. Di tempo ne hai ancora tanto, guarirai. Guarirai di sicuro.
+[Dialog]
+[charslot]
+La donna, alta e imponente, si volta verso la ragazza e la guarda dritto negli occhi.
+[charslot(slot="m",name="avg_npc_2231_1#8$1",focus="m")]
+[name="Svetlana"]Ascolta, signorina. Ho bisogno che tu guarisca mio figlio, come hai guarito quei vagabondi.
+[name="Svetlana"]Sul mio onore di comandante in capo della Prima Armata, io, Svetlana Ulyanova Buterina, giuro che, se davvero riuscirai a liberarlo dal suo male…
+[name="Svetlana"]…per tutta la vita che mi resta la Prima Armata ti farà da scudo, e anche la tua gente sarà protetta.
+[charslot(slot="m",name="avg_npc_2245_1#1$1",focus="m")]
+[name="Cautus"]……
+[name="Cautus"]Prima devo capire le sue condizioni, ma pare che la mia vicinanza lo metta a disagio.
+[name="Cautus"]Se non posso nemmeno toccarlo, come potrei curarlo?
+[charslot(slot="m",name="avg_npc_2235_1#8$2",focus="m")]
+[name="Anatoliy"]Hmph. Se avessi davvero il potere prodigioso di guarire l'oripatia, che ostacolo vuoi che sia un po' di distanza?
+[Dialog]
+[charslot]
+Il ragazzo volta la testa, come per nascondere tra i capelli i cristalli di Originium sulla guancia. Non vuole nemmeno guardare in faccia la ragazza esile che ha davanti: l'istinto gli impone di non avvicinarsi.
+Ma la ragazza Cautus sembra aver preso una decisione. Incrocia per un attimo lo sguardo della comandante che l'ha “invitata” con la forza, poi continua ad avanzare verso il ragazzo.
+[Dialog]
+[charslot]
+[charslot(slot="m",name="avg_npc_2245_1#1$1",focus="m")]
+[name="Cautus"]Signora, mi fido della sua promessa…
+[charslot(slot="m",name="avg_npc_2235_1#9$2",focus="m")]
+[name="Anatoliy"]Non avvicinarti!
+[name="Anatoliy"]Pezzente, se osi fare un altro passo verso di me—
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[charslot]
+[Background(image="bg_light", screenadapt="coverall", block=true)]
+[CameraEffect(effect="Grayscale", amount=1, keep=true)]
+[Delay(time=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Subtitle(text="<color=#d41f1f>Li odi, gli infetti, eh?</color>", x=300, y=350, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="<color=#d41f1f>Allora ti farò assaggiare cosa vuol dire diventare ciò che odi di più.</color>", x=300, y=350, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="<color=#d41f1f>Solo perché hai una madre maresciallo sei diventato il “giovane generale”, senza mai strisciare nel fango di un vero campo di battaglia né scampare alla morte, e calpesti come ti pare quel poco di dignità che ci resta…</color>", x=300, y=350, alignment="center", size=24, delay=0.04, width=800)]
+[Subtitle(text="<color=#d41f1f>Dovevi pagarla da un pezzo, la tua arroganza!</color>", x=300, y=350, alignment="center", size=33, delay=0.04, width=700)]
+[subtitle]
+[PlaySound(key="$d_avg_stonegrowing",channel="D",volume=1)]
+[CameraShake(duration=2.5, xstrength=10, ystrength=10, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[charslot(slot="m",name="avg_npc_2235_1#7$2",focus="m")]
+[Background(image="73_g13_ursuswscommandroom", screenadapt="coverall", block=true)]
+[CameraEffect(effect="Grayscale", fadetime=0, amount=0, block=true)]
+[Delay(time=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[CameraShake(duration=0.5, xstrength=10, ystrength=10, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Anatoliy"]Sparisci! Ti ho detto di sparire!!!
+[charslot(slot="m",name="avg_npc_2231_1#4$1",focus="m")]
+[name="Svetlana"]Anatoliy, posa la spada—
+[Dialog]
+[charslot]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[PlaySound(key="$knifegore",volume=0.7)]
+[Blocker(a=0.5, r=1, g=0, b=0, fadetime=0.05, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+La Cautus non si ferma: lascia che il filo della lama le sfiori il collo, aprendo una ferita da cui stilla sangue.
+Il ragazzo si copre la guancia con una mano e continua a indietreggiare barcollando, come se il ferito fosse lui e non la ragazza che ha davanti.
+Le complicazioni dell'oripatia sembrano essersi scatenate all'improvviso, con violenza. O forse è solo la scena che ha davanti agli occhi ad aver risvegliato qualche ricordo doloroso.
+[charslot(slot="m",name="avg_npc_2235_1#7$2",focus="m")]
+[name="Anatoliy"]Io non sono— Io non ho—
+[Dialog]
+[charslot(slot="m",posfrom="0,0", posto="-10,0", duration=0.5)]
+[delay(time=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[PlaySound(key="$d_avg_stonegrowing",channel="D",volume=0.5)]
+[PlaySound(key="$d_avg_intenseheartbeat",volume=1)]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.05, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[PlaySound(key="$bodyfalldown1", volume=1)]
+[CameraShake(duration=0.5, xstrength=5, ystrength=5, vibrato=30, randomness=90, fadeout=true, block=false)]
+[charslot(slot="m",afrom=1, ato=0, duration=0.5)]
+[charslot(slot="m",posfrom="-10,0", posto="-20,-20", duration=0.5)]
+[delay(time=0.5)]
+[stopmusic(fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[PlaySound(key="$d_avg_clothmovement",volume=1)]
+[delay(time=1)]
+[name="Cautus"]…Non si agiti, la prego…
+[name="Cautus"]Fra poco sarà tutto finito.
+[Dialog]
+[Image(image="73_i02_1", xScale=1, yScale=1,screenadapt="coverall",fadetime=2)]
+[bgeffect(name="$eb_oripathy",layer=1)]
+[Background(image="bg_white", screenadapt="coverall", block=true)]
+[Delay(time=0.5)]
+[playMusic(key="$wasteland_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+Proprio quando il ragazzo non ha più spazio per arretrare e sta per cadere a terra, la ragazza esile si fa avanti in fretta. Allunga le braccia e lo stringe saldamente a sé, anche se lui la supera di tutta una testa.
+Cadono a terra entrambi. Nella caduta le mani del ragazzo tremano senza sosta e non riescono più a stringere la spada; le sue labbra sono bianche come la carta, e non ne esce più nemmeno un insulto.
+Il dolore lo ha ormai divorato del tutto.
+[Dialog]
+[PlaySound(key="$d_avg_intenseheartbeat",volume=1)]
+[PlaySound(key="$d_avg_stonegrowing",channel="D",volume=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[CameraShake(duration=1.5, xstrength=10, ystrength=10, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.2, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1.5)]
+[name="Anatoliy"]Kh… agh—
+[name="Cautus"]Cielo, lei è molto malato…
+[name="Cautus"]E sta per andare in iperventilazione.
+[name="Anatoliy"]Hh…
+[name="Cautus"]Ora segua il ritmo del mio respiro e le mie parole, per ritrovare la sensazione dei polmoni che si riempiono.
+La Cautus gli sfiora le dita gelide e contratte, e vede i cristalli neri di Originium spuntare dalla carne: duri, aguzzi, proprio come lui.
+Gli posa una mano sulla fronte e, con voce bassa e lenta, guida dolcemente il suo respiro.
+[name="Cautus"]Fuuh…
+[name="Cautus"]“Crediamo. Crediamo nella nostra vita.”
+[name="Cautus"]“Crediamo nel nostro corpo e nella nostra mente, in ogni battito del nostro cuore, in ogni respiro dei nostri polmoni.”
+[name="Cautus"]“Crediamo che noi stessi…”
+[name="Cautus"]“…siamo la fonte di ogni forza.”
+[Dialog]
+[PlaySound(key="$d_avg_intenseheartbeat",volume=1)]
+[PlaySound(key="$d_avg_stonegrowing",channel="D",volume=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[CameraShake(duration=1.5, xstrength=10, ystrength=10, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.8, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1.5)]
+[name="Anatoliy"]Coff, coff coff!
+[name="Cautus"]Anche lei è solo una persona che soffre.
+[name="Anatoliy"]Io non… non voglio la tua pietà—
+[name="Anatoliy"]Da chiunque altro, ma la pietà di un'infetta proprio no…!
+[name="Cautus"]Non è affatto pietà: è solo tristezza.
+[name="Cautus"]Perché io non posso guarire la sua oripatia.
+[name="Anatoliy"]…Impostora…
+[PlaySound(key="$d_avg_OriginiumArts_heal_loop",channel="A",loop=true,volume=0)]
+[name="Cautus"]Però…
+[Dialog]
+[effect(name="$eb_oripathy_heal_01",layer=3)]
+[effect(name="$e_oripathy_heal_02",layer=2)]
+[SoundVolume(volume=1, fadetime=4,channel="A")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.2, r=1, g=1, b=1, fadetime=1, block=true)]
+[Delay(time=0.5)]
+[PlaySound(key="$d_avg_magicshimmer",channel="D",volume=1)]
+[Image(image="73_i02_2", xScale=1, yScale=1,screenadapt="coverall",xScale=1.05,yScale=1.05,fadetime=4.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=1, g=1, b=1, fadetime=0.5, block=true)]
+[bgeffect]
+[stopsound(fadetime=4,channel="A")]
+[ImageTween(yFrom=0, yTo=-20,xScaleFrom=1.05, yScaleFrom=1.05, xScaleTo=1.2, yScaleTo=1.2,duration=35, block=false)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3.5, block=true)]
+[name="Cautus"]Tutto ciò che posso fare è lenire il tuo dolore in questa vita…
+[name="Svetlana"]——！
+Mentre lei parla, i cristalli neri di Originium sulla pelle del ragazzo sbiadiscono e si trasformano… e anche la smorfia che il dolore gli aveva stampato sul viso a poco a poco si distende.
+Tiene ancora gli occhi chiusi, ma il petto, che prima si sollevava convulso, si è calmato.
+[name="Cautus"]Così potremo incamminarci verso l'altro mondo.
+[name="Cautus"]Un luogo senza dolore e senza tristezza.
+[name="Cautus"]Una terra eterna.
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=2)]
+[charslot]
+[Image]

@@ -1,0 +1,966 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[stopmusic]
+[Dialog]
+[Background(image="73_g4_exurbstonewallstreet_d",screenadapt="coverall", block=true)]
+[Delay(time=1)]
+[playsound(key="$d_avg_explosion_stone", volume=0.9)]
+[PlaySound(key="$d_sp_ballista",volume=0.9,delay=0.5)]
+[CameraShake(duration=2.5,xstrength=40, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[playMusic(intro="$exciting_intro", key="$exciting_loop", volume=0.6)]
+[bgeffect(name="$eb_scorchedearth",layer=1,y=-100)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[delay(time=1)]
+[charslot(slot="m",name="char_1002_nsabr_1",focus="m")]
+[name="Membro di Reunion A"]Maledizione…!
+[name="Membro di Reunion A"]Questi codardi se ne stanno tutti nascosti dietro le fortificazioni. Non conosciamo il terreno al di là del muro, sarà dura sfondare.
+[name="Membro di Reunion A"]Quanto ci mette ancora Talulah?
+[charslot(slot="m",name="char_1011_wizard_1",focus="m")]
+[name="Membro di Reunion B"]Dalla sua parte i nemici sono di più, credo che le serva ancora un po'.
+[name="Membro di Reunion B"]Secondo i suoi ordini, dobbiamo solo tenere impegnati il più a lungo possibile i difensori da questa parte, finché non arriva lei coi rinforzi—
+[Dialog]
+[charslot]
+[playsound(key="$d_avg_grenadethrow")]
+[playsound(key="$d_gen_explo_n", volume=0.9,delay=1.2)]
+[delay(time=1)]
+[CameraShake(duration=1,xstrength=25,ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=1, block=true)]
+[delay(time=0.5)]
+[charslot(slot="m",name="char_1002_nsabr_1",focus="m")]
+[name="Membro di Reunion A"]Eh… cos'è questo rumore—
+[Dialog]
+[charslot]
+[PlaySound(key="$d_avg_drone",volume=1)]
+[PlaySound(key="$d_avg_droneshield_hit", volume=1,delay=2)]
+[playsound(key="$d_gen_explo_n", volume=0.6,delay=2.5)]
+[delay(time=2)]
+[CameraShake(duration=1.5,xstrength=25,ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[delay(time=2)]
+Non ha finito di parlare che un'altra granata gli passa sopra la testa, diretta verso gli altri membri alle sue spalle.
+Sta per gridare ai compagni di mettersi al riparo, quando un drone si alza in volo e intercetta la granata a mezz'aria: l'esplosione fa tremare perfino il terreno.
+[charslot(slot="m",name="char_1002_nsabr_1",focus="m")]
+[name="Membro di Reunion A"]Que… questa è… Closure?!
+[Dialog]
+[charslot]
+[PlaySound(key="$d_avg_drone", volume=1, loop=false, channel="d")]
+[PlaySound(key="$d_avg_drone", volume=1, loop=false, channel="e",delay=0.2)]
+[PlaySound(key="$d_avg_drone", volume=1, loop=false, channel="f",delay=0.4)]
+[Delay(time=1.5)]
+Alle sue spalle si leva un ronzio meccanico: innumerevoli droni si alzano in volo uno dopo l'altro e si lanciano sibilando contro le granate in arrivo.
+[Dialog]
+[charslot(slot="m",name="avg_4228_closur_1#1$2",duration=1)]
+[delay(time=1.5)]
+[charslot(slot="m",name="avg_4228_closur_1#1$2",focus="m")]
+[name="Closure"]Hmph, non c'è nessun bisogno di aspettare che venga lei a salvare la situazione.
+[name="Closure"]Grazie per avermi fatto guadagnare un po' di tempo: anche la contromisura contro le interferenze elettromagnetiche è pronta.
+[charslot(slot="m",name="avg_4228_closur_1#12$2",focus="m")]
+[multiline(name="Closure")]Scansione delle fortificazioni, marcatura dei bersagli nemici, protezione anti-autocombustione disattivata—
+[charslot(slot="m",name="avg_4228_closur_1#8$2",focus="m")]
+[multiline(name="Closure")]Andate, fategliela vedere!
+[Dialog]
+[charslot]
+[PlaySound(key="$d_avg_drone", volume=1, loop=false, channel="d1")]
+[PlaySound(key="$d_avg_drone", volume=1, loop=false, channel="e1",delay=0.2)]
+[PlaySound(key="$d_avg_drone", volume=1, loop=false, channel="f1",delay=0.4)]
+[delay(time=1)]
+[playsound(key="$d_avg_airwaramb", loop=true, channel="aa",volume=0)]
+[PlaySound(key="$d_avg_battlefield_environment", volume=0, loop=true, channel="bb")]
+[SoundVolume(volume=1, channel="aa",fadetime=3)]
+[SoundVolume(volume=1, channel="bb",fadetime=3)]
+[delay(time=2)]
+I droni oltrepassano uno dopo l'altro il portone del muro di pietra e subito dopo, dietro le fortificazioni, risuonano esplosioni a ripetizione e, da ogni parte, i lamenti dei soldati di Ursus.
+I difensori sono chiaramente spiazzati da un attacco così fuori da ogni schema: si affannano a colpire con le armi quei pezzi di ferro volanti, senza più preoccuparsi di nascondere la propria posizione.
+[charslot(slot="m",name="char_1002_nsabr_1",focus="m")]
+[name="Membro di Reunion A"]Ma come funzionano bene questi droni? Se potessimo averne anche noi—
+[name="Membro di Reunion A"]Lasciamo perdere, è l'occasione buona! Dentro, con me!
+[charslot(slot="m",name="avg_4228_closur_1#10$2",focus="m")]
+[multiline(name="Closure")]Eheh…
+[charslot(slot="m",name="avg_4228_closur_1#1$2",focus="m")]
+[PlaySound(key="$d_avg_snapping", volume=1)]
+[multiline(name="Closure")]Missione compiuta!
+[Dialog]
+Le scappa uno schiocco di dita.
+[Dialog]
+[StopSound(channel="aa", fadetime=1.5)]
+[StopSound(channel="bb", fadetime=1.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[bgeffect]
+[Background(image="73_g4_exurbstonewallstreet_d",screenadapt="coverall", block=true)]
+[charslot(slot="m",name="avg_npc_2247_1#5$1")]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=1)]
+[charslot(slot="m",name="avg_npc_2247_1#5$1",focus="m")]
+[name="Talulah"]Voi…
+[charslot(slot="m",name="avg_4228_closur_1#1$2",focus="m")]
+[name="Closure"]Ehehe, io e gli altri abbiamo sistemato questa zona in anticipo: la porta laterale del muro è nostra.
+[charslot(slot="m",name="avg_4228_closur_1#12$2",focus="m")]
+[name="Closure"]Però dentro ci sono ancora molti difensori. Talulah, ho bisogno del tuo aiuto.
+[charslot(slot="m",name="avg_npc_2247_1#1$1",focus="m")]
+[name="Talulah"]…Sì.
+[name="Talulah"]Va' a cercare quelli di Rhodes Island, Closure. Lascia a me i soldati di Ursus: Reunion farà in modo che non intralcino i tuoi movimenti.
+[charslot(slot="m",name="avg_npc_2247_1#9$1",focus="m")]
+[name="Talulah"]Ho ancora parecchi conti in sospeso con questa gente.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Background(image="73_g6_newundergroundcorridor", screenadapt="coverall", block=true)]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=0.5)]
+[dialog]
+[animtext(id = "at1", name = "group_location_stamp", style="avg_both", pos = "-400,-200", block = false)]<p=1>Zona riservata di Zelgrad, ???</><p=2>22 gennaio 1102, 14:28</>
+[delay(time=3)]
+[animtextclean]
+[delay(time=1)]
+[playsound(key="$d_avg_recorderglitch",volume=1,channel="2",loop=true)]
+[PlaySound(key="$burningloop1", volume=0.8, loop=true, channel="burn")]
+[Delay(time=1)]
+[name="Voce dal comunicatore"]…Bzz… Chiamo… il colonnello Nikonov…
+[name="Voce dal comunicatore"]…Il nemico ha sfondato le difese del muro, appicca il fuoco ovunque passi, e le compagnie di guarnigione non rispondono più…
+[name="Voce dal comunicatore"]…Riferite immediatamente sulla situazione del vostro comando. La fabbrica di combustibile ha la massima priorità: proteggete quelle scorte di infetti, non dobbiamo perderle per nessun motivo! In caso di pericolo, attivate il piano d'emergenza—
+Una mano si allunga e raccoglie il comunicatore dalla giacca dell'uomo a terra.
+[Dialog]
+[PlaySound(key="$d_avg_cloakmovement", volume=1)]
+[Delay(time=1)]
+[name="？？？"]Che piano?
+[SoundVolume(channel="2", volume=0, fadetime=6)]
+[SoundVolume(channel="burn", volume=0, fadetime=6)]
+[name="Voce dal comunicatore"]……
+[name="Voce dal comunicatore"]…Chi sei?
+[Dialog]
+[charslot(slot="m",name="avg_npc_2247_1#1$1",focus="m")]
+[name="Talulah"]Quella che ha raccolto questo comunicatore… Il tuo colonnello è morto per mano mia poco fa.
+[Dialog]
+[charslot]
+[name="Voce dal comunicatore"]Che cosa vuoi?!
+[charslot(slot="m",name="avg_npc_2247_1#4$1",focus="m")]
+[name="Talulah"]Ti basta sapere che sei il prossimo.
+[Dialog]
+[charslot]
+[stopsound(channel="2", fadetime=1)]
+[stopsound(channel="burn", fadetime=1)]
+[PlaySound(key="$aluminum", volume=1)]
+[Delay(time=1.5)]
+Le sue dita si serrano di colpo: il comunicatore va in mille pezzi, e i frammenti cadono a terra uno dopo l'altro con un tintinnio secco.
+[charslot(slot="m",name="char_1002_nsabr_1",focus="m")]
+[name="Membro di Reunion"]Fatto, Talulah: i soldati rimasti fuori sono stati sistemati. Come previsto, Closure è andata a cercare il Sarcofago, e Sirka a scoprire dove si trova il giovane generale.
+[name="Membro di Reunion"]Quanto alla “fabbrica di combustibile” che cerchiamo, alcuni prigionieri dicono che è proprio qui.
+[charslot(slot="m",name="avg_npc_2247_1#6$1",focus="m")]
+[name="Talulah"]Che coincidenza… Poco fa l'ha detto anche il loro ufficiale.
+[charslot(slot="m",name="avg_npc_2247_1#1$1",focus="m")]
+[name="Talulah"]Aprite la porta.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Background(image="73_g7_newinstitutelaboratory", screenadapt="coverall", block=true)]
+[delay(time=0.5)]
+[PlaySound(key="$d_gen_dooropen", volume=0.7)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=0.5)]
+Il portone d'acciaio si apre lentamente: all'interno sono allineate decine di vasche di vetro a grandezza d'uomo. Qualcuno strizza gli occhi: sono abituati al campo di battaglia, ma hanno comunque paura di ciò che stanno per vedere.
+Contro ogni aspettativa, però, questo posto non è del tutto uguale alla fabbrica fuori dal muro: sotto le vasche lampeggiano delle luci rosse. Talulah fa qualche passo avanti e osserva cosa c'è nella prima.
+È una giovane donna, con il corpo intatto. Innumerevoli tubicini sottili le entrano nella bocca e nel naso, e i cristalli di Originium sulla sua pelle emettono un debole bagliore giallo scuro.
+[Dialog]
+[charslot(slot="m",name="char_1002_nsabr_1",focus="m")]
+[name="Membro di Reunion"]Queste luci sono tutte accese, non come sulla piattaforma di espansione…
+[name="Membro di Reunion"]L'ho visto! Le palpebre di quella nella vasca si sono mosse!
+[charslot(slot="m",name="avg_npc_2247_1#4$1",focus="m")]
+[name="Talulah"]…Si possono ancora salvare. Prima di tutto, staccate l'interruttore generale.
+[Dialog]
+[charslot]
+[PlaySound(key="$d_avg_overheat", volume=1)]
+[PlaySound(key="$d_avg_swordwhoosh_long", volume=1,delay=1.5)]
+[PlaySound(key="$e_skill_skulsrsword", volume=0.8,delay=2)]
+[PlaySound(key="$d_avg_glassbroken", volume=1,delay=3)]
+[PlaySound(key="$d_avg_waterpipeburst", volume=1,delay=3.2)]
+[Delay(time=1.5)]
+[CameraShake(duration=1, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, r=255,g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255,g=255, b=255, fadetime=0.03, block=true)]
+[Blocker(a=0, r=255,g=255, b=255, fadetime=0.5, block=true)]
+[Delay(time=0.3)]
+Nel momento in cui risuona lo stridio della leva abbassata, balena una lama.
+Il vetro davanti a Talulah si apre con un taglio netto, e il liquido di conservazione, oleoso, sgorga di colpo e schizza tutt'intorno ai suoi piedi.
+La donna, trascinata dal liquido che fuoriesce, si accascia in avanti; Talulah fa un passo e la sorregge, mentre con l'altra mano le strappa di dosso tutti i tubicini.
+[name="Infetto tratto in salvo"]…Mh…
+[charslot(slot="m",name="avg_npc_2247_1#4$1",focus="m")]
+[name="Talulah"]È ancora cosciente… Presto, salvate gli altri!
+[charslot(slot="m",name="char_1002_nsabr_1",focus="m")]
+[name="Membro di Reunion"]Sì!
+[Dialog]
+[charslot(duration=0.7)]
+[Delay(time=1.5)]
+[PlaySound(key="$bottlebroken", volume=0.6)]
+[PlaySound(key="$d_avg_glass_break", volume=1,delay=1)]
+[PlaySound(key="$d_avg_windowbreak", volume=1,delay=1.6)]
+[CameraShake(duration=2, xstrength=15, ystrength=15, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Delay(time=2.5)]
+La speranza di salvarli scuote tutti come da un sogno: la paura di poco prima si trasforma all'istante in forza, e si lanciano verso le altre vasche. Per un po', il rumore del vetro in frantumi e le voci che si chiamano a vicenda si rincorrono senza sosta.
+[stopmusic(fadetime=2)]
+[name="Infetto tratto in salvo"]…Sono… salva…?
+[charslot(slot="m",name="avg_npc_2247_1#7$1",focus="m")]
+[name="Talulah"]Sì, sei al sicuro.
+[name="Talulah"]Te lo prometto: quella gente non ti toccherà mai più.
+[Dialog]
+[charslot]
+[name="Infetto tratto in salvo"]Reunion…
+[charslot(slot="m",name="avg_npc_2247_1#5$1",focus="m")]
+[name="Talulah"]…Cosa?
+[Dialog]
+[charslot]
+[playMusic(intro="$ponder_intro", key="$ponder_loop", volume=0.6)]
+[name="Infetto tratto in salvo"]Siete voi, ne sono sicura… Solo Reunion verrebbe a salvarci, lo sapevo, lo sapevamo tutti…
+[name="Infetto tratto in salvo"]Quando ci hanno trasferiti qui, in tanti piangevano, soprattutto i bambini… Finché qualcuno non ha cominciato a raccontare le vostre storie, e tutti… hanno ricominciato a credere…
+[name="Infetto tratto in salvo"]Ma gli ufficiali ci hanno fatti tacere, dicendo che Reunion è solo un'organizzazione terroristica messa su da pazzi…
+[name="Infetto tratto in salvo"]Ma in Ursus, chi si preoccupa degli infetti… come potrebbe non essere pazzo…
+[name="Infetto tratto in salvo"]Grazie… a tutti voi…
+[name="Infetto tratto in salvo"]Ma… e la Liberi dai capelli bianchi? Non era con voi?
+[charslot(slot="m",name="avg_npc_2247_1#5$1",focus="m")]
+[name="Talulah"]Cosa? Una Liberi dai capelli bianchi?
+[Dialog]
+[charslot]
+[name="Infetto tratto in salvo"]Prima che arrivaste voi, è venuta qui una Liberi dai capelli bianchi. Ci ha detto di resistere a ogni costo, che presto qualcuno sarebbe venuto a salvarci!
+[name="Infetto tratto in salvo"]E ha detto anche—
+[Dialog]
+[musicvolume(volume=0.3, fadetime=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[charslot]
+[Background(image="73_g7_newinstitutelaboratory", screenadapt="coverall", block=true)]
+[CameraEffect(effect="Grayscale", amount=0.8, keep=true)]
+[charslot(slot="m",name="avg_npc_415_1#1$1",focus="m")]
+[bgeffect(name="$eb_blackmask",layer=1)]
+[delay(time=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Delay(time=0.5)]
+[charslot(slot="m",name="avg_npc_415_1#1$1",focus="m")]
+[name="Koshelna"]Non smettete mai di lottare: chi si lascia domare diventa debole.
+[name="Koshelna"]E solo chi ha la forza ha il diritto di sopravvivere.
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[charslot]
+[bgeffect]
+[Background(image="73_g7_newinstitutelaboratory",screenadapt="coverall", block=true)]
+[CameraEffect(effect="Grayscale", amount=0, keep=true)]
+[charslot(slot="m",name="avg_npc_2247_1#2$1",focus="m")]
+[Delay(time=0.5)]
+[musicvolume(volume=0.6, fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Delay(time=0.5)]
+[name="Talulah"]……！
+[charslot(slot="m",name="char_1002_nsabr_1",focus="m")]
+[name="Membro di Reunion"]Talulah, abbiamo tirato fuori tutti gli altri. Dobbiamo sbrigarci, nelle altre fabbriche ci sono ancora infetti che aspettano di essere liberati.
+[charslot(slot="m",name="avg_npc_2247_1#1$1",focus="m")]
+[name="Talulah"]…Sì. Aiutami a sorreggerla, portala fuori.
+[charslot(slot="m",name="avg_npc_2247_1#4$1",focus="m")]
+[name="Talulah"]A questo posto ci penso io.
+[dialog]
+[charslot]
+Il compagno porta via la giovane, ancora debole, sorreggendola. Talulah si alza lentamente, raggiunge la porta passo dopo passo e si volta.
+Ora la “fabbrica” è vuota e silenziosa: il liquido rovesciato scorre dappertutto e riflette l'ultimo, fioco bagliore lontano.
+[Dialog]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.1, block=true)]
+[bgeffect(name="$eb_burn",layer=1)]
+[PlaySound(key="$b_char_fireharm", volume=1)]
+[PlaySound(key="$d_avg_churchfire", volume=0, loop=true, channel="b")]
+[SoundVolume(volume=0.4, channel="b",fadetime=3.5)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.7, block=true)]
+[delay(time=1)]
+Come in un gesto d'addio, Talulah tende la mano: fiamme violente divampano nello stesso istante da ogni angolo e inghiottono la pietra verdazzurra.
+Il lungo lavoro forzato degli infetti finisce in questo istante.
+[Dialog]
+[stopmusic(fadetime=2)]
+[StopSound(channel="b", fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[bgeffect(fade = true, fadetime =0.5)]
+[charslot]
+[Background(image="72_g13_nobleroom", screenadapt="coverall", block=true)]
+[delay(time=1)]
+[playMusic(intro="$mist_intro", key="$mist_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=0.5)]
+[charslot(slot="m",name="avg_npc_2249_1#3$1",focus="m")]
+[name="Sirka"]…Nessuno?
+[Dialog]
+[charslot]
+L'enorme stanza è deserta: c'è solo il camino ancora acceso, che crepita.
+[playsound(key="$d_avg_paper1",volume=1)]
+Sirka si avvicina alla scrivania, coperta di libri e documenti sparsi. Li sfoglia e da sotto la pila estrae un foglio pieno di annotazioni, con una firma freschissima nell'angolo in basso a destra.
+[charslot(slot="m",name="avg_npc_2249_1#8$1",focus="m")]
+[name="Sirka"]…Anatoliy—
+[Dialog]
+[charslot(slot="m",name="avg_npc_2249_1#8$1",focus="n")]
+[name="？？？"]C'è qualcuno? Chi è?
+[Dialog]
+[charslot(slot="m",name="avg_npc_2249_1#8$1",focus="m")]
+[Delay(time=0.3)]
+[charslot(duration=0.7)]
+[Delay(time=1)]
+[PlaySound(key="$d_avg_runstop", volume=1)]
+[charslot(slot="m",name="avg_npc_1976_1#1$1",duration=0.5)]
+[Delay(time=0.7)]
+[name="Soldato perplesso"]Mh? Strano… Un attimo fa ho sentito una voce.
+[Dialog]
+[charslot(duration=0.5)]
+[Delay(time=0.7)]
+[PlaySound(key="$d_avg_bodyhitwall",volume=1)]
+[CameraShake(duration=1, xstrength=20, ystrength=25, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Delay(time=1.2)]
+[PlaySound(key="$d_avg_daggerexsheath", volume=1)]
+All'improvviso sente una stretta alla nuca: una forza lo solleva quasi da terra e poi lo sbatte con violenza contro una colonna, con un tonfo sordo e pesante.
+La guardia, rimasta sola, non fa in tempo a riprendersi dal violento capogiro e dal dolore che la punta di una lama gli si pianta tra le scapole e, attraverso la stoffa, gli penetra appena nella pelle.
+[charslot(slot="m",name="avg_npc_2249_1#6$1",focus="m")]
+[name="Sirka"]O mi dici dov'è Anatoliy, o ci lasci la pelle.
+[charslot(slot="m",name="avg_npc_1976_1#1$1",focus="m")]
+[name="Soldato in preda al panico"]Pa… parlo!
+[name="Soldato in preda al panico"]Qualche ora fa… il giovane generale ha ricevuto un messaggio e se n'è andato di corsa con la sua guardia personale.
+[charslot(slot="m",name="avg_npc_2249_1#8$1",focus="m")]
+[name="Sirka"]Che messaggio?
+[charslot(slot="m",name="avg_npc_1976_1#1$1",focus="m")]
+[multiline(name="Soldato in preda al panico")]Non lo so…
+[PlaySound(key="$d_avg_daggerslow", loop=true, channel="a")]
+[delay(time=0.8)]
+[StopSound(channel="a", fadetime=0)]
+[charslot(slot="m",name="avg_npc_1976_1#1$1",focus="m")]
+[multiline(name="Soldato in preda al panico")]Aaah—
+[name="Soldato in preda al panico"]Ha… ha detto: “Quei rifiuti non sono degni di mettere le mani su Zelgrad”, poi è andato su tutte le furie e ha detto che doveva portarsi via qualcosa.
+[charslot(slot="m",name="avg_npc_2249_1#8$1",focus="m")]
+[name="Sirka"]“Quei rifiuti”? E poi dove è andato? È ancora in città?
+[charslot(slot="m",name="avg_npc_1976_1#1$1",focus="m")]
+[name="Soldato in preda al panico"]Ha fatto il giro di alcuni laboratori, tutti legati al nucleo prototipo, e poi si è diretto verso la parte est della città… La prego, non ho la minima idea di cosa stesse parlando!
+[charslot(slot="m",name="avg_npc_2249_1#8$1",focus="m")]
+[name="Sirka"]…Capisco.
+[name="Sirka"]Per sicurezza, d'ora in poi non dovrai dire a nessuno che sono stata qui.
+[charslot(slot="m",name="avg_npc_1976_1#1$1",focus="m")]
+[name="Soldato in preda al panico"]Sì, sì, non lo dirò mai—
+[Dialog]
+[PlaySound(key="$d_avg_knife", volume=1)]
+[PlaySound(key="$d_avg_bloodsplash", volume=1,delay=0.8)]
+[PlaySound(key="$bodyfalldown1", volume=1,delay=1.5)]
+[Delay(time=1.5)]
+[charslot(duration=1)]
+[Delay(time=1.5)]
+Non ha finito di parlare che la punta della lama gli esce dal petto e si conficca dritta nella colonna. Il sangue sgorga a fiotti e scorre giù lungo la colonna.
+Sirka scrolla via il sangue dalla lama e guarda fuori dalla finestra.
+[charslot(slot="m",name="avg_npc_2249_1#7$1",focus="m")]
+[name="Sirka"]Il “nucleo prototipo”… è quello che chiamano “Sarcofago”…?
+[Dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="73_g8_reactor",screenadapt="coverall", block=true)]
+[delay(time=1)]
+[playmusic(intro="$corrosion_intro", key="$corrosion_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=0.5)]
+[dialog]
+[Decision(options="Il Sarcofago è stato smantellato…?", values="1")]
+[Predicate(references="1")]
+[Decision(options="In che stato è il Sarcofago, adesso?", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_4179_monstr_1#4$1 ",focus="m")]
+[name="Mon3tr"]Per Ursus, il Sarcofago è utilizzabile come una gigantesca fonte di energia: tutto il resto è superfluo.
+[name="Mon3tr"]I ricercatori di qui non sono riusciti a superare il programma di blocco lasciato da Kal'tsit, così hanno deciso di scardinare il Sarcofago con la forza bruta.
+[charslot(slot="m",name="avg_4179_monstr_1#6$1 ",focus="m")]
+[name="Mon3tr"]Da quello che vedo, è andata come temevamo nel peggiore dei casi: la funzione di riparazione biologica del Sarcofago è stata distrutta completamente…
+[dialog]
+[charslot(slot="m",name="avg_4179_monstr_1#6$1 ",focus="n")]
+[Decision(options="Abbiamo ancora qualche possibilità?;Non c'è più nessuna speranza?", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_4179_monstr_1#6$1 ",focus="m")]
+[name="Mon3tr"]Se riuscissimo a recuperare tutte le apparecchiature di qui senza danni, ci sarebbe ancora uno spiraglio!
+[name="Mon3tr"]Ma adesso c'è una cosa più urgente: l'intero sistema di controllo del Sarcofago è gravemente danneggiato! È molto instabile.
+[dialog]
+[PlaySound(key="$d_avg_keyboard_console", volume=0.7, loop=true, channel="key")]
+[StopSound(channel="key", fadetime=3)]
+[Delay(time=1.5)]
+[charslot(slot="m",name="avg_4179_monstr_1#1$1",focus="m")]
+[name="Mon3tr"]Proprio come pensavo… Per tutto questo tempo l'istituto ha usato enormi quantità di Originium per mantenere a stento il Sarcofago stabile. Ora l'Originium è finito, e il Sarcofago è sul punto di andare fuori controllo.
+[charslot(slot="m",name="avg_4179_monstr_1#6$1",focus="m")]
+[name="Mon3tr"]Il Sarcofago continua tuttora a disperdere quella polvere biologica che contagia le persone, e la sua emissione di energia è molto instabile!
+[name="Mon3tr"]Se l'energia racchiusa nel Sarcofago si liberasse del tutto senza controllo, temo che le conseguenze non si limiterebbero a radere al suolo Zelgrad…
+[charslot(slot="m",name="avg_1037_amiya3_1#6$1",focus="m")]
+[name="Amiya"]Mon3tr! Possiamo ancora spegnere il Sarcofago?
+[charslot(slot="m",name="avg_4179_monstr_1#6$1",focus="m")]
+[name="Mon3tr"]Ci sto provando!
+[name="Mon3tr"]Non posso attivare direttamente l'interruttore lasciato da Kal'tsit: prima devo ricostruire per intero il sistema di controllo… Insomma, mi serve ancora un po' di tempo!
+[Dialog]
+[charslot]
+[playsound(key="$d_avg_grenadethrow",volume=0.7)]
+[PlaySound(key="$d_avg_explosion_stone",volume=0.6,delay=1)]
+[delay(time=1)]
+[CameraShake(duration=1.5, xstrength=30,ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[delay(time=1)]
+[PlaySound(key="$d_avg_airdefensealert", volume=1, loop=true, channel="b")]
+[delay(time=2)]
+[charslot(slot="m",name="avg_1037_amiya3_1#6$1",focus="m")]
+[name="Amiya"]Sono i soldati là fuori! Stanno ancora cercando di fare irruzione?
+[charslot(slot="m",name="avg_npc_1730_1#6$1",focus="m")]
+[name="Raidian"]No, è l'intero edificio che è sotto attacco.
+[name="Raidian"]È la Prima Armata. Vogliono forse distruggere completamente questo posto?
+[charslot(slot="m",name="avg_4179_monstr_1#7$1",focus="m")]
+[name="Mon3tr"]Maledizione! Questi Ursus sconsiderati non pensano mai alle conseguenze?!
+[Dialog]
+[charslot]
+[delay(time=0.5)]
+[playsound(key="$e_atk_airshipvibe",volume=0.6)]
+[playsound(key="$e_atk_vibe_n",volume=0.6,delay=0.4)]
+[charslot(slot="l",name="avg_npc_2238_1#1$1",posfrom="-100,0",posto="-100,0",bstart=0.3,bend=0.9,duration=1)]
+[charslot(slot="m",name="avg_npc_2238_1#1$1",posfrom="0,0",posto="0,0",bstart=0.3,bend=0.9,duration=1)]
+[charslot(slot="r",name="avg_npc_2238_1#1$1",posfrom="100,0",posto="100,0",bstart=0.3,bend=0.9,duration=1)]
+[delay(time=1.5)]
+L'intero edificio trema, e dal nucleo del Sarcofago sgorgano senza sosta innumerevoli creature dall'aspetto bizzarro.
+Sembrano smarrite e spaventate anche loro, e corrono qua e là in questo spazio chiuso.
+[Dialog]
+[charslot]
+[charslot(slot="m",name="avg_1037_amiya3_1#5$1",focus="m")]
+[name="Amiya"]Sono come la creatura che ho visto quella notte—
+[charslot(slot="m",name="avg_4179_monstr_1#6$1",focus="m")]
+[name="Mon3tr"]Amiya, Raidian! Attente, non fatevi toccare da quelle cose per nessun motivo!
+[charslot(slot="m",name="avg_4179_monstr_1#7$1",focus="m")]
+[name="Mon3tr"]Accidenti, se solo avessi le mani libere—
+[charslot(slot="m",name="avg_npc_1730_1#6$1",focus="m")]
+[name="Raidian"]Mon3tr, quanto tempo ti serve ancora?
+[charslot(slot="m",name="avg_4179_monstr_1#6$1",focus="m")]
+[name="Mon3tr"]Forse… quaranta minuti.
+[charslot(slot="m",name="avg_npc_1730_1#2$1",focus="m")]
+[name="Raidian"]…Va bene.
+[name="Raidian"]Non distrarti, ad Amiya e al Dottore ci penso io.
+[charslot(slot="m",name="avg_npc_1730_1#6$1",focus="m")]
+[name="Raidian"]Piccoli Dive, vi chiedo uno sforzo…
+[Dialog]
+[charslot]
+[charslot(slot="l",name="avg_npc_2238_1#1$1",posfrom="-100,0",posto="-100,0",bstart=0.3,bend=0.9,duration=0)]
+[charslot(slot="m",name="avg_npc_2238_1#1$1",posfrom="0,0",posto="0,0",bstart=0.3,bend=0.9,duration=0)]
+[charslot(slot="r",name="avg_npc_2238_1#1$1",posfrom="100,0",posto="100,0",bstart=0.3,bend=0.9,duration=0)]
+[delay(time=0.3)]
+[PlaySound(key="$p_imp_naginata_elc", volume=0.5)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.7, block=true)]
+[delay(time=0.5)]
+[playsound(key="$d_avg_hgmscrmh")]
+[charslot(duration=1)]
+[delay(time=1.5)]
+[stopmusic(fadetime=1.5)]
+[stopsound(channel="b", fadetime=2)]
+[delay(time=1)]
+[playsound(key="$d_avg_stonesmashmetalwall",volume=0.5)]
+[playsound(key="$d_avg_stonesmashmetalwall", volume=0.8,channel="a",delay=1.5)]
+[CameraShake(duration=1, xstrength=10, ystrength=15, vibrato=30, randomness=90, fadeout=true, block=false)]
+[delay(time=1.5)]
+[CameraShake(duration=1, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[delay(time=1.5)]
+[charslot(slot="m",name="avg_1037_amiya3_1#6$1",focus="m")]
+[name="Amiya"]Aspettate, c'è movimento là fuori: il portone potrebbe cedere!
+[name="Amiya"]Dottore, mettiti dietro di me, sto io di guardia—
+[charslot(slot="m",name="avg_npc_1730_1#4$1",focus="m")]
+[name="Raidian"]No, aspetta, è un segnale elettrico che conosco—
+[Dialog]
+[charslot]
+[PlaySound(key="$d_avg_rampartclose",volume=0.6)]
+[playsound(key="$d_avg_statueshake", volume=1,delay=2)]
+[PlaySound(key="$d_avg_statuecollapse",volume=1,delay=3.5)]
+[CameraShake(duration=4,ystrength=25, vibrato=30, randomness=90, fadeout=true, block=false)]
+[delay(time=3)]
+[playMusic(intro="$kaltsitteam_intro", key="$kaltsitteam_loop", volume=0.6)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Background]
+[Image(image="73_i23",screenadapt="coverall",fadetime=0,block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=3.5, block=true)]
+[delay(time=1)]
+[name="Closure"]Fiuu… ce l'ho fatta! Sono arrivata al momento giusto, eh?
+[name="Amiya"]Signorina Closure?!
+[name="Closure"]Amiya! Lo sapevo che ce l'avreste fatta! Però, finché non sono arrivata qui, ero davvero in pensiero!
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[image]
+[Background(image="73_g8_reactor",screenadapt="coverall", block=true)]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=0.5)]
+[PlaySound(key="$d_avg_hgldshcrrig", volume=1)]
+[CameraShake(duration=1,ystrength=25, vibrato=30, randomness=90, fadeout=true, block=false)]
+[charslot(slot="m",name="avg_4228_closur_1#14$2",focus="m",duration=0.5)]
+[delay(time=1.5)]
+[charslot(slot="m",name="avg_4228_closur_1#13$2",focus="m")]
+[name="Closure"]Eeh… e questi cosi che strisciano dappertutto cosa sono?!
+[charslot(slot="m",name="avg_npc_1730_1#2$1",focus="m")]
+[name="Raidian"]Attenta! Quelle creature infette sono pericolose, non farti toccare per nessun motivo!
+[charslot(slot="m",name="avg_4228_closur_1#13$2",focus="m")]
+[name="Closure"]E allora cosa devo fare? Esplodono?
+[charslot(slot="m",name="avg_npc_1730_1#2$1",focus="m")]
+[name="Raidian"]Mi serve che tu mi aiuti a contenere i loro movimenti. Il mio piccolo Cycle non ha molte munizioni…
+[charslot(slot="m",name="avg_4228_closur_1#14$2",focus="m")]
+[name="Closure"]Ah, è solo questione di potenza di fuoco? Allora è facile!
+[name="Closure"]“Serbatoio Zero”!
+[Dialog]
+[CameraShake(duration=1.5, ystrength=25, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=2, block=true)]
+[image(image="73_i11",screenadapt="coverall",xScale=1.3, yScale=1.3,y=100,fadetime=0,block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=2, block=false)]
+[delay(time=1)]
+[PlaySound(key="$d_avg_drone", volume=1, loop=false, channel="d2")]
+[PlaySound(key="$d_avg_drone", volume=1, loop=false, channel="e2",delay=0.2)]
+[PlaySound(key="$d_avg_drone", volume=1, loop=false, channel="f2",delay=0.4)]
+[PlaySound(key="$d_avg_drone", volume=1, loop=false, channel="k2",delay=0.8)]
+[PlaySound(key="$d_avg_drone", volume=1, loop=false, channel="k3",delay=1)]
+[ImageTween(yFrom=100,yTo=0,xScaleFrom=1.3, yScaleFrom=1.3, xScaleTo=1, yScaleTo=1, duration=2.5,ease="InOutCubic",block=false)]
+[delay(time=3)]
+Al suo comando, alle spalle di Closure si leva in volo una formazione ordinata di droni, come un muro impenetrabile.
+[name="Closure"]Avevo sempre pensato che questo algoritmo d'attacco fosse troppo crudele, per questo non l'ho mai usato in combattimento… Finalmente torna utile.
+[name="Closure"]Ottima occasione per testare i moduli d'arma che ho appena installato…
+[name="Closure"]“Serbatoio Zero”, identifica i bersagli e annientali con precisione!
+[dialog]
+[CameraShake(duration=4, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_sp_ballista")]
+[playsound(key="$d_avg_explosion", volume=0.8,delay=0.3)]
+[PlaySound(key="$d_avg_statuecollapse",volume=0.7,delay=1.2)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.6, block=true)]
+[delay(time=2)]
+[PlaySound(key="$d_avg_explosion_stone",volume=0.7)]
+[image]
+[delay(time=1)]
+[Background(image="73_g8_reactor",screenadapt="coverall", block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=2.5, block=true)]
+[delay(time=1)]
+[dialog]
+[Decision(options="Closure! Come hai fatto a entrare?", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_4228_closur_1#1$2",focus="m")]
+[name="Closure"]Un'ingegnera hacker geniale trova sempre un modo! Anche se devo ammettere che lungo la strada qualcuno mi ha dato una mano…
+[charslot(slot="m",name="avg_4228_closur_1#14$2",focus="m")]
+[name="Closure"]E il codice identificativo che aveva procurato la piccola Gummy si è rivelato utile. Dottore, non indovinerai mai chi ho incontrato fuori dal muro di pietra!
+[dialog]
+[charslot(slot="m",name="avg_4228_closur_1#14$2",focus="n")]
+[Decision(options="L'importante è che tu stia bene…;Me lo racconti dopo.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_4228_closur_1#14$2",focus="m")]
+[name="Closure"]Dottore, alla fine avete trovato davvero il nucleo del Sarcofago! Quindi finalmente possiamo—
+[stopmusic(fadetime=2)]
+[charslot(slot="m",name="avg_4179_monstr_1#7$1",focus="m")]
+[name="Mon3tr"]Closure! Aiutami!
+[charslot(slot="m",name="avg_4228_closur_1#7$2",focus="m")]
+[name="Closure"]Ok! Ci penso io!
+[charslot(slot="m",name="avg_4228_closur_1#13$2",focus="m")]
+[name="Closure"]È raro vedere Mon3tr così agitata. Insomma, qual è la situazione?
+[charslot(slot="m",name="avg_4179_monstr_1#7$1",focus="m")]
+[name="Mon3tr"]Il Sarcofago sta per esplodere!!
+[charslot(slot="m",name="avg_4228_closur_1#2$2",focus="m")]
+[name="Closure"]…Eh?!!
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="73_g8_reactor", screenadapt="coverall", block=true)]
+[delay(time=2.5)]
+[PlaySound(key="$d_avg_furnaceamb", volume=0, loop=true, channel="fur")]
+[SoundVolume(volume=0.7, channel="fur",fadetime=2.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[PlaySound(key="$d_avg_keyboard_console", volume=0.7, loop=true, channel="key")]
+[Delay(time=2)]
+[StopSound(channel="key", fadetime=2.5)]
+[charslot(slot="m",name="avg_npc_1730_1#7$1",focus="m")]
+[name="Raidian"]……
+[charslot(slot="m",name="avg_1037_amiya3_1#10$1",focus="m")]
+[name="Amiya"]Signorina Raidian…
+[charslot(slot="m",name="avg_npc_1730_1#2$1",focus="m")]
+[name="Raidian"]Sto… bene…
+[name="Raidian"]Quanto tempo è passato?
+[charslot(slot="m",name="avg_1037_amiya3_1#6$1",focus="m")]
+[name="Amiya"]Circa… un'ora.
+[name="Amiya"]Fidiamoci di loro…
+[Dialog]
+[charslot]
+La linea di difesa formata insieme dai droni di Raidian e di Closure tiene le pericolose creature infette entro un perimetro sicuro.
+Dall'altra parte della stanza, Mon3tr e Closure sono ancora indaffarate alla console.
+Tutti tacciono: nessuno osa chiedere quale sarà l'esito.
+[Dialog]
+[PlaySound(key="$d_avg_emgseaalarm", volume=1)]
+[delay(time=1.5)]
+[Decision(options="Ci sono risultati?!;……;Come… come va?", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[playMusic(key="$memory_loop", volume=0.6)]
+[charslot(slot="m",name="avg_4179_monstr_1#9$1",focus="m")]
+[name="Mon3tr"]Dottore… noi…
+[charslot(slot="m",name="avg_4228_closur_1#12$1",focus="m")]
+[name="Closure"]No…
+[charslot(slot="m",name="avg_4228_closur_1#8$1",focus="m")]
+[name="Closure"]No, no, no, no—
+[name="Closure"]Abbiamo fatto così tanti esperimenti e studi, dovremmo conoscere il Sarcofago come le nostre tasche, e invece come è possibile—
+[Dialog]
+[charslot]
+Closure continua a borbottare tra sé, ma il Sarcofago non risponde ai suoi sforzi e continua a funzionare per conto suo.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[PlaySound(key="$d_avg_emgseaalarm", volume=1)]
+[Sticker(id="st1", multi = true, text="<color=#cc0000>Errore</color>", x=300,y=340, alignment="center", size=28, delay=0.08, width=700,block = true)]
+[Sticker(id="st1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[delay(time=1)]
+[charslot(slot="m",name="avg_4179_monstr_1#1$1",focus="m")]
+[name="Mon3tr"]Dottore… il Sarcofago è arrivato al limite. Non abbiamo più tempo per spegnerlo seguendo le procedure.
+[name="Mon3tr"]L'ultima possibilità che ci resta, prima che vada del tutto fuori controllo e provochi un disastro…
+[charslot(slot="m",name="avg_4179_monstr_1#9$1",focus="m")]
+[name="Mon3tr"]…è distruggerlo completamente.
+[charslot(slot="m",name="avg_1037_amiya3_1#2$1",focus="m")]
+[name="Amiya"]……
+[charslot(slot="m",name="avg_4179_monstr_1#9$1",focus="m")]
+[name="Mon3tr"]Dottore… è ora di decidere.
+[name="Mon3tr"]Se… se Kal'tsit fosse qui, anche lei sarebbe d'accordo.
+[Dialog]
+[charslot]
+Con il tono più calmo possibile, Mon3tr pronuncia la sentenza più crudele.
+Non c'è più tempo.
+Il “Sarcofago” non è più la speranza di riportare indietro una compagna, ma una minaccia che può distruggere ogni cosa.
+Tutti voi ci avete sperato con sincerità; ma adesso tocca a te decidere, e rinunciare all'ultima possibilità.
+[Dialog]
+[Decision(options="……;……;……", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Dialog]
+[SoundVolume(channel="fur", volume=0, fadetime=2)]
+[focusout(duration=1.5, type="bg", from=0, to=1, block=true)]
+[delay(time=1)]
+[bgeffect(name="$eb_whitemask",layer=1)]
+[CameraEffect(effect="Grayscale", fadetime=1.5, keep=true, initamount=0, amount=0.8, block=true)]
+[delay(time=1)]
+[name="？？？"]Che cosa ti fa esitare?
+[Dialog]
+[musicvolume(volume=0.3, fadetime=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[bgeffect]
+[Background(image="bg_infirmary", screenadapt="coverall", block=true)]
+[focusout(duration=0.1, type="bg", from=1, to=0, block=true)]
+[charslot(slot="l",name="avg_npc_249_1$1")]
+[charslot(slot="r",name="avg_171_bldsk_1#10$1")]
+[CameraEffect(effect="Grayscale", amount=0, keep=true)]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[PlaySound(key="$bottlebroken",volume=0.4)]
+[Delay(time=1)]
+[charslot(slot = "r", name = "avg_171_bldsk_1#10$1",focus="r")]
+[name="Warfarin"]Ah…
+[charslot(slot="l",name="avg_npc_249_1$1",focus="l")]
+[name="Touch"]Strano vederti così maldestra. Hai la testa altrove?
+[charslot(slot = "r", name = "avg_171_bldsk_1#1$1",focus="r")]
+[name="Warfarin"]Mh… sono preoccupata per quelli che sono andati in Ursus.
+[name="Warfarin"]Restare ad aspettare un esito ancora in sospeso non è per niente piacevole.
+[charslot(slot="l",name="avg_npc_249_1$1",focus="l")]
+[name="Touch"]Davanti al Dottore non hai mai lasciato trasparire sentimenti del genere.
+[charslot(slot = "r", name = "avg_171_bldsk_1#1$1",focus="r")]
+[name="Warfarin"]Non voler abbattere il morale non vuol dire che non mi importi.
+[charslot(slot = "r", name = "avg_171_bldsk_1#8$1",focus="r")]
+[name="Warfarin"]Quando avrai la mia età, capirai che sapore hanno separazioni come questa.
+[charslot(slot="l",name="avg_npc_249_1$1",focus="l")]
+[name="Touch"]Non è proprio un bell'augurio…
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Background(image="bg_rhodesengineeringroom", screenadapt="coverall", block=true)]
+[charslot(slot="m",name="avg_017_huang_1#1$1")]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[charslot(slot = "m", name = "avg_017_huang_1#1$1",focus="m")]
+[name="Blaze"]Fiuu… e con questo la ricostruzione del reparto ingegneria si può dire finita! Un lavoro davvero colossale!
+[name="Blaze"]Quando il Dottore e Amiya torneranno con la dottoressa Kal'tsit, resteranno a bocca aperta!
+[charslot(slot="m",name="avg_npc_521_1#1$1",focus="m")]
+[name="Mechanist"]Davvero colossale…
+[name="Mechanist"]Non voglio fare il guastafeste, ma sei così sicura che il Dottore ce la farà?
+[charslot(slot = "m", name = "avg_017_huang_1#11$1",focus="m")]
+[name="Blaze"]Certo.
+[name="Blaze"]Io credo nella coniglietta, e nel Dottore. È semplice.
+[charslot(slot="m",name="avg_npc_521_1#1$1",focus="m")]
+[name="Mechanist"]Senza un motivo?
+[charslot(slot = "m", name = "avg_017_huang_1#12$1",focus="m")]
+[name="Blaze"]Se ci servisse per forza un motivo per fidarci a vicenda, che senso avrebbe essere operatori d'élite?
+[charslot(slot="m",name="avg_npc_521_1#1$1",focus="m")]
+[name="Mechanist"]Anche questo è vero.
+[charslot(slot = "m", name = "avg_4133_logos_1#9$1",focus="m")]
+[name="Logos"]Dovremmo preparare una festa di benvenuto per tutti.
+[name="Logos"]Come sempre.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Background(image="bg_bridge", screenadapt="coverall", block=true)]
+[bgeffect(name="$eb_whitemask",layer=1)]
+[CameraEffect(effect="Grayscale", amount=0.8, keep=true)]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[Decision(options="Kal'tsit!;Fino a quando hai intenzione di tenermi nascosti quei segreti?", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot = "m", name = "avg_003_kalts_1#5$1",focus="m")]
+[name="Kal'tsit"]Ne abbiamo già parlato. Credevo che avessimo trovato un accordo.
+[name="Kal'tsit"]Non puoi chiedere che ti restituiscano i ricordi come chiederesti una tazza di caffè. Tutto ciò che ti arriva per bocca di altri non è un fatto oggettivo.
+[Dialog]
+[charslot(slot = "m", name = "avg_003_kalts_1#5$1",focus="n")]
+[Decision(options="Hai intenzione di stare a guardare mentre resto all'oscuro di tutto?;Per chi ha perso la memoria è difficile lavorare.", values="1;2")]
+[Predicate(references="1;2")]
+[Dialog]
+[charslot(slot = "m", name = "avg_003_kalts_1#5$1",focus="m")]
+[name="Kal'tsit"]Credimi, non sei l'unica persona a sopportare la frustrazione di vedere le cose andare diversamente da come vorresti.
+[name="Kal'tsit"]Un giorno capirai la mia pazienza.
+[name="Kal'tsit"]Non sarò io a parlarti del tuo passato, ma ti darò tutto l'aiuto necessario per qualsiasi altra cosa.
+[Dialog]
+[charslot(slot = "m", name = "avg_003_kalts_1#5$1",focus="n")]
+[Decision(options="A volte non riesco a capire…", values="1")]
+[Predicate(references="1")]
+[Decision(options="se ci tieni a me o se vuoi solo crearmi problemi.", values="1")]
+[Predicate(references="1")]
+[charslot(slot = "m", name = "avg_003_kalts_1#2$1",focus="m")]
+[name="Kal'tsit"]Ci tengo a te, davvero. Molto più di quanto immagini.
+[charslot(slot = "m", name = "avg_003_kalts_1#1$1",focus="m")]
+[name="Kal'tsit"]Come ti ho già detto, terrò a freno i miei sentimenti: non lascerò che l'odio che provo per te, o qualsiasi altra emozione, influenzi il mio giudizio.
+[name="Kal'tsit"]Ma ti proteggerò sempre, finché non avrai recuperato la memoria, o scoperto chi sei.
+[name="Kal'tsit"]Solo allora potremo parlare del senso della tua presenza qui.
+[Dialog]
+[Background(image="bg_white",screenadapt="coverall",fadetime=4)]
+[delay(time=2.5)]
+[charslot(slot = "m", name = "avg_003_kalts_1#11$1",focus="m")]
+[name="Kal'tsit"]Hai già scoperto chi sei, vero?
+[Dialog]
+[delay(time=1.5)]
+[name="Kal'tsit"]Ormai conosci le tue responsabilità, e sai qual è la strada che hai scelto di percorrere fino in fondo.
+[name="Kal'tsit"]Allora fa' la scelta che hai sempre ritenuto giusta.
+[name="Kal'tsit"]“Proteggere la vita su questa terra”…
+[Dialog]
+[delay(time=1.5)]
+[multiline(name="Kal'tsit")]Rhodes Island non si fermerà per l'assenza di una persona…
+[charslot(slot = "m", name = "avg_003_kalts_1#13$1",focus="m")]
+[multiline(name="Kal'tsit")]Avrete un futuro diverso.
+[Dialog]
+[charslot(duration=2)]
+[delay(time=2.5)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=2, block=true)]
+[stopmusic(fadetime=2.5)]
+[bgeffect]
+[charslot]
+[Background(image="73_g8_reactor", screenadapt="coverall", block=true)]
+[CameraEffect(effect="Grayscale", amount=0, keep=true)]
+[focusout(duration=0.1, type="bg", from=0, to=1, block=true)]
+[delay(time=2)]
+[SoundVolume(channel="fur", volume=0.7, fadetime=2.5)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=2, block=true)]
+[delay(time=0.5)]
+[focusout(duration=1.5, type="bg", from=1, to=0, block=true)]
+[delay(time=1)]
+[Decision(options="Mon3tr……", values="1")]
+[Predicate(references="1")]
+[Decision(options="Farò come dici—", values="1")]
+[Predicate(references="1")]
+[PlaySound(key="$d_avg_heartratemonitor", volume=1, loop=true, channel="fs1")]
+[delay(time=1.5)]
+[stopsound(channel="fs1", fadetime=1.5)]
+[charslot(slot="m",name="avg_4228_closur_1#7$1",focus="m")]
+[name="Closure"]……！
+[name="Closure"]Mon3tr, hai fatto qualcosa un attimo fa?
+[charslot(slot="m",name="avg_4179_monstr_1#8$1",focus="m")]
+[name="Mon3tr"]Cosa… non ho fatto niente!
+[playMusic(intro="$m_sys_act1mainss_intro", key="$m_sys_act1mainss_loop", volume=0)]
+[musicvolume(volume=0.6, fadetime=4)]
+[charslot(slot="m",name="avg_4228_closur_1#7$1",focus="m")]
+[name="Closure"]E allora perché nel sistema è comparsa all'improvviso una backdoor con un livello di autorizzazione così alto? E se c'è sempre stata, come mai quei ricercatori non l'hanno mai trovata?
+[charslot(slot="m",name="avg_4228_closur_1#13$1",focus="m")]
+[name="Closure"]No, no, qui non c'è solo una falla nelle autorizzazioni… Perché nel sistema operativo del Sarcofago c'è un programma che funziona in modo autonomo, proprio come PRTS?!
+[charslot(slot="m",name="avg_4228_closur_1#7$1",focus="m")]
+[multiline(name="Closure")]Anche se molto lentamente…
+[charslot(slot="m",name="avg_4228_closur_1#14$1",focus="m")]
+[multiline(name="Closure")]…sta davvero fermando il Sarcofago!
+[charslot(slot="m",name="avg_4179_monstr_1#8$1",focus="m")]
+[name="Mon3tr"]Che sia—
+[Dialog]
+[charslot]
+[Decision(options="AMa-10？;Kal'tsit?", values="1;2")]
+[Predicate(references="1;2")]
+[Dialog]
+[musicvolume(volume=0.3, fadetime=1.5)]
+[SoundVolume(channel="fur", volume=0.3, fadetime=1.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[charslot]
+[Background(image="60_g13_rhodesdeck_origin", screenadapt="coverall", block=true)]
+[CameraEffect(effect="Grayscale", amount=0.8, keep=true)]
+[charslot(slot = "m", name = "avg_npc_1718_1#8$1")]
+[delay(time=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Delay(time=0.5)]
+[charslot(slot = "m", name = "avg_npc_1718_1#8$1")]
+[name="Priestess"]Anch'io voglio ripararlo, proprio come te.
+[name="Priestess"]AMa-10 non incarna soltanto le speranze che nutrivamo insieme: custodisce anche una registrazione per me della massima importanza.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[charslot]
+[Background(image="73_g8_reactor", screenadapt="coverall", block=true)]
+[CameraEffect(effect="Grayscale", amount=0, keep=true)]
+[delay(time=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[musicvolume(volume=0.6, fadetime=1.5)]
+[SoundVolume(channel="fur", volume=0.7, fadetime=1.5)]
+[Delay(time=1)]
+[Decision(options="Closure!;Riesci a rintracciare quel programma?!", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_4228_closur_1#12$1",focus="m")]
+[name="Closure"]Lo sto già facendo! Mi serve solo un altro po' di tempo!
+[charslot(slot="m",name="avg_4228_closur_1#8$1",focus="m")]
+[name="Closure"]Cinque minuti… no, basta che riusciamo a guadagnare altri tre minuti! Posso ancora provarci!
+[charslot(slot="m",name="avg_4179_monstr_1#7$1 ",focus="m")]
+[name="Mon3tr"]Ma il Sarcofago adesso è in uno stato pericolosissimo, non so quanto potrà reggere ancora!
+[charslot(slot="m",name="avg_1037_amiya3_1#7$1",focus="m")]
+[name="Amiya"]E se… riuscissimo a stabilizzarlo contenendo la sua energia?
+[charslot(slot="m",name="avg_4179_monstr_1#8$1",focus="m")]
+[name="Mon3tr"]Amiya?!
+[charslot(slot="m",name="avg_4179_monstr_1#6$1",focus="m")]
+[name="Mon3tr"]È assolutamente impossibile! Nemmeno tu puoi opporti da sola all'energia emessa dal Sarcofago!
+[charslot(slot="m",name="avg_1037_amiya3_1#16$1",focus="m")]
+[name="Amiya"]Se non ci proviamo… come possiamo saperlo…
+[multiline(name="Amiya")]E poi, lo sento… la Corona Nera risponde al mio richiamo…
+[charslot(slot="m",name="avg_1037_amiya3_1#3$1",focus="m")]
+[multiline(name="Amiya")]Credo di potercela fare.
+[Dialog]
+[StopSound(channel="fur", fadetime=2)]
+[Delay(time=1)]
+[PlaySound(key="$d_avg_crystalmagic_loop", volume=1, loop=true, channel="cr")]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.1, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.1, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.1, block=true)]
+[charslot(slot="m",name="avg_1037_amiya3_1#3$3",focus="m",duration=1)]
+[StopSound(channel="cr", fadetime=4)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=1.2, block=true)]
+[Delay(time=1.5)]
+[charslot]
+[Delay(time=0.3)]
+[charslot(slot="m",name="avg_4134_cetsyr_1#10$1",duration=1.5)]
+[Delay(time=3)]
+[charslot(slot="m",name="avg_1037_amiya3_1#5$3",focus="m")]
+[name="Amiya"]Signorina Theresa… è disposta ad aiutarmi, adesso?
+[charslot(slot="m",name="avg_4134_cetsyr_1#10$1",focus="m")]
+[name="Civilight Eterna"]No… Amiya.
+[name="Civilight Eterna"]La tua richiesta viola l'istruzione di base che Theresa ha impostato in me—
+[charslot(slot="m",name="avg_4134_cetsyr_1#1$1",focus="m")]
+[name="Civilight Eterna"]In qualsiasi circostanza, dare la priorità alla sicurezza di Amiya. Alla tua.
+[charslot(slot="m",name="avg_1037_amiya3_1#1$3",focus="m")]
+[name="Amiya"]Signorina Theresa, ma lei mi ha anche detto di non fare scelte di cui potrei pentirmi.
+[charslot(slot="m",name="avg_4134_cetsyr_1#5$1",focus="m")]
+[name="Civilight Eterna"]Amiya, sei sicura di volerlo fare?
+[charslot(slot="m",name="avg_1037_amiya3_1#6$3",focus="m")]
+[name="Amiya"]Questa volta… darò davvero tutta me stessa.
+[charslot(slot="m",name="avg_1037_amiya3_1#2$3",focus="m")]
+[name="Amiya"]Non voglio perdere più nessuno di quelli che ho accanto…
+[charslot(slot="m",name="avg_4134_cetsyr_1#2$1",focus="m")]
+[name="Civilight Eterna"]……
+[Dialog]
+[charslot(duration=1.5)]
+[Delay(time=2)]
+[PlaySound(key="$d_avg_crystalmagic_intro", volume=1)]
+[Effect(name="$e_ringstart",layer =1)]
+[Delay(time=1.4)]
+[PlaySound(key="$p_skill_spiritexplo", volume=1)]
+[CameraShake(duration=3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.1, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.1, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.1, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.1, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.1, block=true)]
+[Background]
+[Image(image="73_i14_2",screenadapt="coverall",fadetime=0,block=true)]
+[PlaySound(key="$d_avg_mgctrrnt", volume=1, loop=true, channel="a")]
+[PlaySound(key="$d_avg_grounddivide_rumble1", volume=1)]
+[PlaySound(key="$d_avg_grounddivide_rumble2", volume=1,delay=0.5)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=1.5, block=true)]
+[Delay(time=1)]
+L'antica megastruttura emette un ronzio spaventoso: ti basta starle accanto per sentirti tremare le viscere all'unisono.
+È impossibile immaginare quanta terrificante energia racchiuda questo congegno.
+[Dialog]
+[PlaySound(key="$d_avg_crystalmagic_loop", volume=1, loop=true, channel="cr")]
+[CameraShake(duration=-1, xstrength=5, ystrength=8, vibrato=30, randomness=90, fadeout=false, block=false)]
+Amiya tende la mano verso il Sarcofago: dalle sue dita scorrono Arti nere che, per un istante, riescono davvero a soffocare quella forza feroce, e il nucleo del Sarcofago si quieta.
+[name="Amiya"]Ngh—!!
+[name="Mon3tr"]Amiya!
+[name="Amiya"]Sto bene… non preoccuparti…
+[name="Amiya"]Quel giorno… è stata la dottoressa Kal'tsit a mettersi davanti a me. Non lo dimenticherò…
+[name="Amiya"]Ogni volta, eravate voi a farmi da scudo per proteggermi…
+[name="Amiya"]Questa volta… non mollerò più, per nessun motivo—
+[name="Amiya"]Ce la posso—
+[Dialog]
+[Image(image="73_i14_1",screenadapt="coverall",fadetime=1.5,block=false)]
+[CameraShake(duration=0.1, xstrength=5, ystrength=8, vibrato=30, randomness=90, fadeout=false, block=false)]
+[CameraShake(duration=2.5, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=true)]
+[StopSound(channel="cr", fadetime=3)]
+[Delay(time=1)]
+[Dialog]
+Ancora una volta vedi con i tuoi occhi il corpicino esile di Amiya sprigionare una forza immensa.
+Allunghi le mani per sorreggerla, e anche tu senti chiaramente quel turbine di emozioni: è la fonte della forza di Amiya.
+Una determinazione incrollabile, innumerevoli rimpianti, la paura degli addii… e un attaccamento profondo a un affetto che ormai esiste solo nei ricordi.
+Avete percorso insieme una strada lunghissima, e avete perso molto, allo stesso modo.
+Le sorreggi le spalle con tutte le tue forze, cerchi come sempre di calmarla, di condividere il suo dolore… ma quella forza, quel turbine di emozioni, sembra non avere fine.
+[Dialog]
+[PlaySound(key="$d_avg_rngcrck", volume=0.8)]
+[Delay(time=1.2)]
+E senti, distintamente, il rumore di qualcosa che va in frantumi.
+[Dialog]
+[Decision(options="Closure!;Quanto dobbiamo resistere ancora?!", values="1;2")]
+[Predicate(references="1;2")]
+[name="Closure"]Poco… no, fatto!
+[name="Closure"]Amiya, basta così!
+[name="Closure"]Si è fermato, ma—
+[Dialog]
+[bgeffect(name="$eb_073_light_01",layer=1)]
+[stopmusic(fadetime=1.5)]
+[StopSound(channel="a", fadetime=4)]
+[PlaySound(key="$d_avg_erthshkng", volume=1, loop=true, channel="e")]
+[PlaySound(key="$d_avg_tinnitus",volume=1)]
+[StopSound(channel="e", fadetime=2)]
+[Delay(time=4)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=1, block=true)]
+[image]
+[bgeffect]
+[Background]
+[Delay(time=2)]
+[PlaySound(key="$d_avg_messagestream_leave", volume=1)]
+[Blocker(a=0.8, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[Background(image="73_g10_protocolsetnet", screenadapt="coverall", block=true)]
+[PlaySound(key="$d_avg_informationdeluge_loop", volume=0, loop=true, channel="inf1")]
+[SoundVolume(volume=0.7, channel="inf1",fadetime=4)]
+[Blocker(a=0, r=1, g=1, b=1, fadetime=5, block=true)]
+[Delay(time=2)]
+[Decision(options="Che… che posto è questo?", values="1")]
+[Predicate(references="1")]
+[Dialog]
+[StopSound(channel="inf1", fadetime=3)]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=2)]
+[charslot]
+[Image]

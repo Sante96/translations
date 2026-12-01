@@ -1,0 +1,593 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[Background(image="66_g10_instituteinterior",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=2)]
+[dialog]
+[animtext(id = "at1", name = "group_location_stamp", style="avg_only_heavy", pos = "-400,-200", block = false)]<p=1>Ursus, istituto di ricerca del distretto minerario centrale del lontano nord</>
+[delay(time=3)]
+[animtextclean]
+[delay(time=1)]
+[playMusic(key="$wasteland_loop", volume=0.6)]
+[name="Ksenia"]Ugh…
+[dialog]
+[charslot(slot = "m", name = "avg_4179_monstr_1#8$1",duration=0.5)]
+[delay(time=0.8)]
+[name="Mon3tr"]Ksenia!
+[name="Mon3tr"]Ksenia, sei sveglia? Come ti senti?
+[charslot]
+[name="Ksenia"]Come mi sento? Non lo so, dovrei sentire qualcosa?
+[dialog]
+[PlaySound(key="$d_avg_clothmovement",volume=0.7)]
+[charslot(slot = "m", name = "avg_4208_wintim_1#1$2",duration=1)]
+[delay(time=2)]
+[name="Ksenia"]…Tu…
+[charslot(slot = "m", name = "avg_4208_wintim_1#2$2")]
+[name="Ksenia"]Tu non sei Kal'tsit.
+[charslot(slot = "m", name = "avg_4208_wintim_1#8$2")]
+[name="Ksenia"]No… tu non sei affatto Kal'tsit, perché continuo a dirlo… Maledizione, la mia testa… ma cosa sto dicendo?
+[charslot(slot = "m", name = "avg_4179_monstr_1#9$1")]
+[name="Mon3tr"]Mi chiamo Mon3tr, sono un'operatrice di Rhodes Island… e sono anche al fianco di Kal'tsit.
+[charslot(slot = "m", name = "avg_4208_wintim_1#6$2")]
+[multiline(name="Ksenia")]Mon3tr… mi sembra di aver già sentito questo nome, ma non ricordo dove… E tu, invece, chi sei? Perché voi—
+[charslot(slot = "m", name = "avg_4208_wintim_1#7$2")]
+[multiline(name="Ksenia")]Coff, coff coff!
+[charslot(slot = "m", name = "avg_4179_monstr_1#8$1")]
+[name="Mon3tr"]Calma, piano!
+[dialog]
+[charslot]
+[Decision(options="Sono {@nickname}.", values="1")]
+[Predicate(references="1")]
+[Decision(options="Veniamo da Rhodes Island.; Abbiamo bisogno del tuo aiuto.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot = "m", name = "avg_4208_wintim_1#1$2")]
+[name="Ksenia"]Quindi avete davvero a che fare con la direttrice Kal'tsit.
+[name="Ksenia"]Rhodes Island… ne aveva parlato anche Serafina. Che tipo di aiuto vi serve?
+[charslot(slot = "m", name = "avg_4208_wintim_1#7$2")]
+[name="Ksenia"]…Io, ridotta così, cosa potrei mai fare?
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Questa te la restituisco.", values="1")]
+[Predicate(references="1")]
+[charslot(slot = "m", name = "avg_4208_wintim_1#2$2")]
+[name="Ksenia"]Oh, santo cielo. Bruciala.
+[charslot(slot = "m", name = "avg_4208_wintim_1#3$2")]
+[name="Ksenia"]Credevo di restare lucida almeno quanto bastava per distruggerla… A quanto pare, nemmeno aver smesso di bere basta a salvare un briciolo del mio cervello.
+[charslot(slot = "m", name = "avg_4208_wintim_1#7$2")]
+[name="Ksenia"]Questa roba era scritta per i morti, spero che non vi abbia dato fastidio.
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="…Scusa, ma l'abbiamo già letta.; Vorremmo farti qualche domanda.", values="1;2")]
+[Predicate(references="1;2")]
+[Decision(options="Un tempo studiavi il Sarcofago a Chernobog.; La tua lettera e il modo in cui chiami Kal'tsit lo confermano.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot = "m", name = "avg_4208_wintim_1#3$2")]
+[name="Ksenia"]È passato tanto tempo…
+[name="Ksenia"]All'epoca ero solo un'assistente: seguivo il professor Ilia e mi occupavo delle analisi di dati più elementari che ci siano. Con il progetto non avevo poi un legame così profondo…
+[charslot(slot = "m", name = "avg_4208_wintim_1#1$2")]
+[name="Ksenia"]A ripensarci ora, è stato proprio quel piccolo legame a rovinarmi. Avrei preferito che non fosse mai successo niente.
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Ma chiami ancora Kal'tsit “direttrice”: hai ancora a cuore l'istituto.", values="1")]
+[Predicate(references="1")]
+[Decision(options="Sai dove si trovi ora il Sarcofago, o dove potrebbe essere finito?", values="1")]
+[Predicate(references="1")]
+[charslot]
+[charslot(slot = "m", name = "avg_4179_monstr_1#2$1")]
+[name="Mon3tr"]È un po' complicato da spiegare, ma adesso abbiamo un disperato bisogno del Sarcofago, noi—
+[charslot(slot = "m", name = "avg_4208_wintim_1#8$2")]
+[name="Ksenia"]No, aspetta, non capisco. Cosa vuol dire “dove si trovi ora”?
+[name="Ksenia"]Il Sarcofago non è a Chernobog?
+[charslot(slot = "m", name = "avg_4179_monstr_1#5$1")]
+[name="Mon3tr"]—Cosa?
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[delay(time=1)]
+[charslot(slot = "m", name = "avg_4208_wintim_1#3$2")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[name="Ksenia"]…Quindi non solo il Sarcofago non è più a Chernobog, ma anche la città stessa è completamente cambiata…
+[name="Ksenia"]Non sapevo che fosse successo tutto questo, e non ho idea di dove sia finito il Sarcofago…
+[charslot(slot = "m", name = "avg_4208_wintim_1#7$2")]
+[name="Ksenia"]Mi dispiace, non posso aiutarvi.
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Allora sai qualcosa di…;Artyom Chaadayev.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot = "m", name = "avg_4208_wintim_1#8$2")]
+[name="Ksenia"]Voi… come fate a conoscere questo nome?
+[charslot(slot = "m", name = "avg_4179_monstr_1#8$1")]
+[name="Mon3tr"]Lascia perdere! Lo conosci, vero? Ti ha mai detto qualcosa del Sarcofago—
+[charslot(slot = "m", name = "avg_4208_wintim_1#7$2")]
+[name="Ksenia"]No… in realtà non l'ho mai visto di persona.
+[charslot(slot = "m", name = "avg_4179_monstr_1#5$1")]
+[name="Mon3tr"]Mai visto…?
+[charslot(slot = "m", name = "avg_4208_wintim_1#1$2")]
+[name="Ksenia"]Dopo l'incidente all'istituto di Chernobog, una persona con quel nome mi contattò per lettera…
+[name="Ksenia"]Diceva di essere un amico del professor Ilia, si rammaricava per quello che era capitato al professore e si offriva di aiutare l'allieva di un vecchio amico, raccomandandomi ad alcuni rinomati laboratori del paese.
+[charslot(slot = "m", name = "avg_4208_wintim_1#8$2")]
+[name="Ksenia"]Per un po' pensai che fosse uno scherzo di pessimo gusto… finché quei laboratori ricchi di fondi citati nella lettera non vennero a cercarmi loro stessi.
+[charslot(slot = "m", name = "avg_4208_wintim_1#7$2")]
+[name="Ksenia"]In seguito successe ancora qualche volta: mi offrì davvero molte occasioni preziose… Ma ancora oggi non so chi sia quest'uomo, né perché mi abbia aiutata.
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Poco tempo fa ti ha contattata di nuovo.", values="1")]
+[Predicate(references="1")]
+[charslot(slot = "m", name = "avg_4208_wintim_1#1$2")]
+[name="Ksenia"]Sì… Mi ha invitata a Grypherburg, dicendo che c'era un progetto importantissimo in cui avrei potuto mostrare tutto il mio talento.
+[charslot(slot = "m", name = "avg_4208_wintim_1#7$2")]
+[name="Ksenia"]Ma sono stanca, cosa potrei ancora fare… Guardando indietro a tutto quello che ho fatto, non ho portato altro che disastri.
+[name="Ksenia"]Se devo scegliere un posto dove far finire la mia vita marcia, allora che sia questa terra gelata del lontano nord.
+[charslot(slot = "m", name = "avg_4179_monstr_1#9$1")]
+[name="Mon3tr"](Dottore… e adesso?)
+[dialog]
+[charslot]
+[Decision(options="(Quel progetto a Grypherburg mi sembra un po' sospetto.);(A quanto pare non ne sa di più.)", values="1;2")]
+[Predicate(references="1;2")]
+[Decision(options="Ksenia, come hai conosciuto Serafina?", values="1")]
+[Predicate(references="1")]
+[charslot(slot = "m", name = "avg_4208_wintim_1#1$2")]
+[name="Ksenia"]La vostra squadra medica itinerante, nella zona mineraria, era sotto la supervisione dell'istituto: a forza di incrociarci, ci siamo conosciute.
+[name="Ksenia"]Però non ci siamo mai parlate molto: qui ai ricercatori non è permesso frequentare troppo chi è estraneo al progetto.
+[name="Ksenia"]Se volete trovarla, ormai è un po' tardi. Ha lasciato l'istituto con i vostri dipendenti, non è più qui.
+[charslot(slot = "m", name = "avg_4208_wintim_1#3$2")]
+[name="Ksenia"]Insieme a quel gruppo di minatori…
+[name="Ksenia"]……
+[charslot(slot = "m", name = "avg_4208_wintim_1#2$2")]
+[name="Ksenia"]Questo è tutto quello che so.
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Cos'è l'“Oka” di cui parli nella lettera?;Che ricerche ha fatto l'istituto sui minatori infetti?", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot = "m", name = "avg_4208_wintim_1#2$2")]
+[name="Ksenia"]……
+[charslot(slot = "m", name = "avg_4208_wintim_1#4$2")]
+[name="Ksenia"]È stato un maledetto errore…
+[charslot(slot = "m", name = "avg_4208_wintim_1#5$2")]
+[name="Ksenia"]Non lo sapevo… Non avevo idea che avrebbero usato l'“Oka” per queste cose…
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Calmati.;Abbiamo ancora la possibilità di rimediare all'errore.", values="1;2")]
+[Predicate(references="1;2")]
+[stopmusic(fadetime=2)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[delay(time=1)]
+[Background(image="66_g3_miningarea",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[dialog]
+[animtext(id = "at1", name = "group_location_stamp", style="avg_only_heavy", pos = "-400,-200", block = false)]<p=1>Ursus, distretto minerario centrale del lontano nord</>
+[delay(time=3)]
+[animtextclean]
+[delay(time=1)]
+[playMusic(intro="$escape_intro",key="$escape_loop", volume=0.6)]
+[charslot(slot = "m", name = "avg_1037_amiya3_1#1$1")]
+[name="Amiya"]…Il distretto minerario centrale è enorme: le undici miniere che ne fanno parte sono collegate da un sistema di trasporto in superficie.
+[name="Amiya"]In ogni miniera c'è una stazione, e i veicoli portano ciò che esce da ogni fase della lavorazione all'impianto di lavaggio, alla zona di trattamento e ai magazzini.
+[name="Amiya"]Stando alla mappa, questo è il magazzino più grande; accanto c'è il quartiere degli operai, e dietro l'uscita sud della zona mineraria.
+[name="Amiya"]Questa disposizione…
+[charslot(slot = "m", name = "avg_1037_amiya3_1#6$1")]
+[name="Amiya"]Mettere i dormitori dei minatori accanto al magazzino dove si stocca l'Originium non significa fidarsi di loro: significa non tenere minimamente conto del pericolo delle particelle di Originium attivo.
+[charslot(slot = "m", name = "avg_4204_mantra_1#1$1")]
+[name="Mantra"]Amiya.
+[charslot(slot = "m", name = "avg_1037_amiya3_1#1$1")]
+[name="Amiya"]Sì? Ha trovato qualcosa?
+[charslot(slot = "m", name = "avg_4204_mantra_1#1$1")]
+[name="Mantra"]I chip.
+[name="Mantra"]Nella bacheca informativa dell'istituto c'era scritto che a tutti i minatori di qui è stato impiantato un chip di localizzazione. Forse è anche per questo che i vigilanti hanno trovato i minatori che abbiamo incontrato prima.
+[name="Mantra"]Prima di andarsene, i minatori che stiamo seguendo dovevano per forza sbarazzarsi dei chip.
+[charslot(slot = "m", name = "avg_1037_amiya3_1#5$1")]
+[name="Amiya"]Si sono tolti i chip da soli?
+[charslot(slot = "m", name = "avg_4204_mantra_1#1$1")]
+[name="Mantra"](Scuote la testa)
+[charslot(slot = "m", name = "avg_npc_1560_1#1$1")]
+[name="Operatore meticoloso"]Caposquadra, aveva ragione lei! Nel quartiere dei dormitori sud abbiamo trovato bende, pinze emostatiche e altro materiale medico, tutto standard di Rhodes Island.
+[name="Operatore meticoloso"]Sulle bende c'è sangue, e anche sulle pinze. Hanno messo insieme dei telai di letti in ferro per farne un tavolo operatorio improvvisato: forse lì hanno eseguito degli interventi chirurgici.
+[charslot(slot = "m", name = "avg_npc_1966_1#4$1")]
+[name="Eloysius"]Sospetto che in questa zona ci sia stato uno scontro di una certa portata: chi è rimasto ferito avrà avuto bisogno di bendarsi, magari anche di qualche punto di sutura.
+[name="Eloysius"]È normale trovare tracce del genere.
+[charslot(slot = "m", name = "avg_4204_mantra_1#1$1")]
+[name="Mantra"](Scuote la testa)
+[charslot(slot = "m", name = "char_401_elysm_na_1#8")]
+[name="Elysium"]La caposquadra chiede se avete trovato chip di localizzazione estratti.
+[charslot(slot = "m", name = "avg_npc_1966_1#4$1")]
+[name="Eloysius"]Non ne ho visti.
+[charslot(slot = "m", name = "avg_npc_1560_1#1$1")]
+[name="Operatore meticoloso"]No, abbiamo già setacciato tutta l'area.
+[name="Operatore meticoloso"]Come diceva la signorina Eloysius, il magazzino è stato danneggiato sia dentro che fuori: sembra che ci sia stato un combattimento.
+[name="Operatore meticoloso"]Però secondo me non è stato niente di grosso. A meno che le tracce non siano state coperte dalla neve fresca…
+[charslot(slot = "m", name = "avg_4204_mantra_1#1$1")]
+[name="Mantra"](Annuisce)
+[charslot(slot = "m", name = "char_401_elysm_na_1#5")]
+[name="Elysium"]Bene, ottimo lavoro!
+[name="Elysium"]Caposquadra, andiamo a dare un'occhiata?
+[charslot]
+Senza rispondere, la Phidia si dirige dritta verso il magazzino.
+La militare esita un istante, poi segue anche lei il gruppo.
+[PlaySound(key="$d_avg_snowcrwdmarch", volume=1)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[delay(time=1)]
+[Background(image="bg_battlefield",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[charslot(slot = "m", name = "avg_4204_mantra_1#1$1")]
+[name="Mantra"]……
+[charslot(slot = "m", name = "avg_npc_1966_1#4$1")]
+[name="Eloysius"]A quanto pare te ne sei accorta anche tu. A dire il vero, ho detto che lo scontro era di una certa portata proprio perché—
+[charslot(slot = "m", focus = "n")]
+La militare si sposta di lato e fa cenno a Elysium, di fronte a lei, di aiutarla a sollevare il telone impermeabile steso a terra.
+Una sostanza bianca copre forme irregolari nella fossa sottostante: sembra neve, spessa e sporca.
+[charslot]
+[charslot(slot = "m", name = "avg_1037_amiya3_1#7$1")]
+[name="Amiya"]Quest'odore… non sembra neve.
+[charslot(slot = "m", name = "avg_npc_1966_1#3$1")]
+[name="Eloysius"]Esatto, è calce.
+[charslot(slot = "m", name = "avg_1037_amiya3_1#6$1")]
+[name="Amiya"]……
+[charslot(slot = "m", name = "avg_npc_1966_1#4$1")]
+[name="Eloysius"]E sotto la calce ci sono dei cadaveri, signorina Amiya.
+[name="Eloysius"]Prima ho detto ai vostri operatori che questa zona l'avevo già controllata io, così si sono fidati e non l'hanno ricontrollata.
+[name="Eloysius"]Non avevo intenzione di dirvelo…
+[name="Eloysius"]All'inizio volevano bruciare tutti i corpi, ma quando hanno visto che non riuscivano ad accendere un fuoco così grande, si sono arrangiati con quello che avevano: calce viva per coprire l'odore e un telone impermeabile per coprire la fossa.
+[charslot(slot = "m", name = "avg_npc_1966_1#1$1")]
+[name="Eloysius"]Ha funzionato: almeno l'odore del sangue non l'abbiamo sentito, no?
+[charslot(slot = "m", name = "avg_4204_mantra_1#1$1")]
+[name="Mantra"](Scuote la testa)
+[charslot(slot = "m", name = "char_401_elysm_na_1#8")]
+[name="Elysium"]…La caposquadra dice che i morti sono membri del Corpo di vigilanza.
+[charslot(slot = "m", name = "avg_npc_1966_1#1$1")]
+[name="Eloysius"]È presto per dirlo, devo scendere a vedere che razza di poveri disgraziati ci sono là sotto.
+[charslot(slot = "m", name = "avg_1037_amiya3_1#1$1")]
+[name="Amiya"]La… la aiuto io.
+[charslot(slot = "m", name = "avg_npc_1966_1#1$1")]
+[name="Eloysius"]Non serve, basta che dopo qualcuno mi tiri su.
+[dialog]
+[playsound(key="$d_avg_clothmovementsp")]
+[charslot(slot = "m", action="jump",posto = "0,-300",power=50,times=1,duration = 0.5)]
+[charslot(duration=0.5)]
+Eloysius salta giù senza esitare, poggia saldamente i piedi sul bordo della fossa, scosta la calce e comincia a esaminare.
+Afferra la manica di qualcuno, la lascia subito andare, e passa dall'altra parte a controllare gli abiti degli altri.
+[charslot]
+[name="Eloysius"]Bene, qualcuno mi dia una mano.
+[dialog]
+[charslot(slot = "l", name = "avg_4204_mantra_1#1$1")]
+[delay(time=0.5)]
+[charslot(slot = "l",posfrom = "0,0", posto = "0,-30",duration = 0.5)]
+[delay(time=0.6)]
+[playsound(key="$d_avg_clothmovement")]
+[charslot(slot = "l",posfrom = "0,-30", posto = "0,0",duration = 1)]
+[charslot(slot = "r",posfrom = "0,-200", posto = "0,0",duration = 1, name = "avg_npc_1966_1#1$1")]
+[delay(time=1.6)]
+[charslot(slot = "m", focus = "n")]
+Prima che gli altri tendano la mano, Mantra allunga la sua grossa coda, avvolge Eloysius senza sforzo e la rimette a terra.
+[charslot]
+[charslot(slot = "m", name = "avg_npc_1966_1#11$1")]
+[name="Eloysius"]Ehm…
+[charslot(slot = "m", name = "char_401_elysm_na_1#6")]
+[name="Elysium"]A me non ha mai riservato un trattamento del genere!
+[charslot(slot = "m", name = "avg_4204_mantra_1#1$1")]
+[name="Mantra"](Scuote la testa)
+[charslot(slot = "m", name = "char_401_elysm_na_1#10")]
+[name="Elysium"]Va bene non è il momento di parlarne scusa caposquadra.
+[charslot(slot = "m", name = "avg_npc_1966_1#4$1")]
+[name="Eloysius"]In breve. Laggiù ci sono quasi solo cadaveri di membri del Corpo di vigilanza, almeno nei primi due strati.
+[name="Eloysius"]E poi ho trovato questo.
+[charslot(slot = "m", focus = "n")]
+Tutti guardano verso di lei: tra le dita stringe metà di una sottile lamina di cristallo, in gran parte bruciata, ma i circuiti ordinati che vi restano impressi dimostrano che un tempo era un chip.
+[charslot(slot = "m", name = "avg_npc_1966_1#4$1")]
+[name="Eloysius"]Laggiù ce ne sono parecchi, tutti ridotti a metà come questo, o fatti saltare al punto che non ne resta nemmeno metà.
+[charslot(slot = "m", name = "avg_1037_amiya3_1#6$1")]
+[name="Amiya"]…A quanto pare, hanno fatto una scelta difficile.
+[charslot(slot = "m", name = "avg_npc_1966_1#1$1")]
+[name="Eloysius"]Detta così, sembra proprio un eufemismo, eh.
+[charslot(slot = "m", name = "avg_4204_mantra_1#1$1")]
+[name="Mantra"](Scuote la testa)
+[charslot(slot = "m", name = "char_401_elysm_na_1#8")]
+[name="Elysium"]La caposquadra dice che probabilmente i minatori hanno usato i chip estratti per attirare qui i vigilanti, e poi li hanno fatti fuori tutti in una volta.
+[name="Elysium"]Del resto, solo dopo essersi sbarazzati degli inseguitori potevano avere più tempo per estrarre i chip a tutti.
+[charslot(slot = "m", name = "avg_npc_1966_1#10$1")]
+[name="Eloysius"]Una tale capacità d'azione, una tale organizzazione… altro che minatori qualunque.
+[name="Eloysius"]Il loro capo dev'essere qualcuno con notevoli capacità militari… oppure qualcos'altro.
+[charslot(slot = "m", name = "avg_1037_amiya3_1#10$1")]
+[name="Amiya"]Qualcos'altro…?
+[charslot(slot = "m", name = "avg_npc_1966_1#4$1")]
+[name="Eloysius"]Una storia popolare di Ursus: “Il grande folle santo scende tra chi soffre e lo guida fuori dalla disperazione”… Dicevo per scherzo, non farci caso.
+[charslot(slot = "m", name = "avg_4204_mantra_1#3$1")]
+[name="Mantra"]……
+[charslot(slot = "m", name = "avg_npc_1966_1#5$1")]
+[name="Eloysius"]Ma dobbiamo trovare questi minatori prima che le loro azioni diventino ancora più radicali.
+[name="Eloysius"]Del resto, oggi sono i vigilanti, domani potrebbe essere la Gendarmeria, e poi… magari la Guardia Imperiale.
+[charslot(slot = "m", name = "avg_1037_amiya3_1#6$1")]
+[name="Amiya"]…Dobbiamo impedire che le cose prendano una piega ancora peggiore.
+[dialog]
+[charslot(slot = "m", name = "avg_4204_mantra_1#1$1")]
+[delay(time=1)]
+[playsound(key="$d_avg_snowbootwalk")]
+[charslot(slot = "m",posfrom = "0,0", posto = "-200,0",duration = 1)]
+[delay(time=0.5)]
+[charslot(duration=1)]
+[delay(time=1)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[delay(time=1)]
+[Background(image="66_g3_miningarea",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[charslot(slot = "m", name = "avg_1037_amiya3_1#1$1")]
+[name="Amiya"]Signora Mantra… cosa sta cercando?
+[charslot]
+Mantra scruta l'ambiente circostante con espressione grave e, dopo un lungo silenzio, la sua voce risuona nella mente di Amiya.
+[charslot(slot = "m", name = "avg_4204_mantra_1#1$1")]
+[name="Mantra"]Le parole di quella giovane della Guardia dell'Impero mi hanno fatto venire in mente una cosa.
+[name="Mantra"]“Folle santo”.
+[charslot(slot = "m", name = "avg_1037_amiya3_1#7$1")]
+[name="Amiya"]Mi pare… di aver visto questa parola nei documenti della dottoressa Kal'tsit, aveva a che fare con gli studi di Ursus sui demoni…
+[charslot(slot = "m", name = "avg_4204_mantra_1#1$1")]
+[name="Mantra"]Molto tempo fa, anch'io misi piede sulle terre di Ursus.
+[name="Mantra"]Per una serie di imprevisti, fui scambiata per una folle santa.
+[name="Mantra"]Fu allora che venni a sapere di questo segreto di Ursus, di cui non c'è traccia neppure nelle biblioteche della Città d'Oro di Sargon.
+[name="Mantra"]La gente di Ursus venera i folli santi: crede che incarnino un amore che va oltre il mondo terreno e la sofferenza, ed è per questo che i folli santi hanno il potere di soggiogare gli animi.
+[charslot(slot = "m", name = "avg_1037_amiya3_1#5$1")]
+[name="Amiya"]Lei sospetta che quello che sta succedendo nella zona mineraria abbia a che fare con un folle santo? Ma il folle santo non dovrebbe vivere ritirato a Grypherburg…?
+[charslot(slot = "m", name = "avg_4204_mantra_1#1$1")]
+[name="Mantra"]È solo un'intuizione. Tutto quello che è successo qui ha qualcosa di inquietante che mi è familiare.
+[charslot]
+Amiya segue lo sguardo di Mantra e si guarda intorno, ma non nota nulla di strano.
+[charslot(slot = "m", name = "avg_4204_mantra_1#1$1")]
+[name="Mantra"]……
+[name="Mantra"]Forse mi preoccupo troppo. Però c'è anche una buona notizia inaspettata.
+[name="Mantra"]Qui vicino c'è un segnalatore lasciato da Raidian.
+[charslot(slot = "m", name = "avg_1037_amiya3_1#8$1")]
+[name="Amiya"]Notizie di Raidian? Che bello!
+[name="Amiya"]Quindi è così che lei e Raidian comunicate—
+[charslot(slot = "m", name = "avg_4204_mantra_1#1$1")]
+[name="Mantra"](Annuisce)
+[name="Mantra"]Ai tempi di Babel, Raidian fu la mia prima addetta alle comunicazioni.
+[name="Mantra"]Ma il suo talento andava ben oltre: diventata operatrice d'élite, ebbe una squadra tutta sua.
+[charslot(slot = "m", name = "avg_1037_amiya3_1#8$1")]
+[name="Amiya"]Ho anche sentito dire che, prima che arrivasse Raidian, a Rhodes Island in tanti avevano paura di lei, signora Mantra…
+[charslot(slot = "m", name = "avg_4204_mantra_1#8$1")]
+[name="Mantra"]Talvolta.
+[name="Mantra"]Alcuni colleghi parlano più in fretta di quanto pensino, e non è sempre piacevole averci a che fare; io, guarda caso, non sono brava a “spiegarmi”.
+[name="Mantra"]Così, nella saletta ristoro di Rhodes Island, a poco a poco cominciò a circolare la mia “cattiva fama”.
+[name="Mantra"]Un paio di intrusioni mentali senza preavviso durante missioni d'emergenza, qualche storia gonfiata di bocca in bocca, ed ecco che diventai la strega capace di infilare le mani nella testa della gente per rimestarci dentro.
+[charslot(slot = "m", name = "avg_1037_amiya3_1#5$1")]
+[name="Amiya"]Ah! Questa la conosco, era in una delle storie che mi raccontava la signorina Theresa… Credevo che fosse una leggenda dei Sarkaz.
+[charslot(slot = "m", name = "avg_4204_mantra_1#1$1")]
+[name="Mantra"]Forse quella che hai sentito era davvero una leggenda dei Sarkaz, e la Presidente voleva solo difendermi.
+[name="Mantra"]Quando Raidian entrò a Babel, fu anche lei tra quelli che difesero il mio nome.
+[name="Mantra"]E ora… a farlo sono Elysium, e tu.
+[charslot(slot = "m", name = "avg_1037_amiya3_1#8$1")]
+[name="Amiya"]È il minimo che possiamo fare!
+[charslot(slot = "m", name = "avg_4204_mantra_1#8$1")]
+[name="Mantra"](Annuisce)
+[charslot(slot = "m", name = "avg_4204_mantra_1#1$1")]
+[name="Mantra"]Proprio come pensavo.
+[name="Mantra"]Trovato.
+[charslot(duration=1)]
+Mantra allunga la mano, toglie un po' di neve dalla base della torre del segnale e accarezza lentamente, avanti e indietro, il simbolo che affiora.
+Percepisce le deboli oscillazioni del segnale elettrico che vi è rimasto impresso, e alcune parole le affiorano a poco a poco nella mente.
+[dialog]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=1, block=true)]
+[Sticker(id="st1", text="“Confine Ursus-Kazimierz”", x=300,y=320, alignment="center", size=24, delay=0.001,block = false, width=700,duration=1)]
+[Sticker(id="st2", text="“Reunion”",x=300,y=360, alignment="center", size=24, delay=0.001, width=700,block = true,duration=1)]
+[Sticker(id="st1",duration=1)]
+[Sticker(id="st2",duration=1)]
+[delay(time=1)]
+[Dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[delay(time=1)]
+[Background(image="bg_battlefield",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[animtext(id = "at1", name = "group_location_stamp", style="avg_both", pos = "-400,-200", block = false)]<p=1>Ursus, distretto minerario centrale del lontano nord</><p=2>Tre giorni prima</>
+[delay(time=3)]
+[animtextclean]
+[delay(time=1)]
+[playMusic(intro="$distressed_intro",key="$distressed_loop", volume=0.6)]
+[name="Minatore ferito"]Lo sa, dottore?!
+[name="Minatore ferito"]Le abbiamo battute, quelle bestie dei vigilanti!
+[charslot(slot = "m", name = "avg_npc_501_1#1$1")]
+[name="Operatore medico di Rhodes Island"]La prego, si calmi, non si muova! Anche le sue ferite sono gravi!
+[charslot]
+[name="Minatore ferito"]Ah ah! Non è niente! Se mi porto nella tomba qualcuna di quelle bestie, ne sarà valsa la pena.
+[name="Minatore ferito"]Come faccio a calmarmi?
+[name="Minatore ferito"]Non l'avrei mai immaginato… e nemmeno quei vigilanti tutti superbi l'avrebbero mai immaginato: che sarebbe arrivato il giorno in cui avrebbero dovuto chinare la testa davanti agli infetti!
+[name="Minatore ferito"]Quello voleva pure implorare pietà, ma per fortuna gli ho spaccato la testa prima!
+[name="Minatore ferito"]Rankin aveva ragione, nessuno può starci sulla testa per sempre! Li butteremo giù uno a uno, quei signori che se ne stanno lassù, e gli faremo assaggiare cosa vuol dire essere calpestati!
+[charslot(slot = "m", name = "avg_npc_501_1#1$1")]
+[name="Operatore medico di Rhodes Island"]Però…
+[name="Operatore medico di Rhodes Island"]Ah…
+[stopmusic(fadetime=2)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[playMusic(key="$darkness_03_loop", volume=0.6)]
+[charslot(slot = "m", name = "avg_npc_1967_1#1$1",duration=1)]
+[delay(time=1.5)]
+[name="Nikto"]Rankin, abbiamo controllato tutto.
+[name="Nikto"]In tutto sono dieci motrici militari medie di Ursus, con poca energia rimasta: se saliamo tutti, al massimo ci porteranno a duecento chilometri da qui.
+[name="Nikto"]Oltre ad armi e munizioni, abbiamo trovato un po' di cibo e d'acqua, non molto, ma niente medicine…
+[charslot(slot = "m", name = "avg_npc_1963_1#1$1")]
+[name="Rankin"]È già un buon bottino.
+[charslot(slot = "m", name = "avg_npc_1967_1#3$1")]
+[name="Nikto"]Non credo che valesse un prezzo del genere…
+[charslot(slot = "m", name = "avg_npc_1967_1#1$1")]
+[name="Nikto"]Ah, a proposito: abbiamo trovato un container con la serratura protetta da una cifratura in più… serve un codice di identificazione.
+[charslot(slot = "m", name = "avg_npc_1963_1#1$1")]
+[name="Rankin"]Hmph… qualcuno vuole dirmi che altri segreti nascondete qui?
+[name="Rankin"]Ve ne andavate ancora in giro per la miniera a quest'ora: non venitemi a dire che stavate solo facendo la ronda per ammazzare il tempo.
+[dialog]
+[charslot]
+[charslot(slot = "m", name = "avg_npc_082",duration=0.5)]
+[delay(time=1)]
+[name="Vigilante spaventato"]Non lo so…
+[name="Vigilante spaventato"]Io guido e basta: vado dove mi dice il capo, non sono diverso da una bestia da soma che tira il carro!
+[dialog]
+[charslot(slot = "m", name = "avg_npc_1963_1#10$1")]
+[PlaySound(key="$d_avg_swordexsheath")]
+[delay(time=1)]
+[name="Rankin"]Il codice, o la tua vita.
+[CameraShake(duration=0.3, xstrength=15, ystrength=15, vibrato=20, randomness=90, fadeout=true, block=false)]
+[charslot(slot = "m", name = "avg_npc_082")]
+[name="Vigilante spaventato"]Non lo so! Non lo so davvero!
+[name="Vigilante spaventato"]Perché la merce non scappi, il codice non ce lo danno mai! Può aprirlo solo l'addetto al ritiro della merce alla stazione!
+[charslot(slot = "m", name = "avg_npc_1963_1#10$1")]
+[name="Rankin"]“Perché la merce non scappi”, che vuol dire? Che razza di merce scappa da sola?
+[charslot(slot = "m", name = "avg_npc_082")]
+[name="Vigilante spaventato"]——！
+[CameraShake(duration=0.3, xstrength=25, ystrength=25, vibrato=30, randomness=90, fadeout=true, block=false)]
+[charslot(slot = "m", name = "avg_npc_1963_1#5$1")]
+[name="Rankin"]Rispondimi: cosa c'è dentro questo container?!
+[charslot(slot = "m", name = "avg_npc_082")]
+[name="Vigilante spaventato"]Io…
+[charslot(slot = "m", name = "avg_npc_1963_1#1$1")]
+[name="Rankin"]……
+[name="Rankin"]Nikto, dammi un esplosivo.
+[charslot(slot = "m", name = "avg_npc_1967_1#4$1")]
+[name="Nikto"]Rankin, che vuoi fa—
+[charslot(slot = "m", name = "avg_npc_1963_1#10$1")]
+[name="Rankin"]Fai come ti dico!
+[charslot(slot = "m", name = "avg_npc_1967_1#6$1")]
+[name="Nikto"]……
+[charslot]
+Rankin applica una piccola bomba di Originium alla serratura del container del veicolo: un gesto semplicissimo, ma il respiro affannato quasi gli fa sbagliare.
+[dialog]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_gen_explo_n")]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[delay(time=1)]
+[charslot(slot = "m", name = "avg_npc_1963_1#1$1")]
+[name="Rankin"]……
+[charslot(slot = "m", name = "avg_npc_082")]
+[name="Vigilante spaventato"]Ah…
+[dialog]
+[PlaySound(key="$d_avg_open_glasscabinet")]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[charslot]
+La porta del container cade lentamente.
+Solo allora Rankin vede che nel container, una decina di metri quadrati, sono stipate ben trenta o quaranta persone: tutte, nessuna esclusa, hanno smesso di respirare da tempo.
+Alcune sono rimaste nella posa di chi si dibatte; i cristalli di Originium sulla loro pelle si sono conficcati nei corpi di chi stava accanto, e le ferite sono un ammasso informe… Non c'è dubbio: quando le hanno caricate sul veicolo, erano ancora vive.
+Rankin non riesce più a capire cosa li abbia uccisi, e non vuole più pensarci…
+[dialog]
+[charslot(slot = "m", name = "avg_npc_1963_1#1$1")]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=2, block=true)]
+[name="Rankin"]…Lo sapevi?
+[charslot(slot = "m", name = "avg_npc_082")]
+[name="Vigilante spaventato"]Io non lo s—
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[charslot(slot = "m", name = "avg_npc_1963_1#5$1")]
+[name="Rankin"]Non fare il finto tonto, cazzo!!
+[name="Rankin"]Chi… chi vi ha ordinato di fare una cosa del genere?!
+[charslot(slot = "m", name = "avg_npc_082")]
+[name="Vigilante spaventato"]Il responsabile della zona mineraria… no, la granduchessa! È stata la granduchessa a costringerci!
+[name="Vigilante spaventato"]A lei importa se i minatori della zona vivono o muoiono: se in una miniera il numero dei minatori cala, il responsabile della miniera viene punito!
+[name="Vigilante spaventato"]Quando i minatori scappano, ogni miniera deve trovare il modo di coprire i vuoti: comprano qualche infetto… a volte vanno bene anche i non infetti, ma costano di più.
+[name="Vigilante spaventato"]Ma io non c'entro niente con tutto questo! Vede, i veri cattivi li ha già uccisi lei!
+[name="Vigilante spaventato"]Io sono solo un autista che trasporta la merce, devo obbedire agli ordini di chi sta sopra: in questo, che differenza c'è tra noi…
+[name="Vigilante spaventato"]Signor infetto, abbia pietà, mi lasci andare: le giuro che non tornerò più nel Corpo di vigilanza, faccia conto che io sia già morto—
+[charslot(slot = "m", name = "avg_npc_1963_1#3$1")]
+[name="Rankin"]……
+[charslot(slot = "m", name = "avg_npc_1963_1#1$1")]
+[name="Rankin"]No, noi non siamo uguali.
+[charslot(slot = "m", name = "avg_npc_1963_1#10$1")]
+[name="Rankin"]Qui nessuno è diventato infetto per sua scelta… Ma tu una scelta l'avevi: potevi scegliere di non stare dalla parte di quei boia.
+[name="Rankin"]Non ho nessun motivo per perdonarti.
+[dialog]
+[charslot]
+[PlaySound(key="$d_avg_snowbootwalk")]
+[charslot(slot = "m", name = "avg_npc_1971_1#1$1",duration=1)]
+[delay(time=2)]
+[name="Hawley"]Rankin, abbiamo sistemato il cibo che abbiamo raccolto.
+[name="Hawley"]Questi vigilanti mangiavano davvero bene, stasera possiamo—
+[charslot(slot = "m", name = "avg_npc_082")]
+[name="Vigilante spaventato"]…Padre?
+[charslot(slot = "m", name = "avg_npc_1963_1#6$1")]
+[name="Rankin"]…Cosa?
+[charslot(slot = "m", name = "avg_npc_1971_1#8$1")]
+[name="Hawley"]…Ah…
+[charslot(slot = "m", name = "avg_npc_082")]
+[name="Vigilante spaventato"]Padre? È davvero lei?
+[name="Vigilante spaventato"]Che fortuna, la prego, lo spieghi a questo signore! Gli dica che non sono una persona cattiva… Mio padre è un infetto, come potrei mai essere nemico degli infetti?
+[charslot(slot = "m", name = "avg_npc_1971_1#1$1")]
+[name="Hawley"]Ganea… ma tu non eri… andato a Grypherburg…
+[charslot(slot = "m", name = "avg_npc_082")]
+[name="Vigilante spaventato"]Ci sono andato! Ci sono andato davvero, non le ho mentito!
+[name="Vigilante spaventato"]Ma anche a Grypherburg per vivere ci vogliono soldi! Non esiste un posto dove pane e idromele si trovano per terra… fare l'autista per i signori militari era l'unica strada che avevo.
+[name="Vigilante spaventato"]Padre… la prego, mi salvi… non lo farò mai più…
+[charslot(slot = "m", name = "avg_npc_1963_1#1$1")]
+[name="Rankin"]……
+[name="Rankin"]Hawley…
+[charslot(slot = "m", focus = "n")]
+Rankin fissa in silenzio il vecchio minatore, che sembra non aver ancora capito la situazione, poi gira la testa e gli fa cenno di guardare il container sul veicolo lì accanto.
+[charslot(slot = "m", name = "avg_npc_1963_1#10$1")]
+[name="Rankin"]Non cercherò di redimerlo, e tanto meno di lasciarlo andare.
+[name="Rankin"]Se è davvero tuo figlio…
+[dialog]
+[PlaySound(key="$d_avg_metalcollar")]
+[delay(time=1)]
+[PlaySound(key="$d_avg_snowbootwalk")]
+[charslot(slot = "m",posfrom = "0,0", posto = "200,0",duration = 1,afrom=1,ato=0)]
+[delay(time=2)]
+[charslot]
+Rankin getta a terra il coltello che ha in mano, si volta e si allontana.
+[dialog]
+[charslot(slot = "m", name = "avg_npc_1971_1#1$1")]
+[name="Hawley"]…Ah…
+[charslot(slot ="m", action="shake", power=5, times=30, duration=0.3)]
+[name="Hawley"]No… non può essere…
+[charslot(slot ="m", action="shake", power=10, times=50, duration=0.3)]
+[name="Hawley"]Questo non è mio figlio… questo non è mio figlio, vero?
+[charslot(slot = "m", name = "avg_npc_082")]
+[name="Vigilante spaventato"]Padre…?
+[charslot]
+Nonostante il freddo del tardo autunno, i corpi nel container emanano già un odore nauseabondo.
+Lo sguardo del vecchio minatore va avanti e indietro tra le membra contorte e indistinte in fondo al container e il giovane alto che ha davanti…
+Alla fine, si limita a scuotere la testa più e più volte, come se non potesse crederci.
+[charslot(slot = "m", name = "avg_npc_1971_1#7$1")]
+[name="Hawley"]Mio figlio non sarebbe così… non direbbe cose del genere, e non farebbe una cosa così infame.
+[charslot(slot = "m", name = "avg_npc_1971_1#4$1")]
+[name="Hawley"]Tu sei solo un… maledetto farabutto…
+[charslot(slot = "m", name = "avg_npc_1971_1#5$1")]
+[name="Hawley"]Perché… perché porti la faccia di mio figlio come una maschera? Perché vivi nel suo corpo?!
+[charslot]
+[CameraShake(duration=0.3, xstrength=20, ystrength=20, vibrato=15, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$bodyfalldown2")]
+Il vecchio minatore, fino a un attimo prima tremante, si scatena all'improvviso e scaraventa a terra l'uomo inginocchiato davanti a lui.
+[dialog]
+[PlaySound(key="$d_avg_punch")]
+[CameraShake(duration=0.2, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=true)]
+[PlaySound(key="$fightgeneral",channel="2")]
+[CameraShake(duration=0.2, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true)]
+Gli si avventa contro, lo strattona e lo picchia con una violenza furiosa, come se volesse strappare qualcosa fuori da quel corpo.
+L'uomo a terra non ha la forza di reagire.
+[charslot(slot = "m", name = "avg_npc_1971_1#5$1")]
+[name="Hawley"]Chi sei? Chi diavolo sei?!
+[CameraShake(duration=0.3, xstrength=20, ystrength=20, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Hawley"]Povero Ganea, la sua anima poteva ancora salvarsi… non doveva andare così! È tutta… tutta colpa tua, essere mostruoso, se ora lui non ha davvero più un posto dove andare!
+[multiline(name="Hawley")]Muori—
+[PlaySound(key="$fightgeneral",channel="3")]
+[Blocker(a=0.2, r=1,g=0, b=0, fadetime=0.3)]
+[CameraShake(duration=0.5, xstrength=20, ystrength=20, vibrato=30, randomness=90, fadeout=true, block=false)]
+[multiline(name="Hawley")]Muori, muori, muoriii!!!
+[Dialog]
+[PlaySound(key="$fightgeneral",channel="4")]
+[CameraShake(duration=0.3, xstrength=20, ystrength=20, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=2)]
+[hidecgitem]
+[Image]
+[charslot] 

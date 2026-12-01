@@ -1,0 +1,690 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[Background(image="66_g3_miningarea",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=2)]
+[dialog]
+[animtext(id = "at1", name = "group_location_stamp", style="avg_only_heavy", pos = "-400,-200", block = false)]<p=1>Ursus, distretto minerario centrale del lontano nord</>
+[delay(time=3)]
+[animtextclean]
+[delay(time=1)]
+[playMusic(intro="$warm_intro",key="$warm_loop", volume=0.6)]
+[PlaySound(key="$d_avg_walkfast")]
+[charslot(slot="m",name="avg_4179_monstr_1#5$1",duration=0.8,posfrom = "-200,0", posto = "0,0")]
+[delay(time=1.2)]
+[name="Mon3tr"]……
+[dialog]
+[PlaySound(key="$d_avg_walkfast")]
+[charslot(slot="m",duration=1,posfrom = "0,0", posto = "200,0")]
+[charslot(duration=1)]
+[delay(time=2.5)]
+[PlaySound(key="$d_gen_walk_n")]
+[charslot(slot="m",name="avg_4208_wintim_1#8$1",duration=1)]
+[delay(time=2)]
+[name="Ksenia"]……
+[charslot(slot="m",name="avg_4208_wintim_1#2$1")]
+[name="Ksenia"]……
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Vuoi fare una pausa?", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_4208_wintim_1#6$1")]
+[name="Ksenia"]Eh? No… non serve.
+[charslot(slot="m",name="avg_4208_wintim_1#7$1")]
+[name="Ksenia"]È solo che…
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Se hai ancora dei dubbi…; Possiamo anche cercarlo per conto nostro.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_4208_wintim_1#1$1")]
+[name="Ksenia"](Scuote la testa)
+[name="Ksenia"]Farvi da guida è stata una mia scelta, e poi anch'io voglio davvero sapere la verità sull'“Oka”. Non ho nessun dubbio.
+[name="Ksenia"]Anche se un giorno risalissero a me, al massimo mi manderebbero in esilio…
+[dialog]
+[charslot]
+[PlaySound(key="$d_avg_walkfast")]
+[charslot(slot="m",name="avg_4179_monstr_1#1$1",duration=0.8,posfrom = "200,0", posto = "0,0")]
+[delay(time=1.2)]
+[name="Mon3tr"]Dottore, la strada davanti a noi dovrebbe essere sicura: non rilevo la presenza di nessun altro—
+[charslot(slot="m",name="avg_4179_monstr_1#8$1")]
+[name="Mon3tr"]Eh?
+[charslot(slot = "m", focus = "n")]
+Lo sguardo di Ksenia scivola su Mon3tr, poi si distoglie subito, rigido.
+Ti accorgi che per tutto il tragitto la ricercatrice ha seguito Mon3tr in silenzio, lanciandole ogni tanto un'occhiata; e ora se n'è accorta perfino Mon3tr.
+[charslot(slot="m",name="avg_4179_monstr_1#8$1")]
+[name="Mon3tr"]Ksenia, continui a guardarmi di nascosto… Ho qualcosa di strano?
+[charslot(slot="m",name="avg_4208_wintim_1#6$1")]
+[name="Ksenia"]Cosa? No, no!
+[charslot(slot="m",name="avg_4208_wintim_1#3$1")]
+[name="Ksenia"]…È solo che, guardandoti, mi sono tornate in mente cose di tanto tempo fa.
+[charslot(slot="m",name="avg_4179_monstr_1#1$1")]
+[name="Mon3tr"]Che cose?
+[charslot(slot="m",name="avg_4208_wintim_1#1$1")]
+[name="Ksenia"]Vedi… il problema è che non riesco nemmeno a ricordarle del tutto.
+[charslot(slot="m",name="avg_4208_wintim_1#2$1")]
+[name="Ksenia"]Sono ricordi troppo lontani, ormai così sbiaditi che non si leggono più, come un foglio inzuppato d'acqua e d'olio, con la scrittura sciolta in un'unica macchia…
+[charslot(slot="m",name="avg_4208_wintim_1#1$1")]
+[name="Ksenia"]Però forse… posso farti qualche domanda?
+[charslot(slot="m",name="avg_4179_monstr_1#10$1")]
+[name="Mon3tr"]Certo! Anche se non so se riuscirò a rispondere.
+[charslot(slot="m",name="avg_4208_wintim_1#1$1")]
+[name="Ksenia"]Hai detto che ti chiami Mon3tr, giusto?
+[charslot(slot="m",name="avg_4179_monstr_1#10$1")]
+[name="Mon3tr"]Sì, è il mio nome.
+[charslot(slot="m",name="avg_4208_wintim_1#3$1")]
+[name="Ksenia"]Mon3tr……Mon3tr。
+[charslot(slot = "m", focus = "n")]
+Ksenia si rigira piano tra le labbra quel nome sconosciuto.
+[charslot(slot="m",name="avg_4208_wintim_1#1$1")]
+[name="Ksenia"]Signorina Mon3tr, tu—
+[name="Ksenia"]Non hai freddo…?
+[charslot(slot="m",name="avg_4179_monstr_1#5$1")]
+[name="Mon3tr"]Eh?
+[charslot(slot="m",name="avg_4208_wintim_1#6$1")]
+[name="Ksenia"]Voglio dire… intendo che sei vestita molto leggera.
+[charslot(slot="m",name="avg_4208_wintim_1#9$1")]
+[name="Ksenia"]Se ti serve, posso darti il mio cappotto: almeno ti ripara un po' dal vento finché non entriamo in miniera.
+[name="Ksenia"]…Solo che è un po' vecchio—
+[charslot(slot="m",name="avg_4179_monstr_1#8$1")]
+[name="Mon3tr"]Oh, oh! Ho capito, non serve!
+[charslot(slot="m",name="avg_4179_monstr_1#11$1")]
+[name="Mon3tr"]Sei la prima persona che mi fa una domanda del genere, per questo non ho reagito subito. Ma davvero, non ho freddo!
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="(Fare di no con la testa a Mon3tr); (Fare un cenno d'assenso a Ksenia)", values="1;2")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_4179_monstr_1#10$1")]
+[name="Mon3tr"]Sì, non ho freddo, ma grazie del pensiero!
+[name="Mon3tr"]Dottore, volevi dire qualcosa?
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Niente. Continuate pure.", values="1")]
+[Predicate(references="1")]
+[Predicate(references="2")]
+[charslot(slot="m",name="avg_4208_wintim_1#9$1")]
+[name="Ksenia"]Ah, bene… allora meglio così.
+[name="Ksenia"]Forse sei una di quelle ragazzine che non patiscono il freddo. Hai un fisico robusto.
+[charslot(slot="m",name="avg_4179_monstr_1#11$1")]
+[name="Mon3tr"]Sì! Sono fortissima!
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_4179_monstr_1#10$1")]
+[name="Mon3tr"]Non preoccuparti, Ksenia, puoi fidarti di noi.
+[name="Mon3tr"]Abbiamo ancora un bel pezzo di strada da fare insieme: se hai qualche domanda, chiedi pure a me.
+[charslot(slot="m",name="avg_4208_wintim_1#9$1")]
+[name="Ksenia"]Mh…
+[name="Ksenia"]Prima avete detto di lavorare con la direttrice Kal'tsit…
+[name="Ksenia"]La direttrice Kal'tsit… adesso come sta?
+[charslot(slot="m",name="avg_4179_monstr_1#9$1")]
+[name="Mon3tr"]Ah…
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="……; ……", values="1;2")]
+[Predicate(references="1;2")]
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Conoscevi bene Kal'tsit?", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_4208_wintim_1#3$1")]
+[name="Ksenia"]Credo… forse non si può dire che la conoscessi bene.
+[name="Ksenia"]All'epoca partecipavo alla ricerca solo come assistente del professor Ilia, e non avevo molte occasioni di trattare direttamente con la direttrice Kal'tsit.
+[name="Ksenia"]Perciò ricordo solo qualche…
+[stopmusic(fadetime=2)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[CameraEffect(effect="Grayscale", fadetime=0, keep=true, initamount=0, amount=0.7, block=true)]
+[Background(image="bg_graduate",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[name="Ilia"]Ksenia! Ksenia!
+[dialog]
+[PlaySound(key="$d_avg_walkfast",volume=1)]
+[delay(time=1)]
+[playMusic(key="$calm_loop", volume=0.6)]
+[name="Ksenia"]Professore, sono qui… sono qui!
+[name="Ilia"]Perché i dati dell'esperimento di stamattina non sono ancora sulla mia scrivania?
+[name="Ksenia"]Mi scusi, professore, vado subito a prenderli!
+[name="Ilia"]Quante volte devo ripeterlo? Se vuoi far parte del progetto, devi stare al suo passo. Se mi servisse solo un'assistente che ricopia su un foglio i numeri degli strumenti, potrebbe farlo anche mia figlia di tre anni.
+[name="Ilia"]E poi, cos'è questa roba scritta su questi fogli? Formule di conversione energetica?
+[name="Ilia"]Ksenia, credo che dovresti prima fare bene il tuo lavoro, e solo dopo metterti a provare altro.
+[dialog]
+[PlaySound(key="$d_avg_paperball_roll",volume=1)]
+[CameraShake(duration=0.2, xstrength=5, ystrength=5, vibrato=10, randomness=90, fadeout=true, block=false)]
+[delay(time=1.5)]
+[PlaySound(key="$d_gen_walk_n",volume=0.7)]
+[charslot(slot="m",name="avg_003_kalts_1#1$1",duration=1)]
+[delay(time=2)]
+[name="Kal'tsit"]Che cos'è questo?
+[charslot(slot = "m", focus = "n")]
+[name="Ilia"]Ah, niente per cui valga la pena sprecare il suo tempo, direttrice Kal'tsit.
+[name="Ilia"]Dopotutto Ksenia è ancora una giovane studentessa: le serve un po' di tempo per prendere confidenza con il progetto. Se ci sono stati errori, la responsabilità è mia…
+[charslot(slot="m",name="avg_003_kalts_1#1$1")]
+[name="Kal'tsit"]Questa formula l'hai ricavata tu?
+[charslot(slot = "m", focus = "n")]
+[name="Ksenia"]……
+[name="Ksenia"]Sì…
+[charslot(slot="m",name="avg_003_kalts_1#1$1")]
+[name="Kal'tsit"]Un modello teorico molto creativo, e la logica della deduzione non fa una piega. Se questa formula fosse valida, otterremmo un sistema di alimentazione con un rendimento di conversione altissimo.
+[name="Kal'tsit"]Però questi dati non sembrano tenere conto della perdita di energia cinetica: la loro validità resta da verificare.
+[charslot(slot = "m", focus = "n")]
+[name="Ilia"]Ci mancava questa…
+[name="Ksenia"]Mi… mi scusi, direttrice Kal'tsit.
+[charslot(slot="m",name="avg_003_kalts_1#1$1")]
+[name="Kal'tsit"]Non serve scusarsi. Volevi solo partecipare attivamente, no?
+[name="Kal'tsit"]Alla prossima relazione puoi venire ad ascoltare anche tu.
+[charslot(slot = "m", focus = "n")]
+[name="Ksenia"]Da-davvero…?
+[charslot(slot="m",name="avg_003_kalts_1#1$1")]
+[name="Kal'tsit"]E non essere così severo, Ilia. La voglia di scoprire dei giovani è preziosa: dovresti incoraggiarla, nella giusta misura.
+[charslot(slot="m",name="avg_003_kalts_1#11$1")]
+[name="Kal'tsit"]Quando avevi la sua età, hai commesso errori ben più assurdi di questo.
+[charslot(slot = "m", focus = "n")]
+[name="Ilia"]Va bene, ha ragione lei.
+[dialog]
+[charslot(slot="m",name="avg_003_kalts_1#11$1")]
+[PlaySound(key="$d_gen_walk_n",volume=0.7)]
+[charslot(slot = "m", posfrom = "0,0", posto = "-150,0",duration = 1)]
+[charslot(duration=1)]
+[delay(time=2.5)]
+[name="Ksenia"]Gra… grazie…
+[stopmusic(fadetime=2)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[CameraEffect(effect="Grayscale", fadetime=0, amount=0, block=true)]
+[charslot(slot="m",name="avg_4208_wintim_1#3$1")]
+[Background(image="66_g3_miningarea",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[playMusic(intro="$warm_intro",key="$warm_loop", volume=0.6)]
+[charslot(slot="m",name="avg_4208_wintim_1#1$1")]
+[name="Ksenia"]La direttrice Kal'tsit… per un periodo è stata davvero lei ad accendere i miei ideali.
+[name="Ksenia"]Come molti di quelli che erano lì, speravo con tutta me stessa che questa ricerca sul Sarcofago portasse, alla fine, a una forma di energia pulita, del tutto nuova e accessibile a tutti.
+[name="Ksenia"]Così i minatori sarebbero stati liberati dal lavoro pericoloso nelle miniere, e gli infetti non avrebbero più dovuto bruciare la propria vita come combustibile per far muovere quel colosso deforme che è Ursus.
+[charslot(slot="m",name="avg_4208_wintim_1#7$1")]
+[name="Ksenia"]Com'ero ingenua allora: non mi era mai passato per la testa che… anche il carattere di una nazione, come quello di una persona, si forma per delle ragioni, e non è qualcosa che si possa scuotere o cambiare tanto facilmente.
+[charslot(slot="m",name="avg_4208_wintim_1#10$1")]
+[name="Ksenia"]In ogni caso, dopo quell'incidente, sentire di nuovo il nome della direttrice Kal'tsit mi ha resa davvero felice.
+[charslot(slot="m",name="avg_4208_wintim_1#3$1")]
+[name="Ksenia"]Mi chiedevo se almeno io potessi… se potessi…
+[charslot(slot="m",name="avg_4208_wintim_1#9$1")]
+[name="Ksenia"]…rivederla?
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Ksenia, a questo proposito…", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_4208_wintim_1#8$1")]
+[name="Ksenia"]Scusate! Se questa richiesta vi mette in difficoltà, fate come se non avessi detto niente.
+[name="Ksenia"]Pensavo solo che, da come parlate e da come vi presentate, aveste a che fare con la direttrice: magari la conoscete, sapete dove si trova, o almeno se sta bene.
+[name="Ksenia"]Ma probabilmente non ho nemmeno il diritto di saperlo…
+[charslot(slot="m",name="avg_4179_monstr_1#2$1")]
+[name="Mon3tr"]Ksenia.
+[charslot(slot="m",name="avg_4208_wintim_1#7$1")]
+[name="Ksenia"]Mh?
+[charslot(slot="m",name="avg_4179_monstr_1#2$1")]
+[name="Mon3tr"]Rivedrai Kal'tsit. Sicuramente.
+[charslot(slot="m",name="avg_4208_wintim_1#6$1")]
+[name="Ksenia"]Ah, quindi lei è davvero ancora…
+[charslot(slot="m",name="avg_4208_wintim_1#9$1")]
+[name="Ksenia"]Che bello.
+[charslot(slot="m",name="avg_4179_monstr_1#2$1")]
+[name="Mon3tr"]Comunque vada, rivedremo Kal'tsit. Vero, Dottore?
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="…Esatto.", values="1")]
+[Predicate(references="1")]
+[charslot]
+[charslot(slot="m",name="avg_4208_wintim_1#9$1")]
+[name="Ksenia"]Non vedo l'ora…
+[name="Ksenia"]Se potessi, mi piacerebbe anche andare a vedere quella “Rhodes Island” fondata dalla direttrice Kal'tsit, di cui mi parlava Serafina…
+[dialog]
+[stopmusic(fadetime=2)]
+[playsound(key="$d_gen_walk_n", loop=true, channel="bgs")]
+[delay(time=1)]
+[StopSound(channel="bgs", fadetime=0.5)]
+[delay(time=0.5)]
+[playMusic(intro="$suspenseful_intro",key="$suspenseful_loop", volume=0.6)]
+[charslot(slot="m",name="avg_4208_wintim_1#4$1")]
+[name="Ksenia"]Aspettate un attimo… c'è qualcosa di strano…
+[name="Ksenia"]Per tutta la strada fin qui, non mi pare che abbiamo incontrato nessun altro, vero?
+[name="Ksenia"]E non solo i minatori: siamo ormai vicinissimi ai pozzi, eppure non abbiamo visto nemmeno una squadra del Corpo di vigilanza, nemmeno una guardia.
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="La granduchessa ha messo sotto isolamento l'intero distretto minerario.; Le persone che stavano qui saranno state trasferite?", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_4208_wintim_1#4$1")]
+[name="Ksenia"]Dell'isolamento del distretto lo sapevo, ma il trasferimento delle persone—
+[name="Ksenia"]No… non è quello che mi risulta.
+[name="Ksenia"]Pensavo che il problema qui riguardasse solo il fallimento degli esperimenti sull'“Oka”, ma non ho mai sentito dire che qualcuno volesse svuotare l'intero distretto.
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="È davvero strano.", values="1")]
+[Predicate(references="1")]
+[Decision(options="Da quando abbiamo messo piede nel distretto, abbiamo incontrato difese ridicolmente scarse.; Persino meno serrate che dentro la città di Bresk.", values="1;2")]
+[Predicate(references="1;2")]
+[Decision(options="Quei minatori scomparsi…; …dove sono finiti?", values="1;2")]
+[Predicate(references="1;2")]
+[StopSound(fadetime=2)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[delay(time=1)]
+[Background(image="66_g7_farnorthtundra",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[dialog]
+[animtext(id = "at1", name = "group_location_stamp", style="avg_only_heavy", pos = "-400,-200", block = false)]<p=1>Ursus, lontano nord: la tundra</>
+[delay(time=3)]
+[animtextclean]
+[delay(time=1)]
+[charslot(slot = "m", name = "avg_npc_1963_1#1$1",duration=1)]
+[delay(time=1)]
+[PlaySound(key="$d_avg_stnecrve")]
+[delay(time=1.5)]
+[charslot(slot = "m", focus = "n")]
+Rankin incide l'ultimo tratto sul portellone del rimorchio, poi getta via la pietra.
+[charslot]
+[charslot(slot="m",name="avg_npc_1970_1#1$1")]
+[name="Minatrice calma"]Ormai so disegnare anch'io questo simbolo: la prossima volta ti do una mano.
+[charslot(slot = "m", name = "avg_npc_1963_1#1$1")]
+[name="Rankin"]Va bene, la prossima volta tocca a te.
+[name="Rankin"]Qui ho sistemato tutto. Avete tirato fuori la roba anche dagli altri rimorchi?
+[charslot(slot="m",name="avg_npc_1970_1#1$1")]
+[name="Minatrice calma"]Pavel e gli altri hanno finito di svuotare i loro; negli ultimi due mezzi non c'era granché di utile già da prima. Smontiamo i componenti meccanici e ce li portiamo via?
+[charslot(slot = "m", name = "avg_npc_1963_1#1$1")]
+[name="Rankin"]Mi pare tu abbia detto che prima lavoravi in un'officina meccanica in città.
+[charslot(slot="m",name="avg_npc_1970_1#1$1")]
+[name="Minatrice calma"]Sì.
+[charslot(slot = "m", name = "avg_npc_1963_1#1$1")]
+[name="Rankin"]Allora smontane qualcuno: i pezzi più versatili, quelli che si possono montare anche su altre macchine. Magari si possono vendere per qualche soldo.
+[name="Rankin"]Sempre che… qualcuno voglia comprarli.
+[dialog]
+[charslot]
+[PlaySound(key="$d_avg_snowbootwalk")]
+[delay(time=0.5)]
+[charslot(slot = "m", name = "avg_npc_1730_1#3$1",duration=1)]
+[delay(time=1.5)]
+[name="Raidian"]Bisogna tenere conto anche dei feriti.
+[charslot(slot = "m", name = "avg_npc_1963_1#1$1")]
+[name="Rankin"]Signora Serafina.
+[charslot(slot = "m", name = "avg_npc_1730_1#3$1")]
+[name="Raidian"]Nella colonna ci sono troppi feriti che non riescono a muoversi: rimettersi subito in cammino senza i veicoli è del tutto irrealistico.
+[name="Raidian"]Abbiamo bisogno di riposare.
+[dialog]
+[charslot]
+[playsound(key="$d_avg_snowrun", loop=true, channel="bgs")]
+[charslot(slot = "m", name = "avg_npc_1969_1#1$1",duration=1)]
+[delay(time=1.5)]
+[StopSound(channel="bgs", fadetime=0.3)]
+[name="Minatore entusiasta"]Rankin! Abbiamo finito l'inventario: razionando il cibo dovremmo cavarcela per due o tre giorni. Dovrebbe bastare per arrivare al prossimo villaggio.
+[charslot(slot = "m", name = "avg_npc_1963_1#1$1")]
+[name="Rankin"]Pensavo ce ne fosse di più… Non importa, avere del cibo è già tanto.
+[charslot(slot = "m", name = "avg_npc_1969_1#1$1")]
+[name="Minatore entusiasta"]Vetochki e qualcun altro hanno anche scovato delle noci messe da parte dai topastri: saziano e si conservano a lungo.
+[name="Minatore entusiasta"]Ma adesso, più del cibo, ci mancano le medicine—
+[charslot(slot="m",name="avg_npc_1970_1#1$1")]
+[name="Minatrice calma"]E dove possiamo trovarle?
+[charslot(slot = "m", name = "avg_npc_1963_1#1$1")]
+[name="Rankin"]Solo in una città mobile, o in un presidio medico itinerante. Se riuscissimo a contattarne uno…
+[charslot(slot = "m", focus = "n")]
+Rankin si volta d'istinto verso Raidian.
+[charslot]
+[charslot(slot = "m", name = "avg_npc_1730_1#5$1")]
+[name="Raidian"]Posso provare a contattare un presidio medico itinerante qui vicino.
+[charslot(slot = "m", name = "avg_npc_1963_1#2$1")]
+[name="Rankin"]La ringrazio, signora Serafina.
+[charslot(slot = "m", name = "avg_npc_1730_1#5$1")]
+[name="Raidian"]Non mi ringrazi ancora: ho una condizione.
+[charslot(slot = "m", name = "avg_npc_1969_1#1$1")]
+[name="Minatore entusiasta"]Signora, le siamo grati, a lei e alla sua squadra, per l'aiuto che ci date, ma nella situazione in cui siamo—
+[charslot(slot = "m", name = "avg_npc_1730_1#5$1")]
+[name="Raidian"]La condizione è questa: mentre provo a contattare il presidio medico, i feriti non devono rimettersi in marcia.
+[name="Raidian"]Come medico, ritengo che i feriti abbiano ancora bisogno di riposo.
+[name="Raidian"]E non di quel riposo in cui vengono sballottati da una parte all'altra.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot(slot = "left", name = "avg_npc_1967_1#1$1",duration = 1)]
+[charslot(slot = "right", name = "avg_npc_1963_1#1$1",duration = 1)]
+[delay(time=2)]
+[charslot(slot = "left", name = "avg_npc_1967_1#1$1",focus="l")]
+[name="Nikto"]Chi ti porti dietro?
+[charslot(slot = "right", name = "avg_npc_1963_1#1$1",focus="r")]
+[name="Rankin"]Lidiya, Pavel e un paio di quei volponi capaci di spillare qualche soldo perfino ai loro capireparto.
+[charslot(slot = "left", name = "avg_npc_1967_1#1$1",focus="l")]
+[name="Nikto"]Una volta non ti piacevano, quei tipi viscidi usciti dall'impianto di lavaggio del minerale.
+[charslot(slot = "right", name = "avg_npc_1963_1#1$1",focus="r")]
+[name="Rankin"]Non è una questione di gusti.
+[charslot(slot = "left", name = "avg_npc_1967_1#1$1",focus="l")]
+[name="Nikto"]Perché non porti me? Solo perché potrei contraddirti?
+[charslot(slot = "right", name = "avg_npc_1963_1#1$1",focus="r")]
+[name="Rankin"]Andiamo a chiedere aiuto in un villaggio qui vicino, non a raccogliere offerte a un ballo di Grypherburg, “vossignoria”. I tuoi modi non servono a niente con dei contadini che non sanno né leggere né scrivere.
+[charslot(slot = "left", name = "avg_npc_1967_1#5$1",focus="l")]
+[name="Nikto"]Chiamami un'altra volta così e ti spacco il naso.
+[charslot(slot = "right", name = "avg_npc_1963_1#1$1",focus="r")]
+[name="Rankin"]Temo che prima ti si spezzerebbero le dita.
+[charslot(slot = "left", name = "avg_npc_1967_1#1$1",focus="l")]
+[name="Nikto"]Non pensi che andare a chiedere aiuto al villaggio sia una buona idea.
+[charslot(slot = "right", name = "avg_npc_1963_1#3$1",focus="r")]
+[name="Rankin"]…No.
+[charslot(slot = "right", name = "avg_npc_1963_1#1$1",focus="r")]
+[name="Rankin"]Ma finché la signora Serafina non riesce a contattare un presidio medico, non possiamo starcene qui con le mani in mano.
+[name="Rankin"]Noi non siamo feriti.
+[charslot(slot = "left", name = "avg_npc_1967_1#4$1",focus="l")]
+[name="Nikto"]Eppure con le mani in mano ci siamo già stati. Prima abbiamo anche cantato e ballato… e tu suonavi la fisarmonica!
+[charslot(slot = "right", name = "avg_npc_1963_1#1$1",focus="r")]
+[name="Rankin"]L'hai detto anche tu: era prima. Le provviste che abbiamo finiranno presto, e prima che succeda devo fare quello che posso.
+[name="Rankin"]E mentre noi siamo via… ho bisogno che tu resti qui a badare a tutti gli altri.
+[charslot(slot = "left", name = "avg_npc_1967_1#3$1",focus="l")]
+[name="Nikto"]Non credo che stavolta quei paesani ci daranno una mano.
+[charslot(slot = "right", name = "avg_npc_1963_1#1$1",focus="r")]
+[name="Rankin"]Certo, un infetto non è quello che la gente comune è felice di trovarsi davanti quando apre la porta. Lo abbiamo capito fin troppo bene da quello che ci è successo finora.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[delay(time=1)]
+[Background(image="66_g14_ursusvillage",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[charslot(slot = "m", name = "avg_npc_1969_1#1$1")]
+[name="Minatore entusiasta"]Da quanto è dentro, Rankin? Non dovremmo andare a vedere?
+[charslot(slot="m",name="avg_npc_1970_1#1$1")]
+[name="Minatrice calma"]Calmati. Rankin ci ha detto di aspettare sue notizie.
+[charslot(slot = "m", name = "avg_npc_1969_1#1$1")]
+[name="Minatore entusiasta"]Ma l'altra volta—
+[dialog]
+[charslot]
+[delay(time=0.5)]
+[charslot(slot = "l",posfrom = "-200,0", posto = "-100,0",duration = 1.2,name="avg_4207_branch_1#1$1")]
+[delay(time=2)]
+[charslot(slot = "l",posfrom = "-100,0", posto = "-200,0",duration = 0.5,afrom=1,ato=0)]
+[delay(time=2)]
+[charslot]
+[charslot(slot="m",name="avg_npc_1970_1#1$1")]
+[name="Minatrice calma"]……
+[name="Minatrice calma"]Vieni fuori, Vetochki. Lo so che ci stai seguendo. Se n'è accorto di sicuro anche Rankin, solo che non dice niente.
+[name="Minatrice calma"]Perché non sei rimasta indietro con Nikto e gli altri? Anche tua nonna ha bisogno che ti occupi di lei.
+[dialog]
+[charslot]
+[charslot(slot = "m",posfrom = "-100,0", posto = "0,0",duration = 1,name="avg_4207_branch_1#1$1")]
+[delay(time=2)]
+[name="Vetochki"]La nonna ha detto, che va bene…
+[charslot(slot="m",name="avg_4207_branch_1#5$1")]
+[name="Vetochki"]Volevo, aiutare. Per questo, sono venuta. Posso aiutare!
+[charslot(slot="m",name="avg_npc_1970_1#1$1")]
+[name="Minatrice calma"]Nikto lo sa che sei venuta con noi? Penserà che ti sei persa.
+[charslot(slot="m",name="avg_4207_branch_1#1$1")]
+[name="Vetochki"]Gli ho, lasciato… un biglietto.
+[charslot(slot="m",name="avg_npc_1970_1#1$1")]
+[name="Minatrice calma"]Allora va bene. A dire il vero anch'io penso che potresti renderti utile, ma Rankin non voleva saperne di portarti.
+[charslot(slot="m",name="avg_4207_branch_1#4$1")]
+[name="Vetochki"]Il maestro… è andato, a fare cosa?
+[charslot(slot="m",name="avg_npc_1970_1#1$1")]
+[name="Minatrice calma"]È andato a trattare, per vedere se riesce a farsi dare un po' di cibo dai paesani.
+[charslot(slot="m",name="avg_4207_branch_1#1$1")]
+[name="Vetochki"]E noi, cosa gli diamo… in cambio?
+[charslot(slot="m",name="avg_npc_1970_1#1$1")]
+[name="Minatrice calma"]I pezzi dei veicoli.
+[charslot(slot = "m", name = "avg_npc_1969_1#1$1")]
+[name="Minatore entusiasta"]Ma lui ci è andato senza portarsi dietro niente!
+[charslot(slot="m",name="avg_npc_1970_1#1$1")]
+[name="Minatrice calma"]…Forse vuole prima mostrarsi amichevole: presentarsi con un'arma o un pezzo di ferraglia in mano non sembra proprio inoffensivo.
+[charslot(slot = "m", name = "avg_npc_1969_1#1$1")]
+[name="Minatore entusiasta"]No, anche l'altra volta non si era portato niente, e quelli, mentre lo tenevano lì a chiacchierare, hanno fatto uscire qualcuno dalla porta sul retro a chiamare il Corpo di vigilanza—
+[name="Minatore entusiasta"]Devo andare ad aiutarlo!
+[charslot(slot="m",name="avg_npc_1970_1#1$1")]
+[name="Minatrice calma"]Pavel!
+[name="Minatrice calma"]Uff… andiamogli dietro!
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[delay(time=1)]
+[Background(image="66_g14_ursusvillage",screenadapt="coverall",xScale=1.2, yScale=1.2,x=-130, y=-70)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[charslot(slot = "l", name = "avg_npc_1969_1#1$1",duration=0.5)]
+[delay(time=1)]
+[charslot(slot = "r", name = "avg_npc_1970_1#1$1",duration=0.5)]
+[delay(time=0.8)]
+[charslot(slot = "r", focus="r")]
+[name="Minatrice calma"](Sottovoce) Fermati subito!
+[charslot(slot = "l", focus="l")]
+[name="Minatore entusiasta"]Rankin è lì dentro—
+[dialog]
+[charslot(slot = "r",posfrom = "0,0", posto = "-100,0",duration =0.5)]
+[delay(time=0.8)]
+[playsound(key="$d_avg_clothmovement")]
+[charslot(slot = "l",posfrom = "0,0", posto = "-150,0",duration =0.5)]
+[charslot(slot = "r",posfrom = "-100,0", posto = "-300,0",duration =0.5)]
+[charslot(duration=0.5)]
+[delay(time=1)]
+La minatrice tappa la bocca al compagno con una mano e lo trascina di lato.
+Da dietro la porta arriva un confuso rumore di voci.
+[dialog]
+[backgroundTween(duration=1.5, yTo=-100,block=false)]
+[focusout(duration=1.5, type="bg", from=0, to=0.5)]
+[curtain(direction = 0,fillfrom = 0.01,fillto = 0.2, fadetime=1.5)]
+[curtain(direction = 4,fillfrom = 0.01,fillto = 0.2, fadetime=1.5)]
+[delay(time=2.5)]
+[name="Voce da dentro"]…Capito…
+[name="Voce da dentro"](Stridio di metallo)
+[name="Voce da dentro"]…Sono già… andati ad avvisare…
+[PlaySound(key="$fightgeneral",volume=0.3)]
+[CameraShake(duration=0.3, xstrength=10, ystrength=0, vibrato=20, randomness=90, fadeout=true, block=false)]
+[name="Voce da dentro"](Un colpo)
+[name="Minatrice calma"](Sottovoce) Non mi piace quello che si sente.
+[CameraShake(duration=0.5, xstrength=5, ystrength=5, vibrato=15, randomness=90, fadeout=true, block=false)]
+[name="Minatore entusiasta"]Mmmh mmmh—
+[name="Minatrice calma"](Sottovoce) Promettimi che non entrerai sfondando la porta, e ti lascio andare.
+[name="Minatore entusiasta"](Annuisce)
+[dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[curtain]
+[focusout(duration=0, type="bg", from=0, to=0, block=true)]
+[delay(time=0.25)]
+[Background(image="66_g14_ursusvillage",screenadapt="coverall",xScale=1.2, yScale=1.2,x=-130, y=-70)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+Appena riprende a respirare normalmente, il minatore agitato indica la porta sul retro della casa.
+Tutti vedono le impronte nette sulla neve, che si allontanano verso la campagna.
+[dialog]
+[charslot(slot = "m", name = "avg_npc_1970_1#1$1",duration=0.5)]
+[delay(time=0.8)]
+[name="Minatrice calma"](Sottovoce) …Maledizione.
+[name="Minatrice calma"](Sottovoce) Uno di voi vada a bussare alla porta. Fate gli agitati, e quando quelli dentro chiedono qualcosa inventatevi una scusa.
+[charslot]
+[name="Minatore furbo"](Sottovoce) E perché non ci vai tu? Se hanno già preso Rankin, il prossimo è chi bussa, no?
+[dialog]
+[charslot(slot = "m", name = "avg_4207_branch_1#5$1",duration=0.5)]
+[delay(time=1)]
+[name="Vetochki"](Sottovoce) Ci, ci vado io.
+[charslot(slot = "m", name = "avg_npc_1970_1#1$1")]
+[name="Minatrice calma"](Sottovoce) No, Vetochki—
+[charslot]
+[PlaySound(key="$doorknockquite")] 
+Vetochki piega le dita e bussa piano sulla porta di legno.
+Il rumore dentro la casa cessa quasi all'istante.
+[name="Voce da dentro"]Chi è?
+[charslot(slot = "m", name = "avg_npc_1970_1#1$1")]
+[name="Minatrice calma"](Sottovoce) …Continua a bussare.
+[charslot(slot = "m", name = "avg_4207_branch_1#1$1")]
+[PlaySound(key="$doorknockquite")] 
+[name="Vetochki"](Bussa)
+[charslot]
+[name="Voce da dentro"]Già di ritorno…
+[dialog]
+[stopmusic(fadetime=2)]
+[PlaySound(key="$dooropenquite")] 
+[charslot(slot = "m", name = "avg_npc_092",duration=0.7,posfrom = "100,0", posto = "0,0")]
+[delay(time=1.2)]
+[charslot(slot = "l", name = "avg_npc_1969_1#1$1",duration=0.3)]
+[charslot(slot = "l",duration=0.4,posfrom = "-200,0", posto = "0,0")]
+[delay(time=0.3)]
+[charslot(slot = "m", name = "avg_npc_092#5")]
+[charslot(slot = "m",duration=0.5,posfrom = "0,0", posto = "30,-50",afrom=1,ato=0)]
+[PlaySound(key="$bodyfalldown2")] 
+[CameraShake(duration=0.3, xstrength=20, ystrength=10, vibrato=30, randomness=90, fadeout=true, block=false)]
+[delay(time=0.7)]
+[charslot(slot = "m", focus = "n")]
+[name="Paesano"]Ugh!
+[dialog]
+[charslot]
+[charslot(slot = "m", name = "avg_npc_1963_1#6$1",duration=0.8,posfrom = "100,0", posto = "0,0")]
+[delay(time=1)]
+[name="Rankin"]Che succede—
+[charslot(slot = "m", name = "avg_npc_1963_1#7$1")]
+[name="Rankin"]Signore!
+[charslot(slot = "m", name = "avg_npc_1970_1#1$1")]
+[name="Minatrice calma"]Rankin, stai bene?
+[charslot(slot = "m", name = "avg_npc_1963_1#6$1")]
+[name="Rankin"]Lidiya? Non vi avevo detto di aspettare fuori—
+[charslot(slot = "m", name = "avg_npc_1963_1#1$1")]
+[name="Rankin"]…Vetochki?
+[name="Rankin"]Che ci fai qui?
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[delay(time=1)]
+[Background(image="bg_snowconutryinside",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[playMusic(intro="$warm_intro",key="$warm_loop", volume=0.6)]
+[charslot(slot = "m", name = "avg_npc_092",duration=1)]
+[delay(time=2)]
+[name="Paesano cordiale"]…Quindi siete tutti minatori, mandati fuori dal distretto a cercare provviste.
+[charslot(slot = "m", name = "avg_npc_1970_1#1$1")]
+[name="Minatrice calma"]Sì, esatto, gentile signore! Le chiedo scusa io per quello sconsiderato: non è quasi mai uscito dalla miniera, e per questo non sa distinguere i buoni dai cattivi.
+[charslot(slot = "m", name = "avg_npc_1969_1#1$1")]
+[name="Minatore entusiasta"]Mi dispiace, mi dispiace. Quando abbiamo chiesto aiuto ad altri villaggi ci sono successe cose spiacevoli, e pensavo che anche stavolta—
+[charslot(slot = "m", name = "avg_npc_1963_1#1$1")]
+[name="Rankin"]Pavel.
+[charslot(slot = "m", name = "avg_npc_092")]
+[name="Paesano cordiale"]Sei un ragazzo sincero, tu. Come trattano gli infetti negli altri villaggi lo so bene anch'io… anzi, in quasi tutta Ursus è così.
+[name="Paesano cordiale"]Però voi non siete di quegli infetti che non si fanno governare e pensano solo a seminare disordine. Voi siete minatori, giusto?
+[charslot(slot = "m", name = "avg_npc_1970_1#1$1")]
+[name="Minatrice calma"]Certo! Lei saprà sicuramente che, senza il permesso dei signori di lassù, non possiamo mettere un piede fuori dal distretto minerario.
+[name="Minatrice calma"]Lui è il nostro caposquadra. Quelli di sopra gli hanno ordinato di riportarci indietro a fare rapporto solo dopo aver trovato delle provviste.
+[charslot(slot = "m", name = "avg_npc_092#3")]
+[name="Paesano cordiale"]E se non le trovate, i padroni di lassù non vi danno da mangiare?
+[charslot(slot = "m", name = "avg_npc_1970_1#1$1")]
+[name="Minatrice calma"]Eh, già. Per noi adulti pazienza, ma una ragazzina come Vetochki è proprio all'età in cui non si può patire la fame: come si fa?
+[charslot(slot = "m", name = "avg_npc_092")]
+[name="Paesano cordiale"]Vetochki, questa ragazzina? Anche lei fa la minatrice?
+[name="Paesano cordiale"]…Quanti anni hai?
+[charslot(slot = "m", name = "avg_4207_branch_1#1$1")]
+[name="Vetochki"]N-ne ho—
+[charslot(slot = "m", name = "avg_npc_092")]
+[name="Paesano cordiale"]Dieci?
+[charslot(slot = "m", name = "avg_4207_branch_1#1$1")]
+[name="Vetochki"]Quindici.
+[charslot(slot = "m", name = "avg_npc_092")]
+[name="Paesano cordiale"]Ahah, sei un po' timida, come mia figlia… Se è ancora viva, ormai avrà dei figli grandi come te.
+[name="Paesano cordiale"]Quando si è presa il mal della pietra è andata di sua volontà nel distretto minerario. Ma non da queste parti: a est, nelle miniere delle pianure del nord? Insomma, più lontano…
+[charslot(slot = "m", name = "avg_4207_branch_1#10$1")]
+[name="Vetochki"]Il di-distretto, non è male. N-niente paura, nonno.
+[charslot(slot = "m", name = "avg_npc_092")]
+[name="Paesano cordiale"]Nonno… ahah, nonno…
+[charslot(slot = "m", name = "avg_npc_092#3")]
+[name="Paesano cordiale"]Non so nemmeno quando, né per quale motivo si sia ammalata. Gliel'ho chiesto, ma non ha voluto dirmelo. È da tanto che non ho sue notizie.
+[name="Paesano cordiale"]Eh, lasciamo stare! Chi gestisce il vostro distretto vi tratterà piuttosto bene, non come certi che se ne infischiano se la gente vive o muore: non le danno da mangiare e non le lasciano nessun'altra via d'uscita.
+[name="Paesano cordiale"]Ho sentito che certi minatori, pur di sopravvivere, scappano anche a costo di farsi prendere dal Corpo di vigilanza.
+[charslot(slot = "m", name = "avg_npc_1970_1#1$1")]
+[name="Minatrice calma"]Può aiutarci?
+[charslot(slot = "m", name = "avg_npc_092")]
+[name="Paesano cordiale"]Prima che entraste, la mia vecchia era già uscita a parlarne con gli altri.
+[charslot(slot = "m", name = "avg_npc_1970_1#1$1")]
+[name="Minatrice calma"]Allora quelle impronte erano…
+[charslot(slot = "m", name = "avg_npc_1963_1#1$1")]
+[name="Rankin"]Lidiya, i pezzi?
+[charslot(slot = "m", name = "avg_npc_1970_1#1$1")]
+[name="Minatrice calma"]Ce li ho io. Tieni.
+[charslot]
+[playsound(key="$d_avg_clothmovement")]
+Rankin li prende e porge subito all'anziano il fagotto avvolto negli stracci.
+[charslot(slot = "m", name = "avg_npc_1963_1#1$1")]
+[name="Rankin"]Questi sono per lei. Dovrebbe riuscire a montarli sulla mietitrebbia, al posto dei pezzi usurati.
+[name="Rankin"]Non vogliamo che ci dia le sue scorte per niente.
+[charslot(slot = "m", name = "avg_npc_092")]
+[name="Paesano cordiale"]Va bene, va bene… A dire la verità io di queste cose non ci capisco niente: so solo che la mietitrebbia è rotta da un pezzo. Se vuoi darmi una mano, potresti montarli direttamente tu.
+[charslot(slot = "m", name = "avg_npc_1970_1#1$1")]
+[name="Minatrice calma"]Ci do un'occhiata io: prima lavoravo in un'officina meccanica.
+[charslot(slot = "m", name = "avg_npc_092")]
+[name="Paesano cordiale"]Ah, magnifico, meglio di così!
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[delay(time=1)]
+[Background(image="66_g14_ursusvillage",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[charslot(slot = "m", name = "avg_npc_1967_1#4$1",duration=1)]
+[delay(time=2)]
+[name="Nikto"]…Ce l'avete fatta davvero a farvi dare del cibo. E pure parecchio.
+[charslot(slot = "m", name = "avg_npc_1963_1#1$1")]
+[name="Rankin"]Il signor Gennady dice che quest'anno per il loro villaggio è stata un'annata buona, ma la mietitrebbia si è rotta. Hanno raccolto l'avena di muschio a mano, con gran fatica, e poi non è passata nessuna carovana, così le eccedenze non sono riusciti a venderle.
+[name="Rankin"]Senza soldi in tasca tirano tutti avanti a stento. Eppure hanno voluto darci lo stesso quello che avevano, invece di aspettare la primavera per venderlo.
+[charslot(slot = "m", name = "avg_npc_1967_1#1$1")]
+[name="Nikto"]Lidiya dice che quei pezzi valgono molto più dell'avena.
+[charslot(slot = "m", name = "avg_npc_1963_1#1$1")]
+[name="Rankin"]Nella situazione in cui siamo, è il cibo a non avere prezzo.
+[dialog]
+[charslot]
+[playsound(key="$d_avg_snowbootwalk")]
+[charslot(slot = "m", name = "avg_npc_092",duration=1)]
+[delay(time=2)]
+[name="Paesano cordiale"]Ragazzo… dovete proprio tornare indietro subito?
+[charslot(slot = "m", name = "avg_npc_1963_1#1$1")]
+[name="Rankin"]Abbiamo portato a termine il compito, dovremmo proprio rientrare.
+[charslot(slot = "m", name = "avg_npc_092")]
+[name="Paesano cordiale"]E io che pensavo di farvi riempire la pancia prima di partire.
+[name="Paesano cordiale"]Anche senza stare con noi, a ovest ci sono delle case vuote, lasciate da alcune famiglie del villaggio che se ne sono andate: potete andarci tutti, accendere un fuoco, prepararvi qualcosa da mangiare e scaldarvi un po'.
+[charslot(slot = "m", name = "avg_npc_1963_1#1$1")]
+[name="Rankin"]…Grazie…
+[name="Rankin"]Davvero non so come esprimerle la mia gratitudine.
+[charslot(slot = "m", name = "avg_npc_092")]
+[name="Paesano cordiale"]Non serve. Quella brava ragazza ci ha aggiustato la mietitrebbia, e l'anno prossimo potremo usarla: a dirla tutta, siamo noi a dovervi ringraziare.
+[name="Paesano cordiale"]E poi non è che vi abbiamo aiutato granché.
+[charslot(slot = "m", name = "avg_npc_092#2")]
+[name="Paesano cordiale"]Al villaggio, la maggior parte delle scorte per l'inverno non si può toccare. Il Corpo di vigilanza ormai passa meno spesso, ma gli esattori delle tasse che si fanno vivi ogni tanto ti dissanguano lo stesso.
+[charslot(slot = "m", name = "avg_npc_092")]
+[name="Paesano cordiale"]Siamo solo noi vecchi ad aver tirato fuori un po' di grano dalle scorte di ogni famiglia, così che possiate tornare indietro e fare rapporto.
+[name="Paesano cordiale"]Più di così non possiamo fare—
+[charslot(slot = "m", name = "avg_npc_1963_1#1$1")]
+[name="Rankin"]Forse potrebbe dirmi il nome di sua figlia: noi… ehm… una volta tornati al distretto, potremmo chiedere a qualcuno di informarsi per lei.
+[charslot(slot = "m", name = "avg_npc_092")]
+[name="Paesano cordiale"]Oh, ma lei non è qui nel nostro lontano nord! È nelle pianure del nord, bisogna andare verso est, è lontanissimo…
+[charslot(slot = "m", name = "avg_npc_1963_1#1$1")]
+[name="Rankin"]Me lo dica lo stesso.
+[charslot(slot = "m", name = "avg_npc_092")]
+[name="Paesano cordiale"]Va bene, tanto dirtelo non fa male a nessuno.
+[name="Paesano cordiale"]Si chiama Milana…
+[stopmusic(fadetime=2)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[delay(time=1)]
+[Background(image="66_g14_ursusvillage",screenadapt="coverall",xScale=1.2, yScale=1.2,x=130, y=-70)]
+[playsound(key="$d_avg_woodcracle", loop=true, channel="bgs",volume=0)]
+[SoundVolume(volume=1, channel="bgs",fadetime=2)]
+[Blocker(a=0.3, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+Dall'ombra, due occhi vuoti e spenti spiano tutti quanti.
+Il crepitio del falò copre con facilità il suo borbottio confuso.
+[dialog]
+[charslot(slot = "m", name = "avg_npc_1971_1#1$1",duration=1)]
+[delay(time=2)]
+[name="Hawley"]……
+[name="Hawley"]Ottenere…
+[name="Hawley"]…la salvezza.
+[Dialog]
+[Delay(time=2)]
+[StopSound(channel="bgs", fadetime=2)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=2)]
+[hidecgitem]
+[Image]
+[charslot]  

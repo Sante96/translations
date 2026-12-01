@@ -1,0 +1,135 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[Background(image="50_g13_warshipcommandroom",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[playMusic(intro="$darkness01_intro",key="$darkness01_loop", volume=0.6)]
+[Delay(time=2)]
+[playsound(key="$d_avg_telegraph_loop", loop=true, channel="bgs")]
+[Delay(time=1)]
+“A tutte le unità, qui centrale operativa.”
+“Su richiesta urgente di Grypherburg, tutte le unità cessino immediatamente il fuoco.”
+“Ripeto, tutte le unità cessino immediatamente il fuoco.”
+“Rispondete.”
+[dialog]
+[Delay(time=1)]
+[charslot(slot="m",name="avg_npc_1977_1#1$1",duration=1)]
+[Delay(time=2)]
+[name="Comandante"]Fff…
+[name="Comandante"]Estensione del cessate il fuoco?
+[charslot(slot = "m", focus = "n")]
+[name="Radioman"]Tutte le unità impegnate.
+[charslot(slot="m",name="avg_npc_1977_1#1$1")]
+[name="Comandante"](Annuisce)
+[charslot(slot = "m", focus = "n")]
+“Ricevuto.”
+[charslot(slot="m",name="avg_npc_1977_1#1$1")]
+[name="Comandante"]Avvisate il tenente Yelchin: verifichi al più presto che il cessate il fuoco sia rispettato da tutti i reggimenti della 2ª Divisione.
+[charslot(slot = "m", focus = "n")]
+“Tutte le unità restino in posizione, in assetto di combattimento.”
+“Finché la minaccia non sarà del tutto eliminata, continueremo a tener fede al giuramento di difendere Grypherburg e proteggere il popolo.”
+[Dialog]
+[playsound(key="$p_imp_funnel_end_h")]
+[StopSound(channel="bgs", fadetime=1)]
+[Delay(time=2)]
+[charslot(slot="m",name="avg_npc_1977_1#1$1")]
+[name="Comandante"]…Chiamatemi l'intendente.
+[charslot(slot="m",name="avg_npc_1976_1#1$1")]
+[name="Soldato"]Signore, stavolta non abbiamo un intendente al seguito.
+[name="Soldato"]Per lei questa operazione doveva essere soltanto un intervento rapido: eliminare quegli infetti che fomentavano disordini non avrebbe richiesto molto tempo.
+[charslot(slot="m",name="avg_npc_1977_1#1$1")]
+[name="Comandante"]……
+[name="Comandante"]Soldato, per prima cosa rispondi alla centrale come al solito.
+[name="Comandante"]Poi, tu. Come ti chiami?
+[charslot(slot="m",name="avg_npc_1976_1#1$1")]
+[name="Soldato"]Signore, sono il soldato Vyacheslav Kinov.
+[charslot(slot="m",name="avg_npc_1977_1#1$1")]
+[name="Comandante"]Bene, soldato Vyacheslav, va' ad avvisare il tenente: per ora qui i tuoi servizi non servono.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[delay(time=1)]
+[Background(image="bg_warehouse_2",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[charslot(slot="m",name="avg_npc_1978_1#1$1",duration=1)]
+[Delay(time=2)]
+[name="Soldato freddo"]…Per una sciocchezza del genere mi fai lasciare il posto per venire da te?
+[name="Soldato freddo"]Secondo me sei impazzito.
+[dialog]
+[charslot]
+[charslot(slot="m",name="avg_npc_1976_1#1$1",duration=0.5)]
+[Delay(time=1)]
+[name="Soldato furioso"]Patya, guardati, con quella divisa da guardia scudata, che figurone…!
+[name="Soldato furioso"]Con quell'elmo in testa non vedi proprio più niente?
+[name="Soldato furioso"]I vermi nelle razioni, i dardi che si spezzano appena li pieghi… perfino bombe che non esplodono!
+[name="Soldato furioso"]È con questa roba che ci mandano a morire!
+[charslot(slot="m",name="avg_npc_1978_1#1$1")]
+[name="Soldato freddo"]Se nelle razioni ci sono i vermi, si mangiano le razioni coi vermi; se le armi non funzionano, si rimedia con il proprio corpo.
+[name="Soldato freddo"]Siamo soldati: combattiamo, e vinciamo. Per noi non c'è altro esito: o si continua a combattere, o si muore.
+[charslot(slot="m",name="avg_npc_1976_1#1$1")]
+[name="Soldato furioso"]Secondo me il pazzo sei tu!
+[charslot(slot="m",name="avg_npc_1978_1#1$1")]
+[name="Soldato freddo"]Se scopri una mancanza nel dovere di qualcun altro, devi riferirlo ai superiori, non venire a lamentarti con me.
+[name="Soldato freddo"]Non sono io l'intendente—
+[dialog]
+[charslot]
+[playsound(key="$d_avg_armyboots_walk", loop=true, channel="bgs")]
+[charslot(slot="m",name="avg_npc_1977_1#1$1",duration=1)]
+[Delay(time=1.5)]
+[StopSound(channel="bgs", fadetime=0.3)]
+[Delay(time=0.5)]
+[name="Comandante"]Mi risulta che i reggimenti corazzati dovrebbero presidiare il ponte.
+[charslot(slot="m",name="avg_npc_1978_1#1$1")]
+[name="Soldato freddo"]…Mi scusi, signore, ho effettivamente abbandonato il mio posto.
+[name="Soldato freddo"]Riferirò io stesso questa mancanza al commissario.
+[name="Soldato freddo"](Saluta)
+[dialog]
+[playsound(key="$d_avg_armour")]
+[charslot(duration=1)]
+[Delay(time=2.5)]
+[charslot]
+[charslot(slot="m",name="avg_npc_1977_1#1$1")]
+[name="Comandante"]……
+[charslot(slot="m",name="avg_npc_1976_1#1$1")]
+[name="Soldato furioso"]S-signore!
+[charslot(slot="m",name="avg_npc_1977_1#1$1")]
+[name="Comandante"]Che cosa hai scoperto, soldato?
+[name="Comandante"]Dimmi il motivo della tua rabbia.
+[charslot(slot="m",name="avg_npc_1976_1#1$1")]
+[name="Soldato furioso"]…In questa operazione, i nostri rifornimenti sono di pessima qualità.
+[name="Soldato furioso"]Sulle razioni si è risparmiato, le scatolette assegnate sono tutte ammaccate e piene di vermi…
+[name="Soldato furioso"]E poi i dardi… molte punte non sono d'acciaio, ma di ghisa spacciata per buona.
+[name="Soldato furioso"]Perfino le bombe di Originium di riserva sono del tipo con pochissima energia: quasi non c'è differenza con un ordigno inesploso.
+[name="Soldato furioso"]Così… così come facciamo a portare avanti la prossima fase dell'operazione?
+[charslot(slot="m",name="avg_npc_1977_1#1$1")]
+[name="Comandante"]…Soldato, per cosa ti sei arruolato?
+[charslot(slot="m",name="avg_npc_1976_1#1$1")]
+[name="Soldato furioso"]Per…
+[charslot(slot="m",name="avg_npc_1977_1#1$1")]
+[name="Comandante"]Rispondimi a voce alta.
+[charslot(slot="m",name="avg_npc_1976_1#1$1")]
+[name="Soldato furioso"]Per… per dimostrare quanto valgo! Voglio che il mio nome lo conosca tanta gente—
+[name="Soldato furioso"]Come il suo!
+[charslot(slot="m",name="avg_npc_1977_1#1$1")]
+[name="Comandante"]Quando l'esercito rispedirà indietro la tua piastrina, e tua madre inciderà il tuo nome sul tronco di una betulla, anche quello sarà un modo per farlo conoscere a tutti.
+[charslot(slot="m",name="avg_npc_1976_1#1$1")]
+[name="Soldato furioso"]No, non in quel modo…
+[charslot(slot="m",name="avg_npc_1977_1#1$1")]
+[name="Comandante"]Quando la collettività è già in guerra, al singolo non resta molto margine per scegliere la propria fine.
+[name="Comandante"]Però…
+[name="Comandante"]Tieniti stretta questa speranza, ragazzo, e conserva nel cuore la tua “scoperta”.
+[name="Comandante"]Perché più gente di Ursus possa sopravvivere, perché Ursus continui a esistere, ormai ci resta una sola scelta…
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[name="Comandante"]Appiccare il fuoco a questa terra.
+[Dialog]
+[Delay(time=2)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=2)]
+[hidecgitem]
+[Image]
+[charslot] 

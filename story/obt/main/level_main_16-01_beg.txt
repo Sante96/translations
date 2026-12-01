@@ -1,0 +1,594 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[stopmusic]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Decision(options="Dobbiamo trovare una strada sicura per arrivare all'istituto di ricerca.;Elysium?", values="1;2")]
+[Predicate(references="1;2")]
+[avgdisplay(id="1", name="act3mainss_01", style="animekv", slot="cgover", x=-200, y=80, scalex=1.2, scaley=1.2, entryfrom=0, entryto=0.2, duration=5, block=false)]
+[avgdisplay(id="1", name="act3mainss_01", style="animekv", slot="cgover", xto=0, yto=0, scalexto=0.9, scaleyto=0.9, duration=30)]
+[Image(image="66_i27",screenadapt="coverall")]
+[PlaySound(key="$d_avg_snowstormflp", volume=0, loop=true, channel="sn")]
+[SoundVolume(volume=1, channel="sn",fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[Delay(time=1)]
+[animtext(id = "at1", name = "group_location_stamp", style="avg_only_heavy", pos = "-400,-200", block = false)]<p=1>Ursus, distretto minerario centrale del lontano nord</>
+[delay(time=3)]
+[animtextclean]
+[delay(time=1)]
+[name="Elysium"]Sembra che tutta l'attrezzatura che mi sono portato sia andata in tilt: non riesco a rilevare l'estensione precisa di quest'area contaminata.
+[name="Elysium"]Questa sembra la zona alloggi della miniera. Se c'è un pericolo, sono le persone che potrebbero essere ancora lì dentro: dopotutto, qui c'è la contaminazione dei demoni…
+[name="Mantra"]……
+[name="Elysium"]La caposquadra dice che in tutta la zona mineraria qui intorno non c'è di sicuro alcuna traccia di attività mentale umana. E nemmeno animale.
+[name="Elysium"]Quanto all'estensione della contaminazione, almeno non arriva fino all'ingresso dell'istituto qui davanti: si allunga soprattutto verso sud.
+[name="Elysium"]Possiamo aggirarla passando da nord. Ci vorranno circa tre ore in più rispetto al piano originale, ma tutto sommato resta gestibile.
+[name="Mantra"](Annuisce)
+[dialog]
+[StopSound(channel="sn", fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[avgdisplay(id="1")]
+[image]
+[PlayMusic(key="$saferoom_loop", volume=0.6)]
+[Background(image="66_g3_miningarea",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[charslot(slot = "m", name = "avg_4179_monstr_1#10$1", duration=1, isblock=true)]
+[name="Mon3tr"]Wow…
+[name="Mon3tr"]È da un po' che volevo dirlo: voi due vi capite al volo!
+[charslot(slot = "m", name = "avg_1037_amiya3_1#8$1")]
+[name="Amiya"]Dopotutto il signor Elysium e la signora Mantra lavorano in coppia da tanti anni.
+[charslot(slot = "m", name = "char_401_elysm_na_1#2")]
+[name="Elysium"]Ahahah… Diciamo che, almeno quando si tratta di lavorare con la caposquadra, sono l'operatore più navigato di Rhodes Island.
+[name="Elysium"]Per lei “parlare” è piuttosto faticoso, quindi, quando non c'è un'emergenza, faccio io da portavoce.
+[charslot(slot = "m", name = "char_401_elysm_na_1#5")]
+[multiline(name="Elysium")]Che ne dici, Dottore? Se partiamo adesso, dovremmo arrivare prima del tramonto—
+[charslot(slot = "m", name = "char_401_elysm_na_1#8")]
+[multiline(name="Elysium",end=true)]No, aspetta: in questa stagione, nel lontano nord di Ursus, si può davvero parlare di tramonto…?
+[dialog]
+[charslot]
+[Decision(options="Partiamo subito.;E il cambio di percorso va comunicato anche a quella nostra amica.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot = "r", name = "avg_1037_amiya3_1#1$1")]
+[Delay(time=0.5)]
+[PlaySound(key="$d_avg_armyboots_walk", volume=1, loop=true, channel="ar")]
+[StopSound(channel="ar", fadetime=1.5)]
+[charslot(slot = "l", name = "avg_npc_1966_1#4$1", duration=1.5, isblock=true)]
+[Delay(time=0.5)]
+[charslot(slot = "r", name = "avg_1037_amiya3_1#1$1", focus="r")]
+[name="Amiya"]Signorina Eloysius, è rimasta indietro.
+[charslot(slot = "l", name = "avg_npc_1966_1#3$1", focus="l")]
+[name="Eloysius"]Scusate, stavo solo controllando le attrezzature della miniera. Niente che riguardi il motivo per cui viaggiamo insieme.
+[charslot(slot = "l", name = "avg_npc_1966_1#1$1", focus="l")]
+[name="Eloysius"]Che succede? Perché vi siete fermati così a lungo?
+[name="Eloysius"]Stando alla mappa, siamo ormai vicinissimi all'istituto. Avete per caso trovato qual—
+[name="Eloysius"]…cosa?
+[dialog]
+[delay(time=1)]
+[charslot(slot = "l", name = "avg_npc_1966_1#4$1", focus="l")]
+[name="Eloysius"]Questo è… ciò che resta del “Dominio”.
+[name="Eloysius"]…Qui è passata la Guardia Imperiale.
+[charslot(slot = "r", name = "avg_1037_amiya3_1#6$1", focus="r")]
+[name="Amiya"]Non mi sembra sorpresa.
+[charslot(slot = "l", name = "avg_npc_1966_1#12$1", focus="l")]
+[name="Eloysius"]Spero che tu non mi stia accusando di avertelo nascosto di proposito, signorina Amiya. Ne sarei molto ferita.
+[charslot(slot = "r", name = "avg_1037_amiya3_1#6$1", focus="r")]
+[name="Amiya"]Spero che, almeno finché collaboriamo, condivida con noi le informazioni necessarie.
+[name="Amiya"]Sa qualcosa dei movimenti della Guardia Imperiale da queste parti?
+[charslot(slot = "l", name = "avg_npc_1966_1#3$1", focus="l")]
+[name="Eloysius"]Innanzitutto, a parte Sua Maestà, nessuno ha l'autorità di conoscere gli spostamenti della Guardia Imperiale, figurarsi una sergente da due soldi come me, che conta poco o niente.
+[name="Eloysius"]Ma a dire il vero, da quando la più illustre granduchessa del lontano nord ha chiuso le miniere con il pretesto della legge marziale, che la Guardia Imperiale si faccia vedere da queste parti non è più una sorpresa…
+[charslot(slot = "r", name = "avg_1037_amiya3_1#1$1", focus="r")]
+[name="Amiya"]Però, se la Guardia Imperiale ha già avviato le indagini qui, qual è il suo compito?
+[charslot(slot = "l", name = "avg_npc_1966_1#1$1", focus="l")]
+[name="Eloysius"]Sei molto perspicace, signorina Amiya.
+[name="Eloysius"]La notizia delle mutazioni degli infetti nel distretto minerario centrale del lontano nord ha sollevato un bel polverone, e in molti sono curiosi.
+[name="Eloysius"]Certo, in Ursus molti hanno il diritto di essere curiosi, ma non tutti godono del diritto di ricevere le stesse informazioni.
+[charslot(slot = "l", name = "avg_npc_1966_1#12$1", focus="l")]
+[name="Eloysius"]Ti prego di capire: devo pur sempre ricordarmi qual è il mio posto, e non posso lasciarmi sfuggire parole troppo sconvenienti. Spero che questa spiegazione non vi confonda, signorina Amiya.
+[charslot(slot = "r", name = "avg_1037_amiya3_1#7$1", focus="r")]
+[name="Amiya"]No… capisco la sua posizione.
+[charslot(slot = "l", name = "avg_npc_1966_1#1$1", focus="l")]
+[name="Eloysius"]Non ne ho mai fatto mistero: per una della Guardia dell'Impero come me, anche questo incarico è una bella voce da aggiungere al curriculum, e vale la pena di conquistarselo.
+[charslot(slot = "l", name = "avg_npc_1966_1#2$1", focus="l")]
+[name="Eloysius"]Solo che pensavo che questa trasferta sarebbe stata molto più tranquilla…
+[name="Eloysius"]Ma è evidente che quella speranza è andata in fumo. Se scende in campo la Guardia Imperiale, non può essere un buon segno.
+[charslot(slot = "r", name = "avg_1037_amiya3_1#8$1", focus="r")]
+[name="Amiya"]E nonostante questo ha deciso di proseguire con noi?
+[charslot(slot = "l", name = "avg_npc_1966_1#1$1", focus="l")]
+[name="Eloysius"]Certo. In fondo è un incarico che ho scelto io: mollarlo a metà non sarebbe dignitoso.
+[name="Eloysius"]Prima di rimetterci in marcia, possiamo ristabilire la fiducia reciproca?
+[charslot(slot = "r", name = "avg_1037_amiya3_1#8$1", focus="r")]
+[name="Amiya"]Continueremo a collaborare.
+[name="Amiya"]Proprio come al nostro primo incontro…
+[dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background]
+[gridbg(imagegroup="38_g21_skystarry_L1/38_g21_skystarry_R1/38_g21_skystarry_L2/38_g21_skystarry_R2", solidwidth="1280/1280/1280/1280", solidheight="720/720/720/720", x=-105, fadetime=1)]
+[largebgtween(duration = 40,yFrom = 720, yTo = 360,block = false)]
+[PlaySound(key="$d_avg_snowstormflp", volume=0, loop=true, channel="sn")]
+[SoundVolume(volume=1, channel="sn",fadetime=2)]
+[Delay(time=1)]
+[PlaySound(key="$d_avg_crowdrun", volume=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[animtext(id = "at1", name = "group_location_stamp", style="avg_both", pos = "-400,-200", block = false)]<p=1>Ursus, lontano nord, Bresk</><p=2>Tre giorni prima</>
+[delay(time=3)]
+[animtextclean]
+[delay(time=1)]
+[Decision(options="Elysium! Indicaci la strada!", values="1")]
+[Predicate(references="1")]
+[playsound(key="$transmission", volume=1)]
+[Delay(time=1)]
+[name="Elysium"]Maledizione… il segnale arriva in ritardo, sembra che qualcuno disturbi la nostra banda criptata!
+[name="Elysium"]Lasciamo perdere… c'è una pattuglia di dieci guardie a ovest di voi, al prossimo incrocio girate a destra!
+[name="Mon3tr"]Ma che dici?! La nostra destra è proprio l'ovest!
+[name="Elysium"]Ho detto a destra? Accidenti—
+[name="Elysium"]Insomma, vedete il municipio? Andate nella direzione opposta!
+[name="Amiya"]Lo vedo, ma l'incrocio qui davanti è nella zona in cui le piattaforme non sono collegate—
+[name="Elysium"]Cosa?!
+[name="Elysium"]Maledizione, sulla mappa non è segnato da nessuna parte!
+[name="Elysium"]Ma ormai avete guardie da tutte le parti: quella è davvero l'unica via d'uscita!
+[name="Mon3tr"]Ricevuto.
+[name="Mon3tr"]Amiya, ce la fai a starmi dietro?
+[name="Amiya"]Nessun problema!
+[name="Mon3tr"]Dottore, tieniti forte!
+[dialog]
+[Decision(options="Ci sto provando—", values="1")]
+[Predicate(references="1")]
+[name="Mon3tr"]Forse non basta. Non importa, ti tengo io!
+[dialog]
+[PlaySound(key="$d_avg_clothmovement", volume=1)]
+[SoundVolume(volume=0.2, channel="sn", fadetime=0.5)]
+[largebgtween(duration = 1, yTo = 900, block = false)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[charslot]
+[Background(image="66_g1_bleskstreet",screenadapt="coverall", xScale=1.2, yScale=1.2)]
+[Delay(time=1)]
+[largebg]
+[backgroundTween(yFrom = -80, yTo = 60, duration=0.5, block=false)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=false)]
+[PlaySound(key="$d_avg_Qinggong", volume=1)]
+[Delay(time=0.5)]
+[backgroundTween(yFrom = 60, yTo = 0, duration=1.5, block=false)]
+[Delay(time=2)]
+[PlaySound(key="$d_gen_walk_n")]
+[charslot(slot = "m", name = "avg_4179_monstr_1#3$1", duration=1.5, isblock=true)]
+[Delay(time=0.5)]
+[name="Mon3tr"]Fiuuu…
+[charslot(slot = "m", name = "avg_4179_monstr_1#8$1")]
+[name="Mon3tr"]Dottore, tutto bene?
+[dialog]
+[charslot(slot = "m", focus="n")]
+[Decision(options="Tutto bene.;Ormai ci ho quasi fatto l'abitudine.;La prossima volta posso provare a saltare per conto mio.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[charslot(slot = "m", name = "avg_4179_monstr_1#12$1")]
+[name="Mon3tr"]Ahah, vedo che l'energia non ti manca! Allora sono tranquilla!
+[charslot(slot = "m", name = "avg_1037_amiya3_1#1$1")]
+[name="Amiya"]Signor Elysium, abbiamo raggiunto la posizione stabilita.
+[charslot(slot = "m", name = "avg_1037_amiya3_1#5$1")]
+[name="Amiya"]Signor Elysium?
+[StopSound(channel="sn", fadetime=2)]
+[PlayMusic(intro="$nervous_intro", key="$nervous_loop", volume=0.6)]
+[PlaySound(key="$d_avg_recorderglitch", volume=1)]
+[charslot(slot = "m", focus="n")]
+[name="Rumore a intermittenza"]…Non… zzt… ferm… spostatev… zzt—
+[name="Rumore a intermittenza"]…ci sono… zzt zzt… pattu…
+[dialog]
+[PlaySound(key="$transmission", volume=1)]
+[Delay(time=1.5)]
+[charslot(slot = "m", name = "avg_1037_amiya3_1#3$1")]
+[name="Amiya"]La comunicazione si è interrotta.
+[charslot(slot = "m", name = "avg_1037_amiya3_1#6$1")]
+[name="Amiya"]Sul terminale la posizione del signor Elysium risulta ancora in movimento, ma non c'è modo di mettersi in contatto con lui.
+[name="Amiya"]Sembra che, da quando abbiamo messo piede nell'area urbana di Bresk, le comunicazioni a corto raggio in città siano sempre state instabili.
+[name="Amiya"]E non possiamo nemmeno capire se dipenda dal clima estremo del lontano nord di Ursus o da interferenze di qualcuno.
+[dialog]
+[charslot(slot = "m", focus="n")]
+[Decision(options="Però c'è una cosa che mi incuriosisce di più…;Perché Bresk manda tanta gente a braccare dei “mercanti interurbani”?", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot = "m", name = "avg_1037_amiya3_1#7$1")]
+[name="Amiya"]Anche questo è molto strano…
+[name="Amiya"]I documenti falsi che ci ha preparato la signorina Closure non hanno mai dato problemi.
+[dialog]
+[charslot(slot = "m", focus="n")]
+[Decision(options="Forse il loro bersaglio non eravamo noi.;Forse ci hanno preso di mira per un altro motivo.", values="1;2")]
+[Predicate(references="1;2")]
+[Decision(options="Ma detto questo…", values="1")]
+[Predicate(references="1")]
+[Decision(options="Bresk dovrebbe essere una città tranquilla.;Già il fatto che in città stazionino forze di difesa del genere è sospetto.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot = "m", name = "avg_1037_amiya3_1#1$1")]
+[name="Amiya"]In effetti non corrisponde alle informazioni che avevamo… Di questo passo non riusciremo mai a entrare nel distretto minerario.
+[name="Amiya"]Dottore, non dovremmo prima ricongiungerci con la squadra di Mantra e decidere insieme—
+[dialog]
+[charslot]
+[PlaySound(key="$transmission", volume=1)]
+[interlude(maskid = "group_interclude_vertical_common" ,size = "290,760",tsfrom="0,1", tsto ="1,1",tsduration = 0.5, switch = true, style = 0,offset = "0,0", channel = 3)]
+[interlude(channel = 3, switch = true, type = 3, slot = "m", pfrom = "0,0", pto="0,0", name = "char_401_elysm_na_1#7", duration = 0)]
+[delay(time=0.5)]
+[name="Elysium"]Dottore! Finalmente sono riuscito a contattarvi!
+[name="Elysium"]Non fermatevi! Altre guardie stanno venendo verso di voi!
+[dialog]
+[PlaySound(key="$d_gen_transmissionget", volume=1)]
+[interlude(channel = 3, clear = true, tsto="0,1", tsduration=0.5)]
+[delay(time=1)]
+[Decision(options="Sì, credo di averlo capito…", values="1")]
+[Predicate(references="1")]
+[PlaySound(key="$d_gen_soldiersrun", volume=1)]
+[charslot(slot = "r", name = "avg_npc_1973_1#1$1", posfrom="80,0", posto="80,0", duration=1)]
+[charslot(slot = "l", name = "avg_npc_1973_1#1$1", posfrom="-80,0", posto="-80,0", duration=1)]
+[delay(time=0.5)]
+[charslot(slot = "m", name = "avg_npc_1972_1#1$1", duration=1.5, isblock=true)]
+[delay(time=2)]
+[charslot]
+[charslot(slot = "m", name = "avg_4179_monstr_1#6$1")]
+[name="Mon3tr"]Così in fretta—
+[name="Mon3tr"]Amiya, mettiti dietro di me anche tu!
+[charslot(slot = "m", name = "avg_1037_amiya3_1#5$1")]
+[name="Amiya"]No, non possiamo attaccarli e basta!
+[charslot(slot = "m", name = "avg_npc_1972_1#1$1")]
+[name="Guardia del lontano nord"]Mani in alto, tutti quanti, luridi intrusi!
+[dialog]
+[charslot(slot = "m", focus="n")]
+[Decision(options="Calma, signori, per favore.;Che divieto avremmo violato, per meritarci tutto questo spiegamento di forze?", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot = "m", name = "avg_npc_1972_1#1$1")]
+[name="Guardia del lontano nord"]Senza alcun permesso avete varcato i confini della zona industriale e tentato di introdurvi in una fabbrica privata, violando il regolamento d'ingresso di Bresk e le norme di Ursus sull'ordine pubblico urbano.
+[charslot(slot = "m", name = "avg_1037_amiya3_1#6$1")]
+[name="Amiya"]Signore, verifichi, la prego: nel regolamento d'ingresso non c'è scritto che i forestieri non possano entrare nella zona industriale—
+[charslot(slot = "m", name = "avg_npc_1972_1#1$1")]
+[name="Guardia del lontano nord"]È un nuovo regolamento promulgato oggi, in vigore dal momento in cui avete messo piede a Bresk.
+[name="Guardia del lontano nord"]Ora, a norma di legge, vi prenderemo in custodia; poi il commissario valuterà caso per caso se rimpatriarvi o mandarvi in esilio.
+[charslot(slot = "m", name = "avg_1037_amiya3_1#6$1")]
+[name="Amiya"]Se abbiamo violato senza volerlo le nuove disposizioni di Bresk, ci scusiamo.
+[name="Amiya"]Siamo qui solo per cercare un mercante interurbano: è scritto chiaramente nel piano di viaggio che abbiamo presentato all'ingresso in città.
+[charslot(slot = "m", name = "avg_npc_1972_1#1$1")]
+[name="Guardia del lontano nord"]Ti consiglio di tenere queste chiacchiere per il commissario.
+[dialog]
+[charslot(slot = "m", focus="n")]
+[Decision(options="Non abbiamo cattive intenzioni.;Forse c'è un modo per risparmiare tempo, sia per noi che per voi.", values="1;2")]
+[Predicate(references="1;2")]
+[Decision(options="Confido nell'ospitalità di Bresk, la “Perla del lontano nord”.;Confido che la granduchessa sia misericordiosa come si dice.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot = "m", name = "avg_npc_1972_1#1$1")]
+[name="Guardia del lontano nord"]Risparmiati la tiritera, non mi riguarda. Io faccio solo il mio lavoro.
+[charslot(slot = "m", name = "avg_1037_amiya3_1#10$1")]
+[name="Amiya"]Signore…
+[charslot(slot = "m", name = "avg_npc_1972_1#1$1")]
+[name="Guardia del lontano nord"]Prego, da questa parte.
+[charslot(slot = "m", name = "avg_1037_amiya3_1#6$1")]
+[name="Amiya"]No, signore. Non possiamo perdere altro tempo.
+[name="Amiya"]Mi dispiace.
+[charslot]
+Vedi Amiya spostarsi appena di lato e pararsi davanti a te senza darlo a vedere, mentre Mon3tr studia i dintorni in cerca di una via di fuga.
+[charslot(slot = "m", name = "avg_npc_1972_1#1$1")]
+[name="Guardia del lontano nord"]…Non sapete quello che vi conviene.
+[name="Guardia del lontano nord"]Prendeteli.
+[dialog]
+[charslot]
+[PlaySound(key="$d_gen_soldiersrun", volume=1)]
+[charslot(slot = "l", name = "avg_npc_1973_1#1$1", posfrom="-300,0", posto="0,0", duration=0.5)]
+[delay(time=0.2)]
+[charslot(slot = "r", name = "avg_npc_1973_1#1$1", posfrom="300,0", posto="0,0", duration=0.5)]
+[delay(time=1.5)]
+[charslot]
+[PlaySound(key="$char_Mon3tr")]
+[CameraShake(duration=0.8, xstrength=50, ystrength=50, vibrato=30, randomness=90, fadeout=true, block=false)]
+[charslot(slot = "m", name = "avg_4179_monstr_1#13$3")]
+[name="Mon3tr"](Ruggito d'avvertimento)
+[charslot]
+[charslot(slot = "r", name = "avg_npc_1973_1#1$1", focus="r")]
+[charslot(slot = "l", name = "avg_npc_1972_1#1$1", focus="n")]
+[name="Guardia esitante"]Ehm… Ah!
+[charslot(slot = "l", name = "avg_npc_1972_1#1$1", focus="l")]
+[name="Guardia del lontano nord"]Che fate lì impalati? Avanti!
+[name="Guardia del lontano nord"]Avete paura che una ragazzina Feline vi mangi tutti?
+[charslot(slot = "r", name = "avg_npc_1973_1#1$1", focus="r")]
+[name="Guardia esitante"]C-capo, no, guarda là dietro.
+[name="Guardia esitante"]Quella sembra la— la—
+[charslot(slot = "l", name = "avg_npc_1972_1#1$1", focus="l")]
+[name="Guardia del lontano nord"]Parla chiaro, non balbettare!
+[charslot(slot = "r", name = "avg_npc_1973_1#1$1", focus="r")]
+[name="Guardia esitante"]—la Guardia dell'Impero!
+[CameraShake(duration=0.5, xstrength=20, ystrength=20, vibrato=30, randomness=90, fadeout=true, block=false)]
+[charslot(slot = "l", name = "avg_npc_1972_1#1$1", focus="l")]
+[name="Guardia del lontano nord"]Balle! Quei signoroni della Guardia dell'Impero se ne stanno al calduccio a Grypherburg, perché mai dovrebbero venire a Bresk?
+[charslot(slot = "r", name = "avg_npc_1973_1#1$1", focus="r")]
+[name="Guardia esitante"]Ma— ma quella divisa—
+[dialog]
+[charslot]
+[PlaySound(key="$d_avg_highheelfts", volume=1)]
+[charslot(slot = "m", name = "avg_npc_1966_1#1$1", duration=1.5, isblock=true)]
+[Delay(time=0.5)]
+[name="Guardia dell’Impero?"]Mi spiace, signore. Credo che stavolta la sua sottoposta non si sbagli affatto.
+[charslot(slot = "m", name = "avg_npc_1972_1#1$1")]
+[name="Guardia del lontano nord"]Tu…
+[charslot(slot = "m", name = "avg_npc_1966_1#1$1")]
+[name="Guardia dell’Impero?"]Eloysius Gorchekova, sergente del Battaglione d'avanguardia della Guardia dell'Impero. Vengo da Grypherburg.
+[charslot(slot = "m", name = "avg_npc_1972_1#1$1")]
+[name="Guardia del lontano nord"]Tu… che intenzioni hai?
+[charslot(slot = "m", name = "avg_npc_1966_1#1$1")]
+[name="Eloysius"]Rivolgerle una richiesta molto semplice: chiuda un occhio e lasci andare questi poveri ospiti.
+[charslot(slot = "m", name = "avg_npc_1972_1#1$1")]
+[name="Guardia del lontano nord"]…Sei con loro?
+[charslot(slot = "m", name = "avg_npc_1966_1#12$1")]
+[name="Eloysius"]Purtroppo sì, sono amici miei. E visto che ora sa da dove vengo, immagino che vorrà farmi questo favore, giusto?
+[charslot(slot = "m", name = "avg_npc_1972_1#1$1")]
+[name="Guardia del lontano nord"]Qui non siamo a Grypherburg. Perché mai dovrei farti un favore?
+[charslot(slot = "m", name = "avg_npc_1966_1#1$1")]
+[name="Eloysius"]Perché sono già passata dal commissario e ho messo in regola tutte le carte, magari?
+[charslot]
+La giovane di Ursus sventola i fogli che ha in mano: sotto il cielo cupo della notte polare, nessuno riesce a vedere cosa ci sia scritto davvero.
+[charslot(slot = "m", name = "avg_npc_1972_1#1$1")]
+[name="Guardia del lontano nord"]Tu—
+[charslot(slot = "m", name = "avg_npc_1966_1#1$1")]
+[name="Eloysius"]Fossi in lei, non mi giocherei la carriera per ripicca.
+[name="Eloysius"]Turisti che sbagliano strada ce ne sono sempre, ma le occasioni di mettersi in credito con la Guardia dell'Impero sono rare… Ah, già: posso chiederle il suo nome? O magari il suo numero di matricola?
+[charslot(slot = "m", name = "avg_npc_1972_1#1$1")]
+[name="Guardia del lontano nord"]…D'accordo, sergente Gorchekova. Riferirò fedelmente al commissario tutto quello che è successo oggi. Puoi andare.
+[name="Guardia del lontano nord"]Le auguro che i suoi privilegi siano immortali come Sua Maestà l'imperatore.
+[charslot(slot = "m", name = "avg_npc_1966_1#12$1")]
+[name="Eloysius"]Grazie dell'augurio, signore.
+[charslot(slot = "m", name = "avg_npc_1966_1#1$1")]
+[name="Eloysius"]Ma nessuno è degno di una gloria immortale come quella di Sua Maestà: ognuno di noi, prima o poi, dovrà uscire di scena.
+[name="Eloysius"]Quanto a questi ospiti, me li porto via io.
+[dialog]
+[PlaySound(key="$d_avg_highheelfts", volume=1)]
+[charslot(duration=1.5, isblock=true)]
+[stopmusic(fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, style = "slider", inverse = true, fadetime=2, block=true)]
+[PlaySound(key="$d_avg_snowstormflp", volume=0, loop=true, channel="sn")]
+[SoundVolume(volume=0.6, channel="sn",fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, style = "slider", inverse = true, fadetime=2, block=true)]
+[charslot(slot = "m", name = "avg_1037_amiya3_1#1$1")]
+[name="Amiya"]Signora, grazie per averci tirato fuori dai guai… Ma lei chi è, esattamente—
+[charslot(slot = "m", name = "avg_npc_1966_1#12$1")]
+[name="Eloysius"]Ssh, non si sono ancora allontanati.
+[charslot(slot = "m", name = "avg_npc_1966_1#1$1")]
+[name="Eloysius"]E poi, adorabile signorina Cautus, puoi chiamarmi Eloysius.
+[name="Eloysius"]“Signora” è troppo distaccato, “quella della Guardia dell'Impero” o “quella tizia” troppo sgarbato. Per il rapporto che abbiamo adesso, direi che chiamarmi per nome sia la cosa migliore.
+[dialog]
+[charslot(slot = "m", focus="n")]
+[Decision(options="Grazie dell'aiuto, signorina Eloysius.;Con le guardie ci sai proprio fare.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot = "m", name = "avg_npc_1966_1#3$1")]
+[name="Eloysius"]Con ogni probabilità quelle guardie avranno pensato che foste comuni mercanti, da arrestare e spennare per bene, come fanno con i turisti della Columbia che vengono qui a caccia di stranezze.
+[name="Eloysius"]Peccato che non lo siate, vero?
+[dialog]
+[charslot(slot = "m", focus="n")]
+[Decision(options="Parliamoci chiaro.;Perché ci aiuti?", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot = "m", name = "avg_npc_1966_1#1$1")]
+[name="Eloysius"]Bene, mi piace chi va dritto al punto. Risponderò a tutte le vostre domande, ma non qui.
+[charslot(slot = "m", name = "avg_npc_1966_1#3$1")]
+[name="Eloysius"]Quando i vostri compagni ci avranno raggiunto, potremo spostarci in un posto più tranquillo e continuare a parlare.
+[dialog]
+[charslot(slot = "m", focus="n")]
+[Decision(options="Non abbiamo molto tempo.", values="1")]
+[Predicate(references="1")]
+[charslot(slot = "m", name = "avg_npc_1966_1#1$1")]
+[name="Eloysius"]Non preoccupatevi: per i vostri scopi non sarà affatto tempo perso.
+[dialog]
+[StopSound(channel="sn", fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="bg_ibindoor",screenadapt="coverall")]
+[Delay(time=1)]
+[PlaySound(key="$d_avg_cavewaterdrop", volume=0, loop=true, channel="ca")]
+[SoundVolume(volume=1, channel="ca",fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[PlayMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.6)]
+[PlaySound(key="$d_avg_highheelfts", volume=1)]
+[charslot(slot = "m", name = "avg_npc_1966_1#3$1", duration=1.5, isblock=true)]
+[Delay(time=0.5)]
+[name="Eloysius"]Direi che possiamo fermarci qui.
+[charslot(slot = "m", name = "avg_1037_amiya3_1#1$1")]
+[name="Amiya"]…Dove siamo?
+[charslot(slot = "m", name = "avg_npc_1966_1#3$1")]
+[name="Eloysius"]In un condominio abbandonato, niente di più. Per quanto ne so, le guardie non si curano di questo vecchio quartiere quasi disabitato.
+[charslot(slot = "m", name = "avg_npc_1966_1#1$1")]
+[name="Eloysius"]Una piattaforma urbana lasciata vuota può sembrare un lusso, ma le cose stanno così. Per quanto la “Gazzetta di Grypherburg” cerchi di nasconderlo, è un fatto innegabile che negli ultimi anni la popolazione delle città del lontano nord sia in continuo calo.
+[name="Eloysius"]Fra un po', quando qui non ci sarà più anima viva, la piattaforma di questo edificio verrà sganciata e abbandonata nelle lande, come tutte le piattaforme dismesse.
+[charslot(slot = "m", name = "avg_1037_amiya3_1#6$1")]
+[name="Amiya"]Signorina Eloysius, dobbiamo capire al più presto perché è venuta a cercarci.
+[charslot(slot = "m", name = "avg_4179_monstr_1#6$3")]
+[name="Mon3tr"](Osserva con diffidenza)
+[charslot(slot = "m", name = "avg_npc_1966_1#4$1")]
+[name="Eloysius"]Ehm… potrei chiedervi di rilassarvi un pochino?
+[name="Eloysius"]Adesso siete voi ad avere il vantaggio del numero: come potrei mai rappresentare una minaccia per voi?
+[charslot(slot = "m", name = "avg_npc_1966_1#10$1")]
+[name="Eloysius"]E la signora Phidia nascosta dietro la porta: potrebbe dire ai suoi compagni che non sto mentendo?
+[charslot(slot = "m", focus="n")]
+[name="Elysium"]La caposquadra dice che qui non c'è nessun altro. La zona è sicura.
+[dialog]
+[Decision(options="Visto il posto che hai scelto per parlare, anche tu hai i tuoi motivi per non farti notare.;Speravo che la “Guardia dell'Impero” ci avrebbe almeno offerto una cena.", values="1;2")]
+[Predicate(references="1")]
+[charslot(slot = "m", name = "avg_npc_1966_1#1$1")]
+[name="Eloysius"]Questa era la casa di un'amica: sognava di completare quassù, nel lontano nord, un poema epico nazionale di Ursus, ma il freddo di queste parti ha avuto la meglio… Ora a Grypherburg se la passa benissimo.
+[name="Eloysius"]Comunque, grazie a lei, qui almeno siamo al riparo dalla bufera là fuori. E da occhi e orecchie indiscreti.
+[name="Eloysius"]Lasciando da parte me, credo che anche voi preferiate evitare qualche guaio.
+[dialog]
+[Predicate(references="2")]
+[charslot(slot = "m", name = "avg_npc_1966_1#12$1")]
+[name="Eloysius"]Lei ha senso dell'umorismo, ospite dal cappuccio calato. Chi capisce l'umorismo di solito è una persona intelligente.
+[charslot(slot = "m", name = "avg_npc_1966_1#1$1")]
+[name="Eloysius"]Quando avremo finito di parlare delle cose importanti, se ne avrete ancora voglia, offrirvi una cena non sarà certo un problema.
+[dialog]
+[Predicate(references="1;2")]
+[charslot(slot = "m", name = "avg_npc_1966_1#1$1")]
+[name="Eloysius"]Ad ogni modo, io mi sono già presentata. Posso avere l'onore di conoscere i vostri nomi?
+[charslot(slot = "m", name = "avg_1037_amiya3_1#1$1")]
+[name="Amiya"]Veniamo da Victoria e…
+[charslot(slot = "m", name = "avg_npc_1966_1#1$1")]
+[name="Eloysius"]Volete ancora raccontarmi che il mercante interurbano con cui avevate appuntamento nella zona industriale è una vedova che si fa chiamare Olga?
+[name="Eloysius"]Una versione molto solida, in grado di ingannare gli uffici d'ingresso della stragrande maggioranza delle città.
+[charslot(slot = "m", name = "avg_npc_1966_1#12$1")]
+[name="Eloysius"]Ma, comunque la si metta, non capita spesso di vedere una “carovana” che usa comunicazioni criptate di livello militare dentro una città mobile.
+[charslot(slot = "m", name = "avg_1037_amiya3_1#6$1")]
+[name="Amiya"]È stata lei a intercettare le nostre comunicazioni?
+[charslot(slot = "m", name = "avg_npc_1966_1#13$1")]
+[name="Eloysius"]No, no… sarebbe stato un po' troppo rozzo.
+[charslot(slot = "m", name = "avg_npc_1966_1#1$1")]
+[name="Eloysius"]Forse è stata l'aurora di queste parti, o forse i dispositivi di difesa aggiornati da poco… Avete avuto proprio sfortuna: Bresk non si è mai trovata in una situazione particolare come adesso.
+[charslot(slot = "m", name = "avg_1037_amiya3_1#6$1")]
+[name="Amiya"]……
+[charslot(slot = "m", name = "avg_npc_1966_1#1$1")]
+[name="Eloysius"]Io sono stata sincera. Se voi continuate a nascondermi qualcosa, sarà difficile andare avanti con questa conversazione.
+[dialog]
+[charslot(slot = "m", focus="n")]
+[Decision(options="Lavoriamo per un'azienda farmaceutica.;Rhodes Island.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot = "m", name = "avg_npc_1966_1#1$1")]
+[name="Eloysius"]Visto? La sincerità non è poi così difficile, no?
+[charslot(slot = "m", name = "avg_npc_1966_1#3$1")]
+[name="Eloysius"]Rhodes Island… Ho sentito questo nome molte volte nelle voci sugli infetti che arrivano da ogni parte.
+[name="Eloysius"]A giudicare dall'immagine che viene fuori mettendo insieme quelle storie, siete una vera leggenda.
+[name="Eloysius"]Vere o false che siano, l'ultima volta che ho visto il vostro nome è stato in quell'articolo che avete pubblicato sulle mutazioni degli infetti.
+[dialog]
+[charslot(slot = "m", focus="n")]
+[Decision(options="Mi sembra un campo piuttosto lontano dal tuo.;Non pensavo che ti interessasse la ricerca accademica sull'oripatia.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot = "m", name = "avg_npc_1966_1#2$1")]
+[name="Eloysius"]Mi spiace deludervi, ma non tutti i nuovi nobili di Grypherburg sono degli ignoranti.
+[charslot(slot = "m", name = "avg_npc_1966_1#1$1")]
+[name="Eloysius"]Al di là delle politiche dei singoli paesi, gli infetti sono un problema che nessuno può ignorare: chiunque abbia un minimo di buon senso dovrebbe capire quanto sia importante il risultato scientifico che avete ottenuto.
+[name="Eloysius"]L'unica cosa che mi incuriosisce è che, dopo una scoperta così rivoluzionaria e senza nessuna iniziativa commerciale al seguito, Rhodes Island sembra un po' troppo discreta.
+[dialog]
+[charslot(slot = "m", focus="n")]
+[Decision(options="È per questo che sei venuta a cercarci?;Questo non spiega come tu sia venuta a sapere dei nostri spostamenti.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot = "m", name = "avg_npc_1966_1#1$1")]
+[name="Eloysius"]Oh, non è difficile da capire. Credo che chiunque voglia entrare adesso nel distretto minerario centrale del lontano nord abbia lo stesso motivo.
+[charslot(slot = "m", name = "avg_1037_amiya3_1#1$1")]
+[name="Amiya"]Vuole dire che anche lei deve entrare nel distretto minerario centrale del lontano nord?
+[charslot(slot = "m", name = "avg_npc_1966_1#11$1")]
+[name="Eloysius"]Perché, voi no?
+[charslot(slot = "m", name = "avg_1037_amiya3_1#7$1")]
+[name="Amiya"]Noi… sì, dobbiamo entrarci.
+[charslot(slot = "m", name = "avg_npc_1966_1#1$1")]
+[name="Eloysius"]Appunto.
+[name="Eloysius"]Voi non avete modo di entrare nel distretto minerario, e io, guarda caso, ho bisogno di qualche esperto di oripatia con le competenze giuste: una collaborazione perfetta.
+[dialog]
+[charslot(slot = "m", focus="n")]
+[Decision(options="Quindi vuoi che entriamo nel distretto minerario con te?", values="1")]
+[Predicate(references="1")]
+[charslot(slot = "m", name = "avg_npc_1966_1#12$1")]
+[name="Eloysius"]Mi pare ovvio.
+[name="Eloysius"]Dopotutto, chi governa qui non vedrà di buon occhio una che arriva da Grypherburg a ficcare il naso negli affari del lontano nord.
+[name="Eloysius"]Al momento, la copertura da carovana non può aiutare né voi né me. Saltiamo gli intermediari e stringiamoci la mano qui e ora: non è poi una cattiva soluzione.
+[charslot(slot = "m", name = "avg_1037_amiya3_1#6$1")]
+[name="Amiya"]Ma cosa vuole fare nel distretto minerario? E di cosa ha bisogno da noi?
+[charslot(slot = "m", name = "avg_npc_1966_1#10$1")]
+[name="Eloysius"]Ehm… non sono stata abbastanza chiara?
+[name="Eloysius"]Vorrei che Rhodes Island mi accompagnasse nel distretto minerario per collaborare alle indagini sulla questione degli infetti.
+[charslot(slot = "m", name = "avg_1037_amiya3_1#6$1")]
+[name="Amiya"]La questione degli infetti? Cioè, di preciso…
+[charslot(slot = "m", name = "avg_npc_1966_1#4$1")]
+[name="Eloysius"]Oh… mia ingenua signorina Cautus, la mia pazienza è tanta, ma non infinita. A questo punto non c'è bisogno di fare finta di niente, no?
+[charslot(slot = "m", name = "avg_1037_amiya3_1#6$1")]
+[name="Amiya"]No, glielo sto chiedendo sul serio.
+[name="Amiya"]Abbiamo perso i contatti con una nostra squadra medica itinerante nel distretto minerario centrale del lontano nord, e dobbiamo ritrovarla.
+[name="Amiya"]Non sappiamo davvero cosa sia questa “questione degli infetti” di cui parla. Speriamo che possa spiegarsi meglio.
+[charslot(slot = "m", name = "avg_npc_1966_1#4$1")]
+[multiline(name="Eloysius")]Volete entrare nel distretto minerario solo per—
+[charslot(slot = "m", name = "avg_npc_1966_1#11$1")]
+[multiline(name="Eloysius",end=true)]Aspettate, quindi davvero non lo sapete?
+[name="Eloysius"]Non è possibile. Per quanto ne so, negli ultimi anni i vostri presidi medici in tutta Ursus sono aumentati a vista d'occhio—
+[charslot]
+Sul volto della giovane, il sospetto lascia il posto a una semplice perplessità, che infine si trasforma in un'improvvisa illuminazione.
+Capisce in fretta dove sbagliavano le sue supposizioni.
+[charslot(slot = "m", name = "avg_npc_1966_1#11$1")]
+[name="Eloysius"]—No. Hai appena detto “squadra medica itinerante”…
+[charslot(slot = "m", name = "avg_npc_1966_1#3$1")]
+[name="Eloysius"]Senza uffici fissi, non ci sono nemmeno contatti e scambi di informazioni stabili. Non so cosa sia successo a Rhodes Island, ma a quanto pare la vostra capacità di raccogliere informazioni ora è piuttosto limitata.
+[name="Eloysius"]Proprio perché siete in Ursus non avete grandi mezzi; e proprio perché non sapete niente, continuate a sbattere alla cieca contro un muro dopo l'altro… dico bene?
+[name="Eloysius"]……
+[charslot(slot = "m", name = "avg_npc_1966_1#2$1")]
+[name="Eloysius"]Maledizione, sono stata troppo precipitosa.
+[dialog]
+[charslot(slot = "m", focus="n")]
+[Decision(options="Non sappiamo niente di questa questione degli infetti di Ursus di cui parli.;Ha a che fare con lo stato anomalo in cui si trova Bresk?", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot = "m", name = "avg_npc_1966_1#10$1")]
+[name="Eloysius"]…Lasciamo perdere, fate finta che non abbia detto niente. Il favore di prima consideratelo un regalo, non serve ringraziare.
+[charslot(slot = "m", name = "avg_1037_amiya3_1#6$1")]
+[name="Amiya"]Aspetti!
+[name="Amiya"]Se è venuta a cercarci, vuol dire che su questa faccenda c'è almeno la possibilità di collaborare.
+[name="Amiya"]Potrebbe almeno dirci che cosa è successo davvero nel distretto minerario…
+[charslot(slot = "m", name = "avg_npc_1966_1#10$1")]
+[name="Eloysius"]Ma io… uff! Avrei dovuto pensarci meglio prima di scegliere.
+[name="Eloysius"]E io che credevo che aveste sentito qualche voce e che per questo voleste entrare a ogni costo nel distretto minerario, sgomitando come matti. Dovreste saperlo: informazioni di prima mano come quelle valgono un sacco al mercato nero.
+[charslot(slot = "m", name = "avg_1037_amiya3_1#6$1")]
+[name="Amiya"]Non siamo quel genere di organizzazione… ma adesso non è importante.
+[name="Amiya"]Tutto ciò che riguarda gli infetti ci tocca da vicino per natura, ed è anche uno dei motivi per cui alla fine ha scelto di cercare noi, non è così?
+[name="Amiya"]La prego, ce lo dica.
+[charslot(slot = "m", name = "avg_npc_1966_1#2$1")]
+[name="Eloysius"]…E va bene! Tanto ormai sono qui, qualcuno dovrà pur fare qualcosa, anche se è per un branco di infetti.
+[charslot(slot = "m", name = "avg_1037_amiya3_1#6$1")]
+[name="Amiya"]Anche gli infetti sono gente di Ursus.
+[charslot(slot = "m", name = "avg_npc_1966_1#1$1")]
+[name="Eloysius"]Hai ragione, signorina Cautus: anche gli infetti sono gente di Ursus, per non parlare di quei minatori a cui Sua Maestà l'imperatore in persona ha promesso di “vivere, e non sopravvivere”.
+[name="Eloysius"]Sono proprio questi minatori a permettere alla macchina da guerra di Ursus di continuare a funzionare, ma i vecchi nobili corrotti e quelli che si sono lasciati marcire sotto la loro influenza non se ne sono ancora resi conto.
+[charslot(slot = "m", name = "avg_npc_1966_1#4$1")]
+[name="Eloysius"]Eppure dovranno capirlo: Ursus ha bisogno di cambiare.
+[name="Eloysius"]……
+[charslot(slot = "m", name = "avg_npc_1966_1#2$1")]
+[name="Eloysius"]Santo cielo, ma che sto dicendo… Meno male che qui non ci sono quei miei colleghi dalla lingua tagliente e velenosa, altrimenti mi seppellirebbero di risate.
+[charslot(slot = "m", name = "avg_1037_amiya3_1#6$1")]
+[name="Amiya"]Non dovrebbe vergognarsene.
+[charslot(slot = "m", name = "avg_npc_1966_1#3$1")]
+[name="Eloysius"]Le parole dette sono come acqua versata: non si possono più raccogliere. E con questo tempo, poi, gelano all'istante.
+[charslot(slot = "m", name = "avg_1037_amiya3_1#1$1")]
+[name="Amiya"]Allora, che cos'è questa questione degli infetti? Da quel che dice, sembra che riguardi i minatori infetti?
+[charslot(slot = "m", name = "avg_npc_1966_1#6$1")]
+[name="Eloysius"]Ascoltate, se osate andarlo a raccontare in giro…
+[charslot(slot = "m", name = "avg_1037_amiya3_1#6$1")]
+[name="Amiya"]Le garantisco che, qualunque cosa stia per dirci, non ne trapelerà nulla.
+[name="Amiya"]Metterci contro Ursus non ci porterebbe alcun vantaggio, lo sappiamo benissimo.
+[charslot(slot = "m", name = "avg_npc_1966_1#3$1")]
+[name="Eloysius"]Lasciatemi pensare un attimo da dove cominciare…
+[charslot(slot = "m", name = "avg_npc_1966_1#4$1")]
+[name="Eloysius"]Dovreste sapere che Bresk confina con il distretto minerario centrale del lontano nord, ed è anche la più grande città mobile del nord di Ursus.
+[name="Eloysius"]Per questo Bresk si occupa della gestione di trentamila chilometri quadrati di miniere sparse in tutto il lontano nord, e di duecentomila infetti.
+[charslot(slot = "m", name = "avg_1037_amiya3_1#6$1")]
+[name="Amiya"]……
+[dialog]
+[charslot]
+[charslot(slot = "m", focus="n")]
+[Decision(options="La situazione generale di questo posto la conosciamo.;Che problemi ha avuto questo sistema di gestione?", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot = "m", name = "avg_npc_1966_1#4$1")]
+[name="Eloysius"]Non guardatemi così, vi prego… Scusate, so che un discorso del genere vi dà fastidio.
+[name="Eloysius"]Ma Sua Maestà, l'attuale imperatore, non vuole che questi minatori infetti vengano trattati come manodopera a basso costo; anzi, le sue politiche hanno riservato a Bresk parecchie attenzioni.
+[name="Eloysius"]Negli ultimi anni Bresk è rimasta in una situazione relativamente stabile, fino a tre mesi fa…
+[name="Eloysius"]Ecco, qui entrano in gioco la specialità della vostra stimata azienda e quell'articolo.
+[charslot(slot = "m", name = "avg_npc_1966_1#5$1")]
+[name="Eloysius"]Tre mesi fa, nel distretto minerario centrale del lontano nord è stato scoperto un gran numero di “infetti mutati”, con sintomi molto simili a quelli descritti nell'articolo.
+[charslot(slot = "m", name = "avg_1037_amiya3_1#5$1")]
+[name="Amiya"](Tre mesi fa? Ma non è stato proprio quando…)
+[dialog]
+[charslot]
+[Decision(options="Vuoi dire che…;È per questo che a Bresk c'è la legge marziale?", values="1;2")]
+[Predicate(references="1;2")]
+[Decision(options="Quanti infetti “mutati” sono comparsi nel distretto minerario centrale?", values="1")]
+[Predicate(references="1")]
+[charslot(slot = "m", name = "avg_npc_1966_1#5$1")]
+[name="Eloysius"]Il problema è proprio questo…
+[name="Eloysius"]Adesso nessuno sa quanti infetti “normali” siano rimasti nel distretto minerario centrale.
+[dialog]
+[StopSound(channel="ca", fadetime=2)]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=2)]
+[charslot]
+[Background]
+[Image]

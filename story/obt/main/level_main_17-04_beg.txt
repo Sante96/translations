@@ -1,0 +1,1070 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[gridbg(imagegroup="47_g14_skyovercast_L1/47_g14_skyovercast_R1/47_g14_skyovercast_L2/47_g14_skyovercast_R2", solidwidth="1280/1280/1280/1280", solidheight="720/720/720/720",x=-640,fadetime=1)]
+[largebgtween(duration = 60,yFrom = 360, yTo = 720,block = false)]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[playMusic(key="$m_avg_ursusdaily_loop", volume=0.6)]
+[delay(time=0.5)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0, block=true)]
+[Subtitle(text="“Ci duole di non poter offrire garanzie a tempo indeterminato, ma qualche opportuno avvertimento possiamo darlo.”", x=300, y=330, alignment="center", size=25, delay=0.04, width=700)]
+[Subtitle(text="“Il rapporto tra Grypherburg e le varie Armate è come quello tra una mano e diverse paia di guanti.”", x=300, y=330, alignment="center", size=25, delay=0.04, width=700)]
+[Subtitle(text="“La Prima Armata è il paio di riserva, confezionato con il pelo di bestia da soma più abbondante e pregiato, e proprio per questo costretto in una taglia precisa. Non calza mai bene, e nessuno si aspetta che lo faccia.”", x=300, y=330, alignment="center", size=25, delay=0.04, width=700)]
+[Subtitle(text="“Il che significa che chiunque provi a infilarlo deve conoscere il modo giusto per farlo, e sopportare un po' di inevitabile dolore.”", x=300, y=330, alignment="center", size=25, delay=0.04, width=700)]
+[Subtitle]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[gridbg]
+[Dialog]
+[charslot]
+[Background(image="73_g15_exurbforest",screenadapt="coverall")]
+[Delay(time=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[animtext(id = "at1", name = "group_location_stamp", style="avg_both", pos = "-400,-200", block = false)]<p=1>Zona di attracco di Zelgrad, nel bosco</><p=2>20 gennaio 1102, 12:08</>
+[delay(time=3)]
+[animtextclean]
+[delay(time=1)]
+[PlaySound(key="$d_gen_walk_n",volume=1)]
+[charslot(slot="l",name="avg_1037_amiya3_1#1$1",afrom=0, ato=1,duration=1.5)]
+[charslot(slot="r",name="avg_4179_monstr_1#1$1",afrom=0, ato=1,duration=1.5)]
+[delay(time=2)]
+[charslot(slot="l",name="avg_1037_amiya3_1#1$1",focus="l")]
+[name="Amiya"]La zona di attracco… Più avanti dovrebbe esserci la città vera e propria di Zelgrad.
+[name="Amiya"]Secondo le indicazioni di questa mappa, chi ha documenti di accesso ufficiali deve passare dalla corsia preferenziale. Il nostro documento ha una scadenza, dobbiamo entrare in città il prima possibile.
+[charslot(slot="r",name="avg_4179_monstr_1#1$1",focus="r")]
+[name="Mon3tr"]Là davanti ci sono parecchie file, ma non ne vedo nessuna con scritto “corsia preferenziale”.
+[Dialog]
+[charslot(slot="l",name="avg_1037_amiya3_1#1$1",focus="n")]
+[charslot(slot="r",name="avg_4179_monstr_1#1$1",focus="n")]
+[Decision(options="E poi, in teoria, una volta alla zona di attracco qualcuno dovrebbe venirci a prendere.", values="1")]
+[Predicate(references="1")]
+[charslot(slot="l",name="avg_1037_amiya3_1#7$1",focus="l")]
+[name="Amiya"]Aspettiamo un po' qui, magari tra poco—
+[charslot(slot="r",name="avg_4179_monstr_1#10$1",focus="r")]
+[name="Mon3tr"]Vado ad acchiappare qualcuno e glielo chiedo.
+[Dialog]
+[PlaySound(key="$rungeneral", volume=1,channel="1")]
+[charslot(slot="r",afrom=1, ato=0,duration=1.5,focus="r")]
+[stopsound(channel="1",fadetime=1.5)]
+[delay(time=2)]
+[charslot(slot="l",name="avg_1037_amiya3_1#5$1",focus="l")]
+[name="Amiya"]Signorina Mon3tr!
+[charslot]
+[Dialog]
+[Decision(options="Lasciala andare.;Sa quello che fa.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_1037_amiya3_1#2$1",focus="m")]
+[name="Amiya"]Ho paura che, se la scambiano per un'infetta, la attacchino—
+[charslot(slot="m",name="avg_npc_1730_1#3$1",focus="m")]
+[name="Raidian"]Lo schieramento delle truppe qui corrisponde a quello dei distretti amministrativi segreti che conosco. La Prima Armata non tollererebbe disordini del genere, soprattutto adesso che ha dichiarato di accogliere gli infetti.
+[charslot(slot="m",name="avg_npc_1730_1#2$1",focus="m")]
+[name="Raidian"]Però i segnali elettrici qui intorno mettono davvero un po' d'ansia…
+[charslot(slot="m",name="avg_4228_closur_1#14$1",focus="m")]
+[name="Closure"]Mh? Allora mando un drone a dare un'occhiata?
+[charslot]
+[Dialog]
+[PlaySound(key="$rungeneral", volume=1,channel="2")]
+[charslot(slot="m",name="avg_4179_monstr_1#1$1",afrom=0, ato=1,duration=1.5)]
+[stopsound(channel="2",fadetime=1.5)]
+[delay(time=1.5)]
+[name="Mon3tr"]Ho la risposta!
+[charslot(slot="m",name="avg_4179_monstr_1#4$1",focus="m")]
+[name="Mon3tr"]La corsia preferenziale è sospesa: dicono che qualche ora fa qualcuno ha provato a sgattaiolare in città da lì per evitare i controlli.
+[charslot(slot="m",name="avg_4179_monstr_1#2$1",focus="m")]
+[name="Mon3tr"]La corsia ordinaria invece è ancora aperta, solo che fanno passare la gente col contagocce.
+[charslot(slot="m",name="avg_1037_amiya3_1#3$1",focus="m")]
+[name="Amiya"]…A quanto pare non abbiamo molta fortuna.
+[Dialog]
+[charslot(slot="m",name="avg_1037_amiya3_1#3$1",focus="n")]
+[Decision(options="Amiya, entro quando dobbiamo essere in città, al più tardi?", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_1037_amiya3_1#6$1",focus="m")]
+[name="Amiya"]Entro le sei di stasera. Tra la zona di attracco e l'ingresso della città c'è ancora un bel tratto: anche con la navetta ci vogliono almeno quattro ore.
+[name="Amiya"]Non possiamo trattenerci troppo qui. Se ci mettiamo in coda e andiamo avanti a questo ritmo, temo che il lasciapassare scadrà prima che riusciamo a entrare.
+[charslot(slot="m",name="avg_4228_closur_1#4$1",focus="m")]
+[name="Closure"]Non possiamo cercare qualcuno dall'aria più accomodante, mostrargli il documento e farci passare sottobanco?
+[charslot(slot="m",name="avg_npc_1730_1#3$1",focus="m")]
+[multiline(name="Raidian")]Un soldato di Ursus non ti fa uno strappo alla regola solo perché ha l'aria accomodante.
+[charslot(slot="m",name="avg_npc_1730_1#1$1",focus="m")]
+[multiline(name="Raidian")]Però, per trattare con loro, c'è un metodo preciso.
+[charslot(slot="m",name="avg_npc_1730_1#1$1",focus="m")]
+[name="Raidian"]Dottore.
+[Dialog]
+[charslot(slot="m",focus="n")]
+[Decision(options="Vuoi che ti regga il gioco?", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_npc_1730_1#8$1",focus="m")]
+[name="Raidian"]Semplicissimo: tra poco, quando serve, ti basta assumere un'aria grave e imperscrutabile e annuire, tutto qui.
+[charslot]
+Mentre parla, i bracci meccanici sulla sua schiena cominciano a muoversi. Non molto: quel tanto che basta perché chi si avvicina veda che sta facendo qualcosa.
+Subito dopo, da tutti i dispositivi di comunicazione delle guardie intorno esce all'unisono un fischio acuto.
+Ben presto un uomo dall'aria di ufficiale si dirige a grandi passi verso il gruppo di Rhodes Island.
+[Dialog]
+[PlaySound(key="$d_gen_walk_n",volume=1)]
+[charslot(slot="m",name="avg_npc_1976_1#1$1",afrom=0, ato=1,duration=1.5)]
+[delay(time=2)]
+[name="Soldato distaccato"]Voi! Chi siete? Sono le tue Arti a disturbare le comunicazioni?
+[charslot(slot="m",name="avg_npc_1730_1#5$1",focus="m")]
+[name="Raidian"]Oh, finalmente vi siete degnati di venire. Cominciavo a pensare che a Zelgrad non ci fosse più un solo soldato che prende sul serio il servizio.
+[charslot(slot="m",name="avg_npc_1730_1#5$1",focus="m")]
+[name="Raidian"]Siamo un'équipe di ricerca farmaceutica, veniamo da Grypherburg e ci rechiamo a Zelgrad per conto del Consiglio imperiale, a verificare lo stato di avanzamento di un progetto riservato. Ecco il lasciapassare con il sigillo di Sua Maestà.
+[charslot(slot="m",name="avg_npc_1730_1#6$1",focus="m")]
+[name="Raidian"]Al mio fianco c'è chi Sua Maestà in persona ha voluto come consulente tecnico, e voi osate trattarci con tanta sufficienza!
+[Dialog]
+[charslot(slot="m",focus="n")]
+[Decision(options="(Annuire con aria grave);(Annuire con aria altezzosa)", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_npc_1976_1#1$1",focus="m")]
+[name="Soldato distaccato"]Lei… non ha proprio l'aria di essere di Ursus.
+[charslot(slot="m",name="avg_npc_1730_1#6$1",focus="m")]
+[name="Raidian"]Adesso basta. Abbiamo aspettato qui solo perché chi doveva venire a riceverci non si è mai visto, e per questo ai vostri occhi saremmo noi i sospetti?
+[name="Raidian"]È così che fa le cose la vostra Prima Armata? Benissimo: lo riporteremo fedelmente nel rapporto per Sua Maestà.
+[charslot(slot="m",name="avg_npc_1976_1#1$1",focus="m")]
+[name="Soldato distaccato"]Mi scusi, aspetti un momento, non abbiamo ricevuto nessuna comunicazione—
+[charslot]
+[Dialog]
+[stopmusic(fadetime=1)]
+[PlaySound(key="$rungeneral", volume=1,channel="4")]
+[stopsound(channel="4",fadetime=1)]
+[charslot(slot="m",name="avg_4225_tanya_1#1$2",bstart=0.2,bend=0.7,afrom=0, ato=1,duration=1.5)]
+[delay(time=2)]
+[CameraShake(duration=0.3, xstrength=40, ystrength=40, vibrato=50, randomness=70, fadeout=true, block=false)]
+[charslot(slot="m",name="avg_4225_tanya_1#1$2",bstart=0.2,bend=0.7,focus="m")]
+[name="？？？"]Non entrate!
+[charslot(slot="m",name="avg_npc_1730_1#9$1",focus="m")]
+[name="Raidian"]——？！
+[CameraShake(duration=0.3, xstrength=40, ystrength=40, vibrato=50, randomness=70, fadeout=true, block=false)]
+[charslot(slot="m",name="avg_4225_tanya_1#1$2",bstart=0.2,bend=0.7,focus="m")]
+[name="？？？"]Non entrate a Zelgrad!
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, style = "slider", inverse = true, fadetime=2, block=true)]
+[charslot]
+[Background(image="73_g15_exurbforest",screenadapt="coverall")]
+[Delay(time=1)]
+[PlayMusic(intro="$plot_intro", key="$plot_loop", volume=0.6)]
+[charslot(slot="l",name="avg_npc_1969_1#1$1",posfrom="0,0", posto="-100,0",duration=0)]
+[charslot(slot="r",name="avg_npc_1971_1#1$1",posfrom="0,0", posto="100,0",duration=0)]
+[Blocker(a=0, r=0, g=0, b=0, style = "slider", inverse = true, fadetime=2, block=true)]
+[delay(time=1)]
+[charslot]
+[charslot(slot="l",name="avg_npc_1970_1#1$1",focus="l")]
+[charslot(slot="r",name="avg_npc_2225_1#1$1",focus="n")]
+[name="Minatore in ansia"]C'è ancora una fila lunghissima…
+[charslot(slot="r",name="avg_npc_2225_1#1$1",focus="r")]
+[name="Giovane dai modi calmi"]La fila continua ad allungarsi. A quanto pare, in tanti hanno sentito dire che Zelgrad accoglie gli infetti.
+[charslot(slot="r",name="avg_npc_2225_1#3$1",focus="r")]
+[name="Giovane dai modi calmi"]Non preoccuparti.
+[charslot(slot="l",name="avg_npc_1970_1#1$1",focus="l")]
+[name="Minatore in ansia"]Non è questo che mi preoccupa—
+[charslot]
+[Dialog]
+[delay(time=1)]
+[playsound(key="$d_avg_crwddiscuss_outside",loop=true,volume=0.4,channel="out1")]
+[charslot(slot="l",name="avg_npc_1970_1#1$1",focus="l")]
+[charslot(slot="r",name="avg_npc_2225_1#1$1",focus="n")]
+[name="Minatore in ansia"]Aspetta, là dietro sta succedendo qualcosa.
+[name="Minatore in ansia"]Quel tipo è vestito in modo stranissimo…
+[name="Minatore in ansia"]No, aspetta. Anzi: ma quella è davvero una persona?
+[Dialog]
+[stopsound(channel="out1",fadetime=0.5)]
+[Blocker(a=1, r=0, g=0, b=0, style = "slider", inverse = true, fadetime=2, block=true)]
+[charslot]
+[Delay(time=0.5)]
+[playsound(key="$d_avg_crwddiscuss_outside",loop=true,volume=0.7,channel="out2")]
+[Background(image="73_g15_exurbforest",screenadapt="coverall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, style = "slider", inverse = true, fadetime=2, block=true)]
+La figura dall'aspetto bizzarro si lancia dritta verso un gruppo in fondo alla coda, e quel movimento improvviso sparpaglia in un attimo anche le file vicine.
+Per un istante, innumerevoli sguardi smarriti convergono sullo stesso punto.
+[stopsound(channel="out2",fadetime=0.5)]
+[charslot(slot="m",name="avg_4225_tanya_1#1$2",focus="m")]
+[name="？？？"]Datemi retta, non entrate a Zelgrad!
+[name="？？？"]Ci sono cose strane, una polvere mai vista prima, chi la tocca si infetta—
+[charslot(slot="m",name="avg_1037_amiya3_1#5$1",focus="m")]
+[name="Amiya"]Polvere…?
+[charslot]
+[Dialog]
+[PlaySound(key="$rungeneral", volume=1,channel="3")]
+[charslot(slot="m",name="avg_npc_082",afrom=0, ato=1,duration=1.5)]
+[stopsound(channel="3",fadetime=1.5)]
+[delay(time=1.5)]
+[name="Guardia agitata"]—Maledizione! Chiudi subito quella bocca!
+[charslot(slot="m",name="avg_4225_tanya_1#1$2",focus="m")]
+[name="？？？"]Adesso qui non è sicuro, non entrate! Non entrate!!
+[name="？？？"]Andate via—
+[charslot(slot="m",name="avg_npc_1976_1#1$1",focus="m")]
+[name="Soldato distaccato"]…Di nuovo tu…
+[charslot(slot="m",name="avg_npc_082",focus="m")]
+[name="Guardia agitata"]Mi scusi, tenente Grisha! Ci siamo distratti e quella è riuscita a infilarsi su una navetta—
+[name="Guardia agitata"]La portiamo via subito!
+[charslot(slot="m",name="avg_npc_1976_1#1$1",focus="m")]
+[name="Soldato distaccato"]Sbrigatevi.
+[charslot(slot="m",name="avg_4225_tanya_1#1$2",focus="m")]
+[name="？？？"]Non c'è tempo, ricordatevi quello che ho detto—
+[name="？？？"]Non entrate!
+[Dialog]
+[charslot(slot="r",name="avg_npc_082",afrom=0, ato=1,posfrom="120,0", posto="70,0",duration=1)]
+[delay(time=1)]
+[stopmusic(fadetime=1.5)]
+[PlaySound(key="$d_avg_clothmovement", volume=1)]
+[charslot(slot="r",afrom=1, ato=0,posfrom="70,0", posto="150,0",duration=1)]
+[charslot(slot="m",afrom=1, ato=0,posfrom="0,0", posto="80,0",duration=1)]
+[delay(time=1.5)]
+[charslot]
+[name="Tutti"]……
+[charslot(slot="m",name="avg_npc_1976_1#1$1",focus="m")]
+[name="Soldato distaccato"]Circolate! Avete trenta secondi per tornare nelle vostre file, o finite in fondo alla coda!
+[charslot]
+[Dialog]
+[PlaySound(key="$d_gen_walk_n",volume=1)]
+[charslot(slot="l",name="avg_npc_1969_1#1$1",posfrom="0,0", posto="-100,0",duration=0)]
+[charslot(slot="r",name="avg_npc_1971_1#1$1",posfrom="0,0", posto="100,0",duration=0)]
+[delay(time=0.5)]
+[PlaySound(key="$d_gen_walk_n",volume=1)]
+[charslot(slot="l",duration=0,afrom=1, ato=0,duration=1)]
+[charslot(slot="m",duration=0,afrom=1, ato=0,duration=1.5)]
+[charslot(slot="r",duration=0,afrom=1, ato=0,duration=1.8)]
+[delay(time=2)]
+[charslot]
+[playMusic(key="$m_avg_ursusdaily_loop", volume=0.6)]
+[charslot(slot="m",name="avg_npc_1730_1#4$1",focus="m")]
+[name="Raidian"]Devo proprio chiederlo: che cos'era…?
+[charslot(slot="m",name="avg_npc_1976_1#1$1",focus="m")]
+[name="Soldato distaccato"]Una pazza, non ci faccia caso.
+[charslot(slot="m",name="avg_npc_1730_1#4$1",focus="m")]
+[name="Raidian"]Dove la porteranno?
+[charslot(slot="m",name="avg_npc_1976_1#1$1",focus="m")]
+[name="Soldato distaccato"]Se nessuno paga la cauzione, resterà in cella almeno qualche giorno.
+[charslot(slot="m",name="avg_npc_1730_1#2$1",focus="m")]
+[name="Raidian"]Sembra che non sia la prima volta che succede.
+[charslot(slot="m",name="avg_npc_1976_1#1$1",focus="m")]
+[name="Soldato distaccato"]È importante?
+[charslot(slot="m",name="avg_npc_1730_1#5$1",focus="m")]
+[name="Raidian"]È importante.
+[name="Raidian"]Anzi, è proprio perché Zelgrad tollera persino pazzi del genere che merita davvero il nome di “città del domani”, non trova?
+[charslot(slot="m",name="avg_npc_1976_1#1$1",focus="m")]
+[name="Soldato distaccato"]……
+[charslot]
+Il soldato dal volto severo non dice nulla. Fissa Raidian in viso senza né approvare né smentire, come se volesse metterle pressione col silenzio.
+Ma Raidian percepisce un tremito insolito nei suoi segnali elettrici.
+Sorride.
+[charslot(slot="m",name="avg_npc_1730_1#1$1",focus="m")]
+[name="Raidian"]Certo, però, tutto questo è un po' preoccupante, signore.
+[name="Raidian"]Dobbiamo entrare a Zelgrad per verificare di persona che queste preoccupazioni siano infondate e che qui, in realtà, vada tutto come sempre.
+[charslot(slot="m",name="avg_npc_1976_1#1$1",focus="m")]
+[name="Soldato distaccato"]…Prima devo verificare l'identità di tutti voi e l'autenticità del documento.
+[charslot(slot="m",name="avg_npc_1730_1#1$1",focus="m")]
+[name="Raidian"]Ma certo. Solo, faccia in fretta, d'accordo?
+[charslot(slot="m",name="avg_npc_1730_1#1$1",focus="m")]
+[name="Raidian"]In fondo, se il nostro ingresso in città ha subito ritardi, la colpa è di una negligenza da parte di Zelgrad.
+[charslot]
+[Dialog]
+[PlaySound(key="$d_avg_paper1",volume=1)]
+[delay(time=1)]
+[Blocker(a=1, r=0, g=0, b=0, style = "slider", inverse = true, fadetime=2, block=true)]
+[charslot]
+[PlaySound(key="$d_avg_paper1",volume=1)]
+[Delay(time=0.5)]
+[Background(image="73_g15_exurbforest",screenadapt="coverall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, style = "slider", inverse = true, fadetime=2, block=true)]
+[charslot(slot="m",name="avg_npc_1976_1#1$1",focus="m")]
+[name="Soldato distaccato"]…Grazie dell'attesa. Identità e documento sono in regola.
+[name="Soldato distaccato"]Ricontrollo i dati. Nome della società e numero dei visitatori?
+[charslot(slot="m",name="avg_1037_amiya3_1#1$1",focus="m")]
+[name="Amiya"]Rhodes Island Pharmaceuticals, cinque persone.
+[charslot(slot="m",name="avg_npc_1976_1#1$1",focus="m")]
+[name="Soldato distaccato"]Scopo della visita?
+[charslot(slot="m",name="avg_1037_amiya3_1#1$1",focus="m")]
+[name="Amiya"]Ci manda il Consiglio imperiale, per dare supporto alla ricerca del “Progetto Zero”.
+[charslot(slot="m",name="avg_npc_1976_1#1$1",focus="m")]
+[name="Soldato distaccato"]Confermato.
+[name="Soldato distaccato"]Seguitemi.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, style = "slider", inverse = true, fadetime=2, block=true)]
+[charslot]
+[Delay(time=0.5)]
+[Background(image="73_g15_exurbforest",screenadapt="coverall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, style = "slider", inverse = true, fadetime=2, block=true)]
+[charslot(slot="l",name="avg_npc_2225_1#1$1",focus="n")]
+[charslot(slot="r",name="avg_npc_082",focus="r")]
+[name="Guardia spazientita"]Ho detto di scaricare tutto quello che c'è sul carretto per l'ispezione.
+[name="Guardia spazientita"]Non ho voglia di ripetertelo, a meno che anche tu non voglia entrare di contrabbando.
+[charslot(slot="l",name="avg_npc_2225_1#10$1",focus="l")]
+[name="Giovane dai modi calmi"]Anche…?
+[charslot(slot="l",name="avg_npc_2225_1#9$1",focus="l")]
+[name="Giovane dai modi calmi"]Certo che no, signore. Non voglio far perdere tempo a nessuno, ma la prego, mi ascolti—
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, style = "slider", inverse = true, fadetime=2, block=true)]
+[charslot]
+[Delay(time=0.5)]
+[Background(image="73_g15_exurbforest",screenadapt="coverall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, style = "slider", inverse = true, fadetime=2, block=true)]
+[charslot(slot="l",name="avg_1037_amiya3_1#5$1",focus="l")]
+[charslot(slot="r",name="avg_npc_1976_1#1$1",focus="n")]
+[name="Amiya"]Là, che cos'è…?
+[charslot(slot="r",name="avg_npc_1976_1#1$1",focus="r")]
+[name="Soldato distaccato"]La corsia ordinaria per gli infetti.
+[charslot(slot="l",name="avg_1037_amiya3_1#7$1",focus="l")]
+[name="Amiya"]C'è tantissima gente in fila. È inverno: devono restare fuori ad aspettare così, in coda? Eppure qui alla corsia preferenziale non c'è nessuno.
+[charslot(slot="r",name="avg_npc_1976_1#1$1",focus="r")]
+[name="Soldato distaccato"]Le regole sono queste.
+[name="Soldato distaccato"]Fino a nuovo avviso, anche la corsia preferenziale sarebbe dovuta restare chiusa.
+[name="Soldato distaccato"]La Prima Armata ha già fatto un'eccezione per voi.
+[charslot(slot="l",name="avg_1037_amiya3_1#3$1",focus="l")]
+[name="Amiya"]Vi ringrazio dell'aiuto, signore, ma quello che volevo dire è…
+[charslot]
+[name="Voce che litiga"]Non voglio… piantala… con le chiacchiere—
+[name="Voce che litiga"]—portarti dietro—
+[name="Voce che litiga"]—a Zelgrad!!
+Poco lontano, davanti a un altro ingresso, alcune guardie armate di tutto punto spintonano una persona infetta di bassa statura, tra insulti sempre più forti.
+Chi subisce le angherie non sembra affatto spaventato: si limita a indietreggiare docile di qualche passo, con la schiena sempre ben dritta.
+Tutt'intorno ci sono persone che hanno tutta l'aria di essere lavoratori. Alcuni sembrano minatori, altri operai edili…
+Fanno tutti cerchio attorno alla persona infetta, in un atteggiamento chiaramente protettivo.
+[charslot(slot="m",name="avg_1037_amiya3_1#3$1",focus="m")]
+[name="Amiya"]……
+[charslot(slot="m",name="avg_4179_monstr_1#8$1",focus="m")]
+[name="Mon3tr"]Amiya?
+[charslot(slot="m",name="avg_npc_1976_1#1$1",focus="m")]
+[name="Soldato distaccato"]Se tirate ancora per le lunghe, il documento scadrà prima che riusciate a entrare.
+[charslot(slot="m",name="avg_1037_amiya3_1#6$1",focus="m")]
+[name="Amiya"]Mi scusi, signore. Prima devo—
+[Dialog]
+[PlaySound(key="$d_gen_walk_n",volume=1)]
+[charslot(slot="m",name="avg_1037_amiya3_1#6$1",afrom=1, ato=0,duration=1.5)]
+[delay(time=2)]
+[charslot]
+[Blocker(a=1, r=0, g=0, b=0, style = "slider", inverse = true, fadetime=2, block=true)]
+[charslot]
+[Delay(time=0.5)]
+[Background(image="73_g15_exurbforest",screenadapt="coverall")]
+[Delay(time=1)]
+[charslot(slot="l",name="avg_npc_2225_1#9$1")]
+[charslot(slot="r",name="avg_npc_082")]
+[Blocker(a=0, r=0, g=0, b=0, style = "slider", inverse = true, fadetime=2, block=true)]
+[charslot(slot="l",name="avg_npc_2225_1#9$1",focus="l")]
+[charslot(slot="r",name="avg_npc_082",focus="n")]
+[name="Giovane dai modi calmi"]…Abbiamo rispettato la fila e aspettiamo qui da tre giorni. Nel frattempo le vostre pattuglie hanno già controllato il carretto: perché bisogna rifarlo un'altra volta?
+[charslot(slot="l",name="avg_npc_2225_1#9$1",focus="l")]
+[name="Giovane dai modi calmi"]Perché, insomma? Per entrare a Zelgrad non possiamo tenerci nemmeno quel poco che ci resta per vivere?
+[charslot(slot="r",name="avg_npc_082",focus="r")]
+[name="Guardia spazientita"]Te l'ho detto, a Zelgrad non vi mancheranno né il cibo né i vestiti! Nessuno può portarsi dentro tutta questa roba senza permesso!
+[charslot(slot="l",name="avg_npc_2225_1#9$1",focus="l")]
+[name="Giovane dai modi calmi"]Anche fosse così, non può portarci via gli ultimi beni che ci restano.
+[charslot(slot="r",name="avg_npc_082",focus="r")]
+[name="Guardia spazientita"]Tsk, ma tu non vuoi proprio capire—
+[Dialog]
+[charslot]
+[PlaySound(key="$d_gen_walk_n",volume=1)]
+[charslot(slot="m",name="avg_1037_amiya3_1#6$1",afrom=0, ato=1,duration=1.5)]
+[delay(time=2)]
+[name="Amiya"]Scusate, ma devo interrompervi…
+[charslot(slot="m",name="avg_npc_082",focus="m")]
+[name="Guardia spazientita"]Mettiti in fondo alla fila!
+[charslot(slot="m",name="avg_1037_amiya3_1#6$1",focus="m")]
+[name="Amiya"]Vengo dalla corsia preferenziale.
+[Dialog]
+[charslot]
+A quelle parole la guardia lancia un'occhiata verso la corsia preferenziale. All'ingresso di quella fila solitaria ci sono solo poche persone, e tutte guardano verso di lui.
+Distolto lo sguardo dall'ufficiale in piedi laggiù, osserva la ragazza con aria più indagatrice.
+[charslot(slot="m",name="avg_npc_082",focus="m")]
+[name="Guardia spazientita"](A bassa voce) Ma quale corsia preferenziale, oggi non era tutto chiuso? Non sarà mica un pezzo grosso…
+[charslot(slot="m",name="avg_1037_amiya3_1#6$1",focus="m")]
+[name="Amiya"]Potete dirmi perché state litigando?
+[charslot(slot="m",name="avg_npc_2225_1#9$1",focus="m")]
+[name="Giovane dai modi calmi"]Questo signore insiste per trattenere le provviste che ci siamo portati, e se non accettiamo non possiamo entrare a Zelgrad.
+[charslot(slot="m",name="avg_npc_082",focus="m")]
+[name="Guardia spazientita"]Sono le regole!
+[charslot(slot="m",name="avg_1037_amiya3_1#7$1",focus="m")]
+[name="Amiya"]Posso chiedervi che cosa c'è su questo carretto?
+[charslot(slot="m",name="avg_npc_2225_1#1$1",focus="m")]
+[name="Giovane dai modi calmi"]Solo un po' di grano e qualche sacco di farina già macinata, messi da parte a fatica quando lavoravamo ancora in miniera.
+[charslot]
+Così dicendo, solleva un angolo del telo che copre il carretto e mostra il carico ad Amiya.
+[charslot(slot="m",name="avg_1037_amiya3_1#3$1",focus="m")]
+[name="Amiya"](Sembrano proprio soltanto provviste, e da loro non percepisco nessuna ostilità.)
+[charslot(slot="m",name="avg_1037_amiya3_1#7$1",focus="m")]
+[name="Amiya"](Però la forma di questi sacchi… cos'altro ci nascondono dentro?)
+[charslot]
+Amiya osserva con una certa curiosità quella giovane figura, e ne incrocia lo sguardo franco e diretto.
+[charslot(slot="m",name="avg_1037_amiya3_1#7$1",focus="m")]
+[name="Amiya"]……
+[charslot(slot="m",name="avg_1037_amiya3_1#8$1",focus="m")]
+[name="Amiya"]Signore, ecco il mio lasciapassare. Garantisco io per queste persone.
+[name="Amiya"]Non so quali “regole speciali” ci siano per entrare a Zelgrad, ma loro hanno con sé soltanto un po' di grano: non vale molto e non può fare del male a nessuno.
+[charslot(slot="m",name="avg_1037_amiya3_1#16$1",focus="m")]
+[name="Amiya"]Sono venuti fin qui dalle miniere, e lungo la strada avranno patito parecchio. Non le dispiacerà se questa povera gente che lavora sodo si fa qualche pasto in più a pancia piena, vero?
+[charslot(slot="m",name="avg_npc_082",focus="m")]
+[name="Guardia spazientita"]…Tsk.
+[name="Guardia spazientita"]E va bene. Un ultimo controllo, e poi vi lascio passare.
+[charslot(slot="m",name="avg_1037_amiya3_1#8$1",focus="m")]
+[name="Amiya"]Certo, però faccia attenzione, per favore: non strappi i sacchi, d'accordo?
+[charslot(slot="m",name="avg_npc_082",focus="m")]
+[name="Guardia spazientita"]Che seccatura… Va bene, sbrigatevi a passare con questa roba, non bloccate il passaggio e guai se vi vedo combinare qualcosa!
+[charslot(slot="m",name="avg_npc_2225_1#1$1",focus="m")]
+[name="Giovane dai modi calmi"]Grazie, signore.
+[charslot(slot="m",name="avg_npc_2225_1#3$1",focus="m")]
+[name="Giovane dai modi calmi"]E grazie anche a lei, gentile signorina. Non le ho nemmeno chiesto come si chiama—
+[charslot(slot="m",name="avg_1037_amiya3_1#12$1",focus="m")]
+[name="Amiya"]Non c'è di che!
+[Dialog]
+[PlaySound(key="$d_gen_walk_n",volume=1)]
+[charslot(slot="m",name="avg_1037_amiya3_1#12$1",afrom=1, ato=0,duration=1.5)]
+[delay(time=2)]
+[charslot]
+Quando la giovane figura dai modi posati rialza la testa, la Cautus si sta già avviando verso la propria fila, e a quegli occhi non resta che una schiena che si allontana.
+Subito dopo, la fila riprende a scorrere.
+[Dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Dialog]
+[charslot]
+[PlaySound(key="$d_avg_driveincar",loop=true,channel="car",volume=0.5)]
+[delay(time=2)]
+[name="Announcer"]“Dopo la galleria, davanti ai nostri occhi apparirà il centro urbano di Zelgrad.”
+[name="Announcer"]“Una rigogliosa cintura verde circonda la città, tra palazzi alti disposti in armonia: metà natura, metà futuro.”
+[name="Announcer"]“Qui chiunque lavori con impegno può conquistarsi con le proprie mani il rispetto che merita, e costruirsi una vita felice.”
+[name="Announcer"]“Questa è la città delle opportunità, la città del domani.”
+[Dialog]
+[Background(image="73_g1_exurbstreet_d",screenadapt="coverall")]
+[curtain(direction = 4,fillfrom = 0.01,fillto = 0.2,block=false)]
+[curtain(direction = 0,fillfrom = 0.01,fillto = 0.2,block=true)]
+[StopSound(channel="car",fadetime=1.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0, block=true)]
+[Subtitle(text="“…Benvenuti a casa, nuovi cittadini di Zelgrad.”", x=300, y=350, alignment="center", size=25, delay=0.04, width=700)]
+[delay(time=1)]
+[Subtitle]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[curtain(direction = 4,fillfrom = 0.2,fillto = 0.01,block=false,fadetime=1.5)]
+[curtain(direction = 0,fillfrom = 0.2,fillto = 0.01,block=true,fadetime=1.5)]
+[animtext(id = "at1", name = "group_location_stamp", style="avg_both", pos = "-400,-200", block = false)]<p=1>Centro urbano di Zelgrad, per strada</><p=2>20 gennaio 1102, 16:32</>
+[delay(time=3)]
+[animtextclean]
+[delay(time=1)]
+[PlayMusic(key="$darkness_03_loop", volume=0.6)]
+[charslot(slot="l",name="avg_npc_1970_1#1$1",focus="l")]
+[charslot(slot="r",name="avg_npc_2225_1#1$1",focus="n")]
+[name="Minatore in ansia"]Prof, guarda! Cosa c'è dietro quelle case?
+[charslot(slot="r",name="avg_npc_2225_1#10$1",focus="r")]
+[name="Giovane dai modi calmi"]Un rilievo del terreno, come una montagna, oppure… un muro?
+[charslot]
+[charslot(slot="m",name="avg_npc_2223_1#1$1",focus="m")]
+[name="Guardia seria"]Ci siete tutti, di questo gruppo?
+[name="Guardia seria"]Bene. Adesso venite tutti con me.
+[charslot(slot="m",name="avg_npc_1970_1#1$1",focus="m")]
+[name="Minatore in ansia"]…Dove ci porti? A sentire gli slogan che abbiamo visto per tutta la strada, adesso non dovremmo costruirci la vita con le nostre mani—
+[charslot(slot="m",name="avg_npc_2223_1#1$1",focus="m")]
+[name="Guardia seria"]“Costruirvi una vita”, sì. Ma prima vi serve un posto dove stare, poi vi assegneranno un lavoro nelle fabbriche o nei poli industriali vicini.
+[name="Guardia seria"]Ritenetevi fortunati: il municipio di Zelgrad fornisce anche un alloggio a chi supera la verifica dei requisiti.
+[charslot(slot="m",name="avg_npc_1970_1#1$1",focus="m")]
+[name="Minatore in ansia"]…Davvero? Non ne avevo mai sentito parlare…
+[charslot(slot="m",name="avg_npc_2223_1#1$1",focus="m")]
+[name="Guardia seria"]È una politica che esiste solo a Zelgrad. Diamo ai residenti regolari alloggi standard a basso prezzo, per rendere il più efficienti possibile la vita, il lavoro e lo svago degli operai.
+[name="Guardia seria"]Così chi arriva qui non sceglie più di andarsene: resta a costruire la città e a viverci, di generazione in generazione.
+[name="Guardia seria"]Prima questo trattamento era riservato ai lavoratori più instancabili o più creativi; adesso invece è aperto a chiunque superi la verifica, infetti compresi.
+[charslot(slot="m",name="avg_npc_2225_1#4$1",focus="m")]
+[name="Giovane dai modi calmi"]Ecco perché da dentro Zelgrad trapelavano così poche notizie.
+[charslot(slot="m",name="avg_npc_2223_1#1$1",focus="m")]
+[name="Guardia seria"]So che fuori girano molte voci, ma se siano vere o no, potete andare a vederlo con i vostri occhi.
+[name="Guardia seria"]E allora capirete che quei proclami non esagerano affatto.
+[Dialog]
+[PlaySound(key="$d_gen_walk_n",volume=1)]
+[charslot(slot="m",name="avg_npc_2223_1#1$1",afrom=1, ato=0,duration=1.5)]
+[delay(time=2)]
+[charslot]
+[charslot(slot="l",name="avg_npc_1970_1#1$1")]
+[charslot(slot="r",name="avg_npc_2225_1#1$1")]
+[delay(time=0.5)]
+[PlaySound(key="$d_gen_walk_n",volume=1)]
+[charslot(slot="l",afrom=1, ato=0,duration=1.5)]
+[charslot(slot="r",afrom=1, ato=0,duration=1.5)]
+[delay(time=2)]
+[charslot]
+[stopmusic(fadetime=1.5)]
+[PlaySound(key="$d_gen_walk_n",volume=1)]
+[charslot(slot="m",name="avg_1502_crosly_1#2$1",bstart=0.2,bend=0.5,afrom=0, ato=1,duration=1.5)]
+[delay(time=2)]
+[name="？？？"]……
+[charslot(slot="m",name="avg_1502_crosly_1#1$1",bstart=0.2,bend=0.5,focus="m")]
+[name="？？？"]È arrivato un altro gruppo di infetti.
+[name="？？？"]Stanno accelerando.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Dialog]
+[charslot]
+[Background(image="73_g3_exurbroom",screenadapt="coverall")]
+[Delay(time=2)]
+[PlayMusic(intro="$ponder_intro", key="$ponder_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+Almeno sugli alloggi, quelle descrizioni non esageravano davvero.
+Un cartone di latte di bestia gobbuta rovesciato e vuoto, pentole e stoviglie lasciate lì, piante ancora verdi e rigogliose, un tappeto ingrigito sul pavimento di legno…
+Tutto conferma che qualcuno ha davvero vissuto qui.
+[charslot(slot="l",name="avg_npc_1970_1#1$1",focus="l")]
+[charslot(slot="r",name="avg_npc_2225_1#1$1",focus="n")]
+[name="Minatore in ansia"]Ma pensa…
+[name="Minatore in ansia"](Ma è meglio della stanza dove stavo a Chernobog, quando davo lezioni private!)
+[charslot(slot="r",name="avg_npc_2225_1#4$1",focus="r")]
+[name="Giovane dai modi calmi"](A bassa voce) Però su un solo piano ci hanno stipato almeno otto o dieci famiglie.
+[name="Giovane dai modi calmi"](A bassa voce) Vuol dire un enorme rischio di incendi.
+[charslot]
+[charslot(slot="m",name="avg_npc_2223_1#1$1",focus="m")]
+[name="Guardia seria"]Ecco. Questo è un appartamento per famiglie: due camere da letto, e anche la cucina è un po' più grande. La famiglia che se n'è appena andata si è trasferita nel nuovo polo industriale a est della città, per questo ha lasciato qui tanta roba.
+[name="Guardia seria"]Ma potete usarla tranquillamente: di sicuro si sono già comprati cose nuove, a loro non serve più.
+[charslot(slot="m",name="avg_npc_2225_1#1$1",focus="m")]
+[name="Giovane dai modi calmi"]E chi non ha una famiglia?
+[charslot(slot="m",name="avg_npc_2223_1#1$1",focus="m")]
+[name="Guardia seria"]Per adesso si sono liberati soprattutto appartamenti per famiglie: potete dividerne uno in due o tre, e poi andate a registrarvi al pianterreno.
+[name="Guardia seria"]Col numero di persone del vostro gruppo, in questo edificio c'è ancora posto.
+[charslot(slot="m",name="avg_npc_2225_1#1$1",focus="m")]
+[name="Giovane dai modi calmi"]Mi scusi, in questo edificio adesso abitano solo infetti? E anche quelli entrati prima di noi sono qui?
+[charslot(slot="m",name="avg_npc_2223_1#1$1",focus="m")]
+[name="Guardia seria"]Sì, in questo edificio sono tutti infetti. Quanto alla seconda domanda, non lo so. Prima di voi ne sono entrati parecchi, non si possono sistemare tutti nello stesso posto.
+[charslot(slot="m",name="avg_npc_2225_1#8$1",focus="m")]
+[name="Giovane dai modi calmi"]……
+[charslot(slot="m",name="avg_npc_2223_1#1$1",focus="m")]
+[name="Guardia seria"]Se non avete altre domande, decidete in fretta come dividervi le stanze, poi vi porto al pianterreno a registrarvi.
+[charslot(slot="m",name="avg_npc_1970_1#1$1",focus="m")]
+[name="Minatore in ansia"]Possiamo anche andarci da soli, non c'è bisogno di disturbarti—
+[charslot(slot="m",name="avg_npc_2225_1#4$1",focus="m")]
+[name="Giovane dai modi calmi"]Nika.
+[charslot(slot="m",name="avg_npc_1970_1#1$1",focus="m")]
+[name="Minatore in ansia"]Mh?
+[charslot(slot="m",name="avg_npc_2225_1#1$1",focus="m")]
+[name="Giovane dai modi calmi"]Basta così.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Dialog]
+[charslot]
+[Background(image="72_g12_ursusroom",screenadapt="coverall")]
+[Delay(time=2)]
+[PlaySound(key="$d_avg_opencabinet",volume=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[PlaySound(key="$d_gen_walk_n",volume=1)]
+[charslot(slot="l",name="avg_npc_1970_1#1$1",afrom=0, ato=1,duration=1.5)]
+[charslot(slot="r",name="avg_npc_2225_1#1$1",afrom=0, ato=1,duration=1.5)]
+[Delay(time=2)]
+[charslot(slot="l",name="avg_npc_1970_1#1$1",focus="l")]
+[charslot(slot="r",name="avg_npc_2225_1#1$1",focus="n")]
+[name="Minatore in ansia"](A bassa voce) Perché mi hai fermato, prima? Adesso abbiamo alle calcagna un'ombra che non riusciremo più a scrollarci di dosso.
+[charslot(slot="r",name="avg_npc_2225_1#4$1",focus="r")]
+[name="Giovane dai modi calmi"](A bassa voce) Guarda: sui ripiani di queste stanze non c'è quasi un granello di polvere, come se qualcuno li avesse puliti con cura.
+[name="Giovane dai modi calmi"](A bassa voce) Eppure, da come sono sistemate le cose, si direbbe che chi ci abitava prima non badasse a questi dettagli.
+[charslot(slot="r",name="avg_npc_2225_1#1$1",focus="r")]
+[name="Giovane dai modi calmi"](A bassa voce) Anche se tutti quelli che vivevano qui se ne fossero appena andati, sarebbe strano. Che razza di tracce bisogna pulire apposta?
+[charslot(slot="r",name="avg_npc_2225_1#9$1",focus="r")]
+[name="Giovane dai modi calmi"](A bassa voce) Non è normale. Dobbiamo farle abbassare la guardia: solo così avremo modo di trovare il sistema per rimetterci in contatto con Pavel e gli altri.
+[charslot(slot="l",name="avg_npc_1970_1#1$1",focus="l")]
+[name="Minatore in ansia"]È davvero troppo strano…
+[charslot]
+[name="Voce alle spalle"]Qualcosa non va?
+[charslot(slot="m",name="avg_npc_2225_1#1$1",focus="m")]
+[name="Giovane dai modi calmi"]Niente, signora. Stavamo solo decidendo a chi assegnare questo alloggio.
+[charslot(slot="m",name="avg_npc_2225_1#4$1",focus="m")]
+[name="Giovane dai modi calmi"]Secondo me, visto che qui c'è una camera sola, possiamo darla a Galina.
+[charslot(slot="m",name="avg_npc_2225_1#8$1",focus="m")]
+[name="Giovane dai modi calmi"]Aveva un bambino, ma è morto durante il viaggio. Non sta bene, non è in condizioni di lavorare e ha bisogno che qualcuno le dia un'occhiata: quindi fanno due persone…
+[charslot]
+[Dialog]
+[stopmusic(fadetime=1.5)]
+[PlaySound(key="$d_gen_walk_n",volume=1)]
+[charslot(slot="m",name="avg_npc_2225_1#8$1",afrom=1, ato=0,duration=1.5)]
+[delay(time=2)]
+[PlaySound(key="$dooropenquite",volume=1)]
+[delay(time=1)]
+Rimuginando su come liberarsi della seccatura alle spalle, la piccola guida del gruppo va avanti. Quando la porta della camera interna si spalanca all'improvviso, solo un balzo istintivo all'indietro evita per un pelo l'urto contro il battente.
+[Dialog]
+[PlaySound(key="$d_avg_doorbreak",volume=1)]
+[CameraShake(duration=0.3, xstrength=40, ystrength=40, vibrato=50, randomness=70, fadeout=true, block=false)]
+[delay(time=1)]
+[PlaySound(key="$bodyfalldown2", volume=1)]
+[delay(time=1)]
+Quasi nello stesso istante, anche chi è uscito dalla camera prende la sua decisione: afferra la sedia che ha sottomano e la cala addosso all'“intruso”.
+[name="Giovane dai modi calmi"]Uh…
+[Dialog]
+[PlaySound(key="$d_gen_walk_n",volume=1)]
+[charslot(slot="m",name="avg_npc_080",afrom=0, ato=1,duration=1.5)]
+[Delay(time=2)]
+[name="Infetto guardingo"]Ci portano in città, ci danno da mangiare, un tetto sopra la testa… Lo dicevo io che era troppo bello per essere vero!
+[name="Infetto guardingo"]Red, vieni ad aiutarmi—
+[charslot(slot="m",name="avg_npc_1970_1#1$1",focus="m")]
+[name="Minatore in ansia"]Ma che fai!
+[charslot]
+[name="Giovane dai modi calmi"]…Aspetta, non reagire ancora…
+[Dialog]
+[PlaySound(key="$d_gen_walk_n",volume=1)]
+[charslot(slot="m",name="avg_npc_328_1$1",afrom=0, ato=1,duration=1.5)]
+[Delay(time=2)]
+[name="Red"]Voi…
+[name="Red"]…chi siete?
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Dialog]
+[charslot]
+[Background(image="bg_cellroom_1",screenadapt="coverall")]
+[Delay(time=2)]
+[PlaySound(key="$d_avg_opencabinet",volume=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[charslot(slot="m",name="avg_npc_2223_1#1$1",focus="m")]
+[name="Guardia"]Tonya Alliluyeva.
+[charslot]
+[name="？？？"]……
+[charslot(slot="m",name="avg_npc_2223_1#1$1",focus="m")]
+[name="Guardia"]Alliluyeva!
+[PlayMusic(intro="$mist_intro", key="$mist_loop", volume=0.6)]
+[Dialog]
+[charslot]
+[PlaySound(key="$d_avg_clothmovement", volume=1)]
+[charslot(slot="m",name="avg_4225_tanya_1#13$1",posfrom="0,-100", posto="0,0",afrom=0, ato=1,duration=1)]
+[Delay(time=1)]
+[name="？？？"]Ah… sono io.
+[charslot(slot="m",name="avg_4225_tanya_1#6$1",focus="m")]
+[name="Tonya"]Sono qui…
+[charslot(slot="m",name="avg_npc_2223_1#1$1",focus="m")]
+[name="Guardia"]Cos'è quell'aria da mezza morta, per chi la reciti questa scena? Qui nessuno ti maltratta.
+[name="Guardia"]“Diffusione di notizie allarmistiche”, “abbandono del posto di lavoro”, “intralcio a pubblico ufficiale”, “riunione illegale”… ne basta una qualsiasi per tenerti dentro un paio di settimane.
+[charslot(slot="m",name="avg_4225_tanya_1#8$1",focus="m")]
+[name="Tonya"]E allora perché mi hai chiamata?
+[charslot(slot="m",name="avg_npc_2223_1#1$1",focus="m")]
+[name="Guardia"]…Sei fortunata, c'è di nuovo qualcuno che ti paga la cauzione.
+[name="Guardia"]Ma ti restano sessanta ore di lavoro obbligatorio nella zona boschiva, da completare entro cinque giorni. Altrimenti torni dentro, e senza possibilità di cauzione.
+[name="Guardia"]Hai capito? Se hai capito, annuisci.
+[charslot(slot="m",name="avg_4225_tanya_1#8$1",focus="m")]
+[name="Tonya"](Annuisce)
+[Dialog]
+[charslot]
+[PlaySound(key="$d_gen_dooropen", volume=1)]
+[Delay(time=1.5)]
+[charslot(slot="m",name="avg_npc_2223_1#1$1",focus="m")]
+[name="Guardia"]Ah, un'altra cosa. Smettila di andare in giro a dire che sei di “Reunion”. Con quella roba non c'entri niente, giusto?
+[name="Guardia"]Bene, puoi andare.
+[charslot(slot="m",name="avg_4225_tanya_1#4$1",focus="m")]
+[name="Tonya"]……
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Dialog]
+[charslot]
+[Background(image="73_g2_exurbstreet_n",screenadapt="coverall")]
+[Delay(time=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[charslot(slot="m",name="avg_npc_2249_1#1$1",focus="m")]
+[name="Sirka"]……
+[Dialog]
+[charslot]
+[charslot(slot="l",name="avg_npc_082")]
+[charslot(slot="r",name="avg_npc_082")]
+[Delay(time=0.5)]
+[PlaySound(key="$d_gen_walk_n",volume=1)]
+[charslot(slot="l",afrom=1, ato=0,duration=1.5)]
+[charslot(slot="r",afrom=1, ato=0,duration=1.5)]
+[Delay(time=2)]
+[charslot]
+[charslot(slot="m",name="avg_npc_2249_1#1$1",focus="m")]
+[name="Sirka"](Riflettori… le pattuglie sono più frequenti che di giorno.)
+[charslot(slot="m",name="avg_npc_2249_1#7$1",focus="m")]
+[name="Sirka"](Non posso più muovermi in superficie. Devo trovare un modo…)
+[charslot]
+“Per tornare indietro, per tornare su quella nave, fin dove sono disposta a spingermi?”
+Impassibile, la donna scarta un'opzione dopo l'altra. Per un'Armata un disertore non ha alcuna importanza: al massimo, lei può diventare il pretesto per una trattativa, o un piccolo favore da riscuotere.
+Ma il punto è: a loro importa qualcosa della Quarta Armata? La Prima Armata non ha alcun motivo di farsi trascinare in questa guerra: la storia di Ursus lo ha dimostrato infinite volte, e nemmeno stavolta farà eccezione.
+La nuova arma sganciata sul fronte è solo ostentazione e deterrenza, ed Evgeny di sicuro ci ha già messo gli occhi sopra. Il giovane generale… il giovane generale, un enorme punto debole. Ma come sfruttarlo?
+La fuggiasca schiva con abilità i fasci dei riflettori, mentre riflette su come continuare a non lasciare tracce, su come creare il giusto caos…
+E su come tornare a casa.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Dialog]
+[charslot]
+[Background(image="72_g14_dimunder",screenadapt="coverall")]
+[Delay(time=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[charslot(slot="m",name="avg_npc_1976_1#1$1",focus="m")]
+[name="Soldato brillo"]…No, davvero, non posso più bere.
+[name="Soldato brillo"]Io me ne torno…
+[charslot]
+Sottoterra, la vasta struttura portante divide l'intero livello abitativo sotterraneo in diverse zone. Poco lontano, da una porta di ferro socchiusa filtrano schiamazzi e una luce calda.
+I due che si tirano e si strattonano sulla soglia non si accorgono affatto dello sguardo puntato su di loro.
+[charslot(slot="m",name="avg_npc_2227_1#5$1",focus="m")]
+[name="Operaio entusiasta"]Anche l'altra volta hai detto così: ti eri appena bagnato la lingua e già dicevi di aver bevuto troppo. Ma figurati!
+[charslot(slot="m",name="avg_npc_2227_1#3$1",focus="m")]
+[name="Operaio entusiasta"]Comunque sia, bevi ancora un goccio. Quando ti avranno trasferito dietro quel muro, non potrai più farlo—
+[Dialog]
+[charslot]
+[PlaySound(key="$d_gen_walk_n",volume=1)]
+[charslot(slot="m",name="avg_npc_2249_1#1$1",posfrom="-150,0", posto="0,0",afrom=0, ato=1,duration=1.5)]
+[Delay(time=2)]
+[charslot(slot="m",name="avg_npc_2249_1#1$1",focus="m")]
+[name="Sirka"]Scusate, permesso.
+[charslot(slot="m",name="avg_npc_2227_1#4$1",focus="m")]
+[name="Operaio entusiasta"]Oh, ah. Prego.
+[Dialog]
+[charslot]
+[PlaySound(key="$dooropenquite", volume=1)]
+[Delay(time=1)]
+[charslot(slot="m",name="avg_npc_2227_1#7$1",focus="m")]
+[name="Operaio entusiasta"]Un momento, che ci fa una nobile quaggiù…
+[charslot(slot="m",name="avg_npc_1976_1#1$1",focus="m")]
+[name="Soldato brillo"]Io vado, devo tornare in servizio.
+[charslot(slot="m",name="avg_npc_2227_1#7$1",focus="m")]
+[name="Operaio entusiasta"]Ehi, ma guarda questo!
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Dialog]
+[charslot]
+[Background(image="72_g16_conutryinside",screenadapt="coverall")]
+[Delay(time=2)]
+[playsound(key="$d_avg_crwddiscuss_outside",loop=true,volume=0.7,channel="out4")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[animtext(id = "at1", name = "group_location_stamp", style="avg_both", pos = "-400,-200", block = false)]<p=1>Centro urbano di Zelgrad, taverna sotterranea</><p=2>20 gennaio 1102, 21:13</>
+[delay(time=3)]
+[animtextclean]
+[delay(time=1)]
+Com'era prevedibile, il locale è quasi pieno.
+Soldati e artigiani, contadini e insegnanti: chiunque siano di giorno, a quest'ora condividono un'unica identità, quella di ubriaconi.
+Pigiati nello stesso posto, tracannano tra gli schiamazzi lo stesso alcol scadente e, prima di crollare del tutto, si trascinano di nuovo ai dormitori.
+A Zelgrad ci sono innumerevoli angoli come questo, come un tempo alla base della Quarta Armata.
+[stopsound(channel="out4",fadetime=0.5)]
+[charslot(slot="m",name="avg_npc_2249_1#1$1",focus="m")]
+[name="Sirka"]……
+[charslot]
+Nessuno alza la testa a guardarla. Qui non ci sono camerieri: solo un proprietario mezzo addormentato, botti accatastate da una parte, corridoi stretti e qualunque gioco da osteria che non richieda attrezzi.
+Senza perdere di vista quella figura travestita, ormai del tutto confusa tra la gente, Sirka si fa strada agile tra i tavoli di legno ammassati nella sala e raggiunge il fondo della taverna.
+[charslot(slot="m",name="avg_npc_2249_1#1$1",focus="m")]
+[name="Sirka"]Yevsey Lukic.
+[charslot(slot="m",name="avg_npc_2174_1#1$1",focus="m")]
+[name="Yevsey?"]Eh? Parli con me?
+[charslot]
+La donna non aggiunge altro: solleva l'orlo della giacca e scopre la piastrina nascosta sotto, girandola verso di lui dal lato in cui è inciso il numero della Quarta Armata.
+Lo fissa, decisa a non perdersi la minima espressione sul suo viso.
+[charslot(slot="m",name="avg_npc_2174_1#1$1",focus="m")]
+[name="Yevsey?"](A bassa voce) Sottotenente…?
+[name="Yevsey?"]Ehm…
+[name="Yevsey?"](Si guarda intorno)
+[name="Yevsey?"]Tu intanto vieni con me.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Dialog]
+[charslot]
+[Background(image="72_g14_dimunder",screenadapt="coverall")]
+[Delay(time=1)]
+[PlaySound(key="$d_gen_walk_n",volume=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[charslot(slot="m",name="avg_npc_2174_1#1$1",focus="m")]
+[name="Yevsey?"]Proprio una Kuranta dovevano mandare…
+[charslot(slot="m",name="avg_npc_2249_1#8$1",focus="m")]
+[name="Sirka"]Vuole che riferisca al comandante in capo il suo malcontento, insieme alle sue inadempienze, sergente maggiore? Per quanto mi risulta, lei non ha trasmesso in tempo le informazioni sulla nuova arma della Prima Armata.
+[charslot(slot="m",name="avg_npc_2249_1#8$1",focus="n")]
+Altrimenti la Quarta Armata non se ne starebbe ancora con le mani in mano, pensa Sirka, fermandosi dietro di lui.
+[charslot]
+[charslot(slot="m",name="avg_npc_2174_1#1$1",focus="m")]
+[name="Yevsey?"]…N-no, non serve.
+[name="Yevsey?"]Me l'aspettavo che prima o poi venisse qualcuno, per questo non ho… solo che non pensavo mandassero una Kuranta, non sei come i contatti di prima. Di che battaglione sei?
+[charslot(slot="m",name="avg_npc_2249_1#11$1",focus="m")]
+[name="Sirka"]Non sono qui per ascoltare chiacchiere.
+[charslot(slot="m",name="avg_npc_2174_1#1$1",focus="m")]
+[name="Yevsey?"]E allora cosa vuoi sentire? I rapporti recenti li ho lasciati tutti nella casa sicura. Sei arrivata nel momento sbagliato, adesso non posso allontanarmi.
+[charslot(slot="m",name="avg_npc_2174_1#1$1",focus="n")]
+Indica la taverna alle sue spalle.
+[charslot(slot="m",name="avg_npc_2249_1#1$1",focus="m")]
+[name="Sirka"]Lei gestisce una taverna clandestina, il classico crocevia di informazioni. Ma la sta sfruttando davvero a dovere?
+[charslot(slot="m",name="avg_npc_2174_1#1$1",focus="m")]
+[name="Yevsey?"]Sono infiltrato qui da quattro anni senza mai sbagliare un colpo, mi hanno persino conferito la medaglia di Vladimir, e tu—
+[charslot(slot="m",name="avg_npc_2249_1#5$1",focus="m")]
+[name="Sirka"]Anche se sono solo una sottotenente, il mio grado resta superiore al suo. Prima di sputare fuori parole sconsiderate, le consiglio di rifletterci bene.
+[charslot(slot="m",name="avg_npc_2174_1#1$1",focus="m")]
+[name="Yevsey?"]…Cosa vuoi sapere?
+[charslot(slot="m",name="avg_npc_2249_1#8$1",focus="m")]
+[name="Sirka"]Tutte le informazioni con il contrassegno rosso dal suo ultimo rapporto in poi.
+[name="Sirka"]Me le riferisca a voce.
+[charslot(slot="m",name="avg_npc_2174_1#1$1",focus="m")]
+[name="Yevsey?"]Qui? Ma ce l'hai un minimo di senso della riservatezza—
+[Dialog]
+[stopmusic(fadetime=1)]
+[charslot]
+[Sticker(id="st1", multi = true, text="<color=#888888>Sirka</color>", hidelog=true, x=240, y=625, alignment="left", size=31, delay=0.04, width=700, duration=0.01, block = false)]
+[spellsticker(id="spell2", action="show", style="fire", x=-240, y=283, xScale=1, yScale=1, angle=0, alpha=1, block=true)]<p=1>“La neve notturna non lascia traccia: silenzio.”</><p=2>“Hoчной снег без следа, молчи.”</>
+[Sticker(id="st1")]
+[spellstickerclear(block=false)]
+[PlaySound(key="$d_avg_OriginiumArts_soundwave",volume=1)]
+[Delay(time=1)]
+Basta un istante, e l'uomo si sente tagliato fuori da tutto, insieme al pezzo di pavimento su cui poggia i piedi. Il chiasso dei bevitori si allontana, e persino lo sgocciolio nelle fogne svanisce di colpo.
+Un muro d'aria si frappone tra lui e la Kuranta che ha davanti. Vorrebbe parlare, ma non sente la propria voce, e non capisce cosa vogliano dire le labbra di lei che si aprono e si chiudono.
+Un falso senso di soffocamento gli invade il cervello; si stringe la gola con entrambe le mani, senza sapere se sia un'illusione o la realtà.
+[Dialog]
+[Sticker(id="st1", multi = true, text="<color=#888888>Sirka</color>", hidelog=true, x=240, y=625, alignment="left", size=31, delay=0.04, width=700, duration=0.01, block = false)]
+[spellsticker(id="spell2", action="show", style="fire", x=-240, y=283, xScale=1, yScale=1, angle=0, alpha=1, block=true)]<p=1>“Suono, ritorna.”</><p=2>“Звук вернись.”</>
+[Sticker(id="st1")]
+[spellstickerclear(block=false)]
+[PlaySound(key="$d_avg_spellattack_1",volume=1)]
+[Delay(time=1)]
+[charslot]
+[Delay(time=1)]
+[PlayMusic(intro="$mist_intro", key="$mist_loop", volume=0.6)]
+[CameraShake(duration=0.3, xstrength=40, ystrength=40, vibrato=50, randomness=70, fadeout=true, block=false)]
+[charslot(slot="m",name="avg_npc_2174_1#1$1",focus="m")]
+[name="Yevsey?"]Coff, coff coff!
+[charslot(slot="m",name="avg_npc_2249_1#1$1",focus="m")]
+[name="Sirka"]Non voglio ripetermi, sergente maggiore Yevsey.
+[name="Sirka"]Cominci.
+[charslot(slot="m",name="avg_npc_2174_1#1$1",focus="m")]
+[name="Yevsey?"]…Coff… heh heh.
+[name="Yevsey?"]Le tue Arti, ne ho sentito parlare: tecniche scartate dagli incantatori di guerra, robaccia inutile buona solo a creare il silenzio.
+[name="Yevsey?"]Chi l'avrebbe mai detto che mi avrebbero mandato proprio una sottotenente della celebre Formazione tattica speciale, una sottoposta di quel povero verme di Razin… È stato lui a insegnarti questo trucchetto, eh?
+[name="Yevsey?"]Bene, bene. D'accordo, te lo dirò. Visto che in fondo combattiamo ancora sullo stesso fronte, prima che voialtri banderuole cambiate di nuovo bandiera, facciamo un bello “scambio di informazioni”.
+[charslot(slot="m",name="avg_npc_2249_1#8$1",focus="m")]
+[name="Sirka"]Spero che si calmi. Quello di prima era solo un modo per mostrarle quanto sia sicuro questo spazio.
+[charslot(slot="m",name="avg_npc_2174_1#1$1",focus="m")]
+[name="Yevsey?"]Piantala con la commedia, *parolaccia di Ursus*: voi ammazzate colleghi e compagni d'armi come se fossero bestie da soma. Persino io ho sentito di quell'ammutinamento di dicembre—
+[name="Yevsey?"]Li avete ammazzati tutti, senza interrogatori e senza eccezioni! Avete sparso tanto di quel sangue da coprire un'intera nave da guerra, e solo quando è venuta giù la neve quel fetore si è un po' attenuato.
+[charslot(slot="m",name="avg_npc_2249_1#7$1",focus="m")]
+[name="Sirka"]Già, proprio così. È lì che ho contratto l'oripatia.
+[charslot(slot="m",name="avg_npc_2174_1#1$1",focus="m")]
+[name="Yevsey?"]…Eh?
+[charslot(slot="m",name="avg_npc_2249_1#7$1",focus="m")]
+[name="Sirka"]Ho contratto l'oripatia mentre reprimevamo l'ammutinamento, e quindi questa è la mia ultima occasione per dimostrare la mia lealtà al maresciallo. Sfruttare la mia condizione di infetta per infiltrarmi nella Zelgrad di oggi…
+[name="Sirka"]Dovrebbe capire cosa significa, e perché dovevo essere io, e soltanto io.
+[charslot(slot="m",name="avg_npc_2174_1#1$1",focus="m")]
+[name="Yevsey?"]Repressione dell'ammutinamento, infetta, sottotenente… Ahahahahah!
+[name="Yevsey?"]Ecco come stanno le cose, ecco…
+[name="Yevsey?"]Del resto, è ovvio: il maresciallo vi ha sempre considerati degli strumenti. Far crepare un'infetta già destinata all'esilio conviene di sicuro molto più che mandare al macello un'intera flotta—
+[charslot(slot="m",name="avg_npc_2249_1#4$1",focus="m")]
+[name="Sirka"]Che cosa ha detto?
+[charslot(slot="m",name="avg_npc_2174_1#1$1",focus="m")]
+[name="Yevsey?"]Oh, niente. Non ha importanza.
+[name="Yevsey?"]Se le cose stanno così, ti do una mano. Sei entrata in città come infetta, quindi di sicuro dovrai tornare agli alloggi collettivi: prima di allora, cosa ti serve sapere più di ogni altra cosa?
+[charslot(slot="m",name="avg_npc_2249_1#1$1",focus="m")]
+[name="Sirka"]Lo schieramento attuale della Prima Armata a Zelgrad, dove si trova la loro maresciallo, e tutte le informazioni sulla nuova arma.
+[charslot(slot="m",name="avg_npc_2174_1#1$1",focus="m")]
+[name="Yevsey?"]Vuoi puntare direttamente a quella donna, Svetlana? Allora ti consiglio di ammazzarti subito, fai prima.
+[charslot(slot="m",name="avg_npc_2249_1#1$1",focus="m")]
+[name="Sirka"]Allora mi dia le informazioni sullo schieramento e sulla nuova arma.
+[charslot(slot="m",name="avg_npc_2174_1#1$1",focus="m")]
+[name="Yevsey?"]Senti, adesso al massimo posso riferirti a voce lo schieramento difensivo recente in città. Tu non sei il mio contatto, non hai l'autorizzazione per le informazioni col contrassegno rosso.
+[charslot(slot="m",name="avg_npc_2249_1#11$1",focus="m")]
+[name="Sirka"]……
+[charslot(slot="m",name="avg_npc_2174_1#1$1",focus="m")]
+[name="Yevsey?"]In città le pattuglie girano a turni, ma quel giovane generale può spuntare con la sua squadra in mezzo alle guardie di pattuglia in qualsiasi momento. In questi giorni sono riuscito a “ricostruire” lo schema delle sue apparizioni.
+[name="Yevsey?"]È un bamboccio viziato, quando esce ha sempre un codazzo intorno, come se giocasse alla casetta. Autista, bambinaia, guardia personale: non è mai da solo.
+[name="Yevsey?"]Così ho dovuto rivolgermi ai domestici della sua residenza, e ho scoperto che, anche se a volte decide d'impulso, il più delle volte si fa vedere nel centro urbano un'ora o due prima del cambio della guardia serale.
+[name="Yevsey?"]Certo, dopo aver avuto le informazioni ho dovuto far tacere per sempre quei poveracci, ma almeno il risultato dovrebbe essere attendibile. Se vuoi agire, puoi anche aiutarmi a verificare quanto sia preciso questo schema—
+[stopmusic(fadetime=1)]
+[charslot(slot="m",name="avg_npc_2249_1#11$1",focus="m")]
+[name="Sirka"]Bene, è sufficiente.
+[charslot(slot="m",name="avg_npc_2174_1#1$1",focus="m")]
+[name="Yevsey?"]Cosa?
+[Dialog]
+[charslot]
+[PlaySound(key="$d_avg_throatslitting",volume=1,channel="knife")]
+[Delay(time=1)]
+[name="Yevsey?"]Ugh—?!
+[Dialog]
+[PlaySound(key="$d_avg_spurtblood",volume=1,channel="blood")]
+[Delay(time=1)]
+[PlaySound(key="$d_avg_knife",volume=1)]
+[Delay(time=1)]
+[PlaySound(key="$d_avg_piercechest",volume=1)]
+[Delay(time=1)]
+Prima ancora che lui riesca a capire cosa sta facendo lei, il pugnale d'argento gli squarcia la gola.
+Poi la stessa lama gli trapassa il petto e infine, estratta, gli affonda sotto l'ascella.
+Un lavoro pulito e rapido.
+[Dialog]
+[PlaySound(key="$bodyfalldown2", volume=1)]
+[delay(time=1)]
+[PlaySound(key="$blooddrop",channel="blood",volume=1)]
+[delay(time=1)]
+[charslot(slot="m",name="avg_npc_2249_1#1$1",focus="m")]
+[name="Sirka"]Era proprio questo che volevo sapere. Grazie, Yevsey.
+[name="Sirka"]O forse, qui, dovrei chiamarla Prokhor… È passato molto tempo, e non nutrivo grandi speranze di ritrovare le sue tracce in questo posto.
+[charslot(slot="m",name="avg_npc_2249_1#1$1",focus="n")]
+[name="Prokhor?"]Ugh… ghh—
+[charslot(slot="m",name="avg_npc_2249_1#1$1",focus="m")]
+[name="Sirka"]Ma lei è sempre stato fedele al suo dovere, e questo le fa onore.
+[charslot]
+L'uomo si contorce nel suo sangue, senza emettere un solo suono che altri possano sentire.
+Sirka si avvicina e fruga nelle tasche insanguinate, prendendo tutto quello che trova. Agli occhi di chiunque, sembrerà soltanto una rapina finita nel sangue, decisa su due piedi.
+[charslot(slot="m",name="avg_npc_2249_1#11$1",focus="m")]
+[name="Sirka"]Addio, signor Prokhor.
+[name="Sirka"]A nome del maresciallo Evgeny, la ringrazio per il suo servizio.
+[name="Sirka"](A bassa voce) Le prometto che, quando riuscirò a uccidere il giovane generale, una parte del merito andrà anche a lei.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Dialog]
+[charslot]
+[Background(image="66_g12_deitygrypherburgmeeting",screenadapt="coverall")]
+[Delay(time=1)]
+[PlayMusic(intro="$suspenseful_intro", key="$suspenseful_loop", volume=0.6)]
+[playsound(key="$d_avg_crwddiscuss_outside",loop=true,volume=0.6,channel="out3")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[PlaySound(key="$d_gen_walk_n",volume=1)]
+[charslot(slot="l",name="avg_188_helage_1#1$1",afrom=0, ato=1,duration=1.5)]
+[charslot(slot="r",name="avg_npc_1966_1#1$1",afrom=0, ato=1,duration=1.5)]
+[delay(time=2)]
+[charslot]
+[charslot(slot="m",name="avg_npc_2175_1#1$1",focus="m")]
+[name="‘Consigliere’ agitato"]…L'“autonomia distrettuale” è il potere di autogoverno che la costituzione riconosce espressamente ai governi dei vari distretti amministrativi. È così difficile da capire? O non capisci nemmeno quando ti si parla chiaro?
+[charslot(slot="m",name="avg_npc_081",focus="m")]
+[name="‘Consigliere’ sprezzante"]E una volta divisi i distretti? Chi governa, chi dà i soldi a questa gente per governare, e chi si prende la responsabilità di come avranno governato?
+[name="‘Consigliere’ sprezzante"]Tutta questa trafila non è come calarsi le braghe per fare una scoreggia, e pretendere pure di farla seduti su un cesso d'oro massiccio?
+[charslot(slot="m",name="avg_npc_2175_1#1$1",focus="m")]
+[name="‘Consigliere’ agitato"]È un tentativo di sottrarre potere all'esercito! Si chiama equilibrio dei poteri, che ne sai tu? Ti presenti qui vestito di stracci: non avrai nemmeno fatto la scuola pubblica!
+[charslot(slot="m",name="avg_npc_081",focus="m")]
+[name="‘Consigliere’ sprezzante"]No, non l'ho fatta, e allora? Mentre tu eri impegnato a imparare come si leccano gli stivali ai nobili, io e la mia famiglia eravamo impegnati a fabbricare tende per i soldati di frontiera!
+[charslot]
+L'ufficiale della Guardia dell'Impero accompagna Hellagur attraverso la folla vociante; la gente, presa dalla discussione, non presta loro la minima attenzione.
+Hellagur ascolta in silenzio, e a poco a poco sul suo volto affiora un certo disagio.
+[stopsound(channel="out3",fadetime=1)]
+[charslot(slot="l",name="avg_188_helage_1#1$1",focus="l")]
+[charslot(slot="r",name="avg_npc_1966_1#20$1",focus="n")]
+[name="Hellagur"]Credevo che questa fosse la sala del Consiglio…
+[charslot(slot="r",name="avg_npc_1966_1#2$1",focus="r")]
+[name="Eloysius"]Infatti, questa è la sala del Consiglio.
+[charslot(slot="l",name="avg_188_helage_1#3$1",focus="l")]
+[name="Hellagur"]Non mi sembrano i consiglieri che sedevano qui un tempo. La sospensione delle sedute a tempo indeterminato serviva in realtà a preparare questo?
+[charslot(slot="r",name="avg_npc_1966_1#1$1",focus="r")]
+[name="Eloysius"]E chi diceva che lei non avesse fiuto per la politica? Ha capito subito.
+[charslot(slot="l",name="avg_188_helage_1#9$1",focus="l")]
+[name="Hellagur"]……
+[charslot(slot="r",name="avg_npc_1966_1#13$1",focus="r")]
+[name="Eloysius"]Oh, ora ricordo: lo diceva il vicepresidente. Probabilmente la vede ancora con gli occhi del discepolo, come il maestro immacolato al di sopra delle miserie del mondo. Non ci faccia caso.
+[charslot(slot="l",name="avg_188_helage_1#11$1",focus="l")]
+[name="Hellagur"]Perché mi hai portato qui?
+[charslot(slot="r",name="avg_npc_1966_1#12$1",focus="r")]
+[name="Eloysius"]Visto che ha già sentito l'inizio, tanto vale sedersi e ascoltare ancora un po' con me.
+[charslot(slot="r",name="avg_npc_1966_1#1$1",focus="r")]
+[name="Eloysius"]Non si preoccupi, ci vorrà poco. Litigano sempre sulle solite due o tre questioni.
+[charslot]
+[charslot(slot="m",name="avg_npc_081",focus="m")]
+[name="‘Consigliere’ sprezzante"]…Ma che razza di discorsi confusi, non si capisce niente. Se Sua Maestà ci ha chiamati qui per sentirti dire queste cose, tanto valeva continuare ad ascoltare i dibattiti del Consiglio!
+[name="‘Consigliere’ sprezzante"]Quei passacarte buoni solo a mettere timbri, almeno, quando litigano sono più raffinati e piacevoli da sentire di noi—
+[charslot(slot="m",name="avg_npc_2175_1#1$1",focus="m")]
+[name="‘Consigliere’ agitato"]Sua Maestà non ha convocato l'Assemblea dei cittadini perché un cafone come te venisse qui a chiedere soldi e terre senza un briciolo di vergogna!
+[charslot(slot="m",name="avg_npc_081",focus="m")]
+[name="‘Consigliere’ sprezzante"]Sua Maestà ha convocato l'Assemblea dei cittadini per ascoltare le nostre richieste! Le fabbriche dei padroni non vanno più avanti, e la mia richiesta è avere soldi e terre: così sono tutti contenti!
+[name="‘Consigliere’ sprezzante"]Così almeno potremo tutti coltivare un po' di terra e fare qualche lavoretto artigiano, invece di finire disoccupati in blocco, e il distretto di Zheleznaya non diventerà il prossimo distretto di Katorga!
+[charslot(slot="m",name="avg_npc_2175_1#1$1",focus="m")]
+[name="‘Consigliere’ agitato"]…“Per tutti” di qua, “per tutti” di là, e tra le righe pensi solo a te stesso. E questo sarebbe il “rappresentante dei lavoratori” eletto dal distretto di Zheleznaya…
+[name="‘Consigliere’ agitato"]Con te non ho più niente da dire.
+[charslot(slot="m",name="avg_npc_081",focus="m")]
+[name="‘Consigliere’ sprezzante"]Io sono stato eletto dalla gente, voto dopo voto: e tu chi ti credi di essere? Brutto *parolaccia di Ursus*—
+[charslot]
+[charslot(slot="l",name="avg_188_helage_1#1$1",focus="l")]
+[charslot(slot="r",name="avg_npc_1966_1#1$1",focus="n")]
+[name="Hellagur"]Stanno per venire alle mani.
+[charslot(slot="r",name="avg_npc_1966_1#1$1",focus="r")]
+[name="Eloysius"]Ma no, qui non siamo per strada.
+[Dialog]
+[charslot(slot="l",name="avg_188_helage_1#1$1",focus="n")]
+[charslot(slot="r",name="avg_npc_1966_1#1$1",focus="n")]
+[PlaySound(key="$d_avg_fight_amb_loop",loop=true,volume=0.6,channel="fight")]
+[delay(time=2)]
+[charslot(slot="r",name="avg_npc_1966_1#10$1",focus="r")]
+[name="Eloysius"]Ah.
+[name="Eloysius"]Vado a vedere—
+[Dialog]
+[charslot]
+[PlaySound(key="$d_gen_walk_n",volume=1)]
+[charslot(slot="m",name="avg_npc_2248_1#1$1",afrom=0, ato=1,duration=1.5)]
+[delay(time=2)]
+[stopsound(channel="fight",fadetime=1)]
+[charslot(slot="m",name="avg_npc_2248_1#1$1",focus="m")]
+[name="‘Consigliere’ gentile"]Signori.
+[charslot(slot="m",name="avg_npc_2248_1#2$1",focus="m")]
+[name="‘Consigliere’ gentile"]Siamo ancora nella fase di raccolta delle proposte: è del tutto normale avere opinioni diverse. Possiamo sederci e parlarne con calma, un passo alla volta.
+[name="‘Consigliere’ gentile"]Anche se nessuno di noi è un nobile, vi chiedo di mantenere un minimo di decoro… il decoro che si addice a dei “consiglieri”, anche se il ruolo è solo temporaneo.
+[charslot(slot="m",name="avg_npc_2248_1#7$1",focus="m")]
+[name="‘Consigliere’ gentile"]Non possiamo renderci ridicoli davanti ai signori e alle signore che siedono davvero in Consiglio, non vi pare?
+[charslot(slot="m",name="avg_npc_081",focus="m")]
+[name="‘Consigliere’ sprezzante"]Hmpf.
+[Dialog]
+[PlaySound(key="$d_gen_walk_n",volume=1)]
+[charslot(slot="m",name="avg_npc_081",afrom=1, ato=0,duration=1.5)]
+[delay(time=2)]
+[charslot]
+[charslot(slot="m",name="avg_npc_2175_1#1$1",focus="m")]
+[name="‘Consigliere’ agitato"]Signor Svetozar! Pensavo che non sarebbe venuto a darmi man forte.
+[name="‘Consigliere’ agitato"]Prima di presentare la mia relazione con le proposte, avrei ancora qualche questione da discutere con qualcuno. Lei capita proprio a proposito: ho mille, diecimila motivi per volere il suo parere…
+[Dialog]
+[PlaySound(key="$d_gen_walk_n",volume=1)]
+[charslot(slot="m",name="avg_npc_2175_1#1$1",afrom=1, ato=0,duration=1.5)]
+[delay(time=2)]
+[charslot]
+[charslot(slot="l",name="avg_188_helage_1#1$1",focus="n")]
+[charslot(slot="r",name="avg_npc_1966_1#2$1",focus="r")]
+[name="Eloysius"]Mh.
+[charslot(slot="l",name="avg_188_helage_1#1$1",focus="l")]
+[name="Hellagur"]……
+[charslot(slot="r",name="avg_npc_1966_1#2$1",focus="r")]
+[name="Eloysius"]Allora, ha capito come funziona il giochino?
+[charslot(slot="l",name="avg_188_helage_1#1$1",focus="l")]
+[name="Hellagur"]Tuo padre aveva ragione: di politica non ci capisco niente.
+[charslot(slot="r",name="avg_npc_1966_1#3$1",focus="r")]
+[name="Eloysius"]Eppure qualcosa l'ha capito, almeno in parte.
+[charslot(slot="r",name="avg_npc_1966_1#2$1",focus="r")]
+[name="Eloysius"]Mentre quei due litigavano, la sua espressione è rimasta tranquilla tutto il tempo: anche quando stavano per venire alle mani, non ha avuto grandi reazioni.
+[charslot(slot="r",name="avg_npc_1966_1#1$1",focus="r")]
+[name="Eloysius"]Ma quando si è avvicinato l'ultimo “consigliere”, la sua faccia è cambiata all'improvviso. Come mai?
+[charslot(slot="l",name="avg_188_helage_1#3$1",focus="l")]
+[name="Hellagur"]Ho solo avuto l'impressione che fosse diverso dagli altri.
+[charslot(slot="r",name="avg_npc_1966_1#1$1",focus="r")]
+[name="Eloysius"]Suppongo sia perché quel tizio è un vero nobile.
+[charslot(slot="l",name="avg_188_helage_1#11$1",focus="l")]
+[name="Hellagur"]“Supponi”?
+[charslot(slot="r",name="avg_npc_1966_1#3$1",focus="r")]
+[name="Eloysius"]Finché non si trovano le prove, ogni opinione è solo una supposizione.
+[charslot(slot="l",name="avg_188_helage_1#1$1",focus="l")]
+[name="Hellagur"]Hai detto che ho capito una parte.
+[charslot(slot="r",name="avg_npc_1966_1#2$1",focus="r")]
+[name="Eloysius"]Ah, già, quello.
+[charslot(slot="r",name="avg_npc_1966_1#3$1",focus="r")]
+[name="Eloysius"]La parte che non ha colto, probabilmente, è che neanche quei due che litigavano sono i “consiglieri cittadini” che Sua Maestà voleva incontrare.
+[name="Eloysius"]E non lo dico perché qualcuno di loro non diceva parolacce, né perché qualcun altro usava parole e concetti che non dovrebbe nemmeno conoscere.
+[charslot(slot="r",name="avg_npc_1966_1#10$1",focus="r")]
+[name="Eloysius"]Ma perché… le richieste di ciascuno erano espresse in modo fin troppo preciso e chiaro.
+[charslot(slot="r",name="avg_npc_1966_1#4$1",focus="r")]
+[name="Eloysius"]Dietro dev'esserci per forza qualcuno che li guida. E se persino un'Assemblea dei cittadini convocata personalmente da Sua Maestà, per ascoltare le opinioni senza intermediari, viene manipolata…
+[charslot(slot="r",name="avg_npc_1966_1#2$1",focus="r")]
+[name="Eloysius"]Alla fine, probabilmente, non sarà altro che l'ennesima riforma fallita.
+[charslot(slot="l",name="avg_188_helage_1#9$1",focus="l")]
+[name="Hellagur"]…Devo chiedertelo un'altra volta.
+[charslot(slot="l",name="avg_188_helage_1#11$1",focus="l")]
+[name="Hellagur"]Perché mi hai portato qui?
+[charslot(slot="r",name="avg_npc_1966_1#1$1",focus="r")]
+[name="Eloysius"]L'ho solo invitata ad assistere a un bello spettacolo, e questa ne è l'apertura. Perdersi l'inizio di una prima, anche solo di pochi minuti, rovina l'impressione di tutto il resto.
+[charslot(slot="r",name="avg_npc_1966_1#12$1",focus="r")]
+[name="Eloysius"]Ah, io penso davvero al suo bene, ma lei, purtroppo, non vuole proprio saperne.
+[charslot(slot="r",name="avg_npc_1966_1#3$1",focus="r")]
+[name="Eloysius"]Però non insisterò oltre. Avrei molti modi per costringerla a tornare tra noi, ma non lo farò.
+[charslot(slot="l",name="avg_188_helage_1#1$1",focus="l")]
+[name="Hellagur"]Vuoi dimostrare di essere diversa dagli altri di Ursus.
+[charslot(slot="r",name="avg_npc_1966_1#12$1",focus="r")]
+[name="Eloysius"]No, no, no, è proprio il contrario. Credo di non essere poi tanto diversa dalla maggior parte della gente di Ursus.
+[charslot(slot="r",name="avg_npc_1966_1#3$1",focus="r")]
+[name="Eloysius"]Vogliamo soltanto avere ancora un domani: il domani di ciascuno, il domani del nostro popolo. Eppure oggi è così difficile… è quasi diventato un lusso.
+[name="Eloysius"]Per questo devo aggrapparmi a qualunque sostegno mi capiti a portata di mano. Qualunque. La sua forza e il suo passato sarebbero di grande aiuto per il mio piano, ma se lei non vuole, dovrò trovare un'altra strada.
+[charslot(slot="l",name="avg_188_helage_1#11$1",focus="l")]
+[name="Hellagur"]…Il tuo piano…
+[charslot(slot="r",name="avg_npc_1966_1#12$1",focus="r")]
+[name="Eloysius"]Gliene parlerò quando sarà più maturo.
+[charslot(slot="r",name="avg_npc_1966_1#1$1",focus="r")]
+[name="Eloysius"]Abbiamo perso un po' di tempo, devo sbrigarmi ad accompagnarla al distretto di Odoyev. Forse quei ragazzi la stanno già aspettando.
+[Dialog]
+[Delay(time=1)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[bgeffect]
+[gridbg]
+[stopmusic(fadetime=2)]
+[Image]
+[charslot]

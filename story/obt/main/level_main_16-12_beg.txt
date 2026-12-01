@@ -1,0 +1,610 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[Background(image="66_g3_miningarea",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=2)]
+[playMusic(key="$saferoom_loop", volume=0.6)]
+[charslot(slot="m",name="avg_4208_wintim_1#1$1",duration=1)]
+[Delay(time=2)]
+[name="Ksenia"]Più avanti c'è la galleria dove è stato scoperto per la prima volta l'“Oka”.
+[name="Ksenia"]In teoria, poco dopo, questo posto è stato messo sotto stretto controllo… ma a vederlo adesso sembra del tutto abbandonato.
+[name="Ksenia"]La buona notizia, però, è che dopo lo stop ai lavori anche la concentrazione di polvere di Originium attivo nella galleria è calata rapidamente: basta non toccare direttamente i cristalli di Originium inattivo, e il rischio d'infezione non è alto.
+[charslot(slot="m",name="avg_4179_monstr_1#10$1")]
+[name="Mon3tr"]Dottore, non rilevo altri segnali vitali: sembra che si possa entrare senza combattere.
+[charslot]
+[dialog]
+[Decision(options="Non sappiamo ancora com'è la situazione qui.; Il Corpo di vigilanza e le guardie potrebbero tornare da un momento all'altro.", values="1;2")]
+[Predicate(references="1;2")]
+[Decision(options="Sbrighiamoci.;Andiamo e torniamo in fretta.", values="1;2")]
+[Predicate(references="1;2")]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[playsound(key="$d_gen_walk_n")]
+[delay(time=1)]
+[name="Mon3tr"]Ksenia, sei sicura che sia questa la direzione?
+[name="Mon3tr"]Non vedo niente.
+[name="Ksenia"]Scusa, ci sono scesa solo una volta…
+[name="Ksenia"]Fammi prima trovare l'interruttore dell'energia d'emergenza.
+[Dialog]
+[delay(time=1.5)]
+[name="Ksenia"]Oh, eccolo.
+[Dialog]
+[delay(time=1)]
+[PlaySound(key="$d_avg_spotlightc")]
+[Background(image="66_g5_deepmine",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[charslot(slot="m",name="avg_4208_wintim_1#9$1",duration=0.5)]
+[delay(time=1)]
+[name="Ksenia"]Fiuu, a quanto pare è la strada giusta. Ora basta proseguire nella direzione opposta a quella in cui vanno i carrelli.
+[charslot(slot="m",name="avg_4179_monstr_1#8$1")]
+[name="Mon3tr"]Opposta? Pensavo che dovessimo scendere ancora più in profondità.
+[charslot(slot="m",name="avg_4208_wintim_1#1$1")]
+[name="Ksenia"]Da quella parte i binari portano altrove, non nelle gallerie della miniera. Non so di preciso a cosa serva quella zona, ma dovrebbe passarci solo la merce, non le persone.
+[charslot(slot="m",name="avg_4179_monstr_1#5$1")]
+[name="Mon3tr"]E il carrello? Funziona ancora?
+[dialog]
+[charslot(slot="m",name="avg_4208_wintim_1#1$1")]
+[PlaySound(key="$d_avg_goldbarhit")]
+[delay(time=1.5)]
+[name="Ksenia"]Il carrello in sé non ha problemi, ma è rimasto fermo troppo a lungo: l'energia d'emergenza probabilmente basta solo per l'illuminazione. Meglio non provarci.
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Esatto.; Possiamo scendere a piedi.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot]
+[charslot(slot="m",name="avg_4179_monstr_1#4$1")]
+[name="Mon3tr"]Mh.
+[charslot(slot="m",name="avg_4179_monstr_1#10$1")]
+[name="Mon3tr"]Voi due, salite sul carrello.
+[charslot(slot="m",name="avg_4208_wintim_1#6$1")]
+[name="Ksenia"]Cosa?
+[dialog]
+[charslot]
+[Decision(options="Sul carrello non ci sono le cinture di sicurezza!;Possiamo scendere a piedi!", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_4179_monstr_1#10$1")]
+[name="Mon3tr"]Sali sul carrello, Dottore. Così risparmiamo tempo.
+[charslot(slot="m",name="avg_4208_wintim_1#6$1")]
+[name="Ksenia"]Ma il carrello non parte—
+[charslot(slot="m",name="avg_4179_monstr_1#10$1")]
+[name="Mon3tr"]Non preoccuparti, ci penso io.
+[name="Mon3tr"]Dottore, vuoi che ti aiuti a salire?
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="…Faccio da me!", values="1")]
+[Predicate(references="1")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[curtain(direction = 0,fillfrom = 0.01,fillto = 0.15, fadetime=0.01)]
+[curtain(direction = 4,fillfrom = 0.01,fillto = 0.15, fadetime=0.01)]
+[delay(time=0.25)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[name="Mon3tr"]Ci siamo?
+[name="Ksenia"]Ma, signorina Mon3tr, cosa vuoi fa—
+[dialog]
+[CameraShake(duration=0.5, xstrength=10, ystrength=5, vibrato=10, randomness=90, fadeout=true, block=false)]
+[playsound(key="$d_avg_tramcarwheel_loop", loop=true, channel="kc")]
+[delay(time=0.5)]
+[StopSound(channel="kc", fadetime=0.5)]
+[name="Ksenia"]—Eh?!
+[dialog]
+[charslot]
+[Decision(options="Ci sbalzerà fuori di sicuro.;Così il carrello lo sfasci di sicuro.", values="1;2")]
+[Predicate(references="1;2")]
+[name="Mon3tr"]Prometto di no, basta che vi teniate forte.
+[name="Mon3tr"]Si parte!
+[dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=100, block=false)]
+[CameraShake(duration=-1, xstrength=1, ystrength=1, vibrato=10, randomness=90, fadeout=true, block=false)]
+[playsound(key="$d_avg_tramcarwheel_loop", loop=true, channel="kc")]
+[delay(time=1.5)]
+[name="Ksenia"]Meno male, la galleria sembra ancora in buono stato, non ci sono crolli.
+[name="Ksenia"]Però… prima di scendere avremmo dovuto scaldarci un po' al fuoco. In fondo alla galleria l'umidità è molto più alta che fuori: è quasi la differenza tra la costa di Iberia e l'entroterra di Ursus.
+[name="Ksenia"]E naturalmente anche la differenza di temperatura tra dentro e fuori il pozzo è grande… come vi sentite?
+[name="Mon3tr"]Io non ho nessun problema, ovvio. E tu, Dottore?
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Mi sento… mi sento il cervello shakerato alla perfezione.;Mon3tr, mi sembra che tu ti sia divertita un sacco!", values="1;2")]
+[Predicate(references="1;2")]
+[name="Mon3tr"]Ma se ho controllato la velocità!
+[name="Ksenia"]La signorina Mon3tr è un'ottima conducente, o meglio, un'ottima spingitrice di carrelli.
+[name="Mon3tr"]Hmph, a quanto pare il problema non sono io.
+[dialog]
+[charslot]
+[Decision(options="Ksenia, ho una domanda.;Quando è stato scoperto per la prima volta l'“Oka” nel distretto minerario?", values="1;2")]
+[Predicate(references="1;2")]
+[name="Ksenia"]Il momento esatto non lo so: il primo campione di “Oka” è arrivato all'istituto solo un mese fa.
+[name="Ksenia"]Ed è stato allora che ho saputo che nelle miniere di Originium era comparsa questa… sostanza nuova, mai vista prima.
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Però è strano…", values="1")]
+[Predicate(references="1")]
+[Decision(options="Una sostanza comparsa in una miniera come questa…;Come ha fatto l'istituto a collegarla alla “sperimentazione umana”?", values="1;2")]
+[Predicate(references="1;2")]
+[name="Ksenia"]Proprio in questa galleria, dove è stato scoperto l'“Oka”, gli infetti hanno subito mutazioni inspiegabili.
+[name="Ksenia"]Il loro livello d'infezione era altissimo, eppure mantenevano parametri vitali normali: si potevano perfino definire “sani”…
+[name="Mon3tr"]Sono sintomi che mi suonano familiari.
+[name="Ksenia"]Avete incontrato pazienti simili anche altrove? Anche loro erano entrati in contatto con l'“Oka”?
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Forse c'è un'altra possibilità.;Non possiamo ancora dirlo con certezza…", values="1;2")]
+[Predicate(references="1;2")]
+[name="Ksenia"]In ogni caso… le autorità di Ursus volevano replicare questo “miracolo”.
+[name="Ksenia"]Immagino volessero una forza lavoro che non temesse malattie e dolore e non si ribellasse, o addirittura… un esercito di tipo speciale.
+[dialog]
+[charslot]
+[Decision(options="Non c'è da stupirsi che le autorità di Ursus abbiano reagito così…;Non si rendono ancora conto dei pericoli.", values="1;2")]
+[Predicate(references="1;2")]
+[name="Mon3tr"]Dottore, Ksenia, mi sa che ci siamo quasi.
+[CameraShake(duration=1, xstrength=1, ystrength=1, vibrato=10, randomness=90, fadeout=true, block=false)]
+[StopSound(channel="kc", fadetime=1)]
+[name="Mon3tr"]Le rotaie del carrello finiscono qui: da adesso dobbiamo proseguire a piedi.
+[dialog]
+Avanzate a piedi nel buio, a tentoni.
+[dialog]
+[stopmusic(fadetime=2)]
+[playsound(key="$d_avg_rainlight_loop", loop=true, channel="bgs",volume=0)]
+[SoundVolume(volume=0.5, channel="bgs",fadetime=2)]
+Prima della luce, a raggiungere i sensi è ancora il suono. Rumore d'acqua, un rumore d'acqua denso.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[delay(time=1)]
+[curtain]
+[SoundVolume(volume=1, fadetime=3,channel="bgs")]
+[Background(image="66_g6_magnetofluidwaterfall",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+Alzate la testa e aprite lentamente gli occhi.
+Vi rendete subito conto che la luce nella galleria non viene da fuori: viene dal liquido immobile a terra davanti a voi, e da ciò che scroscia in fondo, fin dove arriva lo sguardo… una cascata.
+Il liquido ha una lucentezza da ossidiana; cadendo rifrange la luce che filtra da una fessura in alto, e rende l'interno accidentato della grotta luminoso come un mattino dopo una pioggerella.
+[playMusic(intro="$tech_intro",key="$tech_loop", volume=0.6)]
+[dialog]
+[charslot]
+[Decision(options="…Un fiume obsequente.", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_4208_wintim_1#6$1")]
+[name="Ksenia"]L'hai capito subito?
+[charslot(slot="m",name="avg_4208_wintim_1#1$1")]
+[name="Ksenia"]Sì, come in un fiume obsequente, la parte dell'“Oka” che dovrebbe traboccare non può scorrere verso l'esterno seguendo la pendenza, e quindi può solo rifluire indietro, fino a restare “immobile” così.
+[name="Ksenia"]Ma in realtà mantiene un certo grado di fluidità, anche senza l'intervento di forze esterne. Forse è anche per questo che l'hanno chiamato “Oka”: come un fiume.
+[charslot(slot="m",name="avg_4179_monstr_1#1$1")]
+[name="Mon3tr"]Qui è pieno di questo liquido.
+[name="Mon3tr"]Non sembra per niente una miniera, sembra proprio una grotta carsica naturale.
+[charslot(slot="m",name="avg_4208_wintim_1#1$1")]
+[name="Ksenia"]La cosa ancora più sorprendente è che l'“Oka” in sé è come l'acqua.
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Che vuoi dire?;Come può essere?", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_4208_wintim_1#1$1")]
+[name="Ksenia"]No… è solo un paragone.
+[name="Ksenia"]Dopo essersi depositato per un po', l'“Oka” si presenta in uno stato molto stabile, tanto da poter essere usato come solvente universale.
+[charslot(slot="m",name="avg_4208_wintim_1#6$1")]
+[CameraShake(duration=0.3, xstrength=20, ystrength=20, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Ksenia"]Aspetta! Anche così, non possiamo toccarlo direttamente con le mani—
+[charslot(slot="m",name="avg_4208_wintim_1#7$1")]
+[name="Ksenia"]Ah…
+[charslot]
+[dialog]
+[playsound(key="$d_avg_walk_water", loop=true, channel="w")]
+[delay(time=0.5)]
+[StopSound(channel="w", fadetime=0)]
+Mon3tr si china e raccoglie un po' di liquido da terra con una provetta. Non porta guanti, né alcun tipo di protezione.
+Con le mani bagnate fa oscillare il liquido nella provetta, e la sua espressione si fa seria.
+[dialog]
+[charslot]
+[Decision(options="Mon3tr？", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_4208_wintim_1#6$1")]
+[name="Ksenia"]Signorina Mon3tr, non dovresti toccarlo direttamente… ho portato l'attrezzatura protettiva: se vuoi un campione puoi dirlo a me, lo prelevo io!
+[charslot(slot="m",name="avg_4179_monstr_1#2$1")]
+[name="Mon3tr"](Sottovoce) …Dottore, ho capito cos'è.
+[charslot(slot="m",name="avg_4208_wintim_1#8$1")]
+[name="Ksenia"]Cosa?
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="……", values="1")]
+[Predicate(references="1")]
+[Decision(options="Ksenia, per il prelievo dei campioni…;Potresti andare a prelevare qualche campione vicino alla cascata?", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_4208_wintim_1#1$1")]
+[name="Ksenia"]Ah, va bene.
+[name="Ksenia"]Voi aspettatemi qui, torno subito.
+[charslot(slot="m",name="avg_4208_wintim_1#4$1")]
+[name="Ksenia"]…Fate attenzione.
+[dialog]
+[playsound(key="$d_avg_shallowswalk", loop=true, channel="w1")]
+[charslot(duration=1)]
+[delay(time=1.5)]
+[StopSound(channel="w1", fadetime=0.5)]
+[delay(time=2)]
+[charslot(slot="m",name="avg_4179_monstr_1#2$1",duration=1)]
+[delay(time=2)]
+[name="Mon3tr"]Questo fluido che chiamano “Oka”… in realtà è “Originium”.
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Originium…;Perché ha questo aspetto?", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_4179_monstr_1#2$1")]
+[name="Mon3tr"]È un po' complicato da spiegare.
+[name="Mon3tr"]Dottore, ti ricordi il “mediatore” studiato dalla Rhine Lab, o il “Corazonix” di cui si parla spesso nell'alchimia di Iberia?
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Me lo ricordo.;C'è un legame tra loro?", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_4179_monstr_1#2$1")]
+[name="Mon3tr"]Questo potrebbe essere il loro prototipo, o meglio, la loro materia prima.
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Ciò che il “mediatore” e il “Corazonix” hanno in comune…;Sono entrambi una sorta di “tramite”.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_4179_monstr_1#2$1")]
+[name="Mon3tr"]Esatto: un “tramite” in grado di reagire direttamente con il corpo umano, o di conservare informazioni.
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="È per questo che entrambi si presentano come fluidi?", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_4179_monstr_1#1$1")]
+[name="Mon3tr"]Credo di sì…
+[name="Mon3tr"]Dottore, dovresti già saperlo: l'Originium è un vettore di “informazioni” e insieme un vettore di “energia”.
+[charslot(slot="m",name="avg_4179_monstr_1#4$1")]
+[name="Mon3tr"]Il “mediatore” e il “Corazonix” sono entrambi prodotti in cui l'energia dell'Originium è stata reincisa con metodi specifici, per conservare informazioni diverse.
+[name="Mon3tr"]L'“Oka” che troviamo qui, invece, è la materia vuota che resta dopo che l'energia dell'Originium è stata prosciugata con un metodo molto più efficiente…
+[charslot(slot="m",name="avg_4179_monstr_1#2$1")]
+[name="Mon3tr"]Per questo è davvero una specie di “solvente universale”. E forse questo spiega anche perché gli infetti entrati in contatto con l'“Oka” abbiano subito delle “mutazioni”.
+[name="Mon3tr"]In parole semplici, l'“Oka”, essendo Originium privo di energia, neutralizza l'attività dell'Originium nel corpo degli infetti, e allo stesso tempo crea condizioni senza precedenti per la crescita continua dell'Originium.
+[name="Mon3tr"]Questo può mantenere per un po' i parametri vitali degli infetti, ma non cambia il fatto che sono destinati a morire presto.
+[charslot(slot="m",name="avg_4179_monstr_1#9$1")]
+[name="Mon3tr"]Le persone comuni a cui è stato iniettato l'“Oka”, invece, avendo in corpo pochissimo Originium attivo, hanno avuto una reazione di rigetto violentissima, e non è sopravvissuto nessuno…
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Se compare qui in quantità così grandi…;Allora significa che…", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_4179_monstr_1#9$1")]
+[name="Mon3tr"]È proprio questo che dovrebbe preoccuparci di più…
+[name="Mon3tr"]Dottore, la vena madre di Kolossal si sta esaurendo.
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="……;……;……", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[charslot(slot="m",name="avg_4179_monstr_1#1$1")]
+[name="Mon3tr"]Le voci che abbiamo sentito, che Ursus stia accelerando l'estrazione di Originium… in realtà servono a nascondere che la vena si sta esaurendo.
+[name="Mon3tr"]A partire da qui, dal distretto minerario più a nord di Ursus, l'esaurimento accelererà sempre di più.
+[name="Mon3tr"]Posso stimare a grandi linee che, entro quattro mesi, le riserve di Originium sul territorio di Ursus scenderanno al trenta per cento di quelle originarie…
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Ecco il vero motivo per cui la granduchessa ha isolato il distretto minerario.;Una cosa del genere non si può tenere nascosta per sempre.", values="1;2")]
+[Predicate(references="1;2")]
+Non c'è nemmeno bisogno di porre quella domanda: tu e Mon3tr vi guardate, e nella vostra mente affiora, nello stesso istante, un unico nome.
+Il nome dell'unica persona in grado di fare una cosa simile—
+[dialog]
+[Decision(options="Priestess.", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_4179_monstr_1#2$1")]
+[name="Mon3tr"]Non può essere stato nessun altro, a parte lei.
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Perché l'avrebbe fatto?", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_4179_monstr_1#2$1")]
+[name="Mon3tr"]Il processo di esaurimento della vena non si può fermare, né invertire.
+[name="Mon3tr"]Ursus è destinata al collasso.
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Temo non solo Ursus.", values="1")]
+[Predicate(references="1")]
+[Decision(options="Un esaurimento di risorse di questa portata colpirà per forza tutta Terra.", values="1")]
+[Predicate(references="1")]
+[Decision(options="Possibile che sia questo che vuole?", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_4179_monstr_1#8$1")]
+[name="Mon3tr"]Dottore, Dottore! Mi è venuta un'idea.
+[name="Mon3tr"]Anche l'“Oka” è un'eredità della civiltà precedente… anzi, un sottoprodotto degli esperimenti che avete fatto un tempo.
+[charslot(slot="m",name="avg_4179_monstr_1#4$1")]
+[name="Mon3tr"]Se la vena si sta esaurendo per qualcosa che ha fatto lei, allora qui dentro potrebbero esserci informazioni utili.
+[charslot(slot="m",name="avg_4179_monstr_1#2$1")]
+[name="Mon3tr"]Dottore, prova a vedere se riesci a leggerle.
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="E come dovrei…?", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_4179_monstr_1#2$1")]
+[name="Mon3tr"]Adesso abbiamo pochi mezzi: metti direttamente la mano dentro, come ho fatto io prima quando ho raccolto il campione.
+[name="Mon3tr"]Non preoccuparti, non ti farà del male.
+[charslot]
+[dialog]
+[delay(time=0.5)]
+[playsound(key="$d_avg_walk_water", loop=true, channel="w")]
+[delay(time=0.5)]
+[StopSound(channel="w", fadetime=0)]
+Seguendo le istruzioni di Mon3tr, ti accovacci e immergi entrambe le mani nel liquido chiamato “Oka”.
+Aspetti per un po'.
+[dialog]
+[Decision(options="Non sento niente di diverso.", values="1")]
+[Predicate(references="1")]
+Aspetti un cambiamento, o una risposta, come i “miracoli” che sono già accaduti diverse volte.
+Ma alla fine non succede niente.
+Il prodotto della civiltà precedente sembra rifiutare, negare che tra voi esista un qualche legame.
+[dialog]
+[Decision(options="Che questo qui sotto i nostri piedi abbia già perso la capacità di conservare informazioni?;Oppure lei non aveva nessuna intenzione di lasciarci delle informazioni.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_4179_monstr_1#5$1")]
+[name="Mon3tr"]…Mh, non è impossibile.
+[dialog]
+[charslot]
+[playsound(key="$d_avg_walk_water", loop=true, channel="ww")]
+[PlaySound(key="$d_avg_walkfast")]
+[charslot(slot="m",name="avg_4208_wintim_1#6$1",duration=0.5)]
+[delay(time=1)]
+[StopSound(channel="ww", fadetime=0)]
+[name="Ksenia"]Signorina Mon3tr, Dottore!
+[name="Ksenia"]Venite, presto, ho scoperto qualcosa di nuovo!
+[name="Ksenia"]Dietro la cascata c'è una cavità: ci si arrampica, ci si mette lì in piedi—
+[charslot(slot="m",name="avg_4208_wintim_1#4$1")]
+[name="Ksenia"]Ho scoperto che nella galleria c'è un suono con una frequenza particolare, molto innaturale… no, assolutamente innaturale!
+[name="Ksenia"]È come se… cercasse di trasmettere un qualche messaggio attraverso le onde sonore!
+[charslot(slot="m",name="avg_4179_monstr_1#8$1")]
+[name="Mon3tr"]Eh…?
+[dialog]
+[charslot]
+[Decision(options="Andiamo a vedere.", values="1")]
+[Predicate(references="1")]
+[stopmusic(fadetime=2)]
+[Dialog]
+[StopSound(channel="bgs", fadetime=2)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[delay(time=1)]
+[playsound(key="$d_avg_magneticwaterfall_loop", loop=true, channel="bgs")]
+[SoundVolume(volume=0.6, channel="bgs",fadetime=2)]
+[Background(image="bg_black",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[PlaySound(key="$d_avg_doorknob",volume=1)]
+[bgeffect(name="$eb_glow_42i11_01",layer=1,x=-600,y=-400)]
+[Image(image="66_i06",fadetime=3, xScale=1.3, yScale=1.3,screenadapt="coverall")]
+[ImageTween( xScaleFrom=1.3, yScaleFrom=1.3, xScaleTo=1, yScaleTo=1, duration=60)]
+[delay(time=2)]
+[playMusic(intro="$newhope01_intro",key="$newhope01_loop", volume=0.6)]
+[delay(time=2)]
+[PlaySound(key="$d_avg_airbuzz_1")]
+[name="Mon3tr"]Questo è—
+[name="Mon3tr"]C'è un posto del genere in mezzo alla cascata?
+[dialog]
+[Decision(options="Davvero… spettacolare.", values="1")]
+[Predicate(references="1")]
+[name="Ksenia"]Su, ascoltate bene! In mezzo a tutti i suoni del liquido che si infrange sulla roccia, ci sono sempre alcuni tratti con una frequenza particolare, come se cercassero di attirare l'attenzione. Sono molto diversi, li sentirete di sicuro!
+[name="Ksenia"]Prima ho provato a decifrare quelli che ho sentito: mi ci è voluto un po', perché dovevo annotare per intero quei suoni ora alti ora bassi—
+[dialog]
+[PlaySound(key="$d_avg_airbuzz_2")]
+[delay(time=2)]
+[name="Ksenia"]Eccolo! L'avete sentito?
+[name="Mon3tr"]Io sento solo il rumore della pioggia! Non riesco nemmeno a sentire quello che dici—
+[name="Mon3tr"]Dottore?
+Ti limiti a chiudere gli occhi e lasci che tutti i suoni ti avvolgano.
+Finché non senti chiaramente quel suono che cambia continuamente frequenza.
+[dialog]
+[PlaySound(key="$d_avg_airbuzz_3")]
+[delay(time=2)]
+[Decision(options="Io…", values="1")]
+[Predicate(references="1")]
+[Decision(options="Lo sento.", values="1")]
+[Predicate(references="1")]
+[name="Mon3tr"]—Hai detto che lo senti?—
+[dialog]
+[PlaySound(key="$d_avg_airbuzz_4")]
+[delay(time=1)]
+Quei suoni che irrompono all'improvviso nella tua percezione a volte sono formati da più onde ad alta frequenza, a volte sono brevi e taglienti, come uno spartito dalla melodia singolare.
+Ma ti convinci presto che deve trattarsi di un qualche codice, o di una lingua.
+[PlaySound(key="$d_avg_airbuzz_5")]
+Ti sforzi di cogliere tutte le lingue che riesci a ricordare, le classifichi, le metti in corrispondenza una per una, e ti rendi conto che è solo la stessa parola, declinata in lingue diverse.
+[name="Ksenia"]Bene, l'ho trascritto…
+[name="Ksenia"]È solo un'intuizione, ma se si interpretano questi suoni secondo le regole di codifica comuni usate tra le diverse città mobili…
+[name="Ksenia"]Credo che sia una parola, la stessa parola scritta in tante lingue. Riesco a riconoscere la lingua di Ursus e quella di Gaul! E credo che in tutte e due voglia dire—
+[dialog]
+[StopSound(channel="bgs", fadetime=2)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[image]
+[bgeffect]
+[Background(image="bg_black",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=1.5)]
+[Sticker(id="st1", text="“Lingua sconosciuta”", x=300,y=340, alignment="center", size=24, delay=0.001, width=700,block = true,duration=1)]
+[Sticker(id="st1",duration=1,block = false)]
+[delay(time=1.5)]
+……
+[dialog]
+[Sticker(id="st1", text="“спорить”", x=300,y=340, alignment="center", size=24, delay=0.001, width=700,block = true,duration=1)]
+[Sticker(id="st1",duration=1,block = false)]
+[delay(time=1.5)]
+[Sticker(id="st1", text="“dibattito”", x=300,y=340, alignment="center", size=24, delay=0.001, width=700,block = true,duration=1)]
+[Sticker(id="st1",duration=1,block = false)]
+[delay(time=1.5)]
+……
+[dialog]
+[Sticker(id="st1", text="“débat”", x=300,y=340, alignment="center", size=24, delay=0.001, width=700,block = true,duration=1)]
+[Sticker(id="st1",duration=1,block = false)]
+[delay(time=1.5)]
+[Sticker(id="st1", text="“debate”", x=300,y=340, alignment="center", size=24, delay=0.001, width=700,block = true,duration=1)]
+[Sticker(id="st1",duration=1,block = false)]
+[delay(time=1.5)]
+……
+Sì. Il fluido rimasto nella miniera ti sta trasmettendo la stessa parola battendo sulla roccia—
+[dialog]
+[stopmusic(fadetime=2)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Background(image="bg_white",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Sticker(id="st1", text="<color=#000000>“Dibattito”.</color>", x=320,y=340, alignment="center", size=24, delay=0.001, width=700,block = true,duration=1.5)]
+[Sticker(id="st2", text="<color=#000000>“Dibattito”.</color>", x=320,y=340, alignment="center", size=30, delay=0.001, width=700,block = false,duration=3)]
+[Dialog]
+[playsound(key="$d_avg_jumpscare",volume=0.6)]
+[bgeffect(name="$eb_blackmask",layer=1)]
+[delay(time=0.5)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[charslot]
+[Sticker(id="st1")]
+[Sticker(id="st2")]
+[bgeffect]
+[Background(image="bg_0_rhodes3",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[delay(time=1)]
+Esatto, Dr. {@nickname}.
+Se credi ancora che la tua scelta sia giusta.
+Se credi ancora fermamente nel futuro che hai descritto.
+Allora confutami con la realtà, dimostrami…
+…ciò a cui ti aggrappi…
+[dialog]
+[Sticker(id="st1", text="“Speranza”.", x=300,y=340, alignment="center", size=24, delay=0.001, width=700,block = true,duration=1.5)]
+[Sticker(id="st1",duration=1,block = false)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[delay(time=1)]
+[Image(image="66_i06")]
+[playMusic(intro="$newhope02_intro",key="$newhope02_loop", volume=0.6)]
+[playsound(key="$d_avg_magneticwaterfall_loop", loop=true, channel="bgs")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[Decision(options="…È un invito.", values="1")]
+[Predicate(references="1")]
+[name="Mon3tr"]Cosa dici?
+[dialog]
+[Decision(options="Ho detto che è un invito.", values="1")]
+[Predicate(references="1")]
+[Decision(options="Un invito che devo accettare.", values="1")]
+[Predicate(references="1")]
+[Dialog]
+[StopSound(channel="bgs", fadetime=2)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[delay(time=1)]
+[image]
+[playsound(key="$d_avg_rainlight_loop", loop=true, channel="bgs")]
+[Background(image="66_g6_magnetofluidwaterfall",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[charslot(slot="m",name="avg_4179_monstr_1#1$1")]
+[name="Mon3tr"](Sottovoce) Pensi che sia un messaggio che Priestess ha lasciato per te?
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Sì.; Ho capito cosa intende…", values="1;2")]
+[Predicate(references="1;2")]
+[Decision(options="Dobbiamo andarcene al più presto.", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_4179_monstr_1#1$1")]
+[name="Mon3tr"]Appena Ksenia ha finito di prelevare i campioni, torniamo all'istituto.
+[name="Mon3tr"]Dobbiamo trovare il modo di metterci in contatto con Amiya e gli altri…
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Chissà come se la cavano Amiya e gli altri.; Spero che Amiya abbia già trovato Raidian e la sua squadra.", values="1;2")]
+[Predicate(references="1;2")]
+[stopmusic(fadetime=2)]
+[playsound(key="$d_avg_giantmonster_treadwater", loop=true, channel="gf")]
+[delay(time=1.5)]
+[StopSound(channel="gf", fadetime=0.3)]
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="…Hai sentito un rumore?", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_4179_monstr_1#1$1")]
+[name="Mon3tr"]Che rumore?
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Qualcosa di pesante che si muove sguazzando nell'acqua.", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_4179_monstr_1#1$1")]
+[name="Mon3tr"]Il rumore della cascata è sempre stato forte.
+[charslot(slot="m",name="avg_4179_monstr_1#8$1")]
+[name="Mon3tr"]Dottore, non sarà solo un fischio nelle orecchie? Forse prima il tuo cervello ha dovuto elaborare troppe informazioni tutte insieme, e la percezione ne risente ancora…
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[playsound(key="$d_avg_giantmonster_treadwater", loop=true, channel="gf")]
+[delay(time=2)]
+[StopSound(channel="gf", fadetime=0.3)]
+[charslot(slot="m",name="avg_4179_monstr_1#5$1")]
+[name="Mon3tr"]…Aspetta.
+[name="Mon3tr"]Ksenia? Sei tu?
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Non sono i passi di Ksenia: il peso e il ritmo non tornano.", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_4179_monstr_1#8$1")]
+[name="Mon3tr"]Quello è… cosa—
+[Background(image="66_g6_magnetofluidwaterfall",screenadapt="coverall")]
+[Dialog]
+[charslot]
+[effect(name="$e_sandfall_01",layer=1,y=350)]
+[delay(time=1)]
+[playsound(key="$d_avg_giantmonster_treadwater")]
+[playMusic(intro="$shatterpoint_01_intro",key="$shatterpoint_01_loop", volume=0.6)]
+[PlaySound(key="$d_avg_stonegrowing",volume=1)]
+[CameraShake(duration=1, xstrength=5, ystrength=5, vibrato=50, randomness=90, fadeout=true, block=false)]
+[cgitem(image="cgitem_66_i11_1", style="cg",pfrom = "-400,0",pto = "-400,0",pduration = 2, afrom = 0, ato = 1, aduration = 0.5,layer = 3)]
+[delay(time=2)]
+[backgroundTween(xScaleFrom=1, yScaleFrom=1, xScaleTo=1.1, yScaleTo=1.1, duration=0.3,block=false)]
+[curtain(direction = 0,fillfrom = 0.01,fillto = 0.07, fadetime=0.3)]
+[curtain(direction = 4,fillfrom = 0.01,fillto = 0.07, fadetime=0.3)]
+[CameraShake(duration=1, xstrength=5, ystrength=5, vibrato=50, randomness=90, fadeout=true, block=false)]
+[cgitem(image="cgitem_66_i11_2", style="cg",pfrom = "400,0",pto = "400,0",pduration = 2, afrom = 0, ato = 1, aduration = 0.5,layer = 2)]
+[delay(time=2)]
+[CameraShake(duration=1, xstrength=5, ystrength=5, vibrato=50, randomness=90, fadeout=true, block=false)]
+[backgroundTween(xScaleFrom=1.1, yScaleFrom=1.1, xScaleTo=1.2, yScaleTo=1.2, duration=0.3,block=false)]
+[curtain(direction = 0,fillfrom = 0.07,fillto = 0.14, fadetime=0.3)]
+[curtain(direction = 4,fillfrom = 0.07,fillto = 0.14, fadetime=0.3)]
+[delay(time=2)]
+[CameraShake(duration=1, xstrength=10, ystrength=10, vibrato=50, randomness=50, fadeout=true, block=false)]
+[Image(image="66_i11",fadetime=1,screenadapt="coverall", xScale=1.15, yScale=1.15)]
+[delay(time=3)]
+[Background]
+[ImageTween(xScaleTo=1.7, yScaleTo=1.7, duration=0.6)]
+[PlaySound(key="$d_avg_giantmonster_growl",volume=1)]
+[curtain(direction = 0,fillfrom = 0.14,fillto = 0, fadetime=1)]
+[curtain(direction = 4,fillfrom = 0.14,fillto = 0, fadetime=1)]
+[CameraShake(duration=3, xstrength=20, ystrength=20, vibrato=50, randomness=50, fadeout=true, block=false)]
+[Image(image="66_i11",fadetime=1,screenadapt="coverall", xScale=1, yScale=1)]
+[ImageTween(xScaleTo=1.3, yScaleTo=1.3, duration=60)]
+[delay(time=5)]
+Grida forsennate, respiro affannoso, e la bava tra le zanne continua a gocciolare, bucando la superficie dell'acqua.
+L'Originium rosso scuro gli trapassa tutto il corpo: sembra che sia proprio questa morsa rigida a costringerlo a stare in piedi come un essere umano.
+Poi lo vedi sollevare le enormi zampe anteriori—
+No, non si possono chiamare zampe. Perché sono, a tutti gli effetti, due mani umane, rinsecchite.
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="…Un dilaniatore infettato dall'Originium.", values="1")]
+[Predicate(references="1")]
+[delay(time=1)]
+[name="Ksenia"]Ho finito di prelevare i campioni!
+[name="Ksenia"]Perché… non vi muovete?
+Lo strano dilaniatore, che non somiglia a niente di conosciuto, è proprio alle sue spalle.
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Ksenia, vieni qui, presto!", values="1")]
+[Predicate(references="1")]
+[name="Mon3tr"]Corri, Ksenia! Corri avanti, non voltarti!
+[name="Mon3tr"]Devo andare a riprenderla. Dottore, tu va' al carrello, ci ritroviamo lì!
+[name="Mon3tr"]Dottore, vai, presto!
+[name="Ksenia"]Co—
+[PlaySound(key="$d_avg_shallowsrun",volume=1)]
+[CameraShake(duration=-1, xstrength=5, ystrength=5, vibrato=5, randomness=50, fadeout=true, block=false)]
+Mentre si mette a correre, la ricercatrice non riesce a trattenersi dal voltarsi.
+Fa appena in tempo a soffocare un urlo.
+[name="Ksenia"]—Sua Maestà ci assista—
+[name="Ksenia"]Ma che cos'è quella cosa?!
+[Dialog]
+[Delay(time=2)]
+[StopSound(channel="bgs", fadetime=2)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[CameraShake(duration=0, xstrength=10, ystrength=10, vibrato=20, randomness=50, fadeout=true, block=false)]
+[stopmusic(fadetime=2)]
+[hidecgitem]
+[Image]
+[charslot]  

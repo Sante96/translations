@@ -1,0 +1,659 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[stopmusic]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[PlaySound(key="$d_avg_snowstormflp", volume=0, loop=true, channel="sn")]
+[SoundVolume(volume=1, channel="sn",fadetime=2)]
+[name="Eloysius"]Le impronte finiscono qui, più avanti c'è…
+[name="Eloysius"]Heh, credo che non serva andare oltre.
+[name="Amiya"]……
+[name="Amiya"]Che cosa è…
+[name="Amiya"]…successo qui?
+[dialog]
+[PlaySound(key="$d_avg_snowbootwalk", volume=1, loop=true, channel="s")]
+[StopSound(channel="s", fadetime=2)]
+[PlayMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.6)]
+[Background(image="66_g15_ursusvillage_ruins",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[animtext(id = "at1", name = "group_location_stamp", style="avg_only_heavy", pos = "-400,-200", block = false)]<p=1>Ursus, lontano nord</>
+[delay(time=3)]
+[animtextclean]
+[delay(time=1)]
+[charslot(slot = "m", name = "avg_npc_1966_1#4$1", duration=1, isblock=true)]
+[name="Eloysius"]Questo villaggio è il più vicino al punto in cui i minatori hanno abbandonato i veicoli: speravo di poter chiedere qualche informazione…
+[name="Eloysius"]Ma ridotto così, non si sa nemmeno se dentro ci sia ancora qualcuno di vivo. A giudicare dai segni di bruciatura sulla staccionata, dev'essere successo da poco.
+[charslot(slot = "m", name = "avg_npc_1966_1#5$1")]
+[name="Eloysius"]Maledizione… siamo arrivati di nuovo troppo tardi!
+[charslot(slot = "m", name = "avg_1037_amiya3_1#6$1")]
+[name="Amiya"]……
+[charslot]
+Amiya continua ad avanzare, finché le rovine silenziose non le appaiono più nitide.
+Il grande incendio si è spento da tempo, e i rami spogli del bosco attorno non riescono nemmeno a nascondere le due lune. Sotto la luce lunare le rovine sono nere e carbonizzate: niente di ciò che si vede somiglia al villaggio che si era immaginata.
+Amiya ricorda di aver già visto una scena simile, e per questo prova un attimo di smarrimento, e anche di preoccupazione.
+[charslot(slot = "m", name = "avg_1037_amiya3_1#6$1")]
+[name="Amiya"]Signora Mantra, noi—
+[charslot(slot = "m", name = "avg_4204_mantra_1#2$1")]
+[name="Mantra"](Scuote la testa)
+[charslot(slot = "m", name = "char_401_elysm_na_1#8")]
+[name="Elysium"]Porto qualcuno con me a cercare eventuali sopravvissuti.
+[charslot(slot = "m", name = "avg_1037_amiya3_1#6$1")]
+[name="Amiya"]…Vengo anch'io.
+[charslot(slot = "m", name = "char_401_elysm_na_1#8")]
+[name="Elysium"]Tranquilla, torniamo subito!
+[charslot(slot = "m", name = "avg_1037_amiya3_1#6$1")]
+[name="Amiya"]No, signor Elysium. Andiamo tutti, e una volta lì ci dividiamo per cercare.
+[dialog]
+[SoundVolume(volume=0.2, channel="sn",fadetime=2)]
+[Blocker(a=1, r=0, g=0, b=0, style = "slider", inverse = true, fadetime=2, block=true)]
+[charslot]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, style = "slider", inverse = true, fadetime=2, block=true)]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[charslot(slot = "m", name = "avg_npc_081", posfrom="200,0", posto="0,0", duration=1.5, isblock=true)]
+[Delay(time=0.5)]
+[charslot(slot = "m", focus="n")]
+[name="Elysium"]Mi è sembrato di vedere qualcuno laggiù…
+[name="Elysium"]Ehi, signore! Siamo una squadra di soccorso, veniamo da qui vicino!
+[charslot(slot = "m", name = "avg_npc_081")]
+[name="Paesano"]……！
+[dialog]
+[charslot]
+[PlaySound(key="$d_avg_snowbootwalk", volume=1, loop=true, channel="sn")]
+[StopSound(channel="sn", fadetime=1)]
+[charslot(slot = "m", name = "char_401_elysm_na_1#5", duration=1, isblock=true)]
+[name="Elysium"]Lei abita in questo villaggio? Mi scusi, sa cosa è successo qui—
+[charslot(slot = "m", name = "avg_npc_081")]
+[name="Paesano"]Maledizione! Maledizione!
+[name="Paesano"]Di nuovo! Di nuovo!
+[charslot(slot = "m", name = "char_401_elysm_na_1#10")]
+[name="Elysium"]Ehm… ho detto che siamo una squadra di soccorso, no? Non sarà che parlo male la lingua di Ursus?
+[charslot(slot = "m", name = "avg_1037_amiya3_1#1$1")]
+[name="Amiya"]No, probabilmente ha solo… paura. Lo sento.
+[charslot(slot = "m", name = "char_401_elysm_na_1#8")]
+[name="Elysium"]Però, se si è fatto vedere qui, deve per forza abitare da queste parti.
+[name="Elysium"]Che facciamo, Amiya, lo seguiamo per dare un'occhiata?
+[charslot(slot = "m", name = "avg_1037_amiya3_1#3$1")]
+[name="Amiya"](Scuote la testa)
+[charslot(slot = "m", name = "avg_1037_amiya3_1#1$1")]
+[name="Amiya"]Per ora non seguiamolo alla cieca, così non li spaventiamo di nuovo.
+[dialog]
+[delay(time=1.5)]
+[charslot(slot = "m", name = "avg_1037_amiya3_1#6$1")]
+[name="Amiya"]Chi c'è?
+[dialog]
+[charslot]
+[PlaySound(key="$d_avg_snowbootwalk", volume=1, loop=true, channel="sn")]
+[StopSound(channel="sn", fadetime=1)]
+[charslot(slot = "m", name = "avg_4207_branch_1#7$1", duration=1.5)]
+[delay(time=0.5)]
+[name="Ragazza infetta"]Ah!
+[charslot(slot = "m", name = "avg_1037_amiya3_1#6$1")]
+[name="Amiya"]Attenzione—
+[charslot(slot = "m", name = "avg_4207_branch_1#7$1")]
+[name="Ragazza infetta"]Mi, mi dispiace!
+[name="Ragazza infetta"]Non, non vi stavo, seguendo, apposta!
+[charslot(slot = "m", name = "avg_4207_branch_1#8$1")]
+[name="Ragazza infetta"]Ho visto, i vostri vestiti… sono simili, a quelli della sorellona, e allora…
+[charslot(slot = "m", name = "avg_1037_amiya3_1#1$1")]
+[name="Amiya"]Simili? Intendi questo simbolo?
+[charslot(slot = "m", name = "avg_4207_branch_1#2$1")]
+[name="Ragazza infetta"](Annuisce)
+[charslot(slot = "m", name = "avg_1037_amiya3_1#1$1")]
+[name="Amiya"]Come si chiama questa sorellona di cui parli?
+[charslot(slot = "m", name = "avg_4207_branch_1#1$1")]
+[name="Ragazza infetta"]Se… Serafina…
+[charslot(slot = "m", name = "avg_1037_amiya3_1#5$1")]
+[name="Amiya"]È proprio il vero nome di Raidian.
+[charslot(slot = "m", name = "char_401_elysm_na_1#8")]
+[name="Elysium"]Questa Serafina, per caso, è una Liberi minuta, con quattro braccia?
+[charslot(slot = "m", name = "avg_4207_branch_1#7$1")]
+[name="Ragazza infetta"]Voi… la conoscete?
+[charslot(slot = "m", name = "avg_1037_amiya3_1#5$1")]
+[name="Amiya"]Sì! Siamo suoi compagni, e la stiamo cercando da tanto.
+[charslot(slot = "m", name = "avg_1037_amiya3_1#8$1")]
+[name="Amiya"]E tu, come ti chiami? Potresti… potresti portarci da questa signorina Serafina?
+[charslot(slot = "m", name = "avg_4207_branch_1#2$1")]
+[name="Ragazza infetta"]Mi chiamo… Vetochki.
+[name="Vetochki"]Venite, con me.
+[dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background]
+[gridbg(imagegroup="38_g21_skystarry_L1/38_g21_skystarry_R1/38_g21_skystarry_L2/38_g21_skystarry_R2", solidwidth="1280/1280/1280/1280", solidheight="720/720/720/720", x=-105, fadetime=1)]
+[largebgtween(duration = 60,yFrom = 720, yTo = 360, block = false)]
+[Delay(time=1)]
+[PlaySound(key="$d_avg_snowstormflp", volume=0, loop=true, channel="sn")]
+[SoundVolume(volume=1, channel="sn",fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[name="Vetochki"]Qui… c'è stato, un incendio. Quelli rimasti, sono tutti, fuori dal villaggio.
+[name="Vetochki"]La sorellona ci ha, sempre aiutati. Senza di lei, non saremmo arrivati… fin qui.
+[name="Elysium"]Vuoi dire che siete i minatori venuti dal distretto minerario centrale?
+[name="Vetochki"]Sì. E adesso, siete arrivati voi, e dite che ci aiutate. Che bello…
+[name="Vetochki"]Così, ce la faremo di sicuro, a sopravvivere—
+[name="Amiya"]……
+[name="Vetochki"]Ah, eccoci. È proprio lì davanti!
+[dialog]
+[StopSound(channel="sn", fadetime=3)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=3, block=true)]
+[gridbg]
+[Background(image="bg_ibindoor",screenadapt="coverall")]
+[Delay(time=1)]
+[PlaySound(key="$dooropenquite", volume=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[name="Minatore emaciato"]Chi è…
+[dialog]
+[charslot(slot = "m", name = "avg_4207_branch_1#7$1", duration=1, isblock=true)]
+[name="Vetochki"]Zio Volya? Hai ancora, la febbre, non stare seduto… sulla porta!
+[charslot(slot = "m", focus="n")]
+[name="Minatore emaciato"]Non ho la febbre. Se fascio con dei vestiti il punto marcio sulla gamba non fa più male, non importa.
+[name="Minatore emaciato"]E tu? Chi hai portato stavolta?
+[charslot(slot = "m", name = "avg_4207_branch_1#2$1")]
+[name="Vetochki"]Loro conoscono, la sorellona Serafina…
+[charslot(slot = "m", name = "avg_1037_amiya3_1#8$1")]
+[name="Amiya"]Sì, noi e la sua squadra lavoriamo per la stessa azienda farmaceutica. Vi prego di credere che non abbiamo cattive intenzioni—
+[charslot(slot = "m", focus="n")]
+[name="Voce sorpresa"]Amiya?
+[dialog]
+[charslot]
+[SoundVolume(volume=0.05, channel="f",fadetime=2)]
+[PlayMusic(intro="$warm_intro", key="$warm_loop", volume=0.6)]
+[PlaySound(key="$d_avg_woodfloor_fts", volume=1)]
+[charslot(slot = "m", name = "avg_npc_1730_1#9$1", duration=1.5)]
+[delay(time=0.5)]
+[name="Raidian"]Amiya… siete davvero voi!
+[charslot(slot = "m", name = "avg_npc_1730_1#1$1")]
+[name="Raidian"]Come avete fatto a trovarci?
+[charslot(slot = "m", name = "avg_1037_amiya3_1#5$1")]
+[name="Amiya"]Allora sei davvero…
+[charslot(slot = "m", name = "avg_1037_amiya3_1#11$1")]
+[name="Amiya"]Finalmente vi abbiamo trovati, Raidian!
+[dialog]
+[PlaySound(key="$d_avg_clothmovement", volume=0.5)]
+[charslot(slot = "m", action="zoom", poszoom = "0.5,0.5", scale=1.02, duration = 0.5)]
+[charslot(duration=0.5)]
+[delay(time=0.5)]
+[PlaySound(key="$bodyfalldown3", volume=1)]
+[delay(time=1)]
+Le corre incontro e abbraccia la compagna di cui non avevano notizie da giorni.
+Amiya aveva pensato che forse non era il caso di mostrare così apertamente le proprie emozioni davanti agli altri, ma adesso non ha saputo rinunciare a quel momento in cui abbassare la guardia.
+Non c'è niente come la gioia di ritrovarsi dopo una lunga separazione, né niente come il sollievo di vedere sana e salva una persona per cui si è stati in pensiero.
+[charslot(slot = "m", name = "avg_1037_amiya3_1#9$1")]
+[name="Amiya"]Quando quella ragazza ha detto il tuo nome non ne ero ancora sicura, ma adesso—
+[name="Amiya"]È davvero la notizia migliore.
+[charslot(slot = "m", name = "avg_1037_amiya3_1#8$1")]
+[name="Amiya"]Raidian… come state? Tutto bene?
+[charslot(slot = "m", name = "avg_npc_1730_1#1$1")]
+[name="Raidian"]Io sto bene… scusate se vi ho fatto preoccupare.
+[name="Raidian"]Squadra Raidian, nove membri in tutto: rientriamo al completo.
+[charslot(slot = "m", name = "avg_1037_amiya3_1#9$1")]
+[name="Amiya"]Meno male…
+[charslot(slot = "m", name = "avg_npc_1730_1#4$1")]
+[name="Raidian"]A proposito, se siete riusciti a trovarci… qualcuno ha scoperto le tracce che ho lasciato lungo la strada?
+[dialog]
+[charslot]
+[PlaySound(key="$d_avg_highheeledshoe_carpet_fts", volume=1, loop=true, channel="hi")]
+[StopSound(channel="hi", fadetime=2)]
+[charslot(slot = "m", name = "avg_4204_mantra_1#8$1", duration=1.5)]
+[delay(time=0.5)]
+[name="Mantra"]Un'idea intelligente.
+[charslot(slot = "m", name = "avg_npc_1730_1#8$1")]
+[name="Raidian"]Mantra! Lo sapevo che c'eri anche tu.
+[charslot(slot = "m", name = "avg_1037_amiya3_1#8$1")]
+[name="Amiya"]Quando abbiamo scoperto che avevamo perso i contatti con te, siamo partiti subito, insieme al Dottore e a Mon3tr.
+[name="Amiya"]Adesso il Dottore e Mon3tr stanno aspettando che si svegli una ricercatrice che abbiamo trovato; poi, se le comunicazioni torneranno a funzionare, ci raggiungeranno.
+[charslot(slot = "m", name = "avg_npc_1730_1#9$1")]
+[name="Raidian"]Il Dottore? Anche il Dottore è venuto in Ursus?
+[charslot(slot = "m", name = "avg_1037_amiya3_1#8$1")]
+[name="Amiya"]Credo che abbiamo un sacco di domande da farci a vicenda…
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, style = "slider", inverse = true, fadetime=2, block=true)]
+[charslot]
+[Blocker(a=0, r=0, g=0, b=0, style = "slider", inverse = true, fadetime=2, block=true)]
+[charslot(slot = "m", name = "avg_npc_1730_1#5$1")]
+[name="Raidian"]…Spento l'incendio, Rankin se n'è andato con una parte del gruppo.
+[name="Raidian"]Quelli rimasti qui sono minatori che non volevano o non potevano proseguire, oltre agli abitanti del villaggio.
+[name="Raidian"]Mi dispiace di non essere riuscita a impedirlo in tempo…
+[charslot(slot = "m", name = "avg_1037_amiya3_1#5$1")]
+[name="Amiya"]Quindi è successo anche questo…
+[charslot(slot = "m", name = "avg_1037_amiya3_1#6$1")]
+[name="Amiya"]Questo signor Rankin ha qualche legame con Reunion?
+[charslot(slot = "m", name = "avg_npc_1730_1#3$1")]
+[name="Raidian"]No… da quello che so, non ha mai preso contatti diretti con Reunion: crede soltanto che al confine tra Ursus e Kazimierz ci sia una base di Reunion.
+[name="Raidian"]In questo periodo ho sentito parlare di cose simili anche da alcuni infetti fuggiaschi del lontano nord. Rhodes Island ha ricevuto qualche informazione in merito?
+[charslot(slot = "m", name = "avg_4204_mantra_1#2$1")]
+[name="Mantra"](Scuote la testa)
+[charslot(slot = "m", focus="n")]
+[name="Voce giovane"]Un momento, quindi lei sta dicendo che questa gente non c'entra niente con Reunion, e che ha solo afferrato una bandiera e si è messa a sventolarla alla cieca?
+[charslot(slot = "m", name = "avg_npc_1730_1#2$1")]
+[name="Raidian"]E questa faccia nuova chi sarebbe?
+[dialog]
+[charslot]
+[stopmusic(fadetime=6)]
+[PlaySound(key="$d_avg_armyboots_walk", volume=1, loop=true, channel="ar")]
+[StopSound(channel="ar", fadetime=1.5)]
+[charslot(slot = "m", name = "avg_npc_1966_1#1$1", duration=1.5)]
+[delay(time=0.5)]
+[name="Eloysius"]Eloysius Gorchekova, sergente del Battaglione d'avanguardia della Guardia dell'Impero. Può chiamarmi Eloysius.
+[charslot(slot = "m", name = "avg_npc_1730_1#2$1")]
+[name="Raidian"]Che ci fa qui la Guardia dell'Impero?
+[charslot(slot = "m", name = "avg_1037_amiya3_1#8$1")]
+[name="Amiya"]La signorina Eloysius ci ha aiutati a entrare nel distretto minerario: è venuta a indagare sulle voci di infetti mutati nel distretto minerario centrale.
+[charslot(slot = "m", name = "avg_npc_1966_1#1$1")]
+[name="Eloysius"]Signorina Raidian, è un onore conoscerla.
+[name="Eloysius"]Sono sinceramente felice per il vostro ricongiungimento, ma il tempo stringe: mi permetta di venire subito al punto.
+[dialog]
+[StopSound(channel="f", fadetime=2)]
+[PlayMusic(key="$formal_loop", volume=0.6)]
+[delay(time=1.5)]
+[charslot(slot = "m", name = "avg_npc_1966_1#4$1")]
+[name="Eloysius"]Tra questi minatori fuggiaschi, ha notato qualche infetto mutato?
+[charslot(slot = "m", name = "avg_npc_1730_1#4$1")]
+[name="Raidian"]Infetti mutati?
+[charslot(slot = "m", name = "avg_npc_1966_1#4$1")]
+[name="Eloysius"]Come operatrice di Rhodes Island, dovrebbe sapere di cosa parlo.
+[charslot(slot = "m", name = "avg_npc_1730_1#3$1")]
+[name="Raidian"]No… almeno non tra quelli rimasti qui. La mia squadra li ha visitati e non ha trovato nessuno di questi cosiddetti infetti mutati.
+[charslot(slot = "m", name = "avg_npc_1966_1#4$1")]
+[name="Eloysius"]Questo è strano… tra queste persone c'è sicuramente qualcosa che non va. Se quelli rimasti non hanno problemi, allora dobbiamo raggiungere al più presto quelli che se ne sono andati.
+[name="Eloysius"]Quando sono partiti, le hanno detto per quale strada pensavano di raggiungere il confine tra Ursus e Kazimierz? O hanno lasciato qualche altro indizio?
+[charslot(slot = "m", name = "avg_npc_1730_1#5$1")]
+[name="Raidian"]Non credo di essere tenuta a riferirle niente.
+[charslot(slot = "m", name = "avg_npc_1966_1#4$1")]
+[name="Eloysius"]Signorina Raidian, mi creda: sono venuta qui con l'unico scopo di scoprire la verità sulla vicenda degli infetti mutati e di placare i disordini, per quanto possibile.
+[name="Eloysius"]Anche Grypherburg è dalla parte di chi vuole tutelare gli interessi degli infetti.
+[charslot(slot = "m", name = "avg_npc_1730_1#5$1")]
+[name="Raidian"]Mi spiace, rispettabile signorina della Guardia dell'Impero. Alle mie orecchie, queste parole non hanno il minimo potere di convincermi.
+[name="Raidian"]Alla “Miniera di Tashkent”, alla “Prigione di Chorna”… non ho mai visto un solo nobile farsi avanti a tutelare gli “interessi degli infetti”.
+[charslot(slot = "m", name = "avg_npc_1966_1#1$1")]
+[name="Eloysius"]Oh, era della Terza Armata, dunque? …Allora anche lei è di Ursus.
+[charslot(slot = "m", name = "avg_npc_1730_1#5$1")]
+[name="Raidian"]Non lo sono più da molto tempo.
+[charslot(slot = "m", name = "avg_npc_1966_1#10$1")]
+[name="Eloysius"]Va bene… signorina Raidian, credo che lei abbia ottime ragioni per detestare questo paese.
+[charslot(slot = "m", name = "avg_npc_1966_1#4$1")]
+[name="Eloysius"]Ma comunque sia, io resto decisa a servire fedelmente la mia patria. Ciò che lei vuole evitare, in un certo senso, voglio evitarlo anch'io.
+[name="Eloysius"]Quei minatori che se ne sono andati stanno procedendo verso sud: se vogliono raggiungere il confine tra Ursus e Kazimierz, dovranno comunque passare prima da Grypherburg.
+[name="Eloysius"]Non so se se ne siano resi conto, ma appena verranno scoperti, qualunque sia il loro scopo, saranno considerati un gruppo che osa ribellarsi alla capitale.
+[charslot(slot = "m", name = "avg_npc_1966_1#6$1")]
+[name="Eloysius"]…E a quel punto, la fine che li aspetta sarà una sola.
+[charslot(slot = "m", name = "avg_npc_1730_1#2$1")]
+[name="Raidian"]……
+[charslot(slot = "m", name = "avg_1037_amiya3_1#6$1")]
+[name="Amiya"]Signorina Eloysius, pensavo che lei stesse facendo delle domande, non delle minacce.
+[charslot(slot = "m", name = "avg_npc_1966_1#4$1")]
+[name="Eloysius"]Sto solo esponendo i fatti. Se questa nostra amica mi dicesse la verità, non avrei bisogno di essere così severa. Devo sapere come se ne sono andati questi minatori, e qual è lo scopo della loro fuga.
+[name="Eloysius"]Continuare a nascondere qualcosa a questo punto non gioverebbe né a lei, né a loro.
+[charslot(slot = "m", name = "avg_npc_1730_1#2$1")]
+[name="Raidian"]Io vedo solo un gruppo di infetti che si sforza di sopravvivere: nessuno, da nessuna posizione, ha il diritto di accusarli.
+[charslot(slot = "m", name = "avg_npc_1966_1#2$1")]
+[name="Eloysius"]Uff, ancora niente da fare…
+[charslot(slot = "m", name = "avg_npc_1966_1#3$1")]
+[name="Eloysius"]Signorina Amiya, in nome del tratto di strada che abbiamo fatto insieme, potresti aiutarmi a convincere questa testarda signorina Liberi?
+[charslot(slot = "m", name = "avg_1037_amiya3_1#6$1")]
+[name="Amiya"]Aspetti un momento, signorina Eloysius. Prima c'è un'altra questione più urgente.
+[name="Amiya"]I minatori e gli abitanti rimasti qui sono ancora in una situazione molto pericolosa. Non hanno provviste e non hanno un posto dove andare: non possiamo abbandonarli a sé stessi.
+[name="Amiya"]Prima dobbiamo garantire la loro sicurezza, solo dopo potremo parlare dei prossimi passi.
+[charslot(slot = "m", name = "avg_npc_1966_1#3$1")]
+[name="Eloysius"]Agli abitanti del villaggio non dovete pensare voi: avevo già intenzione, in seguito, di chiedere aiuti per loro e di far ricostruire il villaggio. La granduchessa in queste cose è sempre stata generosa.
+[charslot(slot = "m", name = "avg_npc_1966_1#4$1")]
+[name="Eloysius"]Ma questi minatori non sono un problema che si risolve con una lettera.
+[charslot(slot = "m", name = "avg_1037_amiya3_1#6$1")]
+[name="Amiya"]Se lei non vuole, sarà Rhodes Island ad aiutarli.
+[charslot(slot = "m", name = "avg_npc_1966_1#2$1")]
+[name="Eloysius"]…Per il bene della nostra collaborazione, vi aiuterò ancora una volta.
+[charslot(slot = "m", name = "avg_npc_1966_1#3$1")]
+[name="Eloysius"]Portiamo i minatori a Grypherburg.
+[charslot(slot = "m", name = "avg_1037_amiya3_1#5$1")]
+[name="Amiya"]Cosa…?
+[charslot(slot = "m", name = "avg_npc_1966_1#4$1")]
+[name="Eloysius"]Esatto: andare a Grypherburg di nostra iniziativa, fare per primi di questi minatori dei testimoni, e poi riferire immediatamente a Sua Maestà tutta la verità sulla mutazione degli infetti nel distretto minerario centrale…
+[name="Eloysius"]Così Grypherburg avrà un motivo per proteggerli, e anche un motivo per intercettare, invece di “sterminare”, quelli che se ne sono già andati. Queste misure potranno restare in vigore almeno fino alla conclusione dell'indagine sulla granduchessa.
+[charslot(slot = "m", name = "avg_npc_1730_1#5$1")]
+[name="Raidian"]E dopo?
+[charslot(slot = "m", name = "avg_npc_1966_1#4$1")]
+[name="Eloysius"]Convincerò il presidente del Consiglio imperiale a chiedere a Sua Maestà la grazia per questi infetti, e poi chiederò l'intervento di Rhodes Island a titolo di assistenza medica.
+[charslot(slot = "m", name = "avg_npc_1730_1#5$1")]
+[name="Raidian"]…Oppure, questi minatori le servono come testimoni solo adesso, e una volta usati per far cadere la granduchessa, chissà.
+[name="Raidian"]Altrimenti non avreste nessun motivo per risparmiare questi infetti. Conosco Ursus: qualunque calore Sua Maestà voglia portare su questa terra gelida… non sarà per gli infetti.
+[charslot(slot = "m", name = "avg_npc_1966_1#6$1")]
+[name="Eloysius"]Ritiri quello che ha detto.
+[charslot(slot = "m", name = "avg_npc_1730_1#3$1")]
+[name="Raidian"]Mi spiace, anch'io sto solo “esponendo i fatti”.
+[charslot(slot = "m", name = "avg_npc_1966_1#5$1")]
+[name="Eloysius"]Come osa—
+[charslot(slot = "m", name = "avg_1037_amiya3_1#1$1")]
+[name="Amiya"]—Forse Ursus è davvero così, ma io voglio fidarmi della signorina Eloysius. La collaborazione che abbiamo avuto finora mi basta per giudicare.
+[charslot(slot = "m", name = "avg_npc_1730_1#4$1")]
+[name="Raidian"]…Amiya?
+[charslot(slot = "m", name = "avg_1037_amiya3_1#6$1")]
+[name="Amiya"]Mi scusi, signorina Eloysius. Raidian ha solo espresso le sue preoccupazioni: credo che tutti noi conosciamo l'atteggiamento di Ursus sulla questione degli infetti.
+[charslot(slot = "m", name = "avg_4204_mantra_1#1$1")]
+[name="Mantra"](Annuisce)
+[charslot(slot = "m", name = "avg_npc_1966_1#1$1")]
+[name="Eloysius"]Va bene, anche se si tratta di fiducia solo nella mia persona… devo dire, grazie della fiducia.
+[charslot]
+La sergente della Guardia dell'Impero fa un inchino teatrale alle due, poi lancia a Raidian un ultimo sguardo un po' provocatorio.
+[charslot(slot = "m", name = "avg_npc_1730_1#5$1")]
+[name="Raidian"]…Allora ho anch'io un'ultima domanda.
+[name="Raidian"]Ha l'autorità per fare tutto questo, “sergente”?
+[charslot(slot = "m", name = "avg_npc_1966_1#1$1")]
+[name="Eloysius"]Forse è stata lontana da Grypherburg troppo a lungo, e non sa quanto pesi a Grypherburg il cognome “Gorchekova”.
+[name="Eloysius"]Lo giuro sul nome della mia famiglia—
+[name="Eloysius"]Per tutto il resto, a parte fornire assistenza medica, non dovrete preoccuparvi di nulla.
+[charslot(slot = "m", name = "avg_npc_1730_1#3$1")]
+[name="Raidian"]……
+[name="Raidian"]…Non sta mentendo.
+[charslot(slot = "m", name = "avg_npc_1966_1#12$1")]
+[name="Eloysius"]Certo che no.
+[charslot(slot = "m", name = "avg_1037_amiya3_1#1$1")]
+[name="Amiya"]Ma anche se il piano fosse fattibile, dobbiamo prima chiedere il consenso dei minatori.
+[charslot(slot = "m", name = "avg_npc_1730_1#3$1")]
+[name="Raidian"]Giusto, lasciate che vada io.
+[name="Raidian"]Andrò a spiegare loro la situazione e a chiedere cosa ne pensano.
+[dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="bg_ibindoor",screenadapt="coverall")]
+[PlaySound(key="$d_avg_warmbonfire_loop", volume=0, loop=true, channel="wa")]
+[SoundVolume(volume=0.3, channel="wa",fadetime=2)]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[charslot(slot = "r", name = "avg_npc_1730_1#3$1", focus="r")]
+[charslot(slot = "l", name = "avg_4207_branch_1#1$1", focus="n")]
+[name="Raidian"]Vetochki, eccoti…
+[name="Raidian"]Dobbiamo dire a tutti che adesso abbiamo una possibilità: andarcene da qui e andare tutti insieme a Grypherburg—
+[charslot(slot = "l", name = "avg_4207_branch_1#7$1", focus="l")]
+[name="Vetochki"]Grypherburg?
+[name="Vetochki"]La mamma diceva… che a Grypherburg, lungo le strade, ci sono, robinie, e ciliegi.
+[name="Vetochki"]Il cielo, è, luminoso. Le bestie piumate, fanno, il ni-nido, e non, volano via.
+[charslot(slot = "l", name = "avg_4207_branch_1#2$1", focus="l")]
+[name="Vetochki"]…Lì c'è, la primavera. È, quella, Grypherburg?
+[charslot(slot = "r", name = "avg_npc_1730_1#1$1", focus="r")]
+[name="Raidian"]Sì, è quella Grypherburg. Ci vuoi andare?
+[charslot(slot = "l", name = "avg_4207_branch_1#2$1", focus="l")]
+[multiline(name="Vetochki")]Sì che voglio! Voglio—
+[charslot(slot = "l", action="shake", afrom=1 , ato=1, power=3, times=30, duration=0.3)]
+[charslot(slot = "l", name = "avg_4207_branch_1#3$1", focus="l")]
+[multiline(name="Vetochki",end=true)]Cof!
+[charslot(slot = "l", focus="n")]
+Ha parlato troppo in fretta, con troppa foga, tanto che l'aria gelida le è andata di traverso, e ora la gola secca le fa male.
+[charslot(slot = "r", name = "avg_npc_1730_1#3$1", focus="r")]
+[name="Raidian"]Lo so che tu lo vuoi, ma gli altri?
+[charslot(slot = "l", name = "avg_4207_branch_1#8$1", focus="l")]
+[name="Vetochki"]Non ho mai, lasciato, il distretto. Io…
+[charslot(slot = "r", name = "avg_npc_1730_1#3$1", focus="r")]
+[name="Raidian"]Dobbiamo chiedere agli altri se anche loro, come te, sono disposti a fidarsi di noi e ad andare a Grypherburg.
+[charslot(slot = "l", name = "avg_4207_branch_1#2$1", focus="l")]
+[name="Vetochki"]Vado io, glielo chiedo io. Diranno, diranno di sì!
+[charslot(slot = "l", name = "avg_4207_branch_1#10$1", focus="l")]
+[name="Vetochki"]Prima che tu… tornassi, Darya ha detto, che non pos-possiamo andarcene.
+[name="Vetochki"]Anche se vo-volessimo, tornare al distretto, quelli di fuori, verrebbero, a fermarci. Ci vogliono… bruciare tutti.
+[charslot(slot = "l", name = "avg_4207_branch_1#5$1", focus="l")]
+[name="Vetochki"]Glielo dirò, che non, non è così.
+[charslot(slot = "r", name = "avg_npc_1730_1#1$1", focus="r")]
+[name="Raidian"]Sì, non è così.
+[charslot(slot = "l", name = "avg_4207_branch_1#7$1", focus="l")]
+[name="Vetochki"]Darya! Darya?
+[charslot(slot = "l", focus="n")]
+[name="Minatore stordito"]……
+[charslot(slot = "l", name = "avg_4207_branch_1#2$1", focus="l")]
+[name="Vetochki"]Darya, andiamo, tutti insieme, a Grypherburg! La sorellona ha, ha trovato un modo!
+[name="Vetochki"]Tutti, tutti… ci andiamo!
+[charslot(slot = "l", name = "avg_4207_branch_1#7$1", focus="l")]
+[name="Vetochki"]…Darya?
+[charslot]
+La ragazza è seduta contro il muro, dritta come un fuso, ma non reagisce. Ha gli occhi chiusi, e la stanchezza e lo sfinimento le si arrampicano sul viso giovane come un'ombra.
+Respira ancora, ma si limita a mantenere il minimo istinto di sopravvivenza.
+[charslot(slot = "r", name = "avg_npc_1730_1#5$1", focus="n")]
+[charslot(slot = "l", name = "avg_4207_branch_1#10$1", focus="l")]
+[name="Vetochki"]No… non possiamo… restare qui…
+[name="Vetochki"]Vieni… con me… ti sostengo io! Posso, sostenerti io!
+[charslot(slot = "l", focus="n")]
+[name="Minatore stordito"]……
+[charslot(slot = "l", name = "avg_4207_branch_1#10$1", focus="l")]
+[name="Vetochki"]Darya…!
+[charslot(slot = "r", name = "avg_npc_1730_1#3$1", focus="r")]
+[name="Raidian"]Forse è solo troppo stanca, lasciamola riposare. Intanto andiamo a cercare gli altri—
+[charslot]
+Vetochki si guarda intorno, sperando che il silenzio dell'amica sia solo un caso.
+[charslot(slot = "m", name = "avg_4207_branch_1#10$1")]
+[name="Vetochki"]Zio Volya…
+[dialog]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[charslot(duration=1.5, isblock=true)]
+[delay(time=0.5)]
+Si avvicina e li scuote uno dopo l'altro, ma si accorge che, chissà da quando, si sono tutti irrigiditi con la schiena dritta, proprio come Darya.
+Alcuni sono in ginocchio, altri in piedi, ma senza eccezione sono tutti rivolti con devozione verso la figura anziana dal capo chino in fondo alla stanza, come se non sentissero nessun'altra voce.
+Vetochki alza lo sguardo, e un nome le sfugge di bocca senza volerlo.
+[charslot(slot = "m", name = "avg_4207_branch_1#9$1")]
+[name="Vetochki"]…Nonna?
+[charslot]
+Seguendo lo sguardo smarrito di Vetochki, anche Raidian alza gli occhi.
+Là dove convergono gli sguardi di tutti, una voce antica riempie l'intero spazio.
+[dialog]
+[charslot(slot = "m", name = "avg_npc_1964_1#1$1", duration=1, isblock=true)]
+[name="Nadia"]Ti do il benvenuto…
+[name="Nadia"]…o tu, che un tempo Ursus ricordava.
+[charslot]
+Il cappuccio le nasconde il volto, e le copre anche gli occhi. Eppure Raidian ha l'inspiegabile sensazione che quello sguardo non sia rivolto a lei.
+[charslot(slot = "m", name = "avg_npc_1730_1#2$1")]
+[name="Raidian"]…Che cosa sta dicendo?
+[dialog]
+[charslot]
+[PlaySound(key="$dooropenquite", volume=1)]
+[delay(time=1.5)]
+[name="Eloysius"]Scusi l'interruzione, ma così ci mette davvero troppo.
+[dialog]
+[PlaySound(key="$d_avg_armyboots_walk", volume=1, loop=true, channel="ar")]
+[StopSound(channel="ar", fadetime=1.5)]
+[charslot(slot = "m", name = "avg_npc_1966_1#4$1", duration=1.5)]
+[delay(time=2)]
+[name="Eloysius"]Ascoltatemi tutti! Ho una proposta che può garantire, per quanto possibile, la sicurezza di tutti voi.
+[charslot(slot = "m", name = "avg_npc_1730_1#2$1")]
+[name="Raidian"]“Sergente”—
+[charslot(slot = "m", name = "avg_npc_1966_1#4$1")]
+[name="Eloysius"]Lasciare il lontano nord insieme a noi, e andare a Grypherburg.
+[name="Eloysius"]Lì il Consiglio imperiale vi offrirà protezione, purché siate disposti a farvi avanti come testimoni, a denunciare i crimini della granduchessa e a collaborare all'indagine su di lei.
+[charslot(slot = "m", name = "avg_npc_1966_1#5$1")]
+[name="Eloysius"]Sua Maestà l'imperatore deve sapere cosa è successo qui, Ursus deve sapere cosa è successo qui!
+[name="Eloysius"]E quando le acque si saranno calmate, Rhodes Island, l'azienda farmaceutica di questa signora che conoscete, vi fornirà le cure mediche necessarie.
+[name="Eloysius"]Ora, chi è disposto a venire con me—
+[charslot(slot = "m", name = "avg_npc_1730_1#2$1")]
+[name="Raidian"]Non hanno sentito una sola parola di quello che ha detto.
+[name="Raidian"]I segnali elettrici di queste persone…
+[dialog]
+[StopSound(channel="wa", fadetime=2)]
+[PlaySound(key="$d_avg_signlntrfrnc", volume=1)]
+[bgeffect(name="$eb_signalInterference", layer=1)]
+[charslot]
+[delay(time=2)]
+[PlaySound(key="$d_avg_radiodisturb_loop", volume=1, loop=true, channel="o")]
+[bgeffect(name="$eb_glitch",layer=2)]
+[PlayMusic(intro="$m_bat1_act15main_intro", key="$m_bat1_act15main_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=1, block=true)]
+[Subtitle(text="“Meditare.”", x=300, y=350, alignment="center", size=24, delay=0.04, width=700)]
+[subtitle]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+Un gelo sinistro, venuto dal nulla, trafigge la corteccia cerebrale di Raidian e la inchioda quasi sul posto.
+All'improvviso non vuole più lanciare l'allarme, anche se era proprio quello che stava per fare un attimo prima.
+[charslot(slot = "m", name = "avg_npc_1730_1#6$1")]
+[name="Raidian"]——！
+[charslot(slot = "m", name = "avg_npc_1966_1#11$1")]
+[name="Eloysius"]Co…
+[dialog]
+[charslot]
+[PlaySound(key="$d_avg_recorderglitch", volume=1)]
+[Blocker(a=0.5, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Blocker(a=0.8, r=0, g=0, b=0, fadetime=1, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+Per lei, i segnali elettrici, anche i più caotici, sono sempre stati docili; ora, però, è costretta a trasformarli in una lama affilata per restare lucida.
+Raidian ricorre alle Arti dell'Originium per paralizzarsi tutto il corpo, nel tentativo di liberarsi da quel vincolo invisibile e senza origine.
+[dialog]
+[playsound(key="$bodyfalldown2")]
+[delay(time=1.5)]
+[charslot(slot = "m", name = "avg_npc_1966_1#11$1")]
+[name="Eloysius"]Signora, ma che cosa—
+[dialog]
+[charslot(slot = "m", focus="n")]
+[name="Raidian"]Ugh—
+[name="Raidian"]Via—di qui!
+[name="Raidian"]Subito—portate tutti—fuori!
+[dialog]
+[PlaySound(key="$rungeneral", volume=1)]
+[charslot(duration=1.5, isblock=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=2, block=true)]
+[Subtitle(text="“Mantra… è questo il nome che porti ora?”", x=300, y=350, alignment="center", size=24, delay=0.04, width=700)]
+[subtitle]
+[StopSound(channel="o", fadetime=2)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[bgeffect]
+[Background(image="66_g15_ursusvillage_ruins",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, style = "slider", inverse = true, fadetime=2, block=true)]
+[charslot(slot = "l", name = "avg_4204_mantra_1#4$1", focus="l")]
+[charslot(slot = "r", name = "avg_1037_amiya3_1#2$1", focus="n")]
+[name="Mantra"]……
+[charslot(slot = "r", name = "avg_1037_amiya3_1#2$1", focus="r")]
+[name="Amiya"]Signora Mantra, sento freddo e… dolore?
+[name="Amiya"]Un vortice, che mi invita a entrare…
+[charslot(slot = "l", name = "avg_4204_mantra_1#5$1", focus="l")]
+[name="Mantra"]Amiya, non guardare, non ascoltare!
+[charslot(slot = "r", name = "avg_1037_amiya3_1#2$1", focus="r")]
+[name="Amiya"]Io… io…
+[charslot(slot = "r", action="shake", focus="r", power=8, times=100, isblock=true, duration=0.5)]
+[name="Amiya"]Ah!
+[charslot(slot = "l", name = "avg_4204_mantra_1#4$1", focus="l")]
+[name="Mantra"]Amiya, isola subito i tuoi sensi con le Arti dell'Originium.
+[name="Mantra"]Anche tu, Elysium. Voi restate qui, io vado a capire cosa succede.
+[charslot(slot = "r", name = "avg_1037_amiya3_1#6$1", focus="r")]
+[name="Amiya"]Signora Mantra!
+[dialog]
+[PlaySound(key="$d_avg_snowbootwalk", volume=1)]
+[charslot(slot = "l", afrom=1, ato=0, duration=1.5)]
+[delay(time=1.5)]
+[musicvolume(volume=0.2, fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[PlaySound(key="$d_avg_radiodisturb_loop", volume=0.5, loop=true, channel="o")]
+[PlaySound(key="$d_avg_dimnlspamb", volume=0, loop=true, channel="di")]
+[SoundVolume(volume=0.5, channel="di",fadetime=2)]
+[bgeffect(name="$eb_glitch",layer=2)]
+[Background(image="bg_ibindoor",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[name="Raidian"]Non entrare! Qui sta succedendo qualcosa di strano, non sentono quello che diciamo—
+[dialog]
+[PlaySound(key="$d_avg_highheeledshoe_carpet_fts", volume=1)]
+[charslot(slot = "m", name = "avg_4204_mantra_1#4$1", duration=1.5)]
+[Delay(time=0.5)]
+[name="Mantra"]Qualunque cosa sia…
+[name="Mantra"]…mi ha chiamata.
+[name="Mantra"]E allora devo affrontarla io.
+[charslot]
+Mantra chiude gli occhi, e l'intero spazio chiuso prende forma nella sua mente come una specie di planimetria mentale.
+Entra nella casa: deve trovare il punto a cui è ancorata ogni coscienza attiva qui dentro, risvegliarle, farle “sentire”.
+Almeno, così avrebbe dovuto essere.
+[dialog]
+[stopmusic(fadetime=2)]
+[StopSound(channel="o", fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[bgeffect]
+[Background]
+[avgdisplay(id="1", name="act3mainss_01", style="animekv", slot="cgover", x=-50, y=-30, scalex=1.05, scaley=1.05, entryfrom=0.6, entryto=0.8, duration=5, block=false)]
+[avgdisplay(id="1", name="act3mainss_01", style="animekv", slot="cgover", xto=0, yto=0, scalexto=1, scaleyto=1, duration=20)]
+[Image(image="66_i28",screenadapt="coverall")]
+[Delay(time=0.1)]
+[SoundVolume(volume=1, channel="di", fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[name="Mantra"]No…
+[name="Mantra"]…c'è solo…
+[name="Mantra"]…silenzio?
+[name="Mantra"]……？
+[dialog]
+[SoundVolume(volume=0.6, channel="di",fadetime=3)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=3, block=true)]
+[avgdisplay(id="1")]
+[image]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.1, block=true)]
+Rosso.
+Un rosso accecante.
+Rosso come il sangue caldo sulla neve, che si arrampica dai bordi della retina.
+Poi, apre gli occhi.
+[dialog]
+[SoundVolume(volume=0.3, channel="di", fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Background]
+[imgeffect(name="$ib_screendistortion", image="66_i09")]
+[Delay(time=1)]
+[PlayMusic(intro="$lab_intro", key="$lab_loop", volume=0.6)]
+[Blocker(a=0.8, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[Subtitle(text="<color=#FF4200>(Canticchia sottovoce)</color>", x=300, y=350, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="<color=#FF4200>Che cosa ci rende uguali?</color>", x=300, y=350, alignment="center", size=24, delay=0.04, width=700)]
+[subtitle]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[name="Minatrice"]La sopportazione.
+[name="Minatrice"]La devozione.
+[name="Minatrice"]Il dolore.
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.8, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[Subtitle(text="<color=#FF4200>No, no, no. È l'amore.</color>", x=300, y=350, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="<color=#FF4200>E che cosa deve essere salvato?</color>", x=300, y=350, alignment="center", size=24, delay=0.04, width=700)]
+[subtitle]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[name="Minatrice"]L'anima?
+[name="Minatrice"]L'anima.
+[name="Minatrice"]L'anima!
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.8, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[Subtitle(text="<color=#FF4200>Sì, sì, sì. L'anima.</color>", x=300, y=350, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="<color=#FF4200>Ciò che deve essere salvato non è il nostro corpo, ma la nostra anima.</color>", x=300, y=350, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="<color=#FF4200>L'amore e l'anima sono una cosa sola. L'amore ci fa tutto sopportare, tutto credere, tutto patire.</color>", x=300, y=350, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="<color=#FF4200>Per questo, noi vogliamo meditare e condividere il dolore degli altri.</color>", x=300, y=350, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="<color=#FF4200>Che l'amore sia puro, che l'anima sia salva.</color>", x=300, y=350, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="<color=#FF4200>Per te, per lui, per ogni creatura che sopporta il dolore…</color>", x=300, y=350, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="<color=#FF4200>Non bramare la propria vita, non decidere la propria morte.</color>", x=300, y=350, alignment="center", size=24, delay=0.04, width=700)]
+[subtitle]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[name="Minatrice"]Io sopporto.
+[name="Minatrice"]Io credo!
+[name="Minatrice"]Io patisco…
+[name="Minatrice"]Sua Maestà ci assista—
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.8, r=0, g=0, b=0, fadetime=2, block=true)]
+[Sticker(id="st1", multi = true, text="<color=#FF4200>“Il folle santo ci assista!”</color>", x=300, y=350, alignment="center", duration=1, size=26, delay=0.04, width=700)]
+[Sticker(id="st1", duration=2, block = false)]
+[Delay(time=2)]
+[StopSound(channel="di", fadetime=2)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=2)]
+[imgeffect]
+[charslot]
+[Background]
+[Image]

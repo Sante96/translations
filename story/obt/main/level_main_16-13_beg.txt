@@ -1,0 +1,454 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[PlaySound(key="$d_avg_rockfall",volume=1)]
+[playsound(key="$d_avg_rainlight_loop", loop=true, channel="bgs",volume=0)]
+[SoundVolume(volume=1, channel="bgs",fadetime=2)]
+[CameraShake(duration=4, xstrength=10, ystrength=10, vibrato=40, randomness=90, fadeout=true, block=false)]
+[Background(image="66_g6_magnetofluidwaterfall",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=2)]
+[Decision(options="……;……", values="1;2")]
+[Predicate(references="1;2")]
+[Decision(options="Che sia…?;Non si muove più?", values="1;2")]
+[Predicate(references="1;2")]
+[Delay(time=0.5)]
+[playMusic(key="$darkness_03_loop", volume=0.6)]
+[charslot(slot="m",name="avg_4208_wintim_1#8$1",duration=1)]
+[Delay(time=2)]
+[name="Ksenia"]Sembra… di sì.
+[name="Ksenia"]Il ruggito e quel respiro affannoso sono spariti. I nostri attacchi hanno fatto effetto?
+[name="Ksenia"]Eppure è ancora in piedi, non è crollato—
+[charslot(slot="m",name="avg_4179_monstr_1#6$1")]
+[name="Mon3tr"]Voi due restate dove siete! Vado a vedere io.
+[dialog]
+[playsound(key="$d_avg_shallowswalk", loop=true, channel="w1")]
+[charslot(duration=1)]
+[delay(time=1.5)]
+[StopSound(channel="w1", fadetime=0.5)]
+Dopo essersi assicurata che i due siano al sicuro, Mon3tr avanza da sola.
+Il dilaniatore, che pochi secondi prima infuriava come impazzito, ha perso parte dell'Originium che gli ricopriva il corpo. Ora se ne sta in piedi in un silenzio innaturale; persino i suoi strani arti anteriori gli pendono davanti, inerti.
+Mon3tr gli si avvicina con cautela.
+Osserva il dilaniatore. Era già una bestia pericolosa, ma le deformazioni che gli hanno stravolto il corpo gli danno ora un aspetto inquietante, quasi irreale.
+[charslot(slot="m",name="avg_4179_monstr_1#5$1")]
+[name="Mon3tr"]È colpa dell'Originium: il suo corpo si sta trasformando a gran velocità in qualcosa di “umano”…
+[name="Mon3tr"]Deve soffrire tantissimo…
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[playsound(key="$smallearthquake", loop=true, channel="a")]
+[CameraShake(duration=1.5, xstrength=5, ystrength=5, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Delay(time=1.6)]
+[StopSound(channel="a", fadetime=0.5)]
+[Delay(time=0.5)]
+[Decision(options="Mon3tr, attenta!;Si muove di nuovo!", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_4179_monstr_1#8$1")]
+[name="Mon3tr"]Uh—
+[charslot]
+Ma l'attacco che si aspettavano non arriva. Il dilaniatore non si muove: crolla in avanti, pesante, senza alcun preavviso—
+[dialog]
+[PlaySound(key="$d_avg_giantmonster_fall")]
+[delay(time=1)]
+[CameraShake(duration=1.5, xstrength=20, ystrength=20, vibrato=30, randomness=90, fadeout=true, block=false)]
+[delay(time=1.5)]
+—finché le sue quattro zampe non tornano a toccare terra.
+[charslot(slot="m",name="avg_4179_monstr_1#9$1")]
+[name="Mon3tr"]……
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="…Mon3tr, credo che dovremmo approfittarne per andarcene.;Andiamo via di qui, torniamo all'istituto. Subito.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_4179_monstr_1#2$1")]
+[name="Mon3tr"]No, Dottore.
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Mon3tr？", values="1")]
+[Predicate(references="1")]
+[PlaySound(key="$d_avg_giantmonster_breathe")]
+[charslot(slot="m",name="avg_4179_monstr_1#8$1")]
+[name="Mon3tr"]Ha ancora la schiena che si alza e si abbassa: sta respirando!
+[charslot(slot="m",name="avg_4179_monstr_1#5$1")]
+[name="Mon3tr"]E sembra… che soffra? Non lo so.
+[name="Mon3tr"]Non ho la capacità di Amiya di percepire le emozioni degli altri, e poi questo è solo un animale mutato, però…
+[charslot(slot="m",name="avg_4179_monstr_1#9$1")]
+[name="Mon3tr"]So che, anche se lo lasciassimo qui senza fare niente, morirebbe comunque.
+[name="Mon3tr"]L'Originium gli ha trafitto la gola, non c'è un punto del suo corpo che non gli faccia male. Vorrebbe strapparsi di dosso gli organi mutati, ma non ne ha la forza.
+[name="Mon3tr"]Forse è anche per questo che ci ha attaccato. Non riesce a controllarsi.
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[Decision(options="Allora mettiamo fine alle sue sofferenze.", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_4179_monstr_1#2$1")]
+[name="Mon3tr"]Sì.
+[charslot(slot="m",name="avg_4179_monstr_1#3$1")]
+[name="Mon3tr"]……
+[charslot(slot="m",name="avg_4179_monstr_1#2$1")]
+[name="Mon3tr"]No, è giusto così. Ce la faccio. Posso…
+[name="Mon3tr"]…mettere fine alle sue sofferenze.
+[dialog]
+[stopmusic(fadetime=2)]
+[charslot(duration=1)]
+[playsound(key="$d_avg_shallowswalk", loop=true, channel="w1")]
+[delay(time=1.5)]
+[StopSound(channel="w1", fadetime=0.5)]
+Continua ad avanzare verso la bestia a terra, si ferma al suo fianco e preme forte gli artigli su un lembo di pelliccia quasi privo di cristalli.
+Mon3tr guarda il dilaniatore e ne studia il corpo; nei suoi occhi c'è soltanto una calma strana.
+Poi, con un gesto preciso e netto come un intervento di microchirurgia, spegne l'ultimo respiro spezzato del dilaniatore mutato.
+[Dialog]
+[PlaySound(key="$knifegore")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=2)]
+[name="Mon3tr"]…Andiamo, Dottore.
+[name="Mon3tr"]Torniamo all'istituto.
+[Dialog]
+[StopSound(channel="bgs", fadetime=2)]
+[charslot]
+[delay(time=3)]
+[imgeffect(name="$ib_screendistortion", image="66_i09")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[delay(time=1)]
+[playMusic(intro="$suspenseful_intro",key="$suspenseful_loop", volume=0.6)]
+Mantra resta in ascolto.
+Sa bene che di ciò che vede non può più fidarsi, che sia stato distorto di proposito o che, per caso, rifletta la realtà.
+Così ascolta, finché tra la folla l'ultima preghiera non cade come il primo fiocco di neve.
+[name="Mantra"]Folle santo…
+[name="Mantra"]“Gabrielus”.
+[dialog]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Subtitle(text="Ti ascolto.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[subtitle]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[name="Mantra"]Allora fermati.
+[name="Mantra"]Ferma—
+[name="Mantra"]—tutto questo!
+[dialog]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Subtitle(text="Non ho il potere di fermarlo, perché non è mai cominciato.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Ciò che vedi è soltanto ciò che pensi.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[subtitle]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+Allora Mantra smette di cercare di comunicare. Fa un passo avanti e prova a rendere stabili quei fili tremolanti, rossi, bianchi e neri.
+Ma nell'istante in cui allunga la mano—
+[dialog]
+[Dialog]
+[stopmusic(fadetime=1)]
+[PlaySound(key="$d_avg_tinnitus")]
+[Blocker(a=1, r=1, g=1, b=1, fadetime=1.5, block=true)]
+[imgeffect]
+[name="Mantra"]……！
+[name="Voce che va e viene"]——Mantra——
+[dialog]
+[image]
+[charslot]
+[delay(time=1)]
+[charslot(slot="m",name="avg_npc_1730_1#2$1")]
+[Background(image="bg_ibindoor",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[name="Raidian"]Mantra！
+[charslot(slot="m",name="avg_4204_mantra_1#6$1")]
+[name="Mantra"]…Cosa?
+[playMusic(intro="$ponder_intro",key="$ponder_loop", volume=0.6)]
+[charslot(slot="m",name="avg_npc_1730_1#5$1")]
+[name="Raidian"]Eri completamente immobile.
+[name="Raidian"]Non ti avevo mai vista così… Che ti è successo?
+[charslot(slot="m",name="avg_4204_mantra_1#3$1")]
+[name="Mantra"]Non l'avete sentito?
+[charslot(slot="m",name="avg_npc_1730_1#4$1")]
+[name="Raidian"]Sentito cosa?
+[charslot]
+La donna più anziana non risponde subito.
+Si guarda intorno e nota che i minatori rimasti non sono più tutti nella stessa identica posa di prima. La scoperta la fa accigliare; poi guarda accanto a sé.
+[charslot(slot="m",name="avg_4204_mantra_1#10$1")]
+[name="Mantra"]Dov'è Eloysius?
+[charslot(slot="m",name="avg_npc_1730_1#3$1")]
+[name="Raidian"]Mi ha dato retta ed è corsa fuori.
+[charslot(slot="m",name="avg_4204_mantra_1#1$1")]
+[name="Mantra"]Quindi, almeno, è vero che ci hai detto di andarcene.
+[charslot(slot="m",name="avg_npc_1730_1#5$1")]
+[name="Raidian"]Sì, ma non ricordo per niente perché vi ho gridato di andarvene… È stranissimo.
+[charslot(slot="m",name="avg_4204_mantra_1#1$1")]
+[name="Mantra"]Arti dell'Originium di tipo mentale.
+[charslot(slot="m",name="avg_npc_1730_1#4$1")]
+[name="Raidian"]Ne sei sicura? Siamo stati addestrati apposta: se subissi un attacco del genere, non mi troverei del tutto indifesa.
+[charslot(slot="m",name="avg_4204_mantra_1#4$1")]
+[name="Mantra"]Raidian, controlla se la tua memoria a breve termine ha subito interferenze.
+[charslot(slot="m",name="avg_npc_1730_1#3$1")]
+[name="Raidian"]Che tipo di interferenze?
+[charslot(slot="m",name="avg_4204_mantra_1#4$1")]
+[name="Mantra"]Quelle che posso causare io.
+[name="Mantra"]Una volta ho fatto dimenticare a Mechanist che doveva venire da te a chiederti in prestito “Dendie” e “Axie”. In sostanza non ho cancellato quel ricordo: ho impedito che si formasse.
+[charslot(slot="m",name="avg_npc_1730_1#4$1")]
+[name="Raidian"]Me lo ricordo… era la prima volta che provavi a usare le tue Arti in quel modo, giusto? Se le informazioni non vengono immagazzinate nel cervello, resta un vuoto di memoria: in altre parole, si dimentica.
+[charslot(slot="m",name="avg_4204_mantra_1#1$1")]
+[name="Mantra"]Esatto. L'idea era stata tua. Nel comprendere e nello sfruttare i segnali elettrici del corpo umano hai molta più esperienza di me.
+[charslot(slot="m",name="avg_npc_1730_1#2$1")]
+[name="Raidian"]Pensi che qui ci sia qualcuno capace di usare Arti come le tue?
+[charslot(slot="m",name="avg_4204_mantra_1#1$1")]
+[name="Mantra"]Non posso esserne certa. Può anche darsi che io abbia semplicemente visto e sentito più di voi.
+[charslot(slot="m",name="avg_npc_1730_1#5$1")]
+[name="Raidian"]Cioè?
+[charslot(slot="m",name="avg_4204_mantra_1#4$1")]
+[name="Mantra"]Raidian, qui potrebbe esserci il folle santo di Ursus.
+[charslot(slot="m",name="avg_npc_1730_1#4$1")]
+[name="Raidian"]Il folle santo? Perché tiri fuori proprio adesso—
+[charslot(slot="m",name="avg_npc_1730_1#2$1")]
+[name="Raidian"]Il folle santo è qui? Ma l'ultimo folle santo rimasto in Ursus è stato bruciato vivo a Grypherburg due anni fa. È possibile che ne sia nato un altro in così poco tempo?
+[charslot(slot="m",name="avg_4204_mantra_1#1$1")]
+[name="Mantra"]Non lo so. È quello che vado a verificare adesso.
+[charslot(slot="m",name="avg_npc_1730_1#2$1")]
+[name="Raidian"]Se è davvero il folle santo, e se si è nascosto nel gruppo senza che io me ne accorgessi per tutto il viaggio… allora è pericolosissimo.
+[name="Raidian"]Dirò agli altri di stare all'erta. E tu fai attenzione.
+[charslot(slot="m",name="avg_4204_mantra_1#1$1")]
+[name="Mantra"]Il pericolo non è fisico. Almeno per ora.
+[name="Mantra"]Se servirà, chiederò aiuto in tempo.
+[charslot(slot="m",name="avg_npc_1730_1#2$1")]
+[name="Raidian"]Non dimenticartelo.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[PlaySound(key="$d_gen_walk_n")] 
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+Mantra si volta e si dirige verso il punto in cui, pochi secondi prima, c'era quel rosso.
+Lungo il cammino, i minatori ammassati l'uno contro l'altro continuano a farle strada, o a tenderle le mani.
+[dialog]
+[charslot(slot="m",name="avg_4207_branch_1#1$1")]
+[name="Vetochki"]Signora, chi… sta cercando?
+[name="Vetochki"]Noi, partiremo, lo stesso, per Grypherburg, vero?
+[name="Vetochki"]Noi, vi-vivremo…
+[charslot(slot="m",name="avg_4204_mantra_1#1$1")]
+[name="Mantra"](Annuisce)
+[charslot(slot="m",name="avg_4207_branch_1#1$1")]
+[name="Vetochki"]Però loro, sembra, non vogliono partire? L'ho chiesto, anche a zio Volya. Lui non vuole, andarsene.
+[charslot(slot="m",name="avg_4207_branch_1#10$1")]
+[name="Vetochki"]Preferisce, lasciar marcire, le ferite, piuttosto che… scap-scappare ancora.
+[name="Vetochki"]Ma vivere… non è più importante, di qualsiasi altra cosa?
+[charslot(slot="m",name="avg_4204_mantra_1#2$1")]
+[name="Mantra"]……
+[charslot(slot="m",name="avg_4207_branch_1#1$1")]
+[name="Vetochki"]Lei, non dice niente…
+[charslot(slot="m",name="avg_npc_1969_1#1$1")]
+[name="Minatore stanco"]Straniera.
+[name="Minatore stanco"]Vai da Nadia, vero? Allora dovresti andarci in ginocchio, e guardarla dal basso.
+[name="Minatore stanco"]Guardala, pentiti, e sarai perdonata. Presto ti renderai conto che eri proprio una stolta, a dibatterti di continuo senza mai trovare pace.
+[charslot]
+Mantra non dice né sì né no. Non usa le Arti per parlare con loro: si limita ad annuire e li supera, lo sguardo fisso sul fondo della stanza.
+[name="Minatore stanco"]Capirai… Quando sarai davanti a lei, capirai.
+In fondo alla stanza siede una figura grigio-bianca, che agli occhi degli altri appare curva e minuta. Se ne sta immobile, come una statua.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[delay(time=1)]
+[Background(image="66_g15_ursusvillage_ruins",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[charslot(slot="m",name="avg_npc_1966_1#11$1",duration=0.5)]
+[delay(time=1)]
+[name="Eloysius"]—Il folle santo?!
+[charslot(slot="m",name="avg_npc_1966_1#5$1")]
+[name="Eloysius"]È impossibile. Assolutamente impossibile! Il folle santo è morto!
+[name="Eloysius"]All'epoca Sua Maestà, nella sua clemenza, concesse a quel pazzo di difendersi dai suoi crimini prima della condanna.
+[name="Eloysius"]E sapete com'è andata? Sette giorni interi! Per sette giorni interi non toccò né cibo né acqua, solo per sciorinare sofismi senza sosta e guadagnare tempo.
+[name="Eloysius"]Ebbe persino l'ardire di piantarsi al centro del Consiglio imperiale e dire a chiunque entrasse per assistere—
+[charslot(slot="m",name="avg_npc_1966_1#8$1")]
+[name="Eloysius"]“Io ti perdono”!
+[charslot(slot="m",name="avg_npc_1966_1#4$1")]
+[name="Eloysius"]Alla fine Sua Maestà perse la pazienza e pronunciò lui stesso la condanna a morte, ma i fedeli che quel pazzo aveva soggiogato tentarono comunque di assaltare il patibolo, e scoppiò la più grande sommossa che il centro di Grypherburg avesse visto negli ultimi dieci anni.
+[charslot(slot="m",name="avg_npc_1730_1#3$1")]
+[name="Raidian"]Queste cose le sappiamo già.
+[charslot(slot="m",name="avg_npc_1966_1#10$1")]
+[name="Eloysius"]……
+[charslot(slot="m",name="avg_npc_1730_1#5$1")]
+[name="Raidian"]Il punto è che, se Mantra dice che si tratta del folle santo, è di sicuro perché ha colto qualche indizio da cui dedurlo.
+[name="Raidian"]A noi tocca solo proteggerci e aspettare sue notizie.
+[stopmusic(fadetime=2)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[delay(time=1)]
+[Background(image="bg_ibindoor",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[charslot(slot="m",name="avg_4204_mantra_1#1$1")]
+[name="Mantra"]……
+[charslot(slot = "m", focus = "n")]
+Mantra non si prostra, come le avevano detto i minatori.
+Entra nell'ombra, controluce, e guarda dritto davanti a sé, come se avesse di fronte due occhi che ricambiano lo sguardo.
+[charslot(slot="m",name="avg_4204_mantra_1#1$1")]
+[name="Mantra"]So che puoi “sentire”.
+[dialog]
+[charslot]
+[delay(time=1)]
+[playMusic(intro="$kjerag_n_intro",key="$kjerag_n_loop", volume=0.6)]
+[focusout(duration=1.5, type="bg", from=0, to=1)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[Subtitle(text="Sento che sei piena di domande.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[subtitle]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot(slot="m",name="avg_4204_mantra_1#1$1")]
+[name="Mantra"]Spero che tu non sappia soltanto imitare le mie Arti e il mio modo di parlare, folle santo.
+[charslot]
+[dialog]
+[Blocker(a=0.2, r=0, g=0, b=0, fadetime=1.5)]
+[delay(time=2)]
+[name="Nadia"]“Folle santo”… se è questo il nome che ti serve darmi.
+[charslot(slot="m",name="avg_4204_mantra_1#1$1")]
+[name="Mantra"]Spiega il senso di queste parole.
+[charslot]
+[name="Nadia"]Gabrielus, Solomida, Bessmert, Aurora, Nadia… oppure “folle santo”.
+[name="Nadia"]Tutti loro, io sono.
+[charslot(slot="m",name="avg_4204_mantra_1#1$1")]
+[name="Mantra"]…Dimmi: perché ti mescoli a questa gente che soffre?
+[charslot]
+[name="Nadia"]Perché questa è una predicazione.
+[name="Nadia"]Percorrerò tutta questa vasta terra, per riscattare la gente dalle sue sofferenze.
+[name="Nadia"]E anche perché l'ho vista, l'ho sentita.
+[name="Nadia"]Il suo dolore ha fermato il mio cammino, ed eccomi qui.
+[charslot(slot="m",name="avg_4204_mantra_1#1$1")]
+[name="Mantra"]Chi è “lei”?
+[charslot]
+[name="Nadia"]Un'anima che soffre.
+[charslot(slot="m",name="avg_4204_mantra_1#1$1")]
+[name="Mantra"]L'hai ingannata, facendoti chiamare “Nadia”?
+[charslot]
+[name="Nadia"]Io non ho mai ingannato.
+[charslot(slot="m",name="avg_4204_mantra_1#1$1")]
+[name="Mantra"]Menzogna.
+[charslot]
+[name="Nadia"]Lei faceva domande come le fai tu, io rispondevo come rispondo io.
+[name="Nadia"]Nient'altro.
+[charslot(slot="m",name="avg_4204_mantra_1#1$1")]
+[name="Mantra"]Una risposta priva di significato. Che cosa sei, in realtà?
+[charslot]
+[name="Nadia"]Anche tu mi vedi.
+[charslot(slot="m",name="avg_4204_mantra_1#1$1")]
+[name="Mantra"]Vedo un'ombra informe, senz'ordine.
+[charslot]
+[name="Nadia"]Sì, è ciò che sono.
+[charslot(slot="m",name="avg_4204_mantra_1#1$1")]
+[name="Mantra"]Ma agli occhi degli altri, non lo sei.
+[name="Mantra"]Spiega.
+[charslot]
+[name="Nadia"]L'aspetto che la gente vede in me riflette soltanto ciò che di me conosce e ciò che da me si aspetta.
+[name="Nadia"]Credevo che, fra tutte le anime, solo tu avresti capito perché esisto così.
+[name="Nadia"]Dopotutto…
+[name="Nadia"]Tu sei la statua incompiuta, quella che un tempo sarebbe diventata—
+[name="Nadia"]“Me”.
+Mantra fissa l'inquietante figura evanescente davanti a sé, ma non è sicura di poterne ricavare qualcosa che la aiuti a capire.
+[charslot(slot="m",name="avg_4204_mantra_1#1$1")]
+[name="Mantra"]……
+[charslot]
+[name="Nadia"]Molto tempo fa, hai reciso un pezzo di carne nera e marcia.
+[name="Nadia"]Anch'io. Mi inseguiva, e io l'ho scacciata, come chi si recide di dosso un pezzo di carne marcia, tra un respiro e l'altro.
+[charslot(slot="m",name="avg_4204_mantra_1#1$1")]
+[name="Mantra"]Un paragone assurdo.
+[charslot]
+[name="Nadia"]No. È un principio semplice.
+[name="Nadia"]Se è marcia, se non è più tutt'uno con il resto del tuo corpo…
+[name="Nadia"]…perché mai tenerla?
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[CameraEffect(effect="Grayscale", fadetime=0, keep=true, initamount=0, amount=1, block=true)]
+[Image(image="avg_8_29",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[name="Mantra"]…Questo è…
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Image(image="66_i01",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[name="Mantra"]Un tuo ricordo?
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Image(image="66_i02",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Image(image="66_i03",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[image]
+[delay(time=1)]
+[CameraEffect(effect="Grayscale", fadetime=0, amount=0, block=true)]
+[charslot(slot="m",name="avg_4204_mantra_1#1$1")]
+[Background(image="bg_ibindoor",screenadapt="coverall")]
+[Blocker(a=0.2, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[name="Mantra"]Ma ci sono anch'io—
+[charslot(slot="m",name="avg_4204_mantra_1#10$1")]
+[name="Mantra"]No. La guardia imperiale… Se puoi influenzare una guardia imperiale, puoi di certo influenzare anche quei minatori.
+[charslot]
+[name="Nadia"]Tu l'hai ucciso. Tu sei diventata me.
+[charslot(slot="m",name="avg_4204_mantra_1#1$1")]
+[name="Mantra"]Se è questo l'unico punto che abbiamo in comune, allora…
+[charslot(slot="m",name="avg_4204_mantra_1#6$1")]
+[name="Mantra"]“Corpo”, “carne marcia”. Il tuo legame con la Guardia Imperiale… Il folle santo è all'origine degli esperimenti sulla Guardia Imperiale.
+[charslot]
+Dalla figura tremolante non arriva più alcuna voce. Né smentite, né conferme.
+Mantra comincia a indietreggiare, fino a lasciare il margine dell'ombra.
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1.5)]
+[focusout(duration=1.5, type="bg", from=1, to=0, block=true)]
+[delay(time=2)]
+[charslot(slot="m",name="avg_4204_mantra_1#1$1")]
+[name="Mantra"]…Raidian, mi serve supporto.
+[charslot(slot = "m", focus = "n")]
+[name="Raidian"]Sono qui.
+[charslot(slot="m",name="avg_4204_mantra_1#1$1")]
+[name="Mantra"]La supposizione di prima è confermata.
+[name="Mantra"]E c'è un'altra informazione…
+[name="Mantra"]Il folle santo si è nascosto tra i minatori e li ha aiutati a uccidere la guardia imperiale.
+[charslot(slot = "m", focus = "n")]
+[name="Raidian"]…Capisco.
+[name="Raidian"]Cosa vuoi che facciamo?
+[charslot(slot="m",name="avg_4204_mantra_1#1$1")]
+[name="Mantra"]Ho bisogno che continui a cercare un modo per contattare le squadre di supporto di Rhodes Island nelle altre regioni di Ursus, e che chieda ad Amiya di trattenere Eloysius.
+[name="Mantra"]Non possiamo andarcene subito, almeno non prima che io abbia trovato un modo per risvegliare i minatori.
+[name="Mantra"]Fa' restare Elysium nel raggio d'azione delle mie Arti. Potrei aver bisogno del suo aiuto.
+[charslot(slot = "m", focus = "n")]
+[name="Raidian"]Che cos'hai in mente?
+[charslot(slot="m",name="avg_4204_mantra_1#1$1")]
+[name="Mantra"]Annullare l'influsso che il folle santo esercita sui minatori.
+[charslot(slot = "m", focus = "n")]
+[name="Raidian"]Pensi che sia il folle santo a controllare questi minatori, a farli rifiutare di partire?
+[charslot(slot="m",name="avg_4204_mantra_1#1$1")]
+[name="Mantra"]Esatto.
+[charslot(slot="m",name="avg_4204_mantra_1#4$1")]
+[name="Mantra"]Noi non possiamo uccidere direttamente il folle santo, mentre a lui basterebbe un attimo per uccidere chiunque si trovi qui.
+[charslot(slot = "m", focus = "n")]
+[name="Raidian"]…Forse Amiya potrebbe aiutarci.
+[charslot(slot="m",name="avg_4204_mantra_1#1$1")]
+[name="Mantra"]Forse sì, ma Amiya non sa niente del folle santo. Non voglio che venga coinvolta senza sapere a cosa va incontro.
+[name="Mantra"]Le capacità del folle santo somigliano molto alle mie: è per questo che solo io posso arrivare a una simile conclusione.
+[name="Mantra"]Costruisce sé stesso sulla percezione degli altri. Devo trovare la chiave che gli ha permesso di costruirsi l'identità di “Nadia”; solo allora potrò annullare il suo influsso.
+[charslot(slot = "m", focus = "n")]
+[name="Raidian"]Hai già qualcuno di cui sospetti.
+[charslot(slot="m",name="avg_4204_mantra_1#2$1")]
+[name="Mantra"]…Esatto.
+[charslot]
+[Dialog]
+[Delay(time=1)]
+[charslot(slot="m",name="avg_4207_branch_1#9$1",duration=1.5)]
+[Delay(time=2.5)]
+[charslot(slot = "m", focus = "n")]
+Mantra posa lo sguardo sui minatori intorno, e infine sulla ragazza che le sta passando accanto, diretta verso il folle santo.
+Mormora qualcosa, smarrita, confusa e triste.
+[charslot(slot="m",name="avg_4204_mantra_1#3$1")]
+[name="Mantra"]Mi serve solo il tempo per accertarmene.
+[Dialog]
+[Delay(time=2)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=2)]
+[hidecgitem]
+[Image]
+[charslot]  

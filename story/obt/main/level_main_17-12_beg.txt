@@ -1,0 +1,834 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[stopmusic]
+[Dialog]
+[Background(image="73_g13_ursuswscommandroom",screenadapt="coverall", block=true)]
+[Delay(time=1)]
+[playMusic(key="$formal_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=0.5)]
+[dialog]
+[animtext(id = "at1", name = "group_location_stamp", style="avg_both", pos = "-400,-200", block = false)]<p=1>Nave d'assalto “Volnov”, sala comando</><p=2>21 gennaio 1102, 14:42</>
+[delay(time=3)]
+[animtextclean]
+[delay(time=1)]
+[charslot(slot = "m", name = "avg_npc_2240_1#1$1",focus="m")]
+[name="Soldato composto"]Stiamo per entrare nel territorio presidiato dalla Seconda Armata.
+[name="Soldato composto"]Capo, manteniamo la velocità e proseguiamo?
+[dialog]
+[charslot]
+[charslot(slot = "l", name = "avg_4226_veen_1#7$1",focus="l")]
+[charslot(slot = "r", name = "avg_npc_2241_1#7$1",focus="l")]
+[name="Scioppa"]Avanti così.
+[charslot(slot = "r", name = "avg_npc_2241_1#7$1",focus="r")]
+[name="Oleg"]…Ehi, e se—
+[charslot(slot = "l", name = "avg_4226_veen_1#7$1",focus="l")]
+[name="Scioppa"]Niente paura, il fronte ormai l'abbiamo passato, non ci saranno problemi. Le hai sentite anche tu le sue domande delle altre volte: si fermava sempre giusto al punto in cui avremmo potuto reagire.
+[charslot(slot = "l", name = "avg_4226_veen_1#3$1",focus="l")]
+[name="Scioppa"]Evgeny avrà anche la testa un po' storta, ma resta un tipo scaltro. Anche se per lui siamo solo spazzatura, prima di buttarci via ci spremerà fino all'ultima goccia.
+[name="Scioppa"]E poi ci tiene un sacco alla sua reputazione. Per dieci anni ha rifiutato di dare il cambio alle altre armate per “difendere a oltranza il nord”, e si è presentato con le truppe sotto le mura di Grypherburg senza alcun editto per “stroncare la ribellione”…
+[charslot(slot = "l", name = "avg_4226_veen_1#1$1",focus="l")]
+[name="Scioppa"]Lasciare che una delle sue navi da guerra venga distrutta al fronte, in piena tregua, per un'“avanzata avventata”: non c'è proprio modo di presentarla bene.
+[charslot(slot = "r", name = "avg_npc_2241_1#1$1",focus="r")]
+[name="Oleg"]Lo analizzi per filo e per segno: chi non ti conosce penserebbe che lo conosci chissà quanto a fondo. E invece siamo passati sotto di lui da appena due anni.
+[charslot(slot = "l", name = "avg_4226_veen_1#8$1",focus="l")]
+[name="Scioppa"]Se non mi informo per bene sul mio diretto superiore, come faccio a portarvi a casa la pagnotta?
+[charslot(slot = "l", name = "avg_4226_veen_1#2$1",focus="l")]
+[name="Scioppa"]Torniamo a noi. Visto che abbiamo attraversato il fronte senza problemi, la cosa di cui preoccuparsi di più non è più se la Seconda Armata ci sbarrerà la strada.
+[charslot(slot = "r", name = "avg_npc_2241_1#1$1",focus="r")]
+[name="Oleg"]Però, fratello, il battaglione d'avanguardia della Seconda Armata è proprio lì.
+[charslot(slot = "l", name = "avg_4226_veen_1#1$1",focus="l")]
+[name="Scioppa"]Ah, già. Invia subito il codice di identificazione al loro centro di comando.
+[charslot(slot = "r", name = "avg_npc_2241_1#5$1",focus="r")]
+[name="Oleg"]Te ne ricordi solo adesso?!
+[charslot(slot = "l", name = "avg_4226_veen_1#1$1",focus="l")]
+[name="Scioppa"]Ci avevo provato prima, ma eravamo troppo lontani.
+[Dialog]
+[charslot]
+[PlaySound(key="$d_avg_telegraph_loop", volume=1, loop=true, channel="e")]
+[delay(time=1)]
+[name="Voce dagli altoparlanti"]—Bzzz—
+[charslot(slot = "m", name = "avg_4226_veen_1#7$1",focus="m")]
+[name="Scioppa"]Passalo sugli altoparlanti.
+[Dialog]
+[charslot]
+[StopSound(channel="e", fadetime=1.5)]
+[delay(time=1)]
+[playsound(key="$d_avg_recorderglitch",volume=1)]
+[name="Voce dagli altoparlanti"]Rice…
+[charslot(slot = "m", name = "avg_4226_veen_1#12$1",focus="m")]
+[name="Scioppa"]Siamo così vicini alla loro stazione ricevente, possibile che il segnale sia ancora così pessimo?
+[Dialog]
+[charslot]
+[name="Voce dagli altoparlanti"]……
+[Dialog]
+[charslot]
+Silenzio. Un silenzio che dura diversi secondi. Per un contatto tra postazioni in tempo di guerra, un silenzio a dir poco terrificante.
+Tutti i presenti raddrizzano la schiena senza volerlo; nella cabina riecheggia soltanto il suono dei respiri.
+Se il problema non è nella stazione ricevente…
+[charslot(slot = "m", name = "avg_4226_veen_1#11$1",focus="m")]
+[name="Scioppa"]…Invialo di nuovo.
+[charslot(slot = "m", name = "avg_npc_2240_1#1$1",focus="m")]
+[name="Soldato composto"]Già fatto.
+[Dialog]
+[charslot]
+[charslot(slot = "l", name = "avg_4226_veen_1#3$1",focus="r")]
+[charslot(slot = "r", name = "avg_npc_2241_1#1$1",focus="r")]
+[name="Oleg"]Attiviamo il piano d'emergenza?
+[charslot(slot = "l", name = "avg_4226_veen_1#3$1",focus="l")]
+[name="Scioppa"]Siamo troppo vicini. Anche volendo combattere, ormai non faremmo in tempo a contrattaccare come si deve: non riusciremmo a strappargli granché.
+[charslot(slot = "l", name = "avg_4226_veen_1#7$1",focus="l")]
+[name="Scioppa"]Prima di tutto mettiamo al sicuro i nostri. Tu va'—
+[Dialog]
+[charslot]
+[PlaySound(key="$d_gen_transmissionget",volume=0.6)]
+[delay(time=1)]
+[name="Voce dagli altoparlanti"]Ricevuto.
+[name="Voce dagli altoparlanti"]……
+[name="Voce dagli altoparlanti"]Identificazione confermata.
+[charslot(slot = "m", name = "avg_npc_2240_1#1$1",focus="m")]
+[name="Soldato composto"]Ricevuto.
+[name="Soldato composto"]Lasceremo del tutto la zona entro due ore.
+[Dialog]
+[charslot]
+[PlaySound(key="$transmission", volume=1)]
+[delay(time=1.5)]
+[charslot(slot = "l", name = "avg_4226_veen_1#11$1",focus="l")]
+[charslot(slot = "r", name = "avg_npc_2241_1#1$1",focus="l")]
+[name="Scioppa"]……
+[charslot(slot = "l", name = "avg_4226_veen_1#9$1",focus="l")]
+[name="Scioppa"]Fiuu.
+[charslot(slot = "r", name = "avg_npc_2241_1#1$1",focus="r")]
+[name="Oleg"]Comandante.
+[charslot(slot = "l", name = "avg_4226_veen_1#12$1",focus="l")]
+[name="Scioppa"]Mh… mh? Questa è nuova, non mi avevi mai chiamato così—
+[charslot(slot = "r", name = "avg_npc_2241_1#1$1",focus="r")]
+[name="Oleg"]Vieni un attimo con me.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)] 
+[charslot]
+[Background(image="73_g13_ursuswscommandroom",screenadapt="coverall", block=true)]
+[charslot(slot = "l", name = "avg_4226_veen_1#7$1")]
+[charslot(slot = "r", name = "avg_npc_2241_1#1$1")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, style = "slider", inverse = true, fadetime=1, block=true)]
+[Delay(time=1)]
+[charslot(slot = "r", name = "avg_npc_2241_1#1$1",focus="r")]
+[name="Oleg"]…Tu…
+[charslot(slot = "r", name = "avg_npc_2241_1#6$1",focus="r")]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Oleg"]*Parolaccia di Ursus*, prima dici “Niente paura” e “Nessun problema!”, e poi sei proprio tu quello che se la fa sotto?
+[charslot(slot = "l", name = "avg_4226_veen_1#7$1",focus="l")]
+[multiline(name="Scioppa")]Rischiare la mia pelle è una cosa, trascinarmi dietro tutti quanti è un'altra.
+[charslot(slot = "l", name = "avg_4226_veen_1#3$1",focus="l")]
+[multiline(name="Scioppa")]E comunque ormai è passata… Chissà che accordo avrà fatto con la Seconda Armata.
+[charslot(slot = "r", name = "avg_npc_2241_1#1$1",focus="r")]
+[name="Oleg"]Meglio, tanto non mi interessa. La cosa più importante adesso è un'altra: hai intenzione di dirlo agli altri o no?
+[charslot(slot = "l", name = "avg_4226_veen_1#4$1",focus="l")]
+[name="Scioppa"]…Avevo previsto che stavolta non saremmo nemmeno riusciti a passare il fronte. A quel punto tutti avrebbero abbandonato la nave e se la sarebbero data a gambe, e non ci sarebbe stato bisogno di dire niente. Inutile farli preoccupare per nulla.
+[charslot(slot = "r", name = "avg_npc_2241_1#1$1",focus="r")]
+[name="Oleg"]Le previsioni sono una cosa, la realtà un'altra. Adesso devi dire agli altri tutto quello che hai detto a me, se davvero non vuoi che vadano a farsi ammazzare senza capirci niente.
+[charslot(slot = "l", name = "avg_4226_veen_1#7$1",focus="l")]
+[name="Scioppa"]Non voglio mandare nessuno a farsi ammazzare.
+[charslot(slot = "r", name = "avg_npc_2241_1#7$1",focus="r")]
+[name="Oleg"]Te compreso?
+[charslot(slot = "l", name = "avg_4226_veen_1#1$1",focus="l")]
+[name="Scioppa"]Ti sembro davvero uno che va in cerca della morte?
+[charslot(slot = "r", name = "avg_npc_2241_1#1$1",focus="r")]
+[name="Oleg"]Che ne so. Comunque non sono stato io a scortare la sottotenente Sirka per chilometri, senza badare a niente, per poi tornare dicendo che ero solo andato a fare due passi.
+[charslot(slot = "l", name = "avg_4226_veen_1#2$1",focus="l")]
+[multiline(name="Scioppa")]…E va bene, non morirò nemmeno io. Contento?
+[charslot(slot = "l", name = "avg_4226_veen_1#9$1",focus="l")]
+[multiline(name="Scioppa")]Fammi pensare…
+[charslot(slot = "r", name = "avg_npc_2241_1#1$1",focus="r")]
+[name="Oleg"]Comandante, dico sul serio. Qui nessuno è un vigliacco: meritano tutti di essere trattati con più onestà.
+[name="Oleg"]Se è per un obiettivo che si sono scelti, fosse anche solo per salvare la vita di un compagno… la morte è il prezzo più insignificante che ci sia.
+[name="Oleg"]In ogni caso, prima devi parlarne con tutti.
+[charslot(slot = "l", name = "avg_4226_veen_1#3$1",focus="l")]
+[name="Scioppa"]……
+[charslot(slot = "l", name = "avg_4226_veen_1#1$1",focus="l")]
+[name="Scioppa"]L'interfono di bordo può essere intercettato. Prima fai radunare tutti sul ponte intermedio.
+[name="Scioppa"]Lasciami pensare a come dirlo.
+[dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="73_g11_ursuswarshipdeck_d",screenadapt="coverall", block=true)]
+[Delay(time=1)]
+[playsound(key="$d_avg_crowdtalk_fear", loop=true, channel="bgs",volume=1)]
+[playMusic(intro="$lab_intro",key="$lab_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]
+[StopSound(channel="bgs", fadetime=2)]
+[charslot(slot = "m", name = "avg_npc_2239_1#1$1",focus="m")]
+[name="Soldato chiassoso"]Non abbiamo mai fatto così tante riunioni in un giorno solo, e stavolta ci siamo proprio tutti: hanno buttato giù dalla branda perfino quelli che avevano già finito il turno ed erano andati a dormire—
+[charslot(slot = "m", name = "avg_npc_2240_1#1$1",focus="m")]
+[name="Soldato composto"]Smettila di parlare, aspettiamo che dica la sua il capo.
+[name="Soldato composto"]Dev'essere una cosa importantissima.
+[dialog]
+[charslot(duration=0.7)]
+[Delay(time=1)]
+Il brusio della folla si spegne da solo.
+In uno spiazzo del ponte, qualche buontempone ha impilato casse vuote di liquore per farne un palco improvvisato. Scioppa ci sale sopra, e alle sue spalle le Arti dell'Originium stendono in un attimo una bolla insonorizzata che abbraccia l'intero ponte.
+Si volta: il bagliore dell'incantesimo tremola appena nella luce del giorno, e lascia che la sua voce arrivi lontano senza sforzo.
+[charslot(slot = "m", name = "avg_4226_veen_1#7$1",focus="m")]
+[name="Scioppa"]Ragazzi.
+[charslot(slot = "m", name = "avg_4226_veen_1#1$1",focus="m")]
+[name="Scioppa"]Prima di tutto, devo chiedervi scusa.
+[dialog]
+[charslot]
+[PlaySound(key="$d_avg_crwddiscuss_outside", volume=0, loop=true, channel="c")]
+[SoundVolume(volume=0.6, channel="c",fadetime=2)]
+[Delay(time=1)]
+[charslot(slot = "m", name = "avg_npc_2239_1#1$1",focus="m")]
+[name="Soldato chiassoso"]Cosa?
+[dialog]
+[charslot]
+[name="Soldato in fondo"](Sottovoce) Hai sentito bene?… Perché?
+[dialog]
+[StopSound(channel="c", fadetime=2)]
+[Delay(time=1.5)]
+[charslot(slot = "m", name = "avg_npc_2241_1#1$1",focus="m")]
+[name="Oleg"]……
+[charslot(slot = "m", name = "avg_4226_veen_1#4$1",focus="m")]
+[name="Scioppa"]Vi chiedo scusa per avervi nascosto, all'inizio, la verità su questa missione.
+[charslot(slot = "m", name = "avg_4226_veen_1#7$1",focus="m")]
+[name="Scioppa"]Ma non vi spiegherò perché l'ho fatto. Come vostro comandante, rispondo di ogni decisione che prendo; e visto che i motivi che mi avevano spinto a tacere ora non esistono più—
+[charslot(slot = "m", name = "avg_npc_2239_1#1$1",focus="m")]
+[name="Soldato chiassoso"]Capo, dillo e basta: qual è la verità?
+[charslot(slot = "m", name = "avg_4226_veen_1#4$1",focus="m")]
+[name="Scioppa"]…La verità è che, a differenza delle altre volte, il “Sechin” non si è offerto di sua iniziativa per strappare alla Prima Armata la sua nuova arma.
+[name="Scioppa"]E che, in sostanza, è una missione suicida da cui non si torna.
+[dialog]
+[charslot(slot = "m", name = "avg_4226_veen_1#4$1",focus="m")]
+[Delay(time=1.5)]
+[charslot]
+Detta questa frase, fa apposta una breve pausa, per dare a tutti il tempo di assorbire il colpo. Ma a rispondergli non è la discussione accesa o la raffica di dubbi che si aspettava: c'è solo silenzio.
+Innumerevoli occhi lo guardano con lo stesso sguardo di sempre: nella steppa, sul campo di battaglia, e anche qui.
+Quegli sguardi pieni di fiducia, pronti a seguirlo, pesano come macigni, e il giovane sente all'improvviso la lingua più impacciata che mai.
+Parlare, dire la verità: in questo momento è diventata una cosa così difficile.
+[dialog]
+[charslot(slot = "m", name = "avg_4226_veen_1#4$1",focus="m")]
+[name="Scioppa"]…Ma, il motivo per cui io…
+[name="Scioppa"]…ho accettato…
+[dialog]
+[charslot]
+Mentre fatica a trovare le parole, con la coda dell'occhio si accorge che Oleg si è mosso.
+[PlaySound(key="$d_avg_slapcloth_light",volume=1)]
+Oleg si mette accanto al palco e dà al giovane una pacca sulla schiena con quelle manone che un tempo impastavano il pane, rischiando di buttarlo giù.
+[charslot(slot = "m", name = "avg_4226_veen_1#5$1",focus="m")]
+[name="Scioppa"]Ehi—
+[charslot(slot = "m", name = "avg_npc_2241_1#3$1",focus="m")]
+[name="Oleg"]Continua, ti stanno ascoltando tutti.
+[name="Oleg"]Qualunque cosa tu abbia da dire.
+[charslot(slot = "m", name = "avg_4226_veen_1#4$1",focus="m")]
+[name="Scioppa"]……
+[name="Scioppa"]Il motivo per cui ho accettato questa missione è che la Quarta Armata sa dove si trovano alcuni dei nostri vecchi compagni, quelli che ci hanno lasciati dopo aver contratto l'oripatia.
+[name="Scioppa"]La sottotenente Sirka, l'ultima ad andarsene, è addirittura finita nelle mani degli uomini di Evgeny.
+[dialog]
+[charslot]
+[PlaySound(key="$d_avg_crwddiscuss_outside", volume=0, loop=true, channel="cc")]
+[SoundVolume(volume=0.6, channel="cc",fadetime=1.5)]
+[Delay(time=1)]
+[name="Soldato in fondo"]—La sottotenente Sirka?
+[name="Soldato in fondo"]Mi ricordo solo che non parlava molto… è lei?
+[charslot(slot = "m", name = "avg_npc_2240_1#1$1",focus="m")]
+[name="Soldato composto"]Dobbiamo salvarla.
+[charslot(slot = "m", name = "avg_npc_2239_1#1$1",focus="m")]
+[name="Soldato chiassoso"]Già, capo, perché non andiamo a salvarla e basta?
+[StopSound(channel="cc", fadetime=2)]
+[charslot(slot = "m", name = "avg_4226_veen_1#4$1",focus="m")]
+[name="Scioppa"]…È proprio questo il problema. Nemmeno io riesco a scoprire dove si trova: la sua voce l'ho sentita solo attraverso le comunicazioni che mi fa arrivare Evgeny.
+[name="Scioppa"]Per questo i metodi che usavamo un tempo non funzionano più. Infiltrarsi, eliminare, liberare, entrare e uscire in un lampo: niente di tutto questo.
+[charslot(slot = "m", name = "avg_4226_veen_1#3$1",focus="m")]
+[name="Scioppa"]Così mi restava una strada sola…
+[charslot(slot = "m", name = "avg_npc_2239_1#1$1",focus="m")]
+[name="Soldato chiassoso"]Io non ho paura di morire: posso tendere un agguato a quel vecchio di Evgeny e costringerlo a dirmi dov'è Sirka! Anche se da solo non ce la facessi, di sicuro c'è qualcun altro disposto a venire con me—
+[charslot(slot = "m", name = "avg_npc_2240_1#1$1",focus="m")]
+[name="Soldato composto"]Possiamo preparare un piano.
+[dialog]
+[charslot]
+[name="Soldato esaltato"]Ci sto anch'io!
+[name="Soldato furioso"]Anch'io!
+Le voci di assenso si rincorrono nello spazio avvolto dall'incantesimo. Dall'alto del palco, l'uomo guarda quel coro che sembra quasi prendere corpo, e scuote la testa.
+[charslot(slot = "m", name = "avg_4226_veen_1#7$1",focus="m")]
+[name="Scioppa"]No, non si può. So che avete tutti un coraggio infinito, per uccidere come per salvare, ma non si può.
+[charslot(slot = "m", name = "avg_npc_2239_1#1$1",focus="m")]
+[name="Soldato chiassoso"]Perché?!
+[charslot(slot = "m", name = "avg_4226_veen_1#7$1",focus="m")]
+[name="Scioppa"]Se allora non avessi accettato, non avrei potuto proteggere né Sirka né voi.
+[charslot(slot = "m", name = "avg_npc_2239_1#1$1",focus="m")]
+[name="Soldato chiassoso"]Sappiamo difenderci da soli!
+[charslot(slot = "m", name = "avg_4226_veen_1#11$1",focus="m")]
+[name="Scioppa"]Anche da un reparto di incantatori di guerra?
+[charslot(slot = "m", name = "avg_npc_2239_1#1$1",focus="m")]
+[name="Soldato chiassoso"]…Cosa?
+[charslot(slot = "m", name = "avg_4226_veen_1#11$1",focus="m")]
+[name="Scioppa"]Prima di decidere di portarvi nella Quarta Armata, avevo indagato su come erano composti i loro reparti, e avevo scoperto che ce n'era già uno con un ruolo molto simile al nostro.
+[name="Scioppa"]Quel reparto è la guardia personale di Evgeny: una forza speciale composta interamente da incantatori di guerra d'élite.
+[charslot(slot = "m", name = "avg_npc_2239_1#1$1",focus="m")]
+[name="Soldato chiassoso"]Cioè… un reparto pieno di incantatori forti come te, capo?
+[charslot(slot = "m", name = "avg_4226_veen_1#9$1",focus="m")]
+[name="Scioppa"]Tra me e loro non c'è paragone. Non sono al loro livello.
+[charslot(slot = "m", name = "avg_4226_veen_1#11$1",focus="m")]
+[name="Scioppa"]In Leithanien usano gli infetti come unità Arti; in Ursus, invece, si è arrivati a studiare fino all'estremo il potenziale dei non infetti come incantatori, costringendoli a sfruttare quel minimo di energia dell'Originium che hanno in corpo.
+[name="Scioppa"]E per arrivare al limite, per poter usare quelle unità Arti dalla potenza spaventosa, prendono farmaci per sopportare il dolore e si sottopongono a ogni sorta di modifica del corpo, così da adattarsi a più situazioni di combattimento—
+[name="Scioppa"]Finché i loro volti diventano indistinti e le loro voci irriconoscibili. Alla fine sono le unità Arti a comandare e a consumare chi le usa, e non il contrario.
+[charslot(slot = "m", name = "avg_npc_2239_1#1$1",focus="m")]
+[name="Soldato chiassoso"]…Così è facilissimo prendersi l'oripatia.
+[charslot(slot = "m", name = "avg_4226_veen_1#7$1",focus="m")]
+[name="Scioppa"]Per preservare la purezza dell'esercito di Ursus, un incantatore di guerra non può mai essere infetto.
+[name="Scioppa"]Che abbiano cercato una scorciatoia o che si siano infettati per sbaglio lungo il percorso, immagino che siano stati tutti gettati in qualche miniera di cui nessuno sa niente.
+[dialog]
+[charslot]
+[name="Tutti"]……
+[charslot(slot = "m", name = "avg_4226_veen_1#3$1",focus="m")]
+[name="Scioppa"]Quelli che escono vivi da un addestramento del genere ed entrano nell'esercito… anche solo una decina, anzi, anche solo una manciata, hanno una forza sufficiente a sostituire un'intera divisione.
+[charslot(slot = "m", name = "avg_npc_2239_1#1$1",focus="m")]
+[name="Soldato chiassoso"]……
+[charslot(slot = "m", name = "avg_4226_veen_1#7$1",focus="m")]
+[name="Scioppa"]Ecco cosa sono gli incantatori di guerra.
+[name="Scioppa"]Di solito, però, nessuno ne forma un reparto a sé, perché così non si sfrutterebbe affatto il loro punto di forza: sapersi adattare a campi di battaglia di qualsiasi dimensione.
+[charslot(slot = "m", name = "avg_4226_veen_1#3$1",focus="m")]
+[name="Scioppa"]Allora mi ero sentito fortunato, pensavo fossero una garanzia. Ma quando ci siamo ritrovati contro la Quarta Armata…
+[name="Scioppa"]Solo allora ho capito come avessero fatto a sopravvivere alla “Grande Ribellione”.
+[charslot(slot = "m", name = "avg_npc_2239_1#1$1",focus="m")]
+[name="Soldato chiassoso"]E va bene! Non possiamo batterli e non possiamo tendergli un agguato, allora… che facciamo? Sirka—
+[charslot(slot = "m", name = "avg_4226_veen_1#1$1",focus="m")]
+[name="Scioppa"]Non preoccuparti, non abbandonerò nessuno.
+[name="Scioppa"]Volevo solo dirvi la verità, e poi farvi una proposta. O meglio, comunicarvi una decisione.
+[name="Scioppa"]Dopo aver interrotto del tutto le comunicazioni con la base, falsificherò la posizione della “Volnov” e terrò la nave ferma per un'ora.
+[charslot(slot = "m", name = "avg_4226_veen_1#7$1",focus="m")]
+[name="Scioppa"]Nel frattempo voi lascerete la nave e vi disperderete tra gli insediamenti dei Volniki qui vicino. A bordo resteranno soltanto i pochi necessari a far funzionare la nave.
+[name="Scioppa"]Risparmiando energia, proseguiremo verso Zelgrad e ci prenderemo la nuova arma; poi la useremo per trattare con Evgeny e liberare Sirka.
+[name="Scioppa"]Chi vuole restare potrà poi lasciare la sua piastrina nel barile delle votazioni.
+[dialog]
+[charslot]
+[name="Tutti"]……
+[charslot(slot = "m", name = "avg_4226_veen_1#1$1",focus="m")]
+[name="Scioppa"]Fratelli, sorelle. Quando avete scelto di lasciare casa vostra e vi siete uniti a me pieni di entusiasmo e di speranza, vi ho fatto una promessa: “Non lascerò morire nessuno senza un motivo.”
+[name="Scioppa"]Non moriremo come un ciuffo d'erbaccia strappato, un pesce infilzato o una bestia piumata catturata.
+[name="Scioppa"]Perché le nostre vite hanno un valore, non siamo il pasto di quel mostro enorme che è la guerra, noi—
+[charslot(slot = "m", name = "avg_4226_veen_1#11$1",focus="m")]
+[name="Scioppa"]Dobbiamo essere liberi, ma non della libertà che ci concedono i potenti.
+[name="Scioppa"]Possiamo scegliere, e le strade non sono soltanto due, combattere o morire.
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Background(image="73_g11_ursuswarshipdeck_d",screenadapt="coverall", block=true)]
+[charslot(slot = "l", name = "avg_4226_veen_1#7$1")]
+[charslot(slot = "r", name = "avg_npc_2241_1#1$1")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[charslot(slot = "r", name = "avg_npc_2241_1#1$1",focus="r")]
+[name="Oleg"]Tsk…
+[charslot(slot = "l", name = "avg_4226_veen_1#7$1",focus="l")]
+[name="Scioppa"]Hai raccolto tutti i voti?
+[charslot(slot = "r", name = "avg_npc_2241_1#1$1",focus="r")]
+[name="Oleg"]Ecco, guarda tu stesso.
+[dialog]
+[charslot]
+Gli porgono un barile di liquore scoperchiato: dentro è vuoto, non c'è niente.
+Scioppa fissa quel buio là dentro e sospira.
+[charslot(slot = "l", name = "avg_4226_veen_1#8$1",focus="l")]
+[charslot(slot = "r", name = "avg_npc_2241_1#1$1",focus="l")]
+[name="Scioppa"]A quanto pare sono proprio impopolare: non vuole restare nessuno.
+[charslot(slot = "r", name = "avg_npc_2241_1#6$1",focus="r")]
+[name="Oleg"]Stronzate! Lo sai benissimo cosa vuol dire: vuol dire che nessuno vuole andarsene, nemmeno uno!
+[name="Oleg"]Chiunque abbia sentito quella tua sviolinata strappalacrime vorrà solo restare, altro che andarsene!
+[charslot(slot = "l", name = "avg_4226_veen_1#1$1",focus="l")]
+[name="Scioppa"]Ma anche se non vogliono, devono andarsene. Con l'energia che resta a bordo non possiamo tenere la nave a piena velocità, né arrivare alla città satellite nei tempi previsti.
+[charslot(slot = "r", name = "avg_npc_2241_1#6$1",focus="r")]
+[name="Oleg"]E allora perché non dici a tutti anche che vuoi abbandonare la “Volnov” e tornare indietro a regolare i conti con Evgeny?
+[charslot(slot = "l", name = "avg_4226_veen_1#1$1",focus="l")]
+[name="Scioppa"]Prima bisogna che la maggior parte di loro si disperda in fretta negli insediamenti dei Volniki nelle terre selvagge: così, se ci succede qualcosa, Evgeny non potrà andare a stanarli uno per uno.
+[name="Scioppa"]Non posso mettere in pericolo tanta gente per salvare solo Sirka. E non posso lasciarli andare a morire solo perché sono disposti a farlo.
+[charslot(slot = "r", name = "avg_npc_2241_1#1$1",focus="r")]
+[name="Oleg"]Ah, quindi tu e io invece sì?
+[charslot(slot = "l", name = "avg_4226_veen_1#2$1",focus="l")]
+[name="Scioppa"]Piantala. Lo sai che qui la maggior parte di loro con Sirka non ci ha quasi mai parlato. Non posso chiedere a loro quello che chiedo a te e a me.
+[charslot(slot = "l", name = "avg_4226_veen_1#7$1",focus="l")]
+[name="Scioppa"]Fine della discussione. Distribuisci le provviste alle persone della lista che abbiamo preparato e falle andare via quando la nave si ferma.
+[charslot(slot = "r", name = "avg_npc_2241_1#1$1",focus="r")]
+[name="Oleg"]Tu e quella tua testa dura—
+[stopmusic(fadetime=1.5)]
+[dialog]
+[charslot]
+[Delay(time=0.3)]
+[PlaySound(key="$d_avg_runstop", volume=1)]
+[charslot(slot = "m", name = "avg_npc_2240_1#1$1",duration=0.5)]
+[Delay(time=0.7)]
+[charslot(slot = "m", name = "avg_npc_2240_1#1$1",focus="m")]
+[name="Soldato composto"]—Comandante, c'è una comunicazione urgente dal comando generale della base!
+[charslot(slot = "m", name = "avg_4226_veen_1#11$1",focus="m")]
+[name="Scioppa"]……
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="bg_black",screenadapt="coverall", block=true)]
+[Delay(time=1)]
+[playMusic(intro="$mist_intro",key="$mist_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[PlaySound(key="$d_avg_wheelscree", volume=0, loop=true, channel="wh")]
+[SoundVolume(volume=0.6, channel="wh",fadetime=2)]
+[Delay(time=1)]
+[name="Amiya"](Sottovoce) La signorina Closure non è salita!
+[name="Mon3tr"]Amiya, non sporgerti all'indietro! Aggrappati al telaio e spostati in avanti. Il bordo del camion è strettissimo, basta un attimo di distrazione e cadi giù.
+[name="Mon3tr"]Qui fuori non ci sono lampioni, è tutto buio: la strada si vede solo grazie agli abbaglianti davanti. Sembra che gli inseguitori non siano ancora arrivati.
+[name="Amiya"]Ma la signorina Closure—
+[dialog]
+[Decision(options="Adesso non possiamo tornare indietro…;…Per ora fidiamoci di lei.", values="1;2")]
+[Predicate(references="1;2")]
+[dialog]
+[Decision(options="Finché l'esercito non avrà trovato anche noi, a Closure non succederà niente.;Dobbiamo sbrigarci a trovare il Sarcofago.", values="1;2")]
+[Predicate(references="1;2")]
+[StopSound(channel="wh", fadetime=1.5)]
+[playsound(key="$d_avg_carjolt", volume=0.8)]
+[Delay(time=2)]
+[name="Mon3tr"]Il camion si è fermato.
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[charslot]
+[Background(image="72_g15_wideunder",screenadapt="coverall", block=true)]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=0.5)]
+[dialog]
+[animtext(id = "at1", name = "group_location_stamp", style="avg_both", pos = "-400,-200", block = false)]<p=1>Livello sotterraneo della zona riservata di Zelgrad</><p=2>22 gennaio 1102, 03:21</>
+[delay(time=3)]
+[animtextclean]
+[delay(time=1)]
+[PlaySound(key="$d_avg_cloakmovement", volume=1)]
+[charslot(slot = "m", name = "avg_1037_amiya3_1#10$1", duration=1)]
+[delay(time=1.5)]
+[charslot(slot="m",name="avg_1037_amiya3_1#10$1",focus="m")]
+[name="Amiya"]Dove… dove siamo adesso? Sembra di essere sottoterra—
+[charslot(slot = "m", name = "avg_npc_1730_1#3$1", focus="m")]
+[name="Raidian"]Siamo sottoterra.
+[charslot(slot="m",name="avg_1037_amiya3_1#17$1",focus="m")]
+[name="Amiya"]Raidian, ti senti bene?
+[charslot(slot = "m", name = "avg_npc_1730_1#3$1", focus="m")]
+[name="Raidian"]Da quando mi sono avvicinata a quel muro non ho più usato le mie Arti. Non preoccuparti.
+[name="Raidian"]A proposito, Amiya: prima non ho fatto in tempo ad accorgermene, ma questo camion ha qualcosa che non va.
+[charslot(slot="m",name="avg_1037_amiya3_1#5$1",focus="m")]
+[name="Amiya"]Cosa?
+[charslot(slot = "m", name = "avg_npc_1730_1#3$1", focus="m")]
+[name="Raidian"]Oltre a noi e all'autista… a bordo ci sono le frequenze dei segnali elettrici di altri corpi umani. Sono confuse, ma di sicuro—
+[dialog]
+[charslot(slot = "m", name = "avg_npc_1730_1#3$1", focus="n")]
+[PlaySound(key="$d_avg_cardoorc", volume=1)]
+[Delay(time=1)]
+[charslot(slot = "m", name = "avg_npc_1730_1#2$1", focus="m")]
+[name="Raidian"](Sottovoce) Aspetta, nascondiamoci!
+[name="Raidian"](Sottovoce) Non allontanatevi da me!
+[dialog]
+[charslot(duration=0.7)]
+[Delay(time=1.5)]
+[PlaySound(key="$d_avg_openftstpwalk", volume=1, loop=true, channel="walk1")]
+[Delay(time=1)]
+[stopSound(channel="walk1", fadetime=2.5)]
+[charslot(slot = "m", name = "avg_npc_1978_1#1$1", duration=1)]
+[Delay(time=1)]
+[charslot(slot = "m", name = "avg_npc_1978_1#1$1", focus="m")]
+[name="Soldato"]Sei in ritardo.
+[dialog]
+[charslot]
+[name="Raidian"](Guardie scudate… che ci fanno qui delle guardie scudate?)
+[charslot(slot = "m", name = "avg_npc_2227_1#3$1", focus="m")]
+[name="Autista"]Signore, c'è stata un'esplosione dall'altra parte del muro, giuro che non so cosa sia successo… Mi faccia la grazia, chiuda un occhio: devo ancora fare la prossima consegna…
+[dialog]
+[charslot]
+L'uomo, che ha l'aria di un operaio, continua a tirare fuori dalle tasche dei sottili dischetti e cerca di infilarli in mano al soldato dalla pesante armatura.
+Ma l'altro non ne vuole sapere, e lascia che i dischetti gli rotolino a terra uno dopo l'altro, quasi senza un rumore.
+[charslot(slot = "m", name = "avg_npc_1978_1#1$1", focus="m")]
+[name="Soldato"]Hai violato il regolamento. Non abbiamo più bisogno di te.
+[name="Soldato"]Portatelo via.
+[dialog]
+[charslot(slot = "m", name = "avg_npc_2227_1#4$1")]
+[delay(time=0.3)]
+[PlaySound(key="$d_avg_sldrrng",volume=1)]
+[PlaySound(key="$d_avg_sldrrng", volume=1, loop=false, channel="sr",delay=0.6)]
+[charslot(slot = "l", name = "avg_npc_1978_1#1$1", posfrom="-200,0", posto="-100,0",duration=0.7)]
+[charslot(slot = "r", name = "avg_npc_1978_1#1$1", posfrom="200,0", posto="100,0",duration=0.7)]
+[delay(time=1)]
+[PlaySound(key="$d_avg_clothmovement_heavy2", volume=0.8)]
+[CameraShake(duration=0.7, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[delay(time=1)]
+[charslot(slot = "m", name = "avg_npc_2227_1#4$1", focus="m")]
+[multiline(name="Autista")]Cosa?
+[charslot(slot = "m", name = "avg_npc_2227_1#5$1", focus="m")]
+[CameraShake(duration=0.5, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[multiline(name="Autista")]No— no!
+[name="Autista"]La prossima volta non farò tardi, lo giuro, non—
+[dialog]
+[playsound(key="$d_avg_crwdkneelsnow",volume=1)]
+[charslot(duration=1)]
+[delay(time=2)]
+La guardia scudata rimasta sta immobile sul posto per un po', poi avvia una comunicazione.
+[dialog]
+[charslot(slot = "m", name = "avg_npc_1978_1#1$1", focus="m")]
+[PlaySound(key="$d_gen_transmissionget",volume=0.6)]
+[delay(time=1)]
+[name="Soldato"]Allarme rientrato.
+[name="Soldato"]Di' a quelli di sotto di venirsi a prendere il loro carico da soli.
+[name="Soldato"]Sesto livello sotterraneo.
+[dialog]
+[PlaySound(key="$d_avg_openftstpwalk", volume=1, loop=true, channel="o")]
+[StopSound(channel="o", fadetime=2)]
+[charslot(duration=1)]
+[delay(time=2.5)]
+[charslot(slot = "m", name = "avg_npc_1730_1#3$1", focus="m")]
+[name="Raidian"]Mm, se n'è andato. Ma se qui serve già la fanteria pesante a fare la guardia, con ogni probabilità non siamo lontani dall'obiettivo.
+[charslot(slot = "m", name = "avg_4179_monstr_1#2$1", focus="m")]
+[name="Mon3tr"]Se tra poco qualcuno verrà a portare via la motrice, non dovremmo nasconderci nel cassone?
+[charslot(slot = "m", name = "avg_npc_1730_1#3$1", focus="m")]
+[name="Raidian"]Non sappiamo dove andrà a finire questo mezzo. Meglio cominciare a cercare la strada per conto nostro.
+[charslot(slot="m",name="avg_1037_amiya3_1#1$1",focus="m")]
+[name="Amiya"]Signorina Raidian, prima hai detto che su questo camion ci sono le frequenze dei segnali elettrici di altre persone?
+[charslot(slot = "m", name = "avg_npc_1730_1#2$1", focus="m")]
+[name="Raidian"]…Aspetta…
+[charslot(slot = "m", name = "avg_npc_1730_1#4$1", focus="m")]
+[name="Raidian"]No, adesso non ci sono più.
+[charslot(slot="m",name="avg_1037_amiya3_1#5$1",focus="m")]
+[name="Amiya"]Cosa? Davvero?
+[charslot(slot = "m", name = "avg_npc_1730_1#3$1", focus="m")]
+[name="Raidian"]Non ti mentirei. Potrebbe voler dire che a chi percepivo fino a poco fa è successo qualcosa.
+[stopmusic(fadetime=2)]
+[charslot(slot = "m", name = "avg_npc_1730_1#4$1", focus="m")]
+[name="Raidian"]Mon3tr, riesci ad aprire il portellone?
+[dialog]
+[charslot(slot = "m", name = "avg_4179_monstr_1#2$3", focus="m")]
+[name="Mon3tr"]E che ci vuole, è faci—
+[dialog]
+[PlaySound(key="$d_avg_speardrop", volume=1)]
+[CameraShake(duration=1, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[delay(time=1.2)]
+[charslot(slot = "m", name = "avg_4179_monstr_1#8$3", focus="m")]
+[delay(time=0.5)]
+[name="Mon3tr"]…le…
+[dialog]
+[charslot]
+[playMusic(key="$darkness_03_loop", volume=0.6)]
+Sopra i sacchi di fertilizzante impilati con ordine giacciono accasciate due figure umane: i sacchi in cui sono state infilate non bastano a coprirle del tutto.
+Una ha il volto stravolto, il corpo coperto di cicatrici verdi e di piaghe in suppurazione; l'altra ha un'espressione serena, il corpo già ricoperto di pietre arancioni.
+[dialog]
+[charslot(slot="m",name="avg_1037_amiya3_1#5$1",focus="m")]
+[name="Amiya"]…! È quel malato—
+[charslot(slot = "m", name = "avg_4179_monstr_1#1$1", focus="m")]
+[name="Mon3tr"]Vado a vedere.
+[Dialog]
+[charslot(duration=0.7)]
+[delay(time=1)]
+[Decision(options="È il malato di cui parlavi prima?", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_1037_amiya3_1#6$1",focus="m")]
+[name="Amiya"]Credo di sì. Ma sembra che la sua oripatia sia peggiorata di colpo.
+[name="Amiya"]E i cristalli sul suo corpo hanno una densità del genere… Anche con un'infezione acuta, è possibile peggiorare così in un solo giorno?
+[name="Amiya"]E poi, non era— non doveva essere all'ambulatorio?
+[dialog]
+[charslot]
+[name="Mon3tr"]È morto, Amiya.
+[name="Mon3tr"]E da almeno mezza giornata.
+[charslot(slot="m",name="avg_1037_amiya3_1#6$1",focus="m")]
+[name="Amiya"]Com'è possibile? Lì non c'era… un medico?
+[dialog]
+[charslot]
+[name="Mon3tr"]Quanto all'altro… i suoi sintomi somigliano molto a quelli che mi avevi descritto.
+[name="Mon3tr"]Ha dei segni sul collo, e il sacco è stato strappato. Si è praticamente strangolato da solo: per questo da fuori non si è sentito niente.
+[dialog]
+[Decision(options="Allora la domanda adesso è…", values="1")]
+[Predicate(references="1")]
+[Decision(options="Perché si trovano qui?", values="1")]
+[Predicate(references="1")]
+[dialog]
+[name="Mon3tr"]…Credo che il Dottore voglia dire: perché si trovano su un “camion che trasporta fertilizzante”.
+[name="Mon3tr"]Perché qui dentro di fertilizzante non ce n'è affatto.
+[dialog]
+[PlaySound(key="$d_avg_tearfabric", volume=1)]
+[delay(time=1)]
+[charslot]
+Mon3tr fa un movimento, e diversi sacchi si squarciano di colpo.
+Non ne esce alcun liquido, né alcun granulato, ma qualcosa di congelato e mutilato— arti umani.
+Sono incrostati di cristalli giallo scuro; forse sono stati infilati secondo un qualche criterio in questi sacchi impermeabili con l'etichetta del fertilizzante.
+Quale sia quel criterio, nessuno dei presenti ha più voglia di scoprirlo.
+[charslot(slot="m",name="avg_1037_amiya3_1#15$1",focus="m")]
+[name="Amiya"]Come… com'è—
+[dialog]
+[charslot]
+Raidian si fa avanti e si mette davanti ad Amiya, coprendole la vista.
+Nel cassone, Mon3tr, che si era accovacciata a esaminare i resti, si rialza e chiude gli occhi per un istante.
+[name="Mon3tr"]…Infetti. Sono tutti infetti.
+[name="Mon3tr"]La densità di cristalli di Originium nel sangue continua a salire: adesso questo camion è un'enorme bomba che può esplodere da un momento all'altro—
+[dialog]
+[charslot]
+[Decision(options="Basta così, Mon3tr.;Abbiamo capito, Mon3tr.", values="1;2")]
+[Predicate(references="1;2")]
+[Decision(options="Vieni via, grazie.", values="1")]
+[Predicate(references="1")]
+[charslot(slot = "m", name = "avg_4179_monstr_1#4$1", duration=0.5)]
+[delay(time=0.7)]
+[charslot(slot="m",name="avg_4179_monstr_1#4$1",focus="m")]
+[name="Mon3tr"]Amiya, quello con le macchie verdi ha sintomi molto simili a quelli di un'infezione da polveri disperse, causata dallo squilibrio bioenergetico che segue un sovraccarico del Sarcofago.
+[name="Mon3tr"]Ma per sovraccaricare il Sarcofago servono un uso estremamente distruttivo e un apporto di energia enorme, quindi di norma un incidente del genere è praticamente impossibile…
+[name="Mon3tr"]Molto probabilmente significa che le funzioni di base del Sarcofago sono andate completamente fuori controllo.
+[dialog]
+[charslot(slot="m",name="avg_4179_monstr_1#4$1",focus="n")]
+[Decision(options="Le funzioni di base fuori controllo?;Vuol dire che… ha perso la funzione di ripristino?", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_4179_monstr_1#1$1",focus="m")]
+[name="Mon3tr"]Dottore, non voglio pensare al peggio.
+[name="Mon3tr"]Ma da tutto quello che abbiamo visto finora, le polveri infettive che fuoriescono dal Sarcofago continuano a diffondersi senza sosta: se non le fermiamo in tempo, le conseguenze saranno inimmaginabili.
+[charslot(slot="m",name="avg_4179_monstr_1#4$1",focus="m")]
+[name="Mon3tr"]Se si arrivasse davvero a quel punto, forse dovremmo fermare il Sarcofago, o addirittura distruggerlo, per impedire che il disastro si allarghi.
+[charslot(slot="m",name="avg_4179_monstr_1#9$1",focus="m")]
+[name="Mon3tr"]…Anche se questo volesse dire non avere più nessuna possibilità di…
+[dialog]
+[charslot]
+[Decision(options="Non partiamo dal presupposto di dover rinunciare a una delle due cose.", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_1037_amiya3_1#2$1",focus="m")]
+[name="Amiya"]…Sì.
+[charslot(slot="m",name="avg_1037_amiya3_1#6$1",focus="m")]
+[name="Amiya"]Dottore, andiamo avanti.
+[dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="72_g14_dimunder",screenadapt="coverall", block=true)]
+[Delay(time=1)]
+[playMusic(intro="$satellitescty_intro",key="$satellitescty_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=0.5)]
+[charslot(slot="m",name="avg_4225_tanya_1#6$1",focus="m")]
+[name="Tonya"]Voi—
+[charslot(slot="m",name="avg_4225_tanya_1#12$1",focus="m")]
+[name="Tonya"]Ngh…
+[charslot(slot="m",name="avg_4228_closur_1#6$1",focus="m")]
+[name="Closure"]Se non ce la fai, non alzarti. Rimettiti seduta.
+[charslot(slot="m",name="avg_4225_tanya_1#6$1",focus="m")]
+[name="Tonya"]Reunion… ci siamo già incontrati—
+[charslot(slot="m",name="avg_4225_tanya_1#4$1",focus="m")]
+[name="Tonya"]Ah, ci sei ancora tu.
+[charslot(slot="m",name="avg_npc_328_1#1$1",focus="m")]
+[name="Red"]Non ti chiederò come l'hai capito.
+[charslot(slot="m",name="avg_4225_tanya_1#4$1",focus="m")]
+[name="Tonya"]Sei davvero di Reunion?
+[charslot(slot="m",name="avg_npc_328_1#1$1",focus="m")]
+[name="Red"]Garantito, in carne e ossa.
+[charslot(slot="m",name="avg_4225_tanya_1#13$1",focus="m")]
+[name="Tonya"]Quanti siete? Potete aiutarci? In città è comparsa una malattia strana, che non è l'oripatia, e si sta diffondendo!
+[name="Tonya"]Bisogna trovare il modo di farlo capire a tutti, non è più un problema che riguarda solo pochi—
+[charslot(slot="m",name="avg_npc_2225_1#10$1",focus="m")]
+[name="Tulin"]Devo verificare alcune cose. Puoi descrivermi meglio questa malattia?
+[charslot(slot="m",name="avg_4225_tanya_1#8$1",focus="m")]
+[name="Tonya"]Fa venire delle macchie verdi sul corpo, e anche la pelle marcisce piano piano! Mia sorella l'ha presa, l'ho portata all'ambulatorio per metterla in “isolamento”, ma…
+[charslot(slot="m",name="avg_4225_tanya_1#6$1",focus="m")]
+[name="Tonya"]Ma l'hanno portata via dall'ambulatorio, non so dove. Però ho sentito dire che c'è chi ha visto i soldati caricare gli infetti sui camion a gruppi interi e portarli oltre il muro di pietra…
+[dialog]
+[charslot]
+Tulin e Red si scambiano un'occhiata, poi continuano ad ascoltare il racconto di Tonya senza interromperla.
+[charslot(slot="m",name="avg_4225_tanya_1#6$1",focus="m")]
+[name="Tonya"]Di solito i soldati non ci lasciano nemmeno avvicinare al muro di pietra, ma stavolta volevo entrare a vedere a tutti i costi.
+[charslot(slot="m",name="avg_4225_tanya_1#4$1",focus="m")]
+[name="Tonya"]Volevo entrare seguendo un camion, così ho piazzato una bomba per distrarli, e poi ho visto—
+[dialog]
+[charslot]
+Gli occhi di Tonya saettano qua e là. Alla fine, si posano su Closure.
+[charslot(slot="m",name="avg_4228_closur_1#6$1",focus="m")]
+[name="Closure"]…Hai visto noi?
+[charslot(slot="m",name="avg_4225_tanya_1#1$1",focus="m")]
+[name="Tonya"]Sì… Non vi conoscevo, ma ho pensato che voleste fare la mia stessa cosa. Era pericoloso. Non ho avuto il tempo di pensarci, e vi ho dato una mano…
+[charslot(slot="m",name="avg_4225_tanya_1#10$1",focus="m")]
+[name="Tonya"]E così ho perso l'occasione… il cancello si era già chiuso.
+[charslot(slot="m",name="avg_4228_closur_1#15$1",focus="m")]
+[name="Closure"]Mh, a conti fatti, devo proprio ringraziarti.
+[charslot(slot="m",name="avg_npc_2247_1#1$1",focus="m")]
+[name="Talulah"]Un piano del genere è… quantomeno coraggioso.
+[charslot(slot="m",name="avg_4228_closur_1#12$1",focus="m")]
+[name="Closure"]Guarda che l'avevamo pianificato per bene!
+[charslot(slot="m",name="avg_4225_tanya_1#10$1",focus="m")]
+[name="Tonya"]Ehm, grazie davvero, mi avete salvata…
+[charslot(slot="m",name="avg_4225_tanya_1#6$1",focus="m")]
+[name="Tonya"]Posso chiedervi… di salvare anche… mia sorella…?
+[charslot(slot="m",name="avg_npc_2225_1#10$1",focus="m")]
+[name="Tulin"]Hai detto che hai seguito quel camion fino ai piedi del muro. Da dov'era partito?
+[charslot(slot="m",name="avg_4225_tanya_1#8$1",focus="m")]
+[name="Tonya"]Non lo so. Ho solo visto che andava verso il muro, e l'ho seguito.
+[charslot(slot="m",name="avg_npc_2225_1#10$1",focus="m")]
+[name="Tulin"]Quindi, in realtà, non sai nemmeno dove si trovi esattamente tua sorella.
+[charslot(slot="m",name="avg_4225_tanya_1#6$1",focus="m")]
+[name="Tonya"]Io—
+[charslot(slot="m",name="avg_npc_2225_1#1$1",focus="m")]
+[name="Tulin"]Mi dispiace. Siamo disposti ad aiutare chi subisce ingiustizie e sventure, ma dobbiamo anche valutare con cautela il valore e il rischio di ogni azione.
+[name="Tulin"]Senza informazioni più precise, non possiamo muoverci.
+[charslot(slot="m",name="avg_npc_2247_1#1$1",focus="m")]
+[name="Talulah"]Aspetta un momento, per favore. Quello che è successo alla sorella di questa signorina, a Zelgrad, molto probabilmente non è un caso isolato.
+[charslot(slot="m",name="avg_npc_2247_1#5$1",focus="m")]
+[name="Talulah"]Signorina, ha qualche idea di dove possa trovarsi sua sorella?
+[charslot(slot="m",name="avg_4225_tanya_1#6$1",focus="m")]
+[name="Tonya"]Hai ragione, non so niente di preciso.
+[name="Tonya"]Ho solo pensato che, se mia sorella si è ammalata per colpa dei panni che lavavo per quei camici bianchi dietro il muro, allora il posto dove hanno portato Nina può essere solo quello.
+[charslot(slot="m",name="avg_npc_2225_1#10$1",focus="m")]
+[name="Tulin"]Hai detto “camici bianchi”?
+[charslot(slot="m",name="avg_4225_tanya_1#8$1",focus="m")]
+[name="Tonya"]Gli altri li chiamano “ricercatori”, credo. Ma io non ne ho mai visto nemmeno uno; quando parliamo con le guardie, non vengono mai neanche nominati.
+[name="Tonya"]“Questi sono i camici del Laboratorio n. 6”, “questi del Laboratorio analisi n. 1”…
+[charslot(slot="m",name="avg_4225_tanya_1#10$1",focus="m")]
+[name="Tonya"]Ah… come se lavassimo i vestiti a delle stanze.
+[charslot(slot="m",name="avg_npc_2225_1#8$1",focus="m")]
+[name="Tulin"]Ho capito.
+[charslot(slot="m",name="avg_npc_328_1#1$1",focus="m")]
+[name="Red"]Cosa?
+[charslot(slot="m",name="avg_npc_2225_1#4$1",focus="m")]
+[name="Tulin"]A dire il vero, anche noi avevamo notato questa “strana malattia”. Allora avevamo concluso che, qualunque ne fosse la causa, stava già uccidendo la gente di qui.
+[name="Tulin"]E da quello che dice questa signorina, è chiaramente causata dagli esperimenti di una qualche struttura dietro il muro…
+[charslot(slot="m",name="avg_4228_closur_1#13$1",focus="m")]
+[name="Closure"]—Vuoi dire che questa strana malattia ha davvero a che fare con il Sarcofago?
+[charslot(slot="m",name="avg_npc_2225_1#10$1",focus="m")]
+[name="Tulin"]Cosa?
+[charslot(slot="m",name="avg_4228_closur_1#2$1",focus="m")]
+[name="Closure"]Ehm—
+[charslot(slot="m",name="avg_npc_2247_1#5$1",focus="m")]
+[name="Talulah"]Allora siete davvero qui per il Sarcofago di Chernobog.
+[charslot(slot="m",name="avg_4228_closur_1#12$1",focus="m")]
+[name="Closure"]…Non dirlo come se fossimo qui con cattive intenzioni!
+[charslot(slot="m",name="avg_npc_2247_1#10$1",focus="m")]
+[name="Talulah"]Scusa, non intendevo questo.
+[charslot(slot="m",name="avg_npc_2225_1#1$1",focus="m")]
+[name="Tulin"]Questi antefatti li discuteremo più tardi.
+[charslot(slot="m",name="avg_npc_2225_1#10$1",focus="m")]
+[name="Tulin"]Adesso la questione più urgente è un'altra: che cos'è esattamente questo “Sarcofago” di cui parlate? Che danni può causare?
+[charslot(slot="m",name="avg_4228_closur_1#9$1",focus="m")]
+[name="Closure"]Spiegare in due parole cos'è davvero il Sarcofago è difficile, ma per quanto ne so può diffondere dei sintomi simili a un'infezione.
+[name="Closure"]Non è detto che stavolta sia proprio la stessa cosa, ma qualcosa di simile è già successo, e appena qualche anno fa.
+[charslot(slot="m",name="avg_npc_2247_1#9$1",focus="m")]
+[name="Talulah"]……
+[charslot(slot="m",name="avg_npc_2225_1#1$1",focus="m")]
+[name="Tulin"]Capisco. Insomma, volete impedire che un disastro simile si ripeta?
+[charslot(slot="m",name="avg_4228_closur_1#14$1",focus="m")]
+[name="Closure"]…Si può dire così!
+[charslot(slot="m",name="avg_npc_2225_1#10$1",focus="m")]
+[name="Tulin"]Il disastro causato dal “Sarcofago” ha a che fare con gli infetti?
+[charslot(slot="m",name="avg_4228_closur_1#4$1",focus="m")]
+[name="Closure"]…Con le informazioni che abbiamo per ora, non posso arrivare a una conclusione precisa. Posso solo supporre che ne verrebbero colpiti sia gli infetti sia la gente comune.
+[charslot(slot="m",name="avg_4228_closur_1#9$1",focus="m")]
+[name="Closure"]Comunque i segnali ci sono, e dobbiamo andare a fondo della faccenda.
+[charslot(slot="m",name="avg_4228_closur_1#1$1",focus="m")]
+[name="Closure"]Grazie per avermi aiutata oggi, ma devo trovare un'altra occasione per riprovarci: devo entrare e ricongiungermi ai miei compagni.
+[charslot(slot="m",name="avg_npc_328_1#1$1",focus="m")]
+[name="Red"]Qui fuori abbiamo cercato dappertutto, ma dei minatori fuggiaschi che dicono siano venuti qui non c'è traccia. Resta da controllare solo dietro quel muro.
+[charslot(slot="m",name="avg_npc_2225_1#3$1",focus="m")]
+[name="Tulin"]Anche per noi è un dovere a cui non possiamo sottrarci.
+[dialog]
+[charslot]
+[name="？？？"]Allora contate anche me.
+[dialog]
+[charslot(slot="m",name="avg_npc_2249_1#13$1",duration=1)]
+[charslot(slot ="m", action="shake", power=5, times=50, duration=0.6)]
+[Delay(time=2)]
+[charslot]
+[charslot(slot="m",name="avg_npc_328_1#1$1",focus="m")]
+[name="Red"]Ehi, sei ferita gravemente. Faresti meglio a non muoverti.
+[charslot(slot="m",name="avg_npc_2249_1#8$1",focus="m")]
+[name="Sirka"]Lo sapevo… La Prima Armata che prepara un'arma di nascosto: gatta ci cova. Prima di finire su chissà quale campo di battaglia, quella roba ucciderà più civili che soldati.
+[name="Sirka"]Se avete intenzione di superare quel muro, vi conviene contare anche me.
+[charslot(slot="m",name="avg_npc_2225_1#10$1",focus="m")]
+[name="Tulin"]Sei nell'esercito di Ursus?
+[charslot(slot="m",name="avg_npc_2249_1#2$1",focus="m")]
+[name="Sirka"]Heh… Avete mai visto un vero soldato di Ursus ridursi come me?
+[charslot(slot="m",name="avg_npc_2249_1#1$1",focus="m")]
+[name="Sirka"]…Questa gente che si fa chiamare Reunion mi ha salvata, e gliene sono grata.
+[name="Sirka"]Se mi portate con voi, vi garantisco un aiuto in più… E se non lo fate, non mi arrenderò comunque.
+[charslot(slot="m",name="avg_npc_2249_1#6$1",focus="m")]
+[name="Sirka"]Con qualcuno là dentro che sarebbe dovuto crepare da un pezzo… ho ancora un conto in sospeso.
+[dialog]
+[charslot]
+[Delay(time=0.3)]
+[musicvolume(volume=0.3, fadetime=1.5)]
+[PlaySound(key="$d_avg_walkfast", volume=0.7)]
+[charslot(slot="m",name="avg_npc_2178_1#1$1",duration=0.5)]
+[Delay(time=0.7)]
+[charslot(slot="m",name="avg_npc_2178_1#1$1",focus="m")]
+[name="Studente nervoso"]Prof! All'ingresso di destra c'è qualcuno con un codice di identificazione che chiede di entrare!
+[name="Studente nervoso"]Non sappiamo chi sia, così abbiamo ricopiato il codice su un foglio. Dia un'occhiata.
+[charslot(slot="m",name="avg_npc_2225_1#10$1",focus="m")]
+[name="Tulin"]…No, non so chi sia. Non lasciatelo entrare.
+[charslot(slot="m",name="avg_npc_2225_1#9$1",focus="m")]
+[name="Tulin"]A quanto pare qui non siamo più al sicuro. Dobbiamo spostarci al più presto.
+[charslot(slot="m",name="avg_npc_2247_1#5$1",focus="m")]
+[name="Talulah"]Posso vederlo?
+[name="Talulah"]……
+[charslot(slot="m",name="avg_npc_2247_1#1$1",focus="m")]
+[name="Talulah"]È un codice di identificazione che Reunion usava un tempo.
+[charslot(slot="m",name="avg_npc_2225_1#10$1",focus="m")]
+[name="Tulin"]Uno dei vostri?
+[charslot(slot="m",name="avg_npc_2247_1#1$1",focus="m")]
+[name="Talulah"]Quelli venuti a Zelgrad con me stavolta sono già tutti qui.
+[charslot(slot="m",name="avg_npc_2247_1#9$1",focus="m")]
+[name="Talulah"]Se adesso c'è qualcuno là fuori…
+[charslot(slot="m",name="avg_npc_328_1#1$1",focus="m")]
+[name="Red"]Talulah.
+[charslot(slot="m",name="avg_npc_2247_1#10$1",focus="m")]
+[name="Talulah"]…Sì, lo so. Avevo già sentito parlare dei suoi movimenti a ovest.
+[charslot(slot="m",name="avg_npc_2247_1#1$1",focus="m")]
+[name="Talulah"]Fatela entrare.
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Background(image="72_g14_dimunder",screenadapt="coverall", block=true)]
+[charslot(slot="m",name="avg_1502_crosly_1#5$1",focus="m")]
+[Delay(time=1)]
+[musicvolume(volume=0.6, fadetime=1.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[charslot(slot="m",name="avg_1502_crosly_1#5$1",focus="m")]
+[name="Crownslayer"]……
+[dialog]
+[charslot(slot="m",name="avg_1502_crosly_1#3$1",focus="m")]
+[Delay(time=1)]
+Il suo sguardo si posa prima su Talulah, poi si sposta in fretta altrove.
+[charslot(slot="m",name="avg_4225_tanya_1#4$1",focus="m")]
+[multiline(name="Tonya")]Tu sei— quella che mi ha avvertita!
+[charslot(slot="m",name="avg_4225_tanya_1#1$1",focus="m")]
+[multiline(name="Tonya")]Mi avevi detto che andavi a raccogliere altre prove…
+[charslot(slot="m",name="avg_1502_crosly_1#1$1",focus="m")]
+[name="Crownslayer"]E infatti sono venuta con degli indizi.
+[charslot(slot="m",name="avg_npc_2247_1#7$1",focus="m")]
+[name="Talulah"]Lyudmila—
+[charslot(slot="m",name="avg_1502_crosly_1#1$1",focus="m")]
+[name="Crownslayer"]Non so a che punto foste arrivati a parlare né cosa abbiate pianificato, ma visto che in questi giorni avete girato per tutta la città—
+[name="Crownslayer"]Darò per scontato che stiate cercando dove sono stati portati gli infetti scomparsi.
+[charslot(slot="m",name="avg_npc_2225_1#10$1",focus="m")]
+[name="Tulin"]Tu lo sai?
+[charslot(slot="m",name="avg_1502_crosly_1#1$1",focus="m")]
+[name="Crownslayer"]So anche che a Zelgrad ci sono diverse piattaforme di espansione che non compaiono su nessuna mappa.
+[charslot(slot="m",name="avg_1502_crosly_1#3$1",focus="m")]
+[name="Crownslayer"]Su una di queste c'è una fabbrica: la maggior parte degli infetti è stata portata lì. Cosa ci facciano dentro, però, non lo so nemmeno io.
+[charslot(slot="m",name="avg_1502_crosly_1#1$1",focus="m")]
+[name="Crownslayer"]È sorvegliata in modo eccezionale, e da sola non ho trovato il modo di entrare. Per questo ho deciso di venire da voi a proporvi di collaborare.
+[charslot(slot="m",name="avg_npc_2225_1#10$1",focus="m")]
+[name="Tulin"]Dici che quelle piattaforme non sono sulle mappe, ma se gli infetti continuano a sparire, e per giunta verso una destinazione così precisa, possibile che gli abitanti non abbiano alcuna reazione?
+[charslot(slot="m",name="avg_1502_crosly_1#1$1",focus="m")]
+[name="Crownslayer"]Quando una cosa non riguarda loro o chi gli sta vicino, è difficile che la gente comune decida di andare fino in fondo.
+[charslot(slot="m",name="avg_1502_crosly_1#2$1",focus="m")]
+[name="Crownslayer"]Del resto Zelgrad è la “città del domani”: chiunque “si dia da fare per vivere” può trovarci il suo posto…
+[charslot(slot="m",name="avg_1502_crosly_1#1$1",focus="m")]
+[name="Crownslayer"]E se ti trovi già nel tepore della primavera, non c'è motivo di preoccuparti di chi è rimasto nel gelo dell'inverno.
+[charslot(slot="m",name="avg_4225_tanya_1#4$1",focus="m")]
+[name="Tonya"]……
+[charslot(slot="m",name="avg_npc_2225_1#1$1",focus="m")]
+[name="Tulin"]In ogni caso, salvare quante più persone possibile è la cosa più importante. Prima di oltrepassare il muro di pietra, dovremmo davvero andare a dare un'occhiata a quella “fabbrica”.
+[charslot(slot="m",name="avg_npc_2225_1#3$1",focus="m")]
+[name="Tulin"]Con un obiettivo chiaro è tutto più semplice… Signorina, facci strada.
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=2)]
+[charslot]
+[Image]
