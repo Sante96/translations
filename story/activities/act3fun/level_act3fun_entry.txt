@@ -1,0 +1,237 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_rhodescom",screenadapt="coverall")]
+[playMusic(intro="$mist_intro", key="$mist_loop", volume=0.8)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[Character(name="avg_npc_380_1",blackstart=0.2,blackend=0.7,fadetime=1)]
+[delay(time=2)]
+[name="Conviction"]   Non hai fatto trapelare niente, vero?
+[dialog]
+[character]
+[Character(name="char_007_closre_1",blackstart=0.2,blackend=0.7,fadetime=1)]
+[delay(time=2)]
+[name="Closure"]   Nel sistema non c'è traccia di operazioni collegate, e mentre ci lavoravo ho tenuto tutti alla larga…
+[Character(name="avg_npc_380_1",blackstart=0.2,blackend=0.7)]
+[name="Conviction"]   Perché non hai nascosto gli ID?!
+[Character(name="char_007_closre_1",blackstart=0.2,blackend=0.7)]
+[name="Closure"]   Ah, un attimo! Rifacciamo, rifacciamo.
+[dialog]
+[character]
+[dialog]
+[playsound(key="$keyboard")]
+[delay(time=1)]
+[PlaySound(key="$d_avg_clothmovement", volume=1)]
+[delay(time=1)]
+[Character(name="avg_npc_380_1",blackstart=0.2,blackend=0.7,fadetime=1)]
+[delay(time=2)]
+[name="？？？"]   Ben fatto.
+[Character(name="char_007_closre_1",blackstart=0.2,blackend=0.7)]
+[name="？？？"]   Uuuh, dopo tanti giorni e tante notti, finalmente—
+[Character(name="avg_npc_380_1",blackstart=0.2,blackend=0.7)]
+[name="？？？"]   Non c'è bisogno di agitarsi tanto. Dal momento in cui ho accettato di collaborare con te, il successo era già scritto. Prepara bene il prossimo esperimento.
+[Character(name="char_007_closre_1",blackstart=0.2,blackend=0.7)]
+[name="？？？"]   Sì, sì, sì! Il prossimo esperimento è fondamentale… Portateli tutti qui, e se qualcuno non vuole…
+[Character(name="avg_npc_380_1",blackstart=0.2,blackend=0.7)]
+[name="？？？"]   Non dire così! Anche per un esperimento, non tutti sono all'altezza: essere scelti è un onore per loro!
+[Character(name="char_007_closre_1",blackstart=0.2,blackend=0.7)]
+[name="？？？"]   Quando sarà il momento, voglio fotografare tutte le loro facce e archiviarle!
+[Character(name="avg_npc_380_1",blackstart=0.2,blackend=0.7)]
+[name="？？？"]   Ricevete il battesimo della paura, dello sgomento, dello smarrimento, della follia e dell'angoscia! Branco di ignoranti!
+[Dialog]
+[Delay(time=1)]
+[stopmusic(fadetime=3)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=3, block=true)]
+[character]
+[delay(time=1)]
+[Background(image="bg_rhodesroom",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[playMusic(intro="$farce_intro", key="$farce_loop", volume=0.6)]
+[Character(name="char_007_closre_1#2")]
+[name="Closure"]   …
+[Character(name="char_007_closre_1#5")]
+[name="Closure"]   Insomma, congratulazioni, Dottore: sei il nostro beta tester.
+[name="Closure"]   Proverai il nostro—
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Closure"]   “Fortezza dei proiettili impazziti! Adunata dei soldati di Rhodes”!
+[character]
+[dialog]
+[Decision(options="…Posso andarmene?;Che onore, ma cos'è?;Chi ha scelto questo nome?",values="1;2;3")]
+[Predicate(references="1")]
+[Character(name="avg_npc_380_1")]
+[name="Conviction"]   Che razza di reazione è questa!
+[Character(name="avg_npc_380_1")]
+[name="Conviction"]   Che come comandante tu abbia un fisico debole, passi, ma come puoi non provare la minima venerazione per l'arte?!
+[Character(name="avg_npc_380_1")]
+[name="Conviction"]   Se oggi non mi servisse il tuo aiuto, avrei già pronunciato la tua condanna!
+[Predicate(references="2")]
+[Character(name="avg_npc_380_1")]
+[name="Conviction"]   La tua reazione, per ora, posso considerarla soddisfacente.
+[Character(name="avg_npc_380_1")]
+[name="Conviction"]   Ma non montarti la testa.
+[Predicate(references="3")]
+[Character(name="avg_npc_380_1")]
+[name="Conviction"]   Che domande… La qui presente Maestra Conviction, naturalmente, in cui ispirazione e pensiero spiccano il volo insieme!
+[Predicate(references="1;2;3")]
+[character]
+[dialog]
+[Decision(options="Closure, sarebbe questa la “faccenda da sbrigare con urgenza”?",values="1")]
+[Predicate(references="1")]
+[Character(name="char_007_closre_1")]
+[name="Closure"]   Ecco, il punto è che tanti operatori si sono lamentati: le missioni esterne durano spesso mesi, e trovarsi di continuo in ambienti di lavoro duri e pericolosi provoca un enorme stress fisico e mentale.
+[name="Closure"]   Lontano dalla nave, è difficile mantenersi in buona forma per lavorare.
+[dialog]
+[character]
+[Decision(options="Closure che dice una cosa così seria: è la prima volta!;Pensi davvero all'ambiente di lavoro di Rhodes Island!",values="1;2")]
+[Predicate(references="1;2")]
+[Character(name="char_007_closre_1#4")]
+[name="Closure"]   Dottore, che reazione è questa? Guarda che non sto mentendo…
+[name="Closure"]   Così ho pensato: e se aggiornassimo un po' i terminali di comunicazione, ottimizzassimo le funzioni interattive, rendessimo più comoda l'interfaccia attuale e ci aggiungessimo qualche semplice programma di intrattenimento?
+[Character(name="char_007_closre_1#5")]
+[name="Closure"]   Gli operatori potrebbero conciliare missioni e riposo senza problemi!
+[Character(name="char_007_closre_1#2")]
+[name="Closure"]   E la parte più importante di questa proposta è…
+[dialog]
+[character]
+[Decision(options="Come aggiornare i terminali?;Come cambiare le abitudini di tutti?",values="1;2")]
+[Predicate(references="1;2")]
+[Character(name="char_007_closre_1#5")]
+[name="Closure"]   Che gioco installarci, esattamente.
+[character]
+[dialog]
+[Decision(options="……",values="1")]
+[Predicate(references="1")]
+[Character(name="char_007_closre_1")]
+[name="Closure"]   Lo sviluppo di questo gioco influenzerà l'efficienza operativa di tutti noi. Non ti sembra una “faccenda da sbrigare con urgenza”?
+[Character(name="char_007_closre_1")]
+[name="Closure"]   Ho chiesto apposta a Conviction di aiutarmi a completare il game design.
+[Character(name="avg_npc_380_1")]
+[name="Conviction"]   Ultimamente non avevo peccati da condannare, quindi capitava a proposito.
+[Character(name="avg_npc_380_1")]
+[name="Conviction"]   Suvvia, inutile perdere tempo a spiegare tutto a questa persona. Insomma, lo sviluppo di “Fortezza dei proiettili impazziti! Adunata dei soldati di Rhodes” è arrivato a una prima versione, e ora siamo nell'emozionante fase dei test.
+[character]
+[dialog]
+[Decision(options="Quindi oggi sono qui per partecipare al test.",values="1")]
+[Predicate(references="1")]
+[Character(name="char_007_closre_1#4")]
+[name="Closure"]   Esatto. Considerando il successo travolgente che avrà quando uscirà ufficialmente, dobbiamo fare subito uno stress test.
+[name="Closure"]   Così raccogliamo i dati per prepararci all'entusiasmo dei fan. Dottore, non c'è bisogno di trattenerti: se hai qualche complimento, spara pure, siamo psicologicamente preparate!
+[dialog]
+[character]
+[Decision(options="C'è qualcosa che non quadra, ma cominciamo pure.;Non hai tutti i torti. Allora cominciamo.",values="1;2")]
+[Predicate(references="1;2")]
+[dialog]
+[character]
+[delay(time=1)]
+[Character(name="avg_npc_380_1")]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Conviction"]   Un momento! Non avere fretta di cominciare!
+[Character(name="avg_npc_380_1")]
+[name="Conviction"]   In qualità di game designer capo e consulente artistica di “Fortezza dei proiettili impazziti! Adunata dei soldati di Rhodes”, devo illustrarti la filosofia di design e i punti di forza di quest'opera!
+[Character(name="avg_npc_380_1")]
+[name="Conviction"]   L'ispirazione viene dalle vicende del primo grande maestro della Condanna…
+[Dialog]
+[MusicVolume(volume=0, fadetime=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[character]
+[Subtitle(text="La storia si svolge nell'antico regno di Agamem.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Un gruppo di artisti malvagi divenne padrone del regno: si accaparrò la creazione dell'arte più raffinata e costrinse tutto il popolo a nutrirsi solo di pomodori.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Anno dopo anno, la grande massa degli artisti non riuscì più a sopportare la miseria dello spirito e la debolezza del corpo. Alla fine, tutti insieme, scagliarono i pomodori che avevano in mano contro gli artisti malvagi.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Era il primo giorno di un certo aprile, e migliaia e migliaia di pomodori solcarono il cielo.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[MusicVolume(volume=0.6, fadetime=1)]
+[Character(name="char_007_closre_1")]
+[name="Closure"]   La storia che mi avevi raccontato prima mi pare fosse diversa…
+[Character(name="avg_npc_380_1")]
+[name="Conviction"]   Davvero?
+[Character(name="char_007_closre_1")]
+[name="Closure"]   Lascia stare, vieni al punto.
+[Character(name="avg_npc_380_1")]
+[name="Conviction"]   Quando Closure ha detto di voler fare un gioco, quella scena mi è apparsa in un lampo.
+[Character(name="avg_npc_380_1")]
+[name="Conviction"]   Quanto ai dettagli, Closure li ha sviluppati con cura e rifiniti con pazienza, dando forma concreta alla mia visione artistica, intrisa di bellezza e di struggimento. Sono le due facce dello spirito artigiano.
+[Character(name="avg_npc_380_1")]
+[name="Conviction"]   Perciò, anche se è una versione di prova, è già un'opera che svetta su tutte.
+[Character(name="avg_npc_380_1")]
+[name="Conviction"]   Comandi fluidi, risposta eccellente.
+[Character(name="char_007_closre_1#5")]
+[name="Closure"]   Ovvio.
+[Character(name="avg_npc_380_1")]
+[name="Conviction"]   Difficoltà calibrata, bilanciamento perfetto. Soddisfa le esigenze dei giocatori esperti e al tempo stesso accompagna i primi passi di chi ha meno talento per i videogiochi.
+[Character(name="char_007_closre_1#2")]
+[name="Closure"]   Su questo non si discute.
+[Character(name="avg_npc_380_1")]
+[name="Conviction"]   Abbiamo anche invitato la signorina Dusk a fornire riferimenti artistici per gli scenari del gioco…
+[Character(name="char_007_closre_1")]
+[name="Closure"]   …
+[Character(name="char_007_closre_1")]
+[name="Closure"]   Ma per ora non ha ancora accettato.
+[Character(name="char_007_closre_1")]
+[name="Closure"]   Solo per ora.
+[Character(name="avg_npc_380_1")]
+[name="Conviction"]   Comunque, nel gioco vedrai una grafica di straordinaria bellezza e personaggi realistici al massimo, e proverai un'immersione fortissima.
+[Character(name="avg_npc_380_1")]
+[name="Conviction"]   Perciò goditi quella tensione! Sudore sui palmi, meraviglia nel cuore!
+[dialog]
+[character]
+[Decision(options="……;Non vedo l'ora.;Va bene, allora sbrighiamoci a cominciare.",values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Character(name="char_007_closre_1#2")]
+[name="Closure"]   Dottore, da questa parte.
+[Character(name="avg_npc_380_1")]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Conviction"]   Un momento!
+[Character(name="char_007_closre_1")]
+[name="Closure"]   E adesso che c'è?
+[Character(name="avg_npc_380_1")]
+[name="Conviction"]   Non ho finito! Devo ancora spiegare la cosa più importante!
+[Character(name="avg_npc_380_1")]
+[name="Conviction"]   Ehm, ehm… Un gioco non è solo un gioco: è anche una forma d'arte, e come la scultura, la letteratura e la pittura richiede che l'autore vi infonda le sue idee e i suoi pensieri.
+[Character(name="char_007_closre_1")]
+[name="Closure"]   (Eh?… E quali sarebbero le idee e i pensieri che vogliamo trasmettere?)
+[Character(name="avg_npc_380_1")]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Conviction"]   Mm? Closure, non l'hai percepito? Dovrò valutare seriamente se sei degna di continuare a essere la mia socia!
+[Character(name="char_007_closre_1#6")]
+[name="Closure"]   …
+[Character(name="avg_npc_380_1")]
+[name="Conviction"]   Ma è ovvio: l'Arte è eterna! La Giustizia è eterna! In ordine sparso!
+[Character(name="avg_npc_380_1")]
+[name="Conviction"]   Le figure e i movimenti dei personaggi del gioco riprendono tutti la mia arte della Condanna, e ne esprimono appieno la grazia e l'eleganza.
+[Character(name="avg_npc_380_1")]
+[name="Conviction"]   Sentirai nel profondo la forza della giustizia. Anche se oggi Terra è avvolta da nubi oscure, la giustizia non verrà mai inghiottita! Il male sarà infine condannato!
+[Character(name="avg_npc_380_1")]
+[name="Conviction"]   Lo scopo di “Fortezza dei proiettili impazziti! Adunata dei soldati di Rhodes”, oltre ad aiutare gli operatori a ricaricarsi dopo il lavoro, è soprattutto quello di rafforzare la fede di tutti! 
+[Character(name="char_007_closre_1#6")]
+[name="Closure"]   …(Eh, davvero?)
+[Character(name="avg_npc_380_1")]
+[name="Conviction"]   Allora, la tua anima e il tuo corpo sono pronti?
+[dialog]
+[character]
+[Decision(options="……;Sì, maestra Conviction, ci sono.;Hai ancora qualcos'altro da dire, vero?",values="1;2;3")]
+[Predicate(references="1")]
+[Character(name="avg_npc_380_1")]
+[name="Conviction"]   Ora ti racconto anche del nostro processo creativo—
+[Predicate(references="2")]
+[Character(name="avg_npc_380_1")]
+[name="Conviction"]   Aspetta! Lascia che ti racconti un'ultima cosa sul nostro processo creativo—
+[Predicate(references="3")]
+[Character(name="avg_npc_380_1")]
+[name="Conviction"]   Sì! Ora ti racconto anche del nostro processo creativo—
+[Predicate(references="1;2;3")]
+[Character(name="char_007_closre_1#2")]
+[name="Closure"]   Basta, basta, Conviction. Non vedi che il Dottore non sta più nella pelle? Ne parleremo con calma quando il Dottore avrà finito di provarlo!
+[name="Closure"]   Dottore, ecco a te il tuo turno come tester numero cinquantadue del nuovissimo gioco sviluppato insieme da Closure e Conviction: “Fortezza dei proiettili impazziti! Adunata dei soldati di Rhodes”!
+[Character(name="char_007_closre_1#5")]
+[name="Closure"]   E ora si comincia ufficialmente!
+[dialog]
+[character]
+[Decision(options="Siamo già al numero cinquantadue?!",values="1")]
+[Predicate(references="1")]
+[Dialog]
+[Character]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[Image]

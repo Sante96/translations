@@ -1,0 +1,146 @@
+[HEADER(key="title_test", is_skippable=false, fit_mode="BLACK_MASK")] 固定开头avg
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_rhodescom",screenadapt="coverall")]
+[playMusic(intro="$path_intro", key="$path_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[name="？？？"]  …Una proposta del genere… nasce dalla fiducia in noi, o nasconde altri scopi?
+[name="？？？"]  …Non ne ho la certezza, ma questa è senza dubbio… un'occasione.
+[name="？？？"]  …Allora è deciso: stavolta sarà “questa persona” a…
+[dialog]
+[Decision(options="(Di chi sono queste voci?)",values="1")]
+[Predicate(references="1")]
+[PlaySound(key="$dooropenquite", volume=0.6)]
+[delay(time=1)]
+[Character(name="char_002_amiya_1",fadetime=1,block=true)]
+[Delay(time=1)]
+[Character(name="char_002_amiya_1#10")]
+[name="Amiya"]  Ah, Dottore, eccoti.
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  Dottore.
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  Arrivi al momento giusto, Dr. {@nickname}.
+[dialog]
+[Decision(options="Sono in ritardo?",values="1")]
+[Predicate(references="1")]
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  A quanto pare sei almeno in parte consapevole della tua indolenza.
+[dialog]
+[Decision(options="……;Sei tu che non mi hai avvisato che c'era qualcosa da discutere…",values="1;2")]
+[Predicate(references="1;2")]
+[Character(name="char_002_amiya_1#3")]
+[name="Amiya"]  Non preoccuparti, Dottore, oggi sei perfettamente in orario.
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]  In realtà io, Kal'tsit e l'istruttrice Dobermann stavamo parlando della “Gara a catena”.
+[dialog]
+[Decision(options="Gara… a catena?",values="1")]
+[Predicate(references="1")]
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  Esatto. Per la precisione, la “Gara di sicurezza a catena”.
+[Character(name="char_130_doberm_ex#3")]
+[name="Dobermann"]  È nata nell'antica Minos. La gente di Minos, che adora organizzare gare ed eventi di ogni tipo, istituì una competizione ufficiale di sicurezza perché le città-stato potessero svolgere esercitazioni e confrontarsi in armonia.
+[name="Dobermann"]  In termini moderni, somiglia più a un'“esercitazione militare”. Oggi però la Gara a catena non ha più niente di ufficiale.
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  Da quando è tornata a svolgersi, è diventata una competizione commerciale gestita da organizzazioni non ufficiali.
+[name="Dobermann"]  Le compagnie di sicurezza private che vi partecipano hanno fondato un comitato congiunto, che tiene i contatti con le autorità delle varie regioni per garantire che la Gara di sicurezza a catena si svolga regolarmente ovunque.
+[Character(name="char_002_amiya_1#2")]
+[name="Amiya"]  Forse grazie alla raccomandazione di qualche organizzazione partner, stavolta anche Rhodes Island ha ricevuto l'invito a partecipare alla Gara a catena.
+[dialog]
+[Decision(options="Allora partecipiamo!;Partecipare alla competizione… ci porta qualche vantaggio?",values="1;2")]
+[Predicate(references="1;2")]
+[Character(name="char_002_amiya_1#2")]
+[name="Amiya"]  Sì. Il punto cruciale è che i premi in denaro e le forniture messi in palio dagli organizzatori sono ricchissimi!
+[Character(name="char_002_amiya_1#3")]
+[name="Amiya"]  Per Rhodes Island è anche la cosa più importante.
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  Inoltre, le autorità e le organizzazioni locali ritengono che ospitare la competizione accresca l'influenza della regione e crei più occasioni di collaborazione e di scambi commerciali, perciò sono ben felici di mettere a disposizione strutture d'addestramento e arene all'avanguardia e complete di tutto.
+[name="Dobermann"]  Il regolamento della Gara a catena richiede alle squadre partecipanti di saper dividere le forze in piccole squadre o attaccare in modo coordinato, e per ottenere più punti e una posizione migliore in classifica serve una pianificazione tattica meticolosa.
+[Character(name="char_130_doberm_ex#3")]
+[name="Dobermann"]  Per rafforzare ancora di più le capacità complessive degli operatori di Rhodes Island, partecipare è davvero un'occasione d'addestramento più unica che rara.
+[dialog]
+[Decision(options="Allora dobbiamo assolutamente partecipare.",values="1")]
+[Predicate(references="1")]
+[Character(name="char_002_amiya_1#3", name2="char_003_kalts_1", focus=1)]
+[name="Amiya"]  Eheh, visto, Kal'tsit? Te l'avevo detto che il Dottore avrebbe accettato.
+[Character(name="char_002_amiya_1#3", name2="char_003_kalts_1", focus=2)]
+[name="Kal'tsit"]  Molto bene, Dr. {@nickname}: questo lavoro te lo sei preso da solo, e non potrai pentirtene.
+[dialog]
+[Decision(options="Mm?;……",values="1;2")]
+[Predicate(references="1;2")]
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]  In realtà, Dottore, per ottenere un buon piazzamento e premi più ricchi nella Gara a catena è indispensabile un comandante capace.
+[name="Amiya"]  Se vogliamo partecipare, devi essere tu, Dottore, a guidarci.
+[dialog]
+[Decision(options="Devo dirigere io?;……",values="1;2")]
+[Predicate(references="1;2")]
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  Sì, Dottore. Durante la Gara a catena, il suo comando e il suo giudizio sono indispensabili.
+[dialog]
+[Decision(options="E va bene, altro lavoro sul groppone…;A cosa devo fare attenzione?",values="1;2")]
+[Predicate(references="1;2")]
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  Nella Gara di sicurezza a catena affronteremo squadre di “avversari simulati”, e dovremo strappare loro medaglie e forniture.
+[name="Dobermann"]  Per ottenere in modo più efficiente più medaglie entro il tempo limite, e scambiarle con più forniture e premi in denaro, bisognerà mandare squadre diverse a presidiare diverse “postazioni”.
+[name="Dobermann"]  Solo se i giudici confermano che il presidio è riuscito, nella sfida finale compariranno avversari simulati più forti, e sconfiggerli frutterà ancora più medaglie.
+[name="Dobermann"]  Tuttavia, affrontare avversari simulati più forti le costerà più energie, Dottore: se sente di non farcela, può scegliere un modo più sicuro per ottenere le medaglie.
+[Character(name="char_130_doberm_ex#2")]
+[name="Dobermann"]  Nei dettagli, dovrà decidere lei con giudizio sul campo, Dottore.
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  Se non riesci a concentrarti sul comando e commetti errori, il gioco non vale la candela. Ma sono sicura che saprai mettere in campo la tattica migliore, Dottore!
+[dialog]
+[Decision(options="Farò del mio meglio.",values="1")]
+[Predicate(references="1")]
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  Inoltre, per adattarci al tema di ogni Gara a catena e agli avversari simulati che potremmo incontrare, ogni volta Rhodes Island invierà un rappresentante speciale, selezionato apposta, che la accompagnerà alla competizione, Dottore.
+[Character(name="char_002_amiya_1#3")]
+[name="Amiya"]  Non preoccuparti, Dottore: il rappresentante speciale è un operatore che io, Kal'tsit e l'istruttrice Dobermann abbiamo esaminato e scelto insieme, e in battaglia avrà di sicuro modo di dare il meglio di sé!
+[dialog]
+[Decision(options="Voi non venite?",values="1")]
+[Predicate(references="1")]
+[Character(name="char_002_amiya_1#5")]
+[name="Amiya"]  …
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  …
+[Character(name="char_130_doberm_ex#4")]
+[name="Dobermann"]  …
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  Non venire a seccarmi con queste cose.
+[Character(name="char_002_amiya_1#5")]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Amiya"]  V-Veramente, ho ancora un sacco di lavoro da finire…
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  Addestrare gli operatori è compito mio, ma non posso tenerli d'occhio per sempre. Come gli operatori debbano collaborare con chi li comanda, e come possano dare il meglio in battaglia: questo deve valutarlo lei, Dottore.
+[dialog]
+[Decision(options="…E va bene.;Ho come l'impressione che mi stiate scaricando le rogne.",values="1;2")]
+[Predicate(references="1;2")]
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  Per partecipare alla Gara a catena servono diverse squadre pronte a combattere. Dottore, perché non approfitti di questo momento per pensare bene a come dirigere gli operatori e preparare una lista completa dei partecipanti…
+[PlaySound(key="$doorknockquite", volume=0.6)]
+[dialog]
+[Character(name="char_002_amiya_1#6")]
+[name="Amiya"]  Ah, al momento giusto!
+[Character(name="char_002_amiya_1#2")]
+[name="Amiya"]  Dottore, il rappresentante speciale di questa volta è arrivato.
+[dialog]
+[Decision(options="Che velocità!;Avevate già deciso tutto, vero?;……",values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Character(name="char_002_amiya_1#10")]
+[name="Amiya"]  Eheh, adesso tocca a te discutere della competizione insieme al rappresentante speciale.
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  Dr. {@nickname}, ricorda.
+[dialog]
+[Decision(options="Ri… ricordare cosa?;Va bene.;……",values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  Visto che partecipi alla competizione, devi dare il massimo.
+[name="Kal'tsit"]  Ogni comitato organizzatore ha esigenze diverse per la competizione che ospita, e gli avversari simulati agiscono in modi molto diversi.
+[Character(name="char_003_kalts_1#3")]
+[name="Kal'tsit"]  Trova i loro punti deboli. Scopri i loro obiettivi. Non cadere nei loro inganni.
+[Character(name="char_003_kalts_1#4")]
+[name="Kal'tsit"]  —E poi, vinci.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Image]

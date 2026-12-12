@@ -1,0 +1,128 @@
+[HEADER(key="title_test", is_skippable=false, fit_mode="BLACK_MASK")] 开头avg
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_rhodescom",screenadapt="coverall")]
+[playMusic(intro="$path_intro", key="$path_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="char_003_kalts_1",fadetime=1,block=true)]
+[delay(time=1)]
+[PlaySound(key="$doorknockquite", volume=0.6)]
+[delay(time=0.5)]
+[name="Kal'tsit"]  Avanti.
+[PlaySound(key="$dooropenquite", volume=0.6)]
+[dialog]
+[Character(name="avg_482_pallas_1",fadetime=1,block=true)]
+[PlaySound(key="$d_gen_walk_n", volume=0.6)]
+[Delay(time=1)]
+[name="Pallas"]  Ah, signora Kal'tsit. Dottore, c'è anche lei.
+[name="Pallas"]  Qualche volta ci è capitato di salutarci nei corridoi, quando lei e io non ci conoscevamo ancora abbastanza. Visto che sono stata convocata, immagino che “l'invito alla grande festa” sia già giunto alle sue orecchie.
+[dialog]
+[Decision(options="“L'invito alla grande festa”…?",values="1")]
+[Predicate(references="1")]
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  Questa Gara di sicurezza a catena è la prima che si tiene a Minos.
+[name="Kal'tsit"]  A dire il vero, l'invito a Rhodes Island e tutti i contatti con il comitato organizzatore e con i responsabili di Minos li ha curati la sacerdotessa Pallas.
+[Character(name="char_003_kalts_1",name2="avg_482_pallas_1#5",focus=2)]
+[name="Pallas"]  Accogliendomi e curandomi in segreto, Rhodes Island mi ha già concesso fin troppi favori.
+[name="Pallas"]  Prendere parte alle celebrazioni, godersi la gioia delle feste, misurarsi in prove di forza: è ciò che ogni guerriero desidera dal profondo del cuore, ed è la sua sete di gloria.
+[name="Pallas"]  Agli amici che mi hanno colmata di favori, è naturale che io porti con entusiasmo la notizia di una festa altrettanto lieta, e vantaggiosa per tutti.
+[Character(name="char_003_kalts_1",name2="avg_482_pallas_1#5",focus=1)]
+[name="Kal'tsit"]  Ecco come stanno le cose, Dr. {@nickname}. I dettagli te li spiegherà con calma Pallas, la rappresentante scelta appositamente per questa competizione. Io ho altro da sbrigare.
+[Character(name="char_003_kalts_1",name2="avg_482_pallas_1",focus=2)]
+[name="Pallas"]  Le auguro anch'io una lieta giornata, signora Kal'tsit.
+[dialog]
+[character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1.4, block=true)]
+[Background(image="bg_corridor",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1.4, block=true)]
+[Character(name="avg_482_pallas_1#13",fadetime=1,block=true)]
+[Delay(time=1)]
+[name="Pallas"]  …
+[dialog]
+[Decision(options="……",values="1")]
+[Predicate(references="1")]
+[Character(name="avg_482_pallas_1")]
+[name="Pallas"]  Ah… non importa quante volte accada: parlare con la signora Kal'tsit mi mette sempre una certa soggezione.
+[name="Pallas"]  Spero che il Dottore abbia un carattere un po' più espansivo, così che il dialogo possa scorrere più armonioso.
+[name="Pallas"]  Avviamoci dunque lieti verso la festa, facciamo un ingresso folgorante e mostriamo a tutti le eccelse qualità e capacità di Rhodes Island! Su, Dottore, adesso…
+[PlaySound(key="$rungeneral", volume=0.6)]
+[dialog]
+[character]
+[Character(name="char_empty",fadetime=0.7)]
+[characteraction(name="middle", type="move", xpos=-200, fadetime=0.3, block=true)]
+[delay(time=0.51)]
+[characteraction(name="middle", type="move", xpos=200, fadetime=0.6, block=false)]
+[Character(name="char_333_sidero_1",fadetime=0.7)]
+[delay(time=0.6)]
+[CameraShake(duration=0.5, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Sideroca"]  Ah… ah… Prima di andare… per favore… ferma lì!
+[delay(time=0.6)]
+[Character(name="char_333_sidero_1",name2="avg_482_pallas_1#9",focus=2)]
+[name="Pallas"]  Mh?
+[Character(name="char_333_sidero_1",name2="avg_482_pallas_1#6",focus=2)]
+[name="Pallas"]  Ah, la guerriera di Corinia. Di nuovo ti manifesti al mio cospetto.
+[Character(name="char_333_sidero_1",name2="avg_482_pallas_1#5",focus=2)]
+[name="Pallas"]  Da quando ci siamo perse di vista lungo la strada dal ponte di comando all'ufficio, ti ho cercata più volte. Perché poco fa mi hai lasciata sola?
+[Character(name="char_333_sidero_1",name2="avg_482_pallas_1#5",focus=1)]
+[name="Sideroca"]  Non rigirare la frittata davanti al Dottore. Sei tu che camminavi guardandoti intorno, ti sei messa a chiacchierare con chiunque per conto tuo e poi, all'improvviso, sei sparita dal ponte.
+[Character(name="char_333_sidero_1",name2="avg_482_pallas_1#6",focus=2)]
+[name="Pallas"]  Naturalmente: non si deve mai rinunciare all'occasione di incontrare un guerriero!
+[name="Pallas"]  La vita scorre in fretta. Se con le parole si può arrivare al cuore degli altri, anche un legame nato da poche frasi è più bello del rimpianto per un'occasione perduta.
+[dialog]
+[Decision(options="(Ma cosa sta dicendo Pallas?);Mi sa che non state parlando della stessa cosa.;……",values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Character(name="char_333_sidero_1",name2="avg_482_pallas_1#6",focus=1)]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Sideroca"]  …Insomma, non so per quali vie traverse tu sia passata, ma visto che hai trovato il Dottore, adesso per favore porta a termine il tuo compito.
+[name="Sideroca"]  Ehm, le cose da fare. Primo: spiegare nel dettaglio al Dottore tutto quello che riguarda il tema di questa Gara a catena, cioè “La sapienza di Hymnoi”.
+[name="Sideroca"]  Secondo: proporre i candidati alla competizione e verificare se nel prossimo periodo hanno tempo per allenarsi e gareggiare…
+[Character(name="char_333_sidero_1",name2="avg_482_pallas_1#13",focus=2)]
+[name="Pallas"]  Povera, debole sacerdotessa Pallas. Un tempo eri prigioniera di una vita fatta di dogmi, e passavi le tue giornate nel tempio a seguire le regole alla lettera. E ora il destino ti costringerà di nuovo a vivere così?
+[Character(name="char_333_sidero_1",name2="avg_482_pallas_1#7",focus=2)]
+[name="Pallas"]  No, coraggiosa Pallas. Ribellati, abbi il coraggio di sfidare le più aride delle regole!
+[Character(name="char_333_sidero_1",name2="avg_482_pallas_1#7",focus=1)]
+[name="Sideroca"]  Somma… sacerdotessa, prima il dovere: per favore, di' qualcosa che io e il Dottore possiamo capire.
+[Character(name="char_333_sidero_1",name2="avg_482_pallas_1#7",focus=2)]
+[name="Pallas"]  Uuh… se le cose stanno così, non mi resta che rassegnarmi a questa vita ingrata.
+[Character(name="avg_482_pallas_1")]
+[name="Pallas"]  Dottore, se ha ancora dei dubbi su questa competizione, me li esponga tutti, la prego. Le mie parole si faranno spiriti alati e giungeranno alle sue orecchie, perché la sua saggezza non resti offuscata.
+[dialog]
+[Decision(options="Parlami piuttosto della Gara a catena.;Grazie.",values="1;2")]
+[Predicate(references="1;2")]
+[Character(name="avg_482_pallas_1")]
+[name="Pallas"]  Mh, da dove cominciare… Questa Gara di sicurezza a catena si svolge nella regione di Hymnoi, a Minos.
+[name="Pallas"]  Dopotutto, l'idea delle gare a catena è nata a Minos: approfittando della ricostruzione della base di addestramento militare di Hymnoi, si è potuto predisporre senza intoppi tutto il necessario per ospitare la gara.
+[name="Pallas"]  Ci sono premi in denaro e materiali generosi, e partecipando si diventa anche più forti. Ma soprattutto…
+[name="Pallas"]  È una competizione riservata alle organizzazioni commerciali, quindi non ci attirerà i sospetti di qualche ente governativo con secondi fini.
+[dialog]
+[Decision(options="…Davvero?",values="1")]
+[Predicate(references="1")]
+[Character(name="avg_482_pallas_1")]
+[name="Pallas"]  Non tema, Dottore, mente saggia e prudente. Le congiure non possono attecchire sulla terra di Minos: è una terra benedetta dagli eroi.
+[name="Pallas"]  Basta che lei vada a visitarla per comprendere quanto la gente di Minos veneri lo spirito agonistico, ben lontano dalle spietate lotte per il profitto.
+[name="Pallas"]  Per una Minos che sta tornando alla sua antica potenza, nulla è più importante che diffondere questo spirito nel mondo e rendere più salda la pace in mezzo al caos.
+[Character(name="char_333_sidero_1",name2="avg_482_pallas_1",focus=1)]
+[name="Sideroca"]  Tranne… Corinia.
+[Character(name="char_333_sidero_1",name2="avg_482_pallas_1",focus=2)]
+[name="Pallas"]  Certo, c'è sempre chi si piega alle lusinghe dei commerci.
+[name="Pallas"]  Ma tu, guerriera che con tanta risolutezza hai lasciato Corinia, non è forse qui, a Rhodes Island, che il tuo cuore puro trova il modo migliore per mostrarsi?
+[Character(name="char_333_sidero_1",name2="avg_482_pallas_1",focus=1)]
+[name="Sideroca"]  …Mh.
+[Character(name="avg_482_pallas_1")]
+[name="Pallas"]  Non c'è tempo da perdere. Mettiamoci all'opera, Dottore: abbiamo ancora molto da preparare.
+[name="Pallas"]  Che si tratti di organizzare e preparare il personale e le tattiche, o di revisionare e assegnare l'equipaggiamento, tutto va deciso prima della partenza.
+[dialog]
+[Decision(options="Pallas, secondo te quante possibilità di vittoria ha Rhodes Island?",values="1")]
+[Predicate(references="1")]
+[Character(name="avg_482_pallas_1#14")]
+[name="Pallas"]  Non c'è nulla da temere, Dottore.
+[name="Pallas"]  Davanti a lei c'è la sacerdotessa Pallas. Guidata dagli eroi, sono giunta a Rhodes Island, e in nome di Rhodes Island gareggerò—
+[name="Pallas"]  Conosco la forza di Rhodes Island. Noi, i guerrieri di Rhodes Island, andremo a prenderci tutto ciò che desideriamo.
+[name="Pallas"]  Le possibilità di vittoria… Dottore, quei numeri e quelle statistiche evanescenti non significano nulla.
+[name="Pallas"]  Se proprio vogliamo parlare di possibilità, il tesoro più prezioso per conquistare la vittoria saremo noi stessi.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Image]

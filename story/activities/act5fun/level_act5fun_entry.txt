@@ -1,0 +1,123 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[stopmusic]
+[Dialog]
+[Background(image="bg_black",screenadapt="coverall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=1)]
+Né alleato né nemico: c'è chi preferisce restare nel mezzo.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2,block=true)]
+[charslot]
+[Background(image="bg_wild_m",screenadapt="coverall")]
+[Delay(time=1)]
+[playMusic(intro="$farce_intro",key="$farce_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=0.5)]
+[PlaySound(key="$d_gen_walk_n")]
+[charslot(slot="m",name="avg_npc_208",duration=1.5)]
+[delay(time=2)]
+[name="Cannot"]Ci rivediamo, amico mio. Cosa vuoi comprare stavolta?
+[Dialog]
+[charslot(slot="m",name="avg_npc_208",focus="none")]
+[Decision(options="Vorrei la planimetria di un antico castello e un costume di scena.;Hai del repellente per Seaborn? Di quelli che basta uno spruzzo e scappano via.;Mi servirebbe una tavoletta cifrata elettronica, riutilizzabile e riscrivibile a piacere.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[charslot(slot="m",name="avg_npc_208")]
+[name="Cannot"]Tutto quello che cerchi, io ce l'ho.
+[name="Cannot"]Però, quanto al prezzo…
+[Dialog]
+[charslot(slot="m",name="avg_npc_208",focus="none")]
+[Decision(options="Ho prelevato tutti i risparmi dal Sistema di investimento lungimirante!", values="1")]
+[Predicate(references="1")]
+[Decision(options="999 lingotti di Originium!", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_npc_208")]
+[name="Cannot"]Oh, e come hai fatto…?
+[Dialog]
+[name="Cannot"]E va bene.
+[name="Cannot"]Ma purtroppo ci manca ancora un pochino…
+[Dialog]
+[PlaySound(key="$d_avg_clothmovement",channel="2")]
+[charslot(slot="m",posfrom="0,0",posto="10,0",duration=1,isblock=true)]
+[charslot(slot="m",posfrom="10,0",posto="0,0",duration=1,isblock=true)]
+[charslot(slot="m",name="avg_npc_208",focus="none")]
+Cannot spolvera il cartellino del prezzo, e stavolta lo leggi bene—
+Ognuno di questi articoli costa 1000 lingotti di Originium.
+[Dialog]
+[charslot(slot="m",name="avg_npc_208",focus="none")]
+[Decision(options="(Cercare di “prendere in prestito” la merce di Cannot)", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_npc_208")]
+[name="Cannot"]Oh, oggi non ne avrai l'occasione.
+[name="Cannot"]Guardati un po' intorno, amico mio.
+[charslot(slot="m",name="avg_npc_208",focus="none")]
+Ti guardi intorno e vedi un paesaggio come tanti, eppure l'istinto ti dice che in questo posto c'è qualcosa che non va…
+[Dialog]
+[charslot(slot="m",name="avg_npc_208",focus="none")]
+[Decision(options="Non ci sono caselle di schieramento?!;Dove sono finiti i miei punti schieramento?!", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_npc_208")]
+[name="Cannot"]Mi dispiace davvero, amico mio, ma la merce di oggi è troppo preziosa: ho dovuto prendere qualche precauzione in più.
+[Dialog]
+[charslot(slot="m",name="avg_npc_208",focus="none")]
+[Decision(options="Posso uscire a fare un'operazione e poi tornare?", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_npc_208")]
+[name="Cannot"]No.
+[Dialog]
+[charslot(slot="m",name="avg_npc_208",focus="none")]
+[Decision(options="……", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_npc_208")]
+[name="Cannot"]Non abbatterti e non arrabbiarti, amico mio: so benissimo come ti senti.
+[name="Cannot"]Quante volte, durante il tuo viaggio, hai dovuto voltare le spalle pieno di rimpianti per uno o due lingotti di Originium che ti mancavano.
+[name="Cannot"]E quante volte, con le tasche vuote, non hai resistito alla tentazione di venire da me a fare “shopping gratis”.
+[name="Cannot"]Lo capisco, e per questo non ti ho mai odiato. Anzi, provo una certa simpatia per quella tua mente sveglia e così pronta a cambiare idea.
+[Dialog]
+[charslot(slot="m",name="avg_npc_208",focus="none")]
+[Decision(options="Insomma, dove vuoi arrivare?", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_npc_208")]
+[name="Cannot"]Sono un mercante: vendo tutto ciò che la civiltà ha da offrire.
+[name="Cannot"]Compresi, naturalmente, i modi per aumentare le proprie ricchezze.
+[name="Cannot"]E ora permettimi di presentarti, con tutti gli onori, il corso tenuto da me in persona—
+[name="Cannot"]“Meglio di così non si può! La masterclass di investimenti di Terra”!
+[Dialog]
+[charslot(slot="m",name="avg_npc_208",focus="none")]
+[Decision(options="Ma che vaneggi?;Ti ha dato di volta il cervello?;(Occhi che brillano)", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[charslot(slot="m",name="avg_npc_208")]
+[name="Cannot"]Non 10000, non 5000, ma solo 999 lingotti di Originium! Lezioni individuali, guida passo passo, da principiante a esperto, per—
+[Dialog]
+[charslot(slot="m",name="avg_npc_208",focus="none")]
+[Decision(options="Comprarsi la Camera di Commercio Generale?;Trasformare Rhodes Island in una città mobile?;Armare una Flotta d'Oro e prendere il largo?", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[charslot(slot="m",name="avg_npc_208")]
+[name="Cannot"]—vincere a ogni scelta, fare centro a ogni investimento, raggiungere in un lampo la libertà finanziaria e nuotare nell'oro!
+[name="Cannot"]Allora, ti interessa?
+[Dialog]
+[charslot(slot="m",name="avg_npc_208",focus="none")]
+[Decision(options="Investire in cosa…?;Ma è così difficile scegliere?;Alla fine, quanto ci si guadagna?", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[charslot(slot="m",name="avg_npc_208")]
+[name="Cannot"]Se ti interessa, puoi cominciare con una lezione di prova. E niente paura, amico mio: non ci sono costi aggiuntivi.
+[name="Cannot"]Però dovrai porre fine a questo viaggio e venire via con me.
+[Dialog]
+[charslot(slot="m",name="avg_npc_208",focus="none")]
+[Decision(options="……", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_npc_208")]
+[name="Cannot"]Allora? Coglierai quest'occasione d'oro, di quelle che capitano una volta nella vita…
+[name="Cannot"]…o preferisci proseguire, lasciare alla fine del percorso i lingotti messi da parte con tanta fatica e tornare al punto di partenza a mani vuote?
+[Dialog]
+[charslot(slot="m",name="avg_npc_208",focus="none")]
+[Decision(options="Fammi pensare ancora.;Ho deciso!;……", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Dialog]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[stopmusic(fadetime=1)]
+[charslot]
+[Image]

@@ -1,0 +1,50 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[stopmusic]
+[Dialog]
+[Background(image="29_g6_mainstreet",screenadapt="coverall")]
+[Delay(time=1)]
+[playMusic(intro="$farce_intro",key="$farce_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=1)]
+Otto giorni dopo
+Columbia
+[Dialog]
+[PlaySound(key="$d_gen_walk_n")]
+[charslot(slot="m",name="avg_npc_208",duration=1.5)]
+[delay(time=2)]
+[name="Cannot"]Da te non mi aspettavo di meno, Dottore. Alla gente comune servono almeno otto mesi per finire il corso base.
+[Dialog]
+[charslot(slot="m",name="avg_npc_208",focus="none")]
+[Decision(options="Quindi i lingotti che mi hai fatto pagare erano i soldi del vitto per otto giorni?;Se non l'avessi presa così alla larga, una roba del genere l'avrei imparata in otto minuti.;Hai finito con le lezioni? Quand'è che faccio il colpaccio?", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[charslot(slot="m",name="avg_npc_208")]
+[name="Cannot"]Lo so che hai una gran fretta di fare fortuna, amico mio.
+[name="Cannot"]E allora passiamo subito alla pratica.
+[name="Cannot"]Questo è il Centro Lotte di Borgo Erbaverde.
+[name="Cannot"]Qui si radunano squadre a non finire, che si danno battaglia all'ultimo sangue per il titolo di campione della Lega.
+[Dialog]
+[charslot(slot="m",name="avg_npc_208",focus="none")]
+[Decision(options="Tutto qui, dopo tanto parlare?;Ma non è il torneo dei cavalieri di Kazimierz?;Mi hai preso per un pollo? Ridammi i miei lingotti!", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[charslot(slot="m",name="avg_npc_208")]
+[name="Cannot"]Qui le gare non hanno tutte quelle regole e regolette, amico mio.
+[name="Cannot"]Niente sponsor, nessun requisito per iscriversi: basta rispettare il regolamento del torneo, e puoi salire sul ring anche portandoti dietro i vicini di casa.
+[Dialog]
+[charslot(slot="m",name="avg_npc_208",focus="none")]
+[Decision(options="Posso portare i miei operatori.;Quindi dobbiamo scendere in campo noi?;Dirigere una battaglia? È il mio mestiere.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[charslot(slot="m",name="avg_npc_208")]
+[name="Cannot"]No, no, no, amico mio: non facciamo fatiche che non ripagano.
+[name="Cannot"]Altro che scendere in campo: investire sulle squadre è la scelta per eccellenza.
+[name="Cannot"]Ogni vittoria ci porterà un lauto guadagno.
+[name="Cannot"]I campioni cambiano sempre, ma se abbiamo l'occhio lungo, i vincitori resteremo noi, per sempre.
+[name="Cannot"]E con la vittoria arriveranno ricchezze senza fine.
+[name="Cannot"]Questo è il commercio, questo è l'investimento!
+[name="Cannot"]Te la senti di dare inizio alla tua era?
+[Dialog]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[stopmusic(fadetime=1)]
+[charslot]
+[Image]

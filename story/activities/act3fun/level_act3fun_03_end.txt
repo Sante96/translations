@@ -1,0 +1,102 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_rhodesroom",screenadapt="coverall")]
+[playMusic(intro="$farce_intro", key="$farce_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="char_007_closre_1")]
+[name="Closure"]   Finito, Dottore. Non restare lì con lo sguardo perso: com'è andata la prova?
+[Character(name="avg_npc_380_1")]
+[name="Conviction"]   Il colpo dev'essere stato fortissimo per questa persona: le serve un momento per calmarsi.
+[dialog]
+[character]
+[delay(time=1)]
+[Decision(options="Ho buttato via il mio tempo?;……;Strano, ho quasi voglia di fare un'altra partita.",values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Character(name="avg_npc_380_1")]
+[name="Conviction"]   Percepisco in te un certo smarrimento.
+[Character(name="avg_npc_380_1")]
+[name="Conviction"]   Come previsto, con il tuo senso artistico e il tuo gusto, non si possono nutrire grandi aspettative.
+[Character(name="avg_npc_380_1")]
+[name="Conviction"]   Se hai dei dubbi, parla: la qui presente Maestra saprà darti tutte le risposte.
+[dialog]
+[character]
+[Decision(options="Dove si vede che “l'Arte è eterna! La Giustizia è eterna!”?;Che fine hanno fatto la “difficoltà calibrata” e il “bilanciamento perfetto”?;Dove sono la grafica splendida e i personaggi realistici?",values="1;2;3")]
+[Predicate(references="1")]
+[Character(name="avg_npc_380_1")]
+[name="Conviction"]   Tu che comandi le operazioni di Rhodes Island: come può mancarti così il comprendonio?!
+[Character(name="avg_npc_380_1")]
+[name="Conviction"]   La mia figura è comparsa nel gioco, sì o no?
+[dialog]
+[character]
+[Decision(options="……",values="4")]
+[Predicate(references="4")]
+[Character(name="avg_npc_380_1")]
+[name="Conviction"]   Io, la Maestra Conviction, erede, custode e portavoce dell'“Arte” e della “Giustizia”, compaio nel gioco e devo essere protetta, non posso cadere. Cosa significa?
+[Character(name="avg_npc_380_1")]
+[name="Conviction"]   Significa che l'Arte e la Giustizia non cadranno mai!
+[Predicate(references="2")]
+[Character(name="avg_npc_380_1")]
+[name="Conviction"]   C'è qualche problema?
+[Character(name="char_007_closre_1#2")]
+[name="Closure"]   Dottore, non puoi pensare che la curva di difficoltà abbia dei problemi solo perché io sono sempre in cima alla classifica!
+[Character(name="char_007_closre_1#5")]
+[name="Closure"]   Ehehe, del resto sono la sviluppatrice, è normale che conosca meglio di tutti come si gioca a “Fortezza dei proiettili impazziti”!
+[Character(name="avg_npc_380_1")]
+[name="Conviction"]   Invece di sospettare di Closure, chi comanda le operazioni di Rhodes Island farebbe meglio a riflettere sulle proprie abilità di gioco!
+[Character(name="avg_npc_380_1")]
+[name="Conviction"]   Ti condannerei qui e subito!
+[Predicate(references="3")]
+[Character(name="avg_npc_380_1")]
+[name="Conviction"]   Non te l'avevo detto? Abbiamo chiesto alla signorina Dusk di fornire riferimenti artistici per gli scenari del gioco.
+[Character(name="avg_npc_380_1")]
+[name="Conviction"]   Ma per ora non ha ancora accettato.
+[Character(name="avg_npc_380_1")]
+[name="Conviction"]   Prima o poi accetterà: è una persona che ama l'arte, lo vedo.
+[Predicate(references="4;2;3")]
+[Character(name="char_007_closre_1#2")]
+[name="Closure"]   Dottore, “Fortezza dei proiettili impazziti! Adunata dei soldati di Rhodes” per ora è solo una versione di prova: dopo questo giro di test abbiamo in programma altre ottimizzazioni.
+[Character(name="char_007_closre_1#5")]
+[name="Closure"]   Quindi, Dottore, qualunque idea tu abbia, puoi dircela. Per noi è importantissimo.
+[dialog]
+[character]
+[Decision(options="Ho del lavoro da finire, ti mando le mie impressioni più tardi. (Su di giri);Ho del lavoro da finire, ti mando le mie impressioni più tardi. (Con freddezza)",values="1;2")]
+[Predicate(references="1;2")]
+[Character(name="avg_npc_380_1")]
+[name="Conviction"]   Allora per oggi torna pure, stasera passerò da te. Ormai fai parte della mia squadra, e migliorare il senso estetico dei propri compagni è più che necessario.
+[Character(name="avg_npc_380_1")]
+[name="Conviction"]   Non capire l'arte è un peccato!
+[Dialog]
+[Delay(time=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[character]
+[delay(time=1)]
+[Background(image="bg_corridor",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="char_134_ifrit_5#4",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Ifrit"]   Ah… Dottore!
+[name="Ifrit"]  Anche te ha chiamato la sorellona Closure per provare il nuovo gioco?
+[Character(name="char_134_ifrit_5#10")]
+[name="Ifrit"]  L'hai già provato, Dottore? Come si chiama questo gioco?
+[dialog]
+[character]
+[Decision(options="Soldati impazziti… o come si chiamava.;Rhodes… qualcosa… fortezza.;…Insalata dei soldati, o una roba così.",values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Character(name="char_134_ifrit_5#9")]
+[name="Ifrit"]   …
+[name="Ifrit"]   Beh, intanto provo…
+[dialog]
+[character(fadetime=1,block=true)]
+[delay(time=2)]
+[name="Voce di Closure dalla stanza"]   Eccoti! Congratulazioni, sei la giocatrice numero cinquantatré di “Fortezza dei proiettili impazziti! Adunata dei soldati di Rhodes”, operatrice Ifrit.
+[name="Voce di Conviction dalla stanza"]   Prima che tu cominci ufficialmente il test, in qualità di game designer capo e consulente artistica di “Fortezza dei proiettili impazziti! Adunata dei soldati di Rhodes”, devo illustrarti la filosofia di design e i punti di forza di questo gioco!
+[dialog]
+[Decision(options="Forza, Ifrit.",values="1")]
+[Predicate(references="1")]
+[Dialog]
+[Character]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Image]
