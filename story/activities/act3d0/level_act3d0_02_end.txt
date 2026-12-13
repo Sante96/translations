@@ -1,0 +1,39 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第四关（后）
+[Dialog]
+[Delay(time=1)]
+[PlayMusic(intro="$fesmetal_intro", key="$fesmetal_loop", volume=0.8, crossfade=1.5)]
+[Background(image="bg_sunnytown_2",screenadapt="coverall", fadetime=1,block=true)]
+[Character(name="char_348_ceylon_4#7")]
+[name="Ceylon"]   Presto! Dottore! Andiamo verso la spiaggia!
+[name="Ceylon"]   Sulla spiaggia c'è una marea di turisti: se ci mescoliamo alla folla non riusciranno a starci dietro!
+[Character(name="avg_npc_020")]
+[name="Guardia del corpo"]   Fermi!
+[Character(name="char_348_ceylon_4#7")]
+[name="Ceylon"]   Ma figurati!
+[PlaySound(key="$d_gen_soldiersrun",volume=0.5)]
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Character]
+[Blocker(a=0, fadetime=1, block=false)]
+[Character(name="char_340_shwaz_2#2",fadetime=1,block=true)]
+[Delay(time=1)]
+[name="Schwarz"]   …
+[Decision(options="Eh? Tu sei…",values="1")]
+[Predicate(references="1")]
+[Character(name="char_340_shwaz_2#2",name2="char_348_ceylon_4#4",focus=2)]
+[name="Ceylon"]   Schwarz! Meno male, finalmente sei arrivata!
+[name="Ceylon"]   Per fortuna ci sei tu. Che cosa è preso a Cronin?!
+[name="Ceylon"]   Dottore, lei è quella di cui ti parlavo prima…
+[Character(name="char_340_shwaz_2#2",name2="char_348_ceylon_4#4",focus=1)]
+[name="Schwarz"]   Signorina, il signor Doykos non è in città. Deve dare retta a Cronin.
+[Character(name="char_340_shwaz_2#2",name2="char_348_ceylon_4#8",focus=2)]
+[name="Ceylon"]   Schwarz? Che stai dicendo?
+[Character(name="char_340_shwaz_2#2",name2="char_348_ceylon_4#8",focus=1)]
+[name="Schwarz"]   Torni subito con me da Cronin, e consegniamogli questa gente.
+[name="Schwarz"]   Non voglio usare le maniere forti con la signorina.
+[Character(name="char_340_shwaz_2#2",name2="char_348_ceylon_4#8",focus=2)]
+[name="Ceylon"]   …Schwarz?
+[Delay(time=0.3)]
+[Dialog]
+[Blocker(block=true)]
+[Image]

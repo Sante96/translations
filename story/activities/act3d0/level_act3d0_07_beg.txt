@@ -1,0 +1,61 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第六关（后）
+[Background]
+[PlayMusic(intro="$fesmetal_intro", key="$fesmetal_loop", volume=0.8, crossfade=1.5)]
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.7, block=true)]
+[Character]
+[Background(image="bg_Festival_2",screenadapt="coverall")]
+[Blocker(a=0, fadetime=0.7, block=true)]
+[Character(name="avg_npc_020")]
+[name="Addetto"]   Cos'è successo? Pronto?
+[Character(name="avg_npc_020",name2="npc_2004_Alty",focus=2)]
+[name="Alty"]    Ehi, è successo qualcosa? C'è qualche problema là fuori?
+[Character(name="avg_npc_020",name2="npc_2004_Alty",focus=1)]
+[name="Addetto"]   Non si preoccupi, per ora non c'è niente di anomalo. Da questa parte, prego.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.7, block=true)]
+[Blocker(a=0, fadetime=0.7, block=true)]
+[Character(name="avg_npc_020")]
+[name="Addetto"]   Ospiti in posizione, 2 minuti e 30 secondi all'ingresso sul palco.
+[name="Addetto"]   Presto! Sistemate la faccenda là fuori.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.7, block=true)]
+[Blocker(a=0, fadetime=0.7, block=true)]
+[Character(name="avg_npc_023_2#2")]
+[name="Cronin"]   Arrivati a questo punto, Herman, non hai più nessuna autorità!
+[name="Cronin"]   Questi sono gli uomini che ho tirato su in questi anni: solo loro sanno cosa vuol dire guadagnarsi col sudore la ricompensa e una bella vita!
+[name="Cronin"]   Oggi è il culmine del festival, e io me ne andrò da qui con tutti i guadagni che mi spettano dopo tanti anni.
+[name="Cronin"]   Tu sei ancora all'oscuro di tutto, vero?
+[name="Cronin"]   Te lo dirò adesso, per pura bontà d'animo: i dati della stazione di monitoraggio che avete visto sono falsi, e tra poco il vulcano si risveglierà del tutto.
+[name="Cronin"]   L'Originium si diffonderà con l'eruzione, e almeno metà della città non sfuggirà alla distruzione!
+[name="Cronin"]   E io non perderò niente: quando la catastrofe sarà finita, tornerò qui a estrarre.
+[name="Cronin"]   Siesta è davvero la mia miniera d'oro! Anch'io la amo profondamente, Herman!
+[Character(name="avg_npc_024")]
+[name="Herman"]  Come osi dire una cosa simile!
+[Character(name="avg_npc_023_2#2")]
+[name="Cronin"]   Sono il Messaggero delle Catastrofi di questa città: certo che oso.
+[name="Cronin"]   E qui vi schiaccerò, e starete a guardare, impotenti, mentre Siesta diventa un cumulo di macerie!
+[name="Cronin"]   E naturalmente alla fine morirete nella gloriosa eruzione del vulcano di Siesta. A parte me, nessuno porterà questi segreti fuori di qui.
+[Decision(options="Le sue ambizioni finiscono qui.;Se lo sogna!;Sta sottovalutando un po' troppo Rhodes Island.",values="1;2;3")]
+[Predicate(references="1;2;3")]
+[name="Cronin"]   …Rho. Des. Island.
+[Character(name="avg_npc_024")]
+[name="Herman"]   Mi hai davvero deluso, Cronin.
+[Character(name="avg_npc_024",name2="avg_npc_023_2#2",focus=2)]
+[name="Cronin"]   Deluso? Dici deluso? Il deluso sono io!
+[name="Cronin"]   Non dimenticherò mai i giorni in cui avevo perso la casa e dovevo dormire nei bidoni della spazzatura per ripararmi da vento e pioggia!
+[name="Cronin"]   La ricchezza è la chiave di una vita nuova: l'ho capito fin da allora! E tu? Usi i soldi che abbiamo sudato per aiutare quella spazzatura di infetti?!
+[name="Cronin"]   Vuoi seppellire il valore inestimabile di Siesta sotto la tua ipocrisia?!
+[Character(name="avg_npc_024",name2="avg_npc_023_2#2",focus=1)]
+[name="Herman"]   Guardati bene, Cronin.
+[name="Herman"]   E poi va' a riflettere in prigione su quello che hai visto!
+[Dialog]
+[Character]
+[CameraShake(duration=2, xstrength=8, ystrength=8, vibrato=30, randomness=90, fadeout=true, block=false)]
+[playsound(key="$fireworks", volume=0.8)]
+[Delay(time=0.6)]
+[Dialog]
+[Blocker(fadetime=3,block=true)]
+[Image]

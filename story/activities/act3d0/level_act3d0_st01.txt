@@ -1,0 +1,423 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第一关（前）
+[Dialog]
+[Delay(time=1)]
+[PlayMusic(intro="$mist_intro", key="$mist_loop", volume=0.8,crossfade=1)]
+[name="？？？"]   I dati dei campioni della stazione di monitoraggio del vulcano sono arrivati. Li controlli, per favore.
+[name="Voce di donna"]   Dimmi direttamente il risultato.
+[Image(image="ac3_report",screenadapt="coverall",x=0, y=0, xScale=1, yScale=1, fadetime=4)]
+[name="？？？"]   Quelli della stazione dicono che la temperatura dei campioni non ha ancora superato la massima di quest'anno.
+[name="？？？"]   Ed è parecchio più bassa dei picchi degli ultimi tre anni. Anche le emissioni di vapore sono nella norma.
+[name="？？？"]   Quindi…
+[name="Voce di donna"]   Quindi?
+[name="？？？"]   Quindi la stazione ritiene che il vulcano non presenti alcuna anomalia e ha respinto di nuovo la sua richiesta di diramare un avviso. E anche il sindaco…
+[CameraShake(duration=2, xstrength=14, ystrength=6, vibrato=30, randomness=60, fadeout=true, block=false)]
+[name="Voce di donna"]   Ma stiamo scherzando?!
+[name="Voce di donna"]   Il mio metodo sarà anche un po' rudimentale, ma i campioni che ho in mano hanno chiaramente qualcosa che non va.
+[name="Voce di donna"]   Già l'anno scorso, in questo periodo, la situazione del vulcano era pericolosa!
+[name="Voce di donna"]   Eppure non hanno preparato nessun avviso, nemmeno una notizia! Niente di niente!!
+[name="？？？"]   Signorina Ceylon, si c-calmi, per favore.
+[name="？？？"]   Se la stazione di monitoraggio dice che non c'è nessuna anomalia, qualunque cosa facciamo nessuno ci crederà.
+[Image(fadetime=2)]
+[name="Ceylon"]   …Scusa.
+[name="Ceylon"]   I dati dei campioni della stazione sono affidabili?
+[name="？？？"]   A dire il vero, il municipio di Siesta non ha mai dato molta importanza a queste cose. Forse gli strumenti di rilevazione hanno davvero qualche problema.
+[name="Ceylon"]   E così si finirebbe per nascondere che il vulcano potrebbe comportarsi in modo anomalo.
+[name="？？？"]   Allora, cosa pensa di fare adesso?
+[name="Ceylon"]   Quello che sta succedendo non si spiega con le conoscenze che ho studiato. Se non possiamo avere un rapporto corretto da chi lavora negli enti preposti, dovremo contare su qualcuno da fuori.
+[stopmusic(fadetime=2)]
+[name="Ceylon"]   Per ora la situazione è ancora stabile, abbiamo tempo. Riusciremo a trovare qualche esperto tra tutti questi turisti, se ci mettiamo un po' d'impegno?
+[name="Ceylon"]   Non possiamo sperare troppo di trovare la persona giusta, e tantomeno aspettarci che arrivi a una conclusione, ma è la nostra ultima possibilità…
+[name="Ceylon"]   Sono già tanti i turisti arrivati a Siesta proprio in questo periodo.
+[name="Ceylon"]   Del resto, il Festival dell'Ossidiana sta per cominciare. Se non ci muoviamo adesso, sarà troppo tardi.
+[Image(image="ac3_title1", fadetime=3,block=true)]
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[Image]
+[PlayMusic(intro="$m_dia_street_intro", key="$m_dia_street_loop", volume=0.8, crossfade=1.5)]
+[name=""]   10:10 A.M.  Meteo/Sereno
+[name=""]   Siesta
+[Blocker(a=0, fadetime=2, block=false)]
+[Image(image="ac3_title2", fadetime=2)]
+[largebg(imagegroup="bg_beach_1/bg_beach_2", solidwidth="920/920", solidheight=720,x=-180)]
+[largebgtween(xFrom=-180,xTo=-720,  duration=25, ease="1", block=false)]
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[name="Annuncio"]   Gentili visitatori, buongiorno e benvenuti nella città di Siesta durante l'annuale Festival dell'Ossidiana.
+[name="Annuncio"]   Avete scelto la nostra Siesta per una vacanza al fresco, e la città non vi deluderà di certo!
+[name="Annuncio"]   Qui il caldo si trasforma in entusiasmo travolgente: dimenticherete ogni dispiacere e ogni fatica, e vi lascerete inebriare dal fascino della città di Siesta!
+[name="Annuncio"]   E quest'anno Siesta non offre solo mare cristallino, cielo azzurro, sole e spiagge, ma anche il grandioso Festival dell'Ossidiana!
+[name="Annuncio"]   Nei quindici giorni del Festival dell'Ossidiana, oltre a cibo e divertimento e a tutte le attività di intrattenimento aperte giorno e notte, c'è il nostro grandioso festival musicale che coinvolge tutta la città!
+[name="Annuncio"]   Abbiamo invitato come ospiti speciali i big della musica da ogni dove, per regalarvi la festa musicale più infuocata di sempre!
+[name="Annuncio"]   Per tutta la durata del festival abbiamo preparato apposta per voi strutture e attività gratuite, da godervi come più vi piace!
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.6, block=true)]
+[Image]
+[Character]
+[largebg]
+[Blocker(a=0, fadetime=0.6, block=false)]
+[Background(image="bg_sunnytown_2",x=-80, y=0, xScale=1.1, yScale=1.1,block=true)]
+[BackgroundTween(image="bg_sunnytown_2", xFrom=-80, yFrom=0, xTo=20, yTo=0,duration=15)]
+[name="Annuncio"]   In piazza Civica, i protagonisti assoluti sono il “Rock Party” e la birra di produzione locale di Siesta, a volontà!
+[name="Annuncio"]   Lasciatevi andare e scatenatevi a ritmo di batteria.
+[dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[Background]
+[Blocker(a=0, fadetime=0.6, block=false)]
+[Dialog]
+[Background(image="bg_sunnytown_1",x=80, y=0, xScale=1.1, yScale=1.1,block=true)]
+[BackgroundTween(image="bg_sunnytown_1", xFrom=80, yFrom=0, xTo=-20, yTo=0,duration=15)]
+[name="Annuncio"]   Cercate qualcosa di più melodioso? Andate nella piazza davanti all'hotel Herman, sulla Seconda Avenue: lì c'è il paradiso del jazz.
+[name="Annuncio"]   Niente limiti, niente regole: basta volerlo e sarete dei nostri!
+[dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[Background]
+[Blocker(a=0, fadetime=0.6, block=false)]
+[Dialog]
+[Background(image="bg_Festival_1",x=-80, y=0, xScale=1.1, yScale=1.1,block=true)]
+[BackgroundTween(image="bg_Festival_1", xFrom=-80, yFrom=0, xTo=20, yTo=0,duration=15)]
+[name="Annuncio"]   Il luna park Garrison, ai piedi del vulcano a est della città, oltre a restare aperto gratis 24 ore su 24, ospita il palco musicale più grande della città.
+[name="Annuncio"]   Oltre agli spettacoli fissi di ogni giorno, accogliamo anche tanti ospiti a sorpresa: se amate la cultura rap, è un appuntamento da non perdere assolutamente.
+[name="Annuncio"]   E non è tutto: tanti altri spettacoli, insieme alle nostre varie attività, vi aspettano in tutta la città.
+[name="Annuncio"]   Rivolgetevi al personale STAFF presente ai posti di controllo degli incroci per ritirare la speciale mappa cittadina del Festival dell'Ossidiana.
+[name="Annuncio"]   Vi abbiamo segnato i luoghi e gli orari di tutti gli spettacoli in città durante il festival, così potrete pianificare in anticipo percorsi e itinerari.
+[name="Annuncio"]   Mentre vi divertite, fate attenzione anche al tempo.
+[name="Annuncio"]   Oggi la temperatura raggiunge i 36 gradi: è il giorno più caldo dall'inizio dell'estate. Quando uscite, proteggetevi dal sole ed evitate i colpi di calore.
+[name="Annuncio"]   Buon divertimento a tutti!
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Background(image="bg_sunnytown_1",screenadapt="coverall",block=true)]
+[Blocker(a=0, fadetime=2, block=true)]
+[Dialog]
+[Character(name="char_002_amiya_1#2",fadetime=1,block=true)]
+[Delay(time=1)]
+[name="Amiya"]   Non per niente Siesta è una città dedicata al turismo e alle vacanze: c'è un'atmosfera elettrizzante.
+[Decision(options="Non pensavo ci fosse tanta animazione.;Addirittura un evento così grande.",values="1;2")]
+[Predicate(references="1;2")]
+[name="Amiya"]   Nemmeno io!
+[name="Amiya"]   Prima di venire nessuno di noi immaginava che fosse un posto così speciale. Pensavamo fosse una normale cittadina di mare.
+[name="Amiya"]   Dobbiamo ringraziare la dottoressa Kal'tsit, che ce l'ha consigliata.
+[Dialog]
+[Blocker(a=1, initr=2, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(screenadapt="coverall", image="bg_ri_1")]
+[Character(fadetime=0)]
+[cameraEffect(effect="Grayscale", keep=true, amount=1, fadetime=0)]
+[Blocker(a=0, fadetime=1, block=true)]
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]   …Quel posto non mi interessa granché. Andateci voi.
+[Character(name="char_017_homura_3#1")]
+[name="Blaze"]   Aspettatemi! Voglio venire anch'io.
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]   Ferma lì. Non sei ancora guarita, non puoi andare.
+[Dialog]
+[Blocker(a=1, initr=2, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_sunnytown_1",screenadapt="coverall",block=true)]
+[Character(fadetime=0)]
+[cameraEffect(effect="Grayscale", keep=true, amount=0, fadetime=0)]
+[Blocker(a=0, fadetime=1, block=true)]
+[Decision(options="Nemmeno a me dispiacciono posti come questo.;Davvero un consiglio entusiasta.",values="1;2")]
+[Predicate(references="1;2")]
+[Character(name="char_002_amiya_1#10")]
+[name="Amiya"]   Se ti piace qui, Dottore, tanto meglio.
+[name="Amiya"]   In questo periodo sono successe troppe cose, è stata dura anche per te, Dottore.
+[name="Amiya"]   Stavolta sono venuti anche tanti operatori di Rhodes Island: approfittiamone per rilassarci un po'.
+[Dialog]
+[Blocker(a=1, initr=2, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Blocker(a=0, fadetime=2, block=true)]
+[Character(name="char_002_amiya_1#6")]
+[name="Amiya"]   Ah, Dottore, guarda là, c'è qualcuno che suona il pianoforte all'aperto.
+[name="Amiya"]   Là c'è chi suona la chitarra, e anche il violino, wow, e c'è pure chi balla…
+[name="Amiya"]   Mi ricorda i giorni in cui mi esercitavo a suonare tutti i giorni.
+[Character(name="char_002_amiya_1#2")]
+[name="Amiya"]   L'atmosfera di tutta la strada è completamente diversa da quella della spiaggia di prima.
+[name="Amiya"]   È la prima volta che vedo così tanta gente a cui piace suonare. Viene proprio voglia di unirsi a loro.
+[Decision(options="Amiya, hai portato il violino?",values="1")]
+[Predicate(references="1")]
+[Character(name="char_002_amiya_1#2")]
+[name="Amiya"]   Ah, no, no, non intendevo questo. Non volevo dire che mi unirei a loro!
+[name="Amiya"]   Per tornare al livello di prima, probabilmente dovrei ricominciare a esercitarmi.
+[Decision(options="Ma già adesso non hai niente da invidiare a loro, Amiya.",values="1")]
+[Predicate(references="1")]
+[Character(name="char_002_amiya_1#10")]
+[name="Amiya"]   M-ma no, figurati!
+[name="Amiya"]   Però sono felicissima che tu lo dica, Dottore.
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Blocker(a=0, fadetime=2, block=true)]
+[Character(name="char_002_amiya_1#2")]
+[name="Amiya"]   Eh? Sora?
+[Character(name="char_101_sora_summer")]
+[name="Sora"]   Ah, Dottore, Amiya, buongiorno! Non pensavo che veniste anche voi sulla Seconda Avenue!
+[Character(name="char_101_sora_summer",name2="char_002_amiya_1#2",focus=2)]
+[name="Amiya"]   Buongiorno. Non pensavo che anche a te piacesse la via del jazz, Sora.
+[name="Amiya"]   Pensavo preferissi la musica più metropolitana.
+[Character(name="char_101_sora_summer",name2="char_002_amiya_1#2",focus=1)]
+[name="Sora"]   Quando si parla di musica, di qualunque genere, sono un'esperta!
+[name="Sora"]   …In realtà volevo andare a vedere anche altri posti, ma ieri sera il live vicino all'albergo era così rumoroso che non sono riuscita a dormire nemmeno con le finestre chiuse e i tappi nelle orecchie.
+[name="Sora"]   Sentire musica di giorno è bello, ma se continua a fare baccano anche di notte diventa un po' pesante.
+[name="Sora"]   E siccome ieri ci siamo scatenati troppo, stamattina mi tocca riposarmi un po' qui.
+[Character(name="char_101_sora_summer",name2="char_002_amiya_1#2",focus=2)]
+[name="Amiya"]   Del resto è il periodo del festival musicale: è la prova che c'è un sacco di vita.
+[Character(name="char_101_sora_summer",name2="char_002_amiya_1#2",focus=1)]
+[name="Sora"]   Ahah, non ci si può fare niente. Molti di noi non avevano mai visto il mare.
+[name="Sora"]   Stamattina presto, per esempio, Ifrit si è precipitata fuori di nuovo gridando “Mare, arrivo!”, e chissà dov'è finita adesso.
+[Character(name="char_101_sora_summer",name2="char_002_amiya_1#10",focus=2)]
+[name="Amiya"]   Ahah, è proprio da lei.
+[name="Amiya"]   Anche se, a quanto pare, in senso stretto questo mare è solo un enorme lago…
+[Character(name="char_101_sora_summer",name2="char_002_amiya_1#10",focus=1)]
+[name="Sora"]   Se c'è l'acqua e c'è la spiaggia, è mare~ 
+[name="Sora"]   Prima mi riprendo un po' qui per la mattinata, e poi da mezzogiorno a sera nemmeno un'eruzione vulcanica potrà impedirmi di divertirmi come si deve!
+[Character(name="char_101_sora_summer",name2="char_002_amiya_1#10",focus=2)]
+[name="Amiya"]   Ahah, non per niente sei Sora. Allora noi andiamo.
+[Character(name="char_101_sora_summer",name2="char_002_amiya_1#2",focus=1)]
+[name="Sora"]   Va bene~ Divertitevi anche voi, Amiya e Dottore!
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Background(image="bg_sunnytown_2",screenadapt="coverall")]
+[Blocker(a=0, fadetime=2, block=false)]
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[name="Annuncio"]   Sono le 11: avete trascorso tutti una mattinata perfetta?
+[name="Annuncio"]   Dopo una piacevole colazione alla maniera di Siesta, il pomeriggio è ormai alle porte. 
+[name="Annuncio"]   Oggi abbiamo invitato il signor Cronin, assistente del sindaco della città di Siesta e Messaggero delle Catastrofi della città, a parlarci di Siesta e del vulcano di Siesta.
+[dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Character(fadetime=0)]
+[Image(image="bg_island",screenadapt="coverall", fadetime=0)]
+[Blocker(a=0, fadetime=3, block=false)]
+[ImageTween(screenadapt="coverall", xScaleFrom=1, yScaleFrom=1, xScaleTo=1.1, yScaleTo=1.1, duration=15, block=false)]
+[name="Cronin"]   Benvenuti a tutti nella città di Siesta.
+[name="Cronin"]   Qui troverete monti verdi e acque limpide, sole e brezza fresca, e i nostri calorosi cittadini di Siesta.
+[name="Cronin"]   Ed è proprio grazie a questo ambiente naturale perfetto, così raro, che Siesta si impegna a diventare la migliore meta turistica e a regalarvi la migliore vacanza estiva.
+[name="Annuncio"]    E a questo proposito non possiamo non parlare del nostro vulcano di Siesta. Molti turisti che non conoscono i vulcani potrebbero avere qualche dubbio: può spiegarci qualcosa?
+[name="Cronin"]   Certo. Non dovete preoccuparvi. A differenza dei vulcani come ve li immaginate, il vulcano di Siesta non è così misterioso e pericoloso: è nostro amico.
+[name="Cronin"]   Ve lo garantisco nella mia veste di Messaggero delle Catastrofi, potete stare tranquilli.
+[name="Cronin"]   Come senz'altro sapete, la città di Siesta non avrebbe mai potuto svilupparsi senza il suo vulcano.
+[name="Cronin"]   Non dimenticate la Catastrofe che anni fa ha sfiorato Siesta: è proprio grazie alla protezione del vulcano che Siesta non è stata toccata.
+[name="Annuncio"]    A proposito, Siesta ha anche un'altra cosa davvero speciale: l'ossidiana. 
+[name="Annuncio"]    Si ritiene che l'ossidiana abbia la proprietà di frenare l'oripatia, ed è per questo che negli ultimi anni va molto di moda.
+[name="Cronin"]   Esatto. Il numero così basso di infetti da oripatia nella città di Siesta ne è l'esempio migliore.
+[name="Cronin"]   Magari avrete sentito voci dall'esterno, le cosiddette teorie scientifiche, ma in ogni caso la situazione della città di Siesta è la prova migliore.
+[name="Cronin"]   Purtroppo, per vari motivi, l'estrazione dell'ossidiana danneggia l'ambiente naturale del vulcano, e il municipio ne ha vietato l'estrazione.
+[name="Cronin"]   Tuttavia il commercio dell'ossidiana resta consentito, quindi, se vi interessano gli oggetti in ossidiana, tenete d'occhio l'andamento del mercato.
+[dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.6, block=true)]
+[Image(fadetime=0)]
+[Blocker(a=0, fadetime=0.6, block=true)]
+[name="Annuncio"]    Per tutto il Festival dell'Ossidiana allestiremo in vari punti della città dei negozietti di souvenir e guide agli acquisti, dove potrete scegliere liberamente.
+[name="Cronin"]   Il vulcano ha fatto a Siesta questi doni, e noi li condividiamo con tutti voi. Speriamo che vi godiate il festival con il sorriso.
+[name="Annuncio"]   Allora ci risentiamo più tardi, grazie al signor Cronin.
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Dialog]
+[Image(fadetime=0)]
+[Blocker(a=0, fadetime=1, block=true)]
+[Character(name="char_002_amiya_1#1",fadetime=1,block=true)]
+[Delay(time=1)]
+[name="Amiya"]   L'ossidiana che frena l'oripatia? Non ne ho mai sentito parlare.
+[name="Amiya"]   E quel Messaggero delle Catastrofi… il tono che ha usato parlando di scienza mi ha messo proprio a disagio…
+[Decision(options="Sarebbe bello se l'oripatia si potesse prevenire così facilmente.;Le città turistiche hanno sempre un modo tutto loro per aumentare gli incassi.",values="1;2")]
+[Predicate(references="1;2")]
+[Character(name="char_002_amiya_1#1")]
+[name="Amiya"]   In posti così fuori mano c'è ancora tanta gente che sa poco o niente dell'Originium e delle Catastrofi.
+[name="Amiya"]   Non so se sia una fortuna o se faccia pena.
+[dialog]
+[Character]
+[Character(name="char_145_prove_1",name2="char_166_skfire_3#2",focus=2,fadetime=1,block=true)]
+[delay(time=1)]
+[name="Skyfire"]      L'ignoranza fa pena, è ovvio!
+[Character(name="char_002_amiya_1#2")]
+[name="Amiya"]   Skyfire, Provence! Buongiorno!
+[Character(name="char_145_prove_1",name2="char_166_skfire_3#2",focus=1)]
+[name="Provence"]      Amiya, Dottore, buongiorno.
+[name="Provence"]      Che coincidenza. A giudicare dalla direzione, state andando in spiaggia, Dottore?
+[Character(name="char_002_amiya_1#2")]
+[name="Amiya"]   Ci stiamo solo guardando un po' intorno. E voi, Provence e Skyfire?
+[Character(name="char_145_prove_1",name2="char_166_skfire_3#2",focus=2)]
+[name="Skyfire"]      Noi andiamo a dare un'occhiata ai piedi del vulcano di Siesta, mmh.
+[Character(name="char_002_amiya_1#2")]
+[name="Amiya"]   Ai piedi del vulcano? Fammi guardare la mappa.
+[name="Amiya"]   Non sembra segnato niente. C'è qualche attività speciale, lì?
+[Character(name="char_145_prove_1",name2="char_166_skfire_3#2",focus=1)]
+[name="Provence"]      No, no, è solo Skyfire che ha avuto il capriccio di fare un sopralluogo.
+[name="Provence"]      E io, da Messaggera delle Catastrofi, ovunque vada, ho ormai l'abitudine di andare a vedere posti del genere.
+[Character(name="char_145_prove_1",name2="char_166_skfire_3#2",focus=2)]
+[name="Skyfire"]      Da ricercatrice, sono piuttosto curiosa: non capitano spesso occasioni di osservare dal vivo l'ecosistema di un vulcano.
+[Character(name="char_002_amiya_1#2")]
+[name="Amiya"]   Anche in vacanza, Skyfire, sei sempre così appassionata di ricerca.
+[Character(name="char_145_prove_1",name2="char_166_skfire_3#2",focus=2)]
+[name="Skyfire"]      Mh-mh, certo. Per me, questa è la vacanza.
+[Character(name="char_145_prove_1",name2="char_166_skfire_3#2",focus=1)]
+[name="Provence"]     Allora noi andiamo, ciao ciao.
+[Character(fadetime=2,block=true)]
+[Character(name="char_002_amiya_1#2")]
+[name="Amiya"]   Andiamo anche noi, Dottore.
+[name="Amiya"]   Più avanti c'è la spiaggia più grande della città di Siesta.
+[name="Amiya"]   Andiamoci, presto!
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[Character]
+[largebg(imagegroup="bg_beach_1/bg_beach_2", solidwidth="920/920", solidheight=720,x=-180)]
+[Blocker(a=0, fadetime=2, block=true)]
+[Character(name="avg_npc_021")]
+[name="Turista"]   Un frappè Martini al mango.
+[Character(name="char_196_sunbr_summer")]
+[name="Gummy"]   Subito. Ecco a lei, frappè Martini al mango~
+[Character(name="avg_npc_022")]
+[name="Turista"]  Due coni doppi gusto fragola e tequila.
+[Character(name="char_196_sunbr_summer")]
+[name="Gummy"]   Ecco! Coni doppi speciali fragola e tequila! E in omaggio un waffle!
+[Character(name="char_002_amiya_1#2")]
+[name="Amiya"]   Gummy~
+[Character(name="char_196_sunbr_summer",name2="char_002_amiya_1#2",focus=1)]
+[name="Gummy"]   Oh, Amiya! E c'è anche il Dottore, ciao~
+[Character(name="char_196_sunbr_summer",name2="char_002_amiya_1#2",focus=2)]
+[name="Amiya"]   Gummy, come mai hai una bancarella qui?
+[Character(name="char_196_sunbr_summer",name2="char_002_amiya_1#2",focus=1)]
+[name="Gummy"]   Perché qui in spiaggia c'è un'intera zona gastronomica, e gli organizzatori hanno dato ai turisti la possibilità di mettersi alla prova.
+[name="Gummy"]   Con un'occasione così, come potevo non far assaggiare a tutti le bibite fresche speciali di Ursus!
+[name="Gummy"]   Però qui ci sono davvero troppi turisti, Gummy non riesce più a stare dietro a tutto.
+[Character(name="avg_npc_021")]
+[name="Turista"]   Signorina, tre bubble tea speciali al riso fermentato con budino.
+[Character(name="char_196_sunbr_summer")]
+[name="Gummy"]   Arrivo!
+[Character(name="char_196_sunbr_summer",name2="char_002_amiya_1#2",focus=1)]
+[name="Gummy"]   Ah, Dottore, Gummy può prendere in prestito Amiya?
+[Character(name="char_196_sunbr_summer",name2="char_002_amiya_1#2",focus=2)]
+[name="Amiya"]   Eh?
+[Character(name="char_196_sunbr_summer",name2="char_002_amiya_1#2",focus=1)]
+[name="Gummy"]   Se Amiya dà una mano alla bancarella, Gummy riesce a tirare il fiato.
+[name="Gummy"]   Quando abbiamo finito, stasera porto Amiya a vedere lo spettacolo in spiaggia, che ne dici?
+[Decision(options="Vai pure, Amiya.;Non far stancare Amiya, eh.;Non posso dare una mano io?",values="1;2;3")]
+[Predicate(references="1")]
+[Character(name="char_196_sunbr_summer",name2="char_002_amiya_1#2",focus=2)]
+[name="Amiya"]   Mm… e va bene.
+[name="Amiya"]   Allora, Dottore, se c'è qualcosa ricordati di contattarmi, eh?
+[Predicate(references="2")]
+[Character(name="char_196_sunbr_summer",name2="char_002_amiya_1#2",focus=1)]
+[name="Gummy"]   Hmpf, se lo chiedi a Gummy, è stare accanto a te che fa stancare Amiya, Dottore.
+[name="Gummy"]   Perché quando sta con te, Amiya non pensa mai a sé stessa, e così non va.
+[Character(name="char_196_sunbr_summer",name2="char_002_amiya_1#10",focus=2)]
+[name="Amiya"]   N-non è vero…
+[Predicate(references="3")]
+[Character(name="char_196_sunbr_summer",name2="char_002_amiya_1#2",focus=1)]
+[name="Gummy"]   Neanche per sogno.
+[name="Gummy"]   Il Dottore, con tutta quella roba addosso, a stare lì in piedi spaventa i clienti. Amiya è molto più carina.
+[Character(name="char_196_sunbr_summer",name2="char_002_amiya_1#2",focus=2)]
+[name="Amiya"]   Ma no… Però, Dottore, allora resto qui ad aiutare Gummy.
+[Predicate(references="1;2;3")]
+[Character(name="char_196_sunbr_summer",name2="char_002_amiya_1#2",focus=1)]
+[name="Gummy"]   Allora, Amiya, prima Gummy ti insegna a usare questa macchina.
+[Character(name="char_196_sunbr_summer",name2="char_002_amiya_1#10",focus=2)]
+[name="Amiya"]   Sì.
+[Character(name="char_196_sunbr_summer",name2="char_002_amiya_1#10",focus=1)]
+[name="Gummy"]   Ah no, prima bisogna cambiarsi. Vieni, vieni, ti accompagno a metterti qualcosa di più comodo!
+[name="Gummy"]   Divertiti anche tu, Dottore, ciao ciao~
+[PlaySound(key="$runsand",volume=0.6)]
+[Character(fadetime=1)]
+[Dialog]
+[Delay(time=1)]
+[Decision(options="Amiya dovrebbe passare più tempo con i suoi coetanei.;(Andare a fare un giro al bar all'aperto sulla spiaggia, per conto mio);Forse dovrei vestirmi un po' più da estate anch'io?",values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[largebg(imagegroup="bg_beach_1/bg_beach_2", solidwidth="920/920", solidheight=720,x=-180)]
+[Blocker(a=0, fadetime=2, block=true)]
+[PlayMusic(intro="$path_intro", key="$path_loop", volume=0.8, crossfade=1.5)]
+[Character(name="avg_npc_021")]
+[name="Turista A"]   Ehi, hai sentito? Ieri sera sulla Prima Avenue c'è stata un'altra rissa.
+[Character(name="avg_npc_010",name2="avg_npc_021",focus=1)]
+[name="Turista B"]   Io sto sulla Quinta Avenue, come faccio a saperlo? Ma scommetto che erano fan che se le davano.
+[Character(name="avg_npc_010",name2="avg_npc_021",focus=2)]
+[name="Turista A"]   Esatto. Tsk tsk, finché non vieni qui non ci credi: i fan delle band quando fanno a botte ci vanno giù pesante come se l'altro gli avesse ammazzato il padre.
+[Character(name="avg_npc_010",name2="avg_npc_021",focus=1)]
+[name="Turista B"]   Meglio stare in pace, meglio stare in pace.
+[Character(name="avg_npc_010",name2="avg_npc_021",focus=2)]
+[name="Turista A"]   …E allora non puoi toglierti subito tutta quella roba di dosso?!
+[name="Turista A"]   Una volta che vieni in vacanza, perché non ti cambi subito?!
+[Dialog]
+[Character]
+[Delay(time=1)]
+[Character(name="avg_npc_022")]
+[name="Turista A"]   Senti, stasera vieni o no? Dai, vieni con noi!
+[Character(name="char_010_chen_summer",name2="avg_npc_022",focus=1)]
+[name="Turista C"]   …Non ditemi che anche stasera andate in discoteca.
+[Character(name="char_010_chen_summer",name2="avg_npc_022",focus=2)]
+[name="Turista A"]   Certo che ci andiamo, siamo venute qui apposta per ballare!
+[Character(name="char_010_chen_summer",name2="avg_npc_022",focus=1)]
+[name="Turista C"]   Pietà, andateci da sole. Vi ho già accompagnate tre sere di fila e non mi reggo più in piedi…
+[Character(name="char_010_chen_summer",name2="avg_npc_022",focus=2)]
+[name="Turista A"]   Ma dai, è prestissimo! Ancora un paio di serate e ti ci abitui!
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[Character]
+[playsound(key="$beach",volume=0.8,channel="B", loop=true)]
+[Blocker(a=0, fadetime=2, block=false)]
+[name="Cameriere"]   Buongiorno, ecco il whisky per voi due.
+[Character(name="char_340_shwaz_2#1",fadetime=1,block=true)]
+[Delay(time=1)]
+[name="？？？"]   …
+[Decision(options="……",values="1")]
+[Predicate(references="1")]
+[Character(name="char_340_shwaz_2#1")]
+[name="？？？"]   Eheh, con quella tenuta spicchi anche in mezzo ai turisti…
+[Decision(options="…Il sole mi dà un po' fastidio.",values="1")]
+[Predicate(references="1")]
+[Character(name="char_340_shwaz_2#1")]
+[name="？？？"]   E nonostante questo vieni apposta al mare? Che persona strana.
+[Decision(options="……",values="1")]
+[Predicate(references="1")]
+[Character(name="char_340_shwaz_2#1")]
+[name="？？？"]   …Eh, non che io possa parlare, comunque.
+[Character(name="char_340_shwaz_2#1")]
+[name="？？？"]   Scusa, questo whisky lascia che te lo offra io.
+[Decision(options="(Cosa? Non era gratis?!)",values="1")]
+[Predicate(references="1")]
+[Character]
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.6, block=true)]
+[Blocker(a=0, fadetime=0.6, block=true)]
+[Character(name="char_340_shwaz_2#1")]
+[name="？？？"]   Allora, ti piace questa città in piena ascesa?
+[name="？？？"]   È proprio questo che amo di più di lei: ancora acerba, ma piena di vita e in crescita.
+[Decision(options="Sei di qui?",values="1")]
+[Predicate(references="1")]
+[name="？？？"]   Non sono nata e cresciuta qui, ma ormai questa è casa mia.
+[name="？？？"]   Per proteggerla sarei disposta a dare molto.
+[name="？？？"]   Non importa da dove si venga: l'affetto per la propria famiglia è lo stesso per tutti, no?
+[dialog]
+[character]
+[Character(name="avg_npc_020")]
+[name="Guardia del corpo"]   Capo, il signor Cronin la sta cercando.
+[Character(name="char_340_shwaz_2#2",name2="avg_npc_020",focus=1)]
+[name="？？？"]   …Ho capito.
+[Character(name="char_340_shwaz_2#1")]
+[name="？？？"]   Ho ancora del lavoro da sbrigare, devo andare. Alla prossima, chiunque tu sia.
+[name="？？？"]   Spero che anche tu finisca per innamorarti di questa città.
+[Dialog]
+[Character(fadetime=1,block=true)]
+[PlaySound(key="$runsand",volume=0.5)]
+[Decision(options="Che persona strana.;Che persona gentile.;Che persona affascinante.",values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Dialog]
+[stopmusic(fadetime=1)]
+[delay(time=1.5)]
+[PlaySound(key="$phonevibration",volume=0.6)]
+[CameraShake(duration=1, xstrength=5, ystrength=3, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Decision(options="Una chiamata?",values="1")]
+[Predicate(references="1")]
+[PlaySound(key="$d_gen_transmissionget",volume=0.6)]
+[name="Provence"]   Pronto, Dottore, mi senti?
+[name="Provence"]   C'è qualcun altro lì intorno? Devo riferirti una cosa molto importante!
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.6, block=true)]
+[name="Provence"]   Questa faccenda potrebbe decidere la sorte dell'intera città…
+[stopsound(channel="B", fadetime=1)]
+[Delay(time=0.5)]
+[Dialog]
+[Blocker(block=true)]
+[Image]

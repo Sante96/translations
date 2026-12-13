@@ -1,0 +1,168 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第六关（后）
+[Background]
+[PlayMusic(intro="$fesready_intro", key="$fesready_loop", volume=0.8, crossfade=1.5)]
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.7, block=true)]
+[Character]
+[Background(image="bg_Festival_1",screenadapt="coverall")]
+[Blocker(a=0, fadetime=0.7, block=true)]
+[Character(name="avg_NPC_017_3",fadetime=1,block=true)]
+[Delay(time=1)]
+[name="D.D.D."]   Gente!! Siete pronti?!!
+[name="D.D.D."]   Il più grande concerto collettivo del Festival dell'Ossidiana comincia tra 3 ore!
+[Character]
+[CameraShake(duration=2, xstrength=8, ystrength=8, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$livecrowd", volume=0.4, loop=false, channel="people")]
+[name="Grida del pubblico"]   Ooooooh!!!
+[Character]
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Background(image="bg_offce")]
+[Blocker(a=0, fadetime=2, block=true)]
+[Character(name="avg_npc_023_2")]
+[name="Cronin"]    È quasi ora. Basta che Schwarz e Rhodes Island si tengano occupati a vicenda, e qui andrà tutto liscio.
+[name="Cronin"]    Mettere Rhodes Island contro Schwarz è stata davvero una bella mossa, heh.
+[name="Cronin"]    Svelti! Portate via questa roba! Se non vi muovete, potete dire addio anche alla paga!
+[name="Cronin"]    Mh? Cos'è questo rumore là fuori?
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[Background(image="bg_hotel",screenadapt="coverall" )]
+[Character]
+[cameraEffect(effect="Grayscale", keep=true, amount=1, fadetime=0)]
+[Blocker(a=0, fadetime=2, block=false)]
+[Character(name="char_348_ceylon_4#2")]
+[name="Ceylon"]   Dottore, se ci limitiamo a fare irruzione nella torre di trasmissione, finiremo dritti in un'imboscata di Cronin.
+[name="Ceylon"]   Se vi muovete insieme a me, Schwarz cercherà prima di tutto di disarmarvi, e allora non avrò più modo di tenerla occupata.
+[name="Ceylon"]   E anche se prendessimo con la forza il controllo della torre, senza l'appoggio del governo cittadino le mie parole getterebbero la gente nella confusione e nel panico.
+[name="Ceylon"]   E se Schwarz protegge Cronin, sarà un grosso ostacolo anche per voi.
+[name="Ceylon"]   La cosa più importante è scoprire cosa nasconde davvero Cronin, e questo forse tocca a voi.
+[name="Ceylon"]   Magari Cronin è davvero pulito come un foglio bianco—
+[Character(name="char_188_helage_1",name2="char_348_ceylon_4#2",focus=1)]
+[name="Hellagur"]     Allora lo prenderemmo in ostaggio e lo costringeremmo a fare un annuncio ufficiale?
+[Character(name="char_188_helage_1",name2="char_348_ceylon_4#2",focus=2)]
+[name="Ceylon"]   Esatto. Se le cose stessero così, non avrei problemi a farlo: in fondo è proprio quello che penso.
+[Character(name="char_188_helage_1",name2="char_348_ceylon_4#2",focus=1)]
+[name="Hellagur"]     Signorina Ceylon, lei ha del fegato. Anzi, si potrebbe dire che è un po' avventata.
+[Character(name="char_188_helage_1",name2="char_348_ceylon_4#2",focus=2)]
+[name="Ceylon"]   I dati degli esperimenti e il rapporto d'indagine li hanno già confermati quelli di Rhodes Island. Se non lo faccio, tutta Siesta ne pagherà le conseguenze.
+[Character(name="char_188_helage_1",name2="char_348_ceylon_4#2",focus=1)]
+[name="Hellagur"]     Non intendo rimproverarla, signorina. Solo che non sta a me decidere se Rhodes Island prenderà parte alla cosa.
+[Character(name="char_188_helage_1",name2="char_348_ceylon_4#2",focus=2)]
+[name="Ceylon"]   Vuoi dire che…
+[Character(name="char_188_helage_1",name2="char_348_ceylon_4#2",focus=1)]
+[name="Hellagur"]     Dottore. Sai bene come stanno le cose. Che cosa facciamo?
+[Decision(options="Arrivati a questo punto, dobbiamo fare qualcosa!;……;Lasciar soffrire degli innocenti va contro i principi di Rhodes Island.",values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Character(name="char_188_helage_1")]
+[name="Hellagur"]     E allora, chi se ne prende la responsabilità?
+[Decision(options="Se nessuno se ne accorge, nessuno c'era!",values="1")]
+[Predicate(references="1")]
+[Character(name="char_188_helage_1#2")]
+[name="Hellagur"]     Non cambi mai.
+[name="Hellagur"]     Signorina Ceylon, non c'è tempo da perdere. Mettiamoci in marcia.
+[Character(name="char_348_ceylon_4#2")]
+[name="Ceylon"]   Dottore…
+[Decision(options="Fai quello che devi fare.",values="1")]
+[Predicate(references="1")]
+[name="Ceylon"]   Va bene, a tenere occupata Schwarz ci penso io.
+[name="Ceylon"]   E poi c'è anche una cosa che devo fare io. Devo conoscere la risposta…
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Delay(time=1)]
+[cameraEffect(effect="Grayscale", keep=true, amount=0, fadetime=0)]
+[Background(image="bg_Festival_1",screenadapt="coverall")]
+[Blocker(a=0, fadetime=0.7, block=true)]
+[Character(name="char_348_ceylon_4#2",name2="char_340_shwaz_2#2",focus=1)]
+[name="Ceylon"]   Schwarz…
+[name="Ceylon"]   Perché mi tieni a distanza?
+[Character(name="char_348_ceylon_4#2",name2="char_340_shwaz_2#3",focus=2)]
+[name="Schwarz"]   …
+[name="Schwarz"]   La signorina ha ricevuto un'ottima istruzione in Victoria. Dovrebbe andare in un posto migliore, non restare in questa città a dibattersi con gente come noi.
+[Character(name="char_348_ceylon_4#9",name2="char_340_shwaz_2#3",focus=1)]
+[name="Ceylon"]   …No. Non è così per niente.
+[name="Ceylon"]   Schwarz, chi sei tu per me? E chi sono io per te?
+[Character(name="char_348_ceylon_4#9",name2="char_340_shwaz_2#3",focus=2)]
+[name="Schwarz"]   Io non sono quella che la signorina crede.
+[Character(name="char_348_ceylon_4#8",name2="char_340_shwaz_2#3",focus=1)]
+[name="Ceylon"]   Perché hai ucciso qualcuno?
+[Character(name="char_348_ceylon_4#8",name2="char_340_shwaz_2#3",focus=2)]
+[name="Schwarz"]   …
+[Character(name="char_348_ceylon_4#8",name2="char_340_shwaz_2#3",focus=1)]
+[name="Ceylon"]   Perché hai ucciso tante persone?
+[Character(name="char_348_ceylon_4#8",name2="char_340_shwaz_2#3",focus=2)]
+[name="Schwarz"]   No, signorina. Basta così.
+[Character(name="char_348_ceylon_4#5",name2="char_340_shwaz_2#3",focus=1)]
+[name="Ceylon"]   Forse ci siamo sbagliate tutte e due, Schwarz.
+[Character(name="char_348_ceylon_4#5",name2="char_340_shwaz_2#3",focus=2)]
+[name="Schwarz"]   Signorina, non volevo che lei sapesse queste cose!
+[Character(name="char_348_ceylon_4#9",name2="char_340_shwaz_2#3",focus=1)]
+[name="Ceylon"]   Scusami.
+[Character(name="char_348_ceylon_4#9",name2="char_340_shwaz_2#3",focus=2)]
+[name="Schwarz"]   …Signorina?
+[Character(name="char_348_ceylon_4#9",name2="char_340_shwaz_2#3",focus=1)]
+[name="Ceylon"]   Lo so già. So del tuo passato… anche se solo un po'.
+[name="Ceylon"]   Se tu non volevi che lo sapessi, mi dispiace, ma non posso dire “non lo so”.
+[Character(name="char_348_ceylon_4#9",name2="char_340_shwaz_2#3",focus=2)]
+[name="Schwarz"]   No, signorina! Lei non doveva saperlo! Lei doveva…
+[Character(name="char_348_ceylon_4#3",name2="char_340_shwaz_2#3",focus=1)]
+[name="Ceylon"]   Dovevo cosa? Dovevo fare questo, dovevo fare quello, dovevo studiare sodo, dovevo entrare nell'alta società… Ma per favore!
+[name="Ceylon"]   Non sono un fiore di serra, e nemmeno una signorina ingenua che non sa niente del mondo! So che ci sono cose che devo fare!
+[name="Ceylon"]   Proteggere Siesta è compito di mio padre, è compito tuo, ed è anche compito mio!
+[name="Ceylon"]   Non volevi che finissi coinvolta in tutto questo per proteggermi, vero?
+[Character(name="char_348_ceylon_4#3",name2="char_340_shwaz_2#3",focus=2)]
+[name="Schwarz"]   Io non… io…
+[Character(name="char_348_ceylon_4#3",name2="char_340_shwaz_2#3",focus=1)]
+[name="Ceylon"]   Tu e papà siete uguali: pensate che, se decidete tutto voi per me, io starò bene. Ma io non la penso così!
+[name="Ceylon"]   Il pericolo non mi spaventa, il passato di Schwarz non mi spaventa! Forse, quando ci passerò davvero, piangerò anch'io, sarò triste, avrò paura…
+[name="Ceylon"]   Ma basta che tu dica “ho bisogno dell'aiuto di Ceylon”, e io verrò di sicuro! Qualunque cosa tu dica, io ti ascolterò!
+[name="Ceylon"]   Tra amiche funziona così! Se a dare è sempre e solo una delle due, che amicizia è?!
+[Character(name="char_348_ceylon_4#5",name2="char_340_shwaz_2#3",focus=1)]
+[name="Ceylon"]   Allora, Schwarz, adesso mi aiuti?
+[name="Ceylon"]   Mi hai già chiesto perché lo faccio, no? E io ti ho già risposto…
+[name="Ceylon"]   Quindi, puoi dare anche tu una risposta a me, Schwarz? Se il passato è passato, puoi tornare a essere mia amica, come quando ero piccola?
+[Character(name="char_348_ceylon_4#5",name2="char_340_shwaz_2#5",focus=2)]
+[name="Schwarz"]   Signorina… mi dispiace. Le chiedo scusa per quello che ho detto e fatto. Il mio comportamento le ha fatto fraintendere tutto; non sarebbe mai dovuto succedere.
+[Character(name="char_348_ceylon_4#5",name2="char_340_shwaz_2#5",focus=1)]
+[name="Ceylon"]   Ah…
+[Character(name="char_348_ceylon_4#5",name2="char_340_shwaz_2#1",focus=2)]
+[name="Schwarz"]   Signorina, lei è mia amica. Lo è sempre stata.
+[Character(name="avg_npc_020")]
+[name="Scagnozzo di Cronin"]   …
+[name="Scagnozzo di Cronin"]   Cosa? Avete chiacchierato per un secolo, e allora? Com'è finita? Che succede?
+[Character(name="char_348_ceylon_4#2",name2="char_340_shwaz_2#2",focus=2)]
+[name="Schwarz"]   Signorina, mi dica: qual è il suo piano adesso?
+[Character(name="char_348_ceylon_4#7",name2="char_340_shwaz_2#2",focus=1)]
+[name="Ceylon"]   Eh? Io… mmh… vorrei diffondere il vero rapporto sulla calamità attraverso i canali ufficiali.
+[name="Ceylon"]   In questo momento Rhodes Island dovrebbe star raccogliendo le prove contro Cronin: presto riusciremo a cacciarlo dal municipio…
+[name="Ceylon"]   Ma una volta diffuso il rapporto, il Festival dell'Ossidiana forse verrà annullato, e Siesta dovrà spostarsi. Ho paura che…
+[Character(name="char_348_ceylon_4#7",name2="char_340_shwaz_2#2",focus=2)]
+[name="Schwarz"]   Non si preoccupi, signorina.
+[Character(name="char_348_ceylon_4#7",name2="char_340_shwaz_2#2",focus=1)]
+[name="Ceylon"]   Di-dici davvero?
+[Character(name="char_348_ceylon_4#7",name2="char_340_shwaz_2#2",focus=2)]
+[name="Schwarz"]   Se la signorina la pensa così, io la appoggio.
+[Character(name="char_348_ceylon_4#4",name2="char_340_shwaz_2#2",focus=1)]
+[name="Ceylon"]   …Schwarz…
+[Character(name="char_348_ceylon_4#4",name2="char_340_shwaz_2#2",focus=2)]
+[name="Schwarz"]   Signorina, ha bisogno che la protegga?
+[Character(name="char_348_ceylon_4#6",name2="char_340_shwaz_2#2",focus=1)]
+[name="Ceylon"]   Sì, ne ho bisogno.
+[Character(name="char_348_ceylon_4#6",name2="char_340_shwaz_2#2",focus=2)]
+[name="Schwarz"]   Allora la prego di mettersi al riparo. Finirà presto.
+[Character(name="avg_npc_020")]
+[name="Scagnozzo di Cronin"]   Schwarz, che stai facendo? Vuoi disobbedire agli ordini?
+[Character(name="char_340_shwaz_2#2")]
+[name="Schwarz"]   Ordini? Aiutare Cronin? Solo una copertura. Dall'inizio alla fine, ho ricevuto soltanto due ordini.
+[name="Schwarz"]   Primo: il signor Doykos mi ha incaricata di indagare a fondo sui crimini di Cronin, compreso il controllo occulto della V3 Industries e l'estrazione abusiva di ossidiana.
+[name="Schwarz"]   Ora è tutto chiaro. Non c'è altro da dire.
+[Character(name="avg_npc_020")]
+[name="Scagnozzo di Cronin"]   Presto, all'attacco! Prendetele tutte e due!
+[Character(name="char_340_shwaz_2#4")]
+[name="Schwarz"]   Il secondo ordine l'avete appena sentito anche voi.
+[name="Schwarz"]   —La signorina mi ha chiesto di proteggerla.
+[Delay(time=0.6)]
+[Dialog]
+[Blocker(fadetime=3,block=true)]
+[Image]

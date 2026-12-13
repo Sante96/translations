@@ -1,0 +1,168 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第四关（前）
+[Dialog]
+[Delay(time=1)]
+[PlayMusic(intro="$fesready_intro", key="$fesready_loop", volume=0.8, crossfade=1.5)]
+[Background(image="bg_sunnytown_2",screenadapt="coverall", fadetime=1,block=true)]
+[Dialog]
+[Character(name="char_348_ceylon_4#4",fadetime=1,block=true)]
+[Delay(time=1)]
+[name="Ceylon"]   Attraversata la piazza Civica, quell'edificio più alto di tutti è il municipio.
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Delay(time=0.5)]
+[Character]
+[Blocker(a=0, fadetime=1, block=true)]
+[Character(name="avg_NPC_017_3",fadetime=1,block=true)]
+[Delay(time=1)]
+[name="D.D.D."]   Ehi, gente del palco secondario, come va?! Grazie di essere qui! Sono D.—D.—D.—!
+[Character]
+[CameraShake(duration=2, xstrength=8, ystrength=8, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$livecrowd", volume=0.4, loop=false, channel="people")]
+[name="Grida del pubblico"]   (Un boato di applausi)
+[Character(name="avg_NPC_017_3")]
+[name="D.D.D."]   In questa giornata d'estate rovente, siete venuti qui tutti per lo stesso motivo, giusto? Ed è…
+[Character]
+[CameraShake(duration=2, xstrength=8, ystrength=8, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$livecrowd", volume=0.4, loop=false, channel="people")]
+[name="Grida del pubblico"]   La mu—si—ca—!
+[Character(name="avg_NPC_017_3#2")]
+[name="D.D.D."]   Non ho sentito niente?! Col fiato che avete in gola, fate sentire a tutta Siesta cosa volete!!!
+[Character]
+[CameraShake(duration=2, xstrength=8, ystrength=8, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$livecrowd", volume=0.4, loop=false, channel="people")]
+[name="Grida del pubblico"]   La mu—si—ca—!!!
+[CameraShake(duration=1, xstrength=5, ystrength=3, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Character(name="avg_NPC_017_3")]
+[name="D.D.D."]   E allora… mani in alto! Si parte!!
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.7, block=true)]
+[Delay(time=0.5)]
+[Character]
+[Blocker(a=0, fadetime=0.7, block=true)]
+[Character(name="char_348_ceylon_4#4")]
+[name="Ceylon"]   Durante il Festival dell'Ossidiana succede tutti i giorni. D'altronde i concerti sono una delle cose che la gente ama di più del Festival.
+[name="Ceylon"]   Il concerto principale si tiene solo la sera, sul palco più grande del luna park Garrison, ma di giorno ci sono piccoli eventi dal vivo in tutti i quartieri.
+[Decision(options="Mi sento già il sangue ribollire!;È una musica un po' troppo aggressiva…",values="1;2")]
+[Predicate(references="1;2")]
+[name="Ceylon"]   Ahah, la penso anch'io così. Quando studiavo in Victoria preferivo la musica classica, quella più elegante.
+[name="Ceylon"]   Anche al Festival dell'Ossidiana invitano artisti di quel genere, ma come vedete, ai turisti piace di più questa musica.
+[Character(name="char_348_ceylon_4#4")]
+[name="Ceylon"]   Dev'essere diventata di moda negli ultimi anni. Quando ero piccola andava ancora per la maggiore il jazz.
+[name="Ceylon"]   Il mio posto preferito è la Seconda Avenue: mi porto qualche libro di quelli che amo, e posso passare una giornata intera seduta in uno dei suoi caffè.
+[name="Ceylon"]   Ascolto la musica, sorseggio una tazza di tè verde, mi godo la brezza del mare.
+[name="Ceylon"]   È lì che ho cominciato a convincermi che Siesta fosse la città più bella del mondo.
+[Decision(options="Si vede che anche tu ami questo posto.",values="1")]
+[Predicate(references="1")]
+[Character(name="char_348_ceylon_4#6")]
+[name="Ceylon"]   Certo! Qui c'è la mia famiglia, le persone che mi sostengono.
+[name="Ceylon"]   Oltre a mio padre, in municipio lavora anche un'altra persona molto importante per me.
+[name="Ceylon"]   Tra poco dovremmo incontrarla. Con il suo aiuto sarà molto più facile far capire agli altri quanto è grave la situazione!
+[Decision(options="Sembra che ti fidi molto di lei.;Parli di tua madre?",values="1;2")]
+[Predicate(references="1;2")]
+[Character(name="char_348_ceylon_4#4")]
+[name="Ceylon"]   Mia madre è morta dandomi alla luce. Da allora anche mio padre si è sepolto nel lavoro.
+[name="Ceylon"]   Chi si è presa cura di me fin da piccola è la guardia del corpo di famiglia. Si chiama Schwarz.
+[name="Ceylon"]   Quando mio padre era sommerso dal lavoro, era lei a farmi compagnia e a sopportare i miei capricci. Non siamo parenti di sangue, ma Schwarz per me è come una sorella maggiore: fa parte della mia famiglia.
+[name="Ceylon"]   Quando la vediamo te la presento, Dottore.
+[name="Ceylon"]   Guarda, Dottore, eccolo lì davanti. Entriamo pure.
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Background(image="bg_offce")]
+[stopmusic(fadetime=3)]
+[Blocker(a=0, fadetime=2, block=true)]
+[PlaySound(key="$doorknockquite", volume=0.7)]
+[Delay(time=1)]
+[Character(name="avg_npc_020",screenadapt="coverall")]
+[name="Guardia del corpo"]   Signor Cronin, la signorina Ceylon chiede di vederla.
+[Character]
+[name="？？？"]   …
+[Character(name="avg_npc_023_2#3",fadetime=1,block=true)]
+[Delay(time=1)]
+[name="Cronin"]   Quale questione così importante la porta di persona in municipio, mia cara signorina?
+[name="Cronin"]   In questo momento stiamo correndo con i preparativi della festa, e nessuno ha molto tempo libero.
+[Character(name="avg_npc_023_2#3",name2="char_348_ceylon_4#2",focus=2)]
+[name="Ceylon"]   Cronin, vengo subito al punto. Il vulcano di Siesta potrebbe eruttare da un momento all'altro: magari tra un secondo, magari tra qualche giorno.
+[name="Ceylon"]   La sicurezza di tutti i turisti e i cittadini è in pericolo. Dobbiamo dare istruzioni alla gente e cominciare a prepararci per l'evacuazione o per mettersi al riparo.
+[name="Ceylon"]   Tutti gli eventi rimasti del Festival dell'Ossidiana vanno sospesi immediatamente.
+[Character(name="avg_npc_023_2#3",name2="char_348_ceylon_4#2",focus=1)]
+[name="Cronin"]   Oh, mia signorina, si rende conto di quello che sta dicendo?
+[PlayMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.8, crossfade=1.5)]
+[name="Cronin"]   Se qualcun altro mi avesse parlato così, l'avrei già sbattuto fuori.
+[name="Cronin"]   Ma visto che si tratta di lei, sono disposto a darle qualche spiegazione.
+[name="Cronin"]   Quanto al vulcano, non deve preoccuparsi affatto. Non so da chi abbia sentito questa voce, ma è chiaramente un'assurdità.
+[Character(name="avg_npc_023_2#3",name2="char_348_ceylon_4#3",focus=2)]
+[name="Ceylon"]   …Stai scherzando?
+[name="Ceylon"]   Ci sono già molti segnali che il vulcano si sta risvegliando. È molto probabile che erutti a breve.
+[Character(name="avg_npc_023_2#3",name2="char_348_ceylon_4#3",focus=1)]
+[name="Cronin"]   Per esempio?
+[Character(name="avg_npc_023_2#3",name2="char_348_ceylon_4#3",focus=2)]
+[name="Ceylon"]   Le lumache di Originium sempre più agitate, temperature anomale, odori strani… Sono tutte prove.
+[name="Ceylon"]   Se dopo tutto questo non mi credi ancora, guarda i documenti che ho portato: ci sono l'analisi dettagliata e le conclusioni.
+[Character(name="avg_npc_023_2#3",name2="char_348_ceylon_4#3",focus=1)]
+[name="Cronin"]   Prove? Gliel'hanno detto le lumache di Originium? O gliel'ha detto la temperatura, o qualche odore?
+[name="Cronin"]   Non riesco proprio a capire: che cosa c'entrano questi numeri campati in aria con un'eruzione?
+[name="Cronin"]   So solo che il sistema di monitoraggio del vulcano, voluto dal sindaco in persona e progettato da me, funziona alla perfezione.
+[name="Cronin"]   I parametri del vulcano di Siesta non sono diversi da quelli degli ultimi anni. Anzi, se proprio vogliamo dirla tutta, sono ancora più stabili.
+[Character(name="avg_npc_023_2#3",name2="char_348_ceylon_4#3",focus=2)]
+[name="Ceylon"]   Ma che dici? I fatti ce li hai davanti agli occhi…
+[Decision(options="Un Messaggero delle Catastrofi che non capisce queste cose?",values="1")]
+[Predicate(references="1")]
+[Character(name="avg_npc_023_2#3")]
+[name="Cronin"]   E tu chi saresti?
+[Character(name="avg_npc_023_2#3",name2="char_348_ceylon_4#2",focus=2)]
+[name="Ceylon"]   Dr. {@nickname} fa ricerca per un ente specializzato, e lavora con colleghi che conoscono a fondo i vulcani.
+[name="Ceylon"]   Questi parametri, poi, li ha verificati il loro reparto specializzato, che mi ha dato una mano.
+[Character(name="avg_npc_023_2#3",name2="char_348_ceylon_4#2",focus=1)]
+[name="Cronin"]   Capisco, capisco.
+[name="Cronin"]   …Eh eh, ho capito.
+[name="Cronin"]   Quindi è questa strana gente venuta da fuori ad aver raggirato la signorina.
+[Character(name="avg_npc_023_2#3",name2="char_348_ceylon_4#2",focus=2)]
+[name="Ceylon"]   Che cosa stai dicendo?
+[Character(name="avg_npc_023_2#3",name2="char_348_ceylon_4#2",focus=1)]
+[name="Cronin"]   Non è evidente, signorina? Lei è stata ingannata da questo individuo venuto da chissà dove.
+[Character(name="avg_npc_023_2#3",name2="char_348_ceylon_4#3",focus=2)]
+[name="Ceylon"]   Cronin, ma che stai dicendo? Non credi nemmeno a quello che ti dico io?!
+[Character(name="avg_npc_023_2#3",name2="char_348_ceylon_4#3",focus=1)]
+[name="Cronin"]   Sto dicendo che lei, essendo sempre stata a studiare fuori, non può saperlo: in realtà c'è un sacco di gente che invidia lo sviluppo della nostra Siesta.
+[name="Cronin"]   Ogni anno c'è chi cerca di ostacolare il signor sindaco mentre fa crescere la città: minacce, attentati, omicidi… Ci è finito di mezzo più volte perfino un signor nessuno come me.
+[name="Cronin"]   Certo, non è la prima volta che qualcuno sparge la voce di un'eruzione imminente. Però è la prima volta che riescono a ingannare perfino lei.
+[name="Cronin"]   Devo ammetterlo, stavolta gli avversari conoscono bene il signor sindaco: sapevano perfino che lei è tornata da poco dagli studi all'estero, signorina.
+[name="Cronin"]   E hanno anche un bel fegato, a entrare qui come se niente fosse, alla luce del sole.
+[Character(name="char_348_ceylon_4#3")]
+[name="Ceylon"]   …Queste cose non le sapevo, è vero, ma quello che dico è la verità!
+[name="Ceylon"]   Non sono il tipo che si fida del primo forestiero che passa!
+[Character(name="avg_npc_023_2#3")]
+[name="Cronin"]   Per quanto mi riguarda, questo suo cosiddetto “Dottore” non ha niente di diverso da tutti quelli che sono venuti prima.
+[name="Cronin"]   Pur di depredare questa città, non si fermano davanti a niente!
+[Decision(options="Chi vuole trovare una colpa, la trova sempre.;Questa battuta non fa ridere.",values="1;2")]
+[Predicate(references="1")]
+[Character(name="avg_npc_023_2#3")]
+[name="Cronin"]   Trovare una colpa? Ahah, la gente come voi dice sempre così.
+[Predicate(references="2")]
+[Character(name="avg_npc_023_2#3")]
+[name="Cronin"]   Che coincidenza: anche a me le vostre battute non fanno ridere.
+[Predicate(references="1;2")]
+[Character(name="avg_npc_023_2#3",name2="char_348_ceylon_4#3",focus=1)]
+[name="Cronin"]   Signorina, lei ha poca esperienza del mondo: è inevitabile che le capitino cose del genere.
+[name="Cronin"]   Stia tranquilla: questi criminali che spargono voci false avranno la punizione che si meritano, glielo garantisco.
+[Character(name="avg_npc_023_2#3")]
+[PlayMusic(intro="$fesmetal_intro", key="$fesmetal_loop", volume=0.8, crossfade=1.5)]
+[name="Cronin"]   Venite qui, tutti quanti.
+[name="Cronin"]   Arrestate questo individuo.
+[Character(name="avg_npc_020")]
+[name="Guardia del corpo"]   Sissignore.
+[Character(name="avg_npc_023_2#3",name2="char_348_ceylon_4#3",focus=2)]
+[name="Ceylon"]   Cronin! Non ti importa più niente nemmeno di quello che dico io?
+[name="Ceylon"]   Finché ci sono io, non ti lascerò fare una cosa del genere!
+[Character(name="avg_npc_023_2#3",name2="char_348_ceylon_4#3",focus=1)]
+[name="Cronin"]   Allora mi dispiace molto, ma non posso permettervi di mettere a rischio l'ordine di Siesta.
+[name="Cronin"]   Muovetevi, arrestate questa gente che vuole mandare all'aria il Festival dell'Ossidiana.
+[Character(name="avg_npc_023_2#3")]
+[name="Cronin"]   E voi tenete ferma anche la signorina! Non fatele male, fatela solo calmare un po'!
+[Decision(options="Ceylon, attenta!;Via! Andiamocene da qui!",values="1;2")]
+[Predicate(references="1;2")]
+[Delay(time=0.6)]
+[Dialog]
+[Blocker(block=true)]
+[Image]

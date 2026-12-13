@@ -1,0 +1,212 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第三关（前）
+[stopmusic]
+[Dialog]
+[Character]
+[Background]
+[Delay=2]
+[name="Cacciatore di taglie"]   Ngh…
+[name="Cacciatore di taglie"]   Tu… tu hai fatto fuori tutti i miei compagni?
+[Delay=1]
+[Dialog]
+[Character]
+[name="Cacciatore di taglie"]   …N-non avvicinarti! Ti prego!
+[name="Cacciatore di taglie"]   T-ti do tutte le mie monete d'oro! Ti do le mie armi! Tutto quello che vuoi…
+[name="？？？"]    Dov'è quella ragazza.
+[name="Cacciatore di taglie"]   Ma di che parli…??
+[name="Cacciatore di taglie"]   Stammi lontano…!
+[name="Cacciatore di taglie"]   Brutto…
+[Dialog]
+[Delay(time=1)]
+[name=""]   Sereno \ Visibilità 14km 
+[name=""]   Bosco ai piedi del monte Terrat 
+[Background(image="bg_forest", fadetime=2)]
+[Delay(time=1)]
+[PlayMusic(intro="$m_dia_street_intro", key="$m_dia_street_loop", volume=0.6,crossfade=1)]
+[Character(name="avg_npc_010",fadetime=1)]
+[Delay(time=1)]
+[name="Big Bob"]   …Questa pietra…
+[name="Big Bob"]   Voi due, seguitemi. Attente a dove mettete i piedi: camminate sulle mie orme e non toccate niente.
+[name="Big Bob"]   Temo che questo bosco sia ancora più pericoloso di quanto pensassimo.
+[Character(name="char_220_grani#3")]
+[name="Grani"]   C'è qualcosa inciso sulla pietra?
+[Character(name="avg_npc_010",name2="char_220_grani#3",focus=1)]
+[name="Big Bob"]   Sono segni lasciati dai cacciatori di taglie. Se non segui le loro indicazioni, finisci dritto in una delle trappole che hanno piazzato.
+[Character(name="avg_npc_010",name2="char_220_grani#3",focus=2)]
+[name="Grani"]   Le evitiamo e basta?
+[Character(name="avg_npc_010")]
+[name="Big Bob"]   Lascia fare a me.
+[name="Big Bob"]   …Filo d'inciampo più tagliola. Un trucchetto vecchio come il mondo.
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1.5, block=true)]
+[Character]
+[Dialog]
+[Blocker(a=0, fadetime=1.5, block=true)]
+[Character(name="avg_npc_010")]
+[name="Big Bob"]   I cespugli nascondono giusto giusto un tronco a pendolo: se avanzi senza pensarci, ti colpisce in pieno.
+[name="Big Bob"]   Lì, signorina Carol, attenta.
+[Character(name="avg_npc_010",name2="avg_npc_003",focus=2)]
+[name="Carol"]   Sì… eh?
+[Character(name="avg_npc_010",name2="avg_npc_003",focus=1)]
+[name="Big Bob"]   Un altro passo e probabilmente finivi in una fossa profonda piena di punte.
+[Character(name="avg_npc_010",name2="avg_npc_003",focus=2)]
+[name="Carol"]   Ah…!
+[Character(name="char_220_grani#3")]
+[name="Grani"]   Si vede che sei un cacciatore di taglie, con queste cose te la cavi proprio bene.
+[Character(name="avg_npc_010")]
+[name="Big Bob"]   Ovvio, in fondo prima io…
+[name="Big Bob"]   …
+[name="Big Bob"]   Aggirare le trappole non è realistico. Come pensavo, conviene disinnescarle tutte, così ci muoviamo meglio.
+[name="Big Bob"]   In fondo, la strada più pericolosa per loro tra poco diventerà la più sicura per noi.
+[name="Big Bob"]   Andiamo.
+[Character]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.6, block=true)]
+[Dialog]
+[Blocker(a=0, fadetime=0.6, block=true)]
+[PlayMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.6, crossfade=1.5)]
+[Character(name="avg_npc_010")]
+[name="Big Bob"]   Fermi.
+[name="Big Bob"]   C'è qualcosa che non va.
+[Character(name="avg_npc_010",name2="char_220_grani#1",focus=2)]
+[name="Grani"]   Una trappola?
+[Character(name="avg_npc_010",name2="char_220_grani#1",focus=1)]
+[name="Big Bob"]   No.
+[name="Big Bob"]   Un segno tracciato col sangue…
+[name="Big Bob"]   “…Mostro?”
+[name="Big Bob"]   Che vuol dire? In tutti questi anni non ho mai visto nessuno usare questo segno.
+[Character(name="avg_npc_010",name2="char_220_grani#1",focus=2)]
+[name="Grani"]   …Ah.
+[name="Grani"]   Non sarà mica…
+[Character]
+[name="Cacciatore di taglie"]   Mostro, mostro!
+[name="Cacciatore di taglie"]   N-non venire qui!
+[Dialog]
+[PlaySound(key="$d_gen_walk_n")]
+[Character(name="char_263_skadi#1",fadetime=1)]
+[Delay(time=2)]
+[name="？？？"]   …
+[Character(name="char_220_grani#1")]
+[name="Grani"]   …
+[Character(name="char_263_skadi#1")]
+[name="？？？"]   …
+[Character(name="char_220_grani#2")]
+[name="Grani"]   Sei proprio tu!
+[Character(name="char_263_skadi#2",name2="char_220_grani#3",focus=2)]
+[name="Grani"]   Skadi, tu sei Skadi, vero?
+[Character(name="char_263_skadi#2",name2="char_220_grani#3",focus=1)]
+[name="Skadi"]   …Quindi il capo villaggio di Dewville era con te?
+[Character(name="char_263_skadi#2",name2="char_220_grani#1",focus=2)]
+[name="Grani"]   Eh, cosa? Conosci Carol…
+[Character(name="char_263_skadi#2",name2="char_220_grani#1",focus=1)]
+[name="Skadi"]   Consegnamela. Subito.
+[Character(name="avg_npc_010")]
+[name="Big Bob"]   Grani, quello sguardo non mi piace per niente.
+[Character(name="char_220_grani#4")]
+[name="Grani"]   Questo no, dovremmo prima discuterne con calma…
+[Character(name="char_220_grani#1")]
+[name="Grani"]   Eh, eh?
+[Dialog]
+[Character]
+[stopmusic]
+[PlaySound(key="$e_skill_skulsrsword",volume=0.5,block=true)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0.25, block=true)]
+[CameraShake(duration=0.6, xstrength=5, ystrength=8, vibrato=30, randomness=90, block=true)]
+[Character(name="char_220_grani#1")]
+[name="Grani"]   Uah!
+[PlayMusic(intro="$indust_intro", key="$indust_loop", volume=0.6, crossfade=1.5)]
+[Character(name="char_263_skadi#2")]
+[name="Skadi"]   Questo era solo un avvertimento.
+[Character(name="char_220_grani#1")]
+[name="Grani"]   No, signorina Carol, zio Bob…
+[Character(name="avg_npc_010",name2="char_220_grani#1",focus=1)]
+[name="Big Bob"]   M-ma perché ti attacca?
+[name="Big Bob"]   Non la conoscevi? Com'è che…
+[Character(name="avg_npc_010",name2="char_220_grani#1",focus=2)]
+[name="Grani"]   Niente domande! Presto, scappiamo!
+[Dialog]
+[Character]
+[PlaySound(key="$e_skill_skulsrsword",volume=0.5,block=true)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0.25, block=true)]
+[CameraShake(duration=0.6, xstrength=5, ystrength=8, vibrato=30, randomness=90, block=true)]
+[Character]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[Dialog]
+[PlaySound(key="$d_gen_soldiersrun",volume=0.6)]
+[Blocker(a=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[Character(name="char_220_grani#1")]
+[name="Grani"]   Ah… ah… ci sta ancora inseguendo??
+[Character(name="avg_npc_003")]
+[name="Carol"]   G-Grani, io… io non ce la faccio più a correre…
+[Character(name="avg_npc_010")]
+[name="Big Bob"]   Quella donna… è davvero un mostro, eh? Non ha… neanche il fiatone!
+[Character]
+[Character(name="char_263_skadi#2",fadetime=1)]
+[Delay(time=2)]
+[PlaySound(key="$d_gen_walk_n")]
+[name="Skadi"]   Perché dovrei perdere tempo con voi?
+[Dialog]
+[Character]
+[PlaySound(key="$e_skill_skulsrsword",volume=0.5,block=true)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0.25, block=true)]
+[CameraShake(duration=0.6, xstrength=5, ystrength=8, vibrato=30, randomness=90, block=true)]
+[Character(name="char_220_grani#1")]
+[name="Grani"]   Mi farà a pezzi sul serio, ah, no, cosa vuole fare alla signorina Carol!
+[Character(name="avg_npc_003")]
+[name="Carol"]   I suoi occhi… sono rossissimi… G-Grani!
+[Character(name="char_220_grani#1")]
+[name="Grani"]   Basta, basta, perché devono capitare cose del genere!
+[Character(name="char_220_grani#5")]
+[name="Grani"]   Ferma!
+[Character(name="avg_npc_010")]
+[name="Big Bob"]   Un'imboscata!
+[Character]
+[name="“Capitano”"]   Adesso! Tirate!
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$e_atk_arrow_h")]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0.25, block=true)]
+[CameraShake(duration=0.6, xstrength=5, ystrength=8, vibrato=30, randomness=90, block=true)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$e_atk_arrow_h")]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0.25, block=true)]
+[CameraShake(duration=0.6, xstrength=5, ystrength=8, vibrato=30, randomness=90, block=true)]
+[Character(name="char_263_skadi#2")]
+[name="Skadi"]   Mm?
+[Character(name="avg_npc_008")]
+[name="“Capitano”"]   È lei, la Sciagura che ci ha attaccati! Presto, colpitela!
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$e_atk_arrow_h")]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0.25, block=true)]
+[CameraShake(duration=0.6, xstrength=5, ystrength=8, vibrato=30, randomness=90, block=true)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$e_atk_arrow_h")]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0.25, block=true)]
+[CameraShake(duration=0.6, xstrength=5, ystrength=8, vibrato=30, randomness=90, block=true)]
+[Character(name="char_220_grani#5")]
+[name="Grani"]   Fermatevi!
+[Character(name="avg_npc_008")]
+[name="“Capitano”"]   Che vuoi fare, ragazzino?
+[Character(name="char_220_grani#5")]
+[name="Grani"]   Non so perché mi stia inseguendo, ma è pur sempre una mia collega!
+[Character(name="avg_npc_008")]
+[Dialog]
+[PlaySound(key="$b_char_defboost")]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0.25, block=true)]
+[CameraShake(duration=0.6, xstrength=5, ystrength=8, vibrato=30, randomness=90, block=true)]
+[name="“Capitano”"]   P-perché mi rovini i piani! Bastardo…!
+[Character(name="char_263_skadi#2")]
+[name="Skadi"]   …
+[Character(name="char_220_grani#5")]
+[name="Grani"]   Adesso, presto, andiamo!
+[Character(name="avg_npc_010")]
+[name="Big Bob"]   …Sfondiamo verso est! Via!
+[Character(name="avg_npc_007",name2="avg_npc_007")]
+[name="Cacciatore di taglie"]   Non scapperai! Muori, mostro!!
+[Character(name="char_263_skadi#2")]
+[name="Skadi"]   (In lingua di Ægir) Levatevi di mezzo!
+[Delay(time=0.6)]
+[Dialog]
+[Blocker(block=true)]
+[Image]

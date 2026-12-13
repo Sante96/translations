@@ -1,0 +1,75 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第一关（后）
+[Background]
+[Dialog]
+[Character]
+[name="Grani"]   Che buio questo corridoio! E che strettoia!
+[name="Carol"]   S-scusa, è comodo per nascondersi, ma in fondo è solo una piccola soffitta!
+[name="Carol"]   Il mulino, il granaio, la centralina elettrica… I cacciatori di taglie hanno distrutto un sacco di cose al villaggio. Un posticino come questo non lo degneranno di uno sguardo.
+[name="Grani"]   Sarà anche così… Ugh, ma davvero ci stiamo tutte e due in un buco del genere?!
+[name="Grani"]   Carol, non hai la faccia un po' troppo vicina?!
+[name="Carol"]   Scusa… Ehm, signora agente?
+[name="Grani"]   Lascia perdere il “signora agente”, chiamami Grani e basta.
+[Dialog]
+[Delay(time=1)]
+[Blocker(a=0.5, fadetime=0.6, block=true)]
+[PlayMusic(intro="$m_dia_street_intro", key="$m_dia_street_loop", volume=0.6,crossfade=1)]
+[Background(image="bg_towerinside",fadetime=2,block=true)]
+[Character(name="avg_npc_003",name2="char_220_grani#3",focus=1,fadetime=1)]
+[Delay(time=1)]
+[name="Carol"]   Allora, Grani… prima hai detto di aver ricevuto la richiesta del nostro villaggio per trovare il tesoro dei cavalieri…
+[Character(name="avg_npc_003",name2="char_220_grani#3",focus=2)]
+[name="Grani"]   Sì, e nella richiesta c'era scritto anche che hai davvero tutte le informazioni sul tesoro?
+[Character(name="avg_npc_003",name2="char_220_grani#3",focus=1)]
+[name="Carol"]   La chiave per aprire il tesoro e il luogo in cui si trova sono un segreto che i capi villaggio si tramandano a voce da generazioni.
+[name="Carol"]   Per ora non posso dirti i dettagli… Scusa, non è che voglia nasconderti qualcosa.
+[Character(name="avg_npc_003",name2="char_220_grani#3",focus=2)]
+[name="Grani"]   Nessun problema. Ne parliamo quando ti fiderai di me fino in fondo.
+[Character(name="avg_npc_003",name2="char_220_grani#5",focus=1)]
+[name="Carol"]   Quando i cacciatori di taglie l'hanno saputo, hanno cominciato a minacciare gli abitanti.
+[name="Carol"]   Devastavano i campi, rubavano le provviste per l'inverno, tormentavano la gente… Se non mi fossi fatta avanti, per il villaggio sarebbe stata davvero la fine.
+[name="Carol"]   Bastava fargli sapere che le informazioni sul tesoro le avevo io, e almeno avrebbero smesso di prendersela con gli altri.
+[Character(name="avg_npc_003",name2="char_220_grani#5",focus=2)]
+[name="Grani"]   Ma anche se hai dovuto soffrire così…
+[Character(name="avg_npc_003",name2="char_220_grani#5",focus=1)]
+[name="Carol"]   …Sì, lo so bene, era solo una soluzione temporanea.
+[name="Carol"]   Per fortuna sei arrivata tu.
+[Character(name="char_220_grani#4")]
+[name="Grani"]   Uuh, signorina Carol…
+[Character(name="avg_npc_003")]
+[name="Carol"]   Nella richiesta chiedevamo qualcuno che ci aiutasse a trovare il tesoro, ma in realtà vogliamo solo cacciare quei cacciatori di taglie e riportare la pace al villaggio.
+[name="Carol"]   Per noi, il tesoro è solo l'unica soluzione che abbiamo adesso.
+[name="Carol"]   Le monete d'oro, prima o poi, finiscono. Ma noi su questa terra dovremo viverci per sempre: è l'unica casa che abbiamo…
+[Character(name="avg_npc_003",name2="char_220_grani#3",focus=2)]
+[name="Grani"]   Usare il tesoro per pagare qualcuno che scacci i cacciatori di taglie: si può fare anche così.
+[name="Grani"]   Con abbastanza fondi, potreste perfino assoldare una piccola compagnia di mercenari!
+[Character(name="avg_npc_003",name2="char_220_grani#3",focus=1)]
+[name="Carol"]   Sì.
+[Character(name="avg_npc_003",name2="char_220_grani#3",focus=2)]
+[name="Grani"]   Ora che l'obiettivo è chiaro, la cosa più urgente è andarcene da questo villaggio pieno di teppisti.
+[name="Grani"]   Da questa finestra si vede fuo… Ehm, è un po' alta.
+[name="Grani"]   Signorina Carol, riesci a guardare fuori da questa finestra? I cacciatori di taglie ci stanno ancora cercando?
+[Character(name="avg_npc_003",name2="char_220_grani#3",focus=1)]
+[name="Carol"]   N-non ci arrivo nemmeno io, la finestra è troppo alta…
+[Character(name="avg_npc_003",name2="char_220_grani#2",focus=2)]
+[name="Grani"]   Ti tiro su io…
+[Character]
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Blocker(a=0.5, fadetime=0.6, block=true)]
+[stopmusic(fadetime=1)]
+[Character(name="char_220_grani#3")]
+[name="Grani"]   Op! Adesso ci vedi?
+[Character(name="avg_npc_003")]
+[name="Carol"]   Sì, adesso ci vedo…
+[CameraShake(duration=0.5, xstrength=10, ystrength=12, vibrato=30, randomness=20, block=false)]
+[name="Carol"]   Eh?!
+[Character(name="char_220_grani#1")]
+[CameraShake(duration=0.5, xstrength=10, ystrength=12, vibrato=30, randomness=20, block=false)]
+[name="Grani"]   Signorina Carol! Non agitarti così!
+[Character(name="avg_npc_003")]
+[name="Carol"]   M-ma… cos'era quello…
+[name="Carol"]   Poco fa qualcuno è volato davanti alla finestra…?
+[Delay(time=0.5)]
+[Dialog]
+[Blocker(block=true)]
+[Image]

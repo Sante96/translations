@@ -1,0 +1,68 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第五关（后）
+[largebg(imagegroup="bg_beach_1/bg_beach_2", solidwidth="920/920", solidheight=720,x=-180,fadetime=1)]
+[PlayMusic(intro="$farce_intro", key="$farce_loop", volume=0.8, crossfade=1.5)]
+[playsound(key="$beach",volume=0.8, channel="B", loop=true)]
+[Delay(time=1)]
+[Character]
+[name="Guardia del corpo A"]   Scotta, scotta, scotta! Mi sto bruciando, mi sto bruciando!
+[name="Guardia del corpo B"]   Aaah! I miei capelli!
+[name="Guardia del corpo A"]   Tsk, ritirata, ritirata!
+[Dialog]
+[PlaySound(key="$d_gen_soldiersrun",volume=0.5)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.8, block=true)]
+[Character]
+[Blocker(a=0, fadetime=0.8, block=true)]
+[Character(name="char_134_ifrit_summer_1")]
+[name="Ifrit"]   Ahahah, non c'è niente di più divertente di una bella rissa, eh, Dottore!
+[name="Ifrit"]   Ah, giusto, Dottore: l'ho fatto per salvarti, e ti ho anche dato retta, non ci sono andata pesante, quindi non devi dire a Silence che ho fatto a botte!
+[name="Ifrit"]   Se lo viene a sapere, di sicuro mi carica di compiti un'altra volta!
+[Decision(options="Nessun problema.;I compiti devi farli tu, però.",values="1;2")]
+[Predicate(references="1")]
+[name="Ifrit"]   Eheh, lo sapevo che il Dottore è una brava persona!
+[Predicate(references="2")]
+[name="Ifrit"]   Hmph, allora non sono affari miei!
+[Predicate(references="1;2")]
+[Character(name="char_134_ifrit_summer_1",name2="char_348_ceylon_4#8",focus=2)]
+[name="Ceylon"]   Un lanciafiamme alimentato a Originium… e con questa potenza. Che incantatrice formidabile.
+[Character(name="char_134_ifrit_summer_1",name2="char_348_ceylon_4#8",focus=1)]
+[name="Ifrit"]   Ehi, sorellona, hai occhio! Io sono fortissima!
+[Character(name="char_134_ifrit_summer_1",name2="char_348_ceylon_4#2",focus=2)]
+[name="Ceylon"]   Mi chiamo Ceylon.
+[name="Ceylon"]   Grazie di essere venuta a salvarci.
+[Character(name="char_134_ifrit_summer_1",name2="char_348_ceylon_4#2",focus=1)]
+[name="Ifrit"]   Oh, ehm… di niente. È, è il mio dovere.
+[name="Ifrit"]   Ehi, Dottore, questa ragazza è educatissima. In questi casi cosa devo fare?
+[Decision(options="Sorridere.;Fare un inchino.;Ballare.",values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Character(name="char_134_ifrit_summer_1")]
+[name="Ifrit"]   Oh, va bene, allora ci provo…
+[name="Ifrit"]   Eh? Mi sono dimenticata la carne sulla griglia! Scusate, devo scappare!
+[name="Ifrit"]   Dottore, Ceylon, se dopo vi va una grigliata, venite a cercarmi!
+[playsound(key="$runsand", volume=0.7)]
+[Dialog]
+[Character(fadetime=1,block=true)]
+[Delay(time=1)]
+[Decision(options="E se n'è andata così, di corsa.",values="1")]
+[Predicate(references="1")]
+[Character(name="char_348_ceylon_4#2")]
+[name="Ceylon"]   Dottore, torniamo indietro anche noi, presto.
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Background(image="bg_hotel")]
+[stopmusic(fadetime=1)]
+[Blocker(a=0, fadetime=2, block=false)]
+[Character(name="char_188_helage_1")]
+[name="？？？"]   Dottore, ce l'avete fatta senza un graffio. Bene.
+[Character(name="char_188_helage_1",name2="char_348_ceylon_4#5",focus=2)]
+[name="Ceylon"]   La ringrazio molto per il suo aiuto. Posso chiederle…
+[Character(name="char_188_helage_1",name2="char_348_ceylon_4#5",focus=1)]
+[name="Hellagur"]   Può chiamarmi Hellagur.
+[name="Hellagur"]   Come il Dottore, anch'io vengo da Rhodes Island.
+[Character(name="char_188_helage_1")]
+[name="Hellagur"]   Dottore, hai un momento? Devo dirti una cosa in privato.
+[stopsound(channel="B", fadetime=1)]
+[Delay(time=0.6)]
+[Dialog]
+[Blocker(block=true)]
+[Image]

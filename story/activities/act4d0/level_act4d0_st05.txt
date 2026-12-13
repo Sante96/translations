@@ -1,0 +1,672 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第一关（前）
+[Dialog]
+[Delay(time=1)]
+[Dialog]
+[Character]
+[Background(image="bg_light",screenadapt="coverall",fadetime=2)]
+[Delay(time=3)]
+Tutto era bianco.
+Il cielo sopra la testa e il suolo sotto i piedi: fin dove arrivava lo sguardo, tutto era colmo di un bianco silenzioso.
+Bianco puro, silenzio, il vuoto assoluto.
+Solo una fiammella tremolava, accesa.
+A un certo punto si era insinuata in silenzio nel sogno, per poi sciogliersi e svanire al risveglio.
+“Dove mi trovo?”
+Nessuna risposta.
+“Perché sono qui?”
+Nessuna risposta.
+“Come faccio ad andarmene?”
+Nessuna risposta.
+“…”
+Oltre a me, non c'era nessuno.
+Oltre a me, non c'era niente.
+E allora,
+di tutti i dubbi ne restava soltanto uno—
+“Tu… che cosa sei?”
+…
+…
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[PlayMusic(intro="$m_dia_street_intro", key="$m_dia_street_loop", volume=0.8, crossfade=1.5)]
+[Background(image="bg_corridor",screenadapt="coverall")]
+[Blocker(a=0, fadetime=1, block=true)]
+02:35 P.M.  Meteo/Coperto, poi pioggia leggera 
+Nave di Rhodes Island, cabina 2, alloggi degli operatori 
+[Dialog]
+[Character(name="char_134_ifrit_5#7",fadetime=2,block=true)]
+[Delay(time=2)]
+[name="Ifrit"]  !!
+[name="Ifrit"]  …Fiuu.
+[Character(name="char_134_ifrit_5#7")]
+[name="Ifrit"]  (Di nuovo. Perché faccio sempre quel sogno? Che diavolo è?)
+[name="Ifrit"]  (Ugh, a forza di dormirci sopra ho la testa tutta schiacciata, che male.)
+[name="Ifrit"]  (Si gratta la testa) Che palle, è tutta colpa di quella peste del Dottore! Questi esercizi sono troppo difficili!
+[name="Ifrit"]  Ma che razza di esercizio è? Devo pure calcolare l'area? Ma che roba è?
+[CameraShake(duration=1, xstrength=8, ystrength=6, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Character(name="char_134_ifrit_5#4")]
+[name="Ifrit"]  Waaah!
+[name="Ifrit"]  Ferma, ferma, ferma! Non adesso, non prendere fuoco, ehi!
+[Character(name="char_134_ifrit_5#7")]
+[name="Ifrit"]  Uuugh…
+[name="Ifrit"]  Alla fine ho bruciacchiato l'angolo della scrivania… vabbè, almeno i compiti si sono salvati.
+[name="Ifrit"]  Quella peste del Dottore…
+[Dialog]
+[Character]
+[Blocker(a=1, initr=2, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Character(fadetime=0)]
+[cameraEffect(effect="Grayscale", keep=true, amount=1, fadetime=0)]
+[Blocker(a=0, fadetime=0.5, block=true)]
+[Character(name="char_134_ifrit_5#3")]
+[name="Ifrit"]  Ehi, devo finirli tutti per forza? Che rottura…
+[name="Ifrit"]  Eh? Studiare mi fa bene?
+[Character(name="char_134_ifrit_5#9")]
+[name="Ifrit"]  Ma va', certo che lo so! Sennò chi è che si metterebbe a studiare con te!
+[name="Ifrit"]  Ma i compiti sono troppi! E poi che differenza c'è tra questa parola e questa…
+[name="Ifrit"]  Solo perché ho detto due cose su di te, Silence mi ha pure portato via i peperoncini secchi. È tutta colpa tua!
+[Character(name="char_134_ifrit_5#2")]
+[name="Ifrit"]  Ehi, e ridi pure?!
+[Decision(options="So dove nasconde i peperoncini secchi.;……;Una zampa di verme delle sabbie alla brace, ne vuoi una?",values="1;2;3")]
+[Predicate(references="1")]
+[Character(name="char_134_ifrit_5#7")]
+[name="Ifrit"]  Davvero?! Dove?!
+[name="Ifrit"]  Se andiamo a prenderli insieme, la sgridata non ce la toglie nessuno, né a te né a me.
+[Predicate(references="2")]
+[Character(name="char_134_ifrit_5#2")]
+[name="Ifrit"]  Non continuare a sorridere senza dire niente, è inquietante!
+[name="Ifrit"]  Non è che non hai nessuna voglia di rispondermi?
+[Predicate(references="3")]
+[Character(name="char_134_ifrit_5#9")]
+[name="Ifrit"]  Bleah, Dottore, cos'è questa roba?
+[name="Ifrit"]  Toglila, toglila, non la voglio! —Mmmh?
+[CameraShake(duration=1, xstrength=8, ystrength=6, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Character(name="char_134_ifrit_5#7")]
+[name="Ifrit"]  Mh?
+[name="Ifrit"]  (Mastica) Uh.
+[name="Ifrit"]  (Deglutisce) Gulp… eh?
+[name="Ifrit"]  C-cos'ho mangiato?
+[name="Ifrit"]  Vabbè…
+[Predicate(references="1;2;3")]
+[Character(name="char_134_ifrit_5#5")]
+[name="Ifrit"]  A proposito, Dottore, Silence domani parte per una missione?
+[name="Ifrit"]  Che ne dici di portarmi con voi? Sai quanto sono forte, no?
+[name="Ifrit"]  Vai a parlarle tu, convincila a far venire anche me, eh?
+[Decision(options="Questa missione è solo per sistemare le ultime cose. Il tuo forte è combattere, no?;Questo mese ci sono state un po' troppe lamentele. Per ora porta pazienza, d'accordo?",values="1;2")]
+[Predicate(references="1")]
+[Character(name="char_134_ifrit_5#7")]
+[name="Ifrit"]  Ma che dici? Quella roba la so fare anch'io!
+[name="Ifrit"]  E allora perché adesso non c'è da combattere? Mandami, voglio far vedere a tutti quanto sono forte!
+[Predicate(references="2")]
+[Character(name="char_134_ifrit_5#2")]
+[name="Ifrit"]  Ho una potenza di fuoco che può incenerire un intero campo di battaglia: sono solo invidiosi perché loro non ci riescono!
+[name="Ifrit"]  Non me ne frega niente di quello che dicono!
+[Predicate(references="1;2")]
+[Character(name="char_134_ifrit_5#2")]
+[name="Ifrit"]  Almeno tu e Silence vi fidate di me, no?
+[name="Ifrit"]  Che gli altri non capiscano non mi importa, non sono affari miei,
+[name="Ifrit"]  ma perché lo dite anche voi! Perché!
+[CameraShake(duration=1, xstrength=8, ystrength=6, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Decision(options="Ifrit, calmati!",values="1")]
+[Predicate(references="1")]
+[Character(name="char_134_ifrit_5#8")]
+[name="Ifrit"]  Ugh!
+[Dialog]
+[Character]
+[Blocker(a=1, initr=2, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Character(fadetime=0)]
+[cameraEffect(effect="Grayscale", keep=true, amount=0, fadetime=0)]
+[Blocker(a=0, fadetime=0.5, block=true)]
+[Character(name="char_134_ifrit_5#7")]
+[name="Ifrit"]  Che palle.
+[name="Ifrit"]  Vabbè, al diavolo. Vediamo: questa, questa e questa… tutte C.
+[name="Ifrit"]  E questa… non ci capisco molto, vabbè, scrivo una cosa a caso.
+[Character(name="char_134_ifrit_5#1")]
+[name="Ifrit"]  Ecco fatto…!
+[Dialog]
+[Character]
+[CameraShake(duration=0.3, xstrength=5, ystrength=3, vibrato=30, randomness=90, fadeout=true, block=true)]
+[name="Operatore medico"]  È ora della visita, Ifrit.
+[Character(name="char_134_ifrit_5#9")]
+[name="Ifrit"]  Bleah.
+[name="Ifrit"]  Ecco che arriva la rompiscatole.
+[Character(name="char_016_medic")]
+[name="Operatore medico"]  Cos'è quest'odore di bruciato…
+[name="Operatore medico"]  Ifrit? Permesso.
+[name="Operatore medico"]  Oggi dobbiamo misurare la densità dei cristalli di Originium nel sangue, per favore collabora… mh? Cos'è successo a questa scrivania? Perché è bruciacchiata?
+[Character(name="char_016_medic",name2="char_134_ifrit_5#9",focus=2)]
+[name="Ifrit"]  Niente. È stato un incidente.
+[Character(name="char_016_medic",name2="char_134_ifrit_5#9",focus=1)]
+[name="Operatore medico"]  Ifrit… così è pericoloso.
+[name="Operatore medico"]  A Rhodes Island le fiamme libere sono vietate, e tu in particolare devi controllarti bene.
+[name="Operatore medico"]  Ho detto agli altri che non si possono usare farmaci inibitori, però serve anche la tua collaborazione…
+[Character(name="char_016_medic",name2="char_134_ifrit_5#9",focus=2)]
+[name="Ifrit"]  …
+[name="Ifrit"]  Quante chiacchiere. Ma la vuoi smettere?!
+[Character(name="char_016_medic",name2="char_134_ifrit_5#9",focus=1)]
+[name="Operatore medico"]  …Ifrit, io sono solo un'infermiera qualunque, coi bambini non ci so fare molto,
+[name="Operatore medico"]  quindi, se possibile, potremmo parlarne con calma…
+[Character(name="char_016_medic",name2="char_134_ifrit_5#2",focus=2)]
+[name="Ifrit"]  Chi sarebbe la bambina, eh? Che palle che sei!
+[name="Ifrit"]  Perché devo avere a che fare con gente come te? Non potete lasciarmi in pace?!
+[Character(name="char_016_medic",name2="char_134_ifrit_5#2",focus=1)]
+[name="Operatore medico"]  Ifrit… anch'io ho il mio lavoro da fare.
+[Character(name="char_016_medic",name2="char_134_ifrit_5#2",focus=2)]
+[name="Ifrit"]  E allora non impicciarti degli affari miei! L'ho detto un sacco di volte: quelli col camice bianco, solo a vederli mi viene la nausea!
+[name="Ifrit"]  Spostati, non bloccarmi la porta.
+[Character(name="char_016_medic",name2="char_134_ifrit_5#2",focus=1)]
+[name="Operatore medico"]  Ma, la visita…
+[Character(name="char_016_medic",name2="char_134_ifrit_5#2",focus=2)]
+[name="Ifrit"]  Ti ho detto di levarti di mezzo!
+[CameraShake(duration=1, xstrength=5, ystrength=3, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Character(name="char_134_ifrit_5#4")]
+[name="Ifrit"]  Aah!!
+[name="Ifrit"]  I-i miei compiti! Stanno, stanno bruciando!
+[Character(name="char_134_ifrit_5#2")]
+[name="Ifrit"]  Che hai combinato, eh?! Che hai fatto?!
+[Character(name="char_016_medic",name2="char_134_ifrit_5#2",focus=1)]
+[name="Operatore medico"]  Ifrit! Presto, presto, spegni il fuoco!
+[CameraShake(duration=1, xstrength=5, ystrength=3, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Character(name="char_134_ifrit_5#2")]
+[name="Ifrit"]  L'ho detto, lasciatemi in pace!!
+[name="Ifrit"]  E adesso come me li ripaghi!
+[Character(name="char_016_medic")]
+[name="Operatore medico"]  No, no! Vado a chiamare la signorina Nightingale, aspetta un attimo, per favore!
+[Dialog]
+[Character(fadetime=1)]
+[Delay(time=1)]
+[Character(name="char_134_ifrit_5#8")]
+[name="Ifrit"]   …No, non va bene.
+[name="Ifrit"]   Che cos'ho combinato di nuovo, maledizione…
+[name="Ifrit"]   Ah, i compiti!
+[Character(name="char_134_ifrit_5#3")]
+[name="Ifrit"]   Mh… tutti bruciacchiati.
+[name="Ifrit"]   (Neanche Silence vuole portarmi con sé. Maledizione, eppure sono fortissima!)
+[name="Ifrit"]   (E adesso anche il Dottore è uscito, e restano solo quegli antipatici col camice bianco…)
+[name="Ifrit"]   (Che palle. Se hanno così paura di me, che mi stiano alla larga e basta.)
+[name="Ifrit"]   (Il quaderno… è un po' bruciacchiato, ma va ancora bene, no?)
+[name="Ifrit"]   (Vabbè, intanto porto gli esercizi sulla scrivania del Dottore, e dovrebbe essere tutto a posto, no?)
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background(image="bg_bridge",screenadapt="coverall")]
+[Blocker(a=0, fadetime=2, block=true)]
+[Character(name="char_193_frostl_1#4",fadetime=0.5,block=true)]
+[Delay(time=2)] 
+[name="Frostleaf"]  ? 
+[Character(name="char_193_frostl_1#6")]
+[name="Frostleaf"]  …
+[name="Frostleaf"]  Ti serve qualcosa?
+[Character(name="char_144_red_7#7")]
+[CameraShake(duration=0.3, xstrength=5, ystrength=3, vibrato=30, randomness=90, fadeout=true, block=true)]
+[name="Projekt Red"]  !
+[Character(name="char_193_frostl_1#3")]
+[name="Frostleaf"]  Se ti muovi così, gli operatori normali si spaventano.
+[Character(name="char_144_red_7#6")]
+[name="Projekt Red"]  Sto solo camminando.
+[Character(name="char_193_frostl_1#3")]
+[name="Frostleaf"]  Gli operatori normali non camminano sui muri.
+[Character(name="char_144_red_7#4")]
+[name="Projekt Red"]  ?
+[Character(name="char_193_frostl_1#5")]
+[name="Frostleaf"]  Lascia stare.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Character(name="char_193_frostl_1",name2="char_144_red_7",focus=1)]
+[name="Frostleaf"]  Quello che hai in mano è…
+[Character(name="char_193_frostl_1",name2="char_144_red_7",focus=2)]
+[name="Projekt Red"]  Sono i compiti.
+[name="Projekt Red"]  Una seccatura. Ma Kal'tsit ha detto che bisogna ascoltare il Dottore. Red non ha scelta.
+[name="Projekt Red"]  Questo lo capisci? Questa parola. Red non la capisce.
+[Character(name="char_193_frostl_1#6",name2="char_144_red_7",focus=1)]
+[name="Frostleaf"]  Tu… tu che fai una domanda a me?
+[Character(name="char_193_frostl_1#6",name2="char_144_red_7",focus=2)]
+[name="Projekt Red"]  Non lo sai?
+[Character(name="char_193_frostl_1#3",name2="char_144_red_7",focus=1)]
+[name="Frostleaf"]  Provo a vedere. Fammi dare un'occhiata.
+[name="Frostleaf"]  Questa parola, mh, non è poi così difficile da capire.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Blocker(a=0, fadetime=1, block=true)]
+[Character(name="char_193_frostl_1")]
+[name="Frostleaf"]  …Più o meno è così.
+[name="Frostleaf"]  Detto così, si capisce? Ho paura di non averlo spiegato bene.
+[Character(name="char_193_frostl_1",name2="char_144_red_7",focus=2)]
+[name="Projekt Red"]  Sì. Molto chiaro.
+[Character(name="char_193_frostl_1",name2="char_144_red_7",focus=1)]
+[name="Frostleaf"]  Meno male.
+[name="Frostleaf"]  Però potresti anche chiedere direttamente al Dottore. Le sue spiegazioni sono di sicuro più precise delle mie.
+[Character(name="char_193_frostl_1",name2="char_144_red_7",focus=2)]
+[name="Projekt Red"]  Anche. Ma con Frostleaf Red si sente più a suo agio a parlare.
+[Character(name="char_193_frostl_1",name2="char_144_red_7",focus=1)]
+[name="Frostleaf"]  …Capisco.
+[Dialog]
+[Character]
+[name="？？？"]  Che ci fate qui a bloccare il passaggio!
+[Character(name="char_134_ifrit_5",fadetime=0.5,block=true)]
+[Delay(time=1)]
+[name="Ifrit"]  Oh, ma questa non è Cappuccetto Rosso? Che miracolo, stavolta non sei spuntata dal nulla in mezzo alla lezione…
+[Character(name="char_144_red_7")]
+[name="Projekt Red"]  —Ifrit.
+[Character(name="char_193_frostl_1")]
+[name="Frostleaf"]  Ifrit, non avvicinarti troppo a lei.
+[name="Frostleaf"]  Red ha un istinto di difesa molto forte e reagisce senza pensare. Non farti male.
+[Character(name="char_144_red_7")]
+[name="Projekt Red"]  Istinto di difesa?
+[Character(name="char_193_frostl_1")]
+[name="Frostleaf"]  Cosa succede alle cose che ti arrivano a meno di cinque centimetri?
+[Character(name="char_144_red_7")]
+[name="Projekt Red"]  Red le taglia.
+[Character(name="char_193_frostl_1")]
+[name="Frostleaf"]  Visto? 
+[Character(name="char_134_ifrit_5",name2="char_193_frostl_1",focus=1)]
+[name="Ifrit"]  Ah… tu, faccia di ghiaccio, la conosci proprio bene, eh?
+[Character(name="char_134_ifrit_5",name2="char_193_frostl_1",focus=2)]
+[name="Frostleaf"]  Sul manuale degli operatori ho chiesto parecchi chiarimenti all'istruttrice Dobermann.
+[Character(name="char_193_frostl_1",name2="char_144_red_7",focus=1)]
+[name="Frostleaf"]  Però, Red, con gli altri operatori potresti rilassarti un pochino?
+[Character(name="char_193_frostl_1",name2="char_144_red_7#4",focus=2)]
+[name="Projekt Red"]  ?
+[Character(name="char_193_frostl_1",name2="char_144_red_7#4",focus=1)]
+[name="Frostleaf"]  Lascia stare…
+[Character(name="char_134_ifrit_5#6")]
+[name="Ifrit"]  Pff, ahahahah.
+[Character(name="char_134_ifrit_5#6",name2="char_144_red_7",focus=2)]
+[name="Projekt Red"]  Fa ridere?
+[Character(name="char_134_ifrit_5#3",name2="char_144_red_7",focus=1)]
+[name="Ifrit"]  Eh?
+[Character(name="char_193_frostl_1")]
+[name="Frostleaf"]  Red, non intendeva questo.
+[Character(name="char_134_ifrit_5#7")]
+[name="Ifrit"]  Tsk.
+[Character(name="char_134_ifrit_5#7",name2="char_193_frostl_1",focus=2)]
+[name="Frostleaf"]  Mh…? Cos'hai nascosto dietro la schiena?
+[Character(name="char_134_ifrit_5#7",name2="char_193_frostl_1",focus=1)]
+[name="Ifrit"]  Eh? Ah, sono, sono i compiti.
+[name="Ifrit"]  La Grande Ifrit li ha finiti senza nessuna fatica, sai.
+[Character(name="char_134_ifrit_5#7",name2="char_193_frostl_1",focus=2)]
+[name="Frostleaf"]  Ah sì… mh, meno male.
+[Character(name="char_134_ifrit_5#7",name2="char_144_red_7",focus=2)]
+[name="Projekt Red"]  Red sente odore di bruciato.
+[name="Projekt Red"]  Ifrit, i compiti si sono bruciati.
+[Character(name="char_134_ifrit_5#8",name2="char_144_red_7",focus=1)]
+[name="Ifrit"]  …
+[name="Ifrit"]  Non l'ho fatto apposta.
+[Character(name="char_134_ifrit_5#8",name2="char_144_red_7",focus=2)]
+[name="Projekt Red"]  Oh.
+[Character(name="char_134_ifrit_5#9",name2="char_144_red_7",focus=1)]
+[name="Ifrit"]  …Pensi che li abbia bruciati perché non li avevo finiti?
+[Character(name="char_134_ifrit_5#9",name2="char_144_red_7",focus=2)]
+[name="Projekt Red"]  Red non lo sa.
+[Character(name="char_134_ifrit_5#9",name2="char_144_red_7",focus=1)]
+[name="Ifrit"]  Se hai qualcosa da dire, dillo, non parlare così.
+[Character(name="char_134_ifrit_5#9",name2="char_144_red_7",focus=2)]
+[name="Projekt Red"]  ?
+[Character(name="char_193_frostl_1#6")]
+[name="Frostleaf"]  Aspetta, Ifrit, Red non è molto brava a parlare…
+[Character(name="char_134_ifrit_5#9",name2="char_144_red_7",focus=2)]
+[name="Projekt Red"]  Sei arrabbiata?
+[Character(name="char_134_ifrit_5#9",name2="char_144_red_7",focus=1)]
+[name="Ifrit"]  …
+[name="Ifrit"]  Che palle, ti odio. Perché devo fare lezione con te?
+[name="Ifrit"]  Ma che succede oggi, è tutto una rottura… perché sono così sfortunata?
+[Character(name="char_134_ifrit_5#9",name2="char_193_frostl_1",focus=2)]
+[name="Frostleaf"]  Calmati, Ifrit.
+[name="Frostleaf"]  Sento che la temperatura intorno sta salendo. È pericoloso.
+[Character(name="char_134_ifrit_5#2",name2="char_193_frostl_1",focus=1)]
+[name="Ifrit"]  …Eh?
+[name="Ifrit"]  Che ne sai tu? Sto benissimo, non parlarmi con quel tono da so-tutto-io!
+[Character(name="char_144_red_7#7")]
+[name="Projekt Red"]  Minaccia?
+[Character(name="char_193_frostl_1#6",name2="char_144_red_7#5",focus=1)]
+[name="Frostleaf"]  Red, non fraintendere! Parla sempre così!
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.3, block=true)]
+[stopmusic(fadetime=1)]
+[Background(image="bg_light",screenadapt="coverall")]
+[Blocker(a=0, fadetime=0.3, block=true)]
+Mostro.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.3, block=true)]
+[Background(image="bg_bridge",screenadapt="coverall")]
+[Blocker(a=0, fadetime=0.3, block=true)]
+[Character(name="char_134_ifrit_5#9")]
+[name="Ifrit"]  Ugh.
+[Character(name="char_193_frostl_1#6",name2="char_144_red_7",focus=2)]
+[name="Projekt Red"]  Capito.
+[Character(name="char_134_ifrit_5#2")]
+[name="Ifrit"]  Ma che hai capito…?
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.3, block=true)]
+[Background(image="bg_light",screenadapt="coverall")]
+[Blocker(a=0, fadetime=0.3, block=true)]
+Mostro.
+Un mostro che fa del male agli altri. Un mostro che brucia tutto. Un mostro che non sa controllarsi.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.3, block=true)]
+[Background(image="bg_bridge",screenadapt="coverall")]
+[Blocker(a=0, fadetime=0.3, block=true)]
+[Character(name="char_134_ifrit_5#9")]
+[name="Ifrit"]  Mi… mi fa male, tanto male…
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.3, block=true)]
+[Background(image="bg_light",screenadapt="coverall")]
+[Blocker(a=0, fadetime=0.3, block=true)]
+Mostro.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.3, block=true)]
+[Background(image="bg_bridge",screenadapt="coverall")]
+[Blocker(a=0, fadetime=0.3, block=true)]
+[Character(name="char_144_red_7#5")]
+[name="Projekt Red"]  Stai per prendere fuoco? 
+[Character(name="char_134_ifrit_5#2",name2="char_193_frostl_1#6",focus=2)]
+[name="Frostleaf"]  Aspetta, Ifrit… non adesso.
+[Character(name="char_134_ifrit_5#2")]
+[name="Ifrit"]  Che ve ne importa?
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.3, block=true)]
+[Background(image="bg_light",screenadapt="coverall")]
+[Blocker(a=0, fadetime=0.3, block=true)]
+Mostro.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.3, block=true)]
+[Background(image="bg_bridge",screenadapt="coverall")]
+[Blocker(a=0, fadetime=0.3, block=true)]
+[Character(name="char_134_ifrit_5#2")]
+[name="Ifrit"]  E voi che ne sapete di me?
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.3, block=true)]
+[Background(image="bg_light",screenadapt="coverall")]
+[Blocker(a=0, fadetime=0.3, block=true)]
+Mostro.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.3, block=true)]
+[Background(image="bg_bridge",screenadapt="coverall")]
+[Blocker(a=0, fadetime=0.3, block=true)]
+[Character(name="char_193_frostl_1#6")]
+[name="Frostleaf"]  Fermati!
+[Character(name="char_144_red_7#5")]
+[name="Projekt Red"]  Minaccia me. No: minaccia Rhodes Island.
+[Character(name="char_193_frostl_1#6",name2="char_144_red_7#5",focus=1)]
+[name="Frostleaf"]  Non attaccarla, Red! Si è solo scaldata un attimo!
+[name="Frostleaf"]  Voi due—
+[Character(name="char_134_ifrit_5#2")]
+[name="Ifrit"]  Chi si sarebbe scaldata? Stai dicendo che sono una testa calda? Sono lucidissima! Quel tuo po' di freddo non serve a niente, vattene, o vuoi finire in cenere anche tu!
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.3, block=true)]
+[Background(image="bg_light",screenadapt="coverall")]
+[Blocker(a=0, fadetime=0.3, block=true)]
+No. Non devo.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.3, block=true)]
+[Background(image="bg_bridge",screenadapt="coverall")]
+[Blocker(a=0, fadetime=0.3, block=true)]
+[Character(name="char_144_red_7#5")]
+[name="Projekt Red"]  Non sa controllarsi. Debole.
+[Character(name="char_134_ifrit_5#2")]
+[name="Ifrit"]  Cappuccetto Rosso, finirai arrosto!
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.3, block=true)]
+[Background(image="bg_light",screenadapt="coverall")]
+[Blocker(a=0, fadetime=0.3, block=true)]
+Mostro.
+No, non devo, loro sono amiche.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.3, block=true)]
+[Background(image="bg_bridge",screenadapt="coverall")]
+[Blocker(a=0, fadetime=0.3, block=true)]
+[Character(name="char_193_frostl_1#6")]
+[name="Frostleaf"]  No! Ifrit!
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.3, block=true)]
+[Background(image="bg_light",screenadapt="coverall")]
+[Blocker(a=0, fadetime=0.3, block=true)]
+Mostro!
+No! Non lo sono!!
+Le fiamme ardono.
+Le fiamme ardono furiose.
+Il mostro gigante ridacchia.
+La stanza bianca brucia fino a diventare nera e carbonizzata.
+Qualcuno piange, qualcuno scappa.
+Oh, ma dove sono?
+Qualcuno si avvicina. È familiare, è così alto…
+[Character(name="char_134_ifrit_5#8")]
+[name="Ifrit"]  No…
+[name="Ifrit"]  Sa… aiuta… tutti…
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.3, block=true)]
+[Background(image="bg_bridge",screenadapt="coverall")]
+[Blocker(a=0, fadetime=0.3, block=true)]
+[Dialog]
+[Character]
+[Character(name="char_249_muesys_8#8")]
+[name="？？？"] Oh, oh, oh-oh, ma che state combinando tutti quanti?
+[name="？？？"] Iffy? Non si accendono fuochi nei corridoi, eh. Se Saria lo venisse a sapere si arrabbierebbe. E anche Silence, ovviamente.
+[name="？？？"] Andate…!
+[Character(name="char_134_ifrit_5#4")]
+[name="Ifrit"]  No, non è… tu non sei…
+[Character(name="char_249_muesys_8#8")]
+[name="？？？"] Molecole d'acqua, riunitevi e placate queste fiamme…
+[Character(name="char_134_ifrit_5#3")]
+[CameraShake(duration=0.5, xstrength=5, ystrength=3, vibrato=30, randomness=90, fadeout=true, block=true)]
+[name="Ifrit"]  ?! 
+[name="Ifrit"]  Pfah— quest'acqua è gelata!
+[Character(name="char_134_ifrit_5#4")]
+[name="Ifrit"]  Eh… MuMu?!
+[name="Ifrit"]  MuMu, aiutami… io non voglio…
+[Dialog]
+[Character]
+[Character(name="char_249_muesys_8#1",fadetime=1,block=true)]
+[Delay(time=1)]
+[name="？？？"] Ssh— non dire a nessuno che sono passata a giocare, eh.
+[name="？？？"] Nessun problema! Lascia fare a me.
+[name="？？？"] Ehehe, vederti ancora così piena di energia mi tranquillizza.
+[name="？？？"] Però devi rispettare il nostro patto, d'accordo, Iffy?
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_light",screenadapt="coverall")]
+[Delay(time=1)]
+[Blocker(a=0, fadetime=1, block=true)]
+Violenta.
+Sfrenata.
+Prepotente.
+Distrugge sempre tutto.
+…
+In fondo lo so anch'io.
+Gli esperimenti che fanno male sono odiosi.
+Gli sguardi di quelli col camice bianco sono odiosi.
+Q u e s t a  t e r r a  è  o d i o s a.
+Altro che vita.
+Altro che futuro.
+Basta che appicchi un fuoco, basta che bruci abbastanza forte, e tutti quelli che mi guardano con disprezzo, quei muri bianchi e quel disinfettante che pizzica il naso, tutto, tutto quanto sparirà tra le fiamme.
+Mi basta che le persone a cui voglio bene restino.
+Degli altri che me ne importa?
+—Prima di arrivare qui, la pensavo così.
+Ho sempre creduto di pensarla così.
+Ma adesso è diverso.
+Violenta.
+Eh, lo so benissimo.
+Sfrenata.
+Va bene, starò più attenta.
+Prepotente.
+…Non è poi così grave, dai.
+Distrugge sempre tutto.
+Mica lo voglio, io!
+Non è che non lo capisca. Tante cose, chi le vorrebbe mai così?
+Ma almeno, hmpf…
+Quello che mi avete detto, l'ho fatto.
+Non posso mica bruciare Rhodes Island, né i compiti.
+E nemmeno gli amici, hmpf… i miei amici devono essere fantastici come me!
+Quindi va tutto bene. Non mi sono impegnata abbastanza. Devo impegnarmi ancora di più!
+State a guardare, vi lascerò tutti a bocca aperta!
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background(image="bg_corridor",screenadapt="coverall")]
+[Blocker(a=0, fadetime=2, block=true)]
+[PlayMusic(intro="$m_dia_street_intro", key="$m_dia_street_loop", volume=0.8, crossfade=1.5)]
+[Character(name="char_134_ifrit_5#7")]
+[CameraShake(duration=0.5, xstrength=5, ystrength=3, vibrato=30, randomness=90, fadeout=true, block=true)]
+[name="Ifrit"]  Hmpf!!
+[Decision(options=" Un intero corridoio distrutto in un colpo solo?;Una zampa di verme delle sabbie alla brace, ne vuoi una?",values="1;2")]
+[Predicate(references="1")]
+[name="Ifrit"] N-non è vero! Che palle, non sono affari tuoi!
+[name="Ifrit"] Uff… Cappuccetto Rosso e le altre stanno bene…?
+[name="Ifrit"] Hai fatto mettere al riparo Cappuccetto Rosso? Hmpf, almeno questo l'hai capito.
+[name="Ifrit"] Io sono pericolosa? Tutti sono in pericolo? Ah…
+[Predicate(references="2")]
+[Character(name="char_134_ifrit_5#9")]
+[name="Ifrit"]  Danne una anche a me… n-no, aspetta! Non la voglio mica! 
+[name="Ifrit"]  Tanto… non riuscirei a mandarla giù.
+[Predicate(references="1;2")]
+[Character(name="char_134_ifrit_5#3")]
+[name="Ifrit"]  Quella cosa, del corridoio, ugh, non volevo distruggerlo apposta… insomma, s-scusa!
+[name="Ifrit"]  Accidenti, come ho fatto a ridurmi così…
+[name="Ifrit"]  A proposito, non dovevi controllare i compiti? Tieni!
+[CameraShake(duration=0.5, xstrength=5, ystrength=3, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Decision(options="Questo quaderno pare uscito da un incendio.;……",values="1;2")]
+[Predicate(references="1")]
+[Character(name="char_134_ifrit_5#3")]
+[name="Ifrit"]  Uffa, se ti fa schifo non prenderlo!
+[Predicate(references="2")]
+[Character(name="char_134_ifrit_5#9")]
+[name="Ifrit"]  Riesci a capire cos'è, vero?
+[Predicate(references="1;2")]
+[Character(name="char_134_ifrit_5#7")]
+[name="Ifrit"]  Tieni, questi sono i miei compiti.
+[name="Ifrit"]  C'è stato un piccolo inconveniente ed è finito così… ehi, cos'è quella faccia? Hai qualcosa da ridire?!
+[name="Ifrit"]  Insomma, è così! Che tu ci creda o no, li ho finiti, li ho finiti davvero!
+[name="Ifrit"]  Mh, al m-massimo si è strappato un pochino, si è bruciato un po' e poi si è bagnato un po'.
+[name="Ifrit"]  Ehm ehm, e ci sono un po' di risposte messe a caso, ma d'ora in poi li farò per bene!
+[Character(name="char_134_ifrit_5#3")]
+[name="Ifrit"]  …
+[name="Ifrit"]  Ho combinato un altro disastro.
+[name="Ifrit"]  Se vuoi sgridarmi, fallo pure. Scusa.
+[Decision(options="Ifrit, porgi la mano.",values="1")]
+[Predicate(references="1")]
+[Character(name="char_134_ifrit_5#3")]
+[name="Ifrit"]  Eh? Ma che vuoi fare?
+[name="Ifrit"]  Ecco. Non picchiare troppo forte, eh!
+[CameraShake(duration=0.5, xstrength=5, ystrength=3, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Delay(time=1)]
+[Character(name="char_134_ifrit_5#4")]
+[name="Ifrit"]  Mh?
+[Character(name="char_134_ifrit_5#7")]
+[name="Ifrit"]  Questo è… peperoncino fantasma essiccato? Il mio peperoncino secco preferito!
+[name="Ifrit"]  Eh, cosa? È per me?
+[Character(name="char_134_ifrit_5#3")]
+[name="Ifrit"]  Ma che… ma che fai! Idiota, sappi che non basta uno spuntino da quattro soldi per, per…
+[name="Ifrit"]  (Tira su col naso rumorosamente)
+[name="Ifrit"]  Ah, allora capisci al volo! Anche se continuo a pensare che voi col camice bianco abbiate qualcosa che non va!
+[name="Ifrit"]  Tu… diciamo che sei un'eccezione, va'! (A bassa voce)
+[name="Ifrit"]  Però ti avverto! Non trattarmi sempre come una bambina, come fa Silence!
+[name="Ifrit"]  Mi arrabbio sul serio! E quando mi arrabbio faccio paurissimaaa!
+[Decision(options="Sei un'operatrice eccellente.;Che grinta, Iffy.",values="1;2")]
+[Predicate(references="1")]
+[Character(name="char_134_ifrit_5#3")]
+[name="Ifrit"]  Eh, ehm, ehm, ma che dici all'improvviso? È ovvio, no!
+[Predicate(references="2")]
+[Character(name="char_134_ifrit_5#3")]
+[name="Ifrit"]  Pff— coff, coff coff.
+[name="Ifrit"]  Chi ti ha detto quel nomignolo… no, aspetta, ch-chi ti ha dato il permesso di chiamarmi così?!
+[Predicate(references="1;2")]
+[Decision(options="Alla prossima operazione, partecipi anche tu.",values="1")]
+[Predicate(references="1")]
+[Character(name="char_134_ifrit_5#4")]
+[name="Ifrit"]  !!
+[name="Ifrit"]  Dici sul serio?!
+[Character(name="char_134_ifrit_5#6")]
+[name="Ifrit"]  Vuoi dire che la prossima volta mi lascerai venire? È questo che intendi, eh? Guarda che se mi prendi in giro…!
+[Decision(options="Però…",values="1")]
+[Predicate(references="1")]
+[Character(name="char_134_ifrit_5#4")]
+[name="Ifrit"] Però cosa?
+[name="Ifrit"] Eh, dai, parla, non farmi stare sulle spine!
+[Character(name="char_134_ifrit_5#7")]
+[name="Ifrit"] Pensarci da sola con calma? Cosa vuol dire? Non capisco cosa…
+[name="Ifrit"] …
+[name="Ifrit"] Ah già, devo andare a chiedere scusa…
+[Character(name="char_134_ifrit_5#3")]
+[name="Ifrit"] La ragazza che viene a visitarmi ogni giorno, non volevo spaventarla… e non volevo neanche essere così cattiva con Frostleaf e le altre…
+[name="Ifrit"] Uff, Dottore, fammi un favore: vai tu a dirglielo, eh?
+[Decision(options="Perché non vai a dirglielo tu?;Hai di nuovo spaventato il personale medico?",values="1;2")]
+[Predicate(references="1;2")]
+[name="Ifrit"] Io…
+[name="Ifrit"] Stavolta ho sbagliato, lo so.
+[name="Ifrit"] Anche se sono davvero insopportabili! Però non avrei dovuto comportarmi così, vero…
+[name="Ifrit"] E non voglio neanche che gli altri se la prendano sempre con te per colpa mia.
+[Decision(options="La prossima volta che andiamo al mare, vuoi venire anche tu?",values="1")]
+[Predicate(references="1")]
+[Character(name="char_134_ifrit_5#4")]
+[name="Ifrit"] Il mare? Cos'è?
+[name="Ifrit"] Ah, non importa, vengo! Voglio venire!
+[Character(name="char_134_ifrit_5#7")]
+[name="Ifrit"] Ehm, no, aspetta, perché all'improvviso vuoi portarmi in gita? Dottore, oggi fai cose un po' strane…
+[Decision(options="Perché solo se ti comporti un po' meglio riuscirò a convincere Silence.",values="1")]
+[Predicate(references="1")]
+[Character(name="char_134_ifrit_5#7")]
+[name="Ifrit"] Tsk, ecco, vuoi sempre farmi fare questo e quello, eh?
+[Decision(options="Allora vai a chiedere scusa da sola?",values="1")]
+[Predicate(references="1")]
+[Character(name="char_134_ifrit_5#3")]
+[name="Ifrit"] Hmpf, non preoccuparti! Lascia fare a me, è solo chiedere scusa!
+[name="Ifrit"] Siamo d'accordo, vero? Non puoi rimangiarti la parola e non portarmi, eh!
+[Character(name="char_134_ifrit_5#5")]
+[name="Ifrit"] Eheh, il mare! Mh, già solo a sentirlo sembra divertentissimo!
+[name="Ifrit"] Dottore! A domani!
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_light",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[name="Ifrit"] …
+[name="Ifrit"] Stai ancora guardando?
+[Dialog]
+[Delay(time=1)]
+[name="Ifrit"] Hmpf, lo so benissimo come mi vedono quelli, cosa pensano di me.
+[name="Ifrit"] Ma che importa? Non me ne frega niente, tsk, non voglio che me ne freghi niente.
+[Dialog]
+[Delay(time=1)]
+[name="Ifrit"] Ti farò fuori, puoi starne certo!
+[name="Ifrit"] Lo sai? Sei sempre tu a farmi fare brutta figura, sei sempre tu a tirarmi addosso un sacco di guai!
+Senza di me, che cosa saresti?
+[name="Ifrit"] Ah, credi che abbia ancora paura di te come prima?
+[name="Ifrit"] Fai sempre stare così male me, fai stare così male tutti…
+[name="Ifrit"] Ciccione! Scemo! Palla di fuoco obesa! Mongolfiera con le corna!
+Ohoh, divertente.
+[name="Ifrit"] Stai a vedere, d'ora in poi non brucerò più tutto quanto.
+[name="Ifrit"] Lo so bene, ci sono cose che si possono bruciare e cose che no!
+Non esiste nulla che non possa essere bruciato!
+[name="Ifrit"] Cosa? Io non voglio!
+[name="Ifrit"] Se la Grande Ifrit non vuole bruciare una cosa, allora non si può!
+[name="Ifrit"] Chi mi sbarra la strada, lo ridurrò in cenere senza pensarci due volte.
+[name="Ifrit"] Ma le cose che non si possono bruciare non le toccherò mai! Non farò uscire neanche una scintilla!
+Allora aspetterò, piccola.
+[Dialog]
+[Character(name="char_134_ifrit_5#8",fadetime=1,block=true)]
+[Delay(time=1)]
+[name="Ifrit"]  …
+[name="Ifrit"]  Prima o poi… di sicuro!
+[Delay(time=0.5)]
+[Dialog]
+[Blocker(fadetime=2,block=true)]
+[Image]

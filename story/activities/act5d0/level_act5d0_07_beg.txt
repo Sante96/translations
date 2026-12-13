@@ -1,0 +1,329 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第二关（前）
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background(image="bg_motorway",screenadapt="coverall")]
+[Delay(time=0.4)]
+[Blocker(a=0, fadetime=1, block=true)]
+[Character(name="avg_npc_031")]
+[name="Mafioso"]   Capo, la Penguin Logistics si sta muovendo.
+[Character(name="avg_npc_028#2",name2="avg_npc_031",focus=1)]
+[name="Gambino"]   …C'era da aspettarselo. Le ho lasciato solo qualche graffio…
+[name="Gambino"]   Ma quello che mi preme di più è: dov'è Capone?
+[Character(name="avg_npc_028#2",name2="avg_npc_031",focus=2)]
+[name="Mafioso"]   V-veramente, un'ora fa abbiamo perso del tutto i contatti con lui.
+[Character(name="avg_npc_028#3",name2="avg_npc_031",focus=1)]
+[name="Gambino"]   …Dov'era l'ultima volta che si è fatto sentire per il rapporto di routine? Nei bassifondi?
+[Character(name="avg_npc_028#3",name2="avg_npc_031",focus=2)]
+[name="Mafioso"]   Ah, sì.
+[Character(name="avg_npc_028",name2="avg_npc_031",focus=1)]
+[name="Gambino"]   Allora è proprio un peccato.
+[Character(name="avg_npc_028",name2="avg_npc_031",focus=2)]
+[name="Mafioso"]   Cosa intende dire?
+[Character(name="avg_npc_028",name2="avg_npc_031",focus=1)]
+[name="Gambino"]   Prima avvisa tutte le squadre: intercettiamo la Penguin Logistics come previsto…
+[name="Gambino"]   Ma scommetto che, salvo sorprese, due o tre squadre chiuderanno le comunicazioni.
+[Character(name="avg_npc_028",name2="avg_npc_031",focus=2)]
+[name="Mafioso"]   Cosa intende dire… ah.
+[name="Mafioso"]   Non sarà che… il signor Capone ha tradito la Famiglia?
+[Character(name="avg_npc_028",name2="avg_npc_031",focus=1)]
+[name="Gambino"]   Lo capisco. Lo capisco fin troppo bene.
+[name="Gambino"]   Siamo cresciuti insieme, e insieme abbiamo sistemato con le nostre mani un traditore per conto di nostro padre. Era la prima volta che uccidevo. La prima volta che uccidevamo.
+[name="Gambino"]   La disfatta di Siracusa ci ha cambiati. L'unica differenza è che lui è diventato più vigliacco, mentre io ho scelto una strada più chiara.
+[name="Gambino"]   Vuole svendere la Famiglia. O meglio, darle un altro cognome.
+[Character(name="avg_npc_028",name2="avg_npc_031",focus=2)]
+[name="Mafioso"]   E allora cosa facciamo?
+[Character(name="avg_npc_028",name2="avg_npc_031",focus=1)]
+[name="Gambino"]   …La Penguin Logistics è più rognosa di quanto pensassi, e non possiamo farci troppi nemici tutti insieme.
+[name="Gambino"]   Forse dovremmo occuparci prima del traditore.
+[stopmusic(fadetime=3)]
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_lmstreet_1",screenadapt="coverall")]
+[Blocker(a=0, fadetime=1, block=true)]
+[Character(name="avg_npc_031")]
+[name="Mafioso A"]   Qui incrocio a tre vie, nessuna anomalia.
+[Character]
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[name="Mafioso B"]   Ricevuto, allora si procede come sempre.
+[Character(name="avg_npc_031")]
+[name="Mafioso A"]   …A-aspetta! Qual era il nostro piano?
+[Character]
+[name="Mafioso B"]   Eh? Ma ci sei o ci fai?
+[Character(name="avg_npc_031")]
+[name="Mafioso A"]   Ehm, voglio solo esserne sicuro. Non conosco bene Lungmen.
+[Character]
+[name="Mafioso B"]   Dopo la mezzanotte del Sauin, a Lungmen come ogni anno comincia la grande festa. Il nostro compito è sistemare la Penguin Logistics mentre tutta la città è in strada, tutto qui!
+[Character(name="avg_npc_031")]
+[name="Mafioso A"]   E per quanto riguarda il capo…
+[Character]
+[name="Mafioso B"]   Non fare tante domande, sono gli ordini, e tu li esegui! Svelto!
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[Character(name="avg_npc_031")]
+[name="Mafioso"]   …Ecco, è tutto qui.
+[name="Mafioso"]    Non mi ammazzerete, vero?
+[Character(name="char_103_angel_1#8")]
+[name="Exusiai"]   Ma certo che no. Grazie mille, bello, adesso fatti un pisolino~
+[Character(name="avg_npc_031")]
+[PlaySound(key="$fightgeneral")]
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true,block=true)]
+[Delay(time=1)]
+[Character(name="char_103_angel_1#3")]
+[name="Exusiai"]   Texas, mi senti~?
+[Dialog]
+[Character]
+[PlayMusic(intro="$penguinlogistics_intro", key="$penguinlogistics_loop", volume=0.8, crossfade=1.5)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background(image="bg_lmstreet_2",screenadapt="coverall")]
+[Delay(time=0.4)]
+[Blocker(a=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[Character(name="char_102_texas_1")]
+[name="Texas"]   Qui la situazione è la stessa. Hanno diviso le squadre.
+[name="Texas"]   Ma visto che il loro capo combatte in prima persona, devono avere un'altra torre di comando che coordina tutto.
+[name="Texas"]   Troviamola, e chiudiamo la faccenda una volta per tutte.
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[Character]
+[name="Sora"]   Pronto~? Texas?
+[name="Sora"]   Siamo già arrivati in centro, ma c'è davvero un sacco di gente.
+[Character(name="char_102_texas_1")]
+[name="Texas"]   Tenete d'occhio i movimenti delle squadre nemiche.
+[Character]
+[name="Sora"]   Lo so~ Chiederò ai conoscenti che ho per strada di stare all'erta… aspetta, capo? Vuoi salire su un carro allegorico a dare un'occhiata? Ehi, aspettami…
+[Character(name="char_102_texas_1")]
+[name="Texas"]   …Croissant, Bison, mi sentite?
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_lmstreet_1",screenadapt="coverall")]
+[Delay(time=0.4)]
+[Blocker(a=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[Character(name="char_325_bison_1#4")]
+[name="Bison"]   Quella torre di comando di cui parlava… noi abbiamo fatto una scoperta un po' inaspettata.
+[Character(name="char_325_bison_1#4",name2="char_201_moeshd#3",focus=2)]
+[name="Croissant"]   …Bison, abbassati e nasconditi dietro quelle casse là. Non farti vedere.
+[Character(name="char_325_bison_1#4",name2="char_201_moeshd#3",focus=1)]
+[name="Bison"]   Va bene. Texas, ci sentiamo dopo.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Delay(time=0.4)]
+[Blocker(a=0, fadetime=0.5, block=true)]
+[Character(name="avg_npc_031")]
+[name="Mafioso A"]   Che ne sarà di noi, adesso?
+[Character(name="avg_npc_031",name2="avg_npc_031",focus=2)]
+[name="Mafioso B"]   Non lo so. Da quando abbiamo chiuso le comunicazioni col capo… con Gambino Ricci, non abbiamo più scelta.
+[Character(name="avg_npc_031",name2="avg_npc_031",focus=1)]
+[name="Mafioso A"]   Sigh.
+[Character(name="avg_npc_031",name2="avg_npc_031",focus=2)]
+[name="Mafioso B"]   Che sospiri a fare? Il signor Capone aveva preparato tantissimo per noi a Lungmen, e alla fine?
+[name="Mafioso B"]   Da quando Gambino si è trasferito qui da Siracusa non ha fatto che combinare casini, non una cosa buona!
+[name="Mafioso B"]   Seguendo il piano del signor Capone, non ci sarebbe stato nessun bisogno di tutto questo trambusto.
+[name="Mafioso B"]   Era tutto già concordato col Re dei Ratti, perché mettersi a fare una strage? Qui non siamo a Siracusa!
+[Character(name="avg_npc_031",name2="avg_npc_031",focus=1)]
+[name="Mafioso A"]   Sigh, il capo, cioè, l'ex capo, forse voleva solo sfogare la rabbia.
+[Character(name="avg_npc_031",name2="avg_npc_031",focus=2)]
+[name="Mafioso B"]   Bah, roba da bambini.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=0.4)]
+[stopmusic(time=2)]
+[Blocker(a=0, fadetime=1, block=true)]
+[Character(name="char_325_bison_1",name2="char_201_moeshd#3",focus=2)]
+[name="Croissant"]   (Pare che stiano litigando tra di loro?)
+[Character(name="char_325_bison_1",name2="char_201_moeshd#3",focus=1)]
+[name="Bison"]   (Sembra di sì. È un'occasione d'oro, noi…)
+[Character]
+[Dialog]
+[CameraShake(duration=1, xstrength=8, ystrength=6, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$pistol")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Delay(time=1)]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=0.4)]
+[Blocker(a=0, fadetime=1, block=true)]
+[Character(name="avg_npc_031")]
+[name="Mafioso A"]   …! Chi c'è là!
+[PlayMusic(intro="$chasing_intro", key="$chasing_loop", volume=0.8, crossfade=1.5)]
+[Character(name="char_325_bison_1#4",name2="char_201_moeshd#5",focus=2)]
+[name="Croissant"]   Eh? Da dove viene quello sparo?
+[Character(name="char_325_bison_1#4",name2="char_201_moeshd#5",focus=1)]
+[name="Bison"]   Ancora quel cecchino…! Ha rivelato la nostra posizione!
+[Character(name="avg_npc_031")]
+[name="Mafioso B"]   Sono quelli della Penguin Logistics, non fateveli scappare!
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_lungmen_n",screenadapt="coverall")]
+[Blocker(a=0, fadetime=1, block=true)]
+[Character(name="avg_npc_029#2",fadetime=1,block=true)]
+[Delay(time=1)]
+[name="Maggiordomo"]   …Mi perdoni, signorino. È un incarico che mi ha affidato suo padre.
+[name="Maggiordomo"]  Sigh, ma ho osato attaccare il signorino, e l'ho persino messo in pericolo…
+[name="Maggiordomo"]  Quando sarà tutto finito, forse farei meglio a ritirarmi al paese natio.
+[name="Maggiordomo"]  Sigh, sigh!
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background(image="bg_lmstreet_2",screenadapt="coverall")]
+[Delay(time=0.4)]
+[Blocker(a=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[Character(name="char_102_texas_1#4")]
+[name="Texas"]   …Sembra che si siano cacciati nei guai.
+[name="Texas"]   Exusiai, quando hai verificato il percorso della banda, va' a riunirti con Croissant.
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[Character]
+[name="Exusiai"]   Ricevuto~
+[Character(name="char_102_texas_1")]
+[name="Texas"]   Sora.
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[Character]
+[name="Sora"]   Ehm… oggi i movimenti dei tipi sospetti sono molto complicati, ma sembra che si muovano divisi in due gruppi. Potrebbe essere una trappola…
+[playsound(key="$transmission", volume=0.4)]
+[name="Yith"]   Non è così complicato. Il nemico ha dei problemi al suo interno. È un'occasione.
+[name="Sora"]   Uah! Che spavento!
+[Character(name="char_102_texas_1")]
+[name="Texas"]   …Ah, ci sei anche tu.
+[name="Texas"]   Perché devi infilarti nel canale dei tuoi stessi colleghi? Non puoi comunicare normalmente?
+[Character]
+[name="Yith"]   Così si fa prima.
+[name="Sora"]   E adesso dove sei?
+[name="Yith"]   Al Caffè Triste. Mi è venuto in mente all'improvviso che oggi dovevo essere in ferie, e così eccomi qui a godermi un po' di festa.
+[name="Yith"]   Vi ho già inviato le coordinate di Croissant e del nuovo arrivato. La velocità della rete cittadina di Lungmen è davvero una delizia.
+[Character(name="char_102_texas_1")]
+[name="Texas"]   …In tal caso, finiti i rispettivi compiti, andiamo a dar loro manforte.
+[name="Texas"]   È l'occasione giusta per contrattaccare.
+[stopmusic(fadetime=1)]
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_lmstreet_2",screenadapt="coverall")]
+[Delay(time=0.4)]
+[PlayMusic(intro="$darkalley_intro", key="$darkalley_loop", volume=0.8, crossfade=1.5)]
+[Blocker(a=0, fadetime=1, block=true)]
+[Character(name="avg_npc_031")]
+[name="Mafioso"]   Signor Capone, pare che l'attacco a sorpresa del capo contro la Penguin Logistics sia fallito.
+[PlayMusic(intro="$darkalley_intro", key="$darkalley_loop", volume=0.8, crossfade=1.5)]
+[Character(name="avg_npc_031",name2="avg_npc_027",focus=2)]
+[name="Capone"]   Ovvio. Cosa vuoi che combini quel bestione? Lascialo perdere.
+[Character(name="avg_npc_031",name2="avg_npc_027",focus=1)]
+[name="Mafioso"]   …Va bene davvero così?
+[Character(name="avg_npc_031",name2="avg_npc_027",focus=2)]
+[name="Capone"]   Alla Famiglia serve un posto dove mettere radici. Che nome porti, non ha la minima importanza.
+[name="Capone"]   Non avete ancora trovato il Re dei Ratti?
+[Character(name="avg_npc_031",name2="avg_npc_027",focus=1)]
+[name="Mafioso"]   No, il Re dei Ratti non lascia la minima traccia…
+[Character(name="avg_npc_031",name2="avg_npc_027",focus=2)]
+[name="Capone"]   Un po' di pazienza. Lui è come una parte di questa città, come l'ombra di Lungmen. Anche se il tempo che ci resta è poco.
+[Character(name="avg_npc_031",name2="avg_npc_027",focus=1)]
+[name="Mafioso"]   Ma se non stiamo abbastanza attenti e il Re dei Ratti se ne accorge, ci ritroveremo sotto pressione da tre parti…
+[Character(name="avg_npc_031",name2="avg_npc_027",focus=2)]
+[name="Capone"]   Vale per tutti. Se sono in svantaggio, preferisco rendere la situazione ancora più caotica.
+[name="Capone"]   Notizie di Gambino?
+[Character(name="avg_npc_031",name2="avg_npc_027",focus=1)]
+[name="Mafioso"]   …
+[Character(name="avg_npc_031",name2="avg_npc_027#2",focus=2)]
+[name="Capone"]   Perché non rispondi?
+[Dialog]
+[Character]
+[playsound(key="$d_gen_walk_n")]
+[Character(name="avg_npc_028#4",fadetime=1,block=true)]
+[Delay(time=2)]
+[name="Gambino"]   Che formalità! Se hai qualcosa da dirmi, non potevi chiamarmi direttamente?
+[Character(name="avg_npc_028#4",name2="avg_npc_027#2",focus=2)]
+[name="Capone"]   …Come sei entrato?
+[Character(name="avg_npc_028#4",name2="avg_npc_027#2",focus=1)]
+[name="Gambino"]   Non tutti sono come te, capaci di rimangiarsi senza un briciolo di vergogna il giuramento fatto sulla tomba di nostro padre.
+[Character(name="avg_npc_028#4",name2="avg_npc_027",focus=2)]
+[name="Capone"]   Giuramento? Valeva solo perché camminavamo sulla stessa strada. Ma i tempi sono cambiati, Gambino.
+[Character(name="avg_npc_028",name2="avg_npc_027",focus=1)]
+[name="Gambino"]   Adesso comando io. Mi hai molto deluso, ma sono disposto a darti la possibilità di spiegarti, vecchio fratello mio.
+[Character(name="avg_npc_028",name2="avg_npc_027#2",focus=2)]
+[name="Capone"]   Hmpf. Sette anni fa, quando il vecchio capo è stato assassinato, tu mi hai mandato a Lungmen.
+[name="Capone"]   Ho fatto tutta quella strada per costruire un ponte commerciale senza precedenti, che facesse da sostegno alla Famiglia.
+[name="Capone"]   E invece tu a Siracusa hai fallito lo stesso, sei scappato fin qui, e in un attimo ti sei preso tutto quello che avevo messo in piedi con tanta fatica.
+[Character(name="avg_npc_028",name2="avg_npc_027#2",focus=1)]
+[name="Gambino"]   Risparmiatelo. Non sei uno che si arrabbia per quattro spiccioli, altrimenti saresti morto da un pezzo.
+[Character(name="avg_npc_028",name2="avg_npc_027#2",focus=2)]
+[name="Capone"]   Pensala come vuoi. Solo oggi ho capito che le zanne più feroci della Famiglia sono proprio la vera rovina della Famiglia.
+[Character(name="avg_npc_028#4",name2="avg_npc_027#2",focus=1)]
+[name="Gambino"]   E allora vuoi spezzarti le zanne da solo e metterti pure il collare? Ah!
+[Character(name="avg_npc_028#4",name2="avg_npc_027#4",focus=2)]
+[name="Capone"]   Se continuo a lasciarti fare quel che ti pare a Lungmen, prima o poi verremo spazzati via da forze che nessuno può fermare.
+[Character(name="avg_npc_028#4",name2="avg_npc_027#4",focus=1)]
+[name="Gambino"]   Ah, ecco. Mi sto quasi commuovendo fino alle lacrime. Chi l'avrebbe detto che pensassi così a fondo al bene della Famiglia.
+[Character(name="avg_npc_028#4",name2="avg_npc_027#4",focus=2)]
+[name="Capone"]   Altrettanto.
+[Dialog]
+[PlaySound(key="$e_skill_skulsrsword", volume=0.9)]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[Blocker(a=0, fadetime=1.5, block=false)]
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[playsound(key="$p_imp_blunt_h")]
+[Blocker(a=1, r=0.95, g=0.95, b=0.95, fadetime=0.2, block=true)]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0.25, block=true)]
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Character(name="avg_npc_028#3",name2="avg_npc_027#4",focus=1)]
+[name="Gambino"]   Ti sei arrugginito, Capone.
+[Character(name="avg_npc_028#3",name2="avg_npc_027#2",focus=2)]
+[name="Capone"]   Anche le ferite che ti sei portato via da Siracusa non sono uno scherzo, Gambino.
+[Character(name="avg_npc_028",name2="avg_npc_027",focus=1)]
+[name="Gambino"]   Arrenditi. Non voglio ucciderti.
+[Character(name="avg_npc_028",name2="avg_npc_027#3",focus=2)]
+[name="Capone"]   No, ne hai una voglia matta.
+[Character(name="avg_npc_028#4",name2="avg_npc_027#3",focus=1)]
+[name="Gambino"]   Ah! Mi conosci proprio bene!
+[Dialog]
+[Character]
+[stopmusic(fadetime=2)]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[Blocker(a=0, fadetime=1.5, block=false)]
+[PlaySound(key="$char_emp", volume=0.9)]
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Character(name="avg_npc_028",name2="avg_npc_027#2",focus=2)]
+[name="Capone"]   Cosa…
+[Character(name="char_201_moeshd#2")]
+[name="Croissant"]   Oh? Volevo solo uscire sfondando il muro… e mi sa che siamo capitati nel bel mezzo di qualcosa di grosso?
+[Character(name="char_201_moeshd")]
+[name="Croissant"]   Non fa niente, eh, voi continuate pure, noi cambiamo strada.
+[Dialog]
+[Character]
+[PlaySound(key="$d_gen_soldiersrun",volume=0.5)]
+[name="Mafioso"]   Inseguiteli! Non fate scappare quei due!!
+[Character(name="char_325_bison_1")]
+[name="Bison"]   …Mi sa che non abbiamo molte possibilità.
+[PlayMusic(intro="$chasing_intro", key="$chasing_loop", volume=0.8, crossfade=1.5)]
+[Character(name="avg_npc_028#4")]
+[name="Gambino"]   Che tempismo. Ci sono tutti i guastafeste, allora vi…
+[Dialog]
+[Character]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[Blocker(a=0, fadetime=1.5, block=false)]
+[PlaySound(key="$char_emp", volume=0.9)]
+[PlaySound(key="$char_emp", volume=0.9)]
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Character(name="avg_npc_028#3")]
+[name="Gambino"]   E adesso che c'è!?
+[Character(name="char_103_angel_1#3")]
+[name="Exusiai"]   Ehi~ Eccoci qua!
+[Character(name="char_102_texas_1")]
+[name="Texas"]   …Che coincidenza, ci siete proprio tutti.
+[Character(name="char_101_sora_1#2")]
+[name="Sora"]   Mh, questa sembra la battaglia finale. Non è un po' presto?
+[Character(name="char_102_texas_1")]
+[name="Texas"]   Non importa. Prima chiudiamo questa farsa, meglio è.
+[name="Texas"]   Facciamo come ha detto il capo: buttiamoli nel fiume.
+[Character(name="avg_npc_027#2")]
+[name="Capone"]   Hmpf, più c'è caos, più mi va a genio.
+[name="Capone"]   A quanto pare, chi riuscirà a uscire da qui sulle proprie gambe sarà il vincitore di stanotte.
+[Character(fadetiem=1)]
+[Dialog]
+[Delay(time=0.5)]
+[Dialog]
+[Blocker(fadetime=1,block=true)]

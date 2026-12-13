@@ -1,0 +1,419 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第一关（前）
+[Dialog]
+[Delay(time=1)]
+[Character]
+[PlayMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[name="Incantatore di Reunion"]     W, abbiamo un problema.
+[name="W"]   Oh… Se vi siete presi il disturbo di chiamarmi su questo canale, che c'è? Avete scoperto qualcosa di divertente?
+[name="Incantatore di Reunion"]     Non molto divertente, W. Mentre riorganizzavi quei mercenari sarkaz, una squadra ha disertato.
+[name="Incantatore di Reunion"]     Pare fosse una squadra logistica addetta a ripulire il campo di battaglia, quindi ci siamo lanciati subito all'inseguimento.
+[name="Incantatore di Reunion"]     Come previsto, si sono sbandati, sono crollati al primo contatto e hanno cominciato a ritirarsi fuori città.
+[name="W"]   Congratulazioni.
+[name="Incantatore di Reunion"]     Ma quello che non avevamo previsto… è che la squadra mandata all'inseguimento ha perso i contatti con noi.
+[name="Incantatore di Reunion"]     Visto che ora sei tu a guidare i mercenari, speriamo che tu ci dia una spiegazione sensata.
+[name="Incantatore di Reunion"]     Perché la nostra squadra si è volatilizzata?
+[Dialog]
+[Background(image="bg_cher_3", width=1, height=1, fadetime=1, screenadapt="coverall",block=true)]
+01:13 P.M.    Meteo/Sereno
+Chernobog, periferia, terre selvagge
+[Dialog]
+[Character(name="char_1504_cqbw",fadetime=2,block=true)]
+[Delay(time=2)]
+[name="W"]   Detta così non mi aiuti molto a capire, eh?
+[Character]
+[name="Incantatore di Reunion"]     Sono i fatti. Le squadre di supporto non hanno trovato né imboscate né trappole: sappiamo solo che il nemico è un Sarkaz.
+[Character(name="char_1504_cqbw")]
+[name="W"]   Beh, ovvio che sia un Sarkaz, di che altra razza potrebbero essere i miei mercenari? Però è interessante. Continua.
+[Character]
+[name="Incantatore di Reunion"]     Al primo contatto, il bersaglio è stato tenuto sotto pressione senza problemi, e per prudenza la squadra d'inseguimento non ha dato tutto. Non era un avversario temibile.
+[name="Incantatore di Reunion"]     Poi, a un certo punto, le comunicazioni si sono interrotte di colpo.
+[Character(name="char_1504_cqbw")]
+[name="W"]   …Mh, le vere belve sanno nascondere zanne e artigli molto meglio di voi. Siete stati proprio sbadati.
+[Character]
+[name="Incantatore di Reunion"]     Cosa dobbiamo fare?
+[Character(name="char_1504_cqbw")]
+[name="W"]   Che caratteristiche hanno, quei Sarkaz?
+[Character]
+[name="Incantatore di Reunion"]    …Non lo sappiamo, abbiamo perso i contatti con quasi tutti i testimoni. Da lontano, abbiamo capito solo che c'è un guerriero che si getta nella mischia corpo a corpo.
+[Character(name="char_1504_cqbw")]
+[name="W"]   Allora non affrontateli di petto. Tenete impegnato quel tizio, ci vediamo tra poco.
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[Dialog]
+[Delay(time=1)]
+[Character(name="char_1002_nsabr_2")]
+[name="Spadaccino di Reunion"]     Cos'è successo?
+[Character(name="char_1504_cqbw#3",name2="char_1002_nsabr_2",focus=1)]
+[name="W"]   Niente, solo una squadra un po' acerba che ha abboccato all'esca.
+[Character(name="char_1504_cqbw#3",name2="char_1002_nsabr_2",focus=2)]
+[name="Spadaccino di Reunion"]     Andiamo a dargli supporto?
+[Character(name="char_1504_cqbw",name2="char_1002_nsabr_2",focus=1)]
+[name="W"]   Uff, ognuno ha il suo lavoro: perché non può sbrigare per bene la sua parte e basta?
+[name="W"]   Mh… Ma stavolta lasciamo correre. Del resto, anche a me interessa parecchio sapere che strani Sarkaz si portava dietro il mio povero ex capo.
+[Character(name="char_1504_cqbw",name2="char_1002_nsabr_2",focus=2)]
+[name="Spadaccino di Reunion"]     Ricevuto.
+[Character(name="char_1002_nsabr_2")]
+[name="Spadaccino di Reunion"]     Avvisate tutte le squadre: prepararsi al combattimento, spostarsi verso la periferia.
+[PlaySound(key="$d_gen_soldiersrun",volume=0.5)]
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Delay(time=0.4)]
+[PlayMusic(intro="$calamity_intro", key="$calamity_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Blocker(a=0, fadetime=3, block=true)]
+[character]
+[Dialog]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$d_sp_ballista")]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0.25, block=true)]
+[CameraShake(duration=0.6, xstrength=5, ystrength=8, vibrato=30, randomness=90, block=true)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$d_sp_ballista")]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0.25, block=true)]
+[CameraShake(duration=0.6, xstrength=5, ystrength=8, vibrato=30, randomness=90, block=true)]
+[Delay(time=0.5)]
+[Character(name="char_1011_wizard_1")]
+[name="Incantatore di Reunion"]     Ugh, maledizione, questo tizio si muove ancora più veloce! Si sta ancora trattenendo?
+[character]
+[Dialog]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$d_sp_ballista")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.25, block=true)]
+[CameraShake(duration=0.6, xstrength=5, ystrength=8, vibrato=30, randomness=90, block=true)]
+[Character(name="char_131_flameb_5#7")]
+[name="？？？"]   …Troppo deboli. Questo è tutto ciò di cui è capace la cosiddetta Reunion?
+[Character(name="char_1011_wizard_1")]
+[name="Incantatore di Reunion"]     Bastardo! Come osi sottovalutarci—
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character]
+[Delay(time=0.4)]
+[Blocker(a=0, fadetime=1, block=true)]
+[Character(name="char_1504_cqbw#3",fadetime=1,block=true)]
+[Delay(time=1)]
+[name="W"]   Heh…
+[name="W"]   Me l'aspettavo, di incontrare qualche vecchia conoscenza, ma non pensavo proprio che fossi tu.
+[Character(name="char_1011_wizard_1")]
+[name="Incantatore di Reunion"]     W, noi—
+[Character(name="char_1504_cqbw",name2="char_1011_wizard_1",focus=1)]
+[name="W"]   Rientrate nei ranghi, a meno che non vogliate farvi ammazzare. Non fate quella faccia da vendetta, non ha ancora dato il meglio di sé. Oh, se ci tenete a morire, io non vi fermo, eh?
+[Character(name="char_1504_cqbw",name2="char_1011_wizard_1",focus=2)]
+[name="Incantatore di Reunion"]     …Ritirata.
+[Dialog]
+[character]
+[PlaySound(key="$d_gen_walk_n")]
+[Character(name="char_131_flameb_5#4",fadetime=2,block=true)]
+[Delay(time=3)]
+[Character(name="char_1504_cqbw#4")]
+[name="W"]   Quanto tempo, spadaccino mercenario.
+[Character(name="char_1504_cqbw#4",name2="char_131_flameb_5",focus=2)]
+[name="Flamebringer"]     Tu—
+[Character(name="char_1504_cqbw#3",name2="char_131_flameb_5",focus=1)]
+[name="W"]   Adesso chiamami W.
+[name="W"]   E tu?
+[Character(name="char_1504_cqbw#3",name2="char_131_flameb_5",focus=2)]
+[name="Flamebringer"]     Flamebringer. Dovresti sapere cosa significa, per me, scambiarsi i nomi.
+[Character(name="char_1504_cqbw#3",name2="char_131_flameb_5",focus=1)]
+[name="W"]   Oddio, che paura! E quando facevi a pezzi quei tizi, un tempo, vi scambiavate i nomi anche con loro?
+[Character(name="char_1504_cqbw#3",name2="char_131_flameb_5",focus=2)]
+[name="Flamebringer"]     Un incarico e una lotta all'ultimo sangue non sono la stessa cosa.
+[Character(name="char_1504_cqbw#3",name2="char_131_flameb_5",focus=1)]
+[name="W"]   Un Sarkaz che ha passato quella guerra e che sparisce all'improvviso nel nulla: c'è da preoccuparsi, sai.
+[name="W"]   E un mercenario che scappa solo perché è cambiato il capo… mette un po' d'ansia, no?
+[Character(name="char_1504_cqbw#3",name2="char_131_flameb_5",focus=2)]
+[name="Flamebringer"]     Non ha importanza.
+[name="Flamebringer"]     Però non pensavo che i tuoi sottoposti non valessero nemmeno la pena di sentire il mio nome.
+[Character(name="char_1504_cqbw#4",name2="char_131_flameb_5",focus=1)]
+[name="W"]   Che onore, allora… Mh, anche se sono miei sottoposti da poco. Ah, mi stai invitando ad ammazzarti?
+[Character(name="char_1504_cqbw#4",name2="char_131_flameb_5",focus=2)]
+[name="Flamebringer"]     No, il tuo modo di combattere, che si affida a forze esterne, non mi interessa affatto.
+[name="Flamebringer"]     Ma devo ammettere che anche la tattica è un'abilità. Se la tua tattica è più raffinata di un tempo, sono disposto a metterla alla prova.
+[Character(name="char_1504_cqbw#3",name2="char_131_flameb_5",focus=1)]
+[name="W"]   …Strano, non eri il tipo che “basta far fuori il bersaglio, il resto non conta”?
+[Character(name="char_1002_nsabr_2")]
+[name="Spadaccino di Reunion"]     W, la squadra si è disposta nei punti stabiliti e ha tagliato del tutto la ritirata al nemico. Non ha scampo.
+[Character(name="char_1504_cqbw#3",name2="char_131_flameb_5",focus=2)]
+[name="Flamebringer"]     Nemmeno io pensavo che saresti finita a guidare questa gente. Tutti cambiano.
+[Character(name="char_1504_cqbw#3",name2="char_131_flameb_5",focus=1)]
+[name="W"]   Questa gente? Ah… intendi Reunion?
+[name="W"]   O forse… i Sarkaz?
+[Character(name="char_1002_nsabr_2")]
+[name="Spadaccino di Reunion"]     Haa—!
+[Dialog]
+[Character(name="char_131_flameb_5#2")]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[PlaySound(key="$e_skill_skulsrsword", volume=0.9)]
+[Blocker(a=0, fadetime=1.5, block=false)]
+[CameraShake(duration=0.5, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Delay(time=0.6)]
+[name="Flamebringer"]     Mh.
+[Character(name="char_131_flameb_5#2",name2="char_1002_nsabr_2",focus=2)]
+[name="Spadaccino di Reunion"]     Io non ti sottovaluto, Sarkaz. Ti tengo d'occhio da un pezzo.
+[name="Spadaccino di Reunion"]     Peccato, ma non avrai occasione di approfittarne.
+[Character(name="char_131_flameb_5#4",name2="char_1002_nsabr_2",focus=1)]
+[name="Flamebringer"]     Capisco, anche tu sei…
+[name="Flamebringer"]     Così è molto più interessante, no? Puoi farmi da cote? La mia lama si è un po' smussata.
+[Character(name="char_131_flameb_5#4",name2="char_1002_nsabr_2",focus=2)]
+[name="Spadaccino di Reunion"]     Una provocazione? Fai pure lo spavaldo finché puoi!
+[Character(name="char_131_flameb_5#4",name2="char_1002_nsabr_2",focus=1)]
+[name="Flamebringer"]     Mh, fatti avanti.
+[Dialog]
+[Character(name="char_131_flameb_5#4")]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[PlaySound(key="$e_skill_skulsrsword", volume=0.9)]
+[Blocker(a=0, fadetime=1.5, block=false)]
+[CameraShake(duration=0.5, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Character(name="char_1002_nsabr_2")]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[PlaySound(key="$e_skill_skulsrsword", volume=0.9)]
+[Blocker(a=0, fadetime=1.5, block=false)]
+[CameraShake(duration=0.5, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[PlaySound(key="$e_skill_skulsrsword", volume=0.9)]
+[Blocker(a=0, fadetime=1.5, block=false)]
+[CameraShake(duration=0.5, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[name="Spadaccino di Reunion"]     Ugh! Maledizione! Come hai fatto—
+[Dialog]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[PlaySound(key="$e_skill_skulsrsword", volume=0.9)]
+[Blocker(a=0, fadetime=1.5, block=false)]
+[CameraShake(duration=0.5, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[name="Spadaccino di Reunion"]     Agh—!
+[Character(name="char_131_flameb_5#4")]
+[name="Flamebringer"]     Hai ancora fiato per parlare?
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character]
+[Delay(time=0.4)]
+[Blocker(a=0, fadetime=1, block=true)]
+[Character(name="char_1504_cqbw#3")]
+[name="W"]   …Come previsto, è diventato ancora più forte.
+[Character(name="char_1504_cqbw#3",name2="char_1011_wizard_1",focus=2)]
+[name="Incantatore di Reunion"]     W! Perché ce ne stiamo qui a guardare?! Basta un tuo ordine e lo riduciamo in cenere!
+[Character(name="char_1504_cqbw#4",name2="char_1011_wizard_1",focus=1)]
+[name="W"]   Quindi adesso posso di nuovo darvi ordini?
+[Character(name="char_1504_cqbw#4",name2="char_1011_wizard_1",focus=2)]
+[name="Incantatore di Reunion"]     Non metterti a fare polemica proprio adesso!
+[Character(name="char_1504_cqbw#4",name2="char_1011_wizard_1",focus=1)]
+[name="W"]   Ma io non sono davvero la vostra comandante.
+[Character(name="char_1504_cqbw#4")]
+[name="W"]   Un consiglio: lasciate perdere, non provocatelo. Se proprio volete cercarvi guai, meglio farlo un'altra volta.
+[Dialog]
+[Character(name="char_1002_nsabr_2")]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[PlaySound(key="$e_skill_skulsrsword", volume=0.9)]
+[Blocker(a=0, fadetime=1.5, block=false)]
+[CameraShake(duration=0.5, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[name="Spadaccino di Reunion"]     …Maledizione.
+[Character(name="char_1504_cqbw#3")]
+[name="W"]   Ma dai, pensavi davvero di sistemarlo da solo, uno contro uno? Non farmi ridere.
+[Character(name="char_1002_nsabr_2")]
+[name="Spadaccino di Reunion"]     Tsk.
+[Dialog]
+[character]
+[PlaySound(key="$d_gen_walk_n")]
+[Character(name="char_131_flameb_5#2",fadetime=1,block=true)]
+[Delay(time=1)]
+[name="Flamebringer"]     Chi è il prossimo?
+[Character(name="char_1504_cqbw#3",name2="char_131_flameb_5#2",focus=1)]
+[name="W"]   Che fretta: hai un appuntamento?
+[Character(name="char_1504_cqbw#3",name2="char_131_flameb_5",focus=2)]
+[name="Flamebringer"]     Non è la prima volta che mi apro la strada attraverso un accerchiamento.
+[Character(name="char_1504_cqbw#3",name2="char_131_flameb_5",focus=1)]
+[name="W"]   Mh, ah, capisco. Immagino tu stia parlando della guerra civile, giusto? Mi incuriosisce, me la racconti?
+[Character(name="char_1504_cqbw#3",name2="char_131_flameb_5",focus=2)]
+[name="Flamebringer"]     Niente di che. Un'imboscata, sono morti tutti e io sono vivo. Tutto qui.
+[name="Flamebringer"]     Allora? Continuiamo?
+[name="Flamebringer"]     Per me lo scontro di prima non è stato neanche lontanamente abbastanza.
+[Character(name="char_1504_cqbw#3",name2="char_131_flameb_5",focus=1)]
+[name="W"]   No… stavo pensando che forse dovresti unirti a noi.
+[Character(name="char_1011_wizard_1")]
+[name="Incantatore di Reunion"]     W?! Quel disertore ha già ucciso un sacco di membri di Reunion—
+[Character(name="char_1504_cqbw#1",name2="char_1011_wizard_1",focus=1)]
+[name="W"]   Sono i miei mercenari ad aver deciso di prenderlo, e a Reunion serve. Qualche obiezione?
+[Character(name="char_1504_cqbw#1",name2="char_1011_wizard_1",focus=2)]
+[name="Incantatore di Reunion"]     Tu!
+[Character(name="char_1504_cqbw#1",name2="char_131_flameb_5",focus=2)]
+[name="Flamebringer"]     …
+[Character(name="char_1504_cqbw#3",name2="char_131_flameb_5",focus=1)]
+[name="W"]   In ogni caso, da noi ci si diverte molto di più, no? Guerra, sangue, e un sacco di colleghi sarkaz…
+[name="W"]   Tutto quello che cerchi, qui te lo diamo in offerta speciale.
+[name="W"]   Certo, l'invito nasce anche dalla mia curiosità personale: di sicuro abbiamo un sacco di cose di cui parlare.
+[Character(name="char_1504_cqbw#3",name2="char_131_flameb_5",focus=2)]
+[name="Flamebringer"]     Non credo.
+[Character(name="char_1504_cqbw#3",name2="char_131_flameb_5",focus=1)]
+[name="W"]   Anche tu sei un infetto, no? Che c'è di male a unirsi a Reunion?
+[Character(name="char_1504_cqbw#3",name2="char_131_flameb_5",focus=2)]
+[name="Flamebringer"]     Distruzione senza criterio, violenza di gruppo con un certo scopo: non vedo cosa potrei ottenere da un'organizzazione del genere.
+[name="Flamebringer"]     Guerra? Per ora non siete che qualche scintilla sprigionata da un attrito. Dovresti sapere com'è una guerra vera.
+[Character(name="char_1504_cqbw#3",name2="char_131_flameb_5",focus=1)]
+[name="W"]   Non dire così, anche noi lavoriamo sodo. E poi, all'interno di Reunion c'è differenza e differenza.
+[name="W"]   Il mio ex capo preferiva le cose più pure, ma io mi diverto con qualunque cosa.
+[Character(name="char_1504_cqbw#3",name2="char_131_flameb_5",focus=2)]
+[name="Flamebringer"]     Se proprio devo dirlo… sì, vorrei misurarmi con la spada di Talulah.
+[Character(name="char_1504_cqbw#3",name2="char_131_flameb_5",focus=1)]
+[name="W"]   Quella donna drago? Non mi va di farle complimenti, ma non avresti la minima possibilità.
+[name="W"]   E poi, quella si può chiamare arte della spada? Prima di avvicinarti diventeresti un pezzo di carbone, no?
+[Character(name="char_1504_cqbw#3",name2="char_131_flameb_5",focus=2)]
+[name="Flamebringer"]     Lo so.
+[name="Flamebringer"]     Certo, so anche che, se rifiuto la tua offerta, le mie possibilità di aprirmi un varco sono ugualmente minime.
+[name="Flamebringer"]     Ma che importa? Solo liberandomi da catene soffocanti posso fare un altro passo avanti.
+[Character(name="char_1504_cqbw#5",name2="char_131_flameb_5",focus=1)]
+[name="W"]   Tu… da quando sei diventato così romantico?
+[Character(name="char_1504_cqbw#5",name2="char_131_flameb_5",focus=2)]
+[name="Flamebringer"]     Cerco solo il senso della mia vita.
+[Character(name="char_1504_cqbw#3",name2="char_131_flameb_5",focus=1)]
+[name="W"]   Va bene, come vuoi. Lascia perdere la donna drago: che ne dici di entrare semplicemente nella compagnia di mercenari?
+[name="W"]   È il tuo vecchio mestiere, ti verrà più facile, no? E poi, il capo che non ti piaceva è già morto.
+[Character(name="char_1504_cqbw#3",name2="char_131_flameb_5",focus=2)]
+[name="Flamebringer"]     Non sei affidabile. Tu e io ci nascondiamo un sacco di cose a vicenda.
+[name="Flamebringer"]     …Heh, c'è un posto molto migliore, più adatto di Reunion ad affilare la mia lama.
+[name="Flamebringer"]     Ho visto tutto. Poco fa ho visto te e quel Sarkaz venuto da fuori che vi accordavate. Ma a parte questo, il loro modo di combattere mi ha colpito.
+[Character(name="char_1504_cqbw#5",name2="char_131_flameb_5",focus=1)]
+[name="W"]   Ah, hai visto anche questo?!
+[Character(name="char_1504_cqbw#5",name2="char_131_flameb_5",focus=2)]
+[name="Flamebringer"]     Anche se alla fine l'hai eliminato, i fatti restano fatti. Nasconderli non serve.
+[Character(name="char_1504_cqbw#4",name2="char_131_flameb_5",focus=1)]
+[name="W"]   Mh.
+[name="W"]   Mi arrendo, hai vinto tu! Va bene, va bene. Avevo un accordo a voce con lui: lui faceva fuori il mio capo, così io avevo le mani libere.
+[name="W"]   Del resto ci conosciamo da una vita, un favore glielo dovevo.
+[Character(name="char_1504_cqbw#4",name2="char_131_flameb_5",focus=2)]
+[name="Flamebringer"]     Ma non potevi lasciarli andare.
+[Character(name="char_1504_cqbw#4",name2="char_131_flameb_5",focus=1)]
+[name="W"]   Almeno ho risparmiato le persone che voleva proteggere.
+[name="W"]   Gli ho promesso che avrei dato una mano alla squadra di soccorso di Rhodes Island: questo non è in contraddizione con il fatto che l'ho ucciso, no?
+[name="W"]   E poi, ho i miei piani: la lenza bisogna lasciarla lunga. Però la preda che ho già in mano non c'è motivo di lasciarla scappare.
+[Character(name="char_1504_cqbw#4",name2="char_131_flameb_5",focus=2)]
+[name="Flamebringer"]     Anche così, ha eliminato i guerrieri d'élite che ti eri procurata con tanta fatica.
+[Character(name="char_1504_cqbw#3",name2="char_131_flameb_5",focus=1)]
+[name="W"]   Basta! Per quella storia sono ancora parecchio arrabbiata!
+[name="W"]   Uff. Per una volta che incontro una vecchia conoscenza, pensavo di poterci andare d'accordo, e invece si finisce di nuovo a chi uccide chi. Mi si spezza il cuore.
+[Character(name="char_1002_nsabr_2")]
+[name="Spadaccino di Reunion"]     …W, dobbiamo agire. Se la tiriamo per le lunghe, salta il piano stabilito.
+[Character(name="char_1504_cqbw",name2="char_131_flameb_5",focus=1)]
+[name="W"]   E va bene, visto che siamo tutti di fretta… Davvero non hai intenzione di cambiare idea?
+[Character(name="char_1504_cqbw",name2="char_131_flameb_5",focus=2)]
+[name="Flamebringer"]     Certo che no.
+[Character(name="char_1504_cqbw",name2="char_131_flameb_5",focus=1)]
+[name="W"]   Ultima domanda: chi è il tuo datore di lavoro adesso? Ah, scusa, tanto non me lo diresti.
+[name="W"]   Ma più o meno lo indovino.
+[Character(name="char_1504_cqbw",name2="char_131_flameb_5",focus=2)]
+[name="Flamebringer"]     Davvero? Pensavo che non fossero così famosi.
+[Character(name="char_1504_cqbw",name2="char_131_flameb_5",focus=1)]
+[name="W"]   Ho parecchie vecchie conoscenze lì. Eh, anche se di vecchie conoscenze ne ho dappertutto, e tu sei una di queste.
+[Character(name="char_1504_cqbw",name2="char_131_flameb_5",focus=2)]
+[name="Flamebringer"]     Questo discorso non ha né capo né coda.
+[Character(name="char_1504_cqbw#3",name2="char_131_flameb_5",focus=1)]
+[name="W"]   No, quello che voglio dire è che forse conosco qualche retroscena su come è stata annientata la tua vecchia compagnia di mercenari.
+[name="W"]   Il rispettabile capitano degli spadaccini, quello che ha ordito il complotto e ti ha ridotto così… chissà, magari si trova proprio dove stai andando, eh?
+[Character(name="char_1504_cqbw#3",name2="char_131_flameb_5",focus=2)]
+[name="Flamebringer"]     Davvero?
+[name="Flamebringer"]     Davvero…
+[name="Flamebringer"]     Interessante.
+[Character(name="char_1504_cqbw#5",name2="char_131_flameb_5",focus=1)]
+[name="W"]   Ahahah, allora non lo sapevi! Beh, certo, anch'io l'ho scoperto solo adesso.
+[name="W"]   Ti accorgerai presto che le cose non sono così semplici come pensi.
+[name="W"]   Non vedo l'ora di vedere cosa farai. Eh eh, tanto qualcosa farai di sicuro.
+[Character(name="char_1504_cqbw#5",name2="char_1011_wizard_1",focus=2)]
+[name="Incantatore di Reunion"]     W! Quanto hai intenzione di aspettare ancora?!
+[Character(name="char_131_flameb_5")]
+[name="Flamebringer"]     …
+[Character(name="char_1504_cqbw#1")]
+[name="W"]   Eh, sul serio, i miei Sarkaz non muoveranno un dito, eh? Se c'è da lavorare, arrangiatevi.
+[name="W"]   Spadaccino… no, Flamebringer, nello scontro che verrà potresti morire.
+[dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Character(fadetime=0)]
+[Image(image="avg_ac4_1",screenadapt="coverall", fadetime=0)]
+[Blocker(a=0, fadetime=2, block=false)]
+[ImageTween(xFrom=0, yFrom=0, xTo=0, yTo=-20, xScaleFrom=1, yScaleFrom=1, xScaleTo=1.1, yScaleTo=1.1, duration=15, block=false)]
+[name="Flamebringer"]     Una situazione senza via d'uscita, dopo tanto tempo. La cosa mi esalta.
+[name="W"]   Dopo tanto tempo? A sentirti, forse l'annientamento della tua compagnia non ti ha reso spietato, anzi, ti ha messo di buonumore?
+[name="Flamebringer"]     Io e te non abbiamo niente in comune, W. La felicità non è un obiettivo che valga la pena inseguire.
+[name="Flamebringer"]     “L'ultima volta” ho perso molte cose, ma la strada davanti a me è diventata chiara e limpida.
+[name="Flamebringer"]     Stavolta, spero che non mi deluderete.
+[name="W"]   Ma guarda, stai sorridendo.
+[name="W"]   Se ti dicessi che stavolta ti risparmio, ci crederesti?
+[name="Flamebringer"]     Anch'io, volevo chiedertelo.
+[dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.6, block=true)]
+[Image(fadetime=0)]
+[Background]
+[Blocker(a=0, fadetime=0.6, block=false)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Character]
+[PlaySound(key="$e_skill_skulsrsword", volume=0.9)]
+[CameraShake(duration=0.5, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[PlaySound(key="$d_sp_ballista")]
+[CameraShake(duration=0.6, xstrength=5, ystrength=8, vibrato=30, randomness=90, block=true)]
+[Delay(time=0.5)]
+[PlaySound(key="$e_skill_skulsrsword", volume=0.9)]
+[CameraShake(duration=0.5, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Delay(time=0.5)]
+[PlaySound(key="$d_sp_ballista")]
+[CameraShake(duration=0.6, xstrength=5, ystrength=8, vibrato=30, randomness=90, block=true)]
+[PlaySound(key="$d_sp_ballista")]
+[CameraShake(duration=0.6, xstrength=5, ystrength=8, vibrato=30, randomness=90, block=true)]
+[Delay(time=0.5)]
+[stopmusic(fadetime=2)]
+[Delay(time=3)]
+[Background(image="bg_bridge",screenadapt="coverall")]
+[Character(name="char_130_doberm_ex")]
+[Blocker(a=0, fadetime=3, block=true)]
+[PlayMusic(intro="$tech_intro", key="$tech_loop", volume=0.6, crossfade=1.5, delay=0.5)]
+[name="Dobermann"]     Il contratto… non sembra richiedere che tu ti scontri apertamente con Reunion prima di salire ufficialmente a bordo.
+[Character(name="char_130_doberm_ex",name2="char_131_flameb_5",focus=2)]
+[name="Flamebringer"]     Sono motivi personali.
+[Character(name="char_130_doberm_ex",name2="char_131_flameb_5",focus=1)]
+[name="Dobermann"]     Accogliamo gli infetti e ogni persona di talento che voglia risolvere il problema degli infetti, ma non accetteremo mai chi viola regole e regolamenti.
+[name="Dobermann"]     Dato che non conosciamo i dettagli di quanto è successo, non ne terremo conto nella valutazione.
+[name="Dobermann"]     Ma che non si ripeta.
+[Character(name="char_130_doberm_ex",name2="char_131_flameb_5",focus=2)]
+[name="Flamebringer"]     Se sarà necessario, agite a modo vostro.
+[Character(name="char_130_doberm_ex",name2="char_131_flameb_5",focus=1)]
+[name="Dobermann"]     L'abbiamo già fatto. Delle tue motivazioni e delle tue richieste personali non terremo conto. Anzi, diciamo così.
+[name="Dobermann"]     Se riteniamo che tu sia una persona che Rhodes Island non può accettare, anche se fossi la persona più nobile e onesta del mondo, non faremo eccezioni.
+[Character(name="char_130_doberm_ex",name2="char_131_flameb_5",focus=2)]
+[name="Flamebringer"]     Sì, sono solo motivi miei.
+[Character(name="char_130_doberm_ex",name2="char_131_flameb_5",focus=1)]
+[name="Dobermann"]     Hmph, lasciamo stare. Benvenuto a Rhodes Island.
+[name="Dobermann"]     Mettiamola così: ogni tua azione, in ogni momento, avrà effetto sugli operatori intorno a te, e loro prenderanno decisioni in base alle tue azioni.
+[name="Dobermann"]     Finché rispetti le regole, Rhodes Island ti tratterà con grande indulgenza, qualunque sia il tuo passato.
+[name="Dobermann"]     Al contrario, ascoltami bene, operatore Flamebringer: se ti azzardi a sgarrare anche solo di un millimetro…
+[Character(name="char_130_doberm_ex",name2="char_131_flameb_5",focus=2)]
+[name="Flamebringer"]     Mh.
+[Character(name="char_130_doberm_ex",name2="char_131_flameb_5",focus=1)]
+[name="Dobermann"]      Adesso ti porto al reparto medico. C'è qualcuno che vuole vederti.
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1,block=true)]
+[character]
+[Delay(time=0.5)]
+[Background(image="bg_corridor",screenadapt="coverall")]
+[Blocker(a=0, fadetime=1, block=true)]
+[PlaySound(key="$d_gen_walk_n")]
+[Character(name="char_131_flameb_5#3",fadetime=1,block=true)]
+[Delay(time=1)]
+[Decision(options="—E tu chi sei?",values="1")]
+[Predicate(references="1")]
+[Character(name="char_131_flameb_5")]
+[name="Flamebringer"]     …
+[name="Flamebringer"]     Tu…
+[Decision(options="Scusa, permesso.",values="1")]
+[Predicate(references="1")]
+[character]
+[Dialog]
+[PlaySound(key="$d_gen_walk_n")]
+[Delay(time=3)]
+[Character(name="char_131_flameb_5#4")]
+[name="Flamebringer"]     …Heh.
+[name="Flamebringer"]     Allora è così.
+[name="Flamebringer"]     W, sei stata davvero sincera…
+[name="Flamebringer"]     A quanto pare vivere un po' più a lungo ha davvero i suoi vantaggi.
+[Delay(time=0.5)]
+[Dialog]
+[Blocker(fadetime=2,block=true)]
+[Image]

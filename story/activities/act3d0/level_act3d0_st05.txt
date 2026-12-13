@@ -1,0 +1,220 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第三关（前）
+[PlayMusic(intro="$m_dia_street_intro", key="$m_dia_street_loop", volume=0.8, crossfade=1.5)]
+[largebg(imagegroup="bg_beach_1/bg_beach_2", solidwidth="920/920", solidheight=720,x=-720)]
+[Delay(time=1)]
+[playsound(key="$beach", volume=0.7, channel="B",loop=true)]
+[Character(name="char_002_amiya_summer_2#1",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Amiya"]   Dottore, stavolta devo proprio rimproverarti.
+[name="Amiya"]   Chi più chi meno, hanno tutti qualche ferita leggera, e come capogruppo la responsabilità è anche tua!
+[name="Amiya"]   Gummy li ha già medicati, ma se entrano in acqua le ferite ne risentiranno lo stesso.
+[name="Amiya"]   Insomma, quando porti la squadra a divertirsi, non esagerare così…
+[Decision(options="Scusa.;Questo costume ti sta benissimo, Amiya.",values="1;2")]
+[Predicate(references="1")]
+[Character(name="char_002_amiya_summer_2#1")]
+[name="Amiya"]   Mh, non è che voglia rovinare il buonumore al Dottore…
+[Predicate(references="2")]
+[Character(name="char_002_amiya_summer_2#2")]
+[name="Amiya"]   Di-dici davvero? Me l'ha scelto Savage, questo costume, e avevo paura che al Dottore non piacesse—
+[Character(name="char_002_amiya_summer_2#1")]
+[name="Amiya"]   Aspetta! Non provare a cambiare discorso, Dr. {@nickname}!
+[Decision(options="Stavolta forse abbiamo davvero esagerato un po'…",values="1")]
+[Predicate(references="1")]
+[Character(name="char_002_amiya_summer_2#1")]
+[name="Amiya"]   Insomma, dovrò fare una bella ramanzina anche al signor Hellagur!
+[name="Amiya"]   Gli avevo chiesto di tenerti d'occhio, e invece anche lui ha chiuso un occhio su di voi…
+[name="Amiya"]   Finché non c'è un contratto firmato, Rhodes Island non può intromettersi negli affari interni di nessuna città-stato indipendente.
+[name="Amiya"]   Se restiamo coinvolti nei problemi locali di una città-stato, Rhodes Island finisce in una posizione difficilissima, e rischia perfino di non riuscire più a tirarsene fuori.
+[Decision(options="In realtà, noi abbiamo già…",values="1")]
+[Predicate(references="1")]
+[Character(name="char_002_amiya_summer_2#1")]
+[name="Amiya"]   Sì, lo so.
+[name="Amiya"]   Il Dottore ha fatto davvero una cosa molto pericolosa.
+[Character(name="char_002_amiya_summer_2#2")]
+[name="Amiya"]   —Azzuffarsi con dei fan scatenati, figuriamoci! Dottore, almeno un po' di maturità, eh!
+[name="Amiya"]   Per quanto ti piaccia una band, devi andare d'accordo con gli altri spettatori, figuriamoci fare a botte!
+[Decision(options="…? Ma noi eravamo…",values="1")]
+[Predicate(references="1")]
+[Character(name="char_002_amiya_summer_2#2")]
+[name="Amiya"]  (Shh!)
+[name="Amiya"]  Insomma, basta domande! È andata così, punto! Mh!
+[name="Amiya"]  La prossima volta fai più attenzione, eh?
+[Decision(options="Ho capito.",values="1")]
+[Predicate(references="1")]
+[Character(name="char_002_amiya_summer_2#2")]
+[name="Amiya"]  Mh!
+[name="Amiya"]  Dottore, vieni! Dall'altra parte degli scogli ho trovato tantissime conchiglie bellissime! Le spiagge sono proprio divertenti!
+[name="Amiya"]  L'acqua non è fredda, mh…
+[Decision(options="(Seguire Amiya);(Spruzzare acqua addosso ad Amiya);(Prendere Amiya per mano)",values="1;2;3")]
+[Predicate(references="1")]
+[name="Amiya"]  Vieni, Dottore, di qua!
+[Predicate(references="2")]
+[name="Amiya"]  Ehi! Dottore! Smettila!
+[name="Amiya"]  Accidenti! Beccati questo! Ahahahah…
+[Predicate(references="3")]
+[name="Amiya"]  Eheh…
+[Predicate(references="1;2;3")]
+[Character]
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Blocker(a=0, fadetime=2, block=true)]
+[Character(name="avg_npc_024")]
+[name="Herman"]   Dr. {@nickname}, la stavo aspettando.
+[name="Herman"]   Ceylon mi ha raccontato di voi di Rhodes Island, e avrei molto piacere di parlare con lei.
+[name="Herman"]   Che ne dice di fare due passi con me?
+[Decision(options="…D'accordo.",values="1")]
+[Predicate(references="1")]
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[Character]
+[largebg(imagegroup="bg_beach_1/bg_beach_2", solidwidth="920/920", solidheight=720,x=-180)]
+[Blocker(a=0, fadetime=2, block=true)]
+[Character(name="avg_npc_024")]
+[name="Herman"]   La ringrazio, Dottore di Rhodes Island.
+[name="Herman"]   Senza il suo aiuto, l'avventatezza di mia figlia sarebbe probabilmente finita male.
+[Decision(options="Non è stata avventatezza.;Non ho fatto granché.;È Ceylon che dovrebbe ringraziare.",values="1;2;3")]
+[Predicate(references="1;2;3")]
+[name="Herman"]   Cronin l'ho tirato su io. Era ambizioso, ma aveva anche le capacità per esserlo, e per questo in tutti questi anni ho sempre chiuso un occhio sui suoi piccoli traffici.
+[name="Herman"]   Ma negli ultimi anni aveva preso una brutta strada, e non mi fidavo più di lui.
+[name="Herman"]   Stavolta, approfittando del viaggio verso la nuova zona di sviluppo, ho lasciato qui Schwarz anche per vedere se quel ragazzo servisse ancora a qualcosa.
+[name="Herman"]   Il risultato è stato deludente.
+[Decision(options="Perché mi racconta tutto questo?",values="1")]
+[Predicate(references="1")]
+[name="Herman"]   …Mi piace molto passeggiare lungo questa spiaggia.
+[name="Herman"]   Perché Barbara, mia moglie, riposa in questo mare.
+[name="Herman"]   Ricordo ancora quel giorno: faceva un po' caldo, il tramonto era bellissimo, e proprio qui lei mi disse: “Come sarebbe bello vivere qui per sempre”.
+[name="Herman"]   In un batter d'occhio, sono rimasto solo.
+[name="Herman"]   Dottore, si volti a guardare.
+[name="Herman"]   Capisce? Questa città è il paradiso che ho costruito per lei.
+[name="Herman"]   E il motivo per cui le racconto tutto questo…
+[name="Herman"]   È che vedo che lei e io siamo della stessa pasta.
+[name="Herman"]   In questo mondo, certe cose non si risolvono con le cose buone. A volte bisogna ricorrere a quelle che si dicono cattive.
+[Decision(options="Sì, lo sono.;No, non lo sono.;Chi lo sa.",values="1;2;3")]
+[Predicate(references="1;2;3")]
+[name="Herman"]   Per me, essere buoni o no ha perso ogni significato tanto tempo fa. Esistono solo i risultati, esiste solo questa città.
+[Decision(options="Perché non lo dice a Ceylon?",values="1")]
+[Predicate(references="1")]
+[name="Herman"]   Non sto cercando comprensione, Dottore.
+[name="Herman"]   Se avessi bisogno della comprensione di mia figlia, tra me e lei le cose non sarebbero andate così.
+[name="Herman"]   E poi, se glielo dicessi, capirebbe?
+[name="Herman"]   No. Ci vorrà ancora molto tempo prima che capisca che il mondo non è ordinato e lineare come crede.
+[name="Herman"]   Schwarz spera che non lo capisca mai. E io… purtroppo, ho perso la possibilità di scegliere.
+[name="Herman"]   Dottore, Ceylon vuole unirsi a voi, e Schwarz andrà con lei. Ho acconsentito a tutto.
+[name="Herman"]   Perché questa Siesta non è più il suo paradiso.
+[name="Herman"]   Ho già visto i nuovi rilievi geologici. Di questo passo, prima o poi su Siesta calerà il sipario, tra la lava che erompe.
+[name="Herman"]   Abbiamo rinviato l'arrivo di quel giorno. Per i vostri sforzi di oggi, vi sono grato.
+[name="Herman"]   In tutti questi anni ho cercato un modo per risolvere la questione una volta per tutte. L'ho trovato, ma il prezzo è altrettanto enorme.
+[name="Herman"]   Il nuovo distretto tecnologico su cui ho investito tante energie diventerà una città mobile tutta nuova; a quanto pare, sarà la nuova Siesta.
+[name="Herman"]   Sono molto legato a questo posto, ma questo non vuol dire che possa ignorare il vulcano che dorme di un sonno leggero qui accanto.
+[name="Herman"]   Finito questo Festival dell'Ossidiana, ci trasferiremo nella città mobile; l'attuale Siesta verrà abbandonata, e prima o poi sarà sommersa dalla lava rovente.
+[Decision(options="E il Festival dell'Ossidiana…",values="1")]
+[Predicate(references="1")]
+[name="Herman"]   Si dice che questo mare abbia dei confini. C'è anche chi mi ha detto che non è un vero mare: i suoi confini forse sono vasti, ma hanno una fine.
+[name="Herman"]   E allora noi gireremo attorno a questo mare. Forse un giorno torneremo davvero al punto di partenza.
+[name="Herman"]   Solo che questa città sul mare, con le sue belle spiagge e il grandioso Festival dell'Ossidiana, dove si sente il respiro del vulcano—
+[name="Herman"]   questa Siesta, che custodisce i ricordi di innumerevoli abitanti, alla fine non esisterà più.
+[name="Herman"]   Forse un giorno potrà riferire a Ceylon quello che le ho detto.
+[name="Herman"]   Oppure potrà non dirglielo mai.
+[name="Herman"]   E un giorno, quando a Ceylon servirà aiuto, potrà venire a cercarmi.
+[name="Herman"]   Ovunque sia Siesta, qualunque forma prenda, questa città sosterrà sempre Ceylon.
+[name="Herman"]   No… dovrei dire così: finché ci saranno gli abitanti di Siesta, Siesta esisterà per sempre. La vera Siesta sono i giovani come mia figlia.
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.5, block=true)]
+[Character]
+[Blocker(a=0, fadetime=2, block=true)]
+[Character(name="avg_npc_024")]
+[name="Herman"]   Intanto, si goda questo Festival dell'Ossidiana.
+[name="Herman"]   Almeno finché non troviamo un nuovo posto adatto, dovremo sospendere la collaborazione con Monster Siren Records. Devo andare a parlarci per bene.
+[name="Herman"]   Anche Schwarz sembra avere qualcosa da dirle. È laggiù.
+[name="Herman"]   Se parlo troppo io, a lei resterà ancora meno da dire. Lasci che glielo dica lei stessa.
+[Dialog]
+[Character]
+[Character(name="char_340_shwaz_2#3",fadetime=1,block=true)]
+[PlaySound(key="$d_gen_walk_n")]
+[Delay(time=1)]
+[name="Schwarz"]   …Signore.
+[Character(name="avg_npc_024")]
+[name="Herman"]   Non badare a me. Da qui in poi sono affari di voi giovani.
+[Character]
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Blocker(a=0, fadetime=1, block=true)]
+[Character(name="char_340_shwaz_2#1")]
+[name="Schwarz"]   Salve.
+[Decision(options="Cosa vuoi?;Salve, sconosciuta?;Beviamo qualcosa?",values="1;2;3")]
+[Predicate(references="1")]
+[name="Schwarz"]   Rilassati, non sono più tua nemica.
+[Predicate(references="2")]
+[Character(name="char_340_shwaz_2#1")]
+[name="Schwarz"]   Heh. Salve anche a te, chiunque tu sia.
+[Predicate(references="3")]
+[name="Schwarz"]   Per ora passo.
+[Predicate(references="1;2;3")]
+[name="Schwarz"]   A dire il vero, non è niente di speciale.
+[name="Schwarz"]   All'inizio volevo darti una lezione. La signorina non avrebbe dovuto correre un pericolo simile.
+[name="Schwarz"]   Ma devo anche ringraziarti. Senza di te, io e la signorina forse non avremmo mai chiarito il nostro malinteso.
+[name="Schwarz"]   Volevo a tutti i costi tenerla lontana da queste cose, ma forse avevi ragione tu: ha le sue idee, e anche le sue responsabilità.
+[Decision(options="Non dovresti decidere al posto suo.;Il tempo non torna indietro. Ormai lei è così.;Allora scusami tanto, eh?",values="1;2;3")]
+[Predicate(references="1;2;3")]
+[name="Schwarz"]   …Grazie. Se non fosse stato per te, tutto ciò a cui tengo sarebbe stato inghiottito dal vulcano.
+[name="Schwarz"]   Ti devo molto.
+[Dialog]
+[Character]
+[Character(name="char_348_ceylon_4#6")]
+[name="Ceylon"]   Dottore!
+[Character(name="char_348_ceylon_4#8")]
+[name="Ceylon"]   Oh, c'è anche Schwarz?
+[Character(name="char_348_ceylon_4#8",name2="char_340_shwaz_2#1",focus=2)]
+[name="Schwarz"]   …Signorina?
+[Character(name="char_348_ceylon_4#6",name2="char_340_shwaz_2#1",focus=1)]
+[name="Ceylon"]   Che tempismo! Ho una cosa importante da annunciarvi!
+[name="Ceylon"]   Ecco, ho deciso di mandare il mio curriculum a Rhodes Island.
+[Decision(options="？！",values="1")]
+[Predicate(references="1")]
+[Character(name="char_348_ceylon_4#6")]
+[name="Ceylon"]   Ve l'avevo già detto, no? Sono interessata alla vostra azienda da tempo.
+[Decision(options="Entrare da noi non è facile.",values="1")]
+[Predicate(references="1")]
+[Character(name="char_348_ceylon_4#4")]
+[name="Ceylon"]   Mh-mh, ho già chiesto alla signorina Eyjafjalla e alla signorina Skyfire, e mi hanno detto che con le mie capacità non ci saranno problemi.
+[name="Ceylon"]   E questa vicenda mi ha fatto vedere di cosa siete capaci, così, dopo averci riflettuto a fondo, ho preso questa decisione.
+[Character(name="char_348_ceylon_4#4",name2="char_340_shwaz_2#1",focus=2)]
+[name="Schwarz"]   Ma Rhodes Island non è una semplice azienda farmaceutica…
+[Character(name="char_348_ceylon_4#6",name2="char_340_shwaz_2#1",focus=1)]
+[name="Ceylon"]   Per questo voglio che tu venga con me.
+[name="Ceylon"]   E comunque, papà ha già dato il suo consenso.
+[Character(name="char_348_ceylon_4#6",name2="char_340_shwaz_2#5",focus=2)]
+[name="Schwarz"]   …Ho capito. Come desidera, signorina.
+[Character(name="char_348_ceylon_4#6")]
+[name="Ceylon"]   Quindi, Dottore, d'ora in poi conto su di te!
+[Character]
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[stopsound(channel="B", fadetime=1)]
+[delay(time=1)]
+[largebg]
+[Background(image="bg_bridge",screenadapt="coverall")]
+[Blocker(a=0, fadetime=1, block=true)]
+[name="Ceylon"]   Dottore, vieni, presto! L'esperimento sta per cominciare!
+[name="Ceylon"]   Uff, lascia stare. Schwarz, vai e porta qui il Dottore in spalla!
+[name="Schwarz"]   …Dubito che al Dottore possa sfuggire una voce capace di far crollare il soffitto, signorina.
+[name="Schwarz"]   …Dottore, non so cosa stai ancora aspettando, ma in una situazione del genere alla signorina non importa cosa pensiamo io e te.
+[name="Schwarz"]   Quindi, per favore, vacci con le tue gambe. Se dovessi davvero portarti in spalla, non sarebbe un bello spettacolo.
+[Decision(options="Arrivo!;……;La terrò d'occhio io, tranquilla.",values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=3, block=true)]
+[Background]
+[Character(fadetime=0)]
+[Image(image="ac3_kv",x=0, y=0, xScale=1, yScale=1, fadetime=0, screenadapt="coverall")]
+[Blocker(a=0, fadetime=3, block=false)]
+[name="Schwarz"]   Mh.
+[name="Schwarz"]   Signorina, aspetti un momento, arriviamo subito.
+[name="Schwarz"]   Andiamo, Dottore.
+[Image(fadetime=2)]
+[Delay(time=0.6)]
+[Dialog]
+[Blocker(block=true)]
+[Image]

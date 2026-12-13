@@ -1,0 +1,482 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第一关（前）
+[Dialog]
+[Delay(time=1)]
+08:30 A.M Meteo/Bufera di neve
+Terre del nord, Distesa ghiacciata di Infy, stazione di osservazione scientifica temporanea n. 420 di Rhine Lab
+[name="Dispositivo"]  Sistema sbloccato.
+[name="Dispositivo"]  Anno impostato: sconosciuto
+[name="Dispositivo"]  Errore nell'impostazione dell'ora, passaggio al controllo manuale.
+[name="Dispositivo"]  Per procedere, effettuare l'autenticazione.
+[Dialog]
+[Character(name="char_248_mgllan",fadetime=1,block=true)]
+[Delay(time=1)] 
+[name="Magallan"] Mmh, vediamo… ecco: Magallan, ricercatrice sul campo di Rhine Lab.
+[Character]
+[name="Dispositivo"]   Autenticazione in corso—
+[name="Dispositivo"]   Autenticazione completata, campione vocale confermato.
+[name="Dispositivo"]   Bip bip—
+[name="Dispositivo"]   Impronta digitale confermata.
+[PlayMusic(intro="$m_dia_street_intro", key="$m_dia_street_loop", volume=0.8, crossfade=1.5)]
+[name="Dispositivo"]   (Voce femminile allegra) Ciao ciao, Maggy, bentornata!
+[Character(name="char_248_mgllan")]
+[name="Magallan"]   …
+[name="Magallan"]   Che strano!
+[name="Magallan"]   Uff, se l'avessi saputo non avrei accettato di fare da tester a Mayer per questo sistema di accesso. Che funzione strana…
+[name="Magallan"]   Fiuu, comunque, al lavoro!
+[name="Magallan"]   Ultimo punto di rilevamento dell'anno: confermato, nessuna nuova scoperta.
+[name="Magallan"]   Con questo, gli obiettivi di rilevamento previsti per quest'anno sono completati. Verificato il completamento degli altri compiti, si intraprenderà il viaggio di ritorno.
+[name="Magallan"]   Fiuu, fatto.
+[name="Magallan"]   Scrivere rapporti è proprio la cosa che mi riesce peggio. Meglio ascoltare la registrazione.
+[Character]
+[name="Dispositivo"]   (Voce femminile allegra) Ciao, Maggy. Oggi è il giorno 1, 8, 7 di questa tua spedizione.
+[Character(name="char_248_mgllan")]
+[name="Magallan"]  Wow, anche stavolta sono fuori da così tanto, non me n'ero neanche accorta.
+[Character]
+[name="Dispositivo"]   (Voce femminile allegra) Sei via da tanto tempo, non è ora di tornare? Manchi a tutti.
+[Character(name="char_248_mgllan")]
+[name="Magallan"]  Eh?! C'era anche questa parte prima…? Non sarà che Mayer l'ha registrata di nascosto e ci ha messo una condizione di attivazione?
+[name="Magallan"]  Uaah, comunque sia, una sorpresina così è proprio bella!
+[name="Magallan"]  Però, va bene dire che posso tornare, ma…
+[Dialog]
+[Character]
+[PlaySound(key="$d_gen_walk_n")]
+[Blocker(a=1, r=1, g=1, b=1, fadetime=2, block=true)]
+[Background(image="bg_bridge",screenadapt="coverall")]
+[PlaySound(key="$blizzard")]
+[Blocker(a=0.4, r=1, g=1, b=1, fadetime=2, block=true)]
+[Character(name="char_248_mgllan")]
+[name="Magallan"]  Questa bufera durerà almeno un'altra settimana, temo. Uff, per fortuna le scorte sono abbastanza abbondanti.
+[name="Magallan"]  Vabbè, ricontrolliamo la lista dei compiti, mi sembra che ce ne fossero ancora un paio da compilare.
+[name="Magallan"]  Vediamo, mh, raccolta di campioni nei dintorni: completata. Ricerca di indizi sulle rovine: niente~ ma conta come completata.
+[name="Magallan"]  Rispetto all'anno scorso niente di nuovo. Se solo ci fosse un'altra scoperta come quella di tre anni fa…
+[name="Magallan"]  Anche se è normale così, eh. Se ci fosse la caposezione, mi rimprovererebbe di essere ingorda.
+[name="Magallan"]  Non dovrebbe esserci altro… mh? Ce n'è ancora una vuota: test delle proprietà a bassa temperatura del nuovo materiale… ah.
+[name="Magallan"]  Me n'ero completamente dimenticata!!! Anzi, dove l'ho messo, questo nuovo materiale?!!
+[name="Magallan"]  Guai, guai! Se l'ho perso, mi ammazzano!
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Blocker(a=0.3, r=1, g=1, b=1, fadetime=1, block=true)]
+[name="Magallan"] Fiuu, c'è mancato poco, era infilato nella tasca esterna…
+[name="Magallan"] Tasca esterna a 43 gradi sotto zero, per una durata di 6 ore: mantiene ancora l'elasticità.
+[name="Magallan"] Adesso proviamo la durezza.
+[name="Magallan"] Ehi!
+[name="Magallan"] Mh, nessun problema neanche qui. Bene, ora basta metterlo nel contenitore sperimentale.
+[name="Magallan"] Mh, meno male che era almeno nel giaccone…
+[name="Magallan"] Va bene, tanto adesso c'è la bufera: lo lascio fuori dalla porta per un giorno e vedo come regge alla fatica a bassa temperatura.
+[name="Magallan"] La temperatura là fuori adesso dovrebbe essere perfetta.
+[Dialog]
+[PlaySound(key="$d_gen_walk_n")]
+[Delay(time=1)]
+[name="Magallan"] Ascolta, Magallan: fai un bel respiro profondo, nell'istante in cui apri la porta lancia fuori la roba e poi richiudi subito.
+[name="Magallan"] Veloce, precisa, decisa! Sennò, se entra la bufera, sono guai.
+[name="Magallan"] 1,2,3!
+[Dialog]
+[Character]
+[PlaySound(key="$d_gen_dooropen")]
+[PlaySound(key="$blizzard")]
+[Character(name="char_341_amona_2#2",fadetime=1,block=true)]
+[Delay(time=1)] 
+[name="？？？"] …
+[Character(name="char_248_mgllan")]
+[name="Magallan"] …
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=1)]
+[name="？？？"] Scusa…
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=2)]
+[CameraShake(duration=1, xstrength=5, ystrength=3, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Magallan"] Aaaaaaaaaaaaaaah!!!
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Blocker(a=0.3, r=1, g=1, b=1, fadetime=1, block=true)]
+[Character(name="char_248_mgllan")]
+[name="Magallan"]  Magallan, mi sa che hai appena visto un fantasma.
+[name="Magallan"]  Magallan, anche se era molto bella, era di sicuro un fantasma.
+[name="Magallan"]  Ma qui siamo nelle terre del nord: come potrebbe esserci qualcun altro?
+[name="Magallan"]  N-non sarà davvero un fantasma delle nevi?
+[name="Magallan"]  No, no, devo riaprire la porta e guardare meglio, con occhio scientifico!!
+[name="Magallan"]  I fantasmi non esistono! E la mia temperatura corporea non è scesa al punto da avere le allucinazioni!
+[name="Magallan"]  E se fosse una popolazione sconosciuta, sarebbe una grande scoperta! Forza, Magallan!
+[Dialog]
+[Character]
+[PlaySound(key="$d_gen_dooropen")]
+[Character(name="char_341_amona_2#2")]
+[name="？？？"] …
+[Character(name="char_248_mgllan")]
+[name="Magallan"] …
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=1)]
+[name="？？？"] Scusa, posso entrare?
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=2)]
+[name="Magallan"] Eh, ehm… tu… io…
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=1)]
+[name="？？？"] Non avere paura. Sono viva: se non ci credi, toccami il viso.
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=2)]
+[name="Magallan"] Eh? Eh?
+[name="Magallan"] V-va bene…
+[name="Magallan"] Uaah, che calda! Com'è possibile, siamo nelle terre del nord, come può…
+[name="Magallan"] …Sei di Sami?
+[name="Magallan"] Oh… eh.
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=1)]
+[name="？？？"] Non so cosa ti abbia delusa, ma sì, sono di Sami. Ciao, piccola.
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=2)]
+[name="Magallan"] C-ciao. Non so come tu sia arrivata fin qui, ma intanto entra: là fuori fa un freddo a cui una persona normale non sopravvive!
+[name="Magallan"] Anche per una persona di Sami una bufera così è troppo, no?
+[Character(name="char_341_amona_2#2")]
+[name="？？？"] Grazie.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Blocker(a=0.3, r=1, g=1, b=1, fadetime=2, block=true)]
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=2)]
+[name="Magallan"] Ecco, tè caldo.
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=1)]
+[name="？？？"] Grazie.
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=2)]
+[name="Magallan"] Come ti chiami?
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=1)]
+[name="？？？"] Chiamami pure—
+[name="？？？"] Simone. Simone. E tu come ti chiami, piccola?
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=2)]
+[name="Magallan"] Nome in codice Magallan! Ricercatrice sul campo di Rhine Lab, responsabile della stazione di osservazione n. 420…
+[name="Magallan"] Detto così sembra importante, ma in realtà adesso la uso solo io.
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=1)]
+[name="Simone"] Capisco.
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=2)]
+[name="Magallan"] Simone, perché sei venuta qui? E sei pure rimasta bloccata nella bufera…
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=1)]
+[name="Simone"] Mi è stato chiesto di trovare una persona.
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=2)]
+[name="Magallan"] Trovare una persona? Siamo nelle terre del nord, eh: altro che persone, io in un mese vedo sì e no un paio di esseri viventi.
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=1)]
+[name="Simone"] Chi mi ha affidato l'incarico dice che lei dovrebbe trovarsi da queste parti.
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=2)]
+[name="Magallan"] E perché la cerchi?
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=1)]
+[name="Simone"] Questa bufera durerà molto, molto a lungo, e lei potrebbe tardare. Sono venuta a prenderla.
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=2)]
+[name="Magallan"] Eh, davvero?! Sei venuta a prendere me?
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=1)]
+[name="Simone"] Non lo so bene neanch'io.
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=2)]
+[name="Magallan"] Ah, ecco, non sei venuta per me, eh. Però il tempo adesso è davvero terribile, Simone, tu stai bene?
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=1)]
+[name="Simone"] Quelli di Sami… no, io conosco la neve.
+[name="Simone"] Ma se il tempo continua a peggiorare, molte cose prenderanno pieghe imprevedibili.
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=2)]
+[name="Magallan"] Mh, anch'io avevo capito che questa bufera sarebbe durata un po', ma non pensavo fosse così grave.
+[name="Magallan"] Volevo aspettare che il vento si calmasse un po' prima di partire… a questo punto, invece, devo anticipare il viaggio.
+[name="Magallan"] Secondo il calendario e i risultati delle osservazioni, domattina potrebbe essere il momento migliore!
+[name="Magallan"] Mh, anche le scorte sono più che sufficienti. Brava me!
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=1)]
+[name="Simone"] Tutte queste scorte sono solo per te?
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=2)]
+[name="Magallan"] No, no, servono a chi vivrà in questa stazione per resistere fino alla prossima stagione delle ricerche!
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=1)]
+[name="Simone"] …Oh?
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=2)]
+[name="Magallan"] Se tu, Simone, devi restare qui a lungo, puoi usare anche tu queste scorte!
+[name="Magallan"] Mh, però gli strumenti degli esperimenti non si toccano, eh!
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=1)]
+[name="Simone"] Mh, va bene.
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=2)]
+[name="Magallan"] Bene, visto che si è deciso così, cominciamo a fare i bagagli!
+[name="Magallan"] Simone, scusa, prima devo preparare un po' di cose.
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=1)]
+[name="Simone"] Mh, non fa niente, vai pure, non badare a me.
+[Dialog]
+[Character(fadetime=1)]
+[delay(time=1)]
+[name="Magallan"] La valigia, la valigia, dov'è finita la valigia? Ah, mi ricordo: il mese scorso l'ho usata come sgabello e l'ho lasciata in cucina!
+[Dialog]
+[delay(time=1)]
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=2)]
+[name="Magallan"] Lo strumento di rilevamento e il drone… mh, nessun problema!
+[name="Magallan"] Però vanno ricaricati.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Blocker(a=0.3, r=1, g=1, b=1, fadetime=1, block=true)]
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=1)]
+[name="Simone"] C'è qualcosa in cui posso aiutarti?
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=2)]
+[name="Magallan"] Ah, no, grazie, ce la faccio benissimo da sola.
+[name="Magallan"] Ho sempre fatto questi lavori da sola, ormai ci ho preso la mano.
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=1)]
+[name="Simone"] Quindi lavori qui?
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=2)]
+[name="Magallan"] Mh, sì, mi occupo di ricerche ed esplorazioni scientifiche.
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=1)]
+[name="Simone"] E cosa esplori?
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=2)]
+[name="Magallan"] Tutte le distese ghiacciate delle terre del nord!
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=1)]
+[name="Simone"] E qui ci sei solo tu?
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=2)]
+[name="Magallan"] Mh, è il mio lavoro, no?
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=1)]
+[name="Simone"] Non ti senti sola?
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=2)]
+[name="Magallan"] Sì! Ma solitudine e felicità non vanno per forza in contrasto.
+[name="Magallan"] So che i miei colleghi mi aspettano, e so che queste distese ghiacciate nascondono ancora un'infinità di segreti da svelare, quindi non è così terribile.
+[name="Magallan"] A volte mi sento molto sola, ma tante altre volte sono anche felicissima!
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=1)]
+[name="Simone"] Da sola… dev'essere davvero terribile. Una vita così… non so che dire.
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=2)]
+[name="Magallan"] Non tutti riescono a godersela come me, eh.
+[name="Magallan"] Per diventare un'esploratrice serve un po' di stoffa!
+[name="Magallan"] Ah, ehm ehm, volevo dire ricercatrice sul campo!
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=1)]
+[name="Simone"] Sei… davvero molto ottimista.
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=2)]
+[name="Magallan"] Ehehe, per citare un grande del passato: “La migliore amica dell'esploratore è la solitudine”!
+[name="Magallan"] Oh, però la caposezione dice che ho preso l'abitudine di parlare da sola senza accorgermene. È vero? Non credo, no?
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=1)]
+[name="Simone"] Va benissimo così, signorina Magallan. Sei una brava persona.
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=2)]
+[name="Magallan"] Mh, uh, ahah, dici?
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=1)]
+[name="Simone"] Mh.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Blocker(a=0.3, r=1, g=1, b=1, fadetime=1, block=true)]
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=2)]
+[name="Magallan"] Mh, anche le riserve di energia della stazione non dovrebbero dare problemi, basta impostare l'orario di entrata in ibernazione, e poi…
+[name="Magallan"] Mh, lo ripeto: a parte le attrezzature scientifiche, Simone, puoi usare tutto quello che vuoi!
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=1)]
+[name="Simone"] Capisco, grazie.
+[name="Simone"] Ma io sono un'infetta. Condividere scorte e strutture così va davvero bene?
+[name="Simone"] L'hai visto, no, Magallan?
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=2)]
+[name="Magallan"] Eh, sì che l'ho visto, Simone, non hai neanche provato a nasconderlo.
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=1)]
+[name="Simone"] Non hai paura?
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=2)]
+[name="Magallan"] A prima vista un po' fa impressione… è vero! Del resto cristalli distribuiti così sono rarissimi…
+[name="Magallan"] Ma sei così bella che quei cristalli hanno quasi un che di misterioso!
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=1)]
+[name="Simone"] Non serve far finta di non vedere i miei occhi.
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=2)]
+[name="Magallan"] Ah, gli occhi… eh? Simone, anche tu dovresti farti curare per bene, quella è una zona molto pericolosa…
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=1)]
+[name="Simone"] Non è questo che volevo chiederti. Volevo chiederti: non hai paura del contagio?
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=2)]
+[name="Magallan"] Ah, di questo non devi preoccuparti! Le ricerche di Rhine Lab l'hanno dimostrato tante volte: il contagio dell'oripatia da persona a persona segue regole precise, e non è così terribile come la gente crede.
+[name="Magallan"] Anche se tanti non stanno nemmeno a sentire… uff.
+[name="Magallan"] Ho un sacco di amici e colleghi infetti! Non c'è problema.
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=1)]
+[name="Simone"] …Davvero?
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=2)]
+[name="Magallan"] Ah, a proposito, la ricerca medica di Rhine Lab… tutti noi siamo molto orgogliosi del nostro lavoro!
+[name="Magallan"] Ma nel campo degli infetti non possiamo competere con un'azienda farmaceutica che si chiama “Rhodes Island”…
+[name="Magallan"] I miei colleghi si arrabbiano, ma bisogna ammetterlo: sull'oripatia sono davvero bravissimi!
+[name="Magallan"] Alla fine Rhine Lab ha deciso di collaborare direttamente con Rhodes Island, e pure io andrò a Rhodes Island!
+[name="Magallan"] Non vedo l'ora! Chissà che posto sarà. E potrò continuare a fare ricerca sul campo! Pensavo che sarei rimasta chiusa in laboratorio per sempre…
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=1)]
+[name="Simone"] Ti piace molto chiacchierare, vero?
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=2)]
+[name="Magallan"] Certo che sì! Poter parlare con qualcuno mi rende felicissima! Mh, se parlo troppo, Simone, dimmelo pure quando vuoi e starò zitta…
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=1)]
+[name="Simone"] No. Mi piace sentirti raccontare cose che non so.
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=2)]
+[name="Magallan"] Mh, ah, mi fai un po' arrossire…
+[name="Magallan"] Simone, se vuoi puoi andare anche tu a farti curare a Rhodes Island! Anzi, ti ci porto io.
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=1)]
+[name="Simone"] Non temi che io abbia secondi fini?
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=2)]
+[name="Magallan"] Secondi fini?
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=1)]
+[name="Simone"] Cioè, che sia una persona cattiva.
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=2)]
+[name="Magallan"] Allora, Simone, sei una persona cattiva?
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=1)]
+[name="Simone"] …Già, chissà se sono una persona cattiva.
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=2)]
+[name="Magallan"] …
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Blocker(a=0.3, r=1, g=1, b=1, fadetime=1, block=true)]
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=1)]
+[name="Simone"] Magallan, senti che qui la temperatura si è abbassata?
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=2)]
+[name="Magallan"] La temperatura? Eh, adesso che me lo dici, fa un po' più freddo di prima… aspetta, non sarà…
+[Character]
+Allarme: rilevata anomalia nell'impianto di controllo termico. Il riscaldamento esterno sta per essere disattivato.
+Allarme…
+[Character(name="char_248_mgllan")]
+[name="Magallan"] Accidenti, Simone, spostati un attimo! Devo controllare il sistema di monitoraggio!
+[Dialog]
+[delay(time=2)]
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=2)]
+[name="Magallan"] Oh no, l'usura dei materiali ha causato una perdita nelle tubature esterne del riscaldamento…
+[name="Magallan"] Scusa, devo uscire un momento.
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=1)]
+[name="Simone"] Cosa succederà adesso?
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=2)]
+[name="Magallan"] Se lascio che il sistema disattivi il riscaldamento esterno, la stazione smetterà di funzionare prima della stagione delle ricerche. O almeno, non sarà più abitabile.
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=1)]
+[name="Simone"] Quanti giorni può resistere ancora?
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=2)]
+[name="Magallan"] Un paio di mesi, più o meno… Anche se conosci bene la neve, Simone, non potresti vivere in un posto così.
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=1)]
+[name="Simone"] Non ce ne sarà bisogno. Presto lascerò le terre del nord.
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=2)]
+[name="Magallan"] Capisco.
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=1)]
+[name="Simone"] …Cosa stai ancora preparando?
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=2)]
+[name="Magallan"] M-mi preparo per uscire, no?
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=1)]
+[name="Simone"] Non hai appena detto che può resistere ancora due mesi?
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=2)]
+[name="Magallan"] Appunto, è assolutamente inaccettabile! Deve resistere fino alla prossima stagione delle ricerche!
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=1)]
+[name="Simone"] La tormenta là fuori è ormai più di quanto una persona normale possa sopportare. Un ambiente così ostile potrebbe mettere a rischio la tua vita. Non uscire.
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=2)]
+[name="Magallan"] Non posso. La stazione non funziona solo per me: serve anche da accampamento, e deve continuare a funzionare.
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=1)]
+[name="Simone"] Con questo tempo non verrà nessun altro.
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=2)]
+[name="Magallan"] Ma tu, Simone, non sei arrivata fin qui proprio con questo tempo?
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=1)]
+[name="Simone"] Io sono diversa. Io non sono un'esploratrice, Magallan.
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=2)]
+[name="Magallan"] Uff… questo riscaldatore pesa un sacco…
+[name="Magallan"] Allora la stazione è ancora più importante.
+[name="Magallan"] Per un esploratore, un accampamento come questa stazione è un punto vitale. Se la stazione smette di funzionare, un esploratore che arriva fin qui senza più risorse potrebbe perdere la vita.
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=1)]
+[name="Simone"] E allora, da quando è stata costruita a oggi, oltre a me, ci sono stati altri visitatori?
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=2)]
+[name="Magallan"] No.
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=1)]
+[name="Simone"] Se è così, la tua ostinazione ha davvero un senso?
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=2)]
+[name="Magallan"] Sì che ce l'ha.
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=1)]
+[name="Simone"] Perché ne sei così sicura?
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=2)]
+[name="Magallan"] Perché prima o poi qualcuno passerà di qui: magari domani, magari la prossima stagione delle ricerche, o magari proprio fra due mesi.
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=1)]
+[name="Simone"] È solo un'idea senza alcun fondamento, Magallan. Là fuori è pericoloso.
+[name="Simone"] Qui non verrà nessuno. Almeno fino alla stagione secca, gli esploratori non verranno.
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=2)]
+[name="Magallan"] Simone… tu non sei un'esploratrice, vero?
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=1)]
+[name="Simone"] Esatto.
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=2)]
+[name="Magallan"] Allora… esploratori diversi fanno scelte diverse.
+[name="Magallan"] Alcuni scelgono di arrivare qui nel momento più tranquillo, per percorrere in lungo e in largo le terre del nord: nessuno ci è ancora riuscito, ma in tanti continuano a provarci.
+[name="Magallan"] Altri scelgono di arrivare qui nel momento più pericoloso, per vedere tutti i mutamenti di questa terra, per riportare al mondo civile le testimonianze e i paesaggi di questo luogo.
+[name="Magallan"] La Foresta del Flusso Nero di Bolívar, gli altopiani cinti dai monti di Kazimierz, i vulcani sottomarini di Iberia… un tempo nessuno c'era mai stato.
+[name="Magallan"] Ma adesso qualcuno c'è stato, e lì sventolano le bandiere degli esploratori.
+[name="Magallan"] Su questa terra ci sono ancora tanti posti dove non abbiamo mai messo piede, ma questo vuol dire solo che non abbiamo ancora fatto in tempo.
+[name="Magallan"] Oggi su questa distesa ghiacciata ci ho messo piede io. E allora in futuro arriveranno sempre più persone.
+[name="Magallan"] E non possiamo sapere in che condizioni arriveranno.
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=1)]
+[name="Simone"] E se in tutta la tua vita non arrivasse nessuno dopo di te?
+[name="Simone"] E se, una volta che te ne sarai andata, questa stazione venisse abbandonata?
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=2)]
+[name="Magallan"] Anche se fosse solo una minima possibilità fra due mesi, non posso abbandonare nemmeno un esploratore che ancora non esiste.
+[name="Magallan"] Simone… io, Magallan, credo nell'esplorazione, credo negli esploratori.
+[name="Magallan"] Un giorno le nostre orme copriranno tutta questa terra.
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=1)]
+[name="Simone"] …Riporre le speranze in un futuro che potrebbe non arrivare mai… non ti delude?
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=2)]
+[name="Magallan"] Non importa. Noi esploratori passiamo tutta la vita a scoprire, e tutta la vita a restare delusi.
+[name="Magallan"] Nessuna scoperta di un esploratore nasce soltanto dalle sue forze: ogni esploratore sta sulle spalle di chi è venuto prima, e ogni grande scoperta è legata a un passato lontano.
+[name="Magallan"] Come me: se sono arrivata su questa distesa ghiacciata, all'inizio è stato solo perché da piccola ho sentito una storia.
+[name="Magallan"] Ma adesso so che, che le cose che amo esistano o no, quello che faccio ha un senso.
+[name="Magallan"] Anche se fosse solo un senso vago, inconsistente, deludente, che non esiste.
+[name="Magallan"] Uff, questo riscaldatore non sarà troppo potente…? L'altra volta mi ha bruciacchiato i capelli. Pazienza, si va!
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=1)]
+[name="Simone"] …Ho capito.
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=2)]
+[name="Magallan"] Mh! Allora vado!
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=1)]
+[name="Simone"] Allora andrò io al posto tuo.
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=2)]
+[name="Magallan"] Eh?
+[name="Magallan"] Simone, tu sei venuta a cercare una persona, no? La nostra stazione non ha bisogno di assumere altro personale, eh!
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=1)]
+[name="Simone"] Quella persona l'ho già trovata.
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=2)]
+[name="Magallan"] Eh.
+[name="Magallan"] Eh, sono io, Magallan? 
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=1)]
+[name="Simone"] Le condizioni sono ormai così proibitive che il messaggero previsto non ha potuto avvisarti.
+[name="Simone"] Permettimi di presentarmi di nuovo. Operatrice di Rhodes Island, nome in codice “Santalla”. Sono venuta a prenderti. Naturalmente puoi continuare a chiamarmi Simone.
+[name="Simone"] Il resto del lavoro lascialo a me.
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=2)]
+[name="Magallan"] Capisco…
+[name="Magallan"] No. Fuori è troppo pericoloso!
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=1)]
+[name="Simone"] Questa frase l'ho appena detta io, mi pare.
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=2)]
+[name="Magallan"] No, no, no, la ricercatrice sono io, è una mia responsabilità!
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=1)]
+[name="Simone"] Non sottovalutarmi.
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=2)]
+[name="Magallan"] Eh.
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=1)]
+[name="Simone"] Spiegami come fare la riparazione, operatrice Magallan. Lascia a me quello che c'è da fare fuori.
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=2)]
+[name="Magallan"] A-allora va bene! Questo, prendilo!
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=1)]
+[name="Simone"] Cos'è?
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=2)]
+[name="Magallan"] Se premi questo pulsante, esco subito a cercarti! E poi quest'attrezzatura, quest'attrezzatura…
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=1)]
+[name="Simone"] Eheh, grazie…
+[name="Simone"] Ho proprio trovato la persona giusta. Non serve, Magallan.
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=2)]
+[name="Magallan"] Non se ne parla! Non posso lasciare che Simone…
+[Character(name="char_341_amona_2#2",name2="char_248_mgllan",focus=1)]
+[name="Simone"] No. Operatrice Magallan… fidati di me.
+[name="Simone"] Anche questa terra si fida di me.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Blocker(a=0.3, r=1, g=1, b=1, fadetime=1, block=true)]
+[Character(name="char_341_amona_2#2")]
+[name="Simone"] “Passiamo la vita a scoprire e la vita a restare delusi”, eh.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[name="？？？"] Stupida Sami, a cosa serve questa resistenza?
+[name="？？？"] Sei davvero forte, non usciremo vivi da questa tormenta.
+[name="？？？"] E allora? Ursus vi schiaccerà comunque, inghiottirà le vostre città, divorerà le vostre terre!
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[name="？？？"] Strega… non ti uccideremo.
+[name="？？？"] Noi moriremo, ma tu devi vivere! Devi vivere, e vedere tutta la terra macchiarsi di sangue!
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[name="？？？"] Questo è per te. Il dono di noi morti, prendilo! Prendilo con uno dei tuoi occhi!
+[name="？？？"] Urla, piangi, e poi vivi!
+[name="？？？"] Noi moriamo con onore, tu vivrai da miserabile! E… vivrai per sempre!!
+[name="？？？"] Strega!
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="char_341_amona_2#2")]
+[name="Simone"]  Davvero. Come ho potuto credere per tanto tempo che questa terra stesse appassendo?
+[name="Simone"]  Finché ci saranno ragazze come lei, la terra continuerà a lottare per fiorire.
+[name="Simone"]  Stai tranquilla, Magallan. Certe cose per te sono ancora troppo difficili: lasciale fare a noi adulti. Anche a noi fa piacere.
+[name="Simone"]  “…Ascolta♪…”
+[name="Simone"]  “…Bianca la vita sboccia rigogliosa, nera la semenza nel suolo riposa…♪”
+[name="Simone"]  “Canta, bella fanciulla. Piangi, bella fanciulla♪”
+[name="Simone"]  “La tormenta udrà il tuo canto, e ti stringerà a sé♪”
+[name="Simone"]  —Bufere del nord, avete udito il canto?
+[Character]
+[name="Simone"]  Magallan… sai, io voglio vederti inseguire il tuo sogno fino in fondo.
+[name="Simone"]  Già, ora la neve dovrebbe smettere.
+[Delay(time=0.5)]
+[Dialog]
+[Blocker(fadetime=2,block=true)]
+[Image]

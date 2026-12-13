@@ -1,0 +1,72 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第六关（后）
+[Background(image="bg_hotel", fadetime=1)]
+[PlayMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.8, crossfade=1.5)]
+[Dialog]
+[Character]
+[Delay(time=1)]
+[Character(name="char_188_helage_1")]
+[name="Hellagur"]   Quella donna Feline non è una qualsiasi.
+[Decision(options="Però non ti ha messo in difficoltà.;Generale, sei ferito?",values="1;2")]
+[Predicate(references="1;2")]
+[name="Hellagur"]   Non preoccuparti. I suoi sottoposti sono soltanto dei mediocri. Con voi ormai fuori pericolo, ritirarmi è stato piuttosto facile.
+[name="Hellagur"]   Però, sull'identità di quella guardia del corpo, ho qualche sospetto.
+[Decision(options="La sua identità?;Vuoi dire che…",values="1;2")]
+[Predicate(references="1;2")]
+[name="Hellagur"]   Columbia, Feline, donna, capelli argentati, occhi dorati, balestra nera. Un'assassina, e anche una mercenaria.
+[name="Hellagur"]   Che un sicario sia noto in tutte le città è un disonore, ma certe voci su di lei erano davvero troppo famose.
+[name="Hellagur"]   Per esempio, lo sterminio di un'intera famiglia di Columbia. Una famiglia potente, i cui membri più importanti morirono uno dopo l'altro nel giro di pochi anni, finché il casato andò in rovina e venne cancellato del tutto.
+[name="Hellagur"]   O ancora, la caccia a un'intera pattuglia. Quella pattuglia seminava morte e saccheggi lungo il confine di Columbia: si vantava di essere la conquistatrice dei barbari e infliggeva di continuo violenze e atrocità alle altre razze.
+[name="Hellagur"]   Nel mese che seguì, i suoi uomini fuggirono per le montagne, morendo uno dopo l'altro. Alla fine ne tornò in città uno solo, mutilato, che farneticava.
+[name="Hellagur"]   E poi c'è quel che è capitato a chi mi ha raccontato queste storie.
+[Decision(options="Cos'è successo?;Continua pure, non ho paura.",values="1;2")]
+[Predicate(references="1;2")]
+[name="Hellagur"]   Non serve dire altro. Ha una cicatrice che gli va dalla spalla sinistra al tallone destro.
+[name="Hellagur"]   Di gente che uccide senza battere ciglio ce n'è a non finire. Io stesso sono uno di loro.
+[name="Hellagur"]   Certo, quell'assassina è sparita da tempo.
+[name="Hellagur"]   Ma se è proprio lei, allora quello che ci aspetta è un bagno di sangue.
+[Decision(options="Le acque sono più torbide del previsto.;Ceylon è all'oscuro di tutto?",values="1;2")]
+[Predicate(references="1;2")]
+[name="Hellagur"]   Forse il sindaco non è all'oscuro di niente.
+[name="Hellagur"]   Anzi, se lei fosse la sicaria del sindaco, non me ne stupirei.
+[Character]
+[CameraShake(duration=1, xstrength=5, ystrength=3, vibrato=30, randomness=90, fadeout=true, block=false)]
+(Un bicchiere va in frantumi)
+[Decision(options="Ceylon?!;Da quanto tempo sei lì…",values="1;2")]
+[Predicate(references="1;2")]
+[Character(name="char_188_helage_1")]
+[name="Hellagur"]   Signorina Ceylon, non serve che si nasconda ad ascoltare.
+[Character(name="char_188_helage_1",name2="char_348_ceylon_4#8",focus=2)]
+[name="Ceylon"]   Io, io volevo portarvi un bicchiere d'acqua…
+[name="Ceylon"]   Nonno Hellagur, quella mercenaria… quando ha cominciato a farsi un nome, e quando è sparita?
+[Character(name="char_188_helage_1",name2="char_348_ceylon_4#8",focus=1)]
+[name="Hellagur"]   Le sue imprese erano già famose quando non mi ero ancora congedato.
+[name="Hellagur"]   Ed è svanita nel nulla un anno fa, insieme alla rovina di quella famiglia.
+[Character(name="char_188_helage_1",name2="char_348_ceylon_4#8",focus=2)]
+[name="Ceylon"]   …Fino a sei anni fa, Schwarz è sempre stata con me in Victoria, a prendersi cura di me.
+[name="Ceylon"]   Ma un giorno, all'improvviso, mi ha detto che papà aveva bisogno di lei a casa, e se n'è andata. Da allora veniva a prendermi solo a Natale, ogni anno, per riportarmi a casa.
+[Character(name="char_188_helage_1",name2="char_348_ceylon_4#3",focus=2)]
+[name="Ceylon"]   Ma, ma prima era solo di cattivo umore, ed eseguiva degli ordini! Come può Schwarz essere un'assassina spietata come quella!
+[name="Ceylon"]   E poi, da come parlate, volete dire che dietro a Cronin c'è mio padre?!
+[name="Ceylon"]   Non ci credo!
+[Character(name="char_188_helage_1",name2="char_348_ceylon_4#3",focus=1)]
+[name="Hellagur"]   Non faccio supposizioni. Ma, come ho detto, nemmeno le persone di cui si fida di più le dicono per forza tutto.
+[name="Hellagur"]   Che lei ci creda o no, non mi interessa. Però le cicatrici che quella donna porta addosso, lasciate da armi d'ordinanza di Ursus, non potrei mai scambiarle per altro. La squadra che gliele ha fatte è sepolta sotto la neve.
+[Character(name="char_188_helage_1")]
+[name="Hellagur"]   La situazione è quella che vedi, Dottore.
+[name="Hellagur"]   Se anche il municipio ha messo le mani sulle informazioni sul vulcano, forse non è il caso che ce ne immischiamo.
+[name="Hellagur"]   Signorina Ceylon, anche lei dovrebbe guardare in faccia la realtà.
+[Character(name="char_348_ceylon_4#9")]
+[name="Ceylon"]   Io… ho bisogno di calmarmi un momento.
+[Dialog]
+[Character(fadetime=1,block=true)]
+[PlaySound(key="$doorclosequite", volume=0.9)]
+[Delay(time=1)]
+[Character(name="char_188_helage_1")]
+[name="Hellagur"]  Dottore, a te.
+[Decision(options="Eh?;Tocca a me fare qualcosa, vero?",values="1;2")]
+[Predicate(references="1;2")]
+[name="Hellagur"]   Naturalmente. Adesso ha bisogno di qualcuno che sappia capirla.
+[Delay(time=0.6)]
+[Dialog]
+[Blocker(fadetime=3,block=true)]
+[Image]

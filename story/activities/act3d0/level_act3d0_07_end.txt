@@ -1,0 +1,106 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第六关（后）
+[PlayMusic(intro="$fesmetal_intro", key="$fesmetal_loop", volume=0.8, crossfade=1.5)]
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.7, block=true)]
+[Character]
+[Background(image="bg_Festival_2",screenadapt="coverall")]
+[Blocker(a=0, fadetime=0.7, block=true)]
+[Character(name="avg_npc_024",name2="avg_npc_023_2#2",focus=1)]
+[name="Herman"]   Sei stato al mio fianco per quindici anni, e non hai imparato niente.
+[name="Herman"]   Hai imparato solo qualche trucchetto meschino. Che idiota.
+[Character(name="avg_npc_024",name2="avg_npc_023_2",focus=2)]
+[name="Cronin"]   Idiota… heh heh, ah ahahahahah!
+[name="Cronin"]   Vecchio, non penserai mica che questa sia la mia ultima mossa?
+[stopmusic(fadetime=2)]
+[playsound(key="$smallearthquake", volume=0.6)]
+[CameraShake(duration=2, xstrength=4, ystrength=4, vibrato=20, randomness=30, fadeout=true)]
+[Character(name="char_188_helage_1")]
+[name="Hellagur"]   Che succede?
+[Character(name="char_348_ceylon_4#8")]
+[name="Ceylon"]   Questa… è forse la scossa di terremoto che precede l'eruzione?!
+[PlayMusic(intro="$volcano_intro", key="$volcano_loop", volume=0.8, crossfade=1.5)]
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Background]
+[Character(fadetime=0)]
+[Image(image="ac3_volcano",x=0, y=0, xScale=1, yScale=1, fadetime=0, screenadapt="coverall")]
+[Blocker(a=0, fadetime=1, block=true)]
+[name="Cronin"]   Eccolo, heh heh, finalmente è arrivato.
+[name="Cronin"]   Diventate polvere insieme a questa città!
+[Image(image="ac3_volcano2",x=0, y=0, xScale=1, yScale=1, fadetime=2, screenadapt="coverall")]
+[name="Cronin"]   Anche se adesso provaste a prendere la torre di trasmissione, sarebbe troppo tardi! La gente finirebbe solo nel panico!
+[name="Cronin"]   Il vulcano sta per risvegliarsi: credete di capirci qualcosa con quei quattro campioni?
+[name="Cronin"]   Le vie di fuga rapide sono tutte in mano mia! Non scapperà nessuno di voi!
+[name="Cronin"]   Gente che si dà tante arie, non salverete nessuno!
+[name="Cronin"]   Tutto verrà spazzato via con la distruzione della città!
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_Festival_2",screenadapt="coverall")]
+[Character(fadetime=0)]
+[Image]
+[Blocker(a=0, fadetime=1, block=true)]
+[Character(name="char_348_ceylon_4#8")]
+[name="Ceylon"]   Dottore, che facciamo?!
+[Decision(options="Mobilitate tutti per evacuare la gente!;Almeno portiamo tutti fuori dalla zona di pericolo!",values="1;2")]
+[Predicate(references="1;2")]
+[Character(name="char_188_helage_1")]
+[name="Hellagur"]   Dottore, vuoi che avvisi tutta Rhodes Island…
+[Character]
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[name="Eyjafjalla"]   Dottore, mi senti? L'analisi del vulcano è completa!
+[name="Eyjafjalla"]   Se ci muoviamo adesso, possiamo ancora guadagnare altro tempo!
+[name="Provence"]   Dottore, abbiamo trovato la causa dell'attività del vulcano: è molto probabile che stavolta l'eruzione si possa fermare!
+[name="Eyjafjalla"]   Adesso calmatevi tutti e ascoltatemi: se seguite questo metodo, riusciremo di sicuro a rinviare l'eruzione!
+[Character(name="char_188_helage_1")]
+[name="Hellagur"]   Possiamo dare una mano, se è davvero alla portata di un essere umano.
+[Character(name="char_340_shwaz_2#2")]
+[name="Schwarz"]   …Mh.
+[Character(name="char_348_ceylon_4#3",name2="char_340_shwaz_2#2",focus=1)]
+[name="Ceylon"]   No, di questo lasciate che ce ne occupiamo noi.
+[name="Ceylon"]   Cronin ha tramato nell'ombra per tanto tempo: i suoi uomini saranno di sicuro sparsi in tutta la città.
+[name="Ceylon"]   Questo è il momento decisivo. Schwarz, nonno Hellagur: avete i vostri compiti.
+[Character(name="char_348_ceylon_4#2",name2="char_340_shwaz_2#2",focus=2)]
+[name="Schwarz"]   Queste cose si possono lasciare ad altri—
+[Character(name="char_348_ceylon_4#3",name2="char_340_shwaz_2#2",focus=1)]
+[name="Ceylon"]   Ma questa è la nostra missione.
+[Character(name="avg_npc_024")]
+[name="Herman"]   Ceylon…
+[Character]
+[name="Provence"]   D'accordo.
+[name="Provence"]   Messaggeri delle Catastrofi, vulcanologi, studiosi dell'Originium: nessuno di noi può tollerare che una crisi annunciata minacci i cittadini.
+[name="Provence"]   Per non parlare del fatto che c'è chi usa le proprie conoscenze per ingannare gli altri e riempirsi le tasche. Da Messaggera delle Catastrofi, non posso sopportare di restare con le mani in mano davanti a gente così!
+[Character(name="char_188_helage_1")]
+[name="Hellagur"]   Non sapevo che avessi anche un lato così serio. Ho capito. Allora, signor sindaco, per l'evacuazione dei cittadini, mi permetta di darle una mano.
+[Character(name="char_340_shwaz_2#2",name2="avg_npc_024",focus=2)]
+[name="Herman"]   …Mh. Schwarz, vieni anche tu.
+[Character(name="char_340_shwaz_2#3",name2="avg_npc_024",focus=1)]
+[name="Schwarz"]   Io—
+[Character(name="char_340_shwaz_2#3",name2="avg_npc_024",focus=2)]
+[name="Herman"]   Ceylon ha detto che ce la può fare.
+[Character(name="char_340_shwaz_2#2")]
+[name="Schwarz"]   …Signorina, mi raccomando, stia attenta.
+[Character]
+[name="Eyjafjalla"]   Avete finito di discutere? Non abbiamo molto tempo!
+[Character(name="char_348_ceylon_4#3")]
+[name="Ceylon"]   Sì! Andiamo, presto!
+[Dialog]
+[Character(fadetime=1)]
+[Delay(time=2)]
+[Character(name="char_340_shwaz_2#2")]
+[name="Schwarz"]   …
+[Character(name="char_340_shwaz_2#2",name2="avg_npc_024",focus=2)]
+[name="Herman"]   Dobbiamo fidarci di lei. E poi hanno ragione: abbiamo i nostri compiti da svolgere.
+[Character(name="avg_npc_023_2#2")]
+[name="Cronin"]   Hmph, ahahah— Vanno solo incontro alla morte! E anche se riuscissero a guadagnare un po' di tempo, che cambierebbe?!
+[name="Cronin"]   Non solo mezza Siesta verrà sepolta insieme a tua figlia, ma non troverai nemmeno il suo cadavere—
+[CameraShake(duration=0.4, xstrength=12, ystrength=18, vibrato=30, randomness=30, fadeout=false)]
+[name="Cronin"]   Ugh—
+[Character(name="char_188_helage_1")]
+[name="Hellagur"]   Mi scusi, mi è scappata la mano.
+[Character(name="char_188_helage_1",name2="avg_npc_024",focus=2)]
+[name="Herman"]   Non importa. E poi su una cosa aveva ragione lui: non possiamo lasciare i cittadini in pericolo ancora a lungo.
+[name="Herman"]   Spero che mi darete una mano.
+[Delay(time=0.6)]
+[Dialog]
+[Blocker(fadetime=3,block=true)]
+[Image]

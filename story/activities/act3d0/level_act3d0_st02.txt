@@ -1,0 +1,118 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第三关（前）
+[PlayMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.8,crossfade=1)]
+[Delay(time=1)]
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Image(image="ac3_volcano",x=0, y=0, xScale=1, yScale=1, fadetime=0, screenadapt="coverall")]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=1, block=true)]
+[name="Eyjafjalla"]   In conclusione, dal confronto degli isotopi e dall'analisi finale dei vari campioni, si può confermare che la vostra ipotesi è sostanzialmente corretta.
+[name="Eyjafjalla"]   La frequenza dell'attività vulcanica è effettivamente in una fase di crescita anomala. Non si arriverà subito a una Catastrofe, ma non possiamo ignorarla.
+[name="Eyjafjalla"]   L'attività vulcanica dovrebbe raggiungere il punto critico entro due-quattro settimane, e a quel punto scatenerà una Catastrofe vulcanica.
+[name="Eyjafjalla"]   Se possibile, sarebbe meglio predisporre subito i cittadini all'evacuazione.                    
+[name="Eyjafjalla"]   …Questa è la conclusione a cui sono arrivata in base alle informazioni che mi avete fornito.
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Image(fadetime=0)]
+[Background(image="bg_hotel", fadetime=0)]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=1, block=true)]
+[Character(name="char_145_prove_1")]
+[name="Provence"]   Non per niente è Eyjafjalla: è riuscita a parlare quaranta minuti filati in collegamento.
+[name="Provence"]   Dottore, hai capito?
+[Decision(options="È come se non avesse detto niente.;Sì, la conclusione l'ho capita.",values="1;2")]
+[Predicate(references="1")]
+[name="Provence"]   Anche per me: quando me ne sono accorta, era già finita.
+[Predicate(references="2")]
+[name="Provence"]   Wow, Dottore, che bravura… io non ci ho capito proprio niente…
+[Predicate(references="1;2")]
+[name="Provence"]   A vedere la faccia di quelle due laggiù, pensavo di essere l'unica a non aver capito.
+[Character(name="char_348_ceylon_4#7",name2="char_166_skfire_3#2",focus=2)]
+[name="Skyfire"]   Non per niente è Eyjafjalla: ha dato una lezione perfino a me.
+[Character(name="char_348_ceylon_4#7",name2="char_166_skfire_3#2",focus=1)]
+[name="Ceylon"]   Ma certo. Si vede che è un'esperta: non pensavo che i dati raccolti si potessero interpretare anche in questo modo.
+[name="Ceylon"]   Chi l'avrebbe detto che avrei imparato cose del genere qui. Cielo, avrei dovuto prendere appunti su tutto!
+[Character]
+[name="Eyjafjalla"]   Le informazioni per ora sono ancora piuttosto limitate, ma la mia valutazione coincide con la vostra: con ogni probabilità, questo vulcano è passato dallo stato di quiescenza a quello di attività.
+[name="Eyjafjalla"]   Peccato che io non sia sul posto: non posso indagare più a fondo sulle cause dell'attività vulcanica.
+[name="Eyjafjalla"]   …Mi dispiace. Con più informazioni dal campo potremmo perfino trovare il fattore scatenante dell'attività vulcanica e stabilirne il ciclo con più precisione.
+[name="Eyjafjalla"]   Così sarebbe anche più facile organizzare l'evacuazione dei cittadini.
+[Character(name="char_145_prove_1")]
+[name="Provence"]   Sappiamo tutti quanto ci tieni ai vulcani, Eyjafjalla.
+[name="Provence"]   Ci hai già dato un aiuto enorme. Grazie per il lavoro che hai fatto.
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[Blocker(a=0, fadetime=1, block=false)]
+[PlayMusic(intro="$farce_intro", key="$farce_loop", volume=0.8, crossfade=1.5)]
+[Character(name="char_348_ceylon_4#4")]
+[name="Ceylon"]   Che fortuna avere una squadra di professionisti come voi ad aiutarmi a confermarlo.
+[name="Ceylon"]   Forse per un problema degli strumenti, il punto di osservazione di Siesta non ha mai rilevato nessuna anomalia nei dati.
+[name="Ceylon"]   A quanto pare, tutto il mio correre di qua e di là è servito a qualcosa.
+[name="Ceylon"]   Dobbiamo portare subito queste notizie al governo cittadino, o le conseguenze saranno di sicuro inimmaginabili.
+[Character(name="char_145_prove_1",name2="char_166_skfire_3#1",focus=2)]
+[name="Skyfire"]   Non vorrai dirmi che la città di Siesta organizza un festival così grande proprio adesso, senza essersi minimamente preparata a una Catastrofe.
+[Character(name="char_348_ceylon_4#2")]
+[name="Ceylon"]   Altro che prepararsi: cittadini e turisti non sanno nemmeno che potrebbe esserci una Catastrofe.
+[name="Ceylon"]   Mio padre è partito tre mesi fa per lavoro nella nuova zona di sviluppo e tornerà solo tra qualche giorno. Adesso tutte le faccende della città, grandi e piccole, le gestisce il suo segretario, Cronin.
+[name="Ceylon"]   E Cronin è anche il Messaggero delle Catastrofi della città: basta tornare subito al municipio con i dati e gli altri campioni, e lo metteremo al corrente della situazione.
+[name="Ceylon"]   Sono la figlia del sindaco, ma non mi sono mai occupata molto delle faccende del governo cittadino.
+[Character(name="char_348_ceylon_4#4")]
+[name="Ceylon"]   Ma ora che abbiamo una prova concreta, posso chiedere aiuto alla mia famiglia.
+[Character(name="char_145_prove_1")]
+[name="Provence"]   Dottore, ho un'idea: vado al vulcano a verificare meglio la situazione, voglio provare a cercare il fattore scatenante di cui parlava Eyjafjalla.
+[name="Provence"]   A Ceylon puoi pensarci tu insieme agli altri?
+[Decision(options="Entrare nel vulcano? Non è troppo pericoloso?!",values="1")]
+[Predicate(references="1")]
+[Character(name="char_145_prove_1")]
+[name="Provence"]   Il lavoro dei Messaggeri delle Catastrofi è sempre pericoloso. Non preoccuparti, in queste cose ho parecchia esperienza.
+[name="Provence"]   Le comunicazioni a distanza si possono fare solo dall'albergo, ma resterò sempre in contatto con il Dottore.
+[Character(name="char_145_prove_1",name2="char_166_skfire_3#1",focus=2)]
+[name="Skyfire"]   Vengo anch'io con te.
+[CharacterCutin(widgetID="1")]
+[Character(name="char_145_prove_1",name2="char_166_skfire_3#1",focus=1)]
+[name="Provence"]   Eh.
+[Character(name="char_145_prove_1",name2="char_166_skfire_3#1",focus=2)]
+[name="Skyfire"]   Hai qualcosa da ridire? Non mi fido: e se rovinassi dei dati di ricerca importanti?
+[name="Skyfire"]   È ovvio che vengo con te.
+[Character(name="char_145_prove_1",name2="char_166_skfire_3#1",focus=1)]
+[name="Provence"]   Ehm, niente da ridire, niente da ridire.
+[name="Provence"]   A proposito, dobbiamo avvisare Amiya?
+[Character(name="char_145_prove_1",name2="char_166_skfire_3#2",focus=2)]
+[name="Skyfire"]   Non serve. È una cosa da niente, basta che lo sappia il Dottore.
+[Dialog]
+[Character]
+[Delay(time=0.5)]
+[Character(name="char_348_ceylon_4#2")]
+[name="Ceylon"]   Allora siamo d'accordo, Dottore. Prepara anche tu la documentazione: alle due del pomeriggio partiamo per il municipio.
+[Decision(options="Nessun problema.",values="1")]
+[Predicate(references="1")]
+[Character(name="char_348_ceylon_4#4")]
+[name="Ceylon"]   Uff, ora che è tutto deciso, finalmente posso rilassarmi un po'.
+[name="Ceylon"]   Dottore, ho delle foglie di tè che ho portato da Victoria: prendiamo una tazza di tè?
+[Decision(options="Va bene.;Non serve.",values="2;3")]
+[Predicate(references="2")]
+[name="Ceylon"]   Sono sicura che ti piacerà.
+[Predicate(references="3")]
+[name="Ceylon"]   Non sai preparare il tè? Allora te ne preparo una tazza io, con le mie mani.
+[Decision(options="Va bene.;…Non serve.",values="4;5")]
+[Predicate(references="4")]
+[name="Ceylon"]   Mh-mh, sono sicura che ti piacerà.
+[Predicate(references="5")]
+[name="Ceylon"]   Che persona difficile.
+[name="Ceylon"]   Guarda che è uno dei tè migliori di tutta Victoria, sai?
+[Decision(options="Mi arrendo.;…Non serve.",values="6;7")]
+[Predicate(references="6")]
+[name="Ceylon"]   Così si fa. Sono sicura che ti piacerà.
+[Predicate(references="7")]
+[name="Ceylon"]   Sono bravissima a preparare il tè: se non lo assaggi, te ne pentirai per tutta la vita, sai?
+[Decision(options="…Va bene.",values="8")]
+[Predicate(references="8")]
+[name="Ceylon"]   Che testardaggine: ho dovuto arrivare a dire tutto questo perché accettassi.
+[name="Ceylon"]   Allora, aspetta un momento, per favore.
+[Predicate(references="2;4;6;8")]
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Delay(time=0.6)]
+[Dialog]
+[Blocker(block=true)]
+[Image]
