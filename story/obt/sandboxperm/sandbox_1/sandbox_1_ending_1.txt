@@ -1,0 +1,77 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[stopmusic]
+[Dialog]
+[Background(image="47_g30_oasis2",screenadapt="coverall")]
+[Delay(time=1)]
+[playMusic(intro="$path_intro", key="$path_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[delay(time=1)]
+[charslot]
+[name="Anziano capotribù"]È la prima volta che vedo qualcuno respingere gli scagnozzi dell'emiro. Vi sono davvero grato.
+[charslot(slot="m",name="char_416_zumama_1#2",focus="m")]
+[name="Eunectes"]Questo attacco l'abbiamo respinto, ma non credo che le truppe dell'emiro si arrenderanno così. All'accampamento siamo a corto di braccia: ci serve altro aiuto.
+[charslot]
+[name="Anziano capotribù"]A proposito, in passato abbiamo avuto rapporti con una tribù Archosauria dell'oasi di Eclumui. Forse potrebbero darvi una mano.
+[charslot(slot="m",name="char_416_zumama_1",focus="m")]
+[name="Eunectes"]Con il loro appoggio, avremo un bel vantaggio nelle battaglie che ci aspettano.
+[charslot(slot="m",name="char_416_zumama_1",focus="m")]
+[name="Eunectes"]E poi, se vivono qui da tanti anni, sapranno di sicuro qualcosa di più sul tesoro.
+[charslot(slot="m",name="char_416_zumama_1#4",focus="m")]
+[name="Eunectes"]Ma che razza di tesoro può attirare così tante truppe dell'emiro?
+[charslot(slot="m",name="avg_402_tuye_1#8$1",focus="m")]
+[name="Tuye"]Abbiamo interrogato alcuni soldati dell'emiro fatti prigionieri, e nemmeno loro sanno cosa sia di preciso questo “tesoro”.
+[charslot(slot="m",name="char_416_zumama_1#6",focus="m")]
+[name="Eunectes"]Quella gente non sa nemmeno cosa sia, il “tesoro”?!
+[charslot(slot="m",name="avg_402_tuye_1#8$1",focus="m")]
+[name="Tuye"]Già. Alcuni hanno anche confessato che rapimenti e saccheggi servono solo a cercare il “tesoro”: se non lo trovano loro, costringono la gente del posto a cercarlo.
+[charslot(slot="m",name="char_416_zumama_1#4",focus="m")]
+[name="Eunectes"]Che metodi barbari… Con le truppe dell'emiro che scorrazzano ovunque, chissà se quella tribù sta ancora bene… Nessuno può saperlo.
+[charslot]
+[name="Anziano capotribù"]Nell'oasi si sono costruiti un tempio tutto loro: trovate il tempio e troverete loro.
+[charslot(slot="m",name="avg_402_tuye_1#6$1",focus="m")]
+[name="Tuye"]Io però continuo a pensare che la priorità sia riferire la situazione alla nave madre e aspettare i rinforzi.
+[charslot(slot="m",name="char_416_zumama_1",focus="m")]
+[name="Eunectes"]Tranquilla, la lettera per chiedere aiuto l'ho già spedita. Aspettiamo con pazienza che arrivino i rinforzi.
+[Dialog]
+[charslot]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background(image="bg_desert_1",screenadapt="coverall")]
+[delay(time=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot(slot="m",name="avg_215_mantic_1#3$1",focus="m")]
+[name="Manticore"]Ecco… questi sono tutti i rifornimenti. La prego di controllare bene l'elenco.
+[Dialog]
+[charslot]
+[Decision(options="Grazie a tutti, il viaggio è stato lungo.", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_402_tuye_1#5$1",focus="m")]
+[name="Tuye"]Non pensavo che la nave madre mandasse così tanta gente ad aiutarci.
+[charslot(slot="m",name="avg_215_mantic_1#10$1",focus="m")]
+[name="Manticore"]S-sì… e c'è anche un signore che sta portando i bagagli, arriverà tra poco…
+[Dialog]
+[charslot]
+[PlaySound(key="$d_gen_walk_n")]
+[charslot(slot="m",name="char_472_pasngr_n_1",focus="m",duration=2)]
+[delay(time=4)]
+[charslot(slot="m",name="char_472_pasngr_n_1",focus="r")]
+[Decision(options="Oh, signor Passenger, sei tu.", values="1")]
+[Predicate(references="1")]
+[Decision(options="Da quanto tempo.", values="1")]
+[Predicate(references="1")]
+[Decision(options="Grazie di aver fatto tutta questa strada.", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="char_472_pasngr_n_1",focus="m")]
+[name="Passenger"]Lei è troppo gentile. Poterla aiutare in questa missione sul campo è un onore per me.
+[charslot(slot="m",name="char_472_pasngr_n_1",focus="m")]
+[name="Passenger"]C'è però una piccola cosa che vorrei dirle fin da ora: sono venuto anche per sbrigare alcune faccende personali, e a tempo debito le chiederò il permesso di assentarmi per un po'.
+[Dialog]
+[charslot(slot="m",name="char_472_pasngr_n_1",focus="r")]
+[Decision(options="Certo, nessun problema.", values="1")]
+[Predicate(references="1")]
+[Dialog]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=2)]
+[charslot]
+[Image]

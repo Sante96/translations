@@ -1,0 +1,672 @@
+[Background(image="35_g16_desertoasis", screenadapt="coverall", fadetime=1)]
+[PlayMusic(key="m_sys_sandbox_1_loop", volume=0.6)]
+[Character(name="avg_npc_803_1")]
+[name="Referente"]Ehi, signori, ci si rivede!
+[name="Referente"]Che coincidenza!
+[name="Referente"]Cosa vi porta da queste parti? La caccia? O siete venuti a estrarre minerali? Che fatica, eh!
+[name="Referente"]Qualunque sia il motivo, incontrarsi è sempre un segno del destino! Vi ricordate di me, vero? Sono il referente delle Industrie Valle del Sole in questa zona.
+[name="Referente"]Se avete ancora dei dubbi su quello che è successo, o se in questi giorni vi siete trovati davanti a qualche problema difficile da risolvere, chiedete pure a me!
+[name="Referente"]E naturalmente, se dopo deste anche un'occhiata ai nuovi prodotti della nostra azienda, sarebbe ancora meglio!
+[name="Referente"]Allora, che ne dite?
+[Decision(option1="Ci servono risorse per far crescere la tribù. Dove dovremmo andare?", value1="1.1", option2="Ottimo, dacci una mano!", value2="1.2")]
+[predicate(references="1.1")]
+[Character(name="avg_npc_803_1")]
+[name="Referente"]La prima scelta, ovviamente, sono le Industrie Valle del Sole, cioè la nostra umile azienda!
+[name="Referente"]Tutti i nostri prodotti sono stati migliorati e collaudati più e più volte: non solo sono di qualità e a buon prezzo, ma includono anche un'assistenza post-vendita completa! Garantito che soddisferanno ogni vostra esigenza per sopravvivere e prosperare da queste parti.
+[name="Referente"]Volete dare un'occhiata?
+[Decision(option1="(Esporre le proprie difficoltà)", value1="2.1")]
+[predicate(references="2.1")]
+[Character(name="avg_npc_803_1")]
+[name="Referente"]…Ah, ecco come stanno le cose!
+[name="Referente"]Che rarità, andare così d'accordo! In tanti anni di mestiere non mi era mai capitato di trovare un'intesa del genere!
+[name="Referente"]Facciamo così: per dimostrarvi tutta la mia gioia, da oggi saremo partner. Che ne dite?
+[name="Referente"]E posso anche svelarvi dove si trova il mercato più grande della regione di Ibut, il mercato nero di Reefsteep: proprio a nordovest del vostro accampamento! Lì, se avete i soldi, potete comprare tutto quello che volete.
+[name="Referente"]Oh, quel ragazzo laggiù mi pare di averlo già visto nella vostra tribù. Da dove arriva così trafelato?
+[Character(name="avg_npc_165")]
+[name="Basil"]Uff… uff… che tempo infame…
+[name="Basil"]Siamo tornati! Sono andato con qualcuno a dare un'occhiata nei dintorni: ci sono parecchi posti dove cacciare e raccogliere. Fra poco cominciamo a fare scorta di risorse.
+[name="Basil"]C'è altro che posso fare?
+[Decision(option1="Per ora no.", value1="3.1")]
+[predicate(references="3.1")]
+[Decision(option1="Stavamo ascoltando il referente parlare del mercato nero.", value1="4.1")]
+[predicate(references="4.1")]
+[Character(name="avg_npc_165")]
+[name="Basil"]Il mercato nero… mi pare di averlo notato mentre venivamo qui.
+[name="Basil"]Se si trattasse solo di vivere qui per un po', ci siamo già preparati: questa terra è piuttosto povera, ma per il momento sfamarci non è un problema.
+[name="Basil"]Però siamo pur sempre a Sargon: è solo questione di tempo prima che gli esattori ci trovino, e adesso non abbiamo un soldo per pagare le tasse…
+[name="Basil"]…Pensando più in là, il mercato nero è davvero un'opzione.
+[Character(name="avg_npc_803_1")]
+[name="Referente"]Esatto, è proprio quello che dicevo! Amici miei, che vogliate spendere per comprare quello che vi serve o guadagnare in fretta, il mercato nero è il posto giusto.
+[name="Referente"]Basta trovare un datore di lavoro e accettare qualche incarico, o fargli qualche consegna, e la paga basterà a una tribù come la vostra per vivere bene per un bel pezzo.
+[name="Referente"]Soprattutto—
+[name="Referente"](Sottovoce) Se riusciste a ottenere l'appoggio di un certo qualcuno che sta dietro al mercato nero…
+[name="Referente"]L'uomo che controlla l'intero mercato nero si fa chiamare “Soldato delle sabbie”. Ne ho sentito parlare tanto e lo ammiro da tempo, ma purtroppo non sono che un umile referente…
+[Decision(option1="Il mercato nero… Grazie per avercelo detto.", value1="5.1", option2="Bene, andiamo subito!", value2="5.2")]
+[predicate(references="5.1")]
+[Character(name="avg_npc_803_1")]
+[name="Referente"]Siete miei partner, un favore così piccolo non è niente.
+[name="Referente"]Siete appena arrivati e io vi ho trattenuti a chiacchierare tutto questo tempo: mi dispiace davvero. Sistematevi pure, tornerò a disturbarvi più avanti!
+[name="Referente"]Non dimenticate: il mercato nero è a nordovest del vostro accampamento. E lì la nostra azienda ha un piccolo giro d'affari, quindi passate spesso a trovare la Valle del Sole!
+[predicate(references="5.2")]
+[Character(name="avg_npc_803_1")]
+[name="Referente"]Ehi, aspettate un attimo! Non volete vedere i nuovi prodotti della nostra azienda? Prezzi scontatissimi! Per esempio questo—
+[name="Referente"]Eh? Ve ne andate sul serio?
+[name="Referente"]Be', ecco— non dimenticate che il mercato nero è a nordovest del vostro accampamento, e che lì la nostra azienda ha un piccolo giro d'affari— vi auguro una splendida giornata!
+[predicate(references="1.2")]
+[Character(name="avg_npc_803_1")]
+[name="Referente"]Accidenti, che fretta!
+[name="Referente"]Calma, calma. Proprio di recente la nostra azienda ha messo a punto una poltrona massaggiante meccanica che elimina ogni fatica dal corpo: quando il corpo non è stanco, la mente è serena, e allora tutto diventa più facile.
+[name="Referente"]Perché non ci sediamo e ne parliamo con calma?
+[Decision(option1="(Esporre le proprie difficoltà)", value1="6.1")]
+[predicate(references="6.1")]
+[Character(name="avg_npc_803_1")]
+[name="Referente"]…Ah, ecco come stanno le cose!
+[name="Referente"]Che rarità, andare così d'accordo! In tanti anni di mestiere non mi era mai capitato di trovare un'intesa del genere!
+[name="Referente"]Facciamo così: per dimostrarvi tutta la mia gioia, da oggi saremo partner. Che ne dite?
+[name="Referente"]E posso anche svelarvi dove si trova il mercato più grande della regione di Ibut, il mercato nero di Reefsteep: proprio a nordovest del vostro accampamento! Lì, se avete i soldi, potete comprare tutto quello che volete.
+[name="Referente"]Oh, quel ragazzo laggiù mi pare di averlo già visto nella vostra tribù. Da dove arriva così trafelato?
+[Character(name="avg_npc_165")]
+[name="Basil"]Uff… uff… che tempo infame…
+[name="Basil"]Siamo tornati! Sono andato con qualcuno a dare un'occhiata nei dintorni: ci sono parecchi posti dove cacciare e raccogliere. Fra poco cominciamo a fare scorta di risorse.
+[name="Basil"]C'è altro che posso fare?
+[Decision(option1="Per ora no.", value1="7.1")]
+[predicate(references="7.1")]
+[Decision(option1="Stavamo ascoltando il referente parlare del mercato nero.", value1="8.1")]
+[predicate(references="8.1")]
+[Character(name="avg_npc_165")]
+[name="Basil"]Il mercato nero… mi pare di averlo notato mentre venivamo qui.
+[name="Basil"]Se si trattasse solo di vivere qui per un po', ci siamo già preparati: questa terra è piuttosto povera, ma per il momento sfamarci non è un problema.
+[name="Basil"]Però siamo pur sempre a Sargon: è solo questione di tempo prima che gli esattori ci trovino, e adesso non abbiamo un soldo per pagare le tasse…
+[name="Basil"]…Pensando più in là, il mercato nero è davvero un'opzione.
+[Character(name="avg_npc_803_1")]
+[name="Referente"]Esatto, è proprio quello che dicevo! Amici miei, che vogliate spendere per comprare quello che vi serve o guadagnare in fretta, il mercato nero è il posto giusto.
+[name="Referente"]Basta trovare un datore di lavoro e accettare qualche incarico, o fargli qualche consegna, e la paga basterà a una tribù come la vostra per vivere bene per un bel pezzo.
+[name="Referente"]Soprattutto—
+[name="Referente"](Sottovoce) Se riusciste a ottenere l'appoggio di un certo qualcuno che sta dietro al mercato nero…
+[name="Referente"]L'uomo che controlla l'intero mercato nero si fa chiamare “Soldato delle sabbie”. Ne ho sentito parlare tanto e lo ammiro da tempo, ma purtroppo non sono che un umile referente…
+[Decision(option1="Il mercato nero… Grazie per avercelo detto.", value1="9.1", option2="Bene, andiamo subito!", value2="9.2")]
+[predicate(references="9.1")]
+[Character(name="avg_npc_803_1")]
+[name="Referente"]Siete miei partner, un favore così piccolo non è niente.
+[name="Referente"]Siete appena arrivati e io vi ho trattenuti a chiacchierare tutto questo tempo: mi dispiace davvero. Sistematevi pure, tornerò a disturbarvi più avanti!
+[name="Referente"]Non dimenticate: il mercato nero è a nordovest del vostro accampamento. E lì la nostra azienda ha un piccolo giro d'affari, quindi passate spesso a trovare la Valle del Sole!
+[predicate(references="9.2")]
+[Character(name="avg_npc_803_1")]
+[name="Referente"]Ehi, aspettate un attimo! Non volete vedere i nuovi prodotti della nostra azienda? Prezzi scontatissimi! Per esempio questo—
+[name="Referente"]Eh? Ve ne andate sul serio?
+[name="Referente"]Be', ecco— non dimenticate che il mercato nero è a nordovest del vostro accampamento, e che lì la nostra azienda ha un piccolo giro d'affari— vi auguro una splendida giornata!
+[predicate]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[Background(image="bg_srgmarket", screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(name="avg_npc_173")]
+[name="Vecchio Isin"]......
+[name="Vecchio Isin"]Oh… gente rara, gente rara. Il vecchio Isin vede una fiamma appena nata…
+[name="Vecchio Isin"]Anche voi avete udito parole allettanti che vi hanno guidati fin qui…?
+[Character(name="avg_npc_165")]
+[name="Basil"]…Che tipo strano. Sta parlando con noi?
+[Character]
+[name=""]Meglio dare prima un'occhiata a quei mercanti: forse hanno qualche informazione utile per la nostra tribù.
+[Character(name="avg_npc_007")]
+[name="Mercante del mercato nero A"]Queste unità per le Arti vengono da Leithanien e sono state modificate da mercanti di Columbia: funzionano benissimo!
+[name="Mercante del mercato nero A"]Perché non dà un'occhiata a queste? Armi in Originium della Blacksteel—
+[Character(name="avg_npc_008")]
+[name="Mercante del mercato nero B"]…Quest'oro rosso non mi pare proprio abbastanza. E non provare a fregarmi con la roba fusa di contrabbando.
+[Character]
+[name=""]Questo dev'essere il mercato nero di cui parlava il referente.
+[name=""]Se riuscissimo a trovare il “Soldato delle sabbie” e a ottenere qualche incarico, forse far crescere la tribù sarebbe molto più semplice.
+[name=""]Per cominciare, proviamo a chiedere in giro.
+[Character(name="avg_npc_007")]
+[name="Mercante del mercato nero A"](…Pare che siano arrivate delle facce nuove.)
+[Character(name="avg_npc_008")]
+[name="Mercante del mercato nero B"](Nuovi arrivati? O qualcuno ha infilato altra gente qui dentro? Aspetta, li metto alla prova. Che non siano di nuovo spie piazzate dall'“Unicorno” o dallo “Scorpione Nero”: non ho nessuna voglia di perdere altri uomini.)
+[name="Mercante del mercato nero B"]Ehi!
+[Decision(option1="Una piastrina di ferro decorata? Perché ce l'ha tirata addosso?", value1="1.1", option2="Che modi sono, tirare spazzatura alla gente!", value2="1.2")]
+[predicate(references="1.1")]
+[Character(name="avg_npc_008")]
+[name="Mercante del mercato nero B"](Non sembra che fingano, pare proprio che non sappiano cos'è… sono nuovi davvero.)
+[name="Mercante del mercato nero B"]…Scusate, signori, è roba mia. Mi è scappata di mano.
+[name="Mercante del mercato nero B"]Facciamo così: perché non date un'occhiata alla mia bancarella? È tutta roba buona, e se qualcosa vi piace vi faccio qualche moneta d'oro di sconto.
+[Decision(option1="Stiamo cercando il “Soldato delle sabbie”. Sapete niente?", value1="2.1", option2="Non abbiamo soldi e vogliamo guadagnare. Dov'è il vostro capo?", value2="2.2")]
+[predicate(references="2.1")]
+[Character(name="avg_npc_008")]
+[name="Mercante del mercato nero B"]Il “Soldato delle sabbie”?…
+[Character(name="avg_npc_007")]
+[name="Mercante del mercato nero A"]Sentite, novellini: anche negli affari, lo scambio dev'essere alla pari. Con quello che avete addosso adesso, neanche se venisse Sua Eccellenza l'emiro in persona avrei qualcosa da dirvi.
+[name="Mercante del mercato nero A"]Sparite!
+[Character(name="avg_npc_165")]
+[name="Basil"]Ma come vi permettete!
+[Character]
+[name=""]La gente qui non sembra il tipo da provocare, e noi siamo pochi e deboli. Meglio andare a chiedere altrove.
+[name=""]......
+[name=""]Giriamo a lungo di qua e di là, senza cavare un ragno dal buco.
+[Character(name="avg_npc_165")]
+[name="Basil"]Sembra che la gente del mercato nero ci guardi dall'alto in basso.
+[name="Basil"]Per ora non abbiamo né i mezzi per fare affari con loro, né la forza per convincerli a lavorare per noi.
+[name="Basil"]Però quel tipo strano col mantello di prima si sta avvicinando…
+[Decision(option1="Sembra un mendicante, eppure qui nessuno gli dà fastidio.", value1="3.1")]
+[predicate(references="3.1")]
+[Decision(option1="Di sicuro ha qualcosa di speciale.", value1="4.1")]
+[predicate(references="4.1")]
+[Character(name="avg_npc_173")]
+[name="Vecchio Isin"]......
+[name="Vecchio Isin"]Il vecchio Isin ha visto… giovani coraggiosi mettere piede in queste sabbie gialle, e la maggior parte finire sepolta dal vento e dalla sabbia. Il vecchio Isin ne ha visti tanti.
+[name="Vecchio Isin"]Volete trovare nella tempesta di sabbia un grande albero a cui appoggiarvi, ma il solo entusiasmo non vi porterà da nessuna parte. Quello che dovete fare adesso è sopravvivere qui.
+[name="Vecchio Isin"]Forse la prossima volta… quando avrete trovato quel granello di sabbia nella tempesta, il “Soldato delle sabbie” vi aiuterà.
+[Character(name="avg_npc_165")]
+[name="Basil"]Ma che sta dicendo questo qui…? Il “Soldato delle sabbie”?
+[Character]
+[name=""]Il vecchio col mantello si allontana barcollando. A giudicare dagli abiti, dev'essere un indovino.
+[name=""]È un po' strano, ma sembra l'unico qui ad averci mostrato un po' di gentilezza.
+[name=""]E soprattutto, sa qualcosa del “Soldato delle sabbie”.
+[Character(name="avg_npc_165")]
+[name="Basil"]Pare che oggi qui non caveremo niente. Torniamo indietro e facciamo i preparativi più essenziali.
+[name="Basil"]E quel vecchio… forse sapeva che cercavamo il “Soldato delle sabbie” e ci ha passato l'informazione in questo modo.
+[name="Basil"]La prossima volta che lo incontriamo, facciamogli qualche domanda come si deve.
+[predicate(references="2.2")]
+[Character(name="avg_npc_007")]
+[name="Mercante del mercato nero A"]......
+[name="Mercante del mercato nero A"](Così, senza giri di parole? Che sono venuti a fare?)
+[Character(name="avg_npc_008")]
+[name="Mercante del mercato nero B"](Mai visti prima, e da come hanno reagito non sanno niente. Aspettiamo e vediamo: si metteranno nei guai da soli.)
+[Character(name="avg_npc_165")]
+[name="Basil"]Forse abbiamo chiesto in modo troppo diretto… Non hanno voluto rispondere e se ne sono andati tutti…
+[Character]
+[name=""]La gente qui non sembra il tipo da provocare, e noi siamo pochi e deboli. Meglio andare a chiedere altrove.
+[name=""]......
+[name=""]Giriamo a lungo di qua e di là, senza cavare un ragno dal buco.
+[Character(name="avg_npc_165")]
+[name="Basil"]Sembra che la gente del mercato nero ci guardi dall'alto in basso.
+[name="Basil"]Per ora non abbiamo né i mezzi per fare affari con loro, né la forza per convincerli a lavorare per noi.
+[name="Basil"]Però quel tipo strano col mantello di prima si sta avvicinando…
+[Decision(option1="Sembra un mendicante, eppure qui nessuno gli dà fastidio.", value1="5.1")]
+[predicate(references="5.1")]
+[Decision(option1="Di sicuro ha qualcosa di speciale.", value1="6.1")]
+[predicate(references="6.1")]
+[Character(name="avg_npc_173")]
+[name="Vecchio Isin"]......
+[name="Vecchio Isin"]Il vecchio Isin ha visto… giovani coraggiosi mettere piede in queste sabbie gialle, e la maggior parte finire sepolta dal vento e dalla sabbia. Il vecchio Isin ne ha visti tanti.
+[name="Vecchio Isin"]Volete trovare nella tempesta di sabbia un grande albero a cui appoggiarvi, ma il solo entusiasmo non vi porterà da nessuna parte. Quello che dovete fare adesso è sopravvivere qui.
+[name="Vecchio Isin"]Forse la prossima volta… quando avrete trovato quel granello di sabbia nella tempesta, il “Soldato delle sabbie” vi aiuterà.
+[Character(name="avg_npc_165")]
+[name="Basil"]Ma che sta dicendo questo qui…? Il “Soldato delle sabbie”?
+[Character]
+[name=""]Il vecchio col mantello si allontana barcollando. A giudicare dagli abiti, dev'essere un indovino.
+[name=""]È un po' strano, ma sembra l'unico qui ad averci mostrato un po' di gentilezza.
+[name=""]E soprattutto, sa qualcosa del “Soldato delle sabbie”.
+[Character(name="avg_npc_165")]
+[name="Basil"]Pare che oggi qui non caveremo niente. Torniamo indietro e facciamo i preparativi più essenziali.
+[name="Basil"]E quel vecchio… forse sapeva che cercavamo il “Soldato delle sabbie” e ci ha passato l'informazione in questo modo.
+[name="Basil"]La prossima volta che lo incontriamo, facciamogli qualche domanda come si deve.
+[predicate(references="1.2")]
+[Character(name="avg_npc_008")]
+[name="Mercante del mercato nero B"](Non sembra che fingano, pare proprio che non sappiano cos'è… sono nuovi davvero.)
+[name="Mercante del mercato nero B"]…Scusate, signori, è roba mia. Mi è scappata di mano.
+[name="Mercante del mercato nero B"]Facciamo così: perché non date un'occhiata alla mia bancarella? È tutta roba buona, e se qualcosa vi piace vi faccio qualche moneta d'oro di sconto.
+[Decision(option1="Stiamo cercando il “Soldato delle sabbie”. Sapete niente?", value1="7.1", option2="Non abbiamo soldi e vogliamo guadagnare. Dov'è il vostro capo?", value2="7.2")]
+[predicate(references="7.1")]
+[Character(name="avg_npc_008")]
+[name="Mercante del mercato nero B"]Il “Soldato delle sabbie”?…
+[Character(name="avg_npc_007")]
+[name="Mercante del mercato nero A"]Sentite, novellini: anche negli affari, lo scambio dev'essere alla pari. Con quello che avete addosso adesso, neanche se venisse Sua Eccellenza l'emiro in persona avrei qualcosa da dirvi.
+[name="Mercante del mercato nero A"]Sparite!
+[Character(name="avg_npc_165")]
+[name="Basil"]Ma come vi permettete!
+[Character]
+[name=""]La gente qui non sembra il tipo da provocare, e noi siamo pochi e deboli. Meglio andare a chiedere altrove.
+[name=""]......
+[name=""]Giriamo a lungo di qua e di là, senza cavare un ragno dal buco.
+[Character(name="avg_npc_165")]
+[name="Basil"]Sembra che la gente del mercato nero ci guardi dall'alto in basso.
+[name="Basil"]Per ora non abbiamo né i mezzi per fare affari con loro, né la forza per convincerli a lavorare per noi.
+[name="Basil"]Però quel tipo strano col mantello di prima si sta avvicinando…
+[Decision(option1="Sembra un mendicante, eppure qui nessuno gli dà fastidio.", value1="8.1")]
+[predicate(references="8.1")]
+[Decision(option1="Di sicuro ha qualcosa di speciale.", value1="9.1")]
+[predicate(references="9.1")]
+[Character(name="avg_npc_173")]
+[name="Vecchio Isin"]......
+[name="Vecchio Isin"]Il vecchio Isin ha visto… giovani coraggiosi mettere piede in queste sabbie gialle, e la maggior parte finire sepolta dal vento e dalla sabbia. Il vecchio Isin ne ha visti tanti.
+[name="Vecchio Isin"]Volete trovare nella tempesta di sabbia un grande albero a cui appoggiarvi, ma il solo entusiasmo non vi porterà da nessuna parte. Quello che dovete fare adesso è sopravvivere qui.
+[name="Vecchio Isin"]Forse la prossima volta… quando avrete trovato quel granello di sabbia nella tempesta, il “Soldato delle sabbie” vi aiuterà.
+[Character(name="avg_npc_165")]
+[name="Basil"]Ma che sta dicendo questo qui…? Il “Soldato delle sabbie”?
+[Character]
+[name=""]Il vecchio col mantello si allontana barcollando. A giudicare dagli abiti, dev'essere un indovino.
+[name=""]È un po' strano, ma sembra l'unico qui ad averci mostrato un po' di gentilezza.
+[name=""]E soprattutto, sa qualcosa del “Soldato delle sabbie”.
+[Character(name="avg_npc_165")]
+[name="Basil"]Pare che oggi qui non caveremo niente. Torniamo indietro e facciamo i preparativi più essenziali.
+[name="Basil"]E quel vecchio… forse sapeva che cercavamo il “Soldato delle sabbie” e ci ha passato l'informazione in questo modo.
+[name="Basil"]La prossima volta che lo incontriamo, facciamogli qualche domanda come si deve.
+[predicate(references="7.2")]
+[Character(name="avg_npc_007")]
+[name="Mercante del mercato nero A"]......
+[name="Mercante del mercato nero A"](Così, senza giri di parole? Che sono venuti a fare?)
+[Character(name="avg_npc_008")]
+[name="Mercante del mercato nero B"](Mai visti prima, e da come hanno reagito non sanno niente. Aspettiamo e vediamo: si metteranno nei guai da soli.)
+[Character(name="avg_npc_165")]
+[name="Basil"]Forse abbiamo chiesto in modo troppo diretto… Non hanno voluto rispondere e se ne sono andati tutti…
+[Character]
+[name=""]La gente qui non sembra il tipo da provocare, e noi siamo pochi e deboli. Meglio andare a chiedere altrove.
+[name=""]......
+[name=""]Giriamo a lungo di qua e di là, senza cavare un ragno dal buco.
+[Character(name="avg_npc_165")]
+[name="Basil"]Sembra che la gente del mercato nero ci guardi dall'alto in basso.
+[name="Basil"]Per ora non abbiamo né i mezzi per fare affari con loro, né la forza per convincerli a lavorare per noi.
+[name="Basil"]Però quel tipo strano col mantello di prima si sta avvicinando…
+[Decision(option1="Sembra un mendicante, eppure qui nessuno gli dà fastidio.", value1="10.1")]
+[predicate(references="10.1")]
+[Decision(option1="Di sicuro ha qualcosa di speciale.", value1="11.1")]
+[predicate(references="11.1")]
+[Character(name="avg_npc_173")]
+[name="Vecchio Isin"]......
+[name="Vecchio Isin"]Il vecchio Isin ha visto… giovani coraggiosi mettere piede in queste sabbie gialle, e la maggior parte finire sepolta dal vento e dalla sabbia. Il vecchio Isin ne ha visti tanti.
+[name="Vecchio Isin"]Volete trovare nella tempesta di sabbia un grande albero a cui appoggiarvi, ma il solo entusiasmo non vi porterà da nessuna parte. Quello che dovete fare adesso è sopravvivere qui.
+[name="Vecchio Isin"]Forse la prossima volta… quando avrete trovato quel granello di sabbia nella tempesta, il “Soldato delle sabbie” vi aiuterà.
+[Character(name="avg_npc_165")]
+[name="Basil"]Ma che sta dicendo questo qui…? Il “Soldato delle sabbie”?
+[Character]
+[name=""]Il vecchio col mantello si allontana barcollando. A giudicare dagli abiti, dev'essere un indovino.
+[name=""]È un po' strano, ma sembra l'unico qui ad averci mostrato un po' di gentilezza.
+[name=""]E soprattutto, sa qualcosa del “Soldato delle sabbie”.
+[Character(name="avg_npc_165")]
+[name="Basil"]Pare che oggi qui non caveremo niente. Torniamo indietro e facciamo i preparativi più essenziali.
+[name="Basil"]E quel vecchio… forse sapeva che cercavamo il “Soldato delle sabbie” e ci ha passato l'informazione in questo modo.
+[name="Basil"]La prossima volta che lo incontriamo, facciamogli qualche domanda come si deve.
+[predicate]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(name="avg_npc_173")]
+[name="Vecchio Isin"]Mh… Il vecchio Isin cerca da tempo qualcuno capace di far prevalere la vita sulle sabbie gialle.
+[name="Vecchio Isin"]Il vecchio Isin vede che con le vostre mani avete già gettato le basi di una casa…
+[Character(name="avg_npc_070")]
+[name="Paesano A"]Diamoci dentro! Con queste provviste possiamo costruire un'altra cucina! Magari riusciremo davvero a vivere bene qui!
+[Character(name="avg_npc_071")]
+[name="Paesano B"]Lavorare… lavorare… Ieri sono stato a caccia tutto il giorno… e la nostra caccia rende ancora troppo poco!
+[name="Paesano B"]E ieri sono pure caduto in un pozzo della miniera!
+[Character(name="avg_npc_070")]
+[name="Paesano A"]Su con la vita! Forza, tutti quanti, questo posto aspetta solo noi!
+[Character(name="avg_npc_165")]
+[name="Basil"]Oh— issa! Oh— issa! Finito questo carico di minerale, sotto col prossimo: un futuro radioso ci aspetta!
+[Decision(option1="(Esultare insieme)", value1="1.1")]
+[predicate(references="1.1")]
+[Character(name="avg_npc_173")]
+[name="Vecchio Isin"]Il passato ha insegnato al vecchio Isin che un rivolo d'acqua può bagnare un piccolo prato, ma alla fine viene inghiottito dal mare di sabbia…
+[name="Vecchio Isin"]Il rivolo deve raccogliere più forza.
+[name="Vecchio Isin"]Dovete fare ricerca, dovete imparare… Riempirsi la pancia per un giorno non porta una prosperità duratura: solo la saggezza è qualcosa che resta nel tempo.
+[name="Vecchio Isin"]Il vecchio Isin vi darà altra forza.
+[Decision(option1="(Accettare le provviste)", value1="2.1")]
+[predicate(references="2.1")]
+[Character]
+[name=""][Ottenete 15 unità di legname e 5 unità di pietra]
+[Character(name="avg_npc_165")]
+[name="Basil"]Se continuiamo a crescere con questo slancio, nessuna difficoltà potrà fermarci!
+[name="Basil"]E grazie davvero a lei, signore, per tutto questo. Ci è di grande aiuto!
+[Character(name="avg_npc_173")]
+[name="Vecchio Isin"]Ogni cosa deve cominciare dalle fondamenta…
+[Decision(option1="(Ringraziare)", value1="3.1")]
+[predicate(references="3.1")]
+[Character(name="avg_npc_173")]
+[name="Vecchio Isin"]Il vecchio Isin accetta la vostra gratitudine, ma non ha bisogno di ricompense.
+[name="Vecchio Isin"]Il vecchio Isin è venuto solo per portare un messaggio.
+[name="Vecchio Isin"]Il “Soldato delle sabbie”… sì, il “Soldato delle sabbie” spera che riusciate a mettere radici qui. Una crisi è alle porte, e vi servirà… una lama affilata.
+[Character(name="avg_npc_165")]
+[name="Basil"]Una “lama affilata”…?
+[Character]
+[name=""]Quel vecchio sa davvero qualcosa!
+[name=""]Il “Soldato delle sabbie”… non l'abbiamo mai visto, eppure sembra sapere tutto di qualunque cosa accada qui.
+[name=""]E soprattutto, per ora si mostra ben disposto nei nostri confronti.
+[name=""]Forse possiamo fare un tentativo: avere un protettore qui non può che giovare alla nostra crescita.
+[predicate]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[Background(image="35_g16_desertoasis", screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(name="avg_npc_803_1")]
+[name="Referente"]Ehi! Ehi! Che ci fate ancora qui imbambolati?!
+[name="Referente"]I nuovi campi che avete dissodato si sono presi il ruscello nelle terre dell'emiro, e Sua Eccellenza non l'ha presa affatto bene! Sta mandando i suoi uomini ad attaccarvi!
+[name="Referente"]Come faccio a saperlo, chiedete?
+[name="Referente"]Il mese scorso due emiri hanno litigato per la spartizione delle terre: i loro uomini si sono scontrati per tre giorni e tre notti, e alla fine si sono divisi perfino i frutti dell'albero che stava sul confine, uno per uno.
+[name="Referente"]E poi voi… non avete ancora pagato le tasse a Sua Eccellenza, vero? Ovvio che vengano a chiedervi conto!
+[Decision(option1="Dobbiamo per forza combattere? Non si può trattare?", value1="1.1", option2="Ma… il ruscello non è una risorsa di tutti?", value2="1.2")]
+[predicate(references="1.1")]
+[Character(name="avg_npc_803_1")]
+[name="Referente"]Che senso ha dirlo adesso? Stanno per attaccarvi! Anche se forse ci metteranno ancora un po' ad arrivare…
+[name="Referente"]Io sono corso ad avvisarvi appena l'ho saputo, quindi prendetela sul serio, mi raccomando! Pochi giorni fa una piccola tribù è stata inglobata perché non riusciva più a reggersi in piedi.
+[name="Referente"]Per mettere radici qui vi servono soldi e risorse a sufficienza. Per esempio, guarda caso ho proprio qui una cosa che può darvi una mano: guardate!
+[name="Referente"]Questa è l'ultima novità delle Industrie Valle del Sole…
+[Decision(option1="(Interromperlo)", value1="2.1")]
+[predicate(references="2.1")]
+[Character(name="avg_npc_803_1")]
+[name="Referente"]Ah, ecco… capisco…
+[name="Referente"]Pare che i prodotti della nostra Valle del Sole non soddisfino le vostre esigenze…
+[name="Referente"]Comunque, visto che avete scelto di stabilirvi a Sargon, immagino non foste del tutto impreparati a una situazione del genere, no? Adesso la cosa più urgente è costruire almeno qualche struttura difensiva prima che arrivino!
+[name="Referente"]E poi ho sentito dire che al mercato nero di Reefsteep una volta vendevano delle stazioni base interregionali: con una di quelle potreste contattare dei mercenari fuori da questa regione per chiedere aiuto, e filarvela direttamente!
+[name="Referente"]E non solo: potreste portarvi via un bel po' di ricchezze! Finché c'è sabbia, c'è speranza!
+[Decision(option1="Capito, ci prepareremo bene!", value1="3.1", option2="Si può anche scappare?", value2="3.2")]
+[predicate(references="3.1")]
+[Character(name="avg_npc_803_1")]
+[name="Referente"]Allora basta chiacchiere, andate a prepararvi! Io pregherò per la vostra vittoria con tutte le mie forze, anzi, anche di più!
+[Character(name="avg_npc_803_1")]
+[name="Referente"]Insomma, per prima cosa rinforzate bene le zone da cui passeranno per attaccarvi; anche migliorare le tecnologie è un passo obbligato per crescere, e poi dovete costruire più edifici…
+[Character(name="avg_npc_165")]
+[name="Basil"]Ho capito, più o meno. Vado subito a organizzare gli altri per fare l'inventario delle provviste: tutti nella tribù si prepareranno a questo attacco.
+[name="Basil"]Non pensavo che neanche qui si potesse sfuggire a cose del genere. Ma in base alla mia esperienza, dovremmo riuscire a respingerli.
+[name="Basil"]Quando sarà finita, decidiamo insieme cosa fare in futuro.
+[Decision(option1="E c'è anche la questione delle tasse…", value1="4.1")]
+[predicate(references="4.1")]
+[Character(name="avg_npc_165")]
+[name="Basil"]Pare che dovremo prepararci anche per quelle. Chissà quanto ci toccherà pagare…
+[Character(name="avg_npc_803_1")]
+[name="Referente"]Signori, la guerra non è uno scherzo: se vi servisse l'aiuto dei prodotti della nostra azienda, non badate a spese!
+[name="Referente"]Mi raccomando, tenete duro!
+[Character(name="avg_npc_173")]
+[name="Vecchio Isin"]Il vecchio Isin vede il vostro coraggio… Una tribù giovane e piena di vita sta crescendo su queste sabbie gialle.
+[name="Vecchio Isin"]Saprete resistere a tutto questo.
+[Character]
+[name=""]Eh? Quando è arrivato questo vecchio?
+[Character(name="avg_npc_173")]
+[name="Vecchio Isin"]A cosa state pensando? Il vecchio Isin non riesce a vederlo. Il vecchio Isin è venuto solo a mantenere la sua promessa.
+[name="Vecchio Isin"]L'alberello che la tempesta di sabbia non riesce ad abbattere mette radici ancora più forti, e raccoglie più acqua.
+[name="Vecchio Isin"]Venite al mercato nero, vi prego, quando avrete vinto: il “Soldato delle sabbie” vorrà conoscervi.
+[Decision(option1="Questo posto fa davvero per noi…?", value1="5.1", option2="Non ci faremo mettere i piedi in testa così facilmente!", value2="5.2")]
+[predicate(references="5.1")]
+[Character(name="avg_npc_173")]
+[name="Vecchio Isin"]Mh… il vecchio Isin non ha il diritto di interferire con le vostre decisioni.
+[name="Vecchio Isin"]Troverete da soli la vostra risposta.
+[predicate(references="5.2")]
+[Character(name="avg_npc_173")]
+[name="Vecchio Isin"]…Il vecchio Isin non si era sbagliato.
+[name="Vecchio Isin"]Accettate questo, vi prego. Vi aiuterà a scorgere il futuro ignoto nascosto tra le sabbie…
+[Decision(option1="(Prenderlo)", value1="6.1")]
+[predicate(references="6.1")]
+[Character]
+[name=""][Ottenete il pegno permanente <Sfera di cristallo del destino>]
+[Character(name="avg_npc_173")]
+[name="Vecchio Isin"]…Buona fortuna a tutti voi.
+[predicate(references="3.2")]
+[Character(name="avg_npc_803_1")]
+[name="Referente"]Certo! Altrimenti come credete che riesca a fare affa…
+[name="Referente"]…a farmi strada qui!
+[name="Referente"]Soppesare i pro e i contro quando serve e tenersi sempre una via d'uscita: è questa la vera regola per sopravvivere…
+[Character(name="avg_npc_803_1")]
+[name="Referente"]Insomma, per prima cosa rinforzate bene le zone da cui passeranno per attaccarvi; anche migliorare le tecnologie è un passo obbligato per crescere, e poi dovete costruire più edifici…
+[Character(name="avg_npc_165")]
+[name="Basil"]Ho capito, più o meno. Vado subito a organizzare gli altri per fare l'inventario delle provviste: tutti nella tribù si prepareranno a questo attacco.
+[name="Basil"]Non pensavo che neanche qui si potesse sfuggire a cose del genere. Ma in base alla mia esperienza, dovremmo riuscire a respingerli.
+[name="Basil"]Quando sarà finita, decidiamo insieme cosa fare in futuro.
+[Decision(option1="E c'è anche la questione delle tasse…", value1="7.1")]
+[predicate(references="7.1")]
+[Character(name="avg_npc_165")]
+[name="Basil"]Pare che dovremo prepararci anche per quelle. Chissà quanto ci toccherà pagare…
+[Character(name="avg_npc_803_1")]
+[name="Referente"]Signori, la guerra non è uno scherzo: se vi servisse l'aiuto dei prodotti della nostra azienda, non badate a spese!
+[name="Referente"]Mi raccomando, tenete duro!
+[Character(name="avg_npc_173")]
+[name="Vecchio Isin"]Il vecchio Isin vede il vostro coraggio… Una tribù giovane e piena di vita sta crescendo su queste sabbie gialle.
+[name="Vecchio Isin"]Saprete resistere a tutto questo.
+[Character]
+[name=""]Eh? Quando è arrivato questo vecchio?
+[Character(name="avg_npc_173")]
+[name="Vecchio Isin"]A cosa state pensando? Il vecchio Isin non riesce a vederlo. Il vecchio Isin è venuto solo a mantenere la sua promessa.
+[name="Vecchio Isin"]L'alberello che la tempesta di sabbia non riesce ad abbattere mette radici ancora più forti, e raccoglie più acqua.
+[name="Vecchio Isin"]Venite al mercato nero, vi prego, quando avrete vinto: il “Soldato delle sabbie” vorrà conoscervi.
+[Decision(option1="Questo posto fa davvero per noi…?", value1="8.1", option2="Non ci faremo mettere i piedi in testa così facilmente!", value2="8.2")]
+[predicate(references="8.1")]
+[Character(name="avg_npc_173")]
+[name="Vecchio Isin"]Mh… il vecchio Isin non ha il diritto di interferire con le vostre decisioni.
+[name="Vecchio Isin"]Troverete da soli la vostra risposta.
+[predicate(references="8.2")]
+[Character(name="avg_npc_173")]
+[name="Vecchio Isin"]…Il vecchio Isin non si era sbagliato.
+[name="Vecchio Isin"]Accettate questo, vi prego. Vi aiuterà a scorgere il futuro ignoto nascosto tra le sabbie…
+[Decision(option1="(Prenderlo)", value1="9.1")]
+[predicate(references="9.1")]
+[Character]
+[name=""][Ottenete il pegno permanente <Sfera di cristallo del destino>]
+[Character(name="avg_npc_173")]
+[name="Vecchio Isin"]…Buona fortuna a tutti voi.
+[predicate(references="1.2")]
+[Character(name="avg_npc_803_1")]
+[name="Referente"]Che senso ha dirlo adesso? Stanno per attaccarvi! Anche se forse ci metteranno ancora un po' ad arrivare…
+[name="Referente"]Io sono corso ad avvisarvi appena l'ho saputo, quindi prendetela sul serio, mi raccomando! Pochi giorni fa una piccola tribù è stata inglobata perché non riusciva più a reggersi in piedi.
+[name="Referente"]Per mettere radici qui vi servono soldi e risorse a sufficienza. Per esempio, guarda caso ho proprio qui una cosa che può darvi una mano: guardate!
+[name="Referente"]Questa è l'ultima novità delle Industrie Valle del Sole…
+[Decision(option1="(Interromperlo)", value1="10.1")]
+[predicate(references="10.1")]
+[Character(name="avg_npc_803_1")]
+[name="Referente"]Ah, ecco… capisco…
+[name="Referente"]Pare che i prodotti della nostra Valle del Sole non soddisfino le vostre esigenze…
+[name="Referente"]Comunque, visto che avete scelto di stabilirvi a Sargon, immagino non foste del tutto impreparati a una situazione del genere, no? Adesso la cosa più urgente è costruire almeno qualche struttura difensiva prima che arrivino!
+[name="Referente"]E poi ho sentito dire che al mercato nero di Reefsteep una volta vendevano delle stazioni base interregionali: con una di quelle potreste contattare dei mercenari fuori da questa regione per chiedere aiuto, e filarvela direttamente!
+[name="Referente"]E non solo: potreste portarvi via un bel po' di ricchezze! Finché c'è sabbia, c'è speranza!
+[Decision(option1="Capito, ci prepareremo bene!", value1="11.1", option2="Si può anche scappare?", value2="11.2")]
+[predicate(references="11.1")]
+[Character(name="avg_npc_803_1")]
+[name="Referente"]Allora basta chiacchiere, andate a prepararvi! Io pregherò per la vostra vittoria con tutte le mie forze, anzi, anche di più!
+[Character(name="avg_npc_803_1")]
+[name="Referente"]Insomma, per prima cosa rinforzate bene le zone da cui passeranno per attaccarvi; anche migliorare le tecnologie è un passo obbligato per crescere, e poi dovete costruire più edifici…
+[Character(name="avg_npc_165")]
+[name="Basil"]Ho capito, più o meno. Vado subito a organizzare gli altri per fare l'inventario delle provviste: tutti nella tribù si prepareranno a questo attacco.
+[name="Basil"]Non pensavo che neanche qui si potesse sfuggire a cose del genere. Ma in base alla mia esperienza, dovremmo riuscire a respingerli.
+[name="Basil"]Quando sarà finita, decidiamo insieme cosa fare in futuro.
+[Decision(option1="E c'è anche la questione delle tasse…", value1="12.1")]
+[predicate(references="12.1")]
+[Character(name="avg_npc_165")]
+[name="Basil"]Pare che dovremo prepararci anche per quelle. Chissà quanto ci toccherà pagare…
+[Character(name="avg_npc_803_1")]
+[name="Referente"]Signori, la guerra non è uno scherzo: se vi servisse l'aiuto dei prodotti della nostra azienda, non badate a spese!
+[name="Referente"]Mi raccomando, tenete duro!
+[Character(name="avg_npc_173")]
+[name="Vecchio Isin"]Il vecchio Isin vede il vostro coraggio… Una tribù giovane e piena di vita sta crescendo su queste sabbie gialle.
+[name="Vecchio Isin"]Saprete resistere a tutto questo.
+[Character]
+[name=""]Eh? Quando è arrivato questo vecchio?
+[Character(name="avg_npc_173")]
+[name="Vecchio Isin"]A cosa state pensando? Il vecchio Isin non riesce a vederlo. Il vecchio Isin è venuto solo a mantenere la sua promessa.
+[name="Vecchio Isin"]L'alberello che la tempesta di sabbia non riesce ad abbattere mette radici ancora più forti, e raccoglie più acqua.
+[name="Vecchio Isin"]Venite al mercato nero, vi prego, quando avrete vinto: il “Soldato delle sabbie” vorrà conoscervi.
+[Decision(option1="Questo posto fa davvero per noi…?", value1="13.1", option2="Non ci faremo mettere i piedi in testa così facilmente!", value2="13.2")]
+[predicate(references="13.1")]
+[Character(name="avg_npc_173")]
+[name="Vecchio Isin"]Mh… il vecchio Isin non ha il diritto di interferire con le vostre decisioni.
+[name="Vecchio Isin"]Troverete da soli la vostra risposta.
+[predicate(references="13.2")]
+[Character(name="avg_npc_173")]
+[name="Vecchio Isin"]…Il vecchio Isin non si era sbagliato.
+[name="Vecchio Isin"]Accettate questo, vi prego. Vi aiuterà a scorgere il futuro ignoto nascosto tra le sabbie…
+[Decision(option1="(Prenderlo)", value1="14.1")]
+[predicate(references="14.1")]
+[Character]
+[name=""][Ottenete il pegno permanente <Sfera di cristallo del destino>]
+[Character(name="avg_npc_173")]
+[name="Vecchio Isin"]…Buona fortuna a tutti voi.
+[predicate(references="11.2")]
+[Character(name="avg_npc_803_1")]
+[name="Referente"]Certo! Altrimenti come credete che riesca a fare affa…
+[name="Referente"]…a farmi strada qui!
+[name="Referente"]Soppesare i pro e i contro quando serve e tenersi sempre una via d'uscita: è questa la vera regola per sopravvivere…
+[Character(name="avg_npc_803_1")]
+[name="Referente"]Insomma, per prima cosa rinforzate bene le zone da cui passeranno per attaccarvi; anche migliorare le tecnologie è un passo obbligato per crescere, e poi dovete costruire più edifici…
+[Character(name="avg_npc_165")]
+[name="Basil"]Ho capito, più o meno. Vado subito a organizzare gli altri per fare l'inventario delle provviste: tutti nella tribù si prepareranno a questo attacco.
+[name="Basil"]Non pensavo che neanche qui si potesse sfuggire a cose del genere. Ma in base alla mia esperienza, dovremmo riuscire a respingerli.
+[name="Basil"]Quando sarà finita, decidiamo insieme cosa fare in futuro.
+[Decision(option1="E c'è anche la questione delle tasse…", value1="15.1")]
+[predicate(references="15.1")]
+[Character(name="avg_npc_165")]
+[name="Basil"]Pare che dovremo prepararci anche per quelle. Chissà quanto ci toccherà pagare…
+[Character(name="avg_npc_803_1")]
+[name="Referente"]Signori, la guerra non è uno scherzo: se vi servisse l'aiuto dei prodotti della nostra azienda, non badate a spese!
+[name="Referente"]Mi raccomando, tenete duro!
+[Character(name="avg_npc_173")]
+[name="Vecchio Isin"]Il vecchio Isin vede il vostro coraggio… Una tribù giovane e piena di vita sta crescendo su queste sabbie gialle.
+[name="Vecchio Isin"]Saprete resistere a tutto questo.
+[Character]
+[name=""]Eh? Quando è arrivato questo vecchio?
+[Character(name="avg_npc_173")]
+[name="Vecchio Isin"]A cosa state pensando? Il vecchio Isin non riesce a vederlo. Il vecchio Isin è venuto solo a mantenere la sua promessa.
+[name="Vecchio Isin"]L'alberello che la tempesta di sabbia non riesce ad abbattere mette radici ancora più forti, e raccoglie più acqua.
+[name="Vecchio Isin"]Venite al mercato nero, vi prego, quando avrete vinto: il “Soldato delle sabbie” vorrà conoscervi.
+[Decision(option1="Questo posto fa davvero per noi…?", value1="16.1", option2="Non ci faremo mettere i piedi in testa così facilmente!", value2="16.2")]
+[predicate(references="16.1")]
+[Character(name="avg_npc_173")]
+[name="Vecchio Isin"]Mh… il vecchio Isin non ha il diritto di interferire con le vostre decisioni.
+[name="Vecchio Isin"]Troverete da soli la vostra risposta.
+[predicate(references="16.2")]
+[Character(name="avg_npc_173")]
+[name="Vecchio Isin"]…Il vecchio Isin non si era sbagliato.
+[name="Vecchio Isin"]Accettate questo, vi prego. Vi aiuterà a scorgere il futuro ignoto nascosto tra le sabbie…
+[Decision(option1="(Prenderlo)", value1="17.1")]
+[predicate(references="17.1")]
+[Character]
+[name=""][Ottenete il pegno permanente <Sfera di cristallo del destino>]
+[Character(name="avg_npc_173")]
+[name="Vecchio Isin"]…Buona fortuna a tutti voi.
+[predicate]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[Background(image="bg_srgmarket", screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(name="avg_npc_801_1")]
+[name="“Soldato delle sabbie”"]Voi siete la tribù di cui parlava il vecchio Isin, giusto?
+[name="“Soldato delle sabbie”"]È un onore potervi aiutare.
+[Character]
+[name=""]Davvero… siamo riusciti a incontrare il “Soldato delle sabbie” in persona così facilmente?
+[name=""]Pare che quel vecchio non ci abbia mentito.
+[name=""]Però incontrare così, su due piedi, l'uomo dietro al mercato nero è un po'…
+[Character(name="avg_npc_801_1")]
+[name="“Soldato delle sabbie”"]Ah, non c'è bisogno di agitarsi. Il mercato nero di Reefsteep è solo un posto dove trovare i canali per le merci che vi servono, e io non sono che un uomo d'affari.
+[name="“Soldato delle sabbie”"]Voi pagate e ricevete aiuto, e io ne ricavo la mia parte di guadagno.
+[name="“Soldato delle sabbie”"]Ecco perché sono ben lieto di entrare in contatto con voi: io e voi abbiamo molti affari da fare insieme.
+[name="“Soldato delle sabbie”"]E non c'è fretta: questo è solo il nostro primo incontro.
+[Decision(option1="(Accettare)", value1="1.1")]
+[predicate(references="1.1")]
+[Character]
+[name=""][Ottenete 4 Barriere urbane I]
+[Character(name="avg_npc_801_1")]
+[name="“Soldato delle sabbie”"]—Solo un piccolo dono di benvenuto.
+[name="“Soldato delle sabbie”"]Ma sembra che abbiate ancora qualcosa da chiedere?
+[name="“Soldato delle sabbie”"]Chiedete pure, non vorrei lasciarvi con troppi dubbi.
+[Decision(option1="Perché ha scelto proprio noi?", value1="2.1")]
+[predicate(references="2.1")]
+[Character(name="avg_npc_801_1")]
+[name="“Soldato delle sabbie”"]…Una domanda molto diretta.
+[name="“Soldato delle sabbie”"]E se vi dicessi che vi tenevo d'occhio da parecchio?
+[name="“Soldato delle sabbie”"]......
+[name="“Soldato delle sabbie”"]Vedo che qualcuno di voi si è già irrigidito. Abbassate le armi: non avete ancora i mezzi per affrontarmi, non qui.
+[name="“Soldato delle sabbie”"]Per il mercato nero di Reefsteep, naturalmente, si tratta di affari.
+[name="“Soldato delle sabbie”"]Una tribù capace di mettere radici fra le sabbie merita senz'altro la mia attenzione: vedo i profitti che potrete portarmi in futuro.
+[name="“Soldato delle sabbie”"]Siete soddisfatti di questa risposta?
+[Decision(option1="Sì, ci basta.", value1="3.1", option2="No, non ci basta.", value2="3.2")]
+[predicate(references="3.1")]
+[Character(name="avg_npc_801_1")]
+[name="“Soldato delle sabbie”"]Allora, alla nostra collaborazione.
+[Character(name="avg_npc_801_1")]
+[name="“Soldato delle sabbie”"]Su, finché ho ancora un po' di tempo, ditemi: una volta tornati, avete già un obiettivo per quello che farete?
+[name="“Soldato delle sabbie”"]E prima di questo, vorrei darvi un'altra piccola informazione…
+[name="“Soldato delle sabbie”"]Sua Eccellenza l'emiro è estremamente interessato a tutto ciò che accade nelle sue terre, voi compresi: quel ruscello ne è la prova migliore.
+[name="“Soldato delle sabbie”"]Non ha nulla a che vedere con i miei interessi personali: è solo un consiglio in buona fede per chi vuole vivere qui.
+[predicate(references="3.2")]
+[Character(name="avg_npc_801_1")]
+[name="“Soldato delle sabbie”"]Mh.
+[name="“Soldato delle sabbie”"]Siete solo una tribù appena nata, eppure questo vostro atteggiamento comincia a incuriosirmi.
+[name="“Soldato delle sabbie”"]Non siete molti, ma la vita è sempre preziosa. A parte questo, cos'altro avete da mettere sul piatto per trattare con me?
+[Decision(option1="Il fatto che non ci rassegniamo.", value1="4.1")]
+[predicate(references="4.1")]
+[Character(name="avg_npc_801_1")]
+[name="“Soldato delle sabbie”"]Una tribù che si è appena stabilita qui, e per un pezzo di terra arida accanto a un ruscello si ritrova già con un avvertimento dell'emiro…
+[name="“Soldato delle sabbie”"]Ed è a questo che non vi rassegnate.
+[name="“Soldato delle sabbie”"]Come presentazione per un primo incontro, ve la siete cavata molto bene.
+[name="“Soldato delle sabbie”"]Allora sarò lieto di aiutarvi.
+[Character(name="avg_npc_801_1")]
+[name="“Soldato delle sabbie”"]Su, finché ho ancora un po' di tempo, ditemi: una volta tornati, avete già un obiettivo per quello che farete?
+[name="“Soldato delle sabbie”"]E prima di questo, vorrei darvi un'altra piccola informazione…
+[name="“Soldato delle sabbie”"]Sua Eccellenza l'emiro è estremamente interessato a tutto ciò che accade nelle sue terre, voi compresi: quel ruscello ne è la prova migliore.
+[name="“Soldato delle sabbie”"]Non ha nulla a che vedere con i miei interessi personali: è solo un consiglio in buona fede per chi vuole vivere qui.
+[predicate]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[Background(image="bg_desert_1", screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[name="？？？"]…Che di voi resti solo cenere.
+[Character]
+[name=""]Abbiamo seguito il consiglio del “Soldato delle sabbie” e ci siamo espansi evitando di proposito i domini di Sua Eccellenza l'emiro.
+[name=""]Eppure le guardie dell'emiro ci hanno trovati lo stesso.
+[name=""]Siamo stati costretti a prendere le armi per rispondere, sperando soltanto che, finita questa storia, la vita della tribù torni quella di prima.
+[Character(name="avg_npc_165")]
+[name="Basil"]Guardate laggiù! Sembra che qualcuno stia già combattendo con le guardie dell'emiro…?
+[name="Basil"]Non sono dei nostri. C'è qualcun altro che si è scontrato con loro da queste parti?
+[name="Basil"]È troppo lontano, non si vede bene…
+[predicate]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(name="avg_npc_801_1")]
+[name="“Soldato delle sabbie”"]Mh.
+[Character]
+[name=""]…Il “Soldato delle sabbie”? Che ci fa qui?
+[Character(name="avg_npc_801_1")]
+[name="“Soldato delle sabbie”"]Ah, siete voi.
+[name="“Soldato delle sabbie”"]Niente paura, sono solo dei soldati ingaggiati dall'emiro. Avevo a cuore un certo affare di qualche tempo fa, tutto qui.
+[name="“Soldato delle sabbie”"]Vi ringrazio dell'aiuto. Affrontare una squadra simile e vincere: non siete affatto male.
+[name="“Soldato delle sabbie”"]Però sono curioso: prima di fare questo passo, sapevate davvero chi c'era dietro quegli uomini?
+[Decision(option1="Sapevamo che erano le guardie dell'emiro.", value1="1.1", option2="Non proprio…", value2="1.2")]
+[predicate(references="1.1")]
+[Character(name="avg_npc_801_1")]
+[name="“Soldato delle sabbie”"]Ah, allora siete davvero molto coraggiosi.
+[name="“Soldato delle sabbie”"]Questa squadra era agli ordini dell'attuale emiro di Ibut. Oggi avete solo rimandato il momento in cui verrà a ispezionare queste terre: non li avete sconfitti del tutto.
+[name="“Soldato delle sabbie”"]Niente paura: nella confusione della battaglia, penseranno solo che siate rinforzi portati da me.
+[name="“Soldato delle sabbie”"]Quanto a me, non sapranno chi sono.
+[name="“Soldato delle sabbie”"]Tuttavia, ci sono ancora alcune cose che dovete sapere.
+[name="“Soldato delle sabbie”"]Siete la forza tribale emersa di recente a Ibut: siete abbastanza forti da sconfiggere le truppe dell'emiro, ma non avete ancora imparato a non mettervi in mostra e a celare i vostri scopi. Avete già attirato lo sguardo dell'emiro.
+[name="“Soldato delle sabbie”"]Se pensate di essere abbastanza forti, e volete tenere testa all'emiro…
+[name="“Soldato delle sabbie”"]Allora, forse, possiamo parlarne.
+[Decision(option1="Non vogliamo più chinare la testa ogni volta.", value1="2.1", option2="Dichiarare guerra all'emiro? E perché dovremmo farlo?", value2="2.2")]
+[predicate(references="2.1")]
+[Character(name="avg_npc_801_1")]
+[name="“Soldato delle sabbie”"]Una scelta coraggiosa.
+[name="“Soldato delle sabbie”"]Vi aspetterò al mercato nero di Reefsteep.
+[predicate(references="2.2")]
+[Character(name="avg_npc_801_1")]
+[name="“Soldato delle sabbie”"]......
+[name="“Soldato delle sabbie”"]Naturalmente, non siete tenuti ad arrivare a tanto…
+[name="“Soldato delle sabbie”"]Ma non dovete rinunciare alla gioia che oggi vi siete meritati.
+[name="“Soldato delle sabbie”"]Una forza appena nata ha battuto le truppe dell'emiro in marcia: perché non tornate alla vostra tribù a festeggiare tutti insieme?
+[Character(name="avg_npc_165")]
+[name="Basil"]Uff… uff… La ringrazio!
+[name="Basil"]Ne avevamo proprio bisogno, di una festa…
+[predicate(references="1.2")]
+[Character(name="avg_npc_801_1")]
+[name="“Soldato delle sabbie”"]Ah, allora siete davvero molto coraggiosi.
+[name="“Soldato delle sabbie”"]Questa squadra era agli ordini dell'attuale emiro di Ibut. Oggi avete solo rimandato il momento in cui verrà a ispezionare queste terre: non li avete sconfitti del tutto.
+[name="“Soldato delle sabbie”"]Niente paura: nella confusione della battaglia, penseranno solo che siate rinforzi portati da me.
+[name="“Soldato delle sabbie”"]Quanto a me, non sapranno chi sono.
+[name="“Soldato delle sabbie”"]Tuttavia, ci sono ancora alcune cose che dovete sapere.
+[name="“Soldato delle sabbie”"]Siete la forza tribale emersa di recente a Ibut: siete abbastanza forti da sconfiggere le truppe dell'emiro, ma non avete ancora imparato a non mettervi in mostra e a celare i vostri scopi. Avete già attirato lo sguardo dell'emiro.
+[name="“Soldato delle sabbie”"]Se pensate di essere abbastanza forti, e volete tenere testa all'emiro…
+[name="“Soldato delle sabbie”"]Allora, forse, possiamo parlarne.
+[Decision(option1="Non vogliamo più chinare la testa ogni volta.", value1="3.1", option2="Dichiarare guerra all'emiro? E perché dovremmo farlo?", value2="3.2")]
+[predicate(references="3.1")]
+[Character(name="avg_npc_801_1")]
+[name="“Soldato delle sabbie”"]Una scelta coraggiosa.
+[name="“Soldato delle sabbie”"]Vi aspetterò al mercato nero di Reefsteep.
+[predicate(references="3.2")]
+[Character(name="avg_npc_801_1")]
+[name="“Soldato delle sabbie”"]......
+[name="“Soldato delle sabbie”"]Naturalmente, non siete tenuti ad arrivare a tanto…
+[name="“Soldato delle sabbie”"]Ma non dovete rinunciare alla gioia che oggi vi siete meritati.
+[name="“Soldato delle sabbie”"]Una forza appena nata ha battuto le truppe dell'emiro in marcia: perché non tornate alla vostra tribù a festeggiare tutti insieme?
+[Character(name="avg_npc_165")]
+[name="Basil"]Uff… uff… La ringrazio!
+[name="Basil"]Ne avevamo proprio bisogno, di una festa…

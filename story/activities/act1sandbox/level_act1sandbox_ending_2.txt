@@ -1,0 +1,87 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[stopmusic]
+[Dialog]
+[playMusic(intro="$warm_intro",key="$warm_loop", volume=0.6)]
+[Delay(time=2)]
+[Background(image="bg_caveentrance",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=false)]
+[playsound(key="$d_avg_rockfall",volume=0.6)]
+[Delay(time=3)]
+La spessa parete di roccia crolla davanti agli occhi di tutti.
+Mentre la luce del sole squarcia il silenzio, l'interno di un antico edificio, sepolto per tanti anni, torna a mostrarsi al mondo.
+Nell'aria turbina un pulviscolo sottile: il tempo, rimasto fermo per anni, riprende a scorrere.
+La cacciatrice di tesori solleva la torcia davanti a sé.
+Quando mette a fuoco ciò che ha davanti, non riesce a trattenere un sussulto.
+[dialog]
+[charslot(slot="m",name="avg_npc_805_1#5$1",duration = 1)]
+[delay(time=2)]
+[name="Cacciatrice di tesori"]Questo posto è…
+[charslot(slot="m",name="avg_npc_805_1#1$1")]
+[name="Cacciatrice di tesori"]Delle rovine conservate così bene… e sono rimaste sepolte per tutto questo tempo in un posto del genere…
+[name="Cacciatrice di tesori"]Se non fosse stato per l'incidente di prima, chissà per quanto avrebbero continuato a dormire quaggiù.
+[charslot(slot="m",name="avg_npc_805_1#8$1")]
+[name="Cacciatrice di tesori"]Ho ancora i miei dubbi che sia questo il posto che cercava il vecchio Isin, però…
+[charslot(slot="m",name="avg_npc_805_1#3$1")]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, fadeout=true,randomness=20, block=false)]
+[name="Cacciatrice di tesori"]Venite a vedere! Santo cielo, avete trovato davvero un tesoro!
+[charslot(duration=0.5)]
+La cacciatrice di tesori agita la torcia, come se con la fiamma sfiorasse le squame di un pesce d'oro.
+Mille minuscoli riflessi scintillano come acqua increspata, e il gruppo della tribù illumina presto una zona molto più ampia.
+[playsound(key="$d_avg_coin",volume=0.6)]
+Tlin, tlan.
+Una moneta d'oro rotola giù da una montagna dorata.
+Volteggia su sé stessa e si posa ai loro piedi.
+[stopmusic(fadetime=2)]
+[dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Image(image="pic_sandbox_1_2",xScale=0.95,yScale=0.95,fadetime=0)]
+[ImageTween(xScaleFrom=0.95, yScaleFrom=0.95, xScaleTo=0.85, yScaleTo=0.85,duration=60, block=false)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=false)]
+[delay(time=1)]
+[playMusic(intro="$farce_intro",key="$farce_loop", volume=0.6)]
+Quelli della tribù alzano lo sguardo verso la “montagna”.
+Sembra che basti sfiorarla perché quella terra dorata frani giù e si sparga ovunque.
+[name="Membro della tribù sorpreso"]Monete d'oro…? Sono tutte monete d'oro?
+[name="Membro della tribù sorpreso"]Ehi, mi daresti un pizzicotto? Mi sa che sto sognando…
+[name="Paesano entusiasta"]Non stai sognando! È tutto vero!
+[name="Paesano entusiasta"]Abbiamo trovato davvero un tesoro! Siamo ricchi sfondati!!
+[name="Membro della tribù chiassoso"]È un tesoro! Sono monete d'oro!! Evviva, siamo ricchi!
+[name="Membro della tribù prudente"]Il tesoro va benissimo, ma non dimentichiamoci perché siamo venuti: dovevamo aiutare il vecchio Isin—
+[name="Paesano entusiasta"]Ma dai, a quello ci pensiamo dopo! Hop! Guardate che tuffo!
+[CameraShake(duration=0.5, xstrength=20, ystrength=15, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Paesano entusiasta"]Haaa! L'ho sempre sognato: nuotare in un mare di monete d'oro!
+[name="Membro della tribù chiassoso"]Grande, fratello! Arrivo anch'io!
+[dialog]
+[CameraShake(duration=0.7, xstrength=30, ystrength=25, vibrato=30, randomness=90, fadeout=true, block=false)]
+[delay(time=1)]
+[name="Cacciatrice di tesori"]Ehi! Aspettate, aspettate! Sono monete antichissime, sono reperti, lo capite o no?! Anche se le avete trovate voi, non potete rovinarle così!
+[name="Membro della tribù felice"]Tranquilla! Qui nessuno può dirci niente, e poi una parte di queste monete è anche tua!
+[name="Cacciatrice di tesori"]…Eh? Davvero c'è una parte anche per me?!
+[name="Cacciatrice di tesori"]Ma se l'emiro di questa zona lo viene a sapere…
+[name="Membro della tribù felice"]Basta che nessuno lo sappia!
+[name="Membro della tribù felice"]Anzi, con tutte queste monete potremmo benissimo andare a vivere da un'altra parte!
+[name="Membro della tribù sorpreso"]Ho sentito dire che fuori di qui ci sono posti dove la gente non fa niente tutto il giorno e ha comunque da mangiare e un letto dove dormire. Chissà se è vero.
+[name="Membro della tribù chiassoso"]Cosa?! Niente erbe selvatiche da raccogliere, niente caccia, niente campi da coltivare né alberi da tagliare… non si fa proprio niente?!
+[name="Membro della tribù chiassoso"]Ma… ma…
+[CameraShake(duration=0.3, xstrength=30, ystrength=25, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Membro della tribù chiassoso"]Ma è una figata pazzesca!!
+[name="Membro della tribù sorpreso"]Evviva! Non ho mai messo piede fuori da Sargon!
+[name="Membro della tribù prudente"]Detta così, non suona niente male!
+[name="Membro della tribù felice"]E dal referente compreremo l'equipaggiamento migliore che ci sia!
+[name="Membro della tribù chiassoso"]Io voglio andare in altri posti a fare il tu… tur… il turista!
+[Dialog]
+[delay(time=1)]
+Grida di gioia ed euforia riecheggiano tra le antiche rovine.
+In questo momento, la gente della tribù ne è certa.
+Hanno dissodato la terra con fatica, hanno cacciato senza sosta, hanno costruito la loro casa un po' alla volta, partendo dal nulla.
+Il tesoro che hanno davanti dev'essere senz'altro un dono del cielo.
+Quelle monete scintillanti sono così belle.
+Con quelle potranno di certo comprarsi la vita felice che desiderano.
+Almeno in questo momento, nessuno ne dubita.
+[Dialog]
+[StopSound(channel="bgs", fadetime=3)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=3, block=true)]
+[Image]
+[stopmusic(fadetime=3)]
+[charslot]

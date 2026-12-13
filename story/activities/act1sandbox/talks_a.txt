@@ -1,0 +1,273 @@
+[Background(image="bg_srgmarket", screenadapt="coverall", fadetime=1)]
+[PlayMusic(intro="$ponder_intro", key="$ponder_loop", volume=0.6)]
+[Character(name="avg_npc_173")]
+[name="Vecchio Isin"]......
+[name="Vecchio Isin"]Il vecchio Isin ha fatto un sogno…
+[name="Vecchio Isin"]…Sempre lo stesso sogno…
+[Character]
+[name=""]Come concordato con il “Soldato delle sabbie”, siamo venuti al mercato nero di Reefsteep.
+[name=""]Ma perché qui c'è solo il vecchio Isin? Sembra borbottare qualcosa fra sé, non si capisce bene.
+[name=""]Sono passati solo pochi giorni, eppure sembra messo ancora peggio.
+[Decision(option1="(Avvicinarsi per chiedere cosa succede)", value1="1.1")]
+[predicate(references="1.1")]
+[Character(name="avg_npc_173")]
+[name="Vecchio Isin"]Un sogno… il vecchio Isin fa sempre lo stesso sogno, da più di cent'anni…
+[name="Vecchio Isin"]Il vecchio Isin ricorda la città tra le sabbie gialle… la sabbia dorata che sollevava muovendosi, il cielo azzurro… Sua Eccellenza il pascià che parlava all'orecchio del vecchio Isin…!
+[name="Vecchio Isin"]Il vecchio Isin ricorda ancora…
+[name="Vecchio Isin"]Ah, ora restano solo quei, quei mangiapane a tradimento…! Come potrebbero mai far rivivere… la gloria di un tempo?!
+[Character(name="avg_npc_165")]
+[name="Basil"]......
+[name="Basil"]Perché sembra così strano? Era già così prima?
+[Decision(option1="(Continuare a chiedere)", value1="2.1")]
+[predicate(references="2.1")]
+[Character(name="avg_npc_173")]
+[name="Vecchio Isin"]Solo quel pascià, solo chi custodisce davvero la gloria nel cuore, è degno di questa terra…!
+[name="Vecchio Isin"]Uuh… basta trovarlo… in quel palazzo potremo riunirci tutti ai piedi del suo trono e ascoltarlo descrivere il futuro…
+[name="Vecchio Isin"]Perché vago ancora qui? Quanto tempo ho sprecato? Come oso dirmi suo servitore?
+[name="Vecchio Isin"]Il vecchio Isin deve andare… deve andare in quel…!
+[Character]
+[name=""]Si allontana barcollando. In quella direzione c'è…?
+[name=""]Il vento solleva la sabbia gialla, e con essa un lembo del cappuccio del vecchio indovino. Vedi il suo volto rigato di lacrime.
+[name=""]Sta andando verso il deserto.
+[predicate]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[Dialog]Il vecchio Isin ha lasciato il mercato nero di Reefsteep.
+[Dialog]Quando se n'è andato era in uno stato molto strano, quasi incapace di comunicare normalmente: tra i suoi discorsi, nei pezzi che avevano ancora un senso, si riuscivano a distinguere solo parole come “Nightzmora”, “pascià”, “Sargon”, “gloria di un tempo”. Che cosa significano?
+[Dialog]Ma anche raggiungendo il vecchio Isin per chiedergli di nuovo, non si riesce a cavargli di bocca nessuna risposta sensata. Ripensando a tutto l'aiuto che vi ha dato lungo il cammino, la situazione di adesso lascia addosso amarezza e smarrimento.
+[Dialog]Guardi la sua figura che si allontana: il passo è malfermo, ma non sembra aver perso la direzione.
+[Dialog]Continua a dirigersi verso nord.
+[Decision(option1="Continueremo a tenere d'occhio la faccenda", value1="e1.1")]
+[predicate(references="e1.1")]
+[Dialog]A nord… che cosa ci sarà mai?
+[predicate]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[Background(image="bg_desert_4", screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[Dialog]Raggiungi il vecchio Isin, che procede deciso verso nord.
+[Dialog]Come se rispondesse a una sorta di richiamo, non perde mai la direzione. Alla fine, dalle sue parole sconnesse, scopri che crede di essere alla ricerca della “Città d'Oro”, e che sembra anche conoscerne la posizione esatta.
+[Dialog]È la capitale reale di Sargon. Perché il vecchio Isin è così ossessionato dall'idea di andarci? Le sue descrizioni sono molto vaghe, ma hai sentito chiaramente la parola “tesoro”. Si dice che solo i pascià delle varie terre e pochi emiri che godono del favore del sovrano abbiano l'onore di essere ricevuti in quella città, nel cuore più profondo delle tempeste di sabbia.
+[Decision(option1="Continueremo a tenere d'occhio la faccenda", value1="e2.1")]
+[predicate(references="e2.1")]
+[Dialog]Forse, cercando in base alle sue indicazioni, potremmo davvero scorgere un angolo della “Città d'Oro”?
+[predicate]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[Dialog]Seguendo le indicazioni del vecchio Isin, abbiamo trovato questo posto: un'enorme voragine lungo le cui pareti la sabbia gialla scorre senza sosta; sul fondo si intravedono i tetti di edifici sepolti dalla sabbia.
+[Dialog]Questa non è di certo la “Città d'Oro” di cui parlava il vecchio Isin: sono solo rovine che, a quanto pare, un tempo erano splendide.
+[Dialog]Siamo scesi negli edifici da un punto in cui le sabbie mobili scorrevano più lente. Dentro, a parte qualche oggetto di pietre preziose ormai in frantumi, abbiamo trovato solo una pergamena arrotolata. Della scritta che c'è sopra non capiamo una parola, quindi per ora la mettiamo via.
+[Decision(option1="Continueremo a tenere d'occhio la faccenda", value1="e3.1")]
+[predicate(references="e3.1")]
+[Dialog]Forse più avanti avremo occasione di decifrarla.
+[Dialog][Ottenete il pegno permanente <Vecchia mappa del tesoro>]
+[predicate]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[Background(image="bg_desert_3", screenadapt="coverall")]
+[PlayMusic(key="m_sys_sandbox_1_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(name="avg_npc_805_1")]
+[name="Cacciatrice di tesori"]Uaah, che spavento! Ero tutta concentrata su quello che avevo davanti, non mi ero proprio accorta che arrivava qualcuno alle spalle…
+[Character(name="avg_npc_165")]
+[name="Basil"]Ah, scusa, non volevamo spaventarti…
+[Character(name="avg_npc_805_1")]
+[name="Cacciatrice di tesori"]Nessun problema! Guardate, è una moneta d'oro antica che ho appena finito di ripulire. È bellissima, vero?
+[name="Cacciatrice di tesori"]Ehehe, non avrei mai pensato di incontrare dei colleghi anche qui.
+[name="Cacciatrice di tesori"]Salve a tutti! Sono un'esperta cacciatrice di tesori, venuta qui per collezionare ogni genere di monete d'oro antiche!
+[Decision(option1="Un'esperta cacciatrice di tesori! Che forza.", value1="1.1", option2="Un'esperta cacciatrice di tesori? Sembri parecchio giovane.", value2="1.2")]
+[predicate(references="1.1")]
+[Character(name="avg_npc_805_1")]
+[name="Cacciatrice di tesori"]Non sono poi così brava, ma ho parecchia fiducia in me stessa.
+[name="Cacciatrice di tesori"]Se potessi diventare un'archeologa come papà, sarebbe il massimo.
+[Character(name="avg_npc_805_1")]
+[name="Cacciatrice di tesori"]Uff, perché l'ho tirato in ballo di nuovo? Qualche anno fa si è intestardito a partire per una spedizione archeologica e non è più tornato. Ormai non mi aspetto più niente.
+[name="Cacciatrice di tesori"]Lasciamo stare. Quella che avete in mano è una… mappa del tesoro?
+[name="Cacciatrice di tesori"]Mmh, questa carta antica, queste scritte ingiallite e sbiadite… che curiosità! Chissà che storia nasconde. E queste scritte non sono nella lingua di Sargon, mmh…
+[name="Cacciatrice di tesori"]Sembra che parli di “tesori”, “dimore nella roccia”, “sepolti”… roba del genere…
+[Decision(option1="“Tesori”?", value1="2.1")]
+[predicate(references="2.1")]
+[Character(name="avg_npc_805_1")]
+[name="Cacciatrice di tesori"]Sì, e con questi caratteri qui davanti… messi insieme dovrebbero voler dire qualcosa come “montagne di tesori”.
+[Decision(option1="“Montagne di tesori”!", value1="3.1")]
+[predicate(references="3.1")]
+[Character(name="avg_npc_165")]
+[name="Basil"]Wow… Se trovassimo quel tesoro, non dovremmo più preoccuparci delle tasse dell'emiro!
+[name="Basil"]Dei soldi della nostra tribù, una volta pagate le tasse, forse non resterebbe granché. Un mese di fatiche, e la maggior parte non finisce nemmeno nelle nostre tasche…
+[Character(name="avg_npc_805_1")]
+[name="Cacciatrice di tesori"]Queste scritte sono davvero difficili da capire. Voi ci riuscite? Non l'avrei detto, siete bravi anche voi, eh.
+[Decision(option1="Per niente.", value1="4.1")]
+[predicate(references="4.1")]
+[Character(name="avg_npc_805_1")]
+[name="Cacciatrice di tesori"]Mmh… eh? Quindi state solo andando a caso? Allora, vi prego, portatemi con voi!
+[name="Cacciatrice di tesori"]Mappe del tesoro come questa non si vedono spesso: potrebbe averla scritta qualcuno decine, o centinaia di anni fa. Pensateci: una semplice mappa del tesoro basta a unire noi agli antichi abitanti di questo posto. Cercare i loro tesori sepolti significa anche cercare un pezzo di storia.
+[name="Cacciatrice di tesori"]Non è una cosa meravigliosa?
+[name="Cacciatrice di tesori"]......
+[name="Cacciatrice di tesori"]Ehi, perché vi limitate a guardarmi e ad annuire?
+[name="Cacciatrice di tesori"]…Cominciate a guardare bene la mappa solo adesso?
+[name="Cacciatrice di tesori"]…Voi non siete miei colleghi, vero?!
+[Decision(option1="Siamo una famosissima squadra di archeologi di Columbia.", value1="5.1", option2="No, infatti.", value2="5.2")]
+[predicate(references="5.1")]
+[Character(name="avg_npc_805_1")]
+[name="Cacciatrice di tesori"]Bugiardi!
+[name="Cacciatrice di tesori"]Ehm ehm… cioè, smettetela di prendermi in giro. Quale archeologo si porterebbe dietro una mappa del tesoro così preziosa senza nessuna protezione?
+[name="Cacciatrice di tesori"]Siete solo delle persone comuni che hanno trovato la mappa per caso, vero?
+[Character(name="avg_npc_165")]
+[name="Basil"]Se trovassimo davvero un tesoro, non dovremmo più preoccuparci delle tasse dell'emiro, potremmo costruire tanti altri edifici e stringere buoni rapporti col mercato nero…
+[name="Basil"]In fondo, tempo fa un pezzo grosso del mercato nero ha detto di volerci aiutare, ma è passato tanto tempo… forse non siamo stati all'altezza delle sue aspettative.
+[name="Basil"]Ma con una somma del genere potremmo risolvere un sacco di problemi! Niente più fatica a cacciare e scavare: avremmo soldi da spendere anche stando sdraiati a casa tutto il giorno!
+[Decision(option1="(Raccontare come l'abbiamo trovata)", value1="6.1")]
+[predicate(references="6.1")]
+[Character(name="avg_npc_805_1")]
+[name="Cacciatrice di tesori"]Il vecchio Isin? Quel vecchio indovino del mercato nero?
+[name="Cacciatrice di tesori"]Gli ho chiesto un responso su alcune questioni, e mi ha detto che forse in questo viaggio avrei trovato la persona che cerco da anni. È un vecchio signore un po' misterioso…
+[name="Cacciatrice di tesori"]Ma visto che le cose stanno così, che ne dite di aggiungere al gruppo una cacciatrice di tesori professionista come consulente? Posso tradurvi quelle scritte!
+[name="Cacciatrice di tesori"]Forse è un po' sfacciato da parte mia, ma in realtà sono venuta qui proprio per cercare delle rovine, e una persona. Se trovate il tesoro, non voglio un soldo! Vi prego!
+[Decision(option1="E perché mai? Perché dovremmo fidarci di te?", value1="7.1", option2="Ma certo, volentieri! Contiamo su di te!", value2="7.2")]
+[predicate(references="7.1")]
+[Character(name="avg_npc_805_1")]
+[name="Cacciatrice di tesori"]......
+[name="Cacciatrice di tesori"]Giusto, è roba vostra, mi sono lasciata prendere dall'entusiasmo.
+[predicate(references="7.2")]
+[Character(name="avg_npc_805_1")]
+[name="Cacciatrice di tesori"]Grazie mille! Non tradirò la vostra fiducia.
+[name="Cacciatrice di tesori"]Fra qualche giorno tornerò da voi con il testo già tradotto, promesso!
+[predicate(references="5.2")]
+[Character(name="avg_npc_805_1")]
+[name="Cacciatrice di tesori"]Lo sapevo… all'inizio mi sono lasciata prendere troppo dall'entusiasmo; del resto, tenete in mano quella mappa così, a mani nude…
+[name="Cacciatrice di tesori"]Posso chiedervi come l'avete trovata, questa mappa?
+[Character(name="avg_npc_165")]
+[name="Basil"]Se trovassimo davvero un tesoro, non dovremmo più preoccuparci delle tasse dell'emiro, potremmo costruire tanti altri edifici e stringere buoni rapporti col mercato nero…
+[name="Basil"]In fondo, tempo fa un pezzo grosso del mercato nero ha detto di volerci aiutare, ma è passato tanto tempo… forse non siamo stati all'altezza delle sue aspettative.
+[name="Basil"]Ma con una somma del genere potremmo risolvere un sacco di problemi! Niente più fatica a cacciare e scavare: avremmo soldi da spendere anche stando sdraiati a casa tutto il giorno!
+[Decision(option1="(Raccontare come l'abbiamo trovata)", value1="8.1")]
+[predicate(references="8.1")]
+[Character(name="avg_npc_805_1")]
+[name="Cacciatrice di tesori"]Il vecchio Isin? Quel vecchio indovino del mercato nero?
+[name="Cacciatrice di tesori"]Gli ho chiesto un responso su alcune questioni, e mi ha detto che forse in questo viaggio avrei trovato la persona che cerco da anni. È un vecchio signore un po' misterioso…
+[name="Cacciatrice di tesori"]Ma visto che le cose stanno così, che ne dite di aggiungere al gruppo una cacciatrice di tesori professionista come consulente? Posso tradurvi quelle scritte!
+[name="Cacciatrice di tesori"]Forse è un po' sfacciato da parte mia, ma in realtà sono venuta qui proprio per cercare delle rovine, e una persona. Se trovate il tesoro, non voglio un soldo! Vi prego!
+[Decision(option1="E perché mai? Perché dovremmo fidarci di te?", value1="9.1", option2="Ma certo, volentieri! Contiamo su di te!", value2="9.2")]
+[predicate(references="9.1")]
+[Character(name="avg_npc_805_1")]
+[name="Cacciatrice di tesori"]......
+[name="Cacciatrice di tesori"]Giusto, è roba vostra, mi sono lasciata prendere dall'entusiasmo.
+[predicate(references="9.2")]
+[Character(name="avg_npc_805_1")]
+[name="Cacciatrice di tesori"]Grazie mille! Non tradirò la vostra fiducia.
+[name="Cacciatrice di tesori"]Fra qualche giorno tornerò da voi con il testo già tradotto, promesso!
+[predicate(references="1.2")]
+[Character(name="avg_npc_805_1")]
+[name="Cacciatrice di tesori"]Ma che dici? Non sottovalutare la gente solo perché è giovane.
+[name="Cacciatrice di tesori"]I vecchi parrucconi che prima mi snobbavano, poi hanno dovuto riconoscere i risultati che ho ottenuto.
+[name="Cacciatrice di tesori"]Perfino un archeologo come papà, una volta, lodava le mie capacità.
+[Character(name="avg_npc_805_1")]
+[name="Cacciatrice di tesori"]Uff, perché l'ho tirato in ballo di nuovo? Qualche anno fa si è intestardito a partire per una spedizione archeologica e non è più tornato. Ormai non mi aspetto più niente.
+[name="Cacciatrice di tesori"]Lasciamo stare. Quella che avete in mano è una… mappa del tesoro?
+[name="Cacciatrice di tesori"]Mmh, questa carta antica, queste scritte ingiallite e sbiadite… che curiosità! Chissà che storia nasconde. E queste scritte non sono nella lingua di Sargon, mmh…
+[name="Cacciatrice di tesori"]Sembra che parli di “tesori”, “dimore nella roccia”, “sepolti”… roba del genere…
+[Decision(option1="“Tesori”?", value1="10.1")]
+[predicate(references="10.1")]
+[Character(name="avg_npc_805_1")]
+[name="Cacciatrice di tesori"]Sì, e con questi caratteri qui davanti… messi insieme dovrebbero voler dire qualcosa come “montagne di tesori”.
+[Decision(option1="“Montagne di tesori”!", value1="11.1")]
+[predicate(references="11.1")]
+[Character(name="avg_npc_165")]
+[name="Basil"]Wow… Se trovassimo quel tesoro, non dovremmo più preoccuparci delle tasse dell'emiro!
+[name="Basil"]Dei soldi della nostra tribù, una volta pagate le tasse, forse non resterebbe granché. Un mese di fatiche, e la maggior parte non finisce nemmeno nelle nostre tasche…
+[Character(name="avg_npc_805_1")]
+[name="Cacciatrice di tesori"]Queste scritte sono davvero difficili da capire. Voi ci riuscite? Non l'avrei detto, siete bravi anche voi, eh.
+[Decision(option1="Per niente.", value1="12.1")]
+[predicate(references="12.1")]
+[Character(name="avg_npc_805_1")]
+[name="Cacciatrice di tesori"]Mmh… eh? Quindi state solo andando a caso? Allora, vi prego, portatemi con voi!
+[name="Cacciatrice di tesori"]Mappe del tesoro come questa non si vedono spesso: potrebbe averla scritta qualcuno decine, o centinaia di anni fa. Pensateci: una semplice mappa del tesoro basta a unire noi agli antichi abitanti di questo posto. Cercare i loro tesori sepolti significa anche cercare un pezzo di storia.
+[name="Cacciatrice di tesori"]Non è una cosa meravigliosa?
+[name="Cacciatrice di tesori"]......
+[name="Cacciatrice di tesori"]Ehi, perché vi limitate a guardarmi e ad annuire?
+[name="Cacciatrice di tesori"]…Cominciate a guardare bene la mappa solo adesso?
+[name="Cacciatrice di tesori"]…Voi non siete miei colleghi, vero?!
+[Decision(option1="Siamo una famosissima squadra di archeologi di Columbia.", value1="13.1", option2="No, infatti.", value2="13.2")]
+[predicate(references="13.1")]
+[Character(name="avg_npc_805_1")]
+[name="Cacciatrice di tesori"]Bugiardi!
+[name="Cacciatrice di tesori"]Ehm ehm… cioè, smettetela di prendermi in giro. Quale archeologo si porterebbe dietro una mappa del tesoro così preziosa senza nessuna protezione?
+[name="Cacciatrice di tesori"]Siete solo delle persone comuni che hanno trovato la mappa per caso, vero?
+[Character(name="avg_npc_165")]
+[name="Basil"]Se trovassimo davvero un tesoro, non dovremmo più preoccuparci delle tasse dell'emiro, potremmo costruire tanti altri edifici e stringere buoni rapporti col mercato nero…
+[name="Basil"]In fondo, tempo fa un pezzo grosso del mercato nero ha detto di volerci aiutare, ma è passato tanto tempo… forse non siamo stati all'altezza delle sue aspettative.
+[name="Basil"]Ma con una somma del genere potremmo risolvere un sacco di problemi! Niente più fatica a cacciare e scavare: avremmo soldi da spendere anche stando sdraiati a casa tutto il giorno!
+[Decision(option1="(Raccontare come l'abbiamo trovata)", value1="14.1")]
+[predicate(references="14.1")]
+[Character(name="avg_npc_805_1")]
+[name="Cacciatrice di tesori"]Il vecchio Isin? Quel vecchio indovino del mercato nero?
+[name="Cacciatrice di tesori"]Gli ho chiesto un responso su alcune questioni, e mi ha detto che forse in questo viaggio avrei trovato la persona che cerco da anni. È un vecchio signore un po' misterioso…
+[name="Cacciatrice di tesori"]Ma visto che le cose stanno così, che ne dite di aggiungere al gruppo una cacciatrice di tesori professionista come consulente? Posso tradurvi quelle scritte!
+[name="Cacciatrice di tesori"]Forse è un po' sfacciato da parte mia, ma in realtà sono venuta qui proprio per cercare delle rovine, e una persona. Se trovate il tesoro, non voglio un soldo! Vi prego!
+[Decision(option1="E perché mai? Perché dovremmo fidarci di te?", value1="15.1", option2="Ma certo, volentieri! Contiamo su di te!", value2="15.2")]
+[predicate(references="15.1")]
+[Character(name="avg_npc_805_1")]
+[name="Cacciatrice di tesori"]......
+[name="Cacciatrice di tesori"]Giusto, è roba vostra, mi sono lasciata prendere dall'entusiasmo.
+[predicate(references="15.2")]
+[Character(name="avg_npc_805_1")]
+[name="Cacciatrice di tesori"]Grazie mille! Non tradirò la vostra fiducia.
+[name="Cacciatrice di tesori"]Fra qualche giorno tornerò da voi con il testo già tradotto, promesso!
+[predicate(references="13.2")]
+[Character(name="avg_npc_805_1")]
+[name="Cacciatrice di tesori"]Lo sapevo… all'inizio mi sono lasciata prendere troppo dall'entusiasmo; del resto, tenete in mano quella mappa così, a mani nude…
+[name="Cacciatrice di tesori"]Posso chiedervi come l'avete trovata, questa mappa?
+[Character(name="avg_npc_165")]
+[name="Basil"]Se trovassimo davvero un tesoro, non dovremmo più preoccuparci delle tasse dell'emiro, potremmo costruire tanti altri edifici e stringere buoni rapporti col mercato nero…
+[name="Basil"]In fondo, tempo fa un pezzo grosso del mercato nero ha detto di volerci aiutare, ma è passato tanto tempo… forse non siamo stati all'altezza delle sue aspettative.
+[name="Basil"]Ma con una somma del genere potremmo risolvere un sacco di problemi! Niente più fatica a cacciare e scavare: avremmo soldi da spendere anche stando sdraiati a casa tutto il giorno!
+[Decision(option1="(Raccontare come l'abbiamo trovata)", value1="16.1")]
+[predicate(references="16.1")]
+[Character(name="avg_npc_805_1")]
+[name="Cacciatrice di tesori"]Il vecchio Isin? Quel vecchio indovino del mercato nero?
+[name="Cacciatrice di tesori"]Gli ho chiesto un responso su alcune questioni, e mi ha detto che forse in questo viaggio avrei trovato la persona che cerco da anni. È un vecchio signore un po' misterioso…
+[name="Cacciatrice di tesori"]Ma visto che le cose stanno così, che ne dite di aggiungere al gruppo una cacciatrice di tesori professionista come consulente? Posso tradurvi quelle scritte!
+[name="Cacciatrice di tesori"]Forse è un po' sfacciato da parte mia, ma in realtà sono venuta qui proprio per cercare delle rovine, e una persona. Se trovate il tesoro, non voglio un soldo! Vi prego!
+[Decision(option1="E perché mai? Perché dovremmo fidarci di te?", value1="17.1", option2="Ma certo, volentieri! Contiamo su di te!", value2="17.2")]
+[predicate(references="17.1")]
+[Character(name="avg_npc_805_1")]
+[name="Cacciatrice di tesori"]......
+[name="Cacciatrice di tesori"]Giusto, è roba vostra, mi sono lasciata prendere dall'entusiasmo.
+[predicate(references="17.2")]
+[Character(name="avg_npc_805_1")]
+[name="Cacciatrice di tesori"]Grazie mille! Non tradirò la vostra fiducia.
+[name="Cacciatrice di tesori"]Fra qualche giorno tornerò da voi con il testo già tradotto, promesso!
+[predicate]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(name="avg_npc_805_1")]
+[name="Cacciatrice di tesori"]Finalmente siete arrivati!
+[name="Cacciatrice di tesori"]Dopo tutto il lavoro di questi giorni, sono riuscita a decifrare il testo scritto sulla mappa del tesoro.
+[name="Cacciatrice di tesori"]Di questa scrittura non esistevano documenti molto dettagliati: con questa traduzione ho raccolto centinaia di parole nuove, colmando in gran parte quelle lacune.
+[name="Cacciatrice di tesori"]E non è tutto: sul retro della mappa c'è un lungo poema narrativo. Dalla traduzione si capisce che apparteneva a una tribù molto ricca, e che il tesoro lasciato dagli antenati si tramandava da diverse generazioni.
+[name="Cacciatrice di tesori"]Non si sa cosa sia successo poi, per far andare perduta la mappa: forse una Catastrofe, forse una guerra… e qui si parla anche dei “Nightzmora”!
+[name="Cacciatrice di tesori"]Forse più avanti potrò seguire questa pista, e magari trovare anche qualche traccia di mio padre…
+[name="Cacciatrice di tesori"]No, ma perché continuo a pensare a lui… È stato lui ad andarsene senza dire una parola!
+[Decision(option1="(Provare a intervenire)", value1="1.1")]
+[predicate(references="1.1")]
+[Character(name="avg_npc_805_1")]
+[name="Cacciatrice di tesori"]Ah, scusate, quando penso al mio lavoro mi lascio un po' troppo trasportare…
+[name="Cacciatrice di tesori"]Ora che ho decifrato la mappa, lasciate che vi accompagni ancora a cercare il luogo indicato!
+[Character(name="avg_npc_165")]
+[name="Basil"]In realtà nella tribù molti non si aspettano granché di trovare un tesoro, ma abbiamo deciso di tentare lo stesso.
+[name="Basil"]Anche se non lo troviamo, lungo la strada possiamo cacciare qualche preda, e magari trovare qualche vena di minerale: non torneremo certo a mani vuote.
+[name="Basil"]E poi, a contare i giorni, gli esattori dell'emiro arriveranno presto: dobbiamo prepararci per le tasse il prima possibile!
+[Character(name="avg_npc_805_1")]
+[name="Cacciatrice di tesori"]Allora, sistemate le vostre cose seguendo la lista che ho preparato, e risparmiate le forze.
+[name="Cacciatrice di tesori"]La caccia al tesoro non è mica una passeggiata!

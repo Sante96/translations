@@ -1,0 +1,123 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[stopmusic]
+[Dialog]
+[Background(image="bg_desert_1",screenadapt="coverall")]
+[Delay(time=1)]
+[playMusic(intro="$path_intro", key="$path_loop", volume=0.6)]
+[PlaySound(key="$d_avg_sandwnd", volume=0.6, loop=true, channel="wind")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[delay(time=1)]
+[Decision(options="Hah… hah…", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="char_416_zumama_1",focus="m")]
+[name="Eunectes"]Hai così caldo? Stai sudando da tutti i pori.
+[charslot(slot="m",name="avg_402_tuye_1#6$1",focus="m")]
+[name="Tuye"]Se continui a sudare così, tra poco ti spunta un'oasi sotto i piedi.
+[dialog]
+[charslot]
+[Decision(options="Questo deserto non finisce mai.;La sabbia continua a sferzare i mozzi delle ruote.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="char_416_zumama_1",focus="m")]
+[name="Eunectes"]Se ci va bene, entro stasera arriveremo alla radura vicino alla leggendaria oasi di Eclumui. Se invece…
+[charslot(slot="m",name="avg_402_tuye_1#11$1",focus="m")]
+[name="Tuye"]Se invece ci va male, potrebbe essere già stata inghiottita dalla sabbia, e non la troveremo mai più.
+[charslot(slot="m",name="char_416_zumama_1",focus="m")]
+[name="Eunectes"]Niente discorsi da menagramo. Quella radura è il posto migliore di tutta la regione di Arsalan per l'ufficio di Rhodes Island e per un punto di osservazione sulle Terre ardenti del Foehn.
+[charslot(slot="m",name="char_416_zumama_1#4",focus="m")]
+[name="Eunectes"]Se non la troviamo, dovremo perdere altro tempo a cercare un posto adatto. E se le informazioni del rapporto sono esatte, di tempo non ce ne resta molto.
+[charslot(slot="m",name="avg_402_tuye_1#8$1",focus="m")]
+[name="Tuye"]Mah… In questa zona non c'è nessun impianto industriale di Originium, eppure i casi di oripatia aumentano di anno in anno. Come mai?
+[charslot(slot="m",name="char_416_zumama_1",focus="m")]
+[name="Eunectes"]Forse le raffiche di vento e la sabbia di questo posto sapranno darci una risposta.
+[Dialog]
+[charslot]
+[Decision(options="……", values="1")]
+[Predicate(references="1")]
+[stopmusic(fadetime=2)]
+[charslot(slot="m",name="char_416_zumama_1#4",focus="m")]
+[name="Eunectes"]Ehi, cos'è che continui a fissare fuori dal finestrino?
+[Dialog]
+[charslot]
+[Decision(options="Q-quello è…", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="char_416_zumama_1#6",focus="m")]
+[name="Eunectes"]Tuye, ferma il camper!
+[Dialog]
+[charslot]
+In mezzo alla sabbia sollevata dal vento, intravedete alcune pulci ago inferocite che si avventano su una figura barcollante.
+[Dialog]
+[charslot]
+[PlaySound(key="$drift", volume=0.6)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background(image="bg_desert_1",screenadapt="coverall")]
+[delay(time=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[playMusic(intro="$path_intro", key="$path_loop", volume=0.6)]
+[charslot(slot="m",name="avg_402_tuye_1#6$1",focus="m")]
+[name="Tuye"]Signore, in questo deserto le pulci ago fanno spesso il nido: è pericolosissimo. Come mai si trova qui tutto solo?
+[charslot]
+[name="Viandante ferito"]G-grazie… Ero a caccia quando mi ha sorpreso una tempesta di sabbia… e ho perso l'orientamento.
+[charslot(slot="m",name="char_416_zumama_1",focus="m")]
+[name="Eunectes"]Dove abiti? Magari possiamo riaccompagnarti a casa.
+[charslot]
+[name="Viandante ferito"]Io e la mia gente siamo arrivati qui da profughi, e il deserto non lo conosciamo bene. So solo che casa mia è vicino a una giungla.
+[charslot(slot="m",name="char_416_zumama_1",focus="m")]
+[name="Eunectes"]La giungla di Rabum-Arakeeshtu?
+[charslot]
+[name="Viandante ferito"]Ma che giungla… Qui di giungle ce ne sono tante, come faccio a sapere di quale parli…
+[charslot(slot="m",name="avg_402_tuye_1#1$1",focus="m")]
+[name="Tuye"]Che sia la stessa o no, direi che è ora di rimetterci in marcia, prima che si alzi un'altra tempesta di sabbia.
+[Dialog]
+[charslot]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background(image="47_g30_oasis2",screenadapt="coverall")]
+[delay(time=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[name="Anziano capotribù"]Grazie, giovani, per averci riportato quello sbadato. Se non avesse incontrato voi, probabilmente non avrebbe più ritrovato la strada di casa per il resto dei suoi giorni.
+[name="Anziano capotribù"]Però questo non è certo un bel posto. Cosa vi porta da queste parti?
+[charslot(slot="m",name="char_416_zumama_1",focus="m")]
+[name="Eunectes"]Dobbiamo allestire un ufficio e una stazione di osservazione delle Terre ardenti del Foehn nella regione di Szubat-Arsalan.
+[charslot]
+[name="Anziano capotribù"]Szubat-Arsalan? Che nome antico. Sì, questa è proprio la regione che voi chiamate Arsalan.
+[name="Anziano capotribù"]Ma ormai quasi nessuno ricorda più il suo nome glorioso, l'“Antico Trono dei Leoni”.
+[charslot(slot="m",name="char_416_zumama_1",focus="m")]
+[name="Eunectes"]E oggi?
+[charslot]
+[name="Anziano capotribù"]Com'è oggi, lo vedete da voi.
+[charslot]
+[name="Anziano capotribù"]Un tempo vivevamo più a sud, lungo le rive del fiume Narutabatim, ma le Terre ardenti del Foehn l'hanno prosciugato a poco a poco, e le sponde sono diventate distese di sale.
+[charslot]
+[name="Anziano capotribù"]Le nostre case sono state sepolte dalla sabbia, il capotribù che mi ha preceduto ha perso il titolo di emiro, e una guerra dopo l'altra le nostre terre si sono ridotte sempre di più.
+[charslot]
+[name="Anziano capotribù"]Alla fine laggiù eravamo rimasti solo noi, a governarci da soli. Ma da qualche anno si dice che ad Arsalan siano sepolti dei tesori speciali, e così gli emiri dei dintorni sono tornati con i loro eserciti.
+[charslot]
+[name="Anziano capotribù"]Saccheggiano dappertutto, e deportano la nostra gente nelle loro miniere a sud. Laggiù in tanti hanno contratto malattie mortali… Ah…
+[name="Anziano capotribù"]Così siamo stati costretti a spostarci a nord, fin qui.
+[charslot]
+[name="Anziano capotribù"]Altro che “Antico Trono dei Leoni”: ormai è solo un posto dove si raduna un branco di profughi.
+[charslot(slot="m",name="char_416_zumama_1#4",focus="m")]
+[name="Eunectes"]Ecco perché… da queste parti sono comparsi all'improvviso tanti malati di oripatia.
+[charslot(slot="m",name="avg_402_tuye_1#3$1",focus="m")]
+[name="Tuye"]A quanto pare, oltre alle condizioni di vita durissime, per la nostra missione anche l'emiro sarà un bel problema…
+[charslot(slot="m",name="char_416_zumama_1#4",focus="m")]
+[name="Eunectes"]…Una soluzione la troveremo.
+[charslot]
+[name="Anziano capotribù"]Ma lasciamo stare. Il punto che avete segnato non è lontano da qui: è la radura vicino alla foresta pluviale e all'oasi.
+[name="Anziano capotribù"]Non disturberemo il vostro lavoro. Se vi serve qualcosa, venite pure a cercarmi.
+[Dialog]
+[Decision(options="Possiamo aiutarvi anche noi.;Possiamo anche tenere testa alle truppe dell'emiro.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot]
+[name="Anziano capotribù"]Se ve la sentite, non potrei chiedere di meglio. Ma non ci è rimasto più niente da darvi in cambio.
+[charslot(slot="m",name="avg_402_tuye_1#9$1",focus="m")]
+[name="Tuye"]Se ci racconterà un po' di cose su questi luoghi, per noi sarà già una ricompensa.
+[charslot]
+[name="Anziano capotribù"]…Allora forse resterete qui per parecchio tempo, giovani.
+[Dialog]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=2)]
+[charslot]
+[Image]

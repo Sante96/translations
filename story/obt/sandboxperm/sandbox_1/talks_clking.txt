@@ -1,0 +1,100 @@
+[Background(image="bg_caveentrance", screenadapt="coverall", fadetime=1)]
+[PlayMusic(key="m_sys_sandbox_1_loop", volume=0.6)]
+[Character(name="avg_npc_805_1")]
+[name="Cacciatrice di tesori"]Grazie per aver fatto tutta questa strada per salvarmi. Pensavo proprio di lasciarci la pelle, qui.
+[decision(option1="Come mai sei qui?", value1="1.1")]
+[predicate(references="1.1")]
+[Character(name="avg_npc_805_1")]
+[name="Cacciatrice di tesori"]Ah… è una lunga storia. Qualche mese fa ho sentito dire che qui c'era un tesoro sepolto, ma non ero l'unica a esserne attirata.
+[decision(option1="Quei saltimbanchi?", value1="2.1")]
+[predicate(references="2.1")]
+[Character(name="avg_npc_805_1")]
+[name="Cacciatrice di tesori"]No, a dire il vero sono una banda di ladri che se ne va in giro di posto in posto. Ovunque arrivino, approfittano dello spettacolo per derubare il pubblico.
+[decision(option1="Con loro abbiamo già avuto a che fare.", value1="3.1")]
+[predicate(references="3.1")]
+[decision(option1="Non sembravano poi così temibili.", value1="4.1")]
+[predicate(references="4.1")]
+[Character(name="avg_npc_805_1")]
+[name="Cacciatrice di tesori"]Li prendete troppo alla leggera. Hanno l'appoggio dell'emiro, e tengono saldamente in pugno questa grotta di cristallo, proprio per sbarrare la strada a chiunque venga a cercare il tesoro.
+[decision(option1="Pure qui ci mettono lo zampino?", value1="5.1")]
+[predicate(references="5.1")]
+[decision(option1="Ma insomma, cos'è questo tesoro?", value1="6.1")]
+[predicate(references="6.1")]
+[Character(name="avg_npc_805_1")]
+[name="Cacciatrice di tesori"]Il bello è proprio che nessuno lo sa.
+[name="Cacciatrice di tesori"]Accidenti… sono tornati…
+[Character]
+[name="Saltimbanco"]Non pensavo che aveste tanto fegato da venire a casa mia.
+[name="Saltimbanco"]Hmph, e volete pure portarvi via questa donna? Non sarà così facile. Uomini, rinchiudeteli tutti!
+[name="Saltimbanco"]Resterete in cella per il resto dei vostri giorni, finché non ci marcirete dentro.
+[name="Assistente del saltimbanco"](Sottovoce) Capo… forse potremmo…
+[name="Assistente del saltimbanco"](Sottovoce) I ragazzi non possono… loro forse… ce la farebbero.
+[name="Saltimbanco"]Hai ragione.
+[name="Saltimbanco"]Allora facciamo così, sentite bene: se volete che lei resti viva, andate nella grotta di cristallo e portatemi le gemme di una coppia di bestie di cristallo gemelle.
+[name="Saltimbanco"]Altrimenti, la sua testa salta.
+[Character(name="avg_npc_805_1")]
+[name="Cacciatrice di tesori"]Aspettate!
+[decision(option1="Accettiamo!", value1="7.1")]
+[predicate(references="7.1")]
+[Character(name="avg_npc_805_1")]
+[name="Cacciatrice di tesori"]Voi… ah, non avete idea di cosa vi aspetta…
+[predicate]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[Background(image="47_g31_temple", screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[Dialog]Secondo la cacciatrice di tesori, nella grotta di cristallo vive una coppia di bestie di cristallo gemelle. Le gemme che si ricavano dai loro corpi sono di uno splendore abbagliante e, cosa ancora più prodigiosa, intimoriscono tutte le altre creature della grotta: chi le possiede può muoversi liberamente per tutta la zona e scavare a piacimento.
+[Dialog]È evidente che quei ladri credono che sia proprio questo il tesoro che cercavano da tempo.
+[Dialog]Prima della partenza, la cacciatrice di tesori ci avverte che quelle bestie sono ferocissime: meglio evitare di affrontarle a viso aperto, e magari batterle con qualche astuzia.
+[Decision(option1="Andare a cercarle, non c'è altra scelta.", value1="e1.1")]
+[predicate(references="e1.1")]
+[Dialog]Non c'è tempo da perdere: partiamo.
+[predicate]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[Background(image="bg_caveentrance", screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[name="Saltimbanco"]Molto bene, le due gemme ce le avete. Adesso consegnatemele, muovetevi!
+[decision(option1="Bisogna alzare il prezzo.", value1="1.1")]
+[predicate(references="1.1")]
+[Character]
+[name="Saltimbanco"]Ah sì? E questo? Questo lo volete? Un lasciapassare d'onore della borsa merci: basta?
+[Character(name="avg_npc_805_1")]
+[name="Cacciatrice di tesori"]Non fatelo! Una volta avute le gemme, distruggeranno tutta la grotta di cristallo!
+[decision(option1="Prenditi le gemme e liberala, svelto.", value1="2.1")]
+[predicate(references="2.1")]
+[Character]
+[name="Saltimbanco"]Guardate come sono limpide e scintillanti! Quando le offriremo all'emiro ci ricompenserà come si deve, magari mi darà pure una carica da funzionario.
+[name="Assistente del saltimbanco"]Grandioso, capo! Non dovremo più vivere da fuggiaschi!
+[Character(name="avg_402_tuye_1")]
+[name="Tuye"](Sottovoce) Se non andaste in giro a fare danni, non dovreste nemmeno scappare.
+[Character]
+[name="Saltimbanco"]Approfittate del mio buonumore e sparite con quella donna, non restate qui a darmi fastidio.
+[decision(option1="Andiamo.", value1="3.1")]
+[predicate(references="3.1")]
+[Character(name="avg_npc_805_1")]
+[name="Cacciatrice di tesori"]…Grazie.
+[decision(option1="Almeno abbiamo salvato te.", value1="4.1")]
+[predicate(references="4.1")]
+[Character]
+[name="Saltimbanco"]Guardate che bellezze, queste piccoline: splendide come il futuro radioso che mi aspetta.
+[name="Assistente del saltimbanco"]Capo, fai vedere anche a noi.
+[name="Saltimbanco"]Tieni, ma attento a non farle cadere.
+[name="Assistente del saltimbanco"]Che belle…
+[Character(name="avg_215_mantic_1")]
+[name="？？？"](…Il momento è arrivato…)
+[name="？？？"](Ora!)
+[Dialog](Rumore di gemme in frantumi)
+[Character]
+[name="Saltimbanco"]Le mie gemme! Bastardo! Come hai osato?!!
+[name="Saltimbanco"]Non ti avevo detto di tenerle bene?!
+[name="Assistente del saltimbanco"]Capo, non è colpa mia!
+[name="Assistente del saltimbanco"]C-com'è successo? Non ho fatto niente, si sono r-rotte da sole nel palmo della mia mano…
+[name="Saltimbanco"]No, no!!!
+[Character(name="avg_215_mantic_1")]
+[name="？？？"](Missione compiuta.)
+[name="？？？"](È ora di andare…)

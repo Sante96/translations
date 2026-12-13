@@ -1,0 +1,88 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[stopmusic]
+[Dialog]
+[Background(image="47_g30_oasis2",screenadapt="coverall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[delay(time=1)]
+[charslot]
+[name="Anziano capotribù"]Una seconda vittoria, e sempre più compagni di viaggio: in tutti questi anni, questa terra non è mai stata così piena di speranza.
+[charslot(slot="m",name="avg_402_tuye_1#1$1",focus="m")]
+[name="Tuye"]Questa battaglia l'abbiamo vinta alla grande. Spero che imparino la lezione e smettano di darci fastidio.
+[charslot(slot="m",name="char_416_zumama_1#2",focus="m")]
+[name="Eunectes"]Hmph, finché quell'avido dell'emiro non ottiene quello che vuole, non si tireranno certo indietro.
+[playMusic(intro="$ponder_intro", key="$ponder_loop", volume=0.6)]
+[charslot]
+[name="Anziano capotribù"]Non è che gli manchino i soldi: se continuano ad attaccare da tanti anni, quello che cercano dev'essere qualcosa di molto speciale.
+[charslot(slot="m",name="char_416_zumama_1#4",focus="m")]
+[name="Eunectes"]Quindi ad Arsalan ci sono davvero delle “rovine” e un “tesoro”?
+[charslot(slot="m",name="char_472_pasngr_n_1",focus="m")]
+[name="Passenger"]Non per niente questo posto si chiama Szubat-Arsalan: un tempo fu uno dei luoghi da cui gli Aslan mossero in armi.
+[charslot(slot="m",name="char_472_pasngr_n_1",focus="m")]
+[name="Passenger"]Non c'è da stupirsi che vi restino tante rovine vecchie di millenni.
+[Dialog]
+[charslot]
+[Decision(options="C'era scritto in quel taccuino.", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_402_tuye_1#7$1",focus="m")]
+[name="Tuye"]Secondo me… qualunque cosa stiano cercando, le truppe dell'emiro torneranno di sicuro.
+[Dialog]
+[charslot]
+[charslot(slot="m",name="avg_215_mantic_1#1$1",focus="m",duration=1)]
+[delay(time=1)]
+[name="Manticore"]Sì… s-sono d'accordo… attaccheranno di nuovo… in modo più subdolo, più difficile da prevenire.
+[charslot(slot="m",name="avg_402_tuye_1#5$1",focus="m")]
+[name="Tuye"]Ah! Signorina Manticore, che ci fai qui?
+[charslot(slot="m",name="avg_215_mantic_1#2$1",focus="m")]
+[name="Manticore"]Io… sono sempre stata qui…
+[charslot(slot="m",name="char_472_pasngr_n_1",focus="m")]
+[name="Passenger"]Ho sentito parlare anch'io di quegli assassini segreti che tengono a palazzo…
+[charslot(slot="m",name="avg_215_mantic_1#1$1",focus="m")]
+[name="Manticore"]Sì… dove le truppe dell'emiro non riescono a sfondare, ci vanno quegli assassini.
+[charslot(slot="m",name="char_472_pasngr_n_1",focus="m")]
+[name="Passenger"]Si dice che ogni palmo di terra su cui passano resti segnato da stragi e morte, intriso di sangue.
+[charslot(slot="m",name="char_416_zumama_1",focus="m")]
+[name="Eunectes"]Che facciamo?
+[Dialog]
+[charslot]
+[Decision(options="Prima scopriamo la verità sul tesoro.", values="1")]
+[Predicate(references="1")]
+[Decision(options="Solo conoscendo la verità…", values="1")]
+[Predicate(references="1")]
+[Decision(options="…sapremo come affrontare l'emiro.", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_402_tuye_1#7$1",focus="m")]
+[name="Tuye"]Sono d'accordo: non possiamo lasciare che le truppe dell'emiro continuino a frugare qui all'infinito.
+[charslot(slot="m",name="avg_402_tuye_1#7$1",focus="m")]
+[name="Tuye"]Se troviamo il tesoro prima di loro, forse avremo l'occasione di trattare con loro e ottenere un po' di pace.
+[Dialog]
+[charslot]
+[Decision(options="Sì, senza un po' di stabilità non potremo portare avanti la missione.", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_402_tuye_1#8$1",focus="m")]
+[name="Tuye"]Allora per prima cosa contattiamo la signorina Pepe: per ora è lei la più vicina alla verità.
+[charslot(slot="m",name="char_416_zumama_1#2",focus="m")]
+[name="Eunectes"]Però dobbiamo anche prepararci al peggio. Se dovessimo combattere le truppe dell'emiro fino in fondo… all'accampamento serviranno più risorse.
+[charslot(slot="m",name="char_416_zumama_1#2",focus="m")]
+[name="Eunectes"]Anziano, cosa c'è a nord della foresta pluviale?
+[charslot]
+[name="Anziano capotribù"]A nord c'è la Terra proibita di Tsalimashtu… Ah, anche lì ci sono le truppe dell'emiro, per questo non abbiamo mai osato spingerci più in là.
+[Dialog]
+[charslot]
+[Decision(options="Che posto è?", values="1")]
+[Predicate(references="1")]
+[charslot]
+[name="Anziano capotribù"]Secondo i nostri avi è un luogo sacro: un “servitore” dello Shah vi soggiornò a lungo.
+[Dialog]
+[charslot]
+[Decision(options="Forse il tesoro è proprio lì.", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_402_tuye_1#8$1",focus="m")]
+[name="Tuye"]Ma se lì le “rovine” le avessero trovate da tempo, perché continuerebbero a rastrellare ogni altro posto?
+[Dialog]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=2)]
+[charslot]
+[Image]

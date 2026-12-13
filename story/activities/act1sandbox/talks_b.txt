@@ -1,0 +1,448 @@
+[Background(image="bg_desert_1", screenadapt="coverall", fadetime=1)]
+[PlayMusic(intro="$ponder_intro", key="$ponder_loop", volume=0.6)]
+[Character(name="avg_npc_802_1")]
+[name="Assassina Manticora"]......
+[name="Assassina Manticora"]Voi… perché siete venuti di nuovo a cercarmi…?
+[Decision(option1="Alla tribù credono tutti che tu ci abbia tradito.", value1="1.1")]
+[predicate(references="1.1")]
+[Decision(option1="Hanno smontato la tua casa e buttato fuori tutte le tue cose.", value1="2.1")]
+[predicate(references="2.1")]
+[Decision(option1="Ma il “Soldato delle sabbie” ci ha raccontato l'esatto contrario di quello che hai detto tu.", value1="3.1")]
+[predicate(references="3.1")]
+[Character(name="avg_npc_802_1")]
+[name="Assassina Manticora"]......
+[name="Assassina Manticora"]I datori di lavoro… mandano gli assassini solo a fare le missioni pericolose… Per questo la fiducia è la cosa più importante… Dovevo dimostrare di valere qualcosa, per poter restare là…
+[name="Assassina Manticora"]Speravo che qualcuno si accorgesse di me… ma non in quel modo…
+[name="Assassina Manticora"]Un'assassina che perde la fiducia… è già morta… Io volevo solo sopravvivere…
+[name="Assassina Manticora"]Se fossi riuscita a scappare, forse mi sarei salvata… ma voi mi avete trovata lo stesso…
+[name="Assassina Manticora"]Non farei mai… mai niente… che possa danneggiare la vostra tribù…!
+[name="Assassina Manticora"]…Avevo solo paura…
+[name="Assassina Manticora"]E poi, il “Soldato delle sabbie” vi tiene davvero in grande considerazione…
+[Character(name="avg_npc_165")]
+[name="Basil"]…Aspetta, vuoi scappare di nuovo? Dove vai?
+[name="Basil"]Dov'è finita? …Com'è possibile che quella sua Arte dell'Originium funzioni così bene…?!
+[name="Basil"]Quando se n'è andata dalla tribù, le medicine se le è portate? Tsk! Bastava spiegare tutto per bene, no?! La tribù l'aveva già accolta…!
+[Character]
+[name=""]Se aveva solo paura… le abbiamo dimostrato buona volontà e fiducia: perché se n'è andata lo stesso?
+[name=""]E se ci ha davvero traditi, perché venire a dirci tutte quelle cose?
+[predicate]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[Background(image="bg_srgmarket", screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(name="avg_npc_801_1")]
+[name="“Soldato delle sabbie”"]Se il mio aiuto di allora ha creato qualche malinteso tra voi e quella ragazza, vi chiedo scusa.
+[name="“Soldato delle sabbie”"]Se lo desiderate, posso darvi tutte le notizie sui suoi prossimi spostamenti.
+[name="“Soldato delle sabbie”"]E poi, sono ben felice di avere alleati come voi. Prendete questo.
+[Decision(option1="(Accettare)", value1="1.1")]
+[predicate(references="1.1")]
+[Character]
+[name=""][Ottenete il pegno permanente <Moneta delle sabbie>]
+[Character(name="avg_npc_801_1")]
+[name="“Soldato delle sabbie”"]Naturalmente, questa collaborazione non nasce dal desiderio di scusarmi.
+[name="“Soldato delle sabbie”"]Non rassegnarsi è la condizione di quasi tutti, ma sono pochi quelli disposti a fare quel passo.
+[name="“Soldato delle sabbie”"]Non c'è bisogno che vi dica altro: siete pronti già da tempo.
+[predicate]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(name="avg_npc_801_1")]
+[name="“Soldato delle sabbie”"]Erano solo alcune tribù e qualche banda di mercenari che vi davano fastidio. Non c'era bisogno di venire di persona a ringraziarmi.
+[name="“Soldato delle sabbie”"]Non erano molti, ma un po' di quiete non fa male a nessuno. Siete miei alleati, dopotutto.
+[name="“Soldato delle sabbie”"]Di recente ho sentito parecchie voci anche su quella ragazza. A un'assassina il lavoro non manca mai: pare che la sua prossima meta sia un accampamento dell'emiro.
+[name="“Soldato delle sabbie”"]Hm… parecchio rischioso.
+[Character]
+[name=""]Da quando se n'è andata l'ultima volta, l'assassina Manticora non è più tornata, e ormai di lei non sappiamo più nulla.
+[name=""]La collaborazione con il “Soldato delle sabbie”, invece, procede a gonfie vele: alla tribù la vita scorre tranquilla e tutto cresce senza intoppi.
+[name=""]Con le informazioni appena avute dal “Soldato delle sabbie”, decidiamo di tornare alla tribù per pianificare le prossime mosse.
+[Character(name="avg_npc_165")]
+[name="Basil"]…Tornate indietro! Dobbiamo tornare subito!
+[name="Basil"]Gli uomini dell'emiro… hanno attaccato il nostro accampamento!
+[Decision(option1="Cos'è successo?!", value1="1.1")]
+[predicate(references="1.1")]
+[Character(name="avg_npc_165")]
+[name="Basil"]L'altra volta non volevamo consegnare tutto il nostro denaro come tasse, e allora l'emiro ha mandato i suoi ad attaccare la tribù! Non è affatto secondo le regole, non dovevamo pagare così tanto!
+[name="Basil"]Ma stavolta non è un avvertimento: l'emiro vuole cancellarci da qui…! Alla tribù ormai… per impedire a quella gente di bruciarci le case, per proteggere i bambini, loro hanno già…
+[name="Basil"]Con che diritto la nostra vita vale così poco?!
+[name="Basil"]Io vado avanti…! Non posso aspettare un momento di più!
+[predicate]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[Background(image="35_g19_deserttown_ruins", screenadapt="coverall")]
+[PlayMusic(intro="$distressed_intro", key="$distressed_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(name="avg_npc_173")]
+[name="Vecchio Isin"]......
+[name="Vecchio Isin"]Uno strazio simile… erano molti anni che il vecchio Isin non lo vedeva…
+[predicate]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(name="avg_npc_173")]
+[name="Vecchio Isin"]Ahimè… ragazzi miei, di più non posso fare per voi…
+[name="Vecchio Isin"]Andate, presto…
+[Decision(option1="(Tirare fuori dalle braci un bambino ferito)", value1="1.1")]
+[predicate(references="1.1")]
+[Character]
+[name="Bambino ferito"]Uuuh…! La mamma è morta bruciata…
+[name="Bambino ferito"]La mamma è morta bruciata…!!
+[Decision(option1="(Sollevare insieme il muro crollato)", value1="2.1")]
+[predicate(references="2.1")]
+[Character(name="avg_npc_071")]
+[name="Membro della tribù ferito"]…È inutile, non ce l'ha fatta…
+[name="Membro della tribù ferito"]Andate prima ad aiutare… quelli che sono ancora vivi…
+[Decision(option1="(Controllare la piccola tettoia montata in fretta)", value1="3.1")]
+[predicate(references="3.1")]
+[Character(name="avg_npc_073")]
+[name="Membro della tribù indaffarato"]Resisti, resisti ancora un po'…
+[name="Membro della tribù indaffarato"]Anche le medicine sono andate distrutte… intanto mordi questo asciugamano…
+[Character]
+[name=""]Com'è potuto succedere… perché… siamo tornati così tardi?
+[name=""]Quelli rimasti della tribù sono tutti qui. Ma quelli che poco fa ci hanno portato la notizia e sono tornati prima di noi, dove sono?
+[name=""]…Perché non li vediamo?
+[Character(name="avg_npc_163")]
+[name="Emilia"]Chi state cercando? Quelli che sono tornati prima?
+[name="Emilia"]Si sono messi davanti a un gruppo di bambini per proteggerli, e quella gente li ha fatti a pezzi. Non c'era modo di salvarli, sono morti. Anche mio marito…
+[name="Emilia"]Li ho coperti con delle stuoie di paglia, sono laggiù.
+[Decision(option1="(Andare dove ha indicato)", value1="4.1")]
+[predicate(references="4.1")]
+[Character(name="avg_npc_163")]
+[name="Emilia"]Che volete fare? Andare a vederli adesso? Non se ne parla!
+[name="Emilia"]Laggiù c'è ancora tanta gente che aspetta il nostro aiuto: andare a vederli adesso è solo una perdita di tempo! Basil… mio marito, fino all'ultimo ha protetto questa tribù a cui è stato fedele per tutta la vita…
+[name="Emilia"]Venite con me di là! Prima finiamo quello che loro non hanno potuto finire!
+[predicate]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[Dialog]È finita… ma sembra piuttosto un inizio.
+[Dialog]Il vecchio Isin è venuto a trovarci una volta, poi se n'è andato sospirando; ci ha detto che possiamo cercarlo al mercato nero, e che il “Soldato delle sabbie” sarà di certo disposto ad aiutarci. Stavolta la decisione non spetterà solo a me, o a pochi di noi.
+[Dialog]I superstiti della tribù fanno quadrato.
+[Dialog]Abbiamo lottato per far fruttare questa terra arida, abbiamo costruito case per viverci, abbiamo obbedito pagando le tasse all'emiro, ci siamo dati da fare al mercato nero per farci accettare.
+[Dialog]Avevamo appena conquistato una vita serena e felice, e l'abbiamo persa in un istante.
+[Dialog]Lasciati alcuni a curare i nostri fratelli feriti, noi pochi giovani ancora in forze ci incamminiamo verso il mercato nero.
+[Decision(option1="Il “Soldato delle sabbie” ci aiuterà", value1="e5.1")]
+[predicate(references="e5.1")]
+[Dialog]Vogliamo vendetta.
+[predicate]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[Background(image="35_g18_deserttown_n", screenadapt="coverall")]
+[PlayMusic(intro="$nervous_intro", key="$nervous_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[name="？？？"]…Bene, ce l'ho fatta… nessuna traccia, e nessuno si è accorto di me…
+[name="？？？"]Non voglio… continuare a essere così codarda. Perché dovrei continuare a nascondermi…? Quella volta loro… erano venuti solo a chiedermi se avessi fatto davvero quelle cose: perché sono scappata…?
+[name="？？？"]Voglio fare qualcosa… se prendo un documento in più, nessuno se ne accorgerà, e potrò aiutarli…
+[name="？？？"]Ancora un pochino più giù… e ci arrivo…!
+[name="？？？"]Ancora un pochino…
+[Decision(option1="Secondo le informazioni del “Soldato delle sabbie”, la base dell'emiro è proprio qui!", value1="1.1")]
+[predicate(references="1.1")]
+[Decision(option1="Lanciate gli ordigni incendiari e gli esplosivi!", value1="2.1")]
+[predicate(references="2.1")]
+[Decision(option1="Due, uno!", value1="3.1")]
+[predicate(references="3.1")]
+[Character]
+[name="？？？"]…Ah! Un'esplosione…?
+[name="？？？"]Perché… possibile che mi abbiano scoperta…? Non può essere… non si sono accorti di niente…
+[name="？？？"]Quelli là fuori sono… sono loro?
+[name="？？？"]Dev'essere successo qualcosa… devo uscire subito…!
+[Decision(option1="Per le famiglie e gli amici che abbiamo perso!", value1="4.1")]
+[predicate(references="4.1")]
+[Character]
+[name="？？？"]…Aaah—!
+[name="？？？"]La coda… la coda è rimasta incastrata…! Non riesco a muovermi…
+[Character(name="avg_npc_008")]
+[name="Guarnigione dell'emiro"]Chi va là!
+[Character(name="avg_npc_802_1")]
+[name="Assassina Manticora"]…Mi hanno scoperta!
+[Character(name="avg_npc_008")]
+[name="Guarnigione dell'emiro"]Dentro c'è anche una spia! Prima occupatevi di lei!
+[Character(name="avg_npc_802_1")]
+[name="Assassina Manticora"]…Di nuovo così…
+[Character(name="avg_npc_008")]
+[name="Guarnigione dell'emiro"]…È laggiù! Prendetela!
+[name="Guarnigione dell'emiro"]Gli altri pensino a quelli fuori!
+[Decision(option1="È la ragazza Manticora? Che ci fa qui…?!", value1="5.1")]
+[predicate(references="5.1")]
+[predicate]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[Background(image="bg_desert_1", screenadapt="coverall")]
+[PlayMusic(intro="$calm_intro", key="$calm_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(name="avg_npc_802_1")]
+[name="Assassina Manticora"]…Grazie… per avermi salvata…
+[name="Assassina Manticora"]Sto bene… questo è per voi…
+[Decision(option1="(Accettare)", value1="1.1")]
+[predicate(references="1.1")]
+[Character]
+[name=""][Ottenete 1 Piattaforma solida II e 1 Fortificazione II]
+[Character(name="avg_npc_802_1")]
+[name="Assassina Manticora"]Ho visto… i punti deboli delle loro armi… questo… vi sarà molto utile…
+[name="Assassina Manticora"]Per questo allora vi ho fatto… costruire quelle cose, non era… per ingannarvi…
+[Decision(option1="Sei venuta qui per prendere questo?!", value1="2.1")]
+[predicate(references="2.1")]
+[Character(name="avg_npc_802_1")]
+[name="Assassina Manticora"]…Sono stata troppo vigliacca… non voglio più esserlo…
+[name="Assassina Manticora"]Voi vi fidavate di me…
+[name="Assassina Manticora"]…Avrei potuto vivere là con voi, una bella vita… Scusatemi… sono scappata io…
+[Character(name="avg_npc_163")]
+[name="Emilia"]Sei ferita, non parlare più. Ti riportiamo indietro in spalla.
+[name="Emilia"]Se questo ci aiuterà davvero a colpire duramente l'emiro, ti sarò debitrice.
+[name="Emilia"]Tutta la nostra tribù ti sarà debitrice.
+[Character(name="avg_npc_802_1")]
+[name="Assassina Manticora"]…Ti conosco… ma quello di prima…?
+[Character(name="avg_npc_163")]
+[name="Emilia"]…È morto.
+[Character(name="avg_npc_802_1")]
+[name="Assassina Manticora"]......
+[name="Assassina Manticora"]In origine era una missione affidatami dal mio attuale datore di lavoro…
+[name="Assassina Manticora"]…Fra qualche giorno, l'emiro passerà di qui…
+[name="Assassina Manticora"]Voi…
+[Decision(option1="Abbiamo capito.", value1="3.1")]
+[predicate(references="3.1")]
+[predicate]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[Background(image="bg_srgmarket", screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[Dialog]In cambio delle notizie sulla base dell'emiro, riferiamo al “Soldato delle sabbie” che l'emiro passerà per la cittadina di Redhorn. Lui non ha particolari reazioni, come se lo sapesse già, eppure per un istante sembra quasi sorridere. Non capiamo perché reagisca così.
+[Dialog]In ogni caso, il “Soldato delle sabbie” ci promette che, addolorato per quanto è capitato alla nostra tribù, farà tutto il possibile per aiutarci a ottenere vendetta, e i superstiti della tribù gliene sono molto grati. In fondo, in tanti pensavano che il “Soldato delle sabbie” non avrebbe più voluto avere a che fare con noi, e invece ha scelto comunque di aiutarci.
+[Decision(option1="Ringraziare il “Soldato delle sabbie”", value1="e8.1")]
+[predicate(references="e8.1")]
+[Dialog]Dobbiamo cogliere quest'occasione per rimettere in piedi la tribù.
+[Dialog][Ottenete il pegno permanente <Anello di Reefsteep>]
+[predicate]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[Background(image="35_g16_desertoasis", screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(name="avg_npc_802_1")]
+[name="Assassina Manticora"]…Questa è… dove abitavo prima…?
+[name="Assassina Manticora"]Ma prima qui non era…?
+[predicate]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(name="avg_npc_802_1")]
+[name="Assassina Manticora"]Siete stati voi… a ricostruirmi questa casetta…?
+[Character(name="avg_npc_163")]
+[name="Emilia"]Che tu sia tornata qui a curarti ci ha fatto… ricordare i vecchi tempi.
+[name="Emilia"]Era tutto tranquillo, tutto bello. Non avevamo ancora niente, e quelli del mercato nero ci guardavano dall'alto in basso, ma c'eravamo ancora tutti.
+[name="Emilia"]Quando sei arrivata tu, non era ancora successo niente. Quando abbiamo costruito questa casetta, pensavamo che magari avresti smesso di fare l'assassina e saresti rimasta a vivere qui, con noi.
+[name="Emilia"]......
+[name="Emilia"]Che tu sia tornata… forse non è poi così male… credo…
+[Decision(option1="Dopo che abbiamo spiegato tutto, anche gli altri hanno capito perché te ne sei andata.", value1="1.1")]
+[predicate(references="1.1")]
+[Character(name="avg_npc_802_1")]
+[name="Assassina Manticora"]…Ho deciso. Non me ne vado più.
+[name="Assassina Manticora"]Voglio restare qui, con voi… Mi avete dato una casa, e questa è casa mia…
+[name="Assassina Manticora"]In realtà io… odiavo tutto quello. Odiavo uccidere, odiavo tutte quelle cose…
+[name="Assassina Manticora"]Vorrei poter vivere qui…
+[Character]
+[name=""]In quei giorni non succede niente di importante: su questa terra devastata dall'attacco, ricostruiamo la nostra casa.
+[name=""]Siamo in pochi, le case sono molte meno, e ci resta un fazzoletto di terra coltivata. Sembra che tra noi e la ragazza Manticora, la forestiera, la diffidenza dei primi tempi sia ormai sparita.
+[name=""]Quasi tutti hanno deciso di guardare al presente, ma c'è ancora chi non riesce a lasciarsi alle spalle quel giorno: di nascosto sono andati a cercare il “Soldato delle sabbie” e hanno portato alla tribù dei mercenari di provenienza ignota, scatenando una lite furiosa.
+[name=""]Cominciamo a chiederci… se cercare a tutti i costi l'alleanza con il “Soldato delle sabbie” sia stata la scelta giusta.
+[name=""]......
+[predicate]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[Dialog]I dubbi sulle decisioni della tribù non circolano a lungo tra noi, perché quella notte dei mercenari con lo stemma della nostra tribù tentano di assassinarci.
+[Dialog]Nello stesso momento, chi avevamo mandato a chiedere aiuto al “Soldato delle sabbie” torna con una notizia del tutto inaspettata: il “Soldato delle sabbie” è scomparso!
+[Dialog]Le risorse e il potere che aveva al mercato nero sono già stati smembrati e spartiti. In un angolo del mercato troviamo il vecchio Isin: pensavamo che fosse tutto un piano del “Soldato delle sabbie” e di trovarlo lì, ma c'è solo il vecchio Isin, che sembra aver perso il senno e ignora del tutto le nostre domande. Il “Soldato delle sabbie” è scomparso davvero.
+[Decision(option1="Continueremo a tenere d'occhio la faccenda", value1="e11.1")]
+[predicate(references="e11.1")]
+[Dialog]…Ma che cosa è successo?!
+[predicate]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[Background(image="bg_srgmarket", screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[Dialog]Il vecchio Isin ha lasciato il mercato nero di Reefsteep.
+[Dialog]Quando torniamo al mercato nero, l'accampamento dove stava il vecchio Isin è già stato divorato dalle fiamme. Secondo gli altri del mercato, l'incendio l'ha appiccato lui stesso. In più, quando se n'è andato era in uno stato bizzarro, quasi incapace di comunicare: tra le poche frasi di senso compiuto si distinguevano solo parole come “Nightzmora”, “pascià”, “Sargon”, “antica gloria”.
+[Decision(option1="Continueremo a tenere d'occhio la faccenda", value1="e12.1")]
+[predicate(references="e12.1")]
+[Dialog]Che cosa è successo? E il “Soldato delle sabbie” dov'è? Cosa dovremmo fare adesso?
+[predicate]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[Background(image="35_g16_desertoasis", screenadapt="coverall")]
+[PlayMusic(intro="$nervous_intro", key="$nervous_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(name="avg_npc_802_1")]
+[name="Assassina Manticora"]…Chi siete!
+[name="Assassina Manticora"]Se vi avvicinate ancora… attacco…!
+[predicate]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(name="avg_npc_802_1")]
+[name="Assassina Manticora"]Finalmente siete arrivati!
+[Character(name="avg_npc_007")]
+[name="Mercante del mercato nero A"]Di che avete paura? Siamo solo venuti a fare un affare.
+[name="Mercante del mercato nero A"]La roba qui è quella che è. Finora vi siete presi il meglio, e adesso che il “Soldato delle sabbie” se n'è andato, è ora che la restituiate.
+[Decision(option1="…E come dovremmo restituirla?", value1="1.1")]
+[predicate(references="1.1")]
+[Character(name="avg_npc_802_1")]
+[name="Assassina Manticora"]Aspettate… quelli non sono mercanti… sono venuti a ucciderci!
+[Character(name="avg_npc_008")]
+[name="Mercante del mercato nero B"]Siamo solo venuti a fare un affare, dai.
+[name="Mercante del mercato nero B"]Oppure, molto semplice: lasciate qui tutta la roba, e noi vi indichiamo una strada.
+[name="Mercante del mercato nero B"]Ve ne andate, e uscite di qui vivi. Mi pare un ottimo affare.
+[Character]
+[name=""]Combattere? O andarsene?
+[name=""]Le discussioni nella tribù non si sono mai placate, e c'è ancora chi non ha smesso di cercare il “Soldato delle sabbie”, Emilia compresa. Si è fatta carico delle responsabilità del marito, e ogni giorno cerca un modo per vendicarlo.
+[name=""]Ma la maggior parte della tribù è ormai stanca di combattere, e vuole solo vivere qui in pace.
+[name=""]Eppure, chiaramente, non è il momento di esitare.
+[Decision(option1="(Consegnare le risorse)", value1="2.1", option2="Con che diritto?! Non vi diamo niente!", value2="2.2")]
+[predicate(references="2.1")]
+[Character(name="avg_npc_007")]
+[name="Mercante del mercato nero A"]Ah, quindi avete davvero scelto di consegnarci la roba.
+[name="Mercante del mercato nero A"]Allora noi adesso ce ne andiamo. Alla prossima: ci rivedremo molto presto.
+[Character(name="avg_npc_008")]
+[name="Mercante del mercato nero B"]A Sua Eccellenza l'emiro questa roba piacerà parecchio.
+[Character(name="avg_npc_163")]
+[name="Emilia"]......
+[name="Emilia"]E perché mai?!
+[Character]
+[name=""]Perché ormai siamo rimasti in quattro gatti, perché risorse e forze non sono più quelle di un tempo: non possiamo far altro che accettare.
+[name=""]Quasi tutti nella tribù tirano un sospiro di sollievo.
+[name=""]Per loro, finché resta questa casa e finché familiari e amici sono vivi al loro fianco, abbiamo ancora un futuro.
+[Character(name="avg_npc_163")]
+[name="Emilia"]Uff… l'emiro… l'emiro… fra qualche giorno passerà di qui…
+[name="Emilia"]Ne ho abbastanza. Questi mercanti… se mai ci sarà una prossima volta, giuro che sarò di nuovo in prima fila come oggi e lascerò il loro sangue su questa sabbia.
+[Character(name="avg_npc_070")]
+[name="Paesano A"]…Contate anche me.
+[Character(name="avg_npc_071")]
+[name="Paesano B"]Perché non ce ne andiamo da qui e troviamo un altro posto dove vivere…?
+[Character(name="avg_npc_072")]
+[name="Paesano C"]Basta litigare…!
+[Character(name="avg_npc_802_1")]
+[name="Assassina Manticora"]…Comunque vada… dobbiamo prepararci, e in fretta…
+[name="Assassina Manticora"]Per sopravvivere… quello che abbiamo adesso è troppo poco…
+[name="Assassina Manticora"]Se non costruiamo abbastanza fortificazioni, noi… moriremo tutti di sicuro…!
+[predicate(references="2.2")]
+[Character(name="avg_npc_007")]
+[name="Mercante del mercato nero A"]Credete davvero di poterci battere così?
+[name="Mercante del mercato nero A"]Una tribù dove sono rimasti solo vecchi, deboli, malati e bambini…
+[name="Mercante del mercato nero A"]E con queste armi che nessuno vorrebbe nemmeno se gliele regalassero per strada?
+[Character(name="avg_npc_008")]
+[name="Mercante del mercato nero B"]Fratelli, addosso!
+[name="Mercante del mercato nero B"]Diamogli una lezione!
+[Character(name="avg_npc_802_1")]
+[name="Assassina Manticora"]......
+[Character(name="avg_npc_007")]
+[name="Mercante del mercato nero A"]…Chi è?! Dietro di noi…?
+[Character(name="avg_npc_802_1")]
+[name="Assassina Manticora"]......
+[Character(name="avg_npc_008")]
+[name="Mercante del mercato nero B"]Aaah!—
+[Character(name="avg_npc_802_1")]
+[name="Assassina Manticora"]…Ve l'abbiamo detto… con che diritto! Non… venite più a darci fastidio!
+[Character(name="avg_npc_163")]
+[name="Emilia"]Avanti! La ragazza Manticora ha già sistemato i più pericolosi!
+[Character]
+[name=""]Abbiamo combattuto una battaglia terribilmente dolorosa. Abbiamo respinto i mercanti del mercato nero, ma la tribù non potrebbe in alcun modo reggere un altro scontro così.
+[name=""]Sui volti di quasi tutti non si capisce se sia gioia o dolore: posano le armi e abbracciano i familiari e gli amici feriti.
+[Character(name="avg_npc_163")]
+[name="Emilia"]…*Parolaccia di Sargon*… ne è valsa la pena!
+[Character(name="avg_npc_163")]
+[name="Emilia"]Uff… l'emiro… l'emiro… fra qualche giorno passerà di qui…
+[name="Emilia"]Ne ho abbastanza. Questi mercanti… se mai ci sarà una prossima volta, giuro che sarò di nuovo in prima fila come oggi e lascerò il loro sangue su questa sabbia.
+[Character(name="avg_npc_070")]
+[name="Paesano A"]…Contate anche me.
+[Character(name="avg_npc_071")]
+[name="Paesano B"]Perché non ce ne andiamo da qui e troviamo un altro posto dove vivere…?
+[Character(name="avg_npc_072")]
+[name="Paesano C"]Basta litigare…!
+[Character(name="avg_npc_802_1")]
+[name="Assassina Manticora"]…Comunque vada… dobbiamo prepararci, e in fretta…
+[name="Assassina Manticora"]Per sopravvivere… quello che abbiamo adesso è troppo poco…
+[name="Assassina Manticora"]Se non costruiamo abbastanza fortificazioni, noi… moriremo tutti di sicuro…!
+[predicate]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(name="avg_npc_802_1")]
+[name="Assassina Manticora"]…Smettetela di litigare…!
+[name="Assassina Manticora"]Non possiamo… restare qui e basta? Perché volete uccidere l'emiro…?
+[name="Assassina Manticora"]Siete… tutti impazziti…! Morirete davvero!
+[predicate]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(name="avg_npc_802_1")]
+[name="Assassina Manticora"]Troviamo un altro posto, nascondiamoci, e sopravviveremo tutti, come prima…!
+[Character(name="avg_npc_163")]
+[name="Emilia"]Tu puoi anche non venire. Nessuno di voi è obbligato. Andremo solo noi pochi: è una decisione nostra.
+[name="Emilia"]Puoi continuare a vivere qui come se non sapessi niente. Te l'ho detto, questa storia non vi riguarda, è solo una decisione nostra.
+[name="Emilia"]Ormai vivi qui, e voi avete famiglie e amici, avete ancora un futuro e delle speranze: non c'è bisogno di correre questo rischio insieme a noi.
+[Character(name="avg_npc_802_1")]
+[name="Assassina Manticora"]......
+[name="Assassina Manticora"]Davvero… deve andare così…?
+[name="Assassina Manticora"]Se consegniamo questa roba… quel giorno passerà senza problemi… e l'emiro ci lascerà stare, almeno per un po'…
+[name="Assassina Manticora"]Nessuno morirà, così… non è meglio…?
+[Character(name="avg_npc_163")]
+[name="Emilia"]Mancano pochi giorni al suo passaggio da qui.
+[name="Emilia"]…Ho aspettato… tanto, tanto tempo.
+[Character]
+[name=""]La tribù si è ormai chiaramente spaccata in due.
+[name=""]È il momento di scegliere.
+[Decision(option1="(Non appoggiare la vendetta: sopravvivere viene prima di tutto)", value1="1.1", option2="(Appoggiare la vendetta: uccidere l'emiro)", value2="1.2")]
+[predicate(references="1.1")]
+[Character(name="avg_npc_163")]
+[name="Emilia"]…Ahah…
+[name="Emilia"]Ho capito.
+[Decision(option1="Che hai intenzione di fare?", value1="2.1")]
+[predicate(references="2.1")]
+[Character(name="avg_npc_163")]
+[name="Emilia"]È una decisione presa insieme da tutta la tribù, la rispetterò. Non farò niente.
+[name="Emilia"]Non farò proprio niente.
+[name="Emilia"]Consegniamo pure questa roba: così fra qualche giorno l'emiro non farà caso alla nostra piccola tribù.
+[Decision(option1="(Consegnare le provviste)", value1="3.1")]
+[predicate(references="3.1")]
+[Character(name="avg_npc_802_1")]
+[name="Assassina Manticora"]Se riusciamo… a vivere tutti qui, è la cosa migliore…
+[name="Assassina Manticora"]Anche se dobbiamo pagare le tasse, basta che… restiamo tutti vivi, e prima o poi andrà meglio…!
+[Character]
+[Dialog]Il nostro sostegno più forte, la ragazza che si era sempre dedicata anima e corpo alla tribù, Emilia, viene ritrovata dagli altri della tribù, uccisa dalle truppe dell'emiro.
+[Decision(option1="......", value1="e16.1")]
+[predicate(references="e16.1")]
+[Dialog]Dobbiamo pensare a quale decisione prendere.
+[predicate(references="1.2")]
+[Character(name="avg_npc_163")]
+[name="Emilia"]…Ahah…
+[name="Emilia"]Grazie, davvero.
+[Decision(option1="Abbiamo perso troppo, non ci resta più niente da perdere!", value1="4.1")]
+[predicate(references="4.1")]
+[Decision(option1="Dovessimo anche morire, l'emiro conoscerà il nostro odio!", value1="5.1")]
+[predicate(references="5.1")]
+[Decision(option1="Gente della tribù! Prendiamo le armi e vendichiamoci dell'emiro!", value1="6.1")]
+[predicate(references="6.1")]
+[Decision(option1="Continueremo a gridarlo: siamo noi la gente che vive qui!", value1="7.1")]
+[predicate(references="7.1")]
+[Character(name="avg_npc_802_1")]
+[name="Assassina Manticora"]......
+[name="Assassina Manticora"]Questa è… la vostra decisione…

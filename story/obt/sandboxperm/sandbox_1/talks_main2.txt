@@ -1,0 +1,194 @@
+[Background(image="47_g30_oasis2", screenadapt="coverall", fadetime=1)]
+[PlayMusic(key="m_sys_sandbox_1_loop", volume=0.6)]
+[Character(name="avg_402_tuye_1")]
+[name="Tuye"]Qualche tempo fa abbiamo avuto la mappa delle cave di pietra, e quando il capotribù l'ha saputo ci ha dato anche la mappa dei giacimenti di ferro, per ringraziarci di aver condiviso le risorse.
+[name="Tuye"]Dice che qui intorno ci sono parecchi giacimenti di ferro di ottima qualità.
+[decision(option1="È proprio quello che ci serviva.", value1="1.1")]
+[predicate(references="1.1")]
+[Dialog](Hai ottenuto la Mappa delle miniere di ferro di Arsalan. Ora puoi estrarre minerale di ferro.)
+[Character(name="avg_402_tuye_1")]
+[name="Tuye"]Adesso proveremo a raggiungere l'oasi. Si dice che lì si sentano spesso echeggiare dei “lamenti”, e che possano creare un sacco di problemi alle operazioni: meglio stare attenti.
+[predicate]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[Background(image="bg_jungleentrance", screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(name="char_472_pasngr_n_1")]
+[name="Passenger"]Questo dovrebbe essere il posto che cerca: vegetazione rigogliosa e un tempio antico.
+[Character(name="avg_402_tuye_1")]
+[name="Tuye"]Buone notizie: vedo un insediamento che ha tutta l'aria di essere degli Archosauria. Cattive notizie: chissà perché, non c'è anima viva.
+[decision(option1="Forse dovremmo avvicinarci per vedere meglio.", value1="1.1")]
+[predicate(references="1.1")]
+[Character]
+[name="Guardia del tempio"]Ladri senza vergogna, osate tornare qui a profanare la nostra dea?
+[Character(name="char_472_pasngr_n_1")]
+[name="Passenger"]Pare proprio che sia un'<color=#d8d769>imboscata</color>.
+[decision(option1="No, sembra più un malinteso.", value1="2.1")]
+[predicate(references="2.1")]
+[decision(option1="Siamo qui solo per chiedere aiuto!", value1="3.1")]
+[predicate(references="3.1")]
+[Character]
+[name="Guardia del tempio"]Ne ho abbastanza di queste bugie. Prima le truppe dell'emiro, poi una strana Feline: questo luogo di pace non è mai stato tanto affollato.
+[name="Guardia del tempio"]Sguainate le armi.
+[Character(name="char_472_pasngr_n_1")]
+[name="Passenger"]La prego, si faccia indietro. Allo scontro penseremo io e la signorina Tuye.
+[predicate]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[name="Guardia del tempio"]…Il vostro modo di combattere… non è davvero quello delle truppe dell'emiro…
+[decision(option1="Perché non siamo loro.", value1="1.1")]
+[predicate(references="1.1")]
+[Character]
+[name="Sacerdotessa del tempio"]Vi chiediamo perdono, stranieri. Vi abbiamo attaccato senza nemmeno chiedere chi foste.
+[decision(option1="Non fa niente, acqua passata.", value1="2.1")]
+[predicate(references="2.1")]
+[Character(name="char_472_pasngr_n_1")]
+[name="Passenger"]Posso chiederle cosa è successo qui? Perché tanta ostilità verso chi viene da fuori?
+[Character]
+[name="Sacerdotessa del tempio"]Per tanti anni la nostra tribù ha vissuto in pace e serenità, finché le truppe dell'emiro non hanno invaso l'oasi: gli alberi sono stati bruciati, e dalla terra non è più cresciuto nulla.
+[name="Sacerdotessa del tempio"]Per sfuggire alle loro angherie ci siamo ritirati sempre più verso il margine dell'oasi, finché siamo arrivati al tempio che custodiamo da generazioni, e lì a malapena abbiamo trovato un rifugio.
+[name="Sacerdotessa del tempio"]Ma proprio il mese scorso la statua di pietra davanti al tempio è sparita misteriosamente, e non c'è verso di ritrovarla…
+[name="Sacerdotessa del tempio"]Quella statua ha sfidato il vento e la pioggia, ha vegliato sulla porta del tempio per secoli: per noi ha un valore inestimabile.
+[Character(name="char_472_pasngr_n_1")]
+[name="Passenger"]Le tracce rimaste davanti al tempio dicono che era una statua enorme: chiunque avesse voluto spostarla, non avrebbe potuto farlo senza farsi notare.
+[name="Passenger"]E poi, è solo una statua: cosa ci si guadagnerebbe a portarla via?
+[Character]
+[name="Sacerdotessa del tempio"]Chi può dirlo? Chi viene a caccia di tesori non si lascia sfuggire niente che abbia qualche anno sulle spalle.
+[name="Guardia del tempio"]Già. Tempo fa le truppe dell'emiro mi hanno portato via l'orcio per i sottaceti che in famiglia usavamo da una vita, e non capivo proprio cosa stessero cercando.
+[name="Guardia del tempio"]Poi qualche giorno fa quella misteriosa Feline mi ha fatto notare che poteva essere un reperto dell'epoca dello Shah.
+[Character(name="char_472_pasngr_n_1")]
+[name="Passenger"]Lo Shah…
+[decision(option1="Che aspetto aveva quel colosso?", value1="3.1")]
+[predicate(references="3.1")]
+[decision(option1="Terremo gli occhi aperti durante le esplorazioni.", value1="4.1")]
+[predicate(references="4.1")]
+[Character]
+[name="Sacerdotessa del tempio"]Se… se poteste aiutarci a cercarla, sarei disposta ad ascoltare le vostre richieste, per esempio l'alleanza di cui parlavate poco fa.
+[decision(option1="Sarà un piacere collaborare.", value1="5.1")]
+[predicate(references="5.1")]
+[Character]
+[name="Sacerdotessa del tempio"]In tal caso, accettate questo piccolo dono, come scusa per i nostri modi bruschi.
+[decision(option1="Grazie.", value1="6.1")]
+[predicate(references="6.1")]
+[Character(name="char_472_pasngr_n_1")]
+[name="Passenger"]Pare che il problema sia avviato a soluzione…
+[name="Passenger"]Mi perdoni, ma ora ho alcune faccende personali da sbrigare.
+[name="Passenger"]A quanto pare le nostre strade si separano qui. Ma tornerò prima che abbia di nuovo bisogno di me.
+[Character(name="avg_402_tuye_1")]
+[name="Tuye"]Ci sono ancora alcune cose che vorremmo chiarire.
+[Character]
+[name="Sacerdotessa del tempio"]Prego, dite pure.
+[Character(name="avg_402_tuye_1")]
+[name="Tuye"]Sa cos'è, di preciso, il “tesoro” che cercano le truppe dell'emiro?
+[Character]
+[name="Sacerdotessa del tempio"]Una risposta certa non ce l'ho. So solo quel poco che hanno tramandato gli antenati, e in modo vago: potrebbe essere preziosissimo, oppure non valere niente.
+[Character(name="avg_402_tuye_1")]
+[name="Tuye"]Ehm, e questa che descrizione sarebbe?
+[Character]
+[name="Sacerdotessa del tempio"]Forse l'archeologa passata di qui qualche giorno fa saprebbe rispondervi meglio. Ma per quanto ne so, molte delle voci sul tesoro vengono dalle zone più a nord della foresta pluviale.
+[predicate]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[Dialog]Ultimamente il tempo è stranamente capriccioso: per colpa di un acquazzone dobbiamo fermarci al tempio ai margini dell'oasi e aspettare che la pioggia cessi.
+[Dialog]Vedendoci annoiare, la sacerdotessa del tempio condivide con noi i documenti che conserva. Uno dei taccuini attira la nostra attenzione: parla di un enorme disco, un reperto antichissimo che la gente del posto, però, ha sempre usato come macina.
+[Dialog]Secondo le ricerche di chi l'ha scritto, il disco sembra essere la chiave per aprire un'antica rovina, e pensiamo che possa avere a che fare con il tesoro della zona. Il taccuino riporta anche alcune mappe dei percorsi delle truppe dell'emiro da queste parti.
+[Dialog]Chiediamo alla sacerdotessa e scopriamo che quegli appunti non sono suoi: li ha dimenticati l'archeologa che è passata di qui, cioè la “strana Feline” di cui parlava, partita appena qualche giorno fa.
+[Decision(option1="Seguiremo le tracce dell'autrice del taccuino.", value1="e3.1")]
+[predicate(references="e3.1")]
+[Dialog]Appena smette di piovere, dovremmo raggiungerla.
+[predicate]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[Background(image="57_g1_saltdesert_d", screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(name="avg_npc_1200_1")]
+[name="？？？"]Alt! Un altro passo e non sarò più tanto gentile, eh. Allora, perché mi state alle costole da tutto il viaggio?
+[decision(option1="Questo taccuino è tuo?", value1="1.1")]
+[predicate(references="1.1")]
+[Character(name="avg_npc_1200_1")]
+[name="？？？"]Mi avete inseguita per tutto questo tempo solo per restituirmi i miei appunti?
+[Character(name="avg_402_tuye_1")]
+[name="Tuye"]Qualche giorno fa hai passato la notte in un tempio e li hai lasciati lì. La sacerdotessa ha detto che li porti sempre con te, quindi dovrebbero essere importanti.
+[name="Tuye"]E visto che andavamo proprio nella tua stessa direzione, ti abbiamo seguita per riportarteli.
+[Character(name="avg_npc_1200_1")]
+[name="？？？"]Grazie. Volete una ricompensa? Su, fate il vostro prezzo.
+[decision(option1="Vorremmo sapere delle rovine antiche.", value1="2.1")]
+[predicate(references="2.1")]
+[decision(option1="Che c'entra tutto questo con il tesoro?", value1="3.1")]
+[predicate(references="3.1")]
+[Character(name="avg_npc_1200_1")]
+[name="？？？"]La curiosità uccise il gatto, lo sapete?
+[decision(option1="È per questo che hanno messo una taglia su di te?", value1="4.1")]
+[predicate(references="4.1")]
+[Character(name="avg_npc_1200_1")]
+[name="？？？"]Non avete paura di mettervi contro le truppe dell'emiro? Anche loro cercano queste cose.
+[decision(option1="Già fatto.", value1="5.1")]
+[predicate(references="5.1")]
+[Character(name="avg_npc_1200_1")]
+[name="？？？"]E va bene. Se proprio volete saperlo, aiutatemi a trovare l'altra metà del “disco”, d'accordo?
+[decision(option1="E cos'è questo “disco”?", value1="6.1")]
+[predicate(references="6.1")]
+[Character(name="avg_npc_1200_1")]
+[name="？？？"]Li avete letti, i miei appunti?
+[decision(option1="Certo che li abbiamo letti!", value1="7.1", option2="Li abbiamo sfogliati, ma non con attenzione.", value2="7.2")]
+[predicate(references="7.1")]
+[Character(name="avg_npc_1200_1")]
+[name="？？？"]Che li abbiate letti o no, che li abbiate capiti o no, non m'importa. In breve, è un enorme disco fatto di pietra.
+[name="？？？"]Si racconta che qualcuno l'abbia visto su un'isola di sabbia.
+[decision(option1="Leggende… un'isola…", value1="8.1")]
+[predicate(references="8.1")]
+[decision(option1="D'accordo, accettiamo.", value1="9.1")]
+[predicate(references="9.1")]
+[decision(option1="Come possiamo chiamarti?", value1="10.1")]
+[predicate(references="10.1")]
+[Character(name="avg_npc_1200_1")]
+[name="？？？"]Mmh…
+[name="？？？"]Chiamatemi pure Pepe.
+[predicate(references="7.2")]
+[Character(name="avg_npc_1200_1")]
+[name="？？？"]Che li abbiate letti o no, che li abbiate capiti o no, non m'importa. In breve, è un enorme disco fatto di pietra.
+[name="？？？"]Si racconta che qualcuno l'abbia visto su un'isola di sabbia.
+[decision(option1="Leggende… un'isola…", value1="11.1")]
+[predicate(references="11.1")]
+[decision(option1="D'accordo, accettiamo.", value1="12.1")]
+[predicate(references="12.1")]
+[decision(option1="Come possiamo chiamarti?", value1="13.1")]
+[predicate(references="13.1")]
+[Character(name="avg_npc_1200_1")]
+[name="？？？"]Mmh…
+[name="？？？"]Chiamatemi pure Pepe.
+[predicate]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[Background(image="35_g17_deserttown_d", screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[Dialog]Quella notte, cosa rara, dal cielo scende la pioggia: per ripararci ci fermiamo a dormire in un villaggio nel deserto di pietre. Il capovillaggio ci accoglie con calore e, sotto la tettoia, ci racconta la storia del villaggio.
+[Dialog]Nella piazzetta del villaggio c'era un'antica statua di pietra; tre mesi fa le truppe dell'emiro sono entrate in paese e l'hanno portata via, e la gente del villaggio ne è rimasta furibonda.
+[Dialog]Poco dopo è arrivata al villaggio una strana ragazza, e all'inizio gli abitanti la guardavano con molto sospetto. Il giorno dopo, di punto in bianco, si è offerta di comprare a caro prezzo mezza macina di pietra rotta che stava all'ingresso del villaggio. Per quanto perplessi, gli abitanti hanno accettato in fretta quel guadagno inaspettato, e si sono presto dimenticati del dispiacere per la statua rubata.
+[Dialog]Mentre chiacchierano con noi, gli abitanti continuano a invitarci con calore a fare un altro giro in paese, ma con le finanze ridotte all'osso decidiamo di ignorare le loro allusioni.
+[Decision(option1="Continueremo a tenere d'occhio la faccenda.", value1="e5.1")]
+[predicate(references="e5.1")]
+[Dialog]Chi pagherebbe tanto per mezza macina?
+[predicate]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[Background(image="47_g30_oasis2", screenadapt="coverall")]
+[PlayMusic(intro="$ponder_intro", key="$ponder_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(name="avg_416_zumama_1")]
+[name="Eunectes"]A quanto pare, quello che avete fatto all'oasi di Eclumui ha attirato su di noi l'attenzione dell'emiro.
+[name="Eunectes"]Fonti affidabili dicono che stanno per attaccare l'accampamento.
+[decision(option1="Niente mosse avventate.", value1="1.1", option2="<color=#d8d769>D'accordo, rientriamo subito.</color>", value2="1.2")]
+[predicate(references="1.1")]
+[predicate(references="1.2")]

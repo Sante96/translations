@@ -1,0 +1,128 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[stopmusic]
+[Dialog]
+[Background(image="bg_bridge",screenadapt="coverall")]
+[Delay(time=1)]
+[playMusic(key="$calm_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=4, block=true)]
+[delay(time=1)]
+[name="Closure"]Dottore? Amiya? Avete ancora da fare?
+[dialog]
+[PlaySound(key="$dooropenquite", volume=1)]
+[delay(time=2)]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[charslot(slot="m",name="avg_4228_closur_1#1$1",focus="m",duration=2)]
+[delay(time=3)]
+[charslot(slot = "m", name = "avg_1037_amiya3_1#12$1")]
+[name="Amiya"]Signorina Closure! Abbiamo quasi finito, la riunione sta per concludersi…
+[charslot(slot = "m", name = "avg_1037_amiya3_1#10$1")]
+[name="Amiya"]Ah, Dottore, tutto bene?
+[dialog]
+[charslot]
+[Decision(options="(Respirare a fatica);(Sbattere le palpebre a fatica);(Restare in un silenzio stremato)", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[charslot(slot="m",name="avg_4228_closur_1#2$1",focus="m")]
+[name="Closure"]Mmh, direi che non va proprio benissimo.
+[charslot(slot="m",name="avg_4228_closur_1#2$1",focus="m")]
+[name="Closure"]L'ultima volta che ho visto il Dottore così a pezzi è stato quando costruivamo la zona di allevamento sulla piattaforma—
+[dialog]
+[charslot]
+[Decision(options="(Cercare di fermarla)", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_4228_closur_1#11$1",focus="m")]
+[name="Closure"]Il Dottore ha lottato per mezza giornata con un saltacorno a corna corte che non voleva tornare nel recinto, e alla fine è finito gambe all'aria per una sua cornata.
+[charslot(slot="m",name="avg_4228_closur_1#11$1",focus="m")]
+[name="Closure"]Se non ci fosse stato Mon3tr a dare una mano, quel saltacorno avrebbe continuato a pensare che il Dottore stesse giocando con lui.
+[dialog]
+[charslot]
+[Decision(options="(Chiudere gli occhi, senza più forze)", values="1")]
+[Predicate(references="1")]
+[charslot(slot = "m", name = "avg_1037_amiya3_1#10$1")]
+[name="Amiya"]Dottore…?
+[dialog]
+[charslot]
+[Decision(options="Va tutto bene, mi basta restare un po' qui a sedere.;Da parte mia non ho altro da aggiungere. Kal'tsit, tu hai ancora qualcosa da dire?", values="1;2")]
+[Predicate(references="1;2")]
+[musicvolume(volume=0.2, fadetime=2)]
+[delay(time=1)]
+Lo strano silenzio della sala riunioni ti mette di colpo in agitazione: ti volti, e il posto di Kal'tsit, chissà da quando, è vuoto.
+[dialog]
+[charslot]
+[Decision(options="Kal'tsit?;—Kal'tsit?", values="1;2")]
+[Predicate(references="1;2")]
+[musicvolume(volume=0.6, fadetime=4)]
+Per fortuna, quella figura familiare ricompare subito davanti a te.
+[dialog]
+[PlaySound(key="$dooropenquite", volume=1)]
+[delay(time=2)]
+[charslot(slot = "m", name = "avg_1052_kalts2_1#1$1",duration=2)]
+[delay(time=3)]
+[name="Kal'tsit"]Devi essere davvero allo stremo, Dottore.
+[charslot(slot = "m", name = "avg_1052_kalts2_1#1$1")]
+[name="Kal'tsit"]Poco fa ho detto che andavo a prendere un bicchiere d'acqua.
+[dialog]
+[charslot]
+[Decision(options="Credevo che…;……;(Tossire per mascherare l'imbarazzo)", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Decision(options="(Raddrizzare subito la schiena per mostrarsi in forma);Kal'tsit, al resto ci penso io, tu vai a riposare.;Per oggi hai già sbrigato un sacco di lavoro, vai a riposare, Kal'tsit.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[charslot(slot = "m", name = "avg_1052_kalts2_1#1$1")]
+[name="Kal'tsit"]Mh.
+[charslot(slot = "m", name = "avg_1052_kalts2_1#1$1")]
+[name="Kal'tsit"]Però, Dottore, da quando ci siamo ritrovati me l'hai già detto molte volte.
+[dialog]
+[charslot]
+[Decision(options="…Davvero…?;Non ci avevo fatto caso…", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot = "m", name = "avg_1052_kalts2_1#1$1")]
+[name="Kal'tsit"]Non preoccuparti per me, Dottore.
+[charslot(slot = "m", name = "avg_1052_kalts2_1#4$1")]
+[name="Kal'tsit"]Closure, ho sentito che mi stavi cercando?
+[charslot(slot="m",name="avg_4228_closur_1#1$1",focus="m")]
+[name="Closure"]Eh già, ultimamente trovarti non è facile. I regali che ti hanno mandato gli operatori ti stanno riempiendo l'ufficio. Allora, com'è la nuova base di Rhodes Island? Niente male, eh?
+[charslot(slot = "m", name = "avg_1052_kalts2_1#8$1")]
+[name="Kal'tsit"]Molto più completa di quanto immaginassi.
+[charslot(slot="m",name="avg_4228_closur_1#14$1",focus="m")]
+[name="Closure"]Eh eh, abbiamo sforato il budget previsto di un pochino, ma anch'io trovo che il risultato finale sia davvero niente male!
+[charslot(slot="m",name="avg_4228_closur_1#1$1",focus="m")]
+[name="Closure"]In sintesi, adesso le piattaforme sono di cinque tipi: in testa c'è la piattaforma centrale, e le altre quattro sono la zona medica, la zona residenziale, la zona ingegneristica e il porto.
+[charslot(slot="m",name="avg_4228_closur_1#1$1",focus="m")]
+[name="Closure"]Nella zona medica abbiamo allestito una nostra linea di produzione di farmaci, e fuori dal reparto di degenza abbiamo costruito un giardinetto: così, quando c'è bel tempo, i pazienti possono prendere un po' di sole.
+[charslot(slot="m",name="avg_4228_closur_1#1$1",focus="m")]
+[name="Closure"]Nella zona residenziale abbiamo costruito la mensa e il giardino di convalescenza sul modello della nave madre… E abbiamo tirato su anche un dormitorio nuovo di zecca: si vive molto meglio di prima, e agli operatori piace un sacco.
+[charslot(slot="m",name="avg_4228_closur_1#1$1",focus="m")]
+[name="Closure"]Abbiamo acquistato un'altra piattaforma da usare come porto, e nella zona ingegneristica abbiamo riorganizzato le linee di produzione: d'ora in poi, che si tratti di rifornimenti energetici o di armi, ne avremo molti più di prima.
+[charslot(slot="m",name="avg_4228_closur_1#3$1",focus="m")]
+[name="Closure"]Per sommi capi, la situazione è questa. In quel periodo “Bipbip” lavorava così tanto che fumava, quindi, Kal'tsit, quest'anno chiederò un bonus extra per tutti!
+[dialog]
+[charslot]
+[PlaySound(key="$rungeneral", volume=1)]
+[charslot(slot="m",name="avg_4179_monstr_1#11$1",duration=3)]
+[delay(time=3)]
+[name="Mon3tr"]Kal'tsit, la mia missione sul campo è finita!
+[charslot(slot="m",name="avg_4179_monstr_1#11$1")]
+[name="Mon3tr"]Guarda, ho imparato una mossa nuova!
+[charslot(slot="m",name="avg_4179_monstr_1#7$1")]
+[CameraShake(duration=0.5, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Mon3tr"](Ruggito furioso)
+[charslot(slot = "m", name = "avg_1037_amiya3_1#5$1")]
+[name="Amiya"]—!
+[charslot(slot="m",name="avg_4228_closur_1#7$1",focus="m")]
+[name="Closure"](Sottovoce) Dottore, non ti sembra che da quando Kal'tsit è tornata Mon3tr sia un po' più vivace di prima?
+[dialog]
+[charslot]
+[Decision(options="(Annuire);(Sottovoce) Direi anche più di un po'.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot = "m", name = "avg_1052_kalts2_1#1$1")]
+[name="Kal'tsit"]Mh? Di cosa state parlando?
+[charslot(slot="m",name="avg_4228_closur_1#1$1",focus="m")]
+[name="Closure"]Ehm ehm, niente, niente d'importante! Tieni, Kal'tsit, questo è il rapporto della missione di ricostruzione di Rhodes Island. Adesso ascolta il mio resoconto per filo e per segno.
+[charslot(slot="m",name="avg_4228_closur_1#1$1",focus="m")]
+[name="Closure"]A quel tempo, noi…
+[Dialog]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=4, block=true)]
+[stopmusic(fadetime=2)]
+[charslot]
+[Image]

@@ -1,0 +1,124 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[stopmusic]
+[Dialog]
+[Background(image="47_g31_temple",screenadapt="coverall")]
+[Delay(time=1)]
+[playMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[delay(time=1)]
+[charslot(slot="m",name="avg_npc_1200_1#1$1",focus="m",duration=1)]
+[delay(time=1)]
+[name="Pepe"]Niente paura, quelli se ne sono andati per davvero, non ci seguiranno qui dentro.
+[Dialog]
+[charslot]
+[charslot(slot="m",name="avg_npc_1200_1#1$1",focus="r")]
+[Decision(options="Credo che, anche volendo, farebbero fatica a infilarsi qui dentro.", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_npc_1200_1#11$1",focus="m")]
+[name="Pepe"]Questi cristalli che crescono senza sosta bloccano l'ingresso, è vero, ma impediscono anche che qualcuno danneggi quello che c'è dentro: così si è conservato tutto intatto.
+[Dialog]
+[charslot(slot="m",name="avg_npc_1200_1#11$1",focus="r")]
+[Decision(options="Adesso puoi darci una risposta?", values="1")]
+[Predicate(references="1")]
+[Decision(options="A cosa servono, di preciso?", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_npc_1200_1#1$1",focus="m")]
+[name="Pepe"]Adesso tenetevi forte la mascella, mi raccomando: che non vi caschi per terra.
+[Dialog]
+[charslot]
+[PlaySound(key="$b_char_rock")]
+[delay(time=2)]
+[PlaySound(key="$b_char_rock")]
+[delay(time=3)]
+La ragazza incastra con delicatezza le due pesanti metà del disco sull'altare al centro dell'antica Sala della Testimonianza: ogni sporgenza combacia alla perfezione con una delle cavità della base.
+Sistemato il disco, la ragazza lo spinge piano in senso antiorario, quasi senza sforzo.
+Basta quella spinta leggerissima a farlo girare vorticosamente: sentite perfino il pavimento tremare sotto i piedi per la rotazione.
+[Dialog]
+[PlaySound(key="$d_avg_rockfall", volume=1)]
+[CameraShake(duration=2, xstrength=15, ystrength=15, vibrato=30, randomness=40, fadeout=true, block=false)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[character]
+Dopo anni di silenzio, la Sala della Testimonianza torna a vivere: l'acqua limpida riempie a poco a poco la vasca, fasci di luce scorrono nei cristalli, e il tremito sotto i vostri piedi si fa sempre più forte.
+Alla fine il tremito cessa, e tutti i raggi di luce convergono al centro della vasca, dando forma a una figura alta e imponente.
+[dialog]
+[Image(image="pic_sandbox_1_5", fadetime=1, xScale=1.2, yScale=1.2,x=-50,screenadapt="coverall")]
+[ImageTween(image="pic_sandbox_1_5",xScaleFrom=1.2, yScaleFrom=1.2, xScaleTo=1, yScaleTo=1, xTo=0, yTo=0,screenadapt="coverall",duration=20,block=false)]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=4, block=true)]
+[delay(time=1.5)]
+[charslot]
+[name="Voce tra luce e ombra"]…Sei… qui.
+[Dialog]
+[name="Pepe"]Mio signore…
+[name="Pepe"]Vi prego di perdonarmi per aver violato questo luogo sacro.
+[charslot]
+[name="Voce tra luce e ombra"]Hai tenuto fede al patto, e mi hai cercato fin qui.
+[charslot]
+[name="Voce tra luce e ombra"]Anch'io manterrò la mia promessa, e nasconderò la chiave nel fluire del tempo.
+[charslot]
+[name="Voce tra luce e ombra"]Essa ti guiderà verso “quel luogo”, e tutte le meraviglie che vi si trovano desidero donarle alla tua discendenza.
+[charslot]
+[name="Voce tra luce e ombra"]Possa io, gettando di tanto in tanto uno sguardo dalla fine dei tempi, scorgere il tuo volto nei loro.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=3, block=true)]
+[character]
+[Image]
+[delay(time=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+La figura dell'uomo svanisce; luci e ombre mutano, e nell'acqua della vasca si ricompone un canyon in miniatura.
+In poche decine di secondi le montagne si spostano, i fiumi cambiano corso, gli alberi del canyon crescono e appassiscono in un lampo: il tempo, rodendo ogni cosa, rende tutto irriconoscibile.
+[charslot(slot="m",name="avg_npc_1200_1#1$1",focus="m")]
+[name="Pepe"]Mi dispiace, viandanti, ma il nostro cammino insieme finisce qui. È stato un piacere conoscervi. Se ce ne sarà l'occasione, spero di poter viaggiare ancora con voi.
+[dialog]
+[charslot(slot="m",name="avg_npc_1200_1#1$1",focus="r")]
+[Decision(options="Quegli appunti…", values="1")]
+[Predicate(references="1")]
+[Decision(options="…li hai lasciati apposta nel tempio?", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_npc_1200_1#8$1",focus="m")]
+[name="Pepe"]L'avete capito?
+[charslot(slot="m",name="avg_npc_1200_1#1$1",focus="m")]
+[name="Pepe"]Il referente mi aveva detto che quelli di Rhodes Island cercavano un modo per sconfiggere le truppe dell'emiro, e che tra loro c'erano dei tipi molto in gamba: forse potevano aiutarmi.
+[dialog]
+[charslot(slot="m",name="avg_npc_1200_1#1$1",focus="r")]
+[Decision(options="Ti abbiamo aiutata a trovare la Sala della Testimonianza.", values="1")]
+[Predicate(references="1")]
+[Decision(options="E tu come ci ringrazi?", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_npc_1200_1#1$1",focus="m")]
+[name="Pepe"]Ecco il mio dono: portatelo al messaggero del posto, e vi darà una mano.
+[dialog]
+[charslot(slot="m",name="avg_npc_1200_1#1$1",focus="r")]
+[Decision(options="E tu? Resti qui?", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_npc_1200_1#2$1",focus="m")]
+[name="Pepe"]Sì, sono vicina alla risposta: devo restare qui e continuare a cercare.
+[dialog]
+[charslot(slot="m",name="avg_npc_1200_1#2$1",focus="r")]
+[Decision(options="Le immagini cambiano troppo in fretta.", values="1")]
+[Predicate(references="1")]
+[Decision(options="Sarà difficile ricavarne informazioni.", values="1")]
+[Predicate(references="1")]
+[Decision(options="Ti farà solo girare la testa.", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_npc_1200_1#1$1",focus="m")]
+[name="Pepe"]Non mi arrenderò.
+[charslot(slot="m",name="avg_npc_1200_1#1$1",focus="m")]
+[name="Pepe"]È la mia ossessione: la mia, e quella della mia famiglia.
+[charslot(slot="m",name="avg_npc_1200_1#1$1",focus="m")]
+[name="Pepe"]Sono pronta a consumarci gli anni.
+[dialog]
+[charslot(slot="m",name="avg_npc_1200_1#1$1",focus="r")]
+[Decision(options="Buona fortuna, allora.", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_npc_1200_1#5$1",focus="m")]
+[name="Pepe"]Se il destino vorrà, ci rivedremo.
+[Dialog]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=2)]
+[charslot]
+[Image]

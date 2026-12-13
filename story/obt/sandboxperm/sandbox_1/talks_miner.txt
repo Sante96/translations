@@ -1,0 +1,66 @@
+[Background(image="bg_desert_3", screenadapt="coverall", fadetime=1)]
+[PlayMusic(key="m_sys_sandbox_1_loop", volume=0.6)]
+[Character]
+[Dialog]Raggiungiamo la “guerriera” che si fa chiamare Kestrel nei pressi di un'altura: è nascosta dietro un masso e scruta l'accampamento minerario in lontananza.
+[Dialog]Laggiù non c'è un semplice “deserto di pietre”, ma un accampamento di minatori sorto sul letto prosciugato del fiume Narutabatim. Gli sconvolgimenti portati dalle Terre ardenti del Foehn hanno trasformato il fiume Narutabatim nelle odierne distese di sale di Narutabatim, e hanno fatto dei giacimenti un tempo nascosti sotto il suo letto un motivo per cui gli emiri della zona si fanno la guerra.
+[Dialog]È notte fonda, ma l'accampamento, sorvegliatissimo, è illuminato a giorno: i sorveglianti frustano senza sosta i lavoratori forzati troppo lenti, e nell'aria echeggiano ansiti strazianti.
+[Dialog]La figura solitaria di Kestrel si confonde a poco a poco con le ombre che nemmeno quelle luci accecanti riescono a cancellare.
+[Decision(option1="Raggiungerla!", value1="e0.1")]
+[predicate(references="e0.1")]
+[Dialog]Ci muoviamo subito con un equipaggiamento leggero: a quanto pare, lo scontro è inevitabile.
+[predicate]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(name="avg_4023_rfalcn_1")]
+[name="Kestrel"]Che ci fate qui?
+[Character(name="avg_215_mantic_1")]
+[name="Manticore"]Siamo qui per aiutarti.
+[Character(name="avg_4023_rfalcn_1")]
+[name="Kestrel"]Grazie… Ma chi siete? Perché continuate ad aiutarmi?
+[Character(name="avg_215_mantic_1")]
+[name="Manticore"]Siamo di Rhodes Island, ma… non mi sembra il momento di spiegare il “perché”, no?
+[Character(name="avg_4023_rfalcn_1")]
+[name="Kestrel"]E allora, come potete aiutarmi?
+[Character(name="avg_402_tuye_1")]
+[name="Tuye"]Abbiamo un sacco di attrezzature tattiche per sfondare le difese nemiche.
+[Character(name="avg_4023_rfalcn_1")]
+[name="Kestrel"]…
+[Character(name="avg_215_mantic_1")]
+[name="Manticore"]Hai qualche idea?
+[Character(name="avg_402_tuye_1")]
+[name="Tuye"]Prima creiamo scompiglio con il “Signor Bum di supporto”, poi usiamo i razzi di segnalazione per guidare tutti in una ritirata veloce!
+[Character(name="avg_4023_rfalcn_1")]
+[name="Kestrel"]E allora facciamolo!
+[predicate]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(name="avg_4023_rfalcn_1")]
+[name="Kestrel"]Siete davvero… forti. Grazie.
+[Character(name="avg_402_tuye_1")]
+[name="Tuye"]Abbiamo fatto solo quello che andava fatto.
+[Character(name="avg_4023_rfalcn_1")]
+[name="Kestrel"]Qui ad Arsalan, chi mantiene la parola è già una brava persona. In questi anni, gli emiri ci hanno fatto smettere di credere a chi fa promesse.
+[Character(name="avg_402_tuye_1")]
+[name="Tuye"]E i vostri capi?
+[Character(name="avg_4023_rfalcn_1")]
+[name="Kestrel"]Tutti morti in battaglia. Un tempo vivevamo vicino all'acqua, ma poi il fiume Narutabatim si è prosciugato, e alcuni di noi sono andati a unirsi alle tribù della foresta pluviale a nord.
+[Character(name="avg_215_mantic_1")]
+[name="Manticore"]In Sargon… storie così non sono affatto rare.
+[Character(name="avg_4023_rfalcn_1")]
+[name="Kestrel"]Quando ero piccola, gli emiri erano già arrivati. Hanno fatto un sacco di promesse, ma non ne hanno mantenuta nessuna.
+[name="Kestrel"]Poi hanno trascinato qui me e i miei fratelli e sorelle a lavorare. Ci siamo uniti per ribellarci… ma abbiamo sempre fallito.
+[Character(name="avg_402_tuye_1")]
+[name="Tuye"]È tutto passato. Abbiamo già fatto in modo che i tuoi fratelli e sorelle raggiungano le tribù del nord.
+[Character(name="avg_4023_rfalcn_1")]
+[name="Kestrel"]Non ho niente con cui ringraziarvi, solo queste tecniche di estrazione messe insieme da chi è venuto prima di me.
+[name="Kestrel"]Prendetele, dateci un'occhiata.
+[decision(option1="Hai pensato a dove andrai, poi?", value1="1.1")]
+[predicate(references="1.1")]
+[Character(name="avg_4023_rfalcn_1")]
+[name="Kestrel"]Non lo so. Ma se volete, posso venire al vostro accampamento a dare una mano.
+[decision(option1="Sei sempre la benvenuta.", value1="2.1")]
+[predicate(references="2.1")]

@@ -1,0 +1,229 @@
+[Background(image="47_g30_oasis2", screenadapt="coverall", fadetime=1)]
+[PlayMusic(key="m_sys_sandbox_1_loop", volume=0.6)]
+[Character(name="avg_416_zumama_1")]
+[name="Eunectes"]Eccoci finalmente in questo leggendario “posto di sogno”.
+[name="Eunectes"]Visto che il nostro lavoro principale è un po' particolare, oltre al normale accampamento abbiamo sgomberato un altro spiazzo. D'ora in poi, oltre ad accogliere gli ospiti…
+[name="Eunectes"]…qui faremo anche la distribuzione dei materiali, il potenziamento delle attrezzature e la gestione del magazzino… Per qualsiasi cosa ti serva, vieni pure a cercarmi qui quando vuoi.
+[Character(name="avg_402_tuye_1")]
+[name="Tuye"]Visto che Zumama ha scelto di mandare avanti l'accampamento da qui, all'esplorazione dei dintorni e alla raccolta delle risorse ci penso io.
+[name="Tuye"]Il camper è stato rimesso a posto, e ora può affrontare terreni più difficili. Basta fare il pieno di carburante, e domattina presto sono pronta a partire.
+[decision(option1="Già si parte?", value1="1.1")]
+[predicate(references="1.1")]
+[Character(name="avg_416_zumama_1")]
+[name="Eunectes"]Non c'è altro da fare. Per strada abbiamo perso troppo tempo, e le scorte in magazzino sono agli sgoccioli.
+[Character(name="avg_402_tuye_1")]
+[name="Tuye"]Qualche tempo fa ho fatto un primo giro nella giungla di Rabum-Arakeeshtu, a ovest dell'accampamento, e secondo le informazioni lì dentro di risorse ce ne sono parecchie.
+[name="Tuye"]Stavolta ci spingeremo più in profondità, per vedere se riusciamo a riportare i materiali che ci servono con urgenza.
+[Character(name="avg_416_zumama_1")]
+[name="Eunectes"]Ah, già: questa mappa è per voi. Se volete tagliare legname all'altezza dei nostri standard di costruzione, vi servirà.
+[name="Eunectes"]Ho fatto una fatica del diavolo per procurarmela, guai a voi se la perdete.
+[decision(option1="Grazie.", value1="2.1")]
+[predicate(references="2.1")]
+[Dialog](Hai ottenuto la Mappa dei boschi di Arsalan. Ora puoi raccogliere legname.)
+[decision(option1="Stasera andiamo tutti a riposare presto.", value1="3.1")]
+[predicate(references="3.1")]
+[decision(option1="Domani ci sarà un sacco da fare.", value1="4.1")]
+[predicate(references="4.1")]
+[predicate]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[Background(image="bg_jungle_1", screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(name="avg_npc_803_1")]
+[name="Referente"]Chi l'avrebbe mai detto di trovare altri viaggiatori in questa foresta! Salve a tutti~
+[Character(name="avg_402_tuye_1")]
+[name="Tuye"]E tu chi saresti? Che ci fai qui?
+[Character(name="avg_npc_803_1")]
+[name="Referente"]Permettetemi di presentarmi: sono un umile dipendente delle Industrie Valle del Sole, e ho percorso mille miglia per portarvi i prodotti della nostra azienda.
+[name="Referente"]Passate, guardate, non ve ne pentirete! Qualità eccellente, prezzi convenienti e, soprattutto, un'assistenza post-vendita senza pensieri!
+[name="Referente"]Se un cliente ha bisogno di noi, andiamo da lui anche in capo al mondo.
+[decision(option1="Che ne dici di uscire dal pantano, prima?", value1="1.1")]
+[predicate(references="1.1")]
+[decision(option1="Mi sa che stai sprofondando piano piano.", value1="2.1")]
+[predicate(references="2.1")]
+[Character(name="avg_npc_803_1")]
+[name="Referente"]Oh, non c'è problema, ne esco da solo. S-solo che… sapete se c'è un posto qui vicino dove potermi fermare a riposare?
+[decision(option1="A nord c'è il nostro accampamento.", value1="3.1")]
+[predicate(references="3.1")]
+[decision(option1="Ma a noi cosa ne viene?", value1="4.1")]
+[predicate(references="4.1")]
+[Character(name="avg_npc_803_1")]
+[name="Referente"]Voi fate un favore a me e io ne faccio uno a voi. Fidatevi, non ci rimetterete di certo.
+[name="Referente"]Ah, un consiglio da amico: qui vicino c'è una cava dove si può recuperare un po' di pietra. Potreste tentare la fortuna lì.
+[decision(option1="Grazie, signor referente.", value1="5.1")]
+[predicate(references="5.1")]
+[decision(option1="Ci vediamo all'accampamento, allora.", value1="6.1")]
+[predicate(references="6.1")]
+[Character(name="avg_npc_803_1")]
+[name="Referente"]Ehi, finalmente eccovi qui, i nostri grandi clienti di Rhodes Island! Ne è valsa la pena di piantonare questo posto per tanti giorni.
+[predicate]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[Background(image="bg_jungleentrance", screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(name="avg_402_tuye_1")]
+[name="Tuye"]Il capotribù aveva ragione: le truppe dell'emiro sono arrivate persino in questa foresta, e hanno occupato la cava.
+[Character]
+[name="Soldato dell'emiro"]Levatevi dai piedi, non intralciate il nostro lavoro!
+[name="Soldato dell'emiro"]Fate un altro passo e ci rimettete la testa!
+[Character(name="avg_402_tuye_1")]
+[name="Tuye"]Non abbiamo cattive intenzioni, ma ci state sbarrando l'unica strada che possiamo prendere.
+[name="Tuye"]Potreste lasciarci passare, signori?
+[Character]
+[name="Soldato dell'emiro"]Hmph… Io ve l'avevo detto. Visto che siete così testardi, non ci resta che catturarvi tutti e mettervi ai lavori forzati.
+[name="Soldato dell'emiro"]Chissà che cosa vi ha portato qui, poi.
+[name="Soldato dell'emiro"]E se siete qui per rubarci il tesoro, a maggior ragione non possiamo lasciarvi andare.
+[predicate]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[name="Soldato dell'emiro"]Vi avevo avvertito! Non avete idea di chi state sfidando!
+[decision(option1="Le stelle in cielo, l'emiro in terra.", value1="1.1", option2="E di quale stellina staremmo parlando?", value2="1.2")]
+[predicate(references="1.1")]
+[Character]
+[name="Soldato dell'emiro"]…Pagherete per aver offeso l'emiro. Il nostro esercito raderà al suolo le vostre case.
+[name="Soldato dell'emiro"]Aspettate e vedrete: diventerete nostri schiavi e patirete i lavori forzati nelle nostre miniere.
+[Character(name="avg_402_tuye_1")]
+[name="Tuye"]Le miniere…
+[name="Tuye"]Dobbiamo trovare il modo di fermarli, o ci porteranno sempre più gente.
+[decision(option1="Adesso ce li siamo fatti nemici.", value1="2.1")]
+[predicate(references="2.1")]
+[decision(option1="Mandiamo notizia all'accampamento.", value1="3.1")]
+[predicate(references="3.1")]
+[decision(option1="Bisogna prepararsi per tempo.", value1="4.1")]
+[predicate(references="4.1")]
+[Character(name="avg_402_tuye_1")]
+[name="Tuye"]Guarda cosa ho trovato tra la roba che si sono lasciati dietro: un avviso di taglia. A quanto pare stanno dando la caccia a qualcuno che si occupa di archeologia.
+[decision(option1="Archeologia? Da queste parti?", value1="5.1")]
+[predicate(references="5.1")]
+[decision(option1="Vuoi dire che le voci sul tesoro sono vere?", value1="6.1")]
+[predicate(references="6.1")]
+[Character(name="avg_402_tuye_1")]
+[name="Tuye"]Pur di trovare il tesoro, quei soldati hanno rivoltato quasi ogni palmo di terra di questa zona.
+[name="Tuye"]Il tesoro… Forse è la chiave per cacciare le truppe dell'emiro. Se ne avremo l'occasione, dovremo rintracciare questa persona.
+[name="Tuye"]Aspetta, c'è una buona notizia: si sono lasciati dietro anche una mappa per l'estrazione della pietra. Possiamo metterci a cavare pietra.
+[Dialog](Hai ottenuto la Mappa delle cave di pietra di Arsalan. Ora puoi estrarre pietra.)
+[predicate(references="1.2")]
+[Character]
+[name="Soldato dell'emiro"]…Pagherete per aver offeso l'emiro. Il nostro esercito raderà al suolo le vostre case.
+[name="Soldato dell'emiro"]Aspettate e vedrete: diventerete nostri schiavi e patirete i lavori forzati nelle nostre miniere.
+[Character(name="avg_402_tuye_1")]
+[name="Tuye"]Le miniere…
+[name="Tuye"]Dobbiamo trovare il modo di fermarli, o ci porteranno sempre più gente.
+[decision(option1="Adesso ce li siamo fatti nemici.", value1="8.1")]
+[predicate(references="8.1")]
+[decision(option1="Mandiamo notizia all'accampamento.", value1="9.1")]
+[predicate(references="9.1")]
+[decision(option1="Bisogna prepararsi per tempo.", value1="10.1")]
+[predicate(references="10.1")]
+[Character(name="avg_402_tuye_1")]
+[name="Tuye"]Guarda cosa ho trovato tra la roba che si sono lasciati dietro: un avviso di taglia. A quanto pare stanno dando la caccia a qualcuno che si occupa di archeologia.
+[decision(option1="Archeologia? Da queste parti?", value1="11.1")]
+[predicate(references="11.1")]
+[decision(option1="Vuoi dire che le voci sul tesoro sono vere?", value1="12.1")]
+[predicate(references="12.1")]
+[Character(name="avg_402_tuye_1")]
+[name="Tuye"]Pur di trovare il tesoro, quei soldati hanno rivoltato quasi ogni palmo di terra di questa zona.
+[name="Tuye"]Il tesoro… Forse è la chiave per cacciare le truppe dell'emiro. Se ne avremo l'occasione, dovremo rintracciare questa persona.
+[name="Tuye"]Aspetta, c'è una buona notizia: si sono lasciati dietro anche una mappa per l'estrazione della pietra. Possiamo metterci a cavare pietra.
+[Dialog](Hai ottenuto la Mappa delle cave di pietra di Arsalan. Ora puoi estrarre pietra.)
+[predicate]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[Background(image="bg_desert_3", screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(name="avg_4023_rfalcn_1")]
+[name="？？？"]…
+[decision(option1="Signora, tutto bene?", value1="1.1")]
+[predicate(references="1.1")]
+[decision(option1="(Darle un po' di cibo)", value1="2.1", option2="(Darle un po' d'acqua dolce)", value2="2.2")]
+[predicate(references="2.1")]
+[Character(name="avg_4023_rfalcn_1")]
+[name="？？？"]Grazie… Sono bloccata qui da giorni, sfinita e affamata.
+[decision(option1="Come possiamo chiamarti?", value1="3.1")]
+[predicate(references="3.1")]
+[Character(name="avg_4023_rfalcn_1")]
+[name="？？？"]Il mio vero nome… è rimasto sepolto nel passato da un pezzo… Chiamatemi col mio soprannome: Kestrel.
+[name="Kestrel"]Andatevene, presto. Non voglio trascinarvi nei miei guai.
+[name="Kestrel"]Sono scappata dalle miniere del sud, e ho un sacco di gente alle calcagna.
+[Character]
+[name="Sorvegliante della cava"]Ti abbiamo inseguita a lungo, ma alla fine ti abbiamo presa. Hmph, per colpa tua abbiamo perso un sacco di uomini, donna: oggi non te ne andrai di qui viva.
+[Character(name="avg_4023_rfalcn_1")]
+[name="Kestrel"]Hmph, i minatori morti in modo orribile per mano vostra nelle miniere non si contano. Anche se oggi dovessi morire qui, portarmi dietro qualcuno di voi sarebbe comunque un buon affare.
+[Character(name="avg_402_tuye_1")]
+[name="Tuye"]La aiutiamo?
+[decision(option1="Certo che la aiutiamo.", value1="4.1", option2="La cosa più importante è metterla al sicuro.", value2="4.2")]
+[predicate(references="4.1")]
+[Character(name="avg_402_tuye_1")]
+[name="Tuye"]Allora andiamo!
+[predicate(references="4.2")]
+[Character]
+[name="Sorvegliante della cava"]Hmph, se aiutate questa donna, non pensate di scappare nemmeno voi.
+[predicate(references="2.2")]
+[Character(name="avg_4023_rfalcn_1")]
+[name="？？？"]Grazie… Sono bloccata qui da giorni, sfinita e affamata.
+[decision(option1="Come possiamo chiamarti?", value1="5.1")]
+[predicate(references="5.1")]
+[Character(name="avg_4023_rfalcn_1")]
+[name="？？？"]Il mio vero nome… è rimasto sepolto nel passato da un pezzo… Chiamatemi col mio soprannome: Kestrel.
+[name="Kestrel"]Andatevene, presto. Non voglio trascinarvi nei miei guai.
+[name="Kestrel"]Sono scappata dalle miniere del sud, e ho un sacco di gente alle calcagna.
+[Character]
+[name="Sorvegliante della cava"]Ti abbiamo inseguita a lungo, ma alla fine ti abbiamo presa. Hmph, per colpa tua abbiamo perso un sacco di uomini, donna: oggi non te ne andrai di qui viva.
+[Character(name="avg_4023_rfalcn_1")]
+[name="Kestrel"]Hmph, i minatori morti in modo orribile per mano vostra nelle miniere non si contano. Anche se oggi dovessi morire qui, portarmi dietro qualcuno di voi sarebbe comunque un buon affare.
+[Character(name="avg_402_tuye_1")]
+[name="Tuye"]La aiutiamo?
+[decision(option1="Certo che la aiutiamo.", value1="6.1", option2="La cosa più importante è metterla al sicuro.", value2="6.2")]
+[predicate(references="6.1")]
+[Character(name="avg_402_tuye_1")]
+[name="Tuye"]Allora andiamo!
+[predicate(references="6.2")]
+[Character]
+[name="Sorvegliante della cava"]Hmph, se aiutate questa donna, non pensate di scappare nemmeno voi.
+[predicate]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(name="avg_4023_rfalcn_1")]
+[name="Kestrel"]Grazie per l'aiuto. Pare che la loro caccia finisca qui.
+[decision(option1="Se non sai dove andare…", value1="1.1")]
+[predicate(references="1.1")]
+[decision(option1="…puoi venire al nostro accampamento.", value1="2.1")]
+[predicate(references="2.1")]
+[Character(name="avg_4023_rfalcn_1")]
+[name="Kestrel"]No, devo tornare alle miniere del sud. Laggiù c'è ancora tanta gente costretta ai lavori forzati e alle torture: devo tornare a salvarli.
+[decision(option1="Non è una scelta saggia.", value1="3.1", option2="Rischi di lasciarci la pelle.", value2="3.2")]
+[predicate(references="3.1")]
+[Character(name="avg_4023_rfalcn_1")]
+[name="Kestrel"]Sono una schiava e una guerriera: la mia vita non mi appartiene più da tempo. Se resterò viva, verrò di sicuro a ripagarvi del vostro aiuto.
+[Character(name="avg_402_tuye_1")]
+[name="Tuye"]E se la aiutassimo? Tanto con le truppe dell'emiro ormai è guerra aperta.
+[decision(option1="Va troppo veloce, intanto seguiamola.", value1="4.1")]
+[predicate(references="4.1")]
+[predicate(references="3.2")]
+[Character(name="avg_4023_rfalcn_1")]
+[name="Kestrel"]Sono una schiava e una guerriera: la mia vita non mi appartiene più da tempo. Se resterò viva, verrò di sicuro a ripagarvi del vostro aiuto.
+[Character(name="avg_402_tuye_1")]
+[name="Tuye"]E se la aiutassimo? Tanto con le truppe dell'emiro ormai è guerra aperta.
+[decision(option1="Va troppo veloce, intanto seguiamola.", value1="5.1")]
+[predicate(references="5.1")]
+[predicate]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[Background(image="47_g30_oasis2", screenadapt="coverall")]
+[PlayMusic(intro="$ponder_intro", key="$ponder_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(name="avg_416_zumama_1")]
+[name="Eunectes"]Abbiamo appena ricevuto un messaggio urgente dai nostri esploratori.
+[name="Eunectes"]Vi ricordate le truppe dell'emiro che avete incontrato nella foresta? Stanno per piombarci addosso.
+[decision(option1="Niente mosse avventate.", value1="1.1", option2="<color=#d8d769>D'accordo, rientriamo subito.</color>", value2="1.2")]
+[predicate(references="1.1")]
+[predicate(references="1.2")]

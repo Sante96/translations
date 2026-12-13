@@ -1,0 +1,202 @@
+[Background(image="47_g30_oasis2", screenadapt="coverall", fadetime=1)]
+[PlayMusic(key="m_sys_sandbox_1_loop", volume=0.6)]
+[Character(name="avg_npc_074")]
+[name="Gran Sacerdote"]Aaaaaaah—! Il mio sedere—!
+[name="Gran Sacerdote"]Scotta, scotta—!
+[decision(option1="Nonno, tutto bene?", value1="1.1")]
+[predicate(references="1.1")]
+[Character(name="avg_416_zumama_1")]
+[name="Eunectes"]Non preoccuparti, sta benissimo.
+[Character(name="avg_npc_074")]
+[name="Gran Sacerdote"]Ehi, cos'è quel tono indifferente? Mi si sono bruciacchiate le piume più belle del sedere!
+[Character(name="avg_416_zumama_1")]
+[name="Eunectes"]Beh, non ricrescono?
+[Character(name="avg_npc_074")]
+[name="Gran Sacerdote"]Ragazzina, mi fai proprio arrabbiare! Gli esperimenti che restano te li fai da sola! E non venirmi più a cercare!
+[Character(name="avg_416_zumama_1")]
+[name="Eunectes"]Uff, e adesso che si fa? Perché si è messo a fare i capricci così all'improvviso?
+[name="Eunectes"]Non era mai successo prima.
+[decision(option1="Che ne dici di andare subito a rabbonire il nonnetto?", value1="2.1")]
+[predicate(references="2.1")]
+[Character(name="avg_416_zumama_1")]
+[name="Eunectes"]Quando avrò finito con questa roba, magari. Adesso ho davvero troppe cose da fare.
+[name="Eunectes"]Puoi andare tu a vedere come sta, intanto? Magari… portandogli qualcosa da mangiare?
+[decision(option1="Anche questa sembra una bella seccatura…", value1="3.1")]
+[predicate(references="3.1")]
+[Character(name="avg_416_zumama_1")]
+[name="Eunectes"]Guarda, ha lasciato anche un libretto: “Cento piccoli trucchi per cucinare ad Arsalan”!
+[decision(option1="E questa roba servirà davvero a qualcosa?", value1="4.1")]
+[predicate(references="4.1")]
+[Character(name="avg_416_zumama_1")]
+[name="Eunectes"]Facciamo il <color=#d8d769>riso con granchio sminuzzato</color>.
+[decision(option1="Buona idea.", value1="5.1")]
+[predicate(references="5.1")]
+[predicate]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(name="avg_npc_074")]
+[name="Gran Sacerdote"]È stata quella ragazzina di Eunectes a mandarti da me?
+[decision(option1="Sì, mi ha fatto portare il <color=#d8d769>riso con granchio sminuzzato</color>.", value1="1.1", option2="Calma, aspetta…", value2="1.2")]
+[predicate(references="1.1")]
+[Character(name="avg_npc_074")]
+[name="Gran Sacerdote"]Se il cibo che mi hai portato non mi soddisfa, non la perdonerò tanto facilmente.
+[name="Gran Sacerdote"]Fammi assaggiare…
+[name="Gran Sacerdote"]Cosa?! Quella ragazzina pensa di liquidarmi con questo? Se lo scorda!
+[name="Gran Sacerdote"]Mettici un po' d'impegno e preparami qualcos'altro!
+[predicate(references="1.2")]
+[predicate]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(name="avg_402_tuye_1")]
+[name="Tuye"]È da giorni che ti vedo in pena per il litigio tra il Gran Sacerdote ed Eunectes. Forse posso darti una mano.
+[name="Tuye"]Conosco un piatto che al Gran Sacerdote rimetterà di sicuro il buonumore, e gli farà fare pace con la signorina Eunectes.
+[decision(option1="Dimmi, ti prego.", value1="1.1")]
+[predicate(references="1.1")]
+[Character(name="avg_402_tuye_1")]
+[name="Tuye"]Solo che la preparazione è parecchio complicata: ci vogliono giorni di cottura attenta per tirare fuori quel sapore così unico e ricco di sfumature.
+[name="Tuye"]In altre parole, per farlo ci vuole un sacco di impegno. Si chiama <color=#d8d769>zuppa densa ripassata a pressione</color>.
+[decision(option1="Non importa, è proprio quello che mi serve.", value1="2.1")]
+[predicate(references="2.1")]
+[predicate]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(name="avg_npc_074")]
+[name="Gran Sacerdote"]Che c'è, ti ha mandato di nuovo quella ragazzina di Eunectes?
+[decision(option1="<color=#d8d769>Zuppa densa ripassata a pressione</color>, vuoi assaggiarla?", value1="1.1", option2="No, passavo di qui per caso.", value2="1.2")]
+[predicate(references="1.1")]
+[Character(name="avg_npc_074")]
+[name="Gran Sacerdote"]Davvero? Fammi assaggiare… mmh…
+[decision(option1="Com'è?", value1="2.1")]
+[predicate(references="2.1")]
+[Character(name="avg_npc_074")]
+[name="Gran Sacerdote"]Questo piatto l'hai fatto tu?
+[decision(option1="Sì.", value1="3.1")]
+[predicate(references="3.1")]
+[Character(name="avg_npc_074")]
+[name="Gran Sacerdote"]Così così. Non mi soddisfa ancora.
+[decision(option1="Ma se hai leccato pure il piatto…", value1="4.1")]
+[predicate(references="4.1")]
+[Character(name="avg_npc_074")]
+[name="Gran Sacerdote"]Ho detto che non mi soddisfa, e non mi soddisfa! Cos'avete voi giovani d'oggi?! Non capite niente di quello che provo!
+[name="Gran Sacerdote"]Portami un altro piatto!
+[predicate(references="1.2")]
+[predicate]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(name="avg_npc_803_1")]
+[name="Referente"]La vedo parecchio giù di morale, ultimamente: qualcosa la preoccupa?
+[name="Referente"]Perché non me ne parla? Sono sicuro di poterla aiutare a risolvere i suoi problemi.
+[decision(option1="Che piatto potrebbe accontentare il Gran Sacerdote?", value1="1.1")]
+[predicate(references="1.1")]
+[Character(name="avg_npc_803_1")]
+[name="Referente"]In effetti, in questi giorni il nonnetto sembra piuttosto di cattivo umore…
+[decision(option1="Hai qualche idea?", value1="2.1")]
+[predicate(references="2.1")]
+[Character(name="avg_npc_803_1")]
+[name="Referente"]Visto che il Gran Sacerdote ha vissuto tanti anni nella foresta pluviale, forse preferisce i piatti poco elaborati, che conservano il sapore genuino degli ingredienti.
+[name="Referente"]Per esempio, il <color=#d8d769>granchio crudo a fettine</color>?
+[decision(option1="Grazie, mi è venuta un'idea!", value1="3.1")]
+[predicate(references="3.1")]
+[predicate]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(name="avg_npc_074")]
+[name="Gran Sacerdote"]Perché… non viene ancora… quella ragazzina… a cercarmi…
+[decision(option1="Nonno, cosa stai borbottando?", value1="1.1")]
+[predicate(references="1.1")]
+[Character(name="avg_npc_074")]
+[name="Gran Sacerdote"]Ah! Mi hai fatto prendere un colpo! Cosa vuoi? Ti ha mandato Eunectes?
+[decision(option1="Stavolta ho portato il <color=#d8d769>granchio crudo a fettine</color>.", value1="2.1", option2="No, passavo di qui per caso.", value2="2.2")]
+[predicate(references="2.1")]
+[decision(option1="Spero che ti piaccia.", value1="3.1")]
+[predicate(references="3.1")]
+[Character(name="avg_npc_074")]
+[name="Gran Sacerdote"]Questa carne… è cotta?
+[decision(option1="Ho lasciato apposta un po' del sapore naturale.", value1="4.1")]
+[predicate(references="4.1")]
+[Character(name="avg_npc_074")]
+[name="Gran Sacerdote"]Ah… assaggio… mmh…
+[decision(option1="Allora?", value1="5.1")]
+[predicate(references="5.1")]
+[Character(name="avg_npc_074")]
+[name="Gran Sacerdote"]Meglio dell'altra volta, ma non mi soddisfa ancora.
+[decision(option1="Ma se mentre mangiavi sorridevi!", value1="6.1")]
+[predicate(references="6.1")]
+[Character(name="avg_npc_074")]
+[name="Gran Sacerdote"]E chi dice che se sorrido vuol dire che è buono?
+[name="Gran Sacerdote"]Hmph, ho detto che non mi soddisfa, e non mi soddisfa! Finché non ti viene un'idea migliore, non disturbarmi più!
+[predicate(references="2.2")]
+[predicate]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(name="avg_416_zumama_1")]
+[name="Eunectes"]Finalmente ho finito! Dopo tutti questi giorni di lavoro mi sento le ossa a pezzi.
+[decision(option1="Signorina Eunectes, aiutami, presto!", value1="1.1")]
+[predicate(references="1.1")]
+[decision(option1="Ma insomma, cosa gli piace mangiare, al Gran Sacerdote?", value1="2.1")]
+[predicate(references="2.1")]
+[Character(name="avg_416_zumama_1")]
+[name="Eunectes"]Cosa? È ancora arrabbiato?
+[decision(option1="Sì, così arrabbiato che continua a perdere piume.", value1="3.1")]
+[predicate(references="3.1")]
+[Character(name="avg_416_zumama_1")]
+[name="Eunectes"]Lascia fare a me, so cosa serve per prenderlo per la gola.
+[name="Eunectes"]Però devo preparare delle spezie speciali. Intanto potresti preparare tu una <color=#d8d769>zuppa densa ripassata a pressione</color>?
+[decision(option1="Questa l'ho già fatta, in effetti.", value1="4.1", option2="Andarsene.", value2="4.2")]
+[predicate(references="4.1")]
+[Character(name="avg_416_zumama_1")]
+[name="Eunectes"]Grazie dell'aiuto: alla fine avrai quello che ti serve.
+[predicate(references="4.2")]
+[predicate]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(name="avg_416_zumama_1")]
+[name="Eunectes"](Rumore di ingredienti tagliati) (Rumore di pentole e padelle)
+[name="Eunectes"]Eccolo qui!
+[name="Eunectes"]Basta spolverarci sopra questa polverina alla fine, e qualunque piatto tu faccia, il Gran Sacerdote ne sarà contento.
+[decision(option1="Che meraviglia.", value1="1.1")]
+[predicate(references="1.1")]
+[predicate]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(name="avg_npc_074")]
+[name="Gran Sacerdote"]Cos'hai portato stavolta?
+[decision(option1="Ti garantisco che è buonissima.", value1="1.1", option2="No, passavo di qui per caso.", value2="1.2")]
+[predicate(references="1.1")]
+[Dialog](Hai consegnato la Zuppa densa ripassata a pressione “Eunectes”)
+[Character(name="avg_npc_074")]
+[name="Gran Sacerdote"]Hmph, figuriamoci…
+[name="Gran Sacerdote"]Mmh…?
+[name="Gran Sacerdote"]Eh…?
+[name="Gran Sacerdote"]Sss…
+[decision(option1="Cos'è quella faccia?", value1="2.1")]
+[predicate(references="2.1")]
+[Character(name="avg_npc_074")]
+[name="Gran Sacerdote"]Questa non l'hai fatta tu, eh? È diversa dall'altra volta!
+[decision(option1="Esatto, grazie alla signorina Eunectes.", value1="3.1")]
+[predicate(references="3.1")]
+[decision(option1="Si è occupata lei del passaggio più importante.", value1="4.1")]
+[predicate(references="4.1")]
+[Character(name="avg_npc_074")]
+[name="Gran Sacerdote"]Mmh… niente male. Credevo che quella ragazzina si fosse già scordata di me.
+[decision(option1="Allora, questo piatto ti soddisfa?", value1="5.1")]
+[predicate(references="5.1")]
+[Character(name="avg_npc_074")]
+[name="Gran Sacerdote"]A te non lo dico. Che venga a chiedermelo lei.
+[predicate(references="1.2")]

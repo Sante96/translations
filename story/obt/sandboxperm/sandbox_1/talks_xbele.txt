@@ -1,0 +1,76 @@
+[Background(image="bg_jungleentrance", screenadapt="coverall", fadetime=1)]
+[PlayMusic(key="m_sys_sandbox_1_loop", volume=0.6)]
+[Character]
+[Dialog]Salutato Passenger, tu e gli altri seguite la guida nel cuore dell'oasi. L'aria è umida e afosa, e gli insetti non danno tregua. Dopo un'intera giornata di cammino, non vedete l'ora di trovare un posto dove accamparvi e riposare.
+[Dialog]Evitate il fiume impetuoso e trovate uno specchio d'acqua tranquillo. Dopo una notte di riposo sulle sue rive, recuperate le forze e ripartite. A metà del pendio, Tuye ti dà un colpetto sulla spalla e ti fa cenno di voltarti.
+[Dialog]Solo allora ti accorgi che, vista dall'alto, la pozza accanto a cui avete dormito ha una forma stranissima, proprio come un'enorme impronta.
+[Decision(option1="Proseguire il cammino.", value1="e0.1")]
+[predicate(references="e0.1")]
+[Dialog]Forse più avanti ci aspettano altri indizi.
+[predicate]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(name="avg_402_tuye_1")]
+[name="Tuye"]È un'allucinazione? Quel colosso… se n'è a-andato via da solo?
+[name="Tuye"]…Ho il cervello in pappa.
+[decision(option1="È inquietante, ma si sta muovendo davvero.", value1="1.1")]
+[predicate(references="1.1")]
+[Character(name="avg_402_tuye_1")]
+[name="Tuye"]Qualcuno lo sta controllando con le Arti dell'Originium? È così che l'hanno rubato?
+[decision(option1="Seguiamo le sue impronte.", value1="2.1")]
+[predicate(references="2.1")]
+[predicate]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[Background(image="57_g1_saltdesert_d", screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(name="char_472_pasngr_n_1")]
+[name="Passenger"]Non pensavo che ci saremmo rivisti. Come ha fatto ad arrivare fin qui?
+[decision(option1="Stiamo inseguendo uno strano colosso.", value1="1.1")]
+[predicate(references="1.1")]
+[Character(name="char_472_pasngr_n_1")]
+[name="Passenger"]Intende il colosso che è scappato di casa?
+[decision(option1="Sì. E tu?", value1="2.1")]
+[predicate(references="2.1")]
+[Character(name="char_472_pasngr_n_1")]
+[name="Passenger"]Va tutto sorprendentemente liscio: sono molto vicino alla meta. Vicino quanto lei.
+[name="Passenger"]Guardi: una scena così serena e bella… non ho proprio il cuore di disturbarla.
+[decision(option1="Sembra… davvero felice?", value1="3.1")]
+[predicate(references="3.1")]
+[predicate]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(name="avg_402_tuye_1")]
+[name="Tuye"]Questa statua ha fatto la guardia al tempio per un'infinità di anni. Finalmente aveva una “vita” tutta sua, poteva cominciare un viaggio in libertà, e alla fine l'abbiamo fermata noi.
+[decision(option1="Fa davvero tristezza.", value1="1.1")]
+[predicate(references="1.1")]
+[decision(option1="Signor Passenger, com'è andata l'ispezione?", value1="2.1")]
+[predicate(references="2.1")]
+[Character(name="char_472_pasngr_n_1")]
+[name="Passenger"]Più o meno come mi aspettavo: il prototipo di questa unità di propulsione era proprio dentro di lui.
+[decision(option1="È questa l'origine di tutto?", value1="3.1")]
+[predicate(references="3.1")]
+[Character(name="char_472_pasngr_n_1")]
+[name="Passenger"]Sì.
+[name="Passenger"]Grazie per l'aiuto. Questa è la mia cassetta degli attrezzi personale: di solito non la presto a nessuno, ma credo che più avanti le sarà utile.
+[decision(option1="Grazie.", value1="4.1")]
+[predicate(references="4.1")]
+[Character(name="char_472_pasngr_n_1")]
+[name="Passenger"]Credevo che le opere del mio maestro fossero andate perdute nei conflitti di allora. Non avrei mai pensato di ritrovarne una, per uno strano scherzo del destino, dentro un antico colosso in mezzo a un'oasi.
+[decision(option1="Porterai via questo macchinario?", value1="5.1")]
+[predicate(references="5.1")]
+[Character(name="char_472_pasngr_n_1")]
+[name="Passenger"]Certo, è lo scopo del mio viaggio.
+[name="Passenger"]…C'è ancora la firma del maestro…
+[decision(option1="Signor Passenger?", value1="6.1")]
+[predicate(references="6.1")]
+[Character(name="char_472_pasngr_n_1")]
+[name="Passenger"]Niente. Mi è solo venuto in mente che forse tra me e questo colosso non c'è poi molta differenza.
+[name="Passenger"]Andiamo avanti senza sapere perché, e seguendo le tracce lasciate da uno stesso nome continuiamo a vagare senza meta per questa terra.
+[name="Passenger"]…
+[name="Passenger"]La prego, vada pure avanti con gli altri. Vorrei… restare ancora un po' qui, con il colosso.
