@@ -1,0 +1,518 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 总集篇 太阳照常升起
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_corridor",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[playMusic(intro="$path_intro", key="$path_loop", volume=0.4)]
+[Decision(options="…miya", values="1")]
+[Predicate(references="1")]
+[Decision(options="Amiya.", values="1")]
+[Predicate(references="1")]
+[Character(name="char_002_amiya_1#6")]
+[name="Amiya"]  Eh? Ah, scusa, Dottore, mi sono distratta senza accorgermene.
+[Decision(options="Non hai una bella cera.", values="1")]
+[Predicate(references="1")]
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]  Ah, sì, c'è una cosa che mi preoccupa un pochino.
+[name="Amiya"]  Dottore, guarda: qui c'è una richiesta di trasferimento interno.
+[name="Amiya"]  La richiedente è Natalya Rostova.
+[name="Amiya"]  Chiede di passare dal reparto logistica alla prima linea.
+[Decision(options="È del Gruppo di autogoverno di Ursus…;……;Ehm, chi era?", values="1;2;3")]
+[Predicate(references="1")]
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]  Sì, è l'unica del Gruppo di autogoverno che lavora al reparto logistica.
+[name="Amiya"]  A quanto pare, per le sue ottime capacità, al reparto logistica è molto stimata.
+[Predicate(references="2")]
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]  Lo sapevo che anche tu ci avresti fatto caso, Dottore. A dire il vero, stavolta nemmeno io ho molta voglia di approvarla.
+[Predicate(references="3")]
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]  I nomi di Ursus sono un po' difficili da ricordare, è normale che tu non te lo ricordi, Dottore.
+[name="Amiya"]  È una dei profughi che abbiamo salvato da Chernobog, e fa parte del Gruppo di autogoverno di Ursus di Zima.
+[name="Amiya"]  Anzi, fra i profughi che abbiamo salvato è l'unica nobile.
+[Predicate(references="1;2;3")]
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]  Te lo ricordi, vero, Dottore? Zima e le altre sono diventate operatrici perché l'hanno chiesto loro.
+[name="Amiya"]  All'inizio ero molto contraria.
+[Decision(options="Dopotutto sono state salvate da poco…;……;Mi fido del tuo giudizio.", values="1;2;3")]
+[Predicate(references="1")]
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]  Sì. Normalmente, anche se fossero state loro a volerlo, avrei convinto la dottoressa Kal'tsit a respingere la richiesta.
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]  Solo che…
+[Predicate(references="2")]
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]  Fanno regolarmente sedute di supporto psicologico, e dai rapporti risulta che, pur portandosi dietro qualche ombra, nel complesso stanno bene.
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]  Solo che…
+[Predicate(references="3")]
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]  Grazie, Dottore.
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]  Però…
+[Predicate(references="1;2;3")]
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]  Non so bene come dirlo.
+[name="Amiya"]  …Dottore, potresti andare a dare un'occhiata alla signorina Natalya?
+[Decision(options="Va bene.;……;Che seccatura.", values="1;2;3")]
+[Predicate(references="1")]
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]  Allora conto su di te, Dottore.
+[Predicate(references="2")]
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]  Dottore, lo so che sarà un po' una seccatura, ma posso chiederlo solo a te.
+[Predicate(references="3")]
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]  Dottore, è una cosa molto importante, niente pigrizia, eh.
+[name="Amiya"]  E poi non devi osservarla con chissà quale serietà: pensalo come un modo per cambiare aria tra un lavoro e l'altro.
+[Predicate(references="1;2;3")]
+[Character(name="char_002_amiya_1#3")]
+[name="Amiya"]  Ah, è già ora della pausa pranzo. Non c'è bisogno di correre, Dottore: vai a trovarla dopo pranzo.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_bridge",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="char_115_headbr_9",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Zima"]  Ehi, Dottore.
+[Decision(options="Ti serve qualcosa?;……;Ehi, Zima.", values="1;2;3")]
+[Predicate(references="1")]
+[Character(name="char_115_headbr_9")]
+[name="Zima"]  Niente, passavi di qua e ho voluto chiamarti, tutto qui.
+[Predicate(references="2")]
+[Character(name="char_115_headbr_9")]
+[name="Zima"]  Ehi, non fare finta di non aver sentito: hai smesso di camminare, l'ho visto.
+[name="Zima"]  Ma tu non hai un sacco di lavoro? Che ci fai qui a gironzolare?
+[Predicate(references="3")]
+[Character(name="char_115_headbr_9")]
+[name="Zima"]  Hai l'aria di non avere niente da fare.
+[Predicate(references="1;2;3")]
+[Character(name="char_115_headbr_9")]
+[name="Zima"]  Io adesso devo partire per una missione, mica ho tempo da perdere a gironzolare come te.
+[Dialog]
+[Character]
+[Character(name="char_148_nearl_1",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Nearl"]  Zima, ti ho detto di non girare a vuoto prima della partenza.
+[Character(name="char_115_headbr_9", name2="char_148_nearl_1",focus=1)]
+[name="Zima"]  …
+[Character(name="char_148_nearl_1")]
+[name="Nearl"]  Buon pomeriggio, Dottore.
+[name="Nearl"]  Su, Zima, torna subito in sala d'attesa, è ora di partire.
+[Character(name="char_115_headbr_9", name2="char_148_nearl_1",focus=1)]
+[name="Zima"]  Hmph, un giorno diventerò caposquadra anch'io e sarò io a darti ordini.
+[name="Zima"]  E anche tu, Dottore: un giorno ti supererò.
+[Character(name="char_115_headbr_9", name2="char_148_nearl_1",focus=2)]
+[name="Nearl"]  Bella grinta, ma riparliamone quando riuscirai a battermi mentre combatto con una mano sola.
+[name="Nearl"]  Quanto al Dottore, mm, ne riparleremo quando riuscirà a battermi al massimo delle mie forze.
+[Character(name="char_115_headbr_9", name2="char_148_nearl_1",focus=1)]
+[name="Zima"]  Tsk.
+[Dialog]
+[Character]
+[PlaySound(key="$d_gen_walk_n")]
+[delay(time=1)]
+[Character(name="char_148_nearl_1")]
+[name="Nearl"]  Oh, Dottore, lei dovrebbe saperlo: ultimamente tocca a me guidare la squadra delle reclute.
+[name="Nearl"]  Allora, se non c'è altro, me ne vado anch'io.
+[Decision(options="Che ne pensi di Zima?", values="1")]
+[Predicate(references="1")]
+[Character(name="char_148_nearl_1")]
+[name="Nearl"]  Mm?
+[name="Nearl"]  Mm… Prima di tutto, come ha appena visto, non accetta la disciplina e non rispetta i superiori.
+[name="Nearl"]  E poi, da combattente, a quell'età spesso non si sa contro cosa si sta combattendo, né per cosa si debba combattere. È normale.
+[name="Nearl"]  Ma in lei questo è particolarmente evidente.
+[name="Nearl"]  È molto smarrita. Non so cosa sia, ma è un pessimo segnale, ed è la cosa su cui d'ora in poi mi concentrerò di più per correggerla.
+[Decision(options="Vuoi dire che sembra solo feroce?;……;Eh, a me piacerebbe tanto andare d'accordo con lei.", values="1;2;3")]
+[Predicate(references="1")]
+[Character(name="char_148_nearl_1")]
+[name="Nearl"]  Esatto. La violenza che mostra è un guscio protettivo.
+[name="Nearl"]  Non oso dire che dietro quel guscio ci sia un cuore fragile, ma almeno posso dire che la sua ferocia, davanti a me, non regge un colpo.
+[Predicate(references="2")]
+[Character(name="char_148_nearl_1")]
+[name="Nearl"]  Non si preoccupi, Dottore, è ancora una ragazzina.
+[name="Nearl"]  Ho sentito che viene da Chernobog. Lì avrà di sicuro dei brutti ricordi, ma ha ancora un futuro.
+[Predicate(references="3")]
+[Character(name="char_148_nearl_1")]
+[name="Nearl"]  Ahah, Dottore, non abbia fretta.
+[name="Nearl"]  Lo sa anche lei: non è che Zima ce l'abbia con lei o chissà cosa.
+[name="Nearl"]  Anzi, si direbbe che attacchi d'istinto proprio le persone a cui è più vicina.
+[Predicate(references="1;2;3")]
+[Character(name="char_148_nearl_1")]
+[name="Nearl"]  Comunque, devo dirlo: questa ragazza non mi dispiace affatto, Dottore.
+[name="Nearl"]  Anzi, mi piace parecchio. Ha una rettitudine pura: anche se è smarrita, quella rettitudine le impedirà di prendere la strada sbagliata.
+[name="Nearl"]  È una cosa molto rara.
+[name="Nearl"]  Ah, è quasi ora di partire. Allora, con permesso.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_canteen",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="char_196_sunbr_1#2",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Gummy"]  Oh, è il Dottore!
+[Decision(options="Buongiorno, Gummy.;……;Oh, è Gummy!", values="1;2;3")]
+[Predicate(references="1")]
+[Character(name="char_196_sunbr_1#2")]
+[name="Gummy"]  Buongiorno, Dottore!
+[Predicate(references="2")]
+[Character(name="char_196_sunbr_1#3")]
+[name="Gummy"]  Non sarà che Gummy è troppo bassa?!
+[name="Gummy"]  Dottore, ehi, riesce a vedere Gummy?
+[Predicate(references="3")]
+[Character(name="char_196_sunbr_1#5")]
+[name="Gummy"]  Oggi il Dottore sembra di buon umore!
+[Predicate(references="1;2;3")]
+[Character(name="char_196_sunbr_1#2")]
+[name="Gummy"]  Il Dottore viene a mangiare in mensa?
+[name="Gummy"]  In questi giorni Gummy non ha missioni, quindi sta dando una mano in cucina.
+[Character(name="char_181_flower_1")]
+[name="Perfumer"]  Gummy, ti ho portato le spezie.
+[Character(name="char_196_sunbr_1#2", name2="char_181_flower_1",focus=1)]
+[name="Gummy"]  Ah, grazie, sorellona Perfumer! Lasciale pure lì!
+[name="Gummy"]  Sorellona Perfumer, mangi in mensa?
+[Character(name="char_196_sunbr_1#2", name2="char_181_flower_1",focus=2)]
+[name="Perfumer"]  Io no, grazie. Sono più abituata a cucinarmi qualcosa da sola nel mio laboratorio.
+[Character(name="char_196_sunbr_1#2", name2="char_181_flower_1",focus=1)]
+[name="Gummy"]  Eh, eh, posso venire a mangiare da te? Anche Gummy vuole imparare dalla sorellona Perfumer come si usano le spezie!
+[Character(name="char_196_sunbr_1#2", name2="char_181_flower_1",focus=2)]
+[name="Perfumer"]  Ehehe, ma certo.
+[Character(name="char_199_yak_1")]
+[name="Matterhorn"]  Gummy, se hai un attimo, vieni a darmi una mano.
+[Character(name="char_196_sunbr_1#5")]
+[name="Gummy"]  Arrivo!
+[Character(name="char_199_yak_1")]
+[name="Matterhorn"]  Hung è fuori in missione e siamo un po' a corto di personale. Questo pentolone lo lascio a te, io non riesco a stare dietro a tutto.
+[Character(name="char_196_sunbr_1#2")]
+[name="Gummy"]  Lascia fare a me, zio Matterhorn! Ah, sorellona Perfumer, passo un'altra volta! E buon appetito anche al Dottore!
+[Character(name="char_181_flower_1")]
+[name="Perfumer"]  D'accordo, quando vuoi.
+[Character]
+[name="Operatore Guardia"]  Oggi si mangia la cucina di Gummy?!
+[name="Operatore della logistica"]  Ahah, oggi è proprio il nostro giorno fortunato!
+[name="Operatore della logistica"]  Porca miseria, ho appena finito di mangiare!
+[name="Operatore Guardia"]  Ahah, allora io faccio il bis!
+[Character(name="char_196_sunbr_1#5")]
+[name="Gummy"]  Non spingete, ce n'è per tutti!
+[Character(name="char_181_flower_1")]
+[name="Perfumer"]  Gummy è proprio una ragazzina piena di energia, vero, Dottore?
+[Decision(options="Proprio così.;……;Proprio così!", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Character(name="char_181_flower_1")]
+[name="Perfumer"]  Una volta si è addormentata nel mio laboratorio e ha parlato nel sonno. Mi ha fatto un po' preoccupare.
+[name="Perfumer"]  Però adesso, vedendo che ha cominciato a sentirsi parte di Rhodes Island, sono un po' più tranquilla.
+[name="Perfumer"]  Forse non si può stare subito meglio, ma pian piano andrà tutto a posto, ne sono sicura.
+[Decision(options="Cosa ha detto nel sonno?;……;Speriamo che sia così.", values="1;2;3")]
+[Predicate(references="1")]
+[Character(name="char_181_flower_1")]
+[name="Perfumer"]  Oh, Dottore, a volte la franchezza non è una buona cosa, sa?
+[name="Perfumer"]  È un segreto che devo custodire per lei. Ma non si preoccupi: non ha bisogno di essere consolata, ha bisogno solo di tempo.
+[Predicate(references="2")]
+[Character(name="char_181_flower_1")]
+[name="Perfumer"]  Le interessa molto, Dottore? Ehehe, si vede proprio che si preoccupa per i suoi operatori.
+[name="Perfumer"]  Ma non tema: se fosse davvero una cosa importante, non la terrei per me.
+[name="Perfumer"]  Ognuno ha i suoi piccoli segreti, no?
+[Predicate(references="3")]
+[Character(name="char_181_flower_1")]
+[name="Perfumer"]  Dottore, non si monti la testa: pensare di doversi prendere cura di tutti non è una bella idea.
+[name="Perfumer"]  Anche tra operatori ci si prende cura l'uno dell'altro.
+[Predicate(references="1;2;3")]
+[Character(name="char_181_flower_1")]
+[name="Perfumer"]  Bene, io torno nel mio studio.
+[name="Perfumer"]  Dottore, se ha bisogno di riposare, passi pure da me quando vuole.
+[Dialog]
+[Character]
+[PlaySound(key="$d_gen_walk_n")]
+[Delay(time=1)]
+[Character(name="char_195_glassb_2",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Istina"]  Buongiorno, Dottore.
+[Decision(options="Buongiorno, Istina.;……;Com'è il menù di oggi, Istina?", values="1;2;3")]
+[Predicate(references="1")]
+[Character(name="char_195_glassb_2")]
+[name="Istina"]  È la prima volta che incontro il Dottore in mensa.
+[Predicate(references="2")]
+[Character(name="char_195_glassb_2")]
+[name="Istina"]  Dottore, sembra che stia riflettendo su qualcosa. Le consiglio di non mettersi a riflettere davanti all'ingresso della mensa.
+[Predicate(references="3")]
+[Character(name="char_195_glassb_2#2")]
+[name="Istina"]  Mmh… il riso è un po' duro, la zuppa mi sembra un po' troppo dolce, ma le pietanze mi piacciono parecchio.
+[Predicate(references="1;2;3")]
+[Character(name="char_195_glassb_2")]
+[name="Istina"]  Allora, Dottore, se non c'è altro, io andrei.
+[name="Istina"]  Nel pomeriggio ho lezione.
+[Decision(options="Lezione?", values="1")]
+[Predicate(references="1")]
+[Character(name="char_195_glassb_2")]
+[name="Istina"]  Sì, la lezione di storia della professoressa Hypatia.
+[name="Istina"]  Dopo averne provate diverse per un po', ho scoperto che la storia come la insegna la professoressa Hypatia è quella che mi aiuta di più.
+[Decision(options="Posso aiutarti io?;……;Anch'io me ne intendo di storia!", values="1;2;3")]
+[Predicate(references="1")]
+[Character(name="char_195_glassb_2")]
+[name="Istina"]  Mmh, no.
+[name="Istina"]  Ah, non è che stia rifiutando. È difficile spiegarglielo, perché non ho le idee molto chiare nemmeno io.
+[Predicate(references="2")]
+[Character(name="char_195_glassb_2")]
+[name="Istina"]  Le lezioni della professoressa sono molto interessanti. Se ha tempo, Dottore, le consiglio di venire ad ascoltarne una.
+[Predicate(references="3")]
+[Character(name="char_195_glassb_2")]
+[name="Istina"]  Mmh, Dottore, se non ricordo male lei ha perso la memoria, giusto?
+[name="Istina"]  Comunque la ringrazio per la gentilezza.
+[Predicate(references="1;2;3")]
+[Character(name="char_195_glassb_2")]
+[name="Istina"]  Diciamo che ho bisogno di qualcuno che mi guidi un po'.
+[name="Istina"]  A dire il vero non so nemmeno se studiare la storia possa davvero aiutarmi.
+[name="Istina"]  Però le esperienze e i pensieri di chi è venuto prima di noi potrebbero darmi qualche spunto.
+[name="Istina"]  Bene, vado a lezione.
+[Decision(options="Sai dov'è Natalya?", values="1")]
+[Predicate(references="1")]
+[Character(name="char_195_glassb_2")]
+[name="Istina"]  Natalya… la sta cercando?
+[name="Istina"]  Gummy mi ha detto che anche lei vuole diventare un'operatrice di prima linea. Non so se la richiesta sia stata approvata, ma per come la conosco, si starà già preparando.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background(image="bg_trainingcom",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[Character(name="char_194_rosali_1",name2="char_197_poca_1",focus=1)]
+[name="Leto"]  Natalya, hai proprio una pessima mira.
+[Character(name="char_194_rosali_1",name2="char_197_poca_1",focus=2)]
+[name="Natalya"]  Rosalind, non montarti la testa, prima o poi ti colpirò.
+[Character(name="char_194_rosali_1",name2="char_197_poca_1",focus=1)]
+[name="Leto"]  Ihih, impossibile, impossibile~
+[name="Leto"]  E poi adesso devi chiamarmi Leto! Operatrice Rosa~
+[Character(name="char_194_rosali_1",name2="char_197_poca_1",focus=2)]
+[name="Natalya"]  D'accordo, operatrice Leto, staremo a vedere.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="char_194_rosali_1",name2="char_197_poca_1",focus=1)]
+[name="Leto"]  Chi te l'ha fatto fare di usare un arnese così grosso?
+[name="Leto"]  È roba che hai trovato a Chernobog, no? Perché non la butti e non ne prendi una più maneggevole?
+[Character(name="char_194_rosali_1",name2="char_197_poca_1",focus=2)]
+[name="Natalya"]  Fiuu, fiuu… È un ricordo.
+[Character(name="char_194_rosali_1",name2="char_197_poca_1",focus=1)]
+[name="Leto"]  Va bene, allora datti da fare.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="char_194_rosali_1",name2="char_197_poca_1",focus=1)]
+[name="Leto"]  Natalya, mi sa che non riesci nemmeno più a muovere un passo. Faresti meglio a riposarti un po'.
+[Character(name="char_194_rosali_1",name2="char_197_poca_1#2",focus=2)]
+[name="Natalya"]  Posso ancora resistere…
+[Character(name="char_197_poca_1#2")]
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Natalya"]  Aah!
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  La tua resistenza non è ancora sufficiente, Natalya.
+[name="Dobermann"]  Essendo di Ursus hai una buona base, ma sei ancora lontana dall'essere pronta a combattere.
+[Character]
+[Dialog]
+[Character(name="char_197_poca_1#2",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Natalya"]  Sss… fiuu… Mi scusi, ci metterò più impegno.
+[Character(name="char_130_doberm_ex",name2="char_197_poca_1#2",focus=1)]
+[name="Dobermann"]  Però la tua forza di volontà è molto più grande di quanto pensassi. Brava.
+[name="Dobermann"]  Se riesci a superare questo ciclo di addestramento, ti farà bene anche se non diventerai un'operatrice.
+[Character(name="char_130_doberm_ex",name2="char_197_poca_1",focus=2)]
+[name="Natalya"]  Grazie per il complimento.
+[Character(name="char_130_doberm_ex",name2="char_197_poca_1",focus=1)]
+[name="Dobermann"]  Mm… mm?
+[name="Dobermann"]  Intanto riposati un po'.
+[Character(name="char_130_doberm_ex",name2="char_197_poca_1",focus=2)]
+[name="Natalya"]  Sissignora!
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  Leto, anche tu intanto vai ad allenarti per conto tuo.
+[Character(name="char_130_doberm_ex",name2="char_194_rosali_1",focus=2)]
+[name="Leto"]  Sissignora~
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  Grace, tienila d'occhio.
+[Character]
+[name="Istruttore Grace"]  Ricevuto.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  Dottore, durante la pausa pranzo dovresti riposarti come si deve. Qui non hai niente da fare.
+[Decision(options="Buon pomeriggio, istruttrice Dobermann.;……;Non posso venire?", values="1;2;3")]
+[Predicate(references="1")]
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  Buon pomeriggio, Dottore.
+[name="Dobermann"]  Se volevi solo salutarmi, allora io torno al lavoro.
+[Predicate(references="2")]
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  Stai cominciando ad avere un po' il portamento di un leader, e devo dire che non è una brutta cosa.
+[Predicate(references="3")]
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  Puoi venire, solo che devo trovare il tempo per starti dietro, e spero che non sia molto.
+[Predicate(references="1;2;3")]
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  Comunque immagino che tu abbia saputo da Amiya che un'altra del gruppetto di Zima vuole fare domanda per diventare operatrice, e che per questo tu sia qui a dare un'occhiata.
+[name="Dobermann"]  Non fare quella faccia sorpresa.
+[name="Dobermann"]  Non è un segreto che Amiya tenga moltissimo a quel gruppo di profughi salvati in Ursus.
+[name="Dobermann"]  Te lo ricordi, no? Zima, Gummy, Istina, Leto—
+[name="Dobermann"]  Va bene, Leto è un caso a parte: quando si tratta di combattere, per lei non c'è molto da preoccuparsi.
+[name="Dobermann"]  Insomma, quando quelle quattro ragazzine hanno fatto domanda, Amiya voleva perfino bocciarle a tutti i costi, solo che a metà strada, chissà perché, ha cambiato idea.
+[name="Dobermann"]  E adesso ne arriva un'altra: sarebbe strano se non se ne preoccupasse…
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="char_194_rosali_1",name2="char_197_poca_1",focus=2)]
+[name="Natalya"]  Fiuu, mi sono riposata abbastanza. Rosalind, allenati ancora un po' con me.
+[Character(name="char_194_rosali_1",name2="char_197_poca_1",focus=1)]
+[name="Leto"]  Eh, sei proprio una tosta.
+[Character(name="char_194_rosali_1",name2="char_197_poca_1",focus=2)]
+[name="Natalya"]  Non sottovalutare la mia determinazione a diventare un'operatrice.
+[Character(name="char_194_rosali_1",name2="char_197_poca_1",focus=1)]
+[name="Leto"]  Va bene, va bene.
+[Character]
+[name="Istruttore Grace"]  Natalya, dovresti riposarti ancora un po'. La cosa più importante nell'allenamento è il recupero: se insisti a testa bassa, finirai solo per distruggerti il fisico.
+[Character(name="char_197_poca_1")]
+[name="Natalya"]  Grazie, istruttore Grace, ma credo di poter resistere ancora un po'…
+[Character]
+[name="Istruttore Grace"]  Eh, non avere paura di Dobermann, anche se sembra tanto severa…
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  Grace, ti sento.
+[Character]
+[name="Istruttore Grace"]  Eh, ehm, insomma, hai capito.
+[Character(name="char_197_poca_1")]
+[name="Natalya"]  Sì, comunque non si preoccupi: quando non ce la farò più, mi riposerò.
+[Character]
+[name="Istruttore Grace"]  Va bene…
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  Che ne pensi di lei?
+[Decision(options="Sembra molto decisa.;……;Ci mette proprio l'anima.", values="1;2;3")]
+[Predicate(references="1")]
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  Ti sembra decisa? Io non credo.
+[name="Dobermann"]  Ho visto tante persone così: stringono i denti solo per potersi permettere di smettere di pensare.
+[Predicate(references="1")]
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  Non ti fa venire in mente quelle tre ragazzine?
+[name="Dobermann"]  Chissà dove lo trovano il coraggio di sfidare a denti stretti il mondo degli adulti, a quell'età.
+[name="Dobermann"]  Eppure sembra proprio che siano pronte.
+[Predicate(references="3")]
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  Sì, ci mette davvero l'anima. A dire la verità, mi ha sorpresa.
+[name="Dobermann"]  Una signorina dell'aristocrazia capace di allenarsi fino allo sfinimento… heh.
+[Predicate(references="1;2;3")]
+[Character(name="char_130_doberm_ex")]
+[name="Dobermann"]  In realtà capisco perché Amiya non voglia mandarle in battaglia.
+[name="Dobermann"]  Dottore, a nessuno fa piacere vedere ragazze così giovani andare in battaglia. Anzi, la ragione d'essere di un soldato come me non è proprio proteggere la loro vita?
+[name="Dobermann"]  Penso sempre che, se finiscono in battaglia, è perché ho mancato al mio dovere.
+[name="Dobermann"]  Ma ho accettato da tempo di non poter aiutare tutti.
+[name="Dobermann"]  Quello che posso fare è insegnare loro a combattere, a proteggersi, perché in futuro si facciano meno male.
+[name="Dobermann"]  Pensaci bene, Dottore: tu cosa puoi fare per loro?
+[Dialog]
+[Character]
+[stopmusic(fadetime=3)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background(image="bg_corridor",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="char_002_amiya_1",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Amiya"]  Dottore, eccoti di nuovo.
+[name="Amiya"]  Allora, Dottore, che ne pensi?
+[playMusic(intro="$warm_intro", key="$warm_loop", volume=0.4)]
+[Decision(options="Amiya, hai visto qualcosa in Zima e nelle altre?", values="1")]
+[Predicate(references="1")]
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]  …Sì, è anche per questo che le seguo con una certa attenzione.
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]  Scusa, Dottore, prima… non ero sicura di doverlo dire a qualcuno.
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]  Dottore, conosci il mio potere: quando una persona prova un'emozione molto intensa rivolta verso di me, io riesco a percepirla.
+[name="Amiya"]  Se non è rivolta a me ma è abbastanza intensa, non la sento in modo molto chiaro, però riesco comunque a percepire qualcosa.
+[name="Amiya"]  E con Zima e le altre, io… è difficile da dire.
+[name="Amiya"]  La loro situazione è un po' diversa.
+[name="Amiya"]  In certi istanti, istanti che per noi sono normalissimi, di tutti i giorni, sento in loro emozioni enormi.
+[name="Amiya"]  Certo, le emozioni di ognuna sono diverse, ma hanno anche qualcosa in comune.
+[name="Amiya"]  Se proprio dovessi dare un nome a quello che sento, credo che sarebbe impotenza.
+[name="Amiya"]  Non sono così tristi, né così addolorate, né così arrabbiate, né così disperate…
+[name="Amiya"]  Non so se sia il modo giusto per descriverlo, ma è come, come se ci fosse un muro invisibile.
+[name="Amiya"]  Di solito quel muro non si vede e non si tocca, ma quando provano ad andare avanti, le blocca e le costringe a restare ferme dove sono.
+[Decision(options="Possiamo fare qualcosa per loro?", values="1")]
+[Predicate(references="1")]
+[Character(name="char_002_amiya_1#6")]
+[name="Amiya"]  No, Dottore.
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]  In questo momento non siamo nella posizione di aiutarle, Dottore.
+[name="Amiya"]  Quando ogni operatore compila il proprio fascicolo, quello che sceglie di dirci è tutto ciò che “possiamo” sapere.
+[name="Amiya"]  Forse ci nascondono qualcosa, ma se è così, abbiamo ancora meno motivi per volerlo scoprire a tutti i costi.
+[name="Amiya"]  Certo, le cose che possono danneggiare Rhodes Island sono un'altra faccenda, ma sono convinta che Zima e le altre non c'entrino niente con cose del genere.
+[name="Amiya"]  E poi…
+[name="Amiya"]  Non credo che un nostro aiuto all'improvviso possa davvero servire a qualcosa.
+[Decision(options="Offrire aiuto di testa propria è solo un modo per sentirsi bene con sé stessi.;……;Potremmo provare a chiederglielo direttamente.", values="1;2;3")]
+[Predicate(references="1")]
+[Character(name="char_002_amiya_1#3")]
+[name="Amiya"]  Sì, la penso anch'io così.
+[Predicate(references="2")]
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]  Forse è solo che ho un po' paura di farlo.
+[Predicate(references="3")]
+[Character(name="char_002_amiya_1#2")]
+[name="Amiya"]  Pff, Dottore, stai di nuovo scherzando.
+[name="Amiya"]  Magari fosse così semplice.
+[Predicate(references="1;2;3")]
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]  Dottore, adesso penso davvero che “ti capisco” non sia una bella frase.
+[name="Amiya"]  Eppure tanti amano dirla, come se, dopo averla detta, avessero fatto il loro dovere di consolare, o come se l'altro dovesse aprirgli il suo cuore.
+[name="Amiya"]  Capire i sentimenti degli altri è davvero difficile, figuriamoci aiutarli.
+[name="Amiya"]  In realtà vale lo stesso per molti altri operatori a bordo.
+[name="Amiya"]  Non abbiamo condiviso con loro certe esperienze, quindi le nostre parole non arrivano fino a loro, e quello che facciamo, anche quando è giusto, non è quello che si aspettano.
+[Decision(options="Per questo allora non hai impedito a Zima e alle altre di diventare operatrici.", values="1")]
+[Predicate(references="1")]
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]  Sì.
+[name="Amiya"]  Dopo aver percepito le loro emozioni, ho cambiato idea.
+[name="Amiya"]  Proteggerle a forza, ai nostri occhi, forse sarebbe stato per il loro bene, e alla fine forse le avrebbe davvero protette.
+[name="Amiya"]  Ma credo che così non sarebbe servito a guarirle.
+[name="Amiya"]  Dottore, non voglio, davvero non voglio dire che il tempo guarisce tutto.
+[name="Amiya"]  Ma non ho altra scelta, non conosco altri modi.
+[name="Amiya"]  Quello che posso fare è solo rispettare la loro scelta e proteggerle a modo mio, a modo di Rhodes Island.
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]  A dire il vero, anche solo pensarla così mi sembra un po' presuntuoso da parte mia…
+[Decision(options="Rhodes Island non è una serra: basta e avanza che tu la pensi così.;……;Allora diventa amica di tutte.", values="1;2;3")]
+[Predicate(references="1")]
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]  Sì, ma vorrei sempre poter fare qualcosa di più.
+[Predicate(references="2")]
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]  Dottore, come curare una persona, o se curarla o no… dal punto di vista fisico è una domanda che ci si pone di rado.
+[name="Amiya"]  Ma quando si tratta di curare la mente, diventa un problema difficile.
+[name="Amiya"]  Per ora, posso dare solo una risposta così vaga.
+[Predicate(references="3")]
+[Character(name="char_002_amiya_1#3")]
+[name="Amiya"]  Sì, hai ragione, Dottore.
+[name="Amiya"]  Lo penso anch'io: se non siamo nella posizione di aiutare qualcuno, quella posizione dobbiamo crearcela.
+[name="Amiya"]  È solo che mi sono un po' scoraggiata.
+[Predicate(references="1;2;3")]
+[Character(name="char_002_amiya_1")]
+[name="Amiya"]  Le medicine servono a calmare il dolore, a curare le ferite, alcune riescono anche a far guarire, ma in ogni caso il dolore e i tormenti sofferti prima non spariscono.
+[name="Amiya"]  Penso sempre che sarebbe bello se Rhodes Island potesse aiutare qualcuno, anche solo pochissime persone, a dimenticare, o almeno a lasciarsi alle spalle le ferite del passato.
+[name="Amiya"]  Lungo questa strada ho capito che, come immaginavo, è davvero difficile.
+[name="Amiya"]  Per riuscirci davvero, sviluppare le medicine è solo il primo passo: dobbiamo fare ancora tantissime cose.
+[Decision(options="Almeno, ci stiamo già provando.", values="1")]
+[Predicate(references="1")]
+[Character(name="char_002_amiya_1#3")]
+[name="Amiya"]  Sì, almeno ci stiamo già provando.
+[Character(name="char_002_amiya_1#2")]
+[name="Amiya"]  Grazie, Dottore.
+[name="Amiya"]  Si trattava di altre persone, eppure sono stata io a farmi consolare e incoraggiare dal Dottore. Mi sento un po' in imbarazzo…
+[name="Amiya"]  Allora, anche stavolta approverò la richiesta della signorina Natalya.
+[Character(name="char_002_amiya_1#3")]
+[name="Amiya"]  Spero che un giorno vorranno aprirci il loro cuore. Spero che un giorno potremo aiutarle.
+[name="Amiya"]  Spero che un giorno… Rhodes Island possa diventare la loro nuova casa.
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=3, block=true)]
+[Image]

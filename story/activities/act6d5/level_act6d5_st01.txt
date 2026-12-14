@@ -1,0 +1,890 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第一关（前）
+[Dialog]
+[Delay(time=1)]
+Primo atto
+L'arrivo della primavera
+[Dialog(fadetime=2,block=true)]
+[Delay(time=2)]
+[Blocker(a=1, r=0,g=0, b=0, block=true)]
+[PlayMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.8, crossfade=3)]
+[Image(image="ac6_1",x=0, y=0, xScale=2, yScale=2, fadetime=0)]
+[Blocker(a=0, fadetime=20, block=false)]
+[ImageTween(xFrom=700, yFrom=400, xTo=-600, yTo=-230, xScaleFrom=2, yScaleFrom=2, xScaleTo=2, yScaleTo=2, duration=35, block=false)]
+Con la tua lancia, colpisci il tuo scudo.
+Con il tuo scudo, respingi la tua lancia.
+Con la tua lancia, colpisci il tuo scudo.
+Con il tuo scudo, respingi la… respingi la…
+Respingi la…
+[dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+…
+…
+…Ma insomma, così non si finisce più.
+E adesso come si fa? Devo inventarmi qualcosa…
+[dialog]
+[delay(time=2 )]
+[Image(image="ac6_1",x=0, y=0, xScale=2, yScale=2, fadetime=0)]
+[Blocker(a=0, fadetime=10, block=false)]
+[ImageTween(xFrom=-700, yFrom=-400, xTo=0, yTo=0, xScaleFrom=2, yScaleFrom=2, xScaleTo=1.4, yScaleTo=1.4, duration=35, block=false)]
+Con la tua lancia, colpisci il tuo scudo…
+Con il tuo scudo, respingi la tua lancia…
+No, ci vuole un “e poi”.
+E poi, e poi… Ah, trovato!
+E poi scoppia un'esplosione gigantesca, e così si risolve tutto, no?
+[dialog]
+[stopmusic(fadetime=3)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=3, block=true)]
+[Image(fadetime=0)]
+[Blocker(a=0, fadetime=1, block=true)]
+[PlayMusic(intro="$m_dia_street_intro", key="$m_dia_street_loop", volume=0.8, crossfade=1.5)]
+[Character]
+[dialog]
+[Background(image="bg_rooftop_2",screenadapt="coverall",fadetime=1,block=true)]
+[Delay(time=1)]
+11:15 P.M.  Meteo/Sereno
+Vigilia di Capodanno, Lungmen, centro di comando della difesa di frontiera
+[dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Image(image="ac6_2",screenadapt="coverall",fadetime=0)]
+[Blocker(a=0, fadetime=1, block=true)]
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+“Distretto 14 a rapporto: nessuna novità.”
+“Distretto 5 a rapporto: niente di strano, tutto regolare.”
+“Distretto 1 regolare: nessun segno sospetto.”
+“Tutto regolare. Buon lavoro a tutti. Restate all'erta.”
+“Ricevuto.”
+“Capito.”
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Image(fadetime=0)]
+[Blocker(a=0, fadetime=1, block=true)]
+[Character(name="char_015_lmg",fadetime=1,blok=true)]
+[Delay(time=1)]
+[name="Agente frivolo dell'L.G.D."]   Uaaah—
+[Character(name="char_015_lmg",name2="char_015_lmg",focus=2)]
+[name="Agente serio dell'L.G.D."]   Ah, il turno di notte tocca a te. Com'è la situazione?
+[Character(name="char_015_lmg",name2="char_015_lmg",focus=1)]
+[name="Agente frivolo dell'L.G.D."]   Mah, lo spostamento della città procede come da programma, velocità regolare, nessuna anomalia.
+[name="Agente frivolo dell'L.G.D."]   L'unica reazione di Originium da segnalare è questa, dai un'occhiata.
+[Character(name="char_015_lmg",name2="char_015_lmg",focus=2)]
+[name="Agente serio dell'L.G.D."]   …“Esplosione sospetta, probabilmente causata da esplosivo di Originium”? Che succede? Non mi dire che qualcuno spara fuochi d'artificio abusivi nel parco?
+[Character(name="char_015_lmg",name2="char_015_lmg",focus=1)]
+[name="Agente frivolo dell'L.G.D."]   Guarda bene: il luogo, il luogo.
+[Character(name="char_015_lmg",name2="char_015_lmg",focus=2)]
+[name="Agente serio dell'L.G.D."]   Magazzino al numero 122 di Tung Fong Street, in affitto alla Penguin… Ah, allora niente.
+[name="Agente serio dell'L.G.D."]   Speriamo che anche quest'anno passi tranquillo.
+[Character(name="char_015_lmg",name2="char_015_lmg",focus=1)]
+[name="Agente frivolo dell'L.G.D."]   Eh già, magari. Finire presto il turno e tornare a casa a cena.
+[Character(name="char_015_lmg",name2="char_015_lmg",focus=2)]
+[name="Agente serio dell'L.G.D."]   Fa' il serio. La governatrice Wei si è raccomandata apposta di non abbassare la guardia.
+[Character(name="char_015_lmg",name2="char_015_lmg",focus=1)]
+[name="Agente frivolo dell'L.G.D."]   Comunque, io a Lungmen ci sono cresciuto, e ogni anno tutti sono sulle spine…
+[name="Agente frivolo dell'L.G.D."]   Eppure non mi è mai capitato di imbattermi davvero in questo “Nian”. Ma che roba è?
+[Character(name="char_015_lmg",name2="char_015_lmg",focus=2)]
+[name="Agente serio dell'L.G.D."]   Non l'ho mai visto neanch'io. E poi questa domanda me l'hai già fatta l'anno scorso.
+[Character(name="char_015_lmg",name2="char_015_lmg",focus=1)]
+[name="Agente frivolo dell'L.G.D."]   A dirtela tutta, i pivelli ormai sono convinti che sia solo una leggenda popolare.
+[name="Agente frivolo dell'L.G.D."]   Un gigante di cento metri che sputa fuoco? Se esistesse davvero una cosa del genere, la avvisteremmo quando è ancora a decine di chilometri da Lungmen, e poi ci penserebbero i cannoni delle mura.
+[Character(name="char_015_lmg",name2="char_015_lmg",focus=2)]
+[name="Agente serio dell'L.G.D."]   Sarà una bestia enorme. La sorveglianza non manca mai, ma ormai è difficile che una cosa del genere venga ad attaccare una città, no?
+[Character(name="char_015_lmg",name2="char_015_lmg",focus=1)]
+[name="Agente frivolo dell'L.G.D."]   Sarà, ma tutti restano comunque al loro posto: l'ordine viene direttamente dalla governatrice Wei.
+[Character(name="char_015_lmg",name2="char_015_lmg",focus=2)]
+[name="Agente serio dell'L.G.D."]   Va' là, non serve che li difendi. Che voi della sala di sorveglianza vi siete mangiati i noodle istantanei l'ho già annotato. Non ve ne faccio una colpa, è la cena della vigilia, ma preparatevi a sganciare le buste rosse.
+[Character(name="char_015_lmg",name2="char_015_lmg",focus=1)]
+[name="Agente frivolo dell'L.G.D."]   …
+[name="Agente frivolo dell'L.G.D."]   E la governatrice Wei l'ha mai visto, il Nian?
+[Character(name="char_015_lmg",name2="char_015_lmg",focus=2)]
+[name="Agente serio dell'L.G.D."]   Metti in dubbio i tuoi superiori?
+[Character(name="char_015_lmg",name2="char_015_lmg",focus=1)]
+[name="Agente frivolo dell'L.G.D."]   Ma figurati! Sono entrato nell'L.G.D. proprio per la governatrice Wei!
+[name="Agente frivolo dell'L.G.D."]   Però, mobilitare quasi tutto il personale della città per sorvegliare un gigante che non si fa vedere da decenni?
+[Character(name="char_015_lmg",name2="char_015_lmg",focus=2)]
+[name="Agente serio dell'L.G.D."]   Eh, la governatrice Wei è sempre stata prudente, vuole che ogni cosa sia a prova di imprevisto. Lo sai anche tu.
+[Character(name="char_015_lmg",name2="char_015_lmg",focus=1)]
+[name="Agente frivolo dell'L.G.D."]   Sarà…
+[Character]
+[dialog]
+[PlaySound(key="$rungeneral", volume=0.9)]
+[PlaySound(key="$dooropenquite")]
+[Character(name="char_383_snsant_1",fadetime=1,blok=true)]
+[Delay(time=1)]
+[name="？？？"]   S-scusate! Sono in ritardo! Ecco il rapporto di monitoraggio dell'Originium dell'ultima fascia oraria!
+[name="？？？"]   Eh? Ehm… e la governatrice Wei?
+[Character(name="char_383_snsant_1",name2="char_015_lmg",focus=2)]
+[name="Agente serio dell'L.G.D."]   …Ehm, non è qui.
+[Character(name="char_383_snsant_1",name2="char_015_lmg",focus=1)]
+[name="？？？"]   E-eh? Ma la sovrintendente Ch'en mi ha detto che era nella sala di sorveglianza centrale…
+[Character(name="char_383_snsant_1",name2="char_015_lmg",focus=2)]
+[name="Agente serio dell'L.G.D."]   Questo è il tetto…
+[name="Agente serio dell'L.G.D."]   Scendi le scale e gira a sinistra: la stanza più grande è la sala di sorveglianza centrale.
+[Character(name="char_383_snsant_1")]
+[name="？？？"]   Eh, ma sono appena corsa su da lì, possibile che non l'abbia vista…
+[name="？？？"]   Scusate! Devo correre!
+[Dialog]
+[PlaySound(key="$rungeneral", volume=0.9)]
+[Character(fadetime=1,block=true)]
+[Delay(time=2)]
+[Character(name="char_015_lmg",name2="char_015_lmg",focus=1)]
+[name="Agente frivolo dell'L.G.D."]   Che succede? Chi era quella?
+[Character(name="char_015_lmg",name2="char_015_lmg",focus=2)]
+[name="Agente serio dell'L.G.D."]   Una nuova, credo. Dall'aria, sarà di qualche reparto tecnico.
+[Character(name="char_015_lmg")]
+[name="Agente frivolo dell'L.G.D."]   Hai visto com'era agitata? È di sicuro il suo primo Nian. Che nostalgia, anch'io una volta ero così—
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Background(image="bg_indoor_3",screenadapt="coverall")]
+[delay(time=0.1)]
+[Blocker(a=0, fadetime=2, block=true)]
+[PlaySound(key="$rungeneral", volume=0.9)]
+[Character(name="char_383_snsant_1",fadetime=1,blok=true)]
+[Delay(time=1)]
+[name="？？？"]   Uff, uff, mi scusi, sa dirmi dov'è la sala di sorveglianza centrale…
+[Character(name="char_010_chen_1#5")]
+[name="Ch'en"]   …Snowsant? Che ci fai ancora qui?
+[Character(name="char_383_snsant_1",name2="char_010_chen_1#5",focus=1)]
+[name="Snowsant"]   Eh? Sovrintendente Ch'en, è già arrivata?
+[Character(name="char_383_snsant_1",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]   Questo dovrei chiederlo io a te.
+[Character]
+[dialog]
+[PlaySound(key="$flashback", volume=1)]
+[Blocker(a=1, r=1,g=1, b=1, fadetime=0.3, block=true)]
+[Image(fadetime=0)]
+[Character(name="avg_6D5_1")]
+[Background(image="avg_6D5_1", x=20,y=0,xScale=1.1, yScale=1.1)]
+[Image(image="avg_6d5_chen",x=40,y=-80,xScale=0.7, yScale=0.7)]
+[Blocker(a=0, fadetime=0.3, block=true)]
+[BackgroundTween(image="avg_6D5_1",x=20,y=0,xTo=-20,yTo=0,xScale=1.1, yScale=1.1,xScaleTo=1.2, yScaleTo=1.2,duration=20)]
+[ImageTween(image="avg_6d5_chen",x=40,y=-80,xScale=0.8, yScale=0.8,xScaleTo=0.9, yScaleTo=0.9,xTo=120,yTo=-120,duration=15)]
+Ch'en, commissaria capo dell'L.G.D. di Lungmen
+Una delle commissarie capo più giovani della storia, superiore di Snowsant.
+[delay(time=1)]
+[dialog]
+[Character]
+[PlaySound(key="$flashback2", volume=1)]
+[Blocker(a=1, r=1,g=1, b=1, fadetime=0.4, block=true)]
+[Image(fadetime=0)]
+[Background(image="bg_indoor_3",screenadapt="coverall")]
+[Blocker(a=0, fadetime=0.4, block=true)]
+[Character(name="char_383_snsant_1",name2="char_010_chen_1#1",focus=1)]
+[name="Snowsant"]   Mi-mi-mi-mi scusi! Mi sono persa!
+[name="Snowsant"]   N-n-n-non ho consegnato in tempo un'informazione così importante… Adesso verrò punita…?
+[Character(name="char_383_snsant_1",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]   Non esageriamo. Sei appena arrivata, e non averti mostrato bene la strada è anche colpa mia.
+[name="Ch'en"]   Seguimi.
+[Character(name="char_383_snsant_1")]
+[name="Snowsant"]   Sì, ehm, ricevuto! Comandante!
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Character]
+[delay(time=0.1)]
+[Blocker(a=0, fadetime=1, block=true)]
+[Character(name="char_015_lmg",fadetime=1,blok=true)]
+[Delay(time=1)]
+[PlaySound(key="$rungeneral", volume=0.9)]
+[Character(fadetime=2,block=true)]
+[Delay(time=2)]
+[Character(name="char_015_lmg",fadetime=1,blok=true)]
+[Delay(time=1)]
+[PlaySound(key="$d_gen_walk_n", volume=0.9)]
+[Character(fadetime=2,block=true)]
+[Delay(time=3)]
+[Character(name="char_383_snsant_1",fadetime=1,blok=true)]
+[Delay(time=1)]
+[name="Snowsant"]   È notte fonda, eppure c'è ancora così tanta gente…
+[Character(name="char_383_snsant_1",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]   Ogni anno è così. Per scrupolo.
+[Character(name="char_383_snsant_1",name2="char_010_chen_1#1",focus=1)]
+[name="Snowsant"]   …Per scrupolo? Ah, è per la leggenda della bestia Nian?
+[Character(name="char_383_snsant_1",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]   Sei sempre stata in Columbia: non hai mai visto come l'L.G.D. affronta il Nian, vero?
+[Character(name="char_383_snsant_1",name2="char_010_chen_1#1",focus=1)]
+[name="Snowsant"]   La storia del “Nian” l'ho sentita solo dalla nonna, da piccola… ma faceva così paura che non l'ho mai presa sul serio…
+[name="Snowsant"]   Mostri a quattro zampe avvolti dalle fiamme, nascosti sottoterra: quando gli uomini costruirono le città li svegliarono, e allora… uh! Non sarà mica vero!
+[Character(name="char_383_snsant_1",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]   Una storia, eh.
+[name="Ch'en"]   Molti pensano che sia solo una storia. Peccato che sia un modo per consolarsi e fingere che vada tutto bene.
+[name="Ch'en"]   Le perdite che Lungmen ha subito nella sua storia non sono un'invenzione. E non lo è nemmeno uno dei nomi incisi sulle lapidi.
+[name="Ch'en"]   Anche se tace da molti anni, dobbiamo restare vigili.
+[name="Ch'en"]   Hai già vissuto a Lungmen, ma non sei tornata da molto. E ora devi recuperare tutto quello con cui finora non hai avuto a che fare.
+[Character(name="char_383_snsant_1",name2="char_010_chen_1#1",focus=1)]
+[name="Snowsant"]   Mi-mi-mi-mi scusi! Sono tutti così seri, forse io non dovrei…
+[Character(name="char_383_snsant_1",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]   Su, non c'è bisogno di essere così tesa…
+[name="Ch'en"]   Delle persone che in questo momento sono in questo edificio, ben poche hanno visto con i propri occhi un'invasione della bestia Nian.
+[name="Ch'en"]   Capita spesso che i nuovi siano perplessi, c'è perfino chi mette in dubbio le operazioni dell'L.G.D. È normale, ci sono abituata.
+[Character(name="char_383_snsant_1",name2="char_010_chen_1#1",focus=1)]
+[name="Snowsant"]   Capisco… l'L.G.D. fa proprio una vita dura…
+[Character(name="char_383_snsant_1",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]   Dopo aver fatto rapporto alla governatrice Wei puoi riposarti un po'. Ripresentati domattina.
+[Character(name="char_383_snsant_1",name2="char_010_chen_1#1",focus=1)]
+[name="Snowsant"]   Aspetti, aspetti! Ehm, sovrintendente Ch'en! Ecco, insomma, che tipo è la governatrice Wei?
+[name="Snowsant"]   Oggi mi ha detto all'improvviso che devo incontrarla… e io sono un po'…
+[Character(name="char_383_snsant_1",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]   Prima di risponderti, credo che dovresti avere un po' più di fiducia in te stessa.
+[name="Ch'en"]   È stata la governatrice Wei in persona a chiederti per lettera di tornare a Lungmen dalla Columbia. Devi credere nelle tue capacità, e ancora di più devi credere di poter fare la differenza nei compiti che ti aspettano.
+[name="Ch'en"]   In altre parole: petto in fuori.
+[Character(name="char_383_snsant_1",name2="char_010_chen_1#1",focus=1)]
+[name="Snowsant"]   M-mi scusi…
+[Character(name="char_383_snsant_1",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]   …Uff. Appunto, smettila di chiedere sempre scusa.
+[name="Ch'en"]   Parla come stai parlando con me: riferisci alla governatrice Wei tutto quello che sai, per filo e per segno, e basta.
+[name="Ch'en"]   Non pensarci troppo.
+[Character(name="char_383_snsant_1",name2="char_010_chen_1#1",focus=1)]
+[name="Snowsant"]   Va bene, farò del mio meglio, uuh…
+[PlayMusic(intro="$longmenoffice_intro", key="$longmenoffice_loop", volume=0.7, crossfade=2)]
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[Character]
+[delay(time=0.1)]
+[Background(image="bg_lungmencommand",screenadapt="coverall")]
+[PlaySound(key="$dooropenquite")]
+[Blocker(a=0, fadetime=2, block=true)]
+[Character(name="char_010_chen_1#1")]
+[name="Ch'en"]   Governatrice Wei.
+[Dialog]
+[Character]
+[PlaySound(key="$d_gen_walk_n")]
+[Character(name="char_2006_weiywfmzuki_1",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Wei Fumizuki"]   Grazie del vostro impegno, a tutte e due.
+[Character]
+[dialog]
+[PlaySound(key="$flashback", volume=1)]
+[Blocker(a=1, r=1,g=1, b=1, fadetime=0.3, block=true)]
+[Image(fadetime=0)]
+[Character(name="char_empty",name2="avg_6D5_1#2")]
+[Background(image="avg_6D5_1", x=-20,y=0,xScale=1.1, yScale=1.1)]
+[Image(image="avg_6d5_wei",x=-140,y=-100,xScale=1.1, yScale=1.1)]
+[Blocker(a=0, fadetime=0.3, block=true)]
+[BackgroundTween(image="avg_6D5_1",x=-20,y=0,xTo=20,yTo=0,xScale=1.1, yScale=1.1,xScaleTo=1.2, yScaleTo=1.2,duration=20)]
+[ImageTween(image="avg_6d5_wei",x=-180,y=-80,xScale=1.1, yScale=1.1,xScaleTo=1.3, yScaleTo=1.3,xTo=-260,yTo=-120,duration=15)]
+Fumizuki, attuale massima autorità di Lungmen, identità avvolta nel mistero.
+…Si dice che a occuparsi della casa ci sia un marito devotissimo, ma non è dato sapere se sia vero.
+[delay(time=1)]
+[dialog]
+[Character]
+[PlaySound(key="$flashback2", volume=1)]
+[Blocker(a=1, r=1,g=1, b=1, fadetime=0.4, block=true)]
+[Image(fadetime=0)]
+[Background(image="bg_lungmencommand",screenadapt="coverall")]
+[Blocker(a=0, fadetime=0.4, block=true)]
+[Character(name="char_2006_weiywfmzuki_1")]
+[name="Wei Fumizuki"]   Non vorrei chiedere conto a colleghi che hanno faticato tutta la notte, ma questo rapporto sembra arrivato un po' più tardi del previsto.
+[Character(name="char_383_snsant_1")]
+[name="Snowsant"]   È per-perché io—
+[Character(name="char_2006_weiywfmzuki_1",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]   Chiedo scusa, riordinare il rapporto ha richiesto un po' di tempo.
+[name="Ch'en"]   Inoltre, poco fa ho scoperto che nella sala di sorveglianza del distretto 22 qualcuno stava consumando noodle istantanei in tazza. Già che c'ero, li ho redarguiti.
+[name="Ch'en"]   È colpa del mio scarso coordinamento. Attendo le sue disposizioni, governatrice Wei.
+[Character(name="char_2006_weiywfmzuki_1",name2="char_010_chen_1#1",focus=1)]
+[name="Wei Fumizuki"]   …Mh, capisco.
+[name="Wei Fumizuki"]   Prima, però, presentami questa nuova, adorabile collega.
+[Character(name="char_010_chen_1#1")]
+[name="Ch'en"]   Lei è l'ingegnera senior responsabile della manutenzione delle strutture della linea di difesa avanzata, nome in codice Snowsant. Dovrebbe averne sentito parlare.
+[Character(name="char_383_snsant_1")]
+[name="Snowsant"]   Pi-pi-pi-piacere di conoscerla! Mi-mi-mi-mi chiami pure Snowsant!
+[Character]
+[dialog]
+[PlaySound(key="$flashback", volume=1)]
+[Blocker(a=1, r=1,g=1, b=1, fadetime=0.3, block=true)]
+[Image(fadetime=0)]
+[Character(name="avg_6D5_1#5")]
+[Background(image="avg_6D5_1", x=20,y=0,xScale=1.1, yScale=1.1)]
+[Image(image="avg_6d5_snow",x=40,y=-80,xScale=1.1, yScale=1.1)]
+[Blocker(a=0, fadetime=0.3, block=true)]
+[BackgroundTween(image="avg_6D5_1",x=20,y=0,xTo=-20,yTo=0,xScale=1.1, yScale=1.1,xScaleTo=1.2, yScaleTo=1.2,duration=20)]
+[ImageTween(image="avg_6d5_snow",x=40,y=-80,xScale=1.1, yScale=1.1,xScaleTo=1.3, yScaleTo=1.3,xTo=120,yTo=-120,duration=15)]
+Snowsant, tirocinante appena arrivata e insieme responsabile del reparto ingegneria della difesa di frontiera di Lungmen.
+Detiene il record della promozione più rapida della storia, anche se lei stessa non ha la minima fiducia in sé!
+[delay(time=1)]
+[dialog]
+[Character]
+[PlaySound(key="$flashback2", volume=1)]
+[Blocker(a=1, r=1,g=1, b=1, fadetime=0.4, block=true)]
+[Image(fadetime=0)]
+[Background(image="bg_lungmencommand",screenadapt="coverall")]
+[Blocker(a=0, fadetime=0.4, block=true)]
+[Character(name="char_2006_weiywfmzuki_1",name2="char_383_snsant_1",focus=2)]
+[name="Snowsant"]   Ah, no, la sovrintendente Ch'en mi ha già presentata…
+[Character(name="char_2006_weiywfmzuki_1",name2="char_383_snsant_1",focus=1)]
+[name="Wei Fumizuki"]   E non è nemmeno la prima volta che ci incontriamo, signorina Snowsant.
+[name="Wei Fumizuki"]   Basta qualche tempo lontano perché una persona vada guardata con occhi nuovi: gli anni in Columbia ti hanno fatta crescere molto.
+[Character(name="char_2006_weiywfmzuki_1",name2="char_383_snsant_1",focus=2)]
+[name="Snowsant"]   Lei… lei si ricorda di me?
+[Character(name="char_2006_weiywfmzuki_1",name2="char_383_snsant_1",focus=1)]
+[name="Wei Fumizuki"]   Come potrei non ricordarmi? Il tuo talento e la tua integrità hanno colpito molte persone.
+[name="Wei Fumizuki"]   Per non parlare della prova notevole che avevi dato di te prima di lasciare Lungmen.
+[Character(name="char_2006_weiywfmzuki_1",name2="char_383_snsant_1",focus=2)]
+[name="Snowsant"]   La governatrice Wei sapeva di me da tutto questo tempo…? Io… io ho fatto qualcosa di sbagliato?
+[Character(name="char_2006_weiywfmzuki_1",name2="char_383_snsant_1",focus=1)]
+[name="Wei Fumizuki"]   Tengo solo d'occhio i giovani che promettono bene, tutto qui.
+[Character(name="char_2006_weiywfmzuki_1",name2="char_383_snsant_1",focus=2)]
+[name="Snowsant"]   È-è-è-è un onore! Ma io non so parlare bene come i colleghi più anziani, pensavo che nessuno mi avrebbe notata…
+[Character(name="char_2006_weiywfmzuki_1",name2="char_383_snsant_1",focus=1)]
+[name="Wei Fumizuki"]   Per sfortuna di qualcuno, a tutte quelle belle parole che mascherano plagi e secondi fini io non ho mai prestato ascolto.
+[Character]
+[Dialog]
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[name="Agente dell'L.G.D."]   Governatrice Wei, scusi il disturbo: abbiamo ricevuto un segnale di richiesta d'attracco. È la nave dei nostri partner.
+[Character(name="char_2006_weiywfmzuki_1")]
+[name="Wei Fumizuki"]   —Ricevuto.
+[Character(name="char_2006_weiywfmzuki_1",name2="char_383_snsant_1",focus=1)]
+[name="Wei Fumizuki"]   Snowsant, cerca di essere breve: tra poco l'L.G.D. deve accogliere alcuni ospiti.
+[name="Wei Fumizuki"]   Stanotte Lungmen sarà più salda che mai.
+[Character(name="char_2006_weiywfmzuki_1",name2="char_383_snsant_1",focus=2)]
+[name="Snowsant"]   Ah, sì!
+[Dialog]
+[stopmusic(fadetime=3)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=3, block=true)]
+[Character]
+[delay(time=0.1)]
+[Background(image="bg_lmstreet_1",screenadapt="coverall")]
+[Blocker(a=0, fadetime=3, block=true)]
+[PlaySound(key="$d_gen_walk_n")]
+[Character(name="char_383_snsant_1",fadetime=1,blok=true)]
+[Delay(time=1)]
+[name="Snowsant"]   Uff, si è fatto così tardi…
+[PlayMusic(intro="$nightoflongmen_intro", key="$nightoflongmen_loop", volume=0.8, crossfade=1.5)]
+[Character(name="char_383_snsant_1",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]   Si poteva fare un po' prima.
+[Character(name="char_383_snsant_1",name2="char_010_chen_1#1",focus=1)]
+[name="Snowsant"]   Uuh… mi dispiace, quando torno a casa mi rileggo il manuale ancora un paio di volte.
+[Character(name="char_383_snsant_1",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]   Così va bene.
+[Character(name="char_383_snsant_1",name2="char_010_chen_1#1",focus=1)]
+[name="Snowsant"]   Non si preoccupi! Domani, quando mi rivedrà, sovrintendente Ch'en, saprò disegnare alla perfezione la pianta di ogni piano!
+[Character(name="char_383_snsant_1",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]   …Non serve arrivare a tanto.
+[name="Ch'en"]   In ogni caso, d'ora in poi per i tuoi progetti farai rapporto direttamente alla governatrice Wei. Non agitarti troppo.
+[Character(name="char_383_snsant_1",name2="char_010_chen_1#1",focus=1)]
+[name="Snowsant"]   S-sì, d'accordo!
+[name="Snowsant"]   Però, ehm… lei non torna a riposare, sovrintendente Ch'en?
+[Character(name="char_383_snsant_1",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]   Ho altri compiti. Al momento l'L.G.D. non ha altro personale da mandare, ma c'è gente di cui bisogna occuparsi per forza.
+[name="Ch'en"]   Inoltre, anche se non è ancora stato comunicato ai cittadini, l'L.G.D. ha effettivamente… trovato degli indizi.
+[Character(name="char_383_snsant_1",name2="char_010_chen_1#1",focus=1)]
+[name="Snowsant"]   Dev'essere d-dura…
+[Character(name="char_383_snsant_1",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]   Non importa, ci sono abituata.
+[name="Ch'en"]   È il tuo primo Capodanno da quando sei tornata a Lungmen: goditelo.
+[Character(name="char_383_snsant_1",name2="char_010_chen_1#1",focus=1)]
+[name="Snowsant"]   Sì! Grazie!
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[Character]
+[delay(time=0.1)]
+[Background(image="bg_park",screenadapt="coverall")]
+[Blocker(a=0, fadetime=2, block=true)]
+Parco di Lungmen
+[Character(name="char_136_hsguma")]
+[name="Sorellona Oni"]   Alla salute.
+[Character]
+[name="Tutti"]   Alla salute!!
+[name="Malvivente"]   Sorellona Oni, alla tua! Anche l'anno prossimo contiamo su di te!
+[name="Malvivente"]   È tutto merito della sorellona Oni se anche quest'anno alla banda è andato tutto liscio!
+[name="Malvivente"]   Sorellona Oni! Quando partiamo per Temple Street?
+[Character(name="char_136_hsguma")]
+[name="Sorellona Oni"]   …Ah, calma, c'è tutto il tempo—
+[name="Sorellona Oni"]   Ma devo ancora aspettare un'ospite, e verrà di sicuro. Ho un brutto presentimento: è da stamattina che mi balla l'occhio.
+[Character]
+[name="Malvivente"]   Eh? Un'ospite? Chi?
+[Dialog]
+[Character]
+[PlaySound(key="$d_gen_walk_n")]
+[Character(name="char_010_chen_1#1",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Ch'en"]   …Io.
+[Character]
+[name="Malvivente"]   Tu. Da quando sei qui!?
+[Character(name="char_010_chen_1#1")]
+[name="Ch'en"]   Resistenza a pubblico ufficiale, danneggiamento di beni pubblici, violazione di proprietà, disturbo dell'ordine pubblico, lesioni volontarie. L'anno scorso ne avete combinate di grosse, eh, “sorellona Oni”.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=1)]
+[name="Sorellona Oni"]   Se l'erano cercata.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]   Come dici tu.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=1)]
+[name="Sorellona Oni"]   La comandante Ch'en è una donna molto occupata: dev'essere tanto presa da confondersi, se le cose dell'anno scorso se le ricorda solo quest'anno. Su, versate da bere alla comandante Ch'en.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]   Risparmiatelo, non serve tutto questo disturbo. So cosa state andando a fare.
+[name="Ch'en"]   Ma adesso non andrete da nessuna parte.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=1)]
+[name="Sorellona Oni"]   …
+[name="Sorellona Oni"]   Così non mi sembri molto ragionevole, comandante.
+[name="Sorellona Oni"]   L'anno scorso abbiamo pagato perché avevamo torto. Adesso non abbiamo fatto niente, e ci vuoi già mettere ai domiciliari?
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]   Piantala. Devo ricordarvi un'altra volta come è finita l'anno scorso quella vostra strana festa?
+[name="Ch'en"]   L'L.G.D. non ha uomini da sprecare, e non vi lascerò combinare altri guai. Non sto scherzando.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=1)]
+[name="Sorellona Oni"]   E tu pensi che io stia scherzando?
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]   …
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=1)]
+[name="Sorellona Oni"]   Ahh… E va bene, visto che ci conosciamo da tanti anni, comandante.
+[name="Sorellona Oni"]   Quest'anno lo spiegamento per il Nian è così esagerato da far venire i brividi: pensavo di trovarmi i cannoni di Ursus puntati in faccia.
+[name="Sorellona Oni"]   Possiamo anche darti retta, ma secondo le nostre regole.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]   …Va bene.
+[name="Ch'en"]   Tanto era quello che avevo in mente fin dall'inizio.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=1)]
+[name="Sorellona Oni"]   Però c'è una condizione: se vinco io, mi dici cosa ha scoperto davvero l'L.G.D.
+[name="Sorellona Oni"]   “Quest'anno la situazione è particolare”… non è così, comandante?
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]   E a te a cosa serve saperlo?
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=1)]
+[name="Sorellona Oni"]   C'è sempre qualcuno che vuole saperlo.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]   D'accordo, nessun problema. Ci sto, fino in fondo.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=1)]
+[name="Sorellona Oni"]   È proprio quello che volevo sentire! Ehi! Portate da bere!
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[Character]
+[delay(time=0.1)]
+[Blocker(a=0, fadetime=2, block=true)]
+[Character(name="avg_npc_034#4",name2="char_2005_weiyw_1",fadetime=2,block=true)]
+[delay(time=2)]
+[Character(name="avg_npc_034#4",name2="char_2005_weiyw_1",focus=2)]
+[name="Signor Wei, comune cittadino"]   Di là fanno un po' di baccano, mi pare.
+[Character(name="avg_npc_034#4",name2="char_2005_weiyw_1",focus=1)]
+[name="Pensionato"]   Lascia perdere. Ogni anno in questo periodo è così: anche i teppisti hanno il loro senso del rito.
+[Character(name="avg_npc_034#4",name2="char_2005_weiyw_1",focus=2)]
+[name="Signor Wei, comune cittadino"]   Quando noi due eravamo ancora in polizia, non gliel'avremmo fatta passare liscia così.
+[Character(name="avg_npc_034#4",name2="char_2005_weiyw_1",focus=1)]
+[name="Pensionato"]   Certo che no. Noi abbiamo respinto perfino il Nian.
+[Character(name="avg_npc_034#4",name2="char_2005_weiyw_1",focus=2)]
+[name="Signor Wei, comune cittadino"]   Parli di quella volta del verme gigante di Originium subsonico?
+[Character(name="avg_npc_034#4",name2="char_2005_weiyw_1",focus=1)]
+[name="Pensionato"]   Parlo di quella volta della legione sotterranea.
+[Character(name="avg_npc_034#4",name2="char_2005_weiyw_1",focus=2)]
+[name="Signor Wei, comune cittadino"]   All'epoca tu in polizia non c'eri ancora. Io sì.
+[Character(name="avg_npc_034#4",name2="char_2005_weiyw_1",focus=1)]
+[name="Pensionato"]   Davvero? Non me lo ricordo.
+[Character(name="avg_npc_034#4",name2="char_2005_weiyw_1",focus=2)]
+[name="Signor Wei, comune cittadino"]   …Aspetta un momento, hai appena toccato la scacchiera?
+[Character(name="avg_npc_034#4",name2="char_2005_weiyw_1",focus=1)]
+[name="Pensionato"]   Ma figurati, quando mai mi sono rimangiato una mossa?
+[Character(name="avg_npc_034#4",name2="char_2005_weiyw_1",focus=2)]
+[name="Signor Wei, comune cittadino"]   Già, tu le mosse non le ritiri mai: aspetti che mi distragga e cambi le carte in tavola.
+[Character(name="avg_npc_034#4",name2="char_2005_weiyw_1",focus=1)]
+[name="Pensionato"]   Ma no, ma no, ma per carità, ahahah—
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[Character]
+[delay(time=0.1)]
+[PlayMusic(intro="$m_dia_street_intro", key="$m_dia_street_loop", volume=0.8, crossfade=1.5)]
+[Background(image="bg_lmstreet_1",screenadapt="coverall")]
+[Blocker(a=0, fadetime=2, block=true)]
+[Character(name="char_308_swire_1#2",fadetime=1,block=true)]
+[Delay(time=1)]
+[name="Ragazza ricca"]   Mm-mm-mm~♪ Mm-mm~♪
+[Character(name="char_308_swire_1#2",name2="avg_npc_036",focus=2)]
+[name="Studentessa modello"]   Sembri di buon umore.
+[Character(name="char_308_swire_1#3",name2="avg_npc_036",focus=1)]
+[name="Ragazza ricca"]   È Capodanno, perché mai dovrei essere di cattivo umore?
+[Character(name="char_308_swire_1#3",name2="avg_npc_036",focus=2)]
+[name="Studentessa modello"]   In effetti hai ragione, però…
+[name="Studentessa modello"]   È successo qualcosa di bello?
+[Character(name="char_308_swire_1#2",name2="avg_npc_036",focus=1)]
+[name="Ragazza ricca"]   Ti pare poco che tu abbia superato la selezione dell'L.G.D.?
+[name="Ragazza ricca"]   Però ho sempre pensato che volessi entrare nell'L.G.D. solo perché ti aveva influenzata tuo padre, non credevo che ci tenessi così tanto.
+[Character(name="char_308_swire_1#2",name2="avg_npc_036",focus=2)]
+[name="Studentessa modello"]   C'entra anche quello. Ma scegliere tu cosa fare è sempre meglio che lasciarti manovrare dagli altri.
+[Character(name="char_308_swire_1#3",name2="avg_npc_036",focus=1)]
+[name="Ragazza ricca"]   Non sembri nemmeno tu…
+[Character(name="char_308_swire_1#3",name2="avg_npc_036",focus=2)]
+[name="Studentessa modello"]   Meglio così.
+[name="Studentessa modello"]   Ma sei davvero così contenta solo per me?
+[Character(name="char_308_swire_1#3",name2="avg_npc_036",focus=1)]
+[name="Ragazza ricca"]   Eh… non metterla così, che ci rimango male…
+[Character(name="char_308_swire_1#3",name2="avg_npc_036",focus=2)]
+[name="Studentessa modello"]   Heh, grazie.
+[Character(name="char_308_swire_1#3",name2="avg_npc_036",focus=1)]
+[name="Ragazza ricca"]   Ecco, un po' di sincerità, così va meglio.
+[Character(name="char_308_swire_1#3",name2="avg_npc_036",focus=2)]
+[name="Studentessa modello"]   Io pensavo che fossi così soddisfatta perché, col calo del cambio di Victoria, avevi venduto allo scoperto al momento giusto e ci avevi fatto un sacco di soldi. Mi sbagliavo su di te.
+[Character(name="char_308_swire_1#3",name2="avg_npc_036",focus=1)]
+[name="Ragazza ricca"]   Ehm.
+[Character(name="char_308_swire_1#3",name2="avg_npc_036",focus=2)]
+[name="Studentessa modello"]   O forse i tuoi investimenti a Rim Billiton hanno dato i loro frutti? Se ricordo bene era roba di miniere… e il passaggio di proprietà non è stato proprio pulitissimo.
+[Character(name="char_308_swire_1#3",name2="avg_npc_036",focus=1)]
+[name="Ragazza ricca"]   Co-come fai a sapere tutti questi dettagli…
+[Character(name="char_308_swire_1#3",name2="avg_npc_036",focus=2)]
+[name="Studentessa modello"]   Mh? Perché siamo amiche, è ovvio. Mia. Cara. Swire.
+[Character(name="char_308_swire_1#3",name2="avg_npc_036",focus=1)]
+[name="Ragazza ricca"]   Te lo chiedo sul serio! Davvero! Non è che mi stai facendo indagini di nascosto, vero!?
+[Character(name="char_308_swire_1#3",name2="avg_npc_036",focus=2)]
+[name="Studentessa modello"]   Non farei mai una cosa del genere.
+[name="Studentessa modello"]   …Però forse all'L.G.D. piacerebbe molto poterti tenere in pugno. Non sarebbe un bel colpo?
+[Character(name="char_308_swire_1#3",name2="avg_npc_036",focus=1)]
+[name="Ragazza ricca"]   No. Per carità, no.
+[name="Ragazza ricca"]   E va bene. A dirtela tutta, c'è anche un'altra cosa che mi mette di buonumore.
+[Character(name="char_308_swire_1#3",name2="avg_npc_036",focus=2)]
+[name="Studentessa modello"]   Ah, sì: noi siamo qui a passeggio e c'è pure la festa, mentre lei può solo starsene all'L.G.D. a fissare dati, e al massimo, con la scusa della ronda, uscire a prendere una boccata d'aria. Ovvio che tu sia contenta.
+[Character(name="char_308_swire_1#3",name2="avg_npc_036",focus=1)]
+[name="Ragazza ricca"]   E questo come fai a saperlo!?
+[Character(name="char_308_swire_1#3",name2="avg_npc_036",focus=2)]
+[name="Studentessa modello"]   Intuito. Come credi che abbia passato l'esame della sezione investigativa quasi senza prepararmi?
+[Character(name="char_308_swire_1#3",name2="avg_npc_036",focus=1)]
+[name="Ragazza ricca"]   Ah, no, aspetta, non è che hai comprato l'L.G.D. con qualche documento compromettente, vero…?
+[Dialog]
+[Character(name="char_308_swire_1#3",name2="avg_npc_036")]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$fireworks")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.25, block=true)]
+[CameraShake(duration=0.6, xstrength=5, ystrength=8, vibrato=30, randomness=90, block=true)]
+[Character(name="char_308_swire_1#2",name2="avg_npc_036",focus=2)] 
+[name="Studentessa modello"]   Mh!
+[Character(name="char_308_swire_1#2")]
+[name="Ragazza ricca"]   Ah, i petardi! Ecco, adesso sì che sembra Capodanno.
+[Character(name="char_308_swire_1#3")]
+[name="Ragazza ricca"]   Mh? Perché ti sei girata di colpo… Ah.
+[Character(name="char_308_swire_1#2",name2="avg_npc_036",focus=2)] 
+[name="Studentessa modello"]   …Che c'è?
+[Character(name="char_308_swire_1#3",name2="avg_npc_036",focus=1)] 
+[name="Ragazza ricca"]   Hai ancora paura dei petardi?
+[Character(name="char_308_swire_1#3",name2="avg_npc_036",focus=2)] 
+[name="Studentessa modello"]   No. È solo che usare nella vita di tutti i giorni esplosivi così incontrollabili mi mette un po' a disagio.
+[Character(name="char_308_swire_1#3",name2="avg_npc_036",focus=1)] 
+[name="Ragazza ricca"]   Esplosivi? Parli dei petardi?
+[Character(name="char_308_swire_1#3",name2="avg_npc_036",focus=2)] 
+[name="Studentessa modello"]   Esatto. I petardi moderni non sono forse ordigni a esplosivo di Originium?
+[Character(name="char_308_swire_1#3",name2="avg_npc_036",focus=1)] 
+[name="Ragazza ricca"]   Non stai facendo un po' troppe storie?
+[Character(name="char_308_swire_1#3",name2="avg_npc_036",focus=2)] 
+[name="Studentessa modello"]   —Niente affatto.
+[Character(name="char_308_swire_1#3",name2="avg_npc_036",focus=1)] 
+[name="Ragazza ricca"]   …Davvero?
+[Character(name="char_308_swire_1#3",name2="avg_npc_036",focus=2)] 
+[name="Studentessa modello"]   Mh.
+[Character(name="char_308_swire_1#2",name2="avg_npc_036",focus=1)] 
+[name="Ragazza ricca"]   Ah, allora mi è venuta proprio voglia di rivivere i giochi dell'infanzia: perché non andiamo a comprarci un bel mazzo di petardi a doppio scoppio—
+[Character(name="char_308_swire_1#2",name2="avg_npc_036",focus=2)] 
+[name="Studentessa modello"]   A proposito, mi è appena tornato in mente che il rapporto d'indagine su di te dovrebbe essere ancora in un cassetto.
+[Character(name="char_308_swire_1#1",name2="avg_npc_036",focus=1)] 
+[name="Ragazza ricca"]   …A-andiamo subito alla festa, va'.
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=2)]
+[PlayMusic(intro="$tech_intro", key="$tech_loop", volume=0.7, crossfade=1.5)]
+[Character]
+[Background(image="bg_uptown_3",screenadapt="coverall")]
+[Blocker(a=0, fadetime=2, block=true)]
+Avviso: a tutte le unità, una nave in attracco. A tutte le unità, una nave in attracco.
+[dialog]
+[PlaySound(key="$d_gen_walk_n")]
+[Character(name="char_002_amiya_1#3",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Amiya"]   Dottore, siamo arrivati.
+[Decision(options="Questa è Lungmen?;Non è come me la ricordavo.;……",values="1;2;3")]
+[Predicate(references="1;2;3")]
+[name="Amiya"]   È la prima volta che vieni a Lungmen a Capodanno, Dottore?
+[name="Amiya"]   L'atmosfera delle feste è davvero invitante, ma non dimentichiamo che siamo qui in missione.
+[Decision(options="Siamo qui per la “veglia di Capodanno”, giusto?;A proposito, cos'è questo “Nian”?;……",values="1;2;3")]
+[Predicate(references="1;2;3")]
+[name="Amiya"]   Il “Nian” è una leggenda… o almeno così la pensano in molti.
+[name="Amiya"]   Ma stando ai documenti, è un fenomeno anomalo realmente esistito.
+[name="Amiya"]   Ogni volta che un anno finisce e ne comincia un altro, Lungmen, anzi tutta Yan, e perfino quei territori di Ursus la cui rotta passa nei paraggi, subiscono degli attacchi.
+[Decision(options="Degli attacchi?;Un fenomeno anomalo?;Che caldo, oggi.",values="1;2;3")]
+[Predicate(references="1;2;3")]
+[name="Amiya"]   Il fatto è che i danni documentati dalle varie città-stato non coincidono affatto, e le leggende più antiche sono quasi tutte vaghe.
+[name="Amiya"]   C'è chi parla di enormi mostri mangiatori di uomini, chi di un esercito spettrale, e chi di alcuni misteriosi incantatori…
+[name="Amiya"]   C'è perfino chi è convinto che si tratti di qualche organizzazione criminale o di cospiratori con secondi fini, che commettono crimini al riparo di nomi come “flagello del Nian” o “bestia della sciagura”…
+[name="Amiya"]   …A proposito, Dottore, alla riunione non stavi ascoltando?
+[Decision(options="……;……;…Scusa.",values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Character(name="char_015_lmg")]
+[name="Agente dell'L.G.D."]   Benvenuti a Lungmen, amici di Rhodes Island.
+[name="Agente dell'L.G.D."]   La governatrice Wei vi attende all'L.G.D. Seguitemi, prego.
+[Character(name="char_002_amiya_1#1")]
+[name="Amiya"]   Comunque, prima andiamo dalla governatrice Wei: i dettagli ce li spiegherà lei.
+[name="Amiya"]   Però… Dottore, hai visto Lava?
+[Dialog]
+[PlayMusic(intro="$nightoflongmen_intro", key="$nightoflongmen_loop", volume=0.8, crossfade=1.5)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[Character]
+[delay(time=0.1)]
+[Background(image="bg_park",screenadapt="coverall")]
+[Blocker(a=0, fadetime=2, block=true)]
+[Character(name="char_136_hsguma")]
+[name="Sorellona Oni"]   Que-questa è la bottiglia numero quanto?
+[Character]
+[name="Malvivente"]   Sorellona Oni, forse è meglio lasciar perdere…
+[Character(name="char_136_hsguma")]
+[CameraShake(duration=0.5, xstrength=15, ystrength=10, vibrato=30, randomness=90, fadeout=true,block=false)]
+[name="Sorellona Oni"]   Il numero!
+[Character]
+[name="Malvivente"]   Diciassette!
+[Character(name="char_136_hsguma")]
+[CameraShake(duration=0.5, xstrength=15, ystrength=10, vibrato=30, randomness=90, fadeout=true,block=false)]
+[name="Sorellona Oni"]   Ugh… da quando… reggi così l'alcol?
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]   All'L.G.D. gli impegni di rappresentanza non mancano mai.
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=1)]
+[name="Sorellona Oni"]   Ma con che *parolaccia di Lungmen* di gente li fai, questi impegni… maledizione… bleah…
+[Character(name="char_136_hsguma")]
+[CameraShake(duration=0.5, xstrength=15, ystrength=10, vibrato=30, randomness=90, fadeout=true,block=true)]
+[name="Sorellona Oni"]   Ah, che caldo! Ehi, portate dell'acqua fredda, anche la birra va bene!
+[Character]
+[name="Malvivente"]   Sorellona Oni, davvero, non puoi bere ancora…
+[Character(name="char_010_chen_1#1")]
+[name="Ch'en"]   Occupatevi di lei, e non andate da nessuna parte.
+[Character]
+[name="Malvivente"]   Eh, non c'è altro da fare. Sorellona Oni, l'acqua.
+[Character(name="char_136_hsguma")]
+[CameraShake(duration=0.5, xstrength=15, ystrength=10, vibrato=30, randomness=90, fadeout=true,block=false)]
+[name="Sorellona Oni"]   Glu— glu— ah!
+[name="Sorellona Oni"]   Ehi, Ch'en… la prossima volta che vieni a fare gli auguri… hic, puoi… evitare le scuse campate in aria?
+[Character(name="char_136_hsguma",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]   Stiamo da parti diverse.
+[name="Ch'en"]   Visto che ti arrendi, allora io— ugh.
+[Character(name="char_010_chen_1#4")]
+[CameraShake(duration=0.5, xstrength=15, ystrength=10, vibrato=30, randomness=90, fadeout=true,block=true)]
+[Character]
+[name="Malvivente"]   —? Comandante, ma non è che barcolla un po' anche lei?
+[Character(name="char_010_chen_1#1")]
+[name="Ch'en"]   Ti sembra.
+[name="Ch'en"]   …Anche voi tenetevi pronti. Se le supposizioni della governatrice Wei sono giuste, avremo bisogno che tutta Lugnem resti unida e gompatta—
+[Character]
+[name="Malvivente"]   Comandante, sta bene davvero?
+[Character(name="char_010_chen_1#1")]
+[name="Ch'en"]   *Respiro profondo* Ssss—
+[name="Ch'en"]   Quando si sveglia, ditele che l'L.G.D. ha trovato delle tracce del “Nian”.
+[Character]
+[name="Malvivente"]   Delle tracce? Non mi dica che sono impronte gigantesche?
+[Character(name="char_010_chen_1#1")]
+[name="Ch'en"]   Crateri enormi di origine sconosciuta, edifici abbandonati fusi, bruciature su superfici vastissime.
+[Character]
+[name="Malvivente"]   Ah… ho sentito dire che in realtà il Nian è un verme di Originium lungo migliaia di chilometri… Allora è vero?
+[Character(name="char_010_chen_1#1")]
+[name="Ch'en"]   Chi lo sa.
+[name="Ch'en"]   Gli esploratori non hanno trovato nessuna traccia di Arti, ma quei segni sono stati lasciati di recente, non c'è dubbio.
+[name="Ch'en"]   Insomma, se dovesse davvero succedere…
+[name="Ch'en"]   Dovrete dare una mano anche voi.
+[Character]
+[name="Malvivente"]   E perché dovremmo dare una mano agli sbirri?
+[Character(name="char_010_chen_1#1")]
+[name="Ch'en"]   Perché sapete menare le mani.
+[Character]
+[name="Malvivente"]   …Detta così suona proprio bene! Questa è la nostra comandante Ch'en!
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Background(image="bg_lmstreet_1",screenadapt="coverall")]
+[Blocker(a=0, fadetime=2, block=true)]
+[Character(name="char_308_swire_1#3",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Ragazza ricca"]   Senti, ma non ti sembra che oggi faccia un gran caldo?
+[Character(name="char_308_swire_1#3",name2="avg_npc_036",focus=2)]
+[name="Studentessa modello"]   La primavera è in anticipo.
+[Character(name="char_308_swire_1#3",name2="avg_npc_036",focus=1)]
+[name="Ragazza ricca"]   No, ma è notte fonda, eh? Che c'entra la primavera?
+[dialog]
+[Character]
+[Character(name="char_2014_nian_1#5",fadetime=0.4,block=true)]
+[delay(time=0.8)]
+[Character(fadetime=0.8,block=true)]
+[delay(time=0.8)]
+[Character(name="char_308_swire_1#3",name2="avg_npc_036",focus=1)]
+[name="Ragazza ricca"]   Ah, fa niente! Quella dragonessa ha risposto?
+[Character(name="char_308_swire_1#3",name2="avg_npc_036",focus=2)]
+[name="Studentessa modello"]   …Non ancora. Il sistema di comunicazione dell'L.G.D. non serve per queste cose.
+[Character(name="char_308_swire_1#3",name2="avg_npc_036",focus=1)]
+[name="Ragazza ricca"]   Oggi il personale ordinario è in ferie, no? Tranquilla, tanto è il mio canale privato.
+[name="Ragazza ricca"]   Ehehe, magari a quest'ora sta già imprecando furibonda in qualche vicolo della Città bassa.
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Background(image="bg_park",screenadapt="coverall")]
+[Blocker(a=0, fadetime=2, block=true)]
+[Character(name="avg_npc_034#4",name2="char_2005_weiyw_1",focus=1)]
+[name="Pensionato"]   …Vecchio Wei, non è che sta bruciando qualcosa da qualche parte?
+[Character(name="avg_npc_034#4",name2="char_2005_weiyw_1",focus=2)]
+[name="Signor Wei, comune cittadino"]   È Capodanno, non dire cose che portano sfortuna.
+[Character(name="avg_npc_034#4",name2="char_2005_weiyw_1",focus=1)]
+[name="Pensionato"]   No, è strano: il sole è tramontato da un pezzo, com'è che invece di rinfrescare fa più caldo?
+[dialog]
+[Character]
+[Character(name="char_2014_nian_1#5",fadetime=0.4,block=true)]
+[delay(time=0.8)]
+[Character(fadetime=0.8,block=true)]
+[delay(time=0.8)]
+[Character(name="avg_npc_034#4",name2="char_2005_weiyw_1",focus=1)]
+[name="Pensionato"]   A dire il vero, ho un brutto presentimento.
+[Character(name="avg_npc_034#4",name2="char_2005_weiyw_1",focus=2)]
+[name="Signor Wei, comune cittadino"]   Quest'anno non sei con tua figlia e ti senti inquieto, eh? Avuta da vecchio, l'hai viziata oltre ogni limite.
+[Character(name="avg_npc_034#4",name2="char_2005_weiyw_1",focus=1)]
+[name="Pensionato"]   Che ne sai tu.
+[Character(name="avg_npc_034#4",name2="char_2005_weiyw_1",focus=2)]
+[name="Signor Wei, comune cittadino"]   Arrenditi e chiudi la partita, non cambiare discorso. Pensi che ti darò un'altra occasione per barare?
+[Character(name="avg_npc_034#4",name2="char_2005_weiyw_1",focus=1)]
+[name="Pensionato"]   …Tsk.
+[Character]
+[dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=3, block=true)]
+[Background(image="bg_rooftop_2",screenadapt="coverall")]
+[Delay(time=0.4)]
+[Blocker(a=0, fadetime=1, block=true)]
+[Character(name="char_015_lmg",name2="char_015_lmg",focus=1)]
+[name="Agente frivolo dell'L.G.D."]   Ah, è ora del cambio turno.
+[Character(name="char_015_lmg",name2="char_015_lmg",focus=2)]
+[name="Agente serio dell'L.G.D."]   Il rapporto l'hai sistemato?
+[Character(name="char_015_lmg",name2="char_015_lmg",focus=1)]
+[name="Agente frivolo dell'L.G.D."]   Da un pezzo. Domattina, se arrivi prima tu, ricordati di portarmi un caffè.
+[Character(name="char_015_lmg",name2="char_015_lmg",focus=2)]
+[name="Agente serio dell'L.G.D."]   Ma guarda tu…
+[Character(name="char_015_lmg",name2="char_015_lmg",focus=1)]
+[name="Agente frivolo dell'L.G.D."]   Ah, giusto, questo è per te. Per passare il tempo.
+[Character(name="char_015_lmg",name2="char_015_lmg",focus=2)]
+[name="Agente serio dell'L.G.D."]   Che cos'è?
+[name="Agente serio dell'L.G.D."]   …“Aneddoti sul Nian: indagine storica sulle calamità di più nazioni”?
+[name="Agente serio dell'L.G.D."]   Pfui, che noia. Il Nian dev'essere per forza una misteriosa società segreta avvolta nella nebbia: com'è che c'è ancora gente che crede alla teoria del mostro?
+[dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Background]
+[Delay(time=0.4)]
+[Background(image="bg_motorroom",screenadapt="coverall")]
+[Blocker(a=0, fadetime=2, block=true)]
+[PlaySound(key="$d_gen_walk_n")]
+[Character(name="char_2014_nian_1#5",fadetime=1,block=true)]
+[delay(time=1)]
+[name="？？？"]   Ma che diamine, ci ho messo una vita a trovarlo. Che cos'ha la gente di oggi? Sono mancata solo per qualche anno ed è cambiato tutto.
+[name="？？？"]   Ah ah, eccolo qua, vediamo. Tsk, tutti questi formati nuovi, non hanno nessun senso.
+[name="？？？"]   —Re, u, nion?
+[name="？？？"]   Mh… mh… mh?
+[name="？？？"]   Ma come? Ci sono solo queste informazioni?
+[name="？？？"]   Allora tanto vale lavorare di fantasia… No, meglio di no, ho paura che non reggano…
+[name="？？？"]   E va bene, vediamo un po' cosa mi invento…
+[dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Background(image="bg_corridor",screenadapt="coverall")]
+[Delay(time=0.4)]
+[Blocker(a=0, fadetime=2, block=true)]
+[Character(name="char_383_snsant_1",fadetime=1,blok=true)]
+[Delay(time=1)]
+[name="Snowsant"]   Mmh— mmh—
+[name="Snowsant"]   Così dovrebbe andare, no? Proviamo ad avviarlo…
+[Character]
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[name="Sistema di climatizzazione del laboratorio"]   —*Ronzio elettrico*—
+[name="Sistema di climatizzazione del laboratorio"]   Avvio del sistema riuscito.
+[name="Sistema di climatizzazione del laboratorio"]   Registro di avvio dell'esperimento salvato. Impronta vocale confermata. Proprietario: Snowsant.
+[name="Sistema di climatizzazione del laboratorio"]   Temperatura ambiente attuale 14℃. Valutazione logica: temperatura ambiente anomala.
+[Character(name="char_383_snsant_1")]
+[name="Snowsant"]   Stavolta ha funzionato…! Uuh, tutti i soldi spesi in bollette sono finalmente serviti a qualcosa… Un momento, anomala?
+[name="Snowsant"]   Uuh… mi ricordo che c'era un registro di calibrazione… dov'era?
+[Character]
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[name="Sistema di climatizzazione del laboratorio"]   Numero di voci del registro di calibrazione: 1 
+[Character(name="char_383_snsant_1")]
+[name="Snowsant"]   È questo?
+[Character]
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[name="Sistema di climatizzazione del laboratorio"]   Valutazione della temperatura ambiente: nettamente superiore alla temperatura della zona nello stesso periodo. Causa presunta: l'esperimento. Nessuna fonte di calore rilevata. Nessuna reazione di Originium rilevata. Le voci di cui sopra sono state registrate. 
+[Character(name="char_383_snsant_1")]
+[name="Snowsant"]   Mh… la funzione di rilevamento delle reazioni di Originium l'ho aggiunta dopo, ma sembra molto più sensibile del previsto…
+[name="Snowsant"]   Allarghiamo un po' il raggio.
+[Character]
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[name="Sistema di climatizzazione del laboratorio"]   Ampliamento del raggio di rilevamento fallito. Causa: presenza di un gran numero di oggetti non reattivi entro il raggio. Presunto guasto del sistema, diagnosi in corso.
+[Character(name="char_383_snsant_1")]
+[name="Snowsant"]   Vediamo… la tecnica per monitorare le reazioni di Originium sfrutta il ritorno delle onde delle reazioni stesse, quindi un oggetto non reattivo vuol dire qualcosa che le Arti dell'Originium non riescono a rilevare affatto—
+[name="Snowsant"]   Isolato dalle reazioni di Originium? Un materiale completamente isolato dall'Originium…?
+[name="Snowsant"]   …Ma figuriamoci!
+[name="Snowsant"]   Ehm, allora vuol dire che c'è davvero un guasto… uuh… la bolletta…
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[Character]
+[PlayMusic(intro="$longmenoffice_intro", key="$longmenoffice_loop", volume=0.7, crossfade=2)]
+[Background(image="bg_lungmencommand",screenadapt="coverall")]
+[Blocker(a=0, fadetime=2, block=true)]
+[Character(name="char_2006_weiywfmzuki_1",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Wei Fumizuki"]   Questo è tutto ciò che riguarda l'incarico.
+[name="Wei Fumizuki"]   Rhodes Island si è sempre distinta nell'affrontare questioni simili. Attendo con interesse questa collaborazione.
+[Character(name="char_2006_weiywfmzuki_1",name2="char_002_amiya_1#3",focus=2)]
+[name="Amiya"]   Grazie, governatrice Wei.
+[Character]
+[dialog]
+[PlaySound(key="$flashback", volume=1)]
+[Blocker(a=1, r=1,g=1, b=1, fadetime=0.3, block=true)]
+[Image(fadetime=0)]
+[Character(name="char_empty",name2="avg_6D5_1#3")]
+[Background(image="avg_6D5_1", x=-20,y=0,xScale=1.1, yScale=1.1)]
+[Image(image="avg_6d5_amiya",x=-140,y=-70,xScale=1.1, yScale=1.1)]
+[Blocker(a=0, fadetime=0.3, block=true)]
+[BackgroundTween(image="avg_6D5_1",x=-20,y=0,xTo=20,yTo=0,xScale=1.1, yScale=1.1,xScaleTo=1.2, yScaleTo=1.2,duration=20)]
+[ImageTween(image="avg_6d5_amiya",x=-180,y=-70,xScale=1.1, yScale=1.1,xScaleTo=1.3, yScaleTo=1.3,xTo=-240,yTo=-90,duration=15)]
+Amiya, a capo di Rhodes Island: nonostante la giovane età, gode della fiducia di tutti.
+[delay(time=1)]
+[dialog]
+[Character]
+[PlaySound(key="$flashback2", volume=1)]
+[Blocker(a=1, r=1,g=1, b=1, fadetime=0.4, block=true)]
+[Image(fadetime=0)]
+[Background(image="bg_lungmencommand",screenadapt="coverall")]
+[Blocker(a=0, fadetime=0.4, block=true)]
+[Character(name="char_002_amiya_1#1")]
+[name="Amiya"]   (Dottore! Non hai ancora trovato Lava? Ancora no?)
+[Character(name="char_2006_weiywfmzuki_1",name2="char_002_amiya_1#1",focus=2)]
+[name="Amiya"]   Ehm, ehm. Governatrice Wei, ecco…
+[name="Amiya"]   La lista degli operatori che agiranno sul territorio di Lungmen… si può registrare anche senza che gli interessati siano presenti?
+[Character(name="char_2006_weiywfmzuki_1",name2="char_002_amiya_1#1",focus=1)]
+[name="Wei Fumizuki"]   …Si tratta della signorina Lava?
+[Decision(options="Niente le sfugge, governatrice Wei.;Dovrei fingere stupore?;……",values="1;2;3")]
+[Predicate(references="1;2;3")]
+[dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Image(image="ac6_3",x=40, y=40, xScale=0.9, yScale=0.9, fadetime=0)]
+[ImageTween(xFrom=40, yFrom=0, xTo=-40, yTo=0, xScale=0.9, yScale=0.9, duration=15, block=false)]
+[Blocker(a=0, fadetime=2, block=true)]
+[name="Wei Fumizuki"]   La signorina Lava è un'esperta di Catastrofi, con ricerche tutte sue sui disastri di epoche remote. È uno dei motivi principali per cui ci fidiamo di Rhodes Island.
+[name="Wei Fumizuki"]   Naturalmente sappiamo che gran parte degli operatori di Rhodes Island ha capacità eccellenti. Ma la signorina Lava possiede, sul Nian, delle—
+[dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Image(fadetime=0)]
+[Blocker(a=0, fadetime=1, block=true)]
+[Character]
+[Dialog]
+[stopmusic(fadetime=4)]
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[name="Agente dell'L.G.D."]   Governatrice Wei! Mi scusi se interrompo, è un'emergenza.
+[Character(name="char_2006_weiywfmzuki_1")]
+[name="Wei Fumizuki"]   Dica pure.
+[Character]
+[Dialog]
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[name="Agente dell'L.G.D."]   In città sono comparse delle squadre non identificate.
+[name="Agente dell'L.G.D."]   …Con le insegne di Reunion.
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[Character]
+[PlayMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.8, crossfade=1, delay=0.5)]
+[Background(image="bg_wild_a",screenadapt="coverall")]
+[Blocker(a=0, fadetime=2, block=true)]
+[PlaySound(key="$d_gen_walk_n")]
+[name="？？？"]   Queste tracce…
+[name="？？？"]   Quindi si sono infiltrati in città.
+[Character(name="avg_npc_044_1#3")]
+[name="？？？"]   No, dovrebbe essere uno solo, uno di loro, proprio come dicono i documenti.
+[name="？？？"]   …Lasciamo stare.
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[Background(image="bg_black",xScale=1.3, yScale=1.3)]
+[Character]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=2, block=false)]
+[Image(image="ac6_5",  xScale=0.7, yScale=0.7,fadetime=3,block=false)]
+[Delay(time=0.2)]
+[name="？？？"]   Chiunque sia arrivato stavolta, io lo fermerò.
+[name="？？？"]   Non ripeterò lo stesso errore. Mai più.
+[Delay(time=2)]
+[Dialog]
+[Blocker(fadetime=2,block=true)]
+[Image]

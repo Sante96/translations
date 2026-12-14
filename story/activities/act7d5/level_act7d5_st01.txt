@@ -1,0 +1,655 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 第一关（前）
+[Dialog]
+[Delay(time=1)]
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1,block=true)]
+[character]
+[Delay(time=0.5)]
+[Background(image="bg_trainingcom",screenadapt="coverall")]
+[Blocker(a=0, fadetime=3, block=true)]
+[PlayMusic(intro="$m_dia_street_intro", key="$m_dia_street_loop", volume=0.8, crossfade=1.5)]
+04:22 P.M.  Meteo/Sereno
+Nave di Rhodes Island, compartimento 5, campo d'addestramento
+[name="Vanilla"]     Hah! Haaah!
+[name="Vanilla"]     Fendente! Affondo! Colpo orizzontale!
+[name="Vanilla"]     Uff… ah…
+[Dialog]
+[Character(name="char_240_Vanilla_1#6",fadetime=1,blok=true)]
+[Delay(time=1)]
+[name="Vanilla"]     L'allenamento fisico… di oggi… uff, uff… finalmente è finito.
+[Decision(options="Attenta ai tuoi limiti, sei troppo severa con te stessa.;……;Tieni, una bevanda isotonica.",values="1;2;3")]
+[Predicate(references="1")]
+[Character(name="char_240_Vanilla_1")]
+[name="Vanilla"]     No, uff… va tutto bene! Sto benissimo, Dottore.
+[name="Vanilla"]     Conosco bene le mie condizioni: un allenamento di questa intensità è ancora entro quello che posso reggere.
+[name="Vanilla"]     Tempo fa Liskarm e l'istruttrice Dobermann mi hanno aiutata a sistemare la tabella di allenamento, non si preoccupi per me!
+[Predicate(references="2")]
+[Character(name="char_240_Vanilla_1")]
+[name="Vanilla"]     Uff… uff…
+[name="Vanilla"]     Mh? Che c'è, Dottore? Perché ha quell'aria così preoccupata?
+[name="Vanilla"]     Non si preoccupi, va tutto bene. Sono stanca, certo, ma ce la faccio!
+[Predicate(references="3")]
+[Character(name="char_240_Vanilla_1")]
+[name="Vanilla"]     Ah, uff… ah… grazie…
+[name="Vanilla"]     Aah… finalmente sono tornata in vita. Però questa bevanda, bleah, fa schifo come sempre.
+[name="Vanilla"]     L'istruttrice Dobermann ha ripetuto un sacco di volte che berla dopo l'esercizio fa bene, e lo dice anche Franka, ma ha davvero un sapore stranissimo.
+[Predicate(references="1;2;3")]
+[Character(name="char_240_Vanilla_1#5")]
+[name="Vanilla"]     Gli operatori che vengono ad allenarsi qui si impegnano tantissimo. Anch'io devo darmi da fare, non posso essere un peso per gli altri.
+[name="Vanilla"]     Ah, giusto, Dottore: fra un paio di giorni partirò in missione con le veterane della Blacksteel, quindi per un po' non verrò al campo d'addestramento. Grazie mille per tutti i suoi consigli in questo periodo!
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Background(image="bg_corridor",screenadapt="coverall")]
+[PlaySound(key="$d_gen_walk_n", volume=0.9)]
+[Blocker(a=0, fadetime=1, block=true)]
+[Character(name="char_240_Vanilla_1#3")]
+[name="Vanilla"]     … 
+[Decision(options="Sembra che tu abbia ancora qualcosa da dire.",values="1")]
+[Predicate(references="1")]
+[Character(name="char_240_Vanilla_1")]
+[name="Vanilla"]     Ah, n-non per niente è il Dottore… si vede così tanto?
+[name="Vanilla"]     Questa volta sono felicissima di poter andare in missione con le veterane, è ovvio. Solo che…
+[name="Vanilla"]     Io, ehm, ho degli animaletti, ecco, di solito me ne occupo io, ma quando vado in missione devo chiedere ad altri compagni di badarci per un po'.
+[name="Vanilla"]     Di solito lo chiedo alle veterane della Blacksteel.
+[name="Vanilla"]     Liskarm e Franka mi aiutano spesso, ma loro due vanno sempre in missione insieme, e anche nel tempo libero fanno quasi tutto in coppia.
+[name="Vanilla"]     Se non trovi una delle due, con l'altra in pratica non c'è speranza. 
+[Character(name="char_240_Vanilla_1#5")]
+[name="Vanilla"]     Franka sembra sempre pronta a scherzare, ma in realtà è affidabilissima. Puffball, Tiny, Kuro e Stout le vogliono tutti un gran bene!
+[name="Vanilla"]     A volte, quando non trovo nessuna delle due, mi aiuta anche Jessica, però, ehm, l'altra volta Kuro l'ha quasi fatta piangere dallo spavento.
+[Decision(options="Posso chiederti…",values="1")]
+[Predicate(references="1")]
+[Decision(options="Che genere di “animaletti” hai?",values="1")]
+[Predicate(references="1")]
+[Character(name="char_240_Vanilla_1#2")]
+[name="Vanilla"]     Eh?
+[name="Vanilla"]     Non le ho mai presentato Puffball e gli altri, Dottore?
+[Character(name="char_240_Vanilla_1#5")]
+[name="Vanilla"]     Puffball, Tiny e Kuro sono lumache di Originium, Stout è un piccolo granchio di roccia del deserto di Sargon: sono tutti adorabili!
+[Decision(options="……",values="1")]
+[Predicate(references="1")]
+[Character(name="char_240_Vanilla_1")]
+[name="Vanilla"]     Mh? Che c'è, Dottore?
+[Character(name="char_240_Vanilla_1#2")]
+[name="Vanilla"]     Oh no… Dottore, quello sguardo… n-no, eh, non si mangiano! Puffball, Tiny, Kuro e Stout non si mangiano! Lo so che lei, di nascosto dalla dottoressa Kal'tsit, mangia certi spuntini strani!
+[name="Vanilla"]     (Volevo chiedere al Dottore di occuparsene, ma a questo punto… uff, meglio di no.)
+[Character(name="char_240_Vanilla_1#3")]
+[name="Vanilla"]     Che guaio. Stavolta andiamo in missione tutte insieme: come faranno Puffball e gli altri?
+[name="Vanilla"]     Mh… gli altri operatori sembrano tutti avere le loro cose da fare. Chiederlo così, di punto in bianco, non sarà un po' scortese?
+[Decision(options="Perché non provi?",values="1")]
+[Predicate(references="1")]
+[Decision(options="Per esempio, chiedilo al prossimo operatore che passa di qui.",values="1")]
+[Predicate(references="1")]
+[Character(name="char_240_Vanilla_1#2")] 
+[name="Vanilla"]     Eh?! Ma è un po' troppo alla leggera!
+[name="Vanilla"]     Dottore, dice sul serio?!
+[Character(name="char_240_Vanilla_1#3")]
+[name="Vanilla"]     Chi sarà, chi arriverà… uuh, speriamo sia una persona affidabile…
+[dialog]
+[Character]
+[PlaySound(key="$d_gen_walk_n", volume=0.9)]
+[Delay(time=1)]
+[Decision(options="Arriva qualcuno.",values="1")]
+[Predicate(references="1")]
+[PlaySound(key="$d_gen_walk_n", volume=0.9)]
+[Delay(time=1)]
+[Character(name="char_240_Vanilla_1#2")] 
+[name="Vanilla"]     !
+[name="Vanilla"]     Dei passi… leggerissimi! E con un ritmo così regolare, così stabile: dev'essere un combattente eccellente!
+[name="Vanilla"]     Mh? Un profumo?
+[name="Vanilla"]     Questo profumo, se ricordo bene, è…
+[Dialog]
+[character]
+[Character(name="char_208_melan_1#2",fadetime=1,blok=true)]
+[Delay(time=2)]
+[Character(name="char_240_Vanilla_1")] 
+[name="Vanilla"]     Signorina Melantha!
+[Character(name="char_208_melan_1#2")]
+[CameraShake(duration=0.3, xstrength=5, ystrength=3, vibrato=30, randomness=90, fadeout=true, block=true)]
+[name="Melantha"]     ?!
+[name="Melantha"]     S-sì, sono io.
+[name="Melantha"]     Buon pomeriggio, Dottore, e anche a lei, signorina Vanilla.
+[name="Melantha"]     Ehm, scusate… avete bisogno di me per qualcosa?
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Blocker(a=0, fadetime=1, block=true)]
+[Character(name="char_240_Vanilla_1",name2="char_208_melan_1",focus=2)]
+[name="Melantha"]     Mi scusi, per una volta che mi chiede un favore, io invece…
+[Character(name="char_240_Vanilla_1#5",name2="char_208_melan_1",focus=1)]
+[name="Vanilla"]     Ma no! Lei mi ha aiutata tantissimo, signorina Melantha, grazie mille!
+[Character(name="char_240_Vanilla_1#5",name2="char_208_melan_1#4",focus=2)]
+[name="Melantha"]     Non è niente, ho solo girato la richiesta a Steward.
+[name="Melantha"]     E poi, sono contenta di essere stata utile.
+[Character(name="char_240_Vanilla_1#5")]
+[name="Vanilla"]     Oh.
+[name="Vanilla"]    (È arrossita!)
+[Character(name="char_210_stward_1#6")]
+[name="Steward"]     Ahah, fuori dal campo di battaglia la signorina Melantha si imbarazza ancora tanto facilmente.
+[name="Steward"]     Non preoccupatevi, voi due: degli animaletti della signorina Vanilla mi occupo io.
+[Character(name="char_240_Vanilla_1#5")]
+[name="Vanilla"]     Le sto dando davvero un gran disturbo, grazie infinite!
+[Character(name="char_208_melan_1")]
+[name="Melantha"]     Grazie, Steward.
+[Character(name="char_210_stward_1")]
+[name="Steward"]     Siete fin troppo gentili, voi due. Soprattutto lei, signorina Vanilla: non c'è nessun bisogno di tante formalità.
+[Character(name="char_240_Vanilla_1#2")]
+[name="Vanilla"]     M-ma come potrei! Siete tutti e due a Rhodes Island da prima di me, siete miei colleghi più anziani!
+[Character(name="char_240_Vanilla_1#2",name2="char_208_melan_1",focus=2)]
+[name="Melantha"]     Esagera…
+[Character(name="char_240_Vanilla_1",name2="char_208_melan_1",focus=1)]
+[name="Vanilla"]     A proposito, allora anche lei, signorina Melantha, verrà in questa missione?
+[name="Vanilla"]     Le veterane non me ne hanno parlato per niente…
+[Character(name="char_240_Vanilla_1",name2="char_208_melan_1",focus=2)]
+[name="Melantha"]     S-sì.
+[name="Melantha"]     È stato deciso all'ultimo momento, me l'hanno appena comunicato.
+[name="Melantha"]     È stata la mia maestra… ah, cioè, la signorina Franka: ha detto che voleva verificare i miei progressi con la spada, e visto che c'era l'occasione ha chiesto di aggiungermi alla squadra.
+[Character(name="char_240_Vanilla_1",name2="char_208_melan_1",focus=1)]
+[name="Vanilla"]     Eh, Franka? È lei che le insegna a usare la spada, signorina Melantha?
+[Character(name="char_240_Vanilla_1",name2="char_208_melan_1",focus=2)]
+[name="Melantha"]     Sì.
+[Character(name="char_240_Vanilla_1",name2="char_208_melan_1",focus=1)]
+[name="Vanilla"]     Ma Franka le insegna davvero come si deve…
+[name="Vanilla"]     Quando c'è da fare sul serio è affidabilissima, però… non è che a una ragazza seria come la signorina Melantha metta in testa idee strane?
+[Character(name="char_240_Vanilla_1#2",name2="char_208_melan_1",focus=1)]
+[name="Vanilla"]     No, no, più ci penso e più mi preoccupo!
+[Character(name="char_240_Vanilla_1#2",name2="char_208_melan_1",focus=2)]
+[name="Melantha"]     No! Non è così! La signorina Franka scherza sempre, ma con la spada è serissima!
+[name="Melantha"]     È grazie alla signorina Franka se ho fatto tutti questi progressi! E poi, la mia maestra non mi ha insegnato nessuna cosa strana!
+[name="Melantha"]     Ah…
+[name="Melantha"]     …Mi scusi, mi sono un po' agitata.
+[Character(name="char_240_Vanilla_1#5",name2="char_208_melan_1",focus=1)]
+[name="Vanilla"]     A quanto pare tra lei e Franka c'è un bel rapporto, signorina Melantha.
+[name="Vanilla"]     Mh, se Franka le insegna la spada come si deve, allora sono tranquilla.
+[name="Vanilla"]     Con la spada Franka è davvero formidabile: alla Blacksteel, negli incontri tra colleghi, nei duelli di sola scherma non l'ho mai vista perdere!
+[Character(name="char_240_Vanilla_1#5",name2="char_208_melan_1#4",focus=2)]
+[name="Melantha"]     La mia maestra è bravissima, ho ancora tantissimo da imparare.
+[name="Melantha"]     Ah, ecco, scusate, si è fatto tardi, devo andare.
+[name="Melantha"]     Ho un appuntamento con Ansel, oggi devo fare un controllo di routine.
+[Character(name="char_240_Vanilla_1",name2="char_208_melan_1#4",focus=1)]
+[name="Vanilla"]     Un controllo di routine?
+[Character(name="char_240_Vanilla_1",name2="char_208_melan_1",focus=2)]
+[name="Melantha"]     Sì. Il controllo per l'oripatia…
+[Character(name="char_240_Vanilla_1",name2="char_208_melan_1",focus=1)]
+[name="Vanilla"]     …Capisco.
+[Character(name="char_208_melan_1",name2="char_210_stward_1#2",focus=2)]
+[name="Steward"]     Eh, così spesso? Mi pare che tu l'abbia fatto solo un paio di giorni fa.
+[name="Steward"]     E dopo l'ultimo controllo il reparto medico ti ha cambiato farmaco, no?
+[Character(name="char_208_melan_1",name2="char_210_stward_1#2",focus=1)]
+[name="Melantha"]     Sì, mi hanno dato un farmaco nuovo, per questo devo tornare per un controllo.
+[name="Melantha"]     Non preoccuparti, anche la dottoressa Warfarin dice che per ora la malattia è sotto controllo.
+[Character(name="char_208_melan_1",name2="char_210_stward_1#4",focus=2)]
+[name="Steward"]     …Davvero? Allora meno male.
+[name="Steward"]     Al resto pensa pure a me, tu vai.
+[Character(name="char_240_Vanilla_1#5",name2="char_208_melan_1",focus=1)]
+[name="Vanilla"]     Grazie davvero, questa volta! Quando avrà finito il controllo, signorina Melantha, se non le dispiace, che ne dice di andare a prendere un tè insieme?
+[Character(name="char_240_Vanilla_1#5",name2="char_208_melan_1#4",focus=2)]
+[name="Melantha"]     Eh, un tè?… Sì, sì! Volentieri!
+[Character(name="char_240_Vanilla_1#5",name2="char_208_melan_1#6",focus=2)]
+[name="Melantha"]     Allora è deciso!
+[Character(name="char_208_melan_1#6")]
+[name="Melantha"]     Steward, allora conto su di te.
+[Dialog]
+[PlaySound(key="$rungeneral", volume=0.9)]
+[Character(fadetime=1,block=true)]
+[Delay(time=2)]
+[Character(name="char_240_Vanilla_1",name2="char_210_stward_1#6",focus=2)]
+[name="Steward"]     …
+[name="Steward"]     Grazie, signorina Vanilla.
+[Character(name="char_240_Vanilla_1",name2="char_210_stward_1#6",focus=1)]
+[name="Vanilla"]     Mh? Per cosa?
+[Character(name="char_240_Vanilla_1",name2="char_210_stward_1",focus=2)]
+[name="Steward"]     Niente. Non ci faccia caso.
+[Character(name="char_240_Vanilla_1#5")]
+[name="Vanilla"]     Mh?
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Blocker(a=0, fadetime=1, block=true)]
+[Character(name="char_240_Vanilla_1")]
+[name="Vanilla"]     Ho come l'impressione… che la signorina Melantha sia cambiata parecchio. Sorride molto di più.
+[Character(name="char_240_Vanilla_1",name2="char_210_stward_1",focus=2)]
+[name="Steward"]     Anche lei la pensa così, signorina Vanilla? Rispetto a quando abbiamo formato la squadra, adesso la signorina Melantha è molto più sicura di sé.
+[Character(name="char_240_Vanilla_1",name2="char_210_stward_1",focus=1)]
+[name="Vanilla"]     Sicura di sé…? Mh, sì, è proprio così: sicura di sé.
+[name="Vanilla"]     Ho sempre avuto la sensazione che qui a Rhodes Island la gente fosse diversa dagli infetti che avevo conosciuto prima. Forse è perché tutti si sforzano ancora di vivere e non si sottovalutano?
+[name="Vanilla"]     A volte mi dimentico persino che sono infetti.
+[name="Vanilla"]     È incredibile.
+[Character(name="char_240_Vanilla_1",name2="char_210_stward_1",focus=2)]
+[name="Steward"]     Ahah, incredibile? Io non direi.
+[name="Steward"]     Rhodes Island è stata costretta a farsi coinvolgere in parecchie faccende, ma in sostanza resta un'azienda farmaceutica: il suo cuore sono sempre stati la ricerca sui farmaci e le cure per gli infetti.
+[name="Steward"]     Gli infetti che arrivano fin qui sono, già in partenza, persone che non vogliono arrendersi e che cercano ancora di curarsi, non crede?
+[Character(name="char_240_Vanilla_1",name2="char_210_stward_1",focus=1)]
+[name="Vanilla"]     Detta così, in effetti è vero.
+[Character(name="char_240_Vanilla_1",name2="char_210_stward_1",focus=2)]
+[name="Steward"]     Per questo spesso abbiamo ancora più bisogno di collaborare con altre organizzazioni, per compensare le nostre mancanze… Come con la Blacksteel, per esempio.
+[name="Steward"]     Poter contare sulle forze di professionisti come lei, signorina Vanilla, alleggerisce di molto il peso su noi operatori: dobbiamo ringraziarvi tutti.
+[Character(name="char_240_Vanilla_1#2",name2="char_210_stward_1",focus=1)] 
+[name="Vanilla"]     Ma no, io non sono ancora una professionista, sono solo una tirocinante! Le veterane, loro sì che sono mercenarie professioniste con esperienza!
+[name="Vanilla"]     A differenza di Liskarm e delle altre, forse, io ho dovuto superare un esame per ottenere il posto nello scambio con Rhodes Island.
+[Character(name="char_240_Vanilla_1#2",name2="char_210_stward_1",focus=2)]
+[name="Steward"]     Un esame?
+[Character(name="char_240_Vanilla_1",name2="char_210_stward_1",focus=1)] 
+[name="Vanilla"]     Sì, un esame. C'erano sia la prova pratica che quella scritta.
+[name="Vanilla"]     Per passare lo scritto, sono rimasta in biblioteca a studiare tutta la notte per un'intera settimana!
+[Character(name="char_240_Vanilla_1",name2="char_210_stward_1",focus=2)]
+[name="Steward"]     …Ahahah, che fatica.
+[name="Steward"]     Però è un po' una sorpresa: a sentirla, la Blacksteel tiene a questa collaborazione più di quanto pensassi.
+[Character(name="char_240_Vanilla_1",name2="char_210_stward_1",focus=1)] 
+[name="Vanilla"]     Come dire… con il diffondersi dell'oripatia, anche dentro la Blacksteel ci sono parecchi mercenari che si sono infettati.
+[name="Vanilla"]     Nell'organizzazione non è un gran problema. Per un mercenario, l'oripatia forse non fa poi tanta paura: dopotutto il nostro lavoro, agli occhi della gente comune, è già piuttosto pericoloso.
+[Character(name="char_240_Vanilla_1",name2="char_210_stward_1",focus=2)]
+[name="Steward"]     In un caso o nell'altro, insomma, ci si rimette la pelle.
+[Character(name="char_240_Vanilla_1",name2="char_210_stward_1",focus=1)]
+[name="Vanilla"]     Esatto.
+[name="Vanilla"]     Però, anche se a noi non importa molto, la maggior parte dei clienti non ha molta voglia di assumere degli infetti. Meno incarichi, meno soldi: immagino che ai piani alti ci siano stati parecchi mal di testa.
+[name="Vanilla"]     La collaborazione con Rhodes Island è cominciata più o meno in quel periodo, credo? Ne ho sentito parlare un po' da Franka, ma i dettagli non li conosco.
+[Character(name="char_240_Vanilla_1",name2="char_210_stward_1",focus=2)]
+[name="Steward"]     Capisco…
+[Character(name="char_240_Vanilla_1",name2="char_210_stward_1",focus=1)]
+[name="Vanilla"]     Per fortuna sono riuscita a ottenere il posto, così adesso posso vedere un sacco di cose mai viste, conoscere tante persone diverse: ogni giorno è pienissimo!
+[name="Vanilla"]     E poi, il dolce gratis che la mensa offre una volta a settimana è davvero buonissimo! Da quando sono qui per lo scambio, forse sono ingrassata tantissimo…
+[Character(name="char_240_Vanilla_1",name2="char_210_stward_1",focus=2)]
+[name="Steward"]     Ma no. Basta mantenere un'alimentazione equilibrata, e mangiare un po' di più va benissimo. Certo, non le consiglio di abbuffarsi: la salute è la cosa più importante.
+[Character(name="char_240_Vanilla_1#2",name2="char_210_stward_1",focus=1)]
+[name="Vanilla"]     No no no, signor Steward, lei non capisce!
+[name="Vanilla"]     Non c'entra cosa ne pensano gli altri, è una questione che influisce sull'umore!
+[Character(name="char_240_Vanilla_1#2",name2="char_210_stward_1#2",focus=2)]
+[name="Steward"]     A-ah, sì?
+[dialog]
+[character]
+[name="？？？"]     Giusto, giusto, ben detto. Vanillina sì che se ne intende.
+[PlaySound(key="$d_gen_walk_n")]
+[Character(name="char_017_homura_3#4",name2="avg_npc_045",fadetime=1,block=true)]
+[delay(time=2)]
+[Character(name="char_240_Vanilla_1#2")]
+[name="Vanilla"]     Ah, signorina Blaze!… Eh?
+[name="Vanilla"]     Signorina Blaze, questa bambina è…?
+[Character(name="char_017_homura_3#4")] 
+[name="Blaze"]     Parli di questo scricciolo? Si chiama Dora, è una mia piccola amica.
+[name="Blaze"]     Uff, ancora con questa “signorina”? Te l'ho già detto che non servono formalità. Hai proprio la testa dura.
+[Character(name="avg_npc_045")] 
+[name="Dora"]   …Ciao, fratellone, sorellona.
+[Character(name="char_240_Vanilla_1",name2="avg_npc_045",focus=1)]
+[name="Vanilla"]     Ehm, ciao.
+[Character(name="avg_npc_045",name2="char_210_stward_1",focus=2)]
+[name="Steward"]     Buon pomeriggio, signorina Dora. Oggi hai preso la medicina da brava?
+[Character(name="avg_npc_045",name2="char_210_stward_1",focus=1)]
+[name="Dora"]     (Annuisce)
+[Character(name="char_017_homura_3#4")] 
+[name="Blaze"]     Però, con la scusa che la medicina era troppo amara, mi ha costretta a leggerle storie per mezz'ora.
+[name="Blaze"]     Piccola peste, non credere che non lo sappia: l'altra volta hai detto che la medicina era amara, e poi la dottoressa Kal'tsit ne ha migliorato il sapore!
+[Character(name="char_017_homura_3#4",name2="avg_npc_045",focus=2)]
+[name="Dora"]     M-ma fa schifo davvero! Anche tu dici che fa schifo, sorellona Blaze!
+[Character(name="char_017_homura_3#4",name2="avg_npc_045",focus=1)]
+[name="Blaze"]     La mia è un'altra, non cercare scuse.
+[Character(name="char_017_homura_3#4",name2="avg_npc_045",focus=2)]
+[name="Dora"]     Uuh.
+[name="Dora"]     Ah, devo tornare…
+[Character(name="char_017_homura_3#4",name2="avg_npc_045",focus=1)]
+[name="Blaze"]     Mh?
+[name="Blaze"]     Oh, è ora della lezione?
+[Character(name="char_017_homura_3#4",name2="avg_npc_045",focus=2)]
+[name="Dora"]     Sì, la sorellona del reparto medico ci insegna i lavoretti, oggi impariamo a fare i fiori di carta!
+[Character(name="char_017_homura_3#4",name2="avg_npc_045",focus=1)]
+[name="Blaze"]     Allora ti do una caramella in cambio: quando hai imparato, ne fai uno anche per me?
+[Character(name="char_017_homura_3#4",name2="avg_npc_045",focus=2)]
+[name="Dora"]     Ehehe, ci penso su.
+[Character(name="avg_npc_045")] 
+[name="Dora"]     Ciao ciao, fratellone e sorellona!
+[Dialog]
+[PlaySound(key="$rungeneral", volume=0.9)]
+[Character(fadetime=1,block=true)]
+[Delay(time=2)]
+[Character(name="char_210_stward_1")]
+[name="Steward"]     Piano, piano, non correre così, che cadi—
+[name="Steward"]     Ah… è caduta.
+[Character(name="char_017_homura_3#4")] 
+[name="Blaze"]     Questa peste…
+[Character(name="char_240_Vanilla_1#5")]
+[name="Vanilla"]     Ahah, è proprio piena di energia.
+[Character(name="char_017_homura_3#4")] 
+[name="Blaze"]     Vero? Sembra tranquilla tranquilla, ma se la lasci fare ti mette la casa sottosopra. L'unico modo per farla stare buona è spaventarla con Warfarin… Va be', lasciamo perdere.
+[name="Blaze"]     È raro vedervi insieme, voi due. Vanillina, di solito non stai sempre con quelle della Blacksteel? Che c'è, Amiya ha finalmente deciso di organizzarci una festa con i nostri partner?
+[Character(name="char_240_Vanilla_1")]
+[name="Vanilla"]     Eh? Q-questo, no…
+[Character(name="char_017_homura_3#4",name2="char_210_stward_1",focus=2)]
+[name="Steward"]     Signorina Blaze, non faccia questi scherzi!
+[Character(name="char_017_homura_3#4",name2="char_210_stward_1",focus=1)]
+[name="Blaze"]     Ti sembrava uno scherzo? Peccato, perché a me una festa piacerebbe davvero, per rilassarci un po' tutti insieme.
+[Character(name="char_017_homura_3#4",name2="char_210_stward_1",focus=2)]
+[name="Steward"]     L'occasione arriverà. E poi, in privato non ne avete già fatte un sacco? La signorina Blaze ha fatto bere fino a vomitare parecchi operatori dei nostri partner.
+[Character(name="char_017_homura_3#4",name2="char_210_stward_1",focus=1)]
+[name="Blaze"]     Quelle erano private, non contano!
+[Character(name="char_240_Vanilla_1")]
+[name="Vanilla"]     Allora la festa a base di alcol da incubo di cui parlava Liskarm l'altra volta era questa…
+[name="Vanilla"]     A proposito, la bambina di prima è anche lei di Rhodes Island?
+[Character(name="char_210_stward_1")]
+[name="Steward"]     Dora? È qui per curarsi, quindi conta come personale in organico, no?
+[Character(name="char_017_homura_3#4")] 
+[name="Blaze"]     Conta. Però la sua scheda è classificata diversamente dalla tua e dalla mia: nei fascicoli del personale chi combatte ha un trattamento a parte, e anche i fascicoli della logistica vengono gestiti separatamente… credo?
+[Character(name="char_210_stward_1")]
+[name="Steward"]     Perché quel tono così incerto…
+[Character(name="char_017_homura_3#4")] 
+[name="Blaze"]     Di queste cose non me ne intendo.
+[name="Blaze"]     Che c'è, ti interessa tanto Dora?
+[Character(name="char_240_Vanilla_1",name2="char_017_homura_3#4",focus=1)]
+[name="Vanilla"]     Be', in effetti un pochino sì. Mi pare di averla vista anche quando sono appena arrivata…
+[Character(name="char_240_Vanilla_1",name2="char_017_homura_3#4",focus=2)]
+[name="Blaze"]     Racconta?
+[Character(name="char_240_Vanilla_1")]
+[name="Vanilla"]     Quella volta ero venuta a consegnare al Dottore i miei documenti, e fuori dalla porta c'era una bambina infetta molto carina che aspettava con i suoi genitori.
+[name="Vanilla"]     Era ancora piccolissima, ma molto giudiziosa: niente capricci, niente chiasso, se ne stava lì abbracciata a una bambola tutta rovinata.
+[name="Vanilla"]     Non era niente di che, eppure mi è rimasta in mente.
+[Character(name="char_240_Vanilla_1",name2="char_017_homura_3#4",focus=2)]
+[name="Blaze"]     Allora è proprio lei, è Dora. Quella bambola era ridotta a brandelli: le avevo detto che gliene avrei comprata una nuova, ma non ha voluto saperne, così alla fine ho chiesto a Bibeak di rattoppargliela.
+[Character(name="char_240_Vanilla_1",name2="char_017_homura_3#4",focus=1)]
+[name="Vanilla"]     Quindi era davvero…
+[Character(name="char_210_stward_1#3")]
+[name="Steward"]     Quella bambina, se ricordo bene… è di Victoria, vero?
+[Character(name="char_017_homura_3#4",name2="char_210_stward_1#3",focus=1)]
+[name="Blaze"]     Così dicono. Nella sua cartella clinica c'è scritto che è rimasta coinvolta in una rissa di strada e ha inalato troppa polvere di Originium.
+[name="Blaze"]     Ci avevo dato un'occhiata quando aiutavo Hibiscus a convincerla a farsi fare un'iniezione.
+[Character(name="char_017_homura_3#4",name2="char_210_stward_1#3",focus=2)]
+[name="Steward"]     I bambini di quel reparto hanno storie diverse, ma adesso si trovano tutti in una situazione simile.
+[name="Steward"]     Cardigan va spesso a giocare con loro, e Ansel la sera, dopo aver dato le medicine, si ferma sempre a raccontare qualche storia. Sono tutti bambini bravi e pieni di ottimismo.
+[Character(name="char_017_homura_3#4",name2="char_210_stward_1#3",focus=1)]
+[name="Blaze"]     Quella ragazzina di Dora è fin troppo ottimista: continua a dire che da grande vuole entrare nella mia squadra operativa. Ma ti pare che le venga un'idea così balorda?
+[Character(name="char_017_homura_3#4",name2="char_210_stward_1",focus=2)]
+[name="Steward"]     Entrare nella squadra della signorina Blaze? In effetti è un'idea balorda.
+[Character(name="char_017_homura_3#4",name2="char_210_stward_1",focus=1)]
+[name="Blaze"]     Ehi.
+[Character(name="char_210_stward_1")]
+[name="Steward"]     Storie del genere qui sono piuttosto comuni. Anche solo in una delle zone di cura del reparto medico, se ne troverebbero parecchi con esperienze simili.
+[Character(name="char_017_homura_3#4")] 
+[name="Blaze"]     In effetti non è una novità. Questo mondo fa proprio schifo.
+[Character(name="char_240_Vanilla_1#3")]
+[name="Vanilla"]     …
+[name="Vanilla"]     Lei… è molto malata?
+[name="Vanilla"]     E poi quella famiglia non sembrava benestante… non avevano l'aria di potersi permettere le cure. A dire il vero, non mi aspettavo proprio di rivederla.
+[Character(name="char_240_Vanilla_1#3",name2="char_017_homura_3#4",focus=2)]
+[name="Blaze"]     Di norma, se chi decide non è impazzito, un paziente senza soldi e in punto di morte non lo accetta di certo.
+[Character(name="char_210_stward_1#2")]
+[name="Steward"]     Ma è il modo di dirlo… uff.
+[name="Steward"]     Però la signorina Blaze ha ragione. Per ora non esiste una cura per l'oripatia, e anche le organizzazioni che curano gli infetti hanno risorse molto limitate.
+[name="Steward"]     …Ed è per questo che la situazione degli infetti è così difficile.
+[Character(name="char_240_Vanilla_1#3",name2="char_210_stward_1#2",focus=1)]
+[name="Vanilla"]     Però Rhodes Island queste persone non le ha respinte!
+[name="Vanilla"]     Rhodes Island non è piccola, ma rispetto alle organizzazioni davvero grandi non c'è paragone: la differenza è enorme.
+[name="Vanilla"]     Da quando sono arrivata a Rhodes Island ho visto tante persone. Tanti infetti venuti qui a cercare cure.
+[name="Vanilla"]     E tra questi pazienti, c'è chi si è fatto avanti dicendo di essere pronto a scendere in battaglia.
+[Character(name="char_240_Vanilla_1#3",name2="char_210_stward_1",focus=2)]
+[name="Steward"]     Tutti noi della squadra di riserva A4 siamo così.
+[Character(name="char_240_Vanilla_1",name2="char_210_stward_1",focus=1)]
+[name="Vanilla"]     Anche lei, signor Steward?
+[Character(name="char_240_Vanilla_1",name2="char_210_stward_1",focus=2)]
+[name="Steward"]     Certo.
+[Character(name="char_240_Vanilla_1",name2="char_210_stward_1",focus=1)]
+[name="Vanilla"]     …
+[name="Vanilla"]     Prima di partecipare al progetto di collaborazione della Blacksteel, non avevo mai nemmeno sentito parlare di un'organizzazione così. Un'organizzazione… che cura gli infetti, e che può persino non chiedere niente in cambio.
+[Character(name="char_017_homura_3#4")] 
+[name="Blaze"]     Non è così.
+[Character(name="char_240_Vanilla_1",name2="char_017_homura_3#4",focus=1)]
+[name="Vanilla"]     Eh?
+[name="Vanilla"]     Come, non è così?
+[Character(name="char_240_Vanilla_1",name2="char_017_homura_3#4",focus=2)]
+[name="Blaze"]     Non è che non chiediamo niente in cambio: è che possiamo “non chiedere un compenso in denaro”.
+[name="Blaze"]     Dare e basta, a senso unico, è un peso troppo grande, e lo è per tutte e due le parti: non può durare. Per quanto Amiya sia una brava persona, una cosa del genere non la farebbe mai.
+[name="Blaze"]     Possiamo offrire le cure, ma non sono affatto gratis.
+[name="Blaze"]     Guarda! Eccone qui un bell'esempio!
+[Character(name="char_017_homura_3#4",name2="char_210_stward_1#4",focus=2)]
+[name="Steward"]     Ahi, signorina Blaze, se continua a darmi pacche sulla spalla finirà per spaccarmela!
+[Character(name="char_017_homura_3#4")] 
+[name="Blaze"]     Puoi scegliere di fare qualsiasi cosa sia utile a Rhodes Island in cambio delle cure che ti offre. E ovviamente non solo combattere: anzi, chi combatte è proprio il gruppetto più raro.
+[name="Blaze"]     C'è la logistica che sbriga le scartoffie, il personale tecnico che manda avanti la nave, gli inviati che tengono i contatti con le varie sedi distaccate, e poi chi si occupa degli acquisti e delle pulizie di tutti i giorni…
+[name="Blaze"]     Anche se vuoi andare a lavare i piatti in mensa, nessun problema. Basta che tu lo voglia e che sia utile.
+[Character(name="char_210_stward_1")]
+[name="Steward"]     A sentirlo di nuovo, continuo a pensare che sia un'idea davvero idealista.
+[Character(name="char_017_homura_3#4",name2="char_210_stward_1",focus=1)]
+[name="Blaze"]     Ti dà fastidio?
+[Character(name="char_017_homura_3#4",name2="char_210_stward_1",focus=2)]
+[name="Steward"]     Per niente.
+[Character(name="char_017_homura_3#4",name2="char_210_stward_1",focus=1)]
+[name="Blaze"]     (Fischietta)
+[Character(name="char_240_Vanilla_1",name2="char_017_homura_3#4",focus=1)]
+[name="Vanilla"]     Però, però! Una bambina piccola come Dora, cosa può fare per aiutare Rhodes Island?
+[Character(name="char_240_Vanilla_1",name2="char_017_homura_3#4",focus=2)]
+[name="Blaze"]     Guarda, adesso vanno a imparare a fare i fiori di carta.
+[Character(name="char_240_Vanilla_1",name2="char_017_homura_3#4",focus=1)]
+[name="Vanilla"]     Eh?
+[Character(name="char_240_Vanilla_1",name2="char_017_homura_3#4",focus=2)]
+[name="Blaze"]     I fiori di carta che piegheranno serviranno a decorare la sala della festa, e verranno regalati a tutti gli operatori che tornano sulla nave.
+[Character(name="char_017_homura_3#4",name2="char_210_stward_1",focus=2)]
+[name="Steward"]     E da quando è stata decisa questa festa?
+[Character(name="char_017_homura_3#4",name2="char_210_stward_1",focus=1)]
+[name="Blaze"]     Da adesso. L'ho decisa io.
+[Character(name="char_017_homura_3#4",name2="char_210_stward_1",focus=2)]
+[name="Steward"]     …
+[Character(name="char_017_homura_3#4")] 
+[name="Blaze"]     Non importa. Quello che importa è che ogni lavoro ha la sua ricompensa: quello che fanno questi piccoletti sembra diverso da quello che faccio io, ma per Rhodes Island sono importanti tutti e due.
+[name="Blaze"]     Sul serio, lo so che qualcuno di voi in privato dice che Rhodes Island è un'azienda sfruttatrice, eh?
+[Character(name="char_240_Vanilla_1",name2="char_017_homura_3#4",focus=1)]
+[name="Vanilla"]     Era uno scherzo, solo uno scherzo!
+[Character(name="char_240_Vanilla_1",name2="char_017_homura_3#4",focus=2)]
+[name="Blaze"]     Tranquilla, lo dico anch'io quando voglio punzecchiare il Dottore.
+[Character(name="char_240_Vanilla_1",name2="char_017_homura_3#4",focus=1)]
+[name="Vanilla"]     Signorina Blaze! Sia un po' seria…!
+[Character(name="char_017_homura_3#4",name2="char_210_stward_1",focus=2)]
+[name="Steward"]     Mh… forse la penso un po' diversamente dalla signorina Blaze.
+[name="Steward"]     Tra noi, c'è chi lavora per Rhodes Island in cambio delle cure, ma molti di più hanno le loro cose da fare, che per caso vanno nella stessa direzione di Rhodes Island.
+[name="Steward"]     E naturalmente ci sono anche tanti che credono davvero negli ideali di Amiya e degli altri, e sono pronti a dare tutto per quegli ideali.
+[Character(name="char_017_homura_3#4",name2="char_210_stward_1",focus=1)]
+[name="Blaze"]     (Fischio)
+[Character(name="char_210_stward_1")]
+[name="Steward"]     Non tutti hanno per forza la stessa volontà: è solo che per caso percorrono questa strada nella stessa direzione, ed è per questo che in questo momento si trovano fianco a fianco.
+[Character(name="char_240_Vanilla_1",name2="char_210_stward_1",focus=1)]
+[name="Vanilla"]     Mi pare di aver capito un po', però…
+[Character(name="char_240_Vanilla_1",name2="char_210_stward_1",focus=2)]
+[name="Steward"]     Non si preoccupi, non c'è bisogno di pensarci troppo.
+[name="Steward"]     Per come la vedo io, va già bene così: tutti stanno migliorando poco a poco, ed è una sensazione che rende davvero felici.
+[name="Steward"]     Anche lei, signorina Vanilla: ultimamente sorride molto di più.
+[Character(name="char_240_Vanilla_1",name2="char_210_stward_1",focus=1)]
+[name="Vanilla"]     Eh, eh, davvero?
+[name="Vanilla"]     Forse è perché a Rhodes Island le mie giornate sono così piene, anche se ci sono ancora tante cose a cui non sono abituata…
+[name="Vanilla"]     Tipo le porte che si aprono da sole all'improvviso, e poi, l'ultima volta che ero in corridoio, un carrello medico mi ha rivolto la parola di punto in bianco… mi sono presa un bello spavento!
+[Character(name="char_240_Vanilla_1",name2="char_210_stward_1",focus=2)]
+[name="Steward"]     Ahahah, a quanto pare lei proprio non sa come prendere questo genere di cose, signorina Vanilla.
+[name="Steward"]     L'altra volta Adnachiel mi ha raccontato che lei, signorina Vanilla, gli ha spezzato in due il fucile giocattolo a elastici che aveva costruito per la signorina Exusiai.
+[Character(name="char_240_Vanilla_1#2",name2="char_210_stward_1",focus=1)]
+[name="Vanilla"]     Allora l'aveva fatto lui?!
+[name="Vanilla"]     Mi-mi dispiace, mi sono spaventata per l'elastico che è schizzato fuori e d'istinto…
+[name="Vanilla"]     Mi dispiace davvero tanto!!
+[Character(name="char_240_Vanilla_1#2",name2="char_210_stward_1",focus=2)]
+[name="Steward"]     Non si preoccupi, Adnachiel non se l'è presa. Lui è fatto così: parla poco, ma ha un buon cuore.
+[name="Steward"]     Questo glielo posso garantire.
+[name="Steward"]     Però, ecco, se dovesse venire di nuovo da lei con qualche strano marchingegno e darle fastidio, può rivolgersi a me, oppure alla signorina Melantha.
+[Character(name="char_017_homura_3#4")] 
+[name="Blaze"]     Ehi, a proposito, mi è appena venuto in mente: in fondo questa storia dell'azienda sfruttatrice non è poi così campata in aria, no?
+[Character(name="char_017_homura_3#4",name2="char_210_stward_1",focus=2)]
+[name="Steward"]     …E adesso cosa sta dicendo?
+[Character(name="char_017_homura_3#4",name2="char_210_stward_1",focus=1)]
+[name="Blaze"]     Quello che facciamo con questi bambini, come si chiama… un investimento anticipato?
+[Character(name="char_240_Vanilla_1",name2="char_017_homura_3#4",focus=1)]
+[name="Vanilla"]     Un investimento… anticipato?
+[Character(name="char_017_homura_3#4")] 
+[name="Blaze"]     Ma sì, e ne vale anche la pena, no? Rhodes Island insegna un sacco di cose a questi bambini: magari i piccoletti in tante cose sono già più bravi di te e di me. Io, per dire, appena vedo numeri e simboli mi viene il mal di testa.
+[name="Blaze"]     Magari un giorno diventeranno tutti bravissimi, molto più bravi di me, e riusciranno a fare tante cose che io non so fare.
+[name="Blaze"]     A pensarci bene, ci abbiamo guadagnato.
+[Character(name="char_017_homura_3#4",name2="char_210_stward_1",focus=2)]
+[name="Steward"]     Guadagnato cosa? Mica è detto—
+[Character(name="char_017_homura_3#4",name2="char_210_stward_1",focus=1)]
+[name="Blaze"]     Zitto. Sst, lasciami sognare, non dirlo.
+[dialog]
+[character]
+[PlaySound(key="$phonevibration",volume=0.6)]
+[Character(name="char_017_homura_3#4")] 
+[name="Blaze"]     Oh, è Amiya.
+[name="Blaze"]     Sembra un'altra missione. Ho una voglia di saltare il turno… quasi quasi lo salto davvero.
+[name="Blaze"]     Allora io vado, eh! Vanilla, Steward, quando la festa sarà decisa ci beviamo qualcosa insieme!
+[Dialog]
+[PlaySound(key="$rungeneral", volume=0.9)]
+[Character(fadetime=1,block=true)]
+[Delay(time=2)]
+[Character(name="char_240_Vanilla_1",name2="char_210_stward_1",focus=1)]
+[name="Vanilla"]     Dice così, ma se n'è andata piena di energia…
+[name="Vanilla"]     Faremo davvero una festa? E se io non so bere, come faccio?
+[Character(name="char_240_Vanilla_1",name2="char_210_stward_1",focus=2)]
+[name="Steward"]    Uff. Non ci faccia caso, la signorina Blaze è sempre così: non la costringerà davvero.
+[Character(name="char_240_Vanilla_1",name2="char_210_stward_1",focus=1)]
+[name="Vanilla"]     No? Allora è un po' deludente…
+[Character(name="char_240_Vanilla_1",name2="char_210_stward_1",focus=2)]
+[name="Steward"]     ??
+[Character(name="char_240_Vanilla_1",name2="char_210_stward_1",focus=1)]
+[name="Vanilla"]     Ah, siamo arrivati alla mia stanza.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Background(image="bg_room_2",screenadapt="coverall")]
+[Blocker(a=0, fadetime=1, block=true)]
+[Character(name="char_240_Vanilla_1#5")]
+[name="Vanilla"]     Prego, entri pure, non faccia complimenti.
+[Character(name="char_240_Vanilla_1#5",name2="char_210_stward_1",focus=2)]
+[name="Steward"]     Allora, permesso.
+[name="Steward"]     Eh… quindi questa è la stanza della signorina Vanilla.
+[Character(name="char_240_Vanilla_1#5",name2="char_210_stward_1",focus=1)]
+[name="Vanilla"]     È un po' in disordine, mi scusi.
+[name="Vanilla"]     Ah, Puffball e gli altri sono qui.
+[Character(name="char_240_Vanilla_1#5",name2="char_210_stward_1",focus=2)]
+[name="Steward"]     Puffball? Davvero un nome car…
+[dialog]
+[Character(name="char_210_stward_1#5")]
+[name="Steward"]     …ino.
+[name="Steward"]     …
+[name="Steward"]     Signorina Vanilla, gli animaletti di cui parlava sono… questi, qui.
+[Character(name="char_240_Vanilla_1#5",name2="char_210_stward_1#5",focus=1)]
+[name="Vanilla"]     Sì!
+[name="Vanilla"]     Sono tutte creature molto comuni dalle mie parti, carinissime, vero?
+[Character(name="char_240_Vanilla_1#5",name2="char_210_stward_1#5",focus=2)]
+[name="Steward"]     Mh, mh…
+[name="Steward"]     (Ma cosa voleva dire, esattamente, la parola “carino”…)
+[Character(name="char_240_Vanilla_1#2",name2="char_210_stward_1#5",focus=1)]
+[name="Vanilla"]     Ah, non si preoccupi, signor Steward: Kuro è grosso, ma ha il carattere più mansueto di tutti, non è per niente pericoloso!
+[name="Vanilla"]     Uff… ogni volta che sul campo di battaglia me li trovo davanti non riesco a colpirli, l'istruttrice Dobermann mi sgrida sempre, ma non ci posso fare niente!
+[Character(name="char_240_Vanilla_1#2",name2="char_210_stward_1",focus=2)]
+[name="Steward"]     S-si vede che a lei gli animali piacciono davvero tanto, signorina Vanilla.
+[name="Steward"]     E poi… ecco, questi animaletti, ehm, hanno tutti un bel caratterino.
+[Character(name="char_240_Vanilla_1#5",name2="char_210_stward_1",focus=1)]
+[name="Vanilla"]     Ehehe, vero? Vero?
+[name="Vanilla"]     Puffball e gli altri sono bravissimi, di solito non combinano guai: basta dargli un po' d'acqua e di cibo ogni giorno! Sono facilissimi da accudire!
+[name="Vanilla"]     Ah, però faccia attenzione a non schiacciare queste punte sul guscio di Kuro. Altrimenti…
+[Character(name="char_240_Vanilla_1#5",name2="char_210_stward_1",focus=2)]
+[name="Steward"]     Altrimenti?
+[Character(name="char_240_Vanilla_1")]
+[name="Vanilla"]     Esplode.
+[Character(name="char_210_stward_1#5")] 
+[name="Steward"]     Esp…
+[name="Steward"]     …
+[Character(name="char_240_Vanilla_1",name2="char_210_stward_1#5",focus=2)]
+[name="Steward"]     Signorina Vanilla, è davvero sicuro tenere animaletti del genere in camera…
+[Character(name="char_240_Vanilla_1#5",name2="char_210_stward_1#5",focus=1)]
+[name="Vanilla"]     Mh? Nessun problema! Amiya e la dottoressa Kal'tsit mi hanno dato il permesso!
+[name="Vanilla"]     Questa teca termica è fatta di un materiale speciale che isola dagli effetti dell'Originium: è sicurissima!
+[name="Vanilla"]     E poi il cibo l'ho già preparato in anticipo… guardi, basta premere questo pulsante qui, così, e il cibo viene distribuito in automatico.
+[name="Vanilla"]     Ehehe, fantastico, vero?
+[Character(name="char_240_Vanilla_1",name2="char_210_stward_1#5",focus=2)]
+[name="Steward"]     Adesso come adesso, la cosa più fantastica mi sembra lei, che alleva lumache di Originium…
+[Character(name="char_240_Vanilla_1",name2="char_210_stward_1#5",focus=1)]
+[name="Vanilla"]     Mh? Come?
+[Character(name="char_240_Vanilla_1",name2="char_210_stward_1#6",focus=2)]
+[name="Steward"]     No, niente.
+[Character(name="char_240_Vanilla_1",name2="char_210_stward_1#6",focus=1)]
+[name="Vanilla"]     ??
+[name="Vanilla"]     Ah, giusto, l'acqua basta dargliene un pochino a giorni alterni: così l'ambiente resta più secco, più simile a quello naturale del mio paese.
+[Character(name="char_240_Vanilla_1",name2="char_210_stward_1",focus=2)]
+[name="Steward"]     Ricevuto, ci starò attento.
+[name="Steward"]     Queste lumache di Originium, e anche il granchio di roccia, sono più belli di tutti quelli che ho visto finora… Il suo paese, signorina Vanilla, se ricordo bene è in Sargon, giusto?
+[Character(name="char_240_Vanilla_1",name2="char_210_stward_1",focus=1)]
+[name="Vanilla"]     Esatto. È un posto di campagna molto isolato, in Sargon.
+[Character(name="char_240_Vanilla_1",name2="char_210_stward_1",focus=2)]
+[name="Steward"]     Che posto è?
+[Character(name="char_240_Vanilla_1",name2="char_210_stward_1",focus=1)]
+[name="Vanilla"]     È un… mh, un posto molto povero, con pochissime risorse.
+[name="Vanilla"]     Intorno alla tribù c'è solo sabbia gialla. Coltivare è difficile, quindi per sopravvivere bisogna uscire a cacciare: ogni bambino della tribù viene cresciuto per diventare un ottimo cacciatore.
+[Character(name="char_240_Vanilla_1",name2="char_210_stward_1",focus=2)]
+[name="Steward"]     Anche lei, signorina Vanilla?
+[Character(name="char_240_Vanilla_1",name2="char_210_stward_1",focus=1)]
+[name="Vanilla"]     Sì, anch'io.
+[Character(name="char_240_Vanilla_1",name2="char_210_stward_1",focus=2)]
+[name="Steward"]     E allora perché poi è entrata nella Blacksteel…?
+[Character(name="char_240_Vanilla_1",name2="char_210_stward_1",focus=1)]
+[name="Vanilla"]     È un po' imbarazzante… per i soldi.
+[Character(name="char_240_Vanilla_1",name2="char_210_stward_1",focus=2)]
+[name="Steward"]     Per i soldi?
+[Character(name="char_240_Vanilla_1",name2="char_210_stward_1",focus=1)]
+[name="Vanilla"]     Già. La Blacksteel, Blacksteel Worldwide, in poche parole è un'organizzazione di mercenari.
+[name="Vanilla"]     Forse chi ci entra ha scopi diversi, ma sono parecchi quelli che fanno i mercenari perché hanno bisogno di soldi.
+[name="Vanilla"]     E io, ovviamente, non faccio eccezione.
+[Character(name="char_240_Vanilla_1",name2="char_210_stward_1",focus=2)]
+[name="Steward"]     Davvero? Però la signorina Jessica non sembra una che abbia bisogno di soldi.
+[Character(name="char_240_Vanilla_1",name2="char_210_stward_1",focus=1)]
+[name="Vanilla"]     Jessica… mi pare abbia altri motivi. Non parla molto di queste cose, e io non ne so granché.
+[Character(name="char_240_Vanilla_1")]
+[name="Vanilla"]     Il mio paese è poverissimo… 
+[name="Vanilla"]     Nel deserto di Sargon ogni tanto piove, e quando l'acqua delle oasi si raccoglie in piccoli laghi, le carovane attraversano tutto il deserto. Quando passano dalla nostra tribù si fermano un po' e tirano fuori qualche merce da scambiare.
+[name="Vanilla"]     Per lo più si fa baratto: nessuno ha soldi, ma qualcosa da scambiare ogni famiglia ce l'ha sempre.
+[name="Vanilla"]     Di solito le carovane si fermano solo un giorno o due, e la sera, quando fa freddissimo, tutti si siedono insieme intorno al fuoco, senza distinzioni.
+[name="Vanilla"]     Si mangia un po' di carne secca, i grandi bevono qualche sorso di liquore per scaldarsi e ai bambini danno una manciata di datteri del deserto da sgranocchiare.
+[name="Vanilla"]     I mercanti raccontano sempre ai bambini qualcosa del mondo fuori dal deserto, di solito cose nuove e divertenti.
+[name="Vanilla"]     Per esempio che lontano lontano, a oriente, ci sono città profumate piene di fiori, e immense capitali dove scorrono ricchezza e felicità…
+[Character(name="char_240_Vanilla_1",name2="char_210_stward_1#6",focus=2)]
+[name="Steward"]     Sembra bellissimo.
+[Character(name="char_240_Vanilla_1",name2="char_210_stward_1#6",focus=1)]
+[name="Vanilla"]     Vero? Però, da quando sono partita, non ho ancora avuto l'occasione di verificare se l'oriente è davvero così bello.
+[name="Vanilla"]     In ogni caso, dopo aver sentito storie del genere, viene naturale incuriosirsi del mondo di fuori, e diventa difficile restare nel deserto a fare la semplice cacciatrice.
+[name="Vanilla"]     Così ho seguito i mercanti e sono arrivata in una cittadina ai margini del deserto.
+[Character(name="char_240_Vanilla_1",name2="char_210_stward_1",focus=2)]
+[name="Steward"]     E poi ha scoperto che il mondo di fuori non era bello come sembrava?
+[Character(name="char_240_Vanilla_1")] 
+[name="Vanilla"]     Non era così bello, ma neanche così brutto… mh, almeno si mangia un po' meglio che al mio paese.
+[name="Vanilla"]     Non avevo molti soldi con me: era tutto quello che possedevo, ma non bastava lo stesso. Non osavo nemmeno dormire in una locanda, era troppo cara.
+[name="Vanilla"]     Fare la mercenaria è stata una scelta obbligata, ma non me ne pento.
+[Character(name="char_240_Vanilla_1",name2="char_210_stward_1",focus=1)]
+[name="Vanilla"]     …Lasciamo perdere.
+[name="Vanilla"]     Non parliamo solo di me: lei di dov'è, signor Steward?
+[Character(name="char_240_Vanilla_1",name2="char_210_stward_1",focus=2)]
+[name="Steward"]     Io? Sono di Kjerag.
+[Character(name="char_240_Vanilla_1",name2="char_210_stward_1",focus=1)]
+[name="Vanilla"]     Wow! Ne ho sentito parlare, dicono che lì nevica tutto l'anno, è vero? Io non ho mai visto la neve che si accumula…
+[Character(name="char_240_Vanilla_1",name2="char_210_stward_1",focus=2)]
+[name="Steward"]     Ahah, qui a Rhodes Island, magari, prima o poi avrà l'occasione di vederla.
+[Character(name="char_240_Vanilla_1",name2="char_210_stward_1",focus=1)]
+[name="Vanilla"]     Davvero?! Allora devo sbrigarmi a mettere da parte i soldi: Jessica dice che i nuovi riscaldatori isolanti da indossare sono piuttosto cari!
+[Character(name="char_240_Vanilla_1",name2="char_210_stward_1",focus=2)]
+[name="Steward"]     …Ahah, non credo che per tenersi al caldo serva arrivare a tanto…
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Background(image="bg_corridor",screenadapt="coverall")]
+[Blocker(a=0, fadetime=1, block=true)]
+[Character(name="char_240_Vanilla_1",name2="char_210_stward_1",focus=2)]
+[name="Steward"]     Signorina Vanilla, la signorina Melantha è stata davvero contenta che si sia rivolta a lei.
+[name="Steward"]     Anche se forse non lo dà molto a vedere: è il suo pregio, e allo stesso tempo il suo difetto.
+[Character(name="char_240_Vanilla_1",name2="char_210_stward_1",focus=1)]
+[name="Vanilla"]     Davvero…? Spero solo di non avervi creato problemi.
+[Character(name="char_240_Vanilla_1",name2="char_210_stward_1",focus=2)]
+[name="Steward"]     Ma no. Né io né la signorina Melantha, e credo nessun altro, lo considererebbe un problema.
+[name="Steward"]     Allora vada pure in missione tranquilla, signorina Vanilla: Puffball e gli altri li lasci pure a me, senza pensieri.
+[Character(name="char_240_Vanilla_1#2")]
+[name="Vanilla"]     Ah, aspetti un momento, signor Steward!
+[Character(name="char_210_stward_1")]
+[name="Steward"]     Mh? C'è qualcos'altro?
+[Character(name="char_240_Vanilla_1")]
+[name="Vanilla"]     Ecco…
+[name="Vanilla"]     Non posso dire di aver capito fino in fondo come la pensate lei e la signorina Blaze, però— 
+[Character(name="char_240_Vanilla_1#5")]
+[name="Vanilla"]     La prossima volta che quelli della squadra di riserva A4 andranno a trovare i bambini in cura, mi porti con voi, per favore!
+[name="Vanilla"]     Tutti insieme, prepariamoci per la festa: impariamo a fare i fiori di carta!
+[Delay(time=2)]
+[Dialog]
+[Blocker(fadetime=2,block=true)]
+[Image]
