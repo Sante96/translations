@@ -1,0 +1,620 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 卡西米尔1.5-野鬃
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_sportsbar",screenadapt="coverall")]
+[playMusic(intro="$bar_intro", key="$bar_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]	
+[name="Voce dalla TV"]  Si è fatta strada dall'arena sotterranea e ha superato due turni delle qualificazioni… un'altra sfidante dalle doti fuori dal comune, cavaliera infetta: Iwona Krukowska, il Cavaliere “Wild Mane”…
+[dialog]
+[character(name="avg_npc_122#7",fadetime=1)]
+[delay(time=1.5)]
+[name="Sona"]  …“Wild Mane”?
+[Character(name="avg_npc_123", name2="avg_npc_122#7", focus=1)]
+[name="Greynuty"]  Che c'è, Sona?
+[Character(name="avg_npc_123", name2="avg_npc_122#7", focus=-1)]
+[name="Voce dalla TV"]  …tuttavia, nell'area di riposo ha avuto un alterco antisportivo con altri cavalieri in gara, passando alle vie di fatto…
+[name="Voce dalla TV"]  …e rischia una “sospensione”…
+[Character(name="avg_npc_123", name2="avg_npc_122#7", focus=1)]
+[name="Greynuty"]  …Ci risiamo: un'altra notizia negativa su un cavaliere infetto.
+[name="Greynuty"]  “Alterco antisportivo”, heh, cos'altro poteva essere? In un posto caotico come quello, al massimo chi ha perso se la sarà presa con chi ha vinto.
+[name="Greynuty"]  Quando in gara ci sono cavalieri infetti, gli insulti sono sempre i peggiori possibili.
+[Character(name="avg_npc_123", name2="avg_npc_122#6", focus=2)]
+[name="Sona"]  Hai visto lo spezzone dell'incontro di prima, Ashley? Questa Kuranta… ci sa fare davvero.
+[Character(name="avg_npc_123#2", name2="avg_npc_122#6", focus=1)]
+[name="Greynuty"]  Le sue mosse sono diverse dai fronzoli di quei nobili, questo sì, ma dal livello dei cavalieri migliori è ancora lontana.
+[Character(name="avg_npc_123#2", name2="avg_npc_122#7", focus=2)]
+[name="Sona"]  Mh…
+[Character(name="avg_npc_123#5", name2="avg_npc_122#7", focus=1)]
+[name="Greynuty"]  …Vuoi reclutarla?
+[Character(name="avg_npc_123#5", name2="avg_npc_122#5", focus=2)]
+[name="Sona"]  Ho sentito parlare di lei… qualcuno nell'ordine la conosce.
+[name="Sona"]  Tra le persone che ci servono, “il capo della squadra operativa dev'essere agile e avere una forza fuori dal comune”: l'hai detto tu, Ashley.
+[name="Sona"]  …Voglio tentare la sorte. Al momento tutti i cavalieri indipendenti in gara vengono avvicinati da agenti che cercano di reclutarli, ma l'invito di un ordine composto soprattutto da infetti dovrebbe interessarla.
+[name="Sona"]  Ho la sensazione che sia proprio la persona che cerchiamo.
+[Character(name="avg_npc_123#2", name2="avg_npc_122#5", focus=1)]
+[name="Greynuty"]  Ti interessano le sue capacità, o pensi che condivida i nostri ideali?
+[Character(name="avg_npc_123#2", name2="avg_npc_122", focus=2)]
+[name="Sona"]  Queste cose le scopri solo parlandoci.
+[Character(name="avg_npc_123#2", name2="avg_npc_122", focus=1)]
+[name="Greynuty"]  Prima bisogna avere l'occasione di incontrarla e di parlarle. L'hai sentito anche tu: al notiziario hanno detto che la Camera di Commercio Generale sta valutando di sospenderla. Non è una cosa che si risolve facilmente.
+[name="Greynuty"]  Le qualificazioni sono appena cominciate, lei è infetta ed è appena arrivata tra i cavalieri indipendenti: nessuno potrà aiutarla.
+[Character(name="avg_npc_123#2", name2="avg_npc_122#2", focus=2)]
+[name="Sona"]  …E se stavolta potessimo aiutarla proprio noi?
+[Character(name="avg_npc_123#2", name2="avg_npc_122#2", focus=1)]
+[name="Greynuty"]  Pensaci bene, Sona. È una scommessa rischiosa: se ha deciso di andare fino in fondo per conto suo, saremo per forza avversarie.
+[name="Greynuty"]  Però… se vuoi proprio parlarle, vale la pena tentare con tutte le nostre forze. Per l'ordine Pinus Sylvestris, adesso, ogni occasione di trovare nuovi compagni è importantissima.
+[Character(name="avg_npc_123#2", name2="avg_npc_122", focus=2)]
+[name="Sona"]  Dobbiamo almeno provarci. Se riusciamo a capirci… nella situazione attuale, sono sicura che vorrà fare qualcosa per gli infetti.
+[stopmusic(fadetime=1)]
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_23_G07",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+Qualche giorno dopo
+[dialog]
+[playMusic(intro="$relax_intro", key="$relax_loop", volume=0.4)]
+[delay(time=1.5)]
+[PlaySound(key="$dooropenquite", volume=0.6)]
+[Character(name="char_empty")]
+[characteraction(name="middle", type="move", xpos=-200, fadetime=0.3, block=true)]
+[delay(time=0.51)]
+[characteraction(name="middle", type="move", xpos=200, fadetime=1, block=false)]
+[Character(name="avg_496_wdmane_1#8",fadetime=0.7)]
+[delay(time=2)]
+[name="Iwona"]  …Tsk, in quella Camera non ce n'è uno che voglia sentire la verità. Se fin dall'inizio non volevano un giudizio imparziale, perché fare tanto i moralisti e farmi tutti quei discorsi?
+[name="Iwona"]  Sss… che male. I manganelli picchiano più forte di quel nobile da strapazzo di terza categoria. Secondo me, tanto valeva mandare in arena quelle guardie per un paio d'incontri: ai signori del pubblico piacerebbe pure di più…
+[dialog]
+[Character]
+[PlaySound(key="$d_gen_soldiersrun",volume=0.5)]
+[name="？？？"]  È uscita, è uscita!
+[character(name="avg_496_wdmane_1#6")]
+[CameraShake(duration=0.3, xstrength=20, ystrength=20, vibrato=30, randomness=80, fadeout=true, block=false)]
+[name="Iwona"]  Eh?
+[character(name="avg_496_wdmane_1#6",focus=-1)]
+[name="Cronista"]  Cavaliere Wild Mane, il fatto che lei esca dalla Camera di Commercio Generale significa che è stata presa una decisione ufficiale?
+[name="Cronista"]  Che cosa pensa della lite con gli altri cavalieri nella sala d'attesa? È stata una provocazione?
+[name="Cronista"]  Lei è una cavaliera infetta: secondo le regole, non è ingiusto verso gli altri cavalieri da torneo che usi la loro stessa sala d'attesa?
+[character(name="avg_496_wdmane_1#8")]
+[name="Iwona"]  …Che rottura! Ma chi siete?!
+[character(name="avg_496_wdmane_1#8",focus=-1)]
+[name="Cronista"]  Cavaliere Wild Mane, risponda alle domande! E poi, che giustificazione ha usato per convincere la Camera di Commercio Generale a chiudere un occhio…
+[character(name="avg_496_wdmane_1#8")]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Iwona"]  …Aaah, ma che razza di gente è questa?!
+[Dialog]
+[delay(time=0.7)]
+[PlaySound(key="$rungeneral", volume=0.6)]
+[characteraction(name="middle", type="move", xpos=300, fadetime=1.5,block=false)]
+[Character(fadetime=0.5)]
+[delay(time=2)]
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_23_G05",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[playsound(key="$d_gen_walk_n")]
+[character(name="avg_npc_123#5",fadetime=1)]
+[delay(time=1.5)]
+[name="Greynuty"]  Oh, eccola.
+[character(name="avg_496_wdmane_1#5")]
+[name="Iwona"]  Ah, ah… eh?
+[name="Iwona"]  Tu… mi stavi aspettando qui?
+[Character(name="avg_npc_123", name2="avg_496_wdmane_1#5", focus=1)]
+[name="Greynuty"]  Il bel trambusto all'ingresso principale era del tutto prevedibile, e questa era una delle poche alternative che ti restavano. A meno che… non volessi aprirti un varco a forza.
+[name="Greynuty"]  Per fortuna sei abbastanza sveglia da capire che adesso devi stare il più lontano possibile dalle telecamere. Mi presento…
+[Character(name="avg_npc_123", name2="avg_496_wdmane_1", focus=2)]
+[name="Iwona"]  Non serve, ti conosco. Quella col cannone, e poi c'è l'altra con la spada. Voi due Zalak fate coppia, e non ve la cavate male.
+[Character(name="avg_npc_123#4", name2="avg_496_wdmane_1", focus=1)]
+[name="Greynuty"]  …Grazie del complimento.
+[Character(name="avg_npc_123#4", name2="avg_496_wdmane_1", focus=2)]
+[name="Iwona"]  Ashlock, giusto? Che ci fai qui? Vuoi sfidarmi o sei venuta a ridere di me?
+[Character(name="avg_npc_123", name2="avg_496_wdmane_1", focus=1)]
+[name="Greynuty"]  Immaginavamo che saresti finita nei guai. Se serve, possiamo darti una mano.
+[Character(name="avg_npc_123", name2="avg_496_wdmane_1#2", focus=2)]
+[name="Iwona"]  Ah sì? Per esempio?
+[Character(name="avg_npc_123", name2="avg_496_wdmane_1#2", focus=1)]
+[name="Greynuty"]  I giornalisti che non vuoi incontrare, e… gli inviti di certi agenti con secondi fini: possiamo aiutarti a liberartene.
+[Character(name="avg_npc_123", name2="avg_496_wdmane_1#2", focus=2)]
+[name="Iwona"]  Ma voi chi siete?
+[dialog]
+[Character]
+[playsound(key="$d_gen_walk_n")]
+[character(name="avg_npc_122",fadetime=1.5)]
+[delay(time=2)]
+[name="Sona"]  Questo lascia che te lo spieghi io.
+[name="Sona"]  Cavaliere Wild Mane, se sai già chi siamo, tutto diventa molto più semplice.
+[name="Sona"]  Teniamo d'occhio le mosse di ogni cavaliere infetto, perciò, quando abbiamo visto in TV che eri finita nei guai, abbiamo pensato a qualcosa…
+[Character(name="avg_496_wdmane_1#7")]
+[name="Iwona"]  Non girarci tanto intorno, non voglio sentire discorsi complicati, tanto non li capisco. Voi due, che cosa volete da me?
+[character(name="avg_npc_122")]
+[name="Sona"]  …Detto chiaro e tondo: siamo a capo dell'ordine Pinus Sylvestris. Se condividi i nostri ideali, vorrei che ti unissi a noi.
+[Character(name="avg_496_wdmane_1#7")]
+[name="Iwona"]  Pinus Sylvestris? Mai sentito.
+[character(name="avg_npc_122")]
+[name="Sona"]  Siamo un ordine fondato da poco, e i nostri membri sono soprattutto cavalieri infetti…
+[Character(name="avg_496_wdmane_1#7")]
+[name="Iwona"]  …Infetti?
+[character(name="avg_npc_122")]
+[name="Sona"]  Sì.
+[Character(name="avg_496_wdmane_1#8")]
+[name="Iwona"]  Volete mettere insieme un ordine con i cavalieri infetti che sono riusciti a stento a uscirne vivi, per guadagnarci di più? Ah, siete proprio delle sognatrici.
+[character(name="avg_npc_122#8")]
+[name="Sona"]  No! Non siamo come quegli ordini che sfruttano i cavalieri infetti come attrazione per fare soldi. Abbiamo fondato l'ordine perché gli infetti si aiutino a vicenda.
+[Character(name="avg_496_wdmane_1#8")]
+[name="Iwona"]  E come vi aiutereste a vicenda?
+[character(name="avg_npc_122#4")]
+[name="Sona"]  Prima di tutto… vorremmo che i cavalieri infetti fossero trattati un po' meglio nei tornei.
+[name="Sona"]  Tutti possono immaginare che trattamento ricevano i cavalieri infetti che entrano negli altri ordini: dietro i compensi da capogiro c'è sempre un imbroglio, e la posta in gioco è la vita.
+[Character(name="avg_496_wdmane_1#8")]
+[name="Iwona"]  Ah, per chi si è fatto strada a suon di botte in un'arena piena di infetti, c'è mai stato un giorno in cui non si giocava la vita?
+[name="Iwona"]  I cavalieri delle famiglie nobili, se perdono, hanno almeno la possibilità di tornarsene a casa con la coda tra le gambe…
+[name="Iwona"]  E gli infetti? Se vogliono uno status, devono strapparsi a unghiate un titolo da cavaliere in quelle orribili arene sotterranee.
+[name="Iwona"]  Oppure tirano a campare, e fino a quando e fino a che punto combattere lo decide chi ci mette i soldi. A quella gente piace solo vedere il sangue.
+[name="Iwona"]  E non basta ridurti in fin di vita: quello che quei pazzi vogliono vedere davvero è—
+[Character(name="avg_npc_123")]
+[name="Greynuty"]  …Wild Mane, questo non è il posto per parlarne.
+[Character(name="avg_496_wdmane_1#9")]
+[name="Iwona"]  Tsk, lo so. Almeno sfogarmi un po' posso?
+[name="Iwona"]  Tanto parlarne non serve a niente. In parole povere, adesso mi serve soprattutto un posto dove riparare la mia arma. Con questa lancia composta a pezzi non mi sento tranquilla.
+[character(name="avg_npc_122#3")]
+[name="Sona"]  Ehm, per ora non abbiamo ancora trovato un armaiolo adatto, ma potremmo rivolgerci a un professionista…
+[Character(name="avg_496_wdmane_1#9")]
+[name="Iwona"]  In altre parole, se entro, avrò qualche beneficio di base, no?
+[character(name="avg_npc_122#3")]
+[name="Sona"]  Sì, la paga… è più o meno in linea con gli altri ordini. Però il nostro scopo, in realtà, è…
+[Character(name="avg_496_wdmane_1")]
+[name="Iwona"]  Allora ci sto.
+[character(name="avg_npc_122#6")]
+[name="Sona"]  Mh?
+[Character(name="avg_496_wdmane_1")]
+[name="Iwona"]  Ho detto che ci sto. Non so come sarà questo vostro ordine di cavalieri infetti, ma sarà sempre meglio degli altri.
+[name="Iwona"]  Il modo in cui ti guardano i cavalieri che non sono infetti è davvero disgustoso. Con gente del genere non ci voglio stare.
+[name="Iwona"]  Prima di diventare cavaliera, sopravvivere era la cosa più importante: tutto serviva a riempirmi la pancia. E da allora… non è cambiato molto.
+[name="Iwona"]  Non voglio ingoiare tutte quelle umiliazioni solo per mangiare. Se da voi posso mangiare a sazietà e non ci sono quei nobili cavalieri disgustosi, per ora vengo con voi.
+[Character(name="avg_npc_123#5")]
+[name="Greynuty"]  E allora, che compenso vorresti…?
+[Character(name="avg_496_wdmane_1#2")]
+[name="Iwona"]  Uhm…
+[name="Iwona"]  (Alza le dita)
+[Character(name="avg_npc_123#5")]
+[name="Greynuty"]  Tre?
+[Character(name="avg_496_wdmane_1#4")]
+[name="Iwona"]  Tre giorni di pasti, più i soldi per riparare l'arma. Fra tre giorni partecipo all'incontro: quando prendo il premio vi restituisco tutto, e poi facciamo le parti come si deve.
+[name="Iwona"]  La Camera di Commercio Generale mi ha lasciata uscire solo dopo avermi fatto pagare la cauzione, e la multa era precisa precisa, come se potessero vedere quanto avevo sul conto—
+[character(name="avg_npc_122#5")]
+[name="Sona"]  …Loro, in effetti, possono saperlo.
+[Character(name="avg_496_wdmane_1#4")]
+[name="Iwona"]  Quindi adesso sono senza un soldo e muoio di fame. Le condizioni vanno bene?
+[character(name="avg_npc_122")]
+[name="Sona"]  Nessun problema. Per ora posso prestarti io i soldi: quando avrai finito con le cose urgenti, vieni a trovarci all'ordine.
+[Character(name="avg_496_wdmane_1")]
+[name="Iwona"]  Così si ragiona. Dammi l'indirizzo: domani mi servirà il vostro spazio per allenarmi a sfondare con un colpo solo l'armatura di quel chiacchierone che mi ha insultata—
+[character(name="avg_npc_122")]
+[name="Sona"]  Va bene, allora sarò io la tua avversaria.
+[Character(name="avg_496_wdmane_1")]
+[name="Iwona"]  Affare fatto, ci vediamo lì. Se non mantenete la parola, vengo a cercarvi e me la pagate!
+[Dialog]
+[playsound(key="$d_gen_walk_n")]
+[character(fadetime=1.5)]
+[delay(time=2)]
+[Character(name="avg_npc_123#4", name2="avg_npc_122#4", focus=2)]
+[name="Sona"]  …Che c'è, Ashley? Continui a fissarmi.
+[Character(name="avg_npc_123#4", name2="avg_npc_122#4", focus=1)]
+[name="Greynuty"]  Ma sei… le dai i soldi così, la fai entrare nell'ordine e poi la lasci andare? Scommetto che non ha nemmeno capito perché l'hanno lasciata uscire dalla sede della Camera di Commercio Generale.
+[Character(name="avg_npc_123#4", name2="avg_npc_122", focus=2)]
+[name="Sona"]  Ahah, per una che vive per combattere, la cosa più importante è di sicuro rimettere a posto l'arma! È stata rinchiusa per giorni in quel posto, figurati se ha voglia di mettersi subito a parlare di cose serie.
+[name="Sona"]  E poi, adesso non abbiamo nemmeno il tempo di spiegarle tutto: siamo solo passate a scambiare due parole. Dopo ci aspetta una missione più importante…
+[Character(name="avg_npc_123", name2="avg_npc_122", focus=1)]
+[name="Greynuty"]  Non penserai che l'operazione finisca in fretta e che domani tu possa parlarle per bene all'ora stabilita, vero?
+[Character(name="avg_npc_123", name2="avg_npc_122#4", focus=2)]
+[name="Sona"]  Possiamo solo prepararci il prima possibile. Se solo, stanotte, quelli decidessero di lasciare in pace gli infetti del quartiere…
+[Character(name="avg_npc_123", name2="avg_npc_122#4", focus=1)]
+[name="Greynuty"]  Pura fantasia.
+[Character(name="avg_npc_123", name2="avg_npc_122", focus=2)]
+[name="Sona"]  …Lo so. Per questo è proprio quello che dobbiamo fare adesso. Alla faccenda di Wild Mane penserò dopo.
+[Character(name="avg_npc_123#7", name2="avg_npc_122", focus=1)]
+[name="Greynuty"]  …Lasciamo perdere. Comunque, Sona, il tuo istinto non sbagliava: Wild Mane è davvero un tipo interessante.
+[Character(name="avg_npc_123", name2="avg_npc_122#5", focus=2)]
+[name="Sona"]  Oh? Perché dici così?
+[Character(name="avg_npc_123#7", name2="avg_npc_122#5", focus=1)]
+[name="Greynuty"]  Il suo modo di vedere le cose… somiglia un po' al mio di una volta. È un po' troppo diretta e semplice… ma non ha secondi fini.
+[Character(name="avg_npc_123", name2="avg_npc_122", focus=2)]
+[name="Sona"]  Pfff ahah, se andate d'accordo, tanto meglio.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_23_G05",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+Il giorno dopo 
+Ingresso di un palazzo di uffici abbandonato
+[dialog]
+[delay(time=1.5)]
+[character(name="avg_496_wdmane_1#2",fadetime=1.5)]
+[delay(time=2)]
+[name="Iwona"]  …
+[dialog]
+[characteraction(name="middle", type="move", xpos=-200, ypos=0,fadetime=1, block=true)]
+[delay(time=1)]
+[characteraction(name="middle", type="move", xpos=400, ypos=0,fadetime=2, block=true)]
+[delay(time=1)]
+[characteraction(name="middle", type="move", xpos=-200, ypos=0,fadetime=1, block=true)]
+[delay(time=1.5)]
+[name="Iwona"]  …
+[name="Iwona"]  Il posto è giusto… Questo rudere… è davvero la sede di un ordine?
+[name="Iwona"]  Vabbè, non si sa mai. Entro a chiedere…
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_towerinside",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[playsound(key="$d_gen_walk_n")]
+[character(name="avg_496_wdmane_1#7",fadetime=1.5)]
+[delay(time=2)]
+[name="Iwona"]  …Ehi, c'è il Cavaliere Flametail o il Cavaliere Ashlock—
+[Character(name="avg_npc_220", name2="avg_496_wdmane_1#7", focus=1)]
+[name="Membro dell'ordine Pinus Sylvestris"]  …Cerchi la capa?
+[Character(name="avg_npc_220", name2="avg_496_wdmane_1#10", focus=2)]
+[name="Iwona"]  Sì, sono venuta a prendere servizio.
+[Character(name="avg_npc_220", name2="avg_496_wdmane_1#10", focus=1)]
+[name="Membro dell'ordine Pinus Sylvestris"]  Allora c'è davvero chi bussa alla porta… Purtroppo sono appena uscite per una faccenda… Perché ti sei portata i bagagli?
+[Character(name="avg_npc_220", name2="avg_496_wdmane_1#7", focus=2)]
+[name="Iwona"]  Mi chiedo piuttosto perché qui sia tutto così misero. Non c'è nemmeno un divano?
+[Character(name="avg_npc_220", name2="avg_496_wdmane_1#7", focus=1)]
+[name="Membro dell'ordine Pinus Sylvestris"]  I premi dei cavalieri sono ricchi, è vero… ma Sona e le altre usano quasi tutto per sistemare gli infetti.
+[Character(name="avg_npc_220", name2="avg_496_wdmane_1", focus=2)]
+[name="Iwona"]  Ah, ecco. Comunque il padrone di casa mi ha appena sbattuta fuori, quindi non posso far altro che appoggiarmi al mio ordine.
+[Character(name="avg_npc_220", name2="avg_496_wdmane_1", focus=1)]
+[name="Membro dell'ordine Pinus Sylvestris"]  …Intanto posa i bagagli, poi quando torna la capa vediamo come fare.
+[Character(name="avg_npc_220", name2="avg_496_wdmane_1#7", focus=2)]
+[name="Iwona"]  A proposito, sono sempre così indaffarate? Dove si allenano?
+[Character(name="avg_npc_220", name2="avg_496_wdmane_1#7", focus=1)]
+[name="Membro dell'ordine Pinus Sylvestris"]  Ci sono un sacco di pratiche e di colloqui da sbrigare.
+[name="Membro dell'ordine Pinus Sylvestris"]  Anche i controlli sugli ordini di cavalieri infetti sono più severi: il Cavaliere Flametail e il Cavaliere Ashlock vengono spesso convocati dagli Adeptus Sprawiedliwi e dai funzionari del Territorio dei Gran Cavalieri.
+[Character(name="avg_npc_220", name2="avg_496_wdmane_1#4", focus=2)]
+[name="Iwona"]  Pff, quei parrucconi. E io che speravo almeno in una bella mangiata per la cerimonia d'ingresso. Quella Ashlock sembra una che regge bene l'alcol.
+[name="Iwona"]  A proposito di Ashlock, dove tiene il suo cannone? È da un pezzo che voglio vedere che razza d'arma è: un bel “bum!” e fa danni così…
+[Character(name="avg_npc_220", name2="avg_496_wdmane_1#4", focus=1)]
+[name="Membro dell'ordine Pinus Sylvestris"]  Ehm, l'arma… dovrebbe averla lasciata a casa.
+[Character(name="avg_npc_220", name2="avg_496_wdmane_1#9", focus=2)]
+[name="Iwona"]  Balle.
+[Character(name="avg_npc_220", name2="avg_496_wdmane_1#9", focus=1)]
+[name="Membro dell'ordine Pinus Sylvestris"]  Eh? Non sto…
+[Character(name="avg_npc_220", name2="avg_496_wdmane_1#9", focus=2)]
+[name="Iwona"]  Mi stai nascondendo qualcosa, è sicuro.
+[name="Iwona"]  Che c'è, non hai il coraggio di dirmi dove sono adesso Flametail e Ashlock? Di sicuro sono impegnate in qualcosa che non c'entra con i tornei: me n'ero accorta già ieri, mentre parlavamo.
+[Character(name="avg_npc_220", name2="avg_496_wdmane_1#9", focus=1)]
+[name="Membro dell'ordine Pinus Sylvestris"]  …La capa mi aveva avvertito che sarebbe potuto arrivare qualcuno, ma il resto non sta a me dirtelo.
+[Character(name="avg_npc_220", name2="avg_496_wdmane_1#9", focus=2)]
+[name="Iwona"]  Se non volevano che me lo dicessi tu, perché non hanno aspettato che arrivassi prima di uscire?
+[Character(name="avg_npc_220", name2="avg_496_wdmane_1#9", focus=1)]
+[name="Membro dell'ordine Pinus Sylvestris"]  Loro…
+[Character(name="avg_npc_220", name2="avg_496_wdmane_1#9", focus=2)]
+[name="Iwona"]  Di sicuro è saltata fuori un'emergenza, ed è per questo che non sono qui. Se c'era tanta fretta, non può essere niente di buono.
+[Character(name="avg_npc_220", name2="avg_496_wdmane_1#9", focus=1)]
+[name="Membro dell'ordine Pinus Sylvestris"]  …
+[Character(name="avg_npc_220", name2="avg_496_wdmane_1#8", focus=2)]
+[name="Iwona"]  Ah, lo sapevo!
+[name="Iwona"]  Lo sapevo che, se quelle due erano venute a cercarmi, sotto c'era dell'altro. In realtà state facendo qualcosa di piuttosto pericoloso, eh?
+[Character(name="avg_npc_220", name2="avg_496_wdmane_1#8", focus=1)]
+[name="Membro dell'ordine Pinus Sylvestris"]  Flametail e Ashlock, se hanno visto giusto… loro, anzi, noi vogliamo davvero contare sulla tua forza.
+[name="Membro dell'ordine Pinus Sylvestris"]  Ah, e poi c'è anche quell'altra cosa… hanno pagato loro il resto del risarcimento, per tirarti fuori.
+[Character(name="avg_npc_220", name2="avg_496_wdmane_1#6", focus=2)]
+[name="Iwona"]  …Che cosa hai detto?
+[Character(name="avg_npc_220", name2="avg_496_wdmane_1#6", focus=1)]
+[name="Membro dell'ordine Pinus Sylvestris"]  Non vorrebbero che tu lo sapessi. Non tutti i membri sono d'accordo con il modo di fare della capa: le è bastato vedere il servizio su di te al telegiornale per correre a trattare e cercare di tirarti fuori dai guai.
+[name="Membro dell'ordine Pinus Sylvestris"]  E se c'è stato uno scambio, è ovvio che sono servite delle condizioni…
+[Character(name="avg_npc_220", name2="avg_496_wdmane_1", focus=2)]
+[name="Iwona"]  Basta. Non voglio essere in debito con loro. Se le cose stanno come dici, mi arrabbio sul serio, perché un po' di colpa ce l'ho anch'io.
+[name="Iwona"]  Avanti, dove sono andate?
+[Character(name="avg_npc_220", name2="avg_496_wdmane_1", focus=1)]
+[name="Membro dell'ordine Pinus Sylvestris"]  …In alcuni quartieri dove vivono degli infetti, per farli sgomberare prima che arrivino quelli che vengono a prenderli.
+[name="Membro dell'ordine Pinus Sylvestris"]  …Aspetta, Wild Mane!
+[Character(name="avg_npc_220", name2="avg_496_wdmane_1", focus=2)]
+[name="Iwona"]  Che c'è ancora?
+[Character(name="avg_npc_220", name2="avg_496_wdmane_1", focus=1)]
+[name="Membro dell'ordine Pinus Sylvestris"]  Flametail e Ashlock sono due cavaliere buonissime e oneste. Se vogliono reclutarti, è di sicuro perché sono convinte che tu sia come noi…
+[name="Membro dell'ordine Pinus Sylvestris"]  Non solo una cavaliera infetta, ma anche una persona che vuole cambiare la condizione degli infetti di Kazimierz.
+[Character(name="avg_npc_220", name2="avg_496_wdmane_1#7", focus=2)]
+[name="Iwona"]  Che vuol dire?
+[Character(name="avg_npc_220", name2="avg_496_wdmane_1#7", focus=1)]
+[name="Membro dell'ordine Pinus Sylvestris"]  Quando… vedrai quanto si impegnano, capirai.
+[stopmusic(fadetime=1)]
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_23_G10",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[name="？？？"]  E dall'altra parte… dall'altra parte c'è…
+[dialog]
+[character(name="avg_npc_122#6",fadetime=1)]
+[delay(time=1.5)]
+[name="Sona"]  Non aver paura, nasconditi dietro di me…
+[dialog]
+[character(fadetime=1)]
+[delay(time=1.5)]
+[Character(name="char_empty")]
+[PlaySound(key="$rungeneral", volume=1)]
+[characteraction(name="middle", type="move", xpos=200, fadetime=0.3, block=true)]
+[delay(time=0.51)]
+[characteraction(name="middle", type="move", xpos=-200, fadetime=1, block=false)]
+[Character(name="avg_npc_007",fadetime=0.7)]
+[delay(time=2)]
+[name="Cacciatore"]  Vieni fuori, infetto! Non puoi scappare!
+[dialog]
+[character]
+[delay(time=1)]
+[dialog]
+[character(name="avg_npc_122",fadetime=1)]
+[delay(time=1.5)]
+[character(name="avg_npc_122", focus=-1)]
+[name="Bambino infetto"]  Uuh… scusa… io… non sono cattivo… non prendetemi…
+[character(name="avg_npc_122")]
+[name="Sona"]  Tranquillo, li fermo io. Piccolo, sei ben nascosto?
+[character(name="avg_npc_122", focus=-1)]
+[name="Bambino infetto"]  Sì… sorellona, ho… ho paura… mamma e papà… dove sono…
+[character(name="avg_npc_122")]
+[name="Sona"]  …Ti proteggerò io, come facevano mamma e papà. Ti fidi di me? Esci solo quando ti chiamo, e poi cercheremo insieme un posto nuovo dove vivere.
+[character(name="avg_npc_122", focus=-1)]
+[name="Bambino infetto"]  Sorellona… voglio tornare a casa…
+[dialog]
+[PlaySound(key="$rungeneral", volume=1)]
+[character(name="avg_npc_122#8")]
+[name="Sona"]  …Adesso non parlare.
+[dialog]
+[delay(time=1)]
+[character(name="avg_npc_122#8",focus=-1)]
+[name="Bambino infetto"]   Mh…
+[dialog]
+[character]
+[delay(time=1)]
+[Character(name="avg_npc_007")]
+[Dialog]
+[delay(time=0.7)]
+[PlaySound(key="$rungeneral", volume=1)]
+[characteraction(name="middle", type="move", xpos=-300, fadetime=1.5,block=false)]
+[Character(fadetime=0.5)]
+[delay(time=2)]
+[PlayMusic(intro="$newhope01_intro", key="$newhope01_loop", volume=0.4)]
+[character(name="avg_npc_122",fadetime=1.5)]
+[delay(time=2)]
+[name="Sona"]  Ecco.
+[name="Sona"]  Fiuu, fatevi sotto—
+[Dialog]
+[character]]
+[character(name="avg_496_wdmane_1",fadetime=1)]
+[delay(time=1.5)]
+[name="Iwona"]  Ehilà.
+[character(name="avg_npc_122#6")]
+[CameraShake(duration=0.3, xstrength=20, ystrength=20, vibrato=30, randomness=80, fadeout=true, block=false)]
+[name="Sona"]  Eh!? Tu—
+[name="Sona"]  …Wild Mane?
+[Character(name="avg_npc_122#6", name2="avg_496_wdmane_1", focus=2)]
+[name="Iwona"]  Con quei pochi indizi ti ho trovata così in fretta, prima ancora di quella Zalak grigia: niente male, eh?
+[Character(name="avg_npc_122", name2="avg_496_wdmane_1", focus=1)]
+[name="Sona"]  …Sapevo che ci avresti seguite.
+[Character(name="avg_npc_122", name2="avg_496_wdmane_1", focus=2)]
+[name="Iwona"]  Stai proteggendo questo bambino? È infetto?
+[Character(name="avg_npc_122", name2="avg_496_wdmane_1", focus=1)]
+[name="Sona"]  Sì.
+[Character(name="avg_npc_122", name2="avg_496_wdmane_1", focus=2)]
+[name="Iwona"]  Ma come, fai nascondere un bambino in un posto del genere? Sono cinque cacciatori: se uno di loro lo prende, non lo riacchiappi più.
+[Character(name="avg_npc_122#5", name2="avg_496_wdmane_1", focus=1)]
+[name="Sona"]  Io… noi adesso siamo a corto di persone, più di così non possiamo fare.
+[Character(name="avg_npc_122#5", name2="avg_496_wdmane_1", focus=2)]
+[name="Iwona"]  Mh-mh, quindi è questo che fate davvero?
+[Character(name="avg_npc_122#5", name2="avg_496_wdmane_1", focus=1)]
+[name="Sona"]  …Già, come vedi.
+[Character(name="avg_npc_122#5", name2="avg_496_wdmane_1", focus=2)]
+[name="Iwona"]  Non vi interessano solo i cavalieri infetti: in realtà volete aiutare più infetti possibile, vero?
+[Character(name="avg_npc_122#2", name2="avg_496_wdmane_1", focus=1)]
+[name="Sona"]  …Sì.
+[Character(name="avg_npc_122#2", name2="avg_496_wdmane_1", focus=2)]
+[name="Iwona"]  Ah… quindi reclutate solo cavalieri infetti perché solo gli infetti provano compassione gli uni per gli altri.
+[name="Iwona"]  Custodite tutti lo stesso segreto, lo stesso desiderio, anche se sembra… che andiate contro i cavalieri da torneo, giusto?
+[Character(name="avg_npc_122#5", name2="avg_496_wdmane_1", focus=1)]
+[name="Sona"]  Sì. Wild Mane, adesso il tempo stringe e non posso spiegarti tutto per bene. Se vuoi rifiutare…
+[Character(name="avg_npc_122#5", name2="avg_496_wdmane_1", focus=2)]
+[name="Iwona"]  Perché? Io la trovo una figata.
+[Character(name="avg_npc_122#6", name2="avg_496_wdmane_1", focus=1)]
+[name="Sona"]  Mh?
+[Character(name="avg_npc_122#6", name2="avg_496_wdmane_1", focus=2)]
+[name="Iwona"]  Sì, il tempo stringe. Ma prima, Flametail, voglio che tu mi inviti di nuovo, per bene, sul serio.
+[Character(name="avg_npc_122#5", name2="avg_496_wdmane_1", focus=1)]
+[name="Sona"]  Vuoi dire che… hai deciso di fare quello che facciamo noi?
+[Character(name="avg_npc_122#5", name2="avg_496_wdmane_1", focus=2)]
+[name="Iwona"]  Ah, perché, non sono una come voi?
+[Character(name="avg_npc_122", name2="avg_496_wdmane_1", focus=1)]
+[name="Sona"]  Va bene… ho capito.
+[Character(name="avg_npc_122#4", name2="avg_496_wdmane_1", focus=1)]
+[name="Sona"]   Wild Mane, vuoi entrare a far parte dell'ordine Pinus Sylvestris, aiutare ed essere aiutata come cavaliera infetta, restare unita a noi e dare tutta te stessa per gli infetti?
+[Character(name="avg_npc_122#4", name2="avg_496_wdmane_1#4", focus=2)]
+[name="Iwona"]  …
+[Character(name="avg_npc_122#4", name2="avg_496_wdmane_1#4", focus=1)]
+[name="Sona"]  Wild Mane? Scusa, ho rovinato tutto? Quando le dico io, queste cose non suonano mai serie…
+[Character(name="avg_npc_122", name2="avg_496_wdmane_1#10", focus=2)]
+[name="Iwona"]  Chiamami Iwona.
+[name="Iwona"]  Sono il Cavaliere Wild Mane, Iwona Krukowska.
+[Character(name="avg_npc_122", name2="avg_496_wdmane_1#10", focus=1)]
+[name="Sona"]  …Ah. Allora anche tu chiamami Sona.
+[Character(name="avg_npc_122", name2="avg_496_wdmane_1", focus=2)]
+[name="Iwona"]  Ascolta bene, Sona. Io, Iwona, da oggi entro nell'ordine Pinus Sylvestris per conquistare la gloria come cavaliera e realizzare i nostri ideali.
+[name="Iwona"]  E il mio ideale è questo: Sona, se l'ordine Pinus Sylvestris può cambiare la condizione degli infetti e proteggere la gente che ho davanti… mi gioco tutto insieme a te.
+[Character(name="avg_npc_122", name2="avg_496_wdmane_1", focus=1)]
+[name="Sona"]  Giocarsi tutto… sì, per adesso è proprio così.
+[Character(name="avg_npc_122", name2="avg_496_wdmane_1#9", focus=2)]
+[name="Iwona"]  Ma non è ancora il momento di rischiare la pelle. Questo bambino non possiamo lasciarlo da solo. Tu sei la capa: se ti vedono fare queste cose in un vicolo è troppo pericoloso.
+[name="Iwona"]  Porta via il bambino, qui ci penso io.
+[Character(name="avg_npc_122", name2="avg_496_wdmane_1#10", focus=2)]
+[name="Iwona"]  Guarda bene, ti faccio vedere cosa so fare davvero… ah no, voi dovete andare prima. Allora la prossima volta!
+[name="Iwona"]  Muoviti: per quando avrai sistemato il bambino, starò già tornando da voi anch'io.
+[Character(name="avg_npc_122", name2="avg_496_wdmane_1#10", focus=1)]
+[name="Sona"]  …Va bene. Iwona, non fare troppo casino. Sbrigatela in fretta: ti aspettiamo nella vera base dell'ordine Pinus Sylvestris!
+[Character(name="avg_npc_122", name2="avg_496_wdmane_1", focus=2)]
+[name="Iwona"]  Facile.
+[stopmusic(fadetime=1)]
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background(image="bg_23_G10",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[playMusic(intro="$relax_intro", key="$relax_loop", volume=0.4)]
+[PlaySound(key="$rungeneral", volume=1)]
+[character(name="avg_npc_122",fadetime=1)]
+[delay(time=1.5)]
+[name="Sona"]  Fiuu… Ashley, scusa l'attesa…
+[Character(name="avg_npc_123")]
+[name="Greynuty"]  Ottimo lavoro, Sona. Hai già finito?
+[character(name="avg_npc_122")]
+[name="Sona"]  Per ora è tutto sistemato. Ashley, Iwona… cioè, Wild Mane dov'è?
+[Character(name="avg_npc_123")]
+[name="Greynuty"]  Sembra che sia andata a rivangare i vecchi tempi con Jamie…
+[Character(name="avg_496_wdmane_1")]
+[name="Iwona"]  Sono qui, sono tornata da un pezzo. Volevo farmi dare da Jamie qualcosa da bere, ma non ha niente di buono.
+[Character(name="avg_npc_123")]
+[name="Greynuty"]  Facciamo così: quando arriva il premio, vengo io a bere qualcosa con te.
+[Character(name="avg_496_wdmane_1")]
+[name="Iwona"]  Ah, ci sto.
+[character(name="avg_npc_122")]
+[name="Sona"]  Ah, allora vengo anch'io.
+[Character(name="avg_npc_123")]
+[name="Greynuty"]  Tu no, non serve.
+[character(name="avg_npc_122#7")]
+[name="Sona"]  Eh? Perché non mi fate venire?! Avete già cominciato a dirvi segreti che non posso sentire?
+[Character(name="avg_npc_123")]
+[name="Greynuty"]  Hai il tempo di venire? Con tutte quelle pile di documenti dell'Associazione dei Cavalieri…
+[character(name="avg_npc_122#3")]
+[name="Sona"]  Ah… non farmici pensare…
+[Character(name="avg_npc_123")]
+[name="Greynuty"]  Parleremo solo di lamentele che non ti piace sentire. E poi, Sona, tu non reggi molto l'alcol, e non ti piace passare la notte nei bar.
+[character(name="avg_npc_122#4")]
+[name="Sona"]  Uhm… è vero. Se si tratta di questo, è meglio che andiate voi due.
+[name="Sona"]  Ah, Iwona, se non hai da fare, ci sono alcune cose che devo dirti, su certi piani dell'ordine Pinus Sylvestris…
+[Character(name="avg_496_wdmane_1")]
+[name="Iwona"]  Quelle? Greynuty me le ha già dette.
+[name="Iwona"]  Soccorrere in segreto gli infetti e i cavalieri infetti, e usare i premi vinti per aiutare più infetti a ottenere uno status legale…
+[character(name="avg_npc_122")]
+[name="Sona"]  Sai già tutto così bene… E allora, che ne pensi?
+[Character(name="avg_496_wdmane_1#2")]
+[name="Iwona"]  Tutti i premi che vinco ve li posso dare. Mi sono allenata per diventare una cavaliera da guerra, non ho mai pensato di fare soldi con queste capacità. Se non fosse stato per… tsk.
+[name="Iwona"]  Però i piani più dettagliati, a dire il vero, non li ho capiti.
+[Character(name="avg_npc_123")]
+[name="Greynuty"]  …
+[Character(name="avg_496_wdmane_1#2")]
+[name="Iwona"]  Greynuty dice che quello che l'ordine Pinus Sylvestris deve fare per gli infetti, e come farlo… è tutto un piano che hai deciso tu, Sona.
+[name="Iwona"]  Quindi adesso lo so anch'io: tu sei una che sa ragionare su queste cose e poi metterle in pratica. Sei forte.
+[character(name="avg_npc_122")]
+[name="Sona"]  Mmh… non sono poi così forte, eh eh…
+[Character(name="avg_496_wdmane_1")]
+[name="Iwona"]  È da tanto che volevo fare qualcosa per gli infetti… come il Cavaliere del Sangue! Lui sì che ha fatto un buon lavoro.
+[character(name="avg_npc_122#5")]
+[name="Sona"]  Il Cavaliere del Sangue ha cambiato le regole dei tornei, mentre noi… l'ordine Pinus Sylvestris vuole riunire più persone, diventare una forza più grande e fare di più per gli infetti.
+[Character(name="avg_496_wdmane_1")]
+[name="Iwona"]  Allora devo esserci per forza.
+[name="Iwona"]  Sona, ormai ho deciso: ti seguirò fino in fondo. Credo che tu stia facendo la cosa giusta, e qualunque difficoltà arrivi, ti aiuterò a superarla.
+[name="Iwona"]  Però, se prima mi aiuti a risolvere questo problemino che ho tra le mani, ti ammirerò ancora di più.
+[character(name="avg_npc_122")]
+[name="Sona"]  Eh eh, se serve a farti fidare ancora di più di me, lo faccio volentieri. Di che cosa hai bisogno?
+[dialog]
+[character]
+[character(name="avg_4000_jnight_1#6",blackstart=0.2,blackend=0.7,fadetime=1.5)]
+[delay(time=2)]
+[character(name="avg_npc_122#3")]
+[name="Sona"]  …Ehm, e questo cos'è?
+[Character(name="avg_496_wdmane_1")]
+[name="Iwona"]  Il mio animaletto.
+[character(name="avg_npc_122#3")]
+[name="Sona"]  Ani… animaletto?
+[CameraShake(duration=0.3, xstrength=20, ystrength=20, vibrato=30, randomness=80, fadeout=true, block=false)]
+[character(name="avg_4000_jnight_1#6",blackstart=0.2,blackend=0.7)]
+[name="？？？"]  …
+[character(name="avg_npc_122#3")]
+[name="Sona"]  Un animaletto, eh… Be'… è piuttosto carino! Iwona, come l'hai trovato?
+[Character(name="avg_496_wdmane_1")]
+[name="Iwona"]  Ah, l'ho visto passando vicino a una discarica, e ho pensato che si potesse ancora usare. Senti, Sona, conosci qualche ingegnere affidabile?
+[character(name="avg_npc_122#7")]
+[name="Sona"]  Un ingegnere? Non so di che tipo parli…
+[name="Sona"]  Ah, nel quartiere mi pare ci sia qualcuno che se ne intende di macchine.
+[Character(name="avg_496_wdmane_1#2")]
+[name="Iwona"]  Fino a poco fa trovare un armaiolo era un'impresa, e adesso salta fuori qualcuno che se ne intende di macchine come questa? Che senso ha?
+[character(name="avg_npc_122")]
+[name="Sona"]  Ahah… magari gli interesserà anche la tua arma. Ti accompagno?
+[Character(name="avg_496_wdmane_1")]
+[name="Iwona"]  Lascia stare, ce lo porto da sola. Tu e Greynuty avete altro da discutere, no? Allora andate a parlarne con calma. Dove abita questo ingegnere?
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_23_G10",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[character(name="avg_npc_221",fadetime=1)]
+[delay(time=1.5)]
+[name="Cavaliere ingegnere infetto"]  …Capisco. Un involucro e una struttura interna così raffinati…
+[Character(name="avg_npc_221", name2="avg_496_wdmane_1", focus=2)]
+[name="Iwona"]  Allora, è roba buona, no? Quest'arma mi accompagna da tanti anni.
+[Character(name="avg_npc_221", name2="avg_496_wdmane_1", focus=1)]
+[name="Cavaliere ingegnere infetto"]  Però non capisco… se sei davvero così forte, perché quando sei uscita dalla Camera di Commercio Generale l'involucro della lancia principale era così rovinato da essere inservibile?
+[Character(name="avg_npc_221", name2="avg_496_wdmane_1", focus=2)]
+[name="Iwona"]  Vuoi saperlo?
+[Character(name="avg_npc_221", name2="avg_496_wdmane_1", focus=1)]
+[name="Cavaliere ingegnere infetto"]  Se non è una storia gonfiata, mi piacerebbe sentirla. Soprattutto il principio di funzionamento dell'arma.
+[Character(name="avg_npc_221", name2="avg_496_wdmane_1", focus=2)]
+[name="Iwona"]  Ah, da dove comincio—
+[name="Iwona"]  Quando mi preparavo a diventare una cavaliera da guerra, questa lancia era pensata per uccidere i nemici sul campo di battaglia e aprire la strada ai soldati alle mie spalle.
+[name="Iwona"]  L'impatto e il compito che deve reggere la mia lancia principale non sono cose alla portata di chiunque, e si può usare solo un numero limitato di volte.
+[name="Iwona"]  Una volta aperta la strada, passo comunque alla lancia secondaria.
+[name="Iwona"]  Ma da quando sono entrata nell'arena, non ho mai lasciato che la lancia principale si rompesse.
+[Character(name="avg_npc_221", name2="avg_496_wdmane_1", focus=1)]
+[name="Cavaliere ingegnere infetto"]  In altre parole… non usavi tutta la tua forza perché non volevi togliere la vita a nessuno?
+[Character(name="avg_npc_221", name2="avg_496_wdmane_1#10", focus=2)]
+[name="Iwona"]  In quelle sporche arene sotterranee…
+[name="Iwona"]  Che fossero gli ordini urlati nel baccano o le scritte che scorrevano sugli schermi, tutto mi diceva di colpire qualcuno senza pietà, e la vittoria arrivava solo quando tutti gli altri infetti erano a terra…
+[name="Iwona"]  Eppure non ne ho mai ferito gravemente nessuno.
+[name="Iwona"]  Ma quando finalmente sono diventata una cavaliera da torneo, e nella sala d'attesa dell'arena ho sentito quello che mi dicevano quei nobili da strapazzo…
+[name="Iwona"]  …era da tanto che non pestavo il piede a terra, che non estraevo la lancia secondaria per puntarla all'armatura sul cuore di quella gente velenosa—
+[name="Iwona"]  Capisci? Volevo davvero trapassarla da parte a parte.
+[Character(name="avg_npc_221", name2="avg_496_wdmane_1#10", focus=1)]
+[name="Cavaliere ingegnere infetto"]  Ben detto, che soddisfazione!
+[Character(name="avg_npc_221", name2="avg_496_wdmane_1", focus=2)]
+[name="Iwona"]  Lascia perdere la soddisfazione, piuttosto dai un'occhiata al mio animaletto!
+[Character(name="avg_npc_221", name2="avg_496_wdmane_1", focus=1)]
+[name="Cavaliere ingegnere infetto"]  Ah, giusto…
+[dialog]
+[character]
+[delay(time=1.5)]
+[Character(name="avg_npc_221", name2="avg_4000_jnight_1#6",blackstart2=0.2, blackend2=0.7,fadetime=1.5)]
+[delay(time=2)]
+[Character(name="avg_npc_221", name2="avg_4000_jnight_1#6",blackstart2=0.2, blackend2=0.7, focus=1)]
+[name="Cavaliere ingegnere infetto"]  L'ho controllato: è un vecchio modello della Raythean Industries… Rimetterlo in funzione non dovrebbe essere troppo complicato.
+[name="Cavaliere ingegnere infetto"]  Però le sue funzioni sono piuttosto limitate: forse non capirà bene i tuoi ordini.
+[Character(name="avg_496_wdmane_1")]
+[name="Iwona"]  Mi basta che sappia il suo nome.
+[Character(name="avg_npc_221", name2="avg_4000_jnight_1#6",blackstart2=0.2, blackend2=0.7, focus=1)]
+[name="Cavaliere ingegnere infetto"]  Il nome? Come vuoi chiamarlo?
+[Character(name="avg_496_wdmane_1")]
+[name="Iwona"]  Ci ho pensato da un pezzo: si chiamerà “Justice Knight”. Speriamo che sia un animaletto un po' in gamba.
+[Character(name="avg_npc_221", name2="avg_4000_jnight_1#6",blackstart2=0.2, blackend2=0.7, focus=1)]
+[name="Cavaliere ingegnere infetto"]  Sembra che in origine servisse per il fuoco di copertura.
+[Character(name="avg_496_wdmane_1")]
+[name="Iwona"]  Ma è perfetto, così mi toglie di mezzo un po' di pesci piccoli. Però è una funzione troppo noiosa: non si può renderlo un po' più utile?
+[Character(name="avg_npc_221", name2="avg_4000_jnight_1#6", blackstart2=0.2, blackend2=0.7, focus=1)]
+[name="Cavaliere ingegnere infetto"]  Dipende se si trovano altri moduli compatibili da montarci…
+[Character(name="avg_496_wdmane_1#2")]
+[name="Iwona"]  Bisogna cercare altri pezzi da metterci insieme? Allora ne riparliamo. Prima di tutto, vediamo se si riesce ad accenderlo?
+[Character(name="avg_npc_221", name2="avg_4000_jnight_1#6", blackstart2=0.2, blackend2=0.7, focus=1)]
+[name="Cavaliere ingegnere infetto"]  Vediamo…
+[dialog]
+[character]
+[character(name="avg_4000_jnight_1",fadetime=1.5)]
+(Rumore di un macchinario che si avvia)
+[delay(time=3)]
+[Character(name="avg_496_wdmane_1")]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Iwona"]  Oh oh, si è acceso!
+[Dialog]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[Image]

@@ -1,0 +1,444 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[stopmusic]
+[Dialog]
+[Background(image="24_g5_guestroom",screenadapt="coverall")]
+[Delay(time=1)]
+[PlayMusic(intro="$escape_intro", key="$escape_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=2)]
+[character(name="avg_npc_252",name2="avg_422_aurora_1#1$1",fadetime=0.7)]
+[delay(time=0.7)]
+[character(name="avg_npc_252",name2="avg_422_aurora_1#1$1",focus=1)]
+[name="Sharp"]Rapporto.
+[character(name="avg_npc_252",name2="avg_422_aurora_1#1$1",focus=2)]
+[name="Aurora"]C'è qualcosa che non va. Il Dottore aveva visto giusto: qui si è radunata un sacco di gente.
+[character(name="avg_npc_252",name2="avg_422_aurora_1#1$1",focus=1)]
+[name="Sharp"]Si stanno dirigendo verso le fabbriche?
+[character(name="avg_npc_252",name2="avg_422_aurora_1#5$1",focus=2)]
+[name="Aurora"]Sì… ne sono sicura.
+[character(name="avg_npc_252",name2="avg_422_aurora_1#5$1",focus=1)]
+[name="Sharp"]Trova il modo di stargli dietro e tienimi aggiornato.
+[character(name="avg_npc_252",name2="avg_422_aurora_1#5$1",focus=2)]
+[name="Aurora"]Ricevuto.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[Background(image="24_g9_manoravenue",screenadapt="coverall")]
+[Delay(time=1)]
+[playMusic(intro="$path_intro", key="$path_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]
+[character(name="avg_npc_267_1#1$1")]
+[name="Chester"]Bene, anche il passaggio di consegne di questa fabbrica è concluso.
+[character(name="avg_npc_267_1#7$1")]
+[name="Chester"]Finora è filato tutto liscio, grazie alla sua mediazione, Dottore.
+[character(name="avg_npc_267_1#7$1")]
+[name="Chester"]Forse prima sono stato un po' scortese con lei, me ne scuso davvero.
+[dialog]
+[character(name="avg_npc_267_1#7$1",focus=-1)]
+[Decision(options="Lascia stare, io mi occupo solo di ricerca.", values="1")]
+[Predicate(references="1")]
+[character(name="avg_npc_267_1#8$1")]
+[name="Chester"]Ma via, niente modestie: in futuro avrò bisogno dei suoi consigli per tante cose.
+[character(name="avg_npc_261_1#6$1")]
+[name="Valais"]Un momento.
+[character(name="avg_npc_267_1#4$1")]
+[name="Chester"]Ehm, generale Valais, c'è qualcosa che non la convince?
+[stopmusic(fadetime=2)]
+[character(name="avg_npc_261_1#6$1")]
+[name="Valais"]Un'imboscata.
+[Dialog]
+[PlaySound(key="$d_avg_snowbootwalk")]
+[PlaySound(key="$d_avg_snowbootwalk",delay=0.2)]
+[character(name="avg_npc_284_1#1$1",name2="avg_npc_283_1#1$1")]
+[delay(time=2)]
+[PlayMusic(intro="$nervous_intro", key="$nervous_loop", volume=0.4)]
+[character(name="avg_npc_284_1#1$1")]
+[name="Suddito armato"]Degna della sua fama, generale Valais.
+[character(name="avg_npc_261_1#6$1")]
+[name="Valais"]Chi siete?
+[character(name="avg_npc_284_1#1$1")]
+[name="Suddito armato"]Gente che vuole delle spiegazioni.
+[character(name="avg_npc_267_1#5$1")]
+[name="Chester"]Signori, Weiss e il Dottore hanno appena illustrato ai rappresentanti della popolazione le misure della Karlan Trade.
+[character(name="avg_npc_267_1#5$1")]
+[name="Chester"]Dev'esserci per forza qualche malinteso…
+[character(name="avg_npc_284_1#1$1")]
+[name="Suddito armato"]Malinteso?
+[character(name="avg_npc_284_1#1$1")]
+[name="Suddito armato"]Signor Chester, temo che lei non abbia ancora capito.
+[character(name="avg_npc_284_1#1$1")]
+[name="Suddito armato"]Il signor Enciodes si è fatto ingannare da questa persona venuta da fuori!
+[dialog]
+[character(name="avg_npc_284_1#1$1",focus=-1)]
+[Decision(options="Come hai detto?", values="1")]
+[Predicate(references="1")]
+[character(name="avg_npc_284_1#1$1")]
+[name="Suddito armato"]Anche noi eravamo all'oscuro di tutto, finché qualcuno non ce l'ha detto e abbiamo aperto gli occhi.
+[character(name="avg_npc_284_1#1$1")]
+[name="Suddito armato"]Signor Chester, dovrebbe saperlo: ufficialmente questa persona è venuta a Kjerag come consulente su come trattare l'oripatia e gli infetti.
+[character(name="avg_npc_261_1#5$1")]
+[name="Valais"]Che cosa vorresti dire?
+[character(name="avg_npc_267_1#6$1")]
+[name="Chester"]…
+[character(name="avg_npc_284_1#1$1")]
+[name="Suddito armato"]Le informazioni del nostro informatore non sbagliano.
+[character(name="avg_npc_284_1#1$1")]
+[name="Suddito armato"]Questa persona si è già accordata con Arctosz, e lei, generale Valais, ha solo il compito di tenerla d'occhio.
+[character(name="avg_npc_284_1#1$1")]
+[name="Suddito armato"]Lo sanno tutti che la Corte dei Grani di Vite e Arctosz non hanno mai visto di buon occhio il modo in cui il signor Enciodes ha aperto Kjerag al mondo.
+[character(name="avg_npc_284_1#1$1")]
+[name="Suddito armato"]Con la scusa che le fabbriche diffondono l'oripatia, questa persona tirerà fuori un mucchio di prove contro il nostro signore e farà chiudere le fabbriche per sempre!
+[character(name="avg_npc_261_1#6$1")]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Valais"]Questa è una calunnia! I Paleroche non si sono mai abbassati a simili sotterfugi!
+[character(name="avg_npc_284_1#1$1")]
+[name="Suddito armato"]I Paleroche sono culo e camicia con la Corte dei Grani di Vite: vi sembrano pochi, i sotterfugi e le persone sacrificate?!
+[character(name="avg_npc_261_1#2$1")]
+[name="Valais"]…
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[CameraEffect(effect="Grayscale", amount=0.8, keep=true)]
+[Background(image="24_g5_guestroom",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[character(name="avg_npc_261_1#2$1")]
+[name="Valais"]Padre, padre! Stai bene?
+[character(name="avg_npc_258_1#1$1")]
+[name="Grande Anziano"]Su, bevilo. Bevilo e starai meglio.
+[character(name="avg_npc_258_1#1$1")]
+[name="Grande Anziano"]Le lacrime di Kjeragandr purificheranno il veleno maligno lasciato dai Tschäggättä.
+[Dialog]
+[character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[cameraEffect(effect="Grayscale", keep=true, amount=0, fadetime=0)]
+[Background(image="24_g9_manoravenue",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[character(name="avg_npc_261_1#6$1")]
+[name="Valais"]…Che prove hai?!
+[character(name="avg_npc_284_1#1$1")]
+[name="Suddito armato"]Puah! Le porcherie le avete fatte voi, e lo venite a chiedere a me?
+[character(name="avg_npc_267_1#5$1")]
+[name="Chester"]Dottore, ma questo…
+[dialog]
+[character(name="avg_npc_267_1#5$1",focus=-1)]
+[Decision(options="Non è vero.;……;Tu che ne pensi?", values="1;2;3")]
+[Predicate(references="1")]
+[character(name="avg_npc_267_1#2$1")]
+[name="Chester"]…Posso crederle?
+[Predicate(references="2")]
+[character(name="avg_npc_284_1#1$1")]
+[name="Suddito armato"]Che c'è, hai perso la lingua?
+[Predicate(references="3")]
+[character(name="avg_npc_284_1#1$1")]
+[name="Suddito armato"]Piantala con queste chiacchiere da imbonitore!
+[Predicate(references="1;2;3")]
+[stopmusic(fadetime=2)]
+[character(name="avg_npc_284_1#1$1")]
+[name="Suddito armato"]Basta parlare: esigo che tu ce ne renda conto!
+[PlayMusic(intro="$epic_intro", key="$epic_loop", volume=0.4)]
+[dialog]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[CameraShake(duration=1, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.03, block=true)]
+[PlaySound(key="$e_skill_skulsrsword", volume=1)]
+[PlaySound(key="$sheildimpact", volume=1)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.5, block=true)]
+[delay(time=1)]
+[character(name="avg_npc_261_1#6$1")]
+[name="Valais"]Guardie! Proteggete l'ospite! Prendeteli!
+[character(name="avg_npc_284_1#1$1")]
+[name="Suddito armato"]Prendete prima chi viene da fuori!
+[dialog]
+[Dialog]
+[PlaySound(key="$d_avg_snowrun", channel="slide",loop=true,volume=0.8)]
+[delay(time=0.51)]
+[characteraction(name="middle", type="move", xpos=100, fadetime=0.5,block=false)]
+[stopsound(channel="slide", fadetime=0.1)]
+[Character(fadetime=0.5)]
+[delay(time=0.51)]
+[Character(name="char_empty")]
+[characteraction(name="middle", type="move", xpos=300, fadetime=0.3, block=true)]
+[delay(time=0.51)]
+[characteraction(name="middle", type="move", xpos=-300, fadetime=0.6, block=false)]
+[Character(name="avg_npc_252",fadetime=0.7)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[CameraShake(duration=1, ystrength=40, vibrato=40, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$swordtsing5", volume=0.7)]
+[PlaySound(key="$sheildimpact", volume=1)]
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=40, randomness=90, fadeout=true)]
+[delay(time=1.3)]
+[character(name="avg_npc_284_1#1$1")]
+[name="Suddito armato"]M-ma tu da dove sbuchi?!
+[character(name="avg_npc_252")]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Sharp"]Qui non è sicuro!
+[character(name="avg_422_aurora_1#5$1")]
+[name="Aurora"]Bisogna scappare, Dottore!
+[Dialog]
+[musicvolume(volume=0.2, fadetime=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+L'operatrice di Ursus ti carica in spalla e corre verso il bosco a grandi falcate.
+[dialog]
+[Background(image="24_g1_snowyforest",screenadapt="showall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[PlaySound(key="$d_avg_snowrun")]
+[Delay(time=2)]
+[musicvolume(volume=0.4, fadetime=1)]
+[Decision(options="Ah, puoi smettere di correre, mettimi giù.", values="1")]
+[Predicate(references="1")]
+[character(name="avg_422_aurora_1#2$1")]
+[name="Aurora"]Ah! Va bene.
+[character(name="avg_npc_252")]
+[name="Sharp"]Sigh…
+[character(name="avg_npc_252")]
+[name="Sharp"]Devo ribadirtelo, Dottore.
+[character(name="avg_npc_252")]
+[name="Sharp"]Qualunque piano tu abbia, è troppo rischioso. Forse non te lo ricordi, ma te l'ho già detto tante, tantissime volte.
+[dialog]
+[character(name="avg_npc_252",focus=-1)]
+[Decision(options="Io continuo ad avere fiducia in te.", values="1")]
+[Predicate(references="1")]
+[character(name="avg_npc_252")]
+[name="Sharp"]Chiunque può sbagliare, me compreso. Se possibile, vorrei che non mi complicassi il lavoro.
+[character(name="avg_npc_252")]
+[name="Sharp"]È poco probabile, d'accordo, ma se tra gli aggressori si fossero mescolati dei combattenti più esperti?
+[character(name="avg_npc_252")]
+[name="Sharp"]E se avessero avuto delle balestre?
+[dialog]
+[character(name="avg_npc_252",focus=-1)]
+[Decision(options="Non preoccuparti, il loro obiettivo non è uccidermi.", values="1")]
+[Predicate(references="1")]
+[character(name="avg_422_aurora_1#4$1")]
+[name="Aurora"]Dottore, ti faccio rapporto sulla situazione.
+[character(name="avg_422_aurora_1#1$1")]
+[name="Aurora"]Il caposquadra Sharp e io, seguendo il messaggio che ci hai fatto recapitare, siamo andati uno alla residenza dei Browntail e l'altra alle fabbriche dei Silverash, sulle tracce di alcune persone sospette.
+[character(name="avg_422_aurora_1#1$1")]
+[name="Aurora"]E alla fine, incredibilmente, le nostre piste si sono ricongiunte…
+[character(name="avg_422_aurora_1#5$1")]
+[name="Aurora"]Con ogni probabilità, queste persone sono state sobillate dai Browntail.
+[character(name="avg_422_aurora_1#5$1")]
+[name="Aurora"]Aizzare la gente comune per infangare il nome dell'avversario: è un trucco molto comune, ma rozzo.
+[dialog]
+[character(name="avg_422_aurora_1#5$1",focus=-1)]
+[Decision(options="Sembra fatto apposta per mettermi contro i Silverash.;Sembra fatto apposta per mettere i Paleroche contro i Silverash.", values="1;2")]
+[Predicate(references="1;2")]
+[Decision(options="Ma potrebbe anche essere una trappola.", values="1")]
+[Predicate(references="1")]
+[character(name="avg_422_aurora_1#2$1")]
+[name="Aurora"]Cioè, Dottore…?
+[character(name="avg_npc_252")]
+[name="Sharp"]L'equipaggiamento e la forza di questa gente lasciano a desiderare: non basterebbero nemmeno a farli uscire interi da qui.
+[character(name="avg_npc_252")]
+[name="Sharp"]Una volta catturati e interrogati, se rivelassero da chi hanno avuto le informazioni…
+[character(name="avg_422_aurora_1#5$1")]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Aurora"]Potrebbe finire per danneggiare i Browntail?!
+[dialog]
+[character(name="avg_422_aurora_1#5$1",focus=-1)]
+[Decision(options="Non è detto.", values="1")]
+[Predicate(references="1")]
+[character(name="avg_npc_252")]
+[name="Sharp"]Abbiamo poche informazioni: non riusciamo ancora a vedere il quadro completo, né a capire davvero chi tiri le fila e con quale scopo.
+[character(name="avg_npc_252")]
+[name="Sharp"]Per ora l'unica cosa certa è che qualcuno vuole mettere zizzania tra le tre famiglie, cioè minare la stabilità dell'intero Regno delle Nevi. Per te che vieni da fuori, Dottore, la situazione è molto pericolosa.
+[character(name="avg_422_aurora_1#4$1")]
+[name="Aurora"]E adesso cosa facciamo, Dottore? Non dovremmo prima trovare il modo di tornare indietro?
+[dialog]
+[character(name="avg_422_aurora_1#4$1",focus=-1)]
+[Decision(options="Non ancora. Questa storia è tutt'altro che finita.", values="1")]
+[Predicate(references="1")]
+[character(name="avg_npc_252")]
+[name="Sharp"]Esatto. Questa farsa è solo una piccola parte di una tempesta molto più grande. Ma il mio compito è chiaro: devo portarti lontano dal cuore del pericolo, Dottore.
+[dialog]
+[character(name="avg_npc_252",focus=-1)]
+[Decision(options="Voglio raccogliere altre informazioni.;Voglio evitare che quelle persone vengano arrestate.;Voglio impedire a chi tira le fila di seminare discordia tra le tre famiglie.", values="1;2;3")]
+[Predicate(references="1")]
+[character(name="avg_npc_252")]
+[name="Sharp"]Più cose sai, più ti esponi al pericolo. Potremmo non avere il tempo di tenere sotto controllo ogni dettaglio, Dottore.
+[Predicate(references="2")]
+[character(name="avg_npc_252")]
+[name="Sharp"]E temo che questo sia solo l'inizio, Dottore.
+[Predicate(references="3")]
+[character(name="avg_npc_252")]
+[name="Sharp"]Devo ricordarti, Dottore, che forse tutto questo è già andato ben oltre lo scopo del tuo viaggio.
+[Predicate(references="1;2;3")]
+[character(name="avg_npc_252")]
+[name="Sharp"]Ma visto che la pensi così, e hai l'aria di sapere il fatto tuo… allora non ti fermerò.
+[character(name="avg_npc_252")]
+[name="Sharp"]A questo punto, Courier e Matterhorn, e soprattutto Cliffheart… visto che sono tutti legati ai Silverash, hai intenzione di dirglielo?
+[dialog]
+[character(name="avg_npc_252",focus=-1)]
+[Decision(options="No.;……;Decidi tu.", values="1;2;3")]
+[Predicate(references="1")]
+[character(name="avg_npc_252")]
+[name="Sharp"]La penso anch'io così. Mi dispiace per Cliffheart, ma arrivati a questo punto mi è difficile fidarmi del tutto di Courier e Matterhorn.
+[Predicate(references="2")]
+[character(name="avg_npc_252")]
+[name="Sharp"]Dottore, so che vuoi fidarti di loro, ma, lasciando da parte Cliffheart, in questa contesa fra le tre grandi famiglie starò comunque in guardia con Courier e Matterhorn.
+[Predicate(references="3")]
+[character(name="avg_npc_252")]
+[name="Sharp"]Quindi sceglierò di nascondere loro una parte della verità.
+[Predicate(references="1;2;3")]
+[dialog]
+[character(name="avg_npc_252",focus=-1)]
+[Decision(options="Adesso, per prima cosa, riportami indietro.", values="1")]
+[Predicate(references="1")]
+[musicvolume(volume=0.2, fadetime=1)]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Background(image="24_g9_manoravenue",screenadapt="coverall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]
+[musicvolume(volume=0.4, fadetime=1)]
+[character(name="avg_npc_261_1#1$1")]
+[name="Valais"]C'è qualcun altro?
+[character(name="avg_npc_284_1#1$1")]
+[name="Guardia del corpo"]Nessuno, li abbiamo neutralizzati tutti.
+[character(name="avg_npc_261_1#1$1")]
+[name="Valais"]E il Dottore? Dov'è?
+[character(name="avg_npc_284_1#1$1")]
+[name="Guardia del corpo"]…Abbiamo visto qualcuno che portava via il Dottore, di corsa verso il bosco.
+[character(name="avg_npc_261_1#6$1")]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Valais"]…Maledizione!
+[character(name="avg_npc_261_1#6$1")]
+[name="Valais"]Voi, con me! Al Dottore non deve succedere niente!
+[stopmusic(fadetime=2)]
+[dialog]
+[character(name="avg_npc_261_1#6$1",focus=-1)]
+[Decision(options="Cercava me?", values="1")]
+[Predicate(references="1")]
+[character(name="avg_npc_261_1#5$1")]
+[name="Valais"]!!
+[PlayMusic(intro="$mist_intro", key="$mist_loop", volume=0.4)]
+[character(name="avg_npc_267_1#4$1")]
+[name="Chester"]Ah, lei… pensavo che lei…
+[dialog]
+[character(name="avg_npc_267_1#4$1",focus=-1)]
+[Decision(options="Pensavi che me la fossi data a gambe?", values="1")]
+[Predicate(references="1")]
+[character(name="avg_npc_261_1#3$1")]
+[name="Valais"]…Poco fa la situazione era critica e non ho badato a lei, la prego di perdonarmi.
+[character(name="avg_npc_261_1#1$1")]
+[name="Valais"]Le ho dato un pessimo spettacolo: avrei dovuto pensare prima di tutto alla sua sicurezza.
+[character(name="avg_npc_261_1#1$1")]
+[name="Valais"]Come vede… queste persone sono state tutte neutralizzate.
+[character(name="avg_npc_261_1#6$1")]
+[name="Valais"]Fermo! Sta' buono!
+[character(name="avg_npc_284_1#1$1")]
+[name="Suddito armato"]Non credere che non lo sappiamo! Sei qui apposta per incastrare il signor Enciodes.
+[character(name="avg_npc_284_1#1$1")]
+[name="Suddito armato"]Ipocrita che non sei altro, con quell'aria da persona per bene! Puah!
+[character(name="avg_422_aurora_1#8$1")]
+[name="Aurora"]…
+[character(name="avg_422_aurora_1#2$1")]
+[name="Aurora"]…Fratello?
+[character(name="avg_npc_252")]
+[name="Sharp"]…?
+[character(name="avg_npc_284_1#1$1")]
+[name="Suddito armato"]Lara? Che ci fai qui?
+[character(name="avg_422_aurora_1#5$1")]
+[name="Aurora"]Fratello! Che stai facendo?!
+[character(name="avg_npc_284_1#1$1")]
+[name="Suddito armato"]Ma tu… che ci fai insieme a questa persona?
+[character(name="avg_422_aurora_1#4$1")]
+[name="Aurora"]Lavoro per il Dottore!
+[character(name="avg_npc_252")]
+[name="Sharp"]Lascia perdere, non è il momento.
+[character(name="avg_422_aurora_1#5$1")]
+[name="Aurora"]…Ricevuto, caposquadra.
+[dialog]
+[character(name="avg_422_aurora_1#5$1",focus=-1)]
+[Decision(options="A dire il vero, nella sicurezza delle fabbriche della Karlan Trade qualche problema c'è.", values="1")]
+[Predicate(references="1")]
+[character(name="avg_npc_261_1#2$1")]
+[name="Valais"]Cosa?
+[dialog]
+[character(name="avg_npc_261_1#2$1",focus=-1)]
+[Decision(options="Le condutture di scarico dei fumi sono troppo vicine alla zona dei lavori: la disposizione non ha senso.;Le protezioni distribuite agli operai non bastano per tutti.;I canali di trasporto dei minerali di Originium non sono abbastanza sicuri.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[character(name="avg_npc_267_1#2$1")]
+[name="Chester"]…Ma… ne ha parlato al signor Enciodes?
+[character(name="avg_npc_284_1#1$1")]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Suddito armato"]Tu! Tu! Lo sapevo che eri una carogna!
+[dialog]
+[character(name="avg_npc_284_1#1$1",focus=-1)]
+[Decision(options="È tutto vero.", values="1")]
+[Predicate(references="1")]
+[character(name="avg_npc_261_1#8$1")]
+[name="Valais"]…Non me ne intendo, non posso giudicare se quello che dice è vero.
+[character(name="avg_npc_261_1#8$1")]
+[name="Valais"]Ma sembra avere un certo senso.
+[character(name="avg_npc_284_1#1$1")]
+[name="Suddito armato"]Figurati se credo alle tue fandonie! Tu! Tu…
+[character(name="avg_npc_261_1#6$1")]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Valais"]Sta' buono! Aggredire gli ospiti di riguardo venuti da fuori, nelle terre della Corte dei Grani di Vite! Avete idea della punizione che vi aspetta?
+[character(name="avg_npc_284_1#1$1")]
+[name="Suddito armato"]…
+[character(name="avg_npc_284_1#1$1")]
+[name="Suddito armato"]Se è per il signor Enciodes…
+[character(name="avg_422_aurora_1#5$1")]
+[name="Aurora"]Gli abitanti delle terre dei Silverash che aggrediscono l'ospite di riguardo dei Silverash: non è questo, semmai, a infangare il buon nome dei Silverash?
+[character(name="avg_422_aurora_1#5$1")]
+[name="Aurora"]È questo il vostro modo di “ripagare il signor Enciodes”?
+[character(name="avg_npc_284_1#1$1")]
+[name="Suddito armato"]…Ecco…
+[character(name="avg_422_aurora_1#5$1")]
+[name="Aurora"]Pensateci bene!
+[character(name="avg_422_aurora_1#4$1")]
+[name="Aurora"]Fratello, tu eri sempre così calmo, perché?
+[character(name="avg_npc_284_1#1$1")]
+[name="Suddito armato"]…Lascia stare, non capiresti.
+[dialog]
+[character(name="avg_npc_284_1#1$1",focus=-1)]
+[Decision(options="Generale Valais, perché non li lascia andare?", values="1")]
+[Predicate(references="1")]
+[character(name="avg_npc_261_1#5$1")]
+[name="Valais"]…Cosa?
+[dialog]
+[character(name="avg_npc_261_1#5$1",focus=-1)]
+[Decision(options="Come vede, qui c'è un parente di una mia sottoposta.;È tutto un malinteso, non ingrandiamolo.;Lo consideri un risarcimento per l'errore commesso poco fa dai suoi uomini.", values="1;2;3")]
+[Predicate(references="1")]
+[character(name="avg_422_aurora_1#6$1")]
+[name="Aurora"]Generale Valais, la prego, sia clemente…
+[character(name="avg_npc_261_1#3$1")]
+[name="Valais"]…Sigh.
+[Predicate(references="2")]
+[character(name="avg_npc_261_1#6$1")]
+[name="Valais"]È davvero solo un malinteso? Non direi.
+[character(name="avg_npc_261_1#3$1")]
+[name="Valais"]…Sigh, va bene, lasciamo perdere.
+[Predicate(references="3")]
+[character(name="avg_npc_261_1#2$1")]
+[name="Valais"]…Le va bene così?
+[Predicate(references="1;2;3")]
+[character(name="avg_npc_261_1#6$1")]
+[name="Valais"]Statemi bene a sentire, voi: se non fosse per la magnanimità dell'ospite qui presente, oggi non ve la sareste cavata senza una bella dose di bastonate! Riflettete su quello che avete fatto!
+[character(name="avg_npc_284_1#1$1")]
+[name="Suddito armato"]Non credere di poter comprare la gente così! Quelli come te…
+[character(name="avg_npc_286_1#1$1")]
+[name="Capo dei soldati"]Lascia stare, lascia stare, andiamocene. Non copriamo di vergogna i Silverash più di così.
+[dialog]
+[PlaySound(key="$d_avg_snowbootwalk")]
+[character(fadetime=1.5)]
+[delay(time=2)]
+I sudditi infuriati si allontanano a poco a poco, con espressioni deluse e sprezzanti; per il momento lo scontro più aspro sembra disinnescato.
+Una bufera di neve si sta addensando, e tu lo sai bene.
+[Dialog]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[Image]

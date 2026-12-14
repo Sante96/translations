@@ -1,0 +1,253 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[stopmusic]
+[Dialog]
+[Background(image="24_g11_snowylane",screenadapt="coverall")]
+[Delay(time=1)]
+[playMusic(intro="$exciting_intro", key="$exciting_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=2)]
+[character(name="avg_npc_283_1#1$1",name2="avg_npc_284_1#1$1",fadetime=0.7)]
+[delay(time=0.7)]
+[character(name="avg_npc_283_1#1$1",name2="avg_npc_284_1#1$1",focus=1)]
+[name="Soldato lento di comprendonio"]Ehi, ho sentito dire che la gente dei Silverash ha aggredito quell'ospite di riguardo che dobbiamo sorvegliare, il Dottore o come diavolo si chiama?
+[character(name="avg_npc_283_1#1$1",name2="avg_npc_284_1#1$1",focus=2)]
+[name="Soldato ficcanaso"]Lo sai solo adesso? Ormai lo sanno tutti.
+[character(name="avg_npc_283_1#1$1",name2="avg_npc_284_1#1$1",focus=1)]
+[name="Soldato lento di comprendonio"]…E allora raccontami un po' com'è andata. Il Dottore non era ospite di Enciodes, su suo invito?
+[character(name="avg_npc_283_1#1$1",name2="avg_npc_284_1#1$1",focus=2)]
+[name="Soldato ficcanaso"]Mah, la versione che ho sentito io dice che gli aggressori erano convinti che il signor Arctosz, una volta preso con sé il Dottore, ne avesse comprato la fedeltà.
+[character(name="avg_npc_283_1#1$1",name2="avg_npc_284_1#1$1",focus=1)]
+[name="Soldato lento di comprendonio"]Eh? Il signor Arctosz non farebbe mai una cosa del genere!
+[character(name="avg_npc_283_1#1$1",name2="avg_npc_284_1#1$1",focus=2)]
+[name="Soldato ficcanaso"]Scemo, è ovvio che gli aggressori raccontano un sacco di balle!
+[character(name="avg_npc_283_1#1$1",name2="avg_npc_284_1#1$1",focus=2)]
+[name="Soldato ficcanaso"]Se vuoi sapere come la penso io, magari Enciodes, appena ha saputo che il signor Arctosz si sarebbe preso il Dottore, ha colto la palla al balzo per incastrare il nostro signore.
+[character(name="avg_npc_283_1#1$1",name2="avg_npc_284_1#1$1",focus=2)]
+[name="Soldato ficcanaso"]Quelli che hanno attaccato, magari, li aveva mandati tutti Enciodes.
+[character(name="avg_npc_283_1#1$1",name2="avg_npc_284_1#1$1",focus=1)]
+[name="Soldato lento di comprendonio"]Eh, a dirla così, sembra filare.
+[character(name="avg_npc_283_1#1$1",name2="avg_npc_284_1#1$1",focus=1)]
+[name="Soldato lento di comprendonio"]Ma allora perché ci diamo tanto da fare a sorvegliare 'sto Dottore? Comunque la giri, non sembra mica in combutta con Enciodes.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[Background(image="24_g5_guestroom",screenadapt="coverall")]
+[Delay(time=1)]
+[playMusic(intro="$darkalley_intro", key="$darkalley_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]
+[character(name="avg_npc_261_1#2$1")]
+[name="Valais"]Prima non conoscevamo il suo carattere, Dottore, e forse le abbiamo mancato di riguardo più di una volta: la prego di scusarci.
+[character(name="avg_npc_261_1#2$1")]
+[name="Valais"]Lei è ospite di riguardo di Enciodes, e forse certe cose non dovrei dirle…
+[character(name="avg_npc_261_1#1$1")]
+[name="Valais"]Ma in quest'aggressione contro di lei c'è davvero qualcosa che non torna.
+[dialog]
+[character(name="avg_npc_261_1#1$1",focus=-1)]
+[Decision(options="Già, c'è qualcosa che non torna.", values="1")]
+[Predicate(references="1")]
+[Decision(options="Qualcuno si sta servendo di queste persone.;Non riesco a capire con certezza a che scopo.;Il comportamento di quelle persone non ha senso.", values="4;5;6")]
+[Predicate(references="4")]
+[character(name="avg_npc_261_1#5$1")]
+[name="Valais"]Enciodes…
+[dialog]
+[character(name="avg_npc_261_1#5$1",focus=-1)]
+[Decision(options="No, lui non ci guadagnerebbe niente.", values="4")]
+[Predicate(references="4")]
+[Decision(options="(Ho in mente anche un sospettato più evidente, ma…)", values="4")]
+[Predicate(references="4")]
+[Predicate(references="5")]
+[character(name="avg_npc_261_1#2$1")]
+[name="Valais"]Pensavo che volessero di sicuro ferirla, così da dare a Enciodes un pretesto per prendersela con i Paleroche, accusandoci di non aver vegliato sulla sua sicurezza.
+[dialog]
+[character(name="avg_npc_261_1#2$1",focus=-1)]
+[Decision(options="Non ha senso.", values="5")]
+[Predicate(references="5")]
+[Decision(options="Un crimine attira molto più disprezzo di una semplice negligenza.", values="5")]
+[Predicate(references="5")]
+[Predicate(references="6")]
+[character(name="avg_npc_261_1#3$1")]
+[name="Valais"]Lo penso anch'io: avevano già ricevuto il messaggio che Weiss ha portato a nome di Enciodes, eppure hanno continuato a dire di non fidarsi di lei.
+[character(name="avg_npc_261_1#8$1")]
+[name="Valais"]È come se…
+[dialog]
+[character(name="avg_npc_261_1#8$1",focus=-1)]
+[Decision(options="Qualcuno avesse previsto le intenzioni di Enciodes.", values="6")]
+[Predicate(references="6")]
+[Decision(options="E li avesse aizzati partendo proprio da lì.", values="6")]
+[Predicate(references="6")]
+[Predicate(references="4;5;6")]
+[character(name="avg_npc_261_1#8$1")]
+[name="Valais"]Uhm…
+[character]
+[name="？？？"]Ha, ben detto!
+[dialog]
+[playsound(key="$d_gen_walk_n")]
+[character(name="avg_npc_254_1#1$1",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Arctosz"]Valais, tutti dicono che sei brava a scacchi e che hai una bella testa. Ma secondo me hai ancora da imparare da questo Dottore.
+[character(name="avg_npc_261_1#1$1")]
+[name="Valais"]Ha ragione, signore.
+[character(name="avg_npc_254_1#1$1")]
+[name="Arctosz"]Ah, già, Valais. Fa' passare la voce: d'ora in poi non c'è più bisogno di tenere d'occhio il Dottore, che pensino solo a fare la guardia a casa.
+[character(name="avg_npc_254_1#1$1")]
+[name="Arctosz"]Quanto alla scorta del Dottore, d'ora in poi ha il permesso di entrare e uscire di qui liberamente.
+[character(name="avg_npc_261_1#1$1")]
+[name="Valais"]Sì, signore.
+[Dialog]
+[playsound(key="$d_gen_walk_n")]
+[character(fadetime=1.5)]
+[delay(time=2)]
+[character(name="avg_npc_254_1#10$1")]
+[name="Arctosz"]Quello di cui parlavate poco fa l'ho sentito per caso, passando in corridoio.
+[character(name="avg_npc_254_1#10$1")]
+[name="Arctosz"]I vostri giochetti di deduzione non mi interessano granché, ma qualche indizio posso darvelo.
+[character(name="avg_npc_254_1#2$1")]
+[name="Arctosz"]Kjeragandr vegli su di noi. Dottore, consideralo il mio modo di scusarmi per la scortesia dei Paleroche—
+[character(name="avg_npc_254_1#7$1")]
+[name="Arctosz"]Qui, come capofamiglia dei Paleroche, giuro davanti a Kjeragandr che quest'aggressione non l'ho istigata io, Arctosz.
+[character(name="avg_npc_254_1#7$1")]
+[name="Arctosz"]E se ti fidi di me, Dottore, puoi stare certo che tra i Paleroche non c'è nessun moccioso che oserebbe organizzare un attacco così vigliacco alle mie spalle.
+[dialog]
+[character(name="avg_npc_254_1#7$1",focus=-1)]
+[Decision(options="Grazie della fiducia, signor Arctosz.;Grazie per l'indizio, signor Arctosz.", values="1;2")]
+[Predicate(references="1")]
+[character(name="avg_npc_254_1#1$1")]
+[name="Arctosz"]Oh? Non ho mica detto di fidarmi di te, Dottore.
+[character(name="avg_npc_254_1#10$1")]
+[name="Arctosz"]Però di una cosa sono sicuro: almeno tu non mi stai giocando qualche tiro.
+[Predicate(references="2")]
+[character(name="avg_npc_254_1#11$1")]
+[name="Arctosz"]Ahahahah, bene.
+[Predicate(references="1;2")]
+[character(name="avg_npc_254_1#1$1")]
+[name="Arctosz"]Dottore, io sarò anche un uomo rozzo, ma perfino io capisco che a Kjerag sta succedendo qualcosa di strano.
+[character(name="avg_npc_254_1#1$1")]
+[name="Arctosz"]Quel ragazzino di Enciodes prima se ne esce all'improvviso con la storia di restituire il potere, poi caccia Gnosis su due piedi, e mette te al suo posto.
+[character(name="avg_npc_254_1#1$1")]
+[name="Arctosz"]E guarda caso qualcuno ti aggredisce proprio mentre ti occupi di questo passaggio di potere.
+[character(name="avg_npc_254_1#2$1")]
+[name="Arctosz"]A dirla tutta, non posso fare a meno di sospettare di Enciodes, ma è vero che non ha mostrato il minimo punto debole.
+[character(name="avg_npc_254_1#2$1")]
+[name="Arctosz"]Però restare qui ad aspettare, senza capirci niente, che la terra e il popolo affidatici da Kjeragandr finiscano in pericolo… proprio non mi va giù…
+[dialog]
+[character(name="avg_npc_254_1#2$1",focus=-1)]
+[Decision(options="Allora, signor Arctosz…", values="1")]
+[Predicate(references="1")]
+[character(name="avg_npc_254_1#4$1")]
+[name="Arctosz"]Che c'è?
+[dialog]
+[character(name="avg_npc_254_1#4$1",focus=-1)]
+[Decision(options="La nostra riconciliazione potrebbe anche voler dire…;Se l'avversario è in grado di prevedere le tue reazioni, vuol dire che…", values="1;2")]
+[Predicate(references="1;2")]
+[Decision(options="…che l'avversario non ha più bisogno di usarmi come specchietto per le allodole.;…che l'avversario ha finito i preparativi, e resta poco tempo.", values="1;2")]
+[Predicate(references="1;2")]
+[character(name="avg_npc_254_1#7$1")]
+[name="Arctosz"]Cosa?!
+[Dialog]
+[character]
+[CameraShake(duration=1, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_gen_explo_n",volume=0.6)]
+[delay(time=2.5)]
+Bum! Un enorme boato sordo esplode in lontananza.
+Fuori, la gente bisbiglia, chiedendosi se stia per nevicare.
+Dentro, i presenti chinano il capo in silenzio, schiacciati da un peso che non ha corpo.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[Background(image="24_g8_nobleroom",screenadapt="coverall")]
+[Delay(time=1)]
+[playMusic(intro="$darkness02_intro", key="$darkness02_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]
+[character(name="avg_npc_253_1#1$1",name2="avg_206_gnosis_1#1$1",fadetime=0.7)]
+[delay(time=0.7)]
+[character(name="avg_npc_253_1#1$1",name2="avg_206_gnosis_1#1$1",focus=1)]
+[name="Ratatos"]Signor Gnosis Edelweiss.
+[character(name="avg_npc_253_1#1$1",name2="avg_206_gnosis_1#1$1",focus=2)]
+[name="Gnosis"]Signora Ratatos Browntail.
+[character(name="avg_npc_253_1#1$1",name2="avg_206_gnosis_1#1$1",focus=2)]
+[name="Gnosis"]A quanto pare ho finalmente guadagnato il diritto di parlarti faccia a faccia, dico bene?
+[character(name="avg_npc_253_1#1$1",name2="avg_206_gnosis_1#1$1",focus=1)]
+[name="Ratatos"]Quell'arroganza di facciata non nasconde niente, Gnosis.
+[character(name="avg_npc_253_1#1$1",name2="avg_206_gnosis_1#1$1",focus=1)]
+[name="Ratatos"]Anche tu sei una persona intelligente, quindi parliamoci chiaro.
+[character(name="avg_npc_253_1#1$1",name2="avg_206_gnosis_1#1$1",focus=1)]
+[name="Ratatos"]Se non volessi ottenere qualcosa da me, non saresti venuto a farmi visita una volta dopo l'altra.
+[character(name="avg_npc_253_1#1$1",name2="avg_206_gnosis_1#2$1",focus=2)]
+[name="Gnosis"]Heh. Se vuoi soltanto mettere in chiaro che sei tu a tenere il coltello dalla parte del manico, credo sia il caso che io tolga il disturbo.
+[character(name="avg_npc_253_1#1$1",name2="avg_206_gnosis_1#2$1",focus=1)]
+[name="Ratatos"]Non avere fretta, Gnosis. Ho alcune domande da farti.
+[character(name="avg_npc_253_1#1$1",name2="avg_206_gnosis_1#2$1",focus=1)]
+[name="Ratatos"]Quando ho saputo che un Edelweiss era tornato a Kjerag al seguito di Enciodes, a essere sincera, non mi sono stupita molto.
+[character(name="avg_npc_253_1#1$1",name2="avg_206_gnosis_1#2$1",focus=1)]
+[name="Ratatos"]Pensavo che avessi delle prove capaci di dimostrare che gli Edelweiss non avevano mai fatto del male ai Silverash, oppure che tenessi Enciodes in pugno con qualche ricatto.
+[character(name="avg_npc_253_1#1$1",name2="avg_206_gnosis_1#2$1",focus=1)]
+[name="Ratatos"]Ma né tu né Enciodes avete mai detto una parola su quello che successe allora, e lasci che i sudditi dei Silverash ti insultino dandoti dello svergognato.
+[character(name="avg_npc_253_1#10$1",name2="avg_206_gnosis_1#2$1",focus=1)]
+[name="Ratatos"]Che cosa ti fa andare avanti? Sono curiosa.
+[character(name="avg_npc_253_1#10$1",name2="avg_206_gnosis_1#1$1",focus=2)]
+[name="Gnosis"]…Mi ha promesso un futuro.
+[character(name="avg_npc_253_1#1$1",name2="avg_206_gnosis_1#1$1",focus=1)]
+[name="Ratatos"]Un futuro?
+[character(name="avg_npc_253_1#1$1",name2="avg_206_gnosis_1#1$1",focus=2)]
+[name="Gnosis"]Il futuro di Kjerag. Un nuovo paese industriale e tecnologico, dove io possa mettere a frutto il mio sapere nella ricerca senza temere che i risultati vengano plagiati, abusati o insabbiati.
+[character(name="avg_npc_253_1#7$1",name2="avg_206_gnosis_1#1$1",focus=1)]
+[name="Ratatos"]Tutto qui?
+[character(name="avg_npc_253_1#7$1",name2="avg_206_gnosis_1#4$1",focus=2)]
+[name="Gnosis"]Proprio per questo non mi aspettavo che tu potessi capire, Ratatos. Tu non sarai mai una ricercatrice.
+[character(name="avg_npc_253_1#7$1",name2="avg_206_gnosis_1#4$1",focus=2)]
+[name="Gnosis"]Forse ti è difficile capire quanto sia inebriante esplorare l'innovazione e le applicazioni della tecnologia in piena tranquillità, con il sostegno di risorse e potere in abbondanza, e per uno scopo legittimo.
+[character(name="avg_npc_253_1#1$1",name2="avg_206_gnosis_1#4$1",focus=1)]
+[name="Ratatos"]Quindi avete fatto un patto. Tu gli fornisci la tecnologia, lui ti offre un palcoscenico.
+[character(name="avg_npc_253_1#1$1",name2="avg_206_gnosis_1#4$1",focus=1)]
+[name="Ratatos"]E poi?
+[character(name="avg_npc_253_1#1$1",name2="avg_206_gnosis_1#4$1",focus=1)]
+[name="Ratatos"]Non vorrai dirmi che ti ha mandato allo sbaraglio come capro espiatorio solo per salvare se stesso.
+[character(name="avg_npc_253_1#1$1",name2="avg_206_gnosis_1#4$1",focus=1)]
+[name="Ratatos"]I calcoli di convenienza della vostra Karlan Trade non saranno così grossolani, spero?
+[character(name="avg_npc_253_1#1$1",name2="avg_206_gnosis_1#1$1",focus=2)]
+[name="Gnosis"]Hai davvero molta fiducia nella Karlan Trade. Perché due anni fa non hai accettato l'invito a passare dalla parte di Enciodes?
+[character(name="avg_npc_253_1#7$1",name2="avg_206_gnosis_1#1$1",focus=1)]
+[name="Ratatos"]Non dire sciocchezze. Per quanto sia abile, Enciodes non può cambiare una fede che da mille anni è radicata fino al midollo nella gente di Kjerag.
+[character(name="avg_npc_253_1#7$1",name2="avg_206_gnosis_1#1$1",focus=1)]
+[name="Ratatos"]La Karlan Trade può crescere solo fin dove il Consiglio dei Tre Clan e la Corte dei Grani di Vite glielo permettono: Kjerag non potrà mai diventare un paese industriale e tecnologico—
+[character(name="avg_npc_253_1#2$1",name2="avg_206_gnosis_1#1$1",focus=1)]
+[name="Ratatos"]—Aspetta.
+[character(name="avg_npc_253_1#1$1",name2="avg_206_gnosis_1#1$1",focus=1)]
+[name="Ratatos"]Quindi ha trovato una nuova carta da giocare?
+[character(name="avg_npc_253_1#1$1",name2="avg_206_gnosis_1#2$1",focus=2)]
+[name="Gnosis"]Esatto.
+[character(name="avg_npc_253_1#1$1",name2="avg_206_gnosis_1#5$1",focus=2)]
+[name="Gnosis"]Enciodes non poteva spingere la gente di Kjerag a voltare le spalle a Kjeragandr, poteva solo trovare un punto di equilibrio.
+[character(name="avg_npc_253_1#1$1",name2="avg_206_gnosis_1#5$1",focus=2)]
+[name="Gnosis"]Ma è rimasto fermo su quel punto di equilibrio troppo a lungo. Per quante volte provassi a spingerlo, restava impassibile.
+[character(name="avg_npc_253_1#1$1",name2="avg_206_gnosis_1#1$1",focus=2)]
+[name="Gnosis"]Finché, alla fine, le cose hanno preso una svolta.
+[character(name="avg_npc_253_1#1$1",name2="avg_206_gnosis_1#1$1",focus=2)]
+[name="Gnosis"]I sintomi dell'oripatia di Ensia sono sotto controllo: anche se non può guarire, è riuscita a tornare da lui piena di vita…
+[character(name="avg_npc_253_1#1$1",name2="avg_206_gnosis_1#1$1",focus=2)]
+[name="Gnosis"]e gli ha raccontato, entusiasta, che forse si poteva allargare la collaborazione con quelli che l'hanno curata, per tenere a bada la diffusione e i danni dell'oripatia meglio e con costi più bassi.
+[character(name="avg_npc_253_1#5$1",name2="avg_206_gnosis_1#1$1",focus=1)]
+[name="Ratatos"]No, Enciodes non farebbe mai…
+[character(name="avg_npc_253_1#2$1",name2="avg_206_gnosis_1#7$1",focus=2)]
+[name="Gnosis"]Certo che lo farebbe. Una volta aperte le porte di Kjerag, non si potranno più chiudere del tutto.
+[character(name="avg_npc_253_1#2$1",name2="avg_206_gnosis_1#7$1",focus=2)]
+[name="Gnosis"]Il numero degli infetti a Kjerag non farà che crescere: è la realtà di tutte le nazioni di questa terra. E mentre Kjerag continua a svilupparsi, la capacità di affrontare l'oripatia finirà per diventare una nuova carta da giocare.
+[character(name="avg_npc_253_1#2$1",name2="avg_206_gnosis_1#7$1",focus=2)]
+[name="Gnosis"]Sta per costringere la gente di Kjerag a scegliere tra la fede e la tecnologia, e la fede da sola non basta più a proteggerli dall'oripatia.
+[character(name="avg_npc_253_1#7$1",name2="avg_206_gnosis_1#7$1",focus=1)]
+[name="Ratatos"]…Sono solo parole al vento: di quello che dici non hai nessuna prova.
+[character(name="avg_npc_253_1#7$1",name2="avg_206_gnosis_1#9$1",focus=2)]
+[name="Gnosis"]…Allora vieni con me. Porta i tuoi uomini, e porta un po' di gente che sappia combattere: ti mostrerò alcune cose.
+[Dialog]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[Image]

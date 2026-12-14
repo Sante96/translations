@@ -1,0 +1,857 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 卡西米尔2-9-1
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_23_G09",screenadapt="coverall")]
+[playMusic(intro="$path_intro", key="$path_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[character(name="avg_237_gravel_1",fadetime=1)]
+[delay(time=1)]
+[name="Gravel"]  …Buone notizie, Dottore.
+[name="Gravel"]  Gli Adeptus Sprawiedliwi hanno approvato la richiesta di uscita dei membri di Rhodes Island: “È doveroso permettere a dei partner così importanti di visitare la città”.
+[name="Gravel"]  Se non fosse successo tutto questo, avrebbe potuto muoversi un po' più liberamente nel Territorio dei Gran Cavalieri.
+[dialog]
+[character]
+[PlaySound(key="$dooropenquite", volume=0.6)]
+[delay(time=1)]
+[playsound(key="$d_gen_walk_n")]
+[character(name="char_002_amiya_1",name2="char_120_hibisc_1", fadetime=1.5)]
+[delay(time=2)]
+[character(name="char_002_amiya_1#6",name2="char_120_hibisc_1", focus=1)]
+[name="Amiya"]  Dottore? Ci cercavi?
+[character(name="char_002_amiya_1#6",name2="char_120_hibisc_1", focus=2)]
+[name="Hibiscus"]  Ah! Ecco la nostra cavaliera! Mi sono avanzati dei pasti salutari, giusto in tempo: te li incarto da portare a casa?
+[character(name="avg_237_gravel_1#5")]
+[name="Gravel"]  …
+[Character(name="char_179_cgbird_1")]
+[name="Nightingale"]  …Buongiorno, signorina Gravel. Buongiorno, Dottore.
+[Dialog]
+[Decision(options="Capita di rado l'occasione di visitare il resto di Kazimierz.;Vi va di fare un giro?;È l'o—ra—del—le—va—can—ze—", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[stopmusic(fadetime=1)]
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[Background(image="bg_23_G01",screenadapt="coverall")]
+[playMusic(intro="$m_bat_game02_intro", key="$m_bat_game02_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[character(name="avg_npc_121",fadetime=1.5)]
+[delay(time=1.5)]
+[name="Greatmouth Mob"]  Che battaglia accesa! Non si crede ai propri occhi!
+[PlaySound(key="$livecrowd", volume=0.4, loop=false, channel="people")]
+[CameraShake(duration=0.5, xstrength=20, ystrength=20, vibrato=30, randomness=80, fadeout=true, block=false)]
+[name="Greatmouth Mob"]  Anzi, no! Dovrei dire: un Nightzmora uscito dal nulla! Alla sua prima partecipazione al Major, tiene testa nientemeno che al campione!
+[name="Greatmouth Mob"]  Le armature cremisi cozzano nell'arena, e stanotte persino la luce della luna impallidisce!
+[character(name="avg_npc_121#3")]
+[name="Greatmouth Mob"]  Inutile dirlo, anche il pubblico lo sente, ne sono certo: Tola! Il “Terrore della Prateria”, il Cavaliere Scacciaincubi! La sua volontà folle ammalia e inebria tutti!
+[name="Greatmouth Mob"]  Dopo il duello con il Cavaliere Radioso, la sua popolarità non accenna a calare! Riuscirà il Cavaliere Scacciaincubi ad aggiungere un nuovo capitolo alla sua scalata verso il titolo di grande cavaliere?!
+[name="Greatmouth Mob"]  A proposito, la Ancients Entertainment ha lanciato il concorso a premi “Indovina il titolo del cavaliere”! Tutti gli spettatori che indovinano il titolo del cavaliere vincono uno splendido regalo!
+[dialog]
+[character]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[PlaySound(key="$e_skill_skulsrsword", volume=0.9)]
+[Blocker(a=0, fadetime=0.1, block=false)]
+[CameraShake(duration=0.2, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[PlaySound(key="$sheildimpact",volume=1)] 
+[Blocker(a=0, fadetime=0.1, block=false)]
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[PlaySound(key="$e_skill_skulsrsword", volume=0.9)]
+[Blocker(a=0, fadetime=0.1, block=false)]
+[CameraShake(duration=0.4, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[delay(time=1)]
+[character(name="avg_npc_214_1#2$1",fadetime=1)]
+[delay(time=1)]
+[name="Cavaliere del Sangue"]  Dov'è finita tutta la tua baldanza, Nightzmora?
+[character(name="avg_npc_225")]
+[name="Cavaliere Scacciaincubi"]  …Ngh.
+[name="Cavaliere Scacciaincubi"]  Minoico… ai tempi in cui la mia gente teneva sotto la frusta il mondo di allora, i vostri eroi erano già ridotti a citazioni sulle labbra dei poeti…
+[Dialog]
+[Character(name="avg_npc_225", name2="char_empty")]
+[characteraction(name="right", type="move", xpos=200, fadetime=0.3, block=true)]
+[delay(time=0.51)]
+[characteraction(name="right", type="move", xpos=-300, power=5, fadetime=0.3, block=false)]
+[characteraction(name="left", type="jump", xpos=100, power=5, fadetime=0.3, block=false)]
+[Character(name="avg_npc_225", name2="avg_npc_214_1#2$1",fadetime=0.51)]
+[delay(time=0.51)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[PlaySound(key="$e_skill_skulsrsword", volume=0.9)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.1, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[PlaySound(key="$sheildimpact",volume=1)] 
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.1, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[CameraShake(xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[delay(time=2)]
+[Dialog]
+[Character(name="avg_npc_225", name2="avg_npc_214_1#2$1",focus=2)]
+[name="Cavaliere del Sangue"]  Troppe chiacchiere.
+[name="Cavaliere del Sangue"]  E allora dov'è adesso il tuo Khagan? In quale angolo della terra vive quella tua gente di cui vai tanto fiero?
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[PlaySound(key="$sheildimpact",volume=1)] 
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.05, block=true)]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[characteraction(name="right", type="jump", xpos=100, power=5, fadetime=0.5,block=true)]
+[characteraction(name="left", type="jump", xpos=-100, power=5, fadetime=0.5,block=true)]
+[dialog]
+[delay(time=1)]
+[character(name="avg_npc_225")]
+[name="Cavaliere Scacciaincubi"]  …
+[character(name="avg_npc_214_1#2$1")]
+[name="Cavaliere del Sangue"]  Un Nightzmora che vive nel passato. Nient'altro che un poveraccio.
+[character(name="avg_npc_225")]
+[name="Cavaliere Scacciaincubi"]  …Minoico. Infetto. Per che cosa combatti?
+[character(name="avg_npc_214_1#2$1")]
+[name="Cavaliere del Sangue"]  Per sopravvivere.
+[name="Cavaliere del Sangue"]  Mi hanno fatto diventare l'eroe degli infetti… un modello da consegnare alla storia, ma all'inizio io volevo soltanto vivere.
+[character(name="avg_npc_225")]
+[name="Cavaliere Scacciaincubi"]  …L'eroe degli infetti?
+[name="Cavaliere Scacciaincubi"]  Capisco… Anche tu combatti per la tua gente?
+[character(name="avg_npc_214_1#2$1")]
+[name="Cavaliere del Sangue"]  La mia gente…? No. Non abbiamo lo stesso sangue, né la stessa terra natale. Abbiamo solo avuto la sfortuna di prenderci la stessa malattia.
+[name="Cavaliere del Sangue"]  La loro sorte mi ha fatto pietà, così sono andato a salvarli, a cercare una via d'uscita per tutti.
+[character(name="avg_npc_225")]
+[name="Cavaliere Scacciaincubi"]  Non sono la tua gente… eppure vuoi salvarli lo stesso.
+[name="Cavaliere Scacciaincubi"]  …Ridicolo.
+[name="Cavaliere Scacciaincubi"]  Sei forte, questo è certo… Ma le praterie di Kazimierz sono già state spartite tra infetti e stranieri?
+[name="Cavaliere Scacciaincubi"]  I figli di Kazimierz, i Kuranta… dove sono?!
+[name="Cavaliere Scacciaincubi"]  Ho fatto mille leghe per arrivare nel paese dei cavalieri solo per battermi con infetti, minoici e con la mia stessa stirpe?!
+[name="Cavaliere Scacciaincubi"]  —Un'onta intollerabile!
+[dialog]
+[Character]
+[Character(name="avg_npc_225", name2="avg_npc_214_1#2$1",fadetime=0.51)]
+[delay(time=0.51)]
+[characteraction(name="right", type="move", xpos=-100, power=5, fadetime=0.51,block=true)]
+[characteraction(name="left", type="move", xpos=100, power=5, fadetime=0.51,block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[PlaySound(key="$sheildimpact", volume=1)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.1, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[CameraShake(duration=0.4, xstrength=10, ystrength=10, vibrato=30, randomness=90, fadeout=true, block=false)]
+[characteraction(name="left", type="move", xpos=-100, power=5, fadetime=0.8,block=true)]
+[characteraction(name="right", type="move", xpos=100, power=5, fadetime=0.8,block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[delay(time=1)]
+[stopmusic(fadetime=1)]
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[Background(image="bg_23_G07",screenadapt="coverall")]
+[playMusic(intro="$relax_intro", key="$relax_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[character(name="char_120_hibisc_1", fadetime=1)]
+[delay(time=1)]
+[name="Hibiscus"]  Uaaah… q-questo è il quartiere commerciale di Kazimierz?
+[character(name="avg_237_gravel_1",name2="char_120_hibisc_1", focus=1)]
+[name="Gravel"]  A rigor di termini, questo è solo uno delle centinaia di quartieri commerciali, grandi e piccoli, del Territorio dei Gran Cavalieri.
+[name="Gravel"]  L'ho consigliato solo perché è abbastanza vicino.
+[character(name="avg_237_gravel_1",name2="char_120_hibisc_1", focus=2)]
+[name="Hibiscus"]  Ma c'è troppo cibo spazzatura! Mi basta un'occhiata per contare tre chioschi di popcorn, due pizzerie e quattro hamburgerie!
+[name="Hibiscus"]  Così non va!
+[character(name="char_002_amiya_1#10")]
+[name="Amiya"]  Ahah… È perché qui vicino c'è un'arena dei tornei?
+[character(name="avg_237_gravel_1")]
+[name="Gravel"]  Naturalmente. L'arena è il cuore di ogni quartiere commerciale.
+[name="Gravel"]  Gli affari crescono attorno ai cavalieri che si scannano a vicenda: funziona così.
+[Character(name="char_179_cgbird_1")]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Nightingale"]  …!
+[name="Nightingale"]  …Questa è… una bambola di Nearl?
+[character(name="char_120_hibisc_1")]
+[name="Hibiscus"]  Ah! Che carina!
+[character(name="char_002_amiya_1#6")]
+[name="Amiya"]  …Aspettate, questo negozio… non sarà tutto…
+[dialog]
+[character]
+[character(name="avg_npc_001", fadetime=1)]
+[delay(time=1)]
+[name="Negoziante"]  Ehilà! Siete fan del Cavaliere Radioso?
+[name="Negoziante"]  Allora siete nel posto giusto: questo è il negozio ufficiale del Cavaliere Radioso! Statuine d'argilla, peluche, stemmi della famiglia Nearl: abbiamo di tutto!
+[name="Negoziante"]  A proposito, se il Cavaliere Radioso batte il Cavaliere del Vento e torna in finale, il nostro fornitore pensa di produrre dei souvenir intagliati nell'Originium raffinato! Volete lasciare subito un acconto?
+[name="Negoziante"]  Tanto il Cavaliere Radioso vince di sicuro! Ahahah!
+[Dialog]
+[Decision(options="(Comprare una bambola per Nightingale.);(Chiedere a quanto ammonta l'acconto.);(Chiedere, di rimando, se uno scudo usato dal Cavaliere Radioso non sarebbe il pezzo forte del negozio.)", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Predicate(references="1")]
+[name="Negoziante"]  Grazie e arrivederci!
+[Predicate(references="2")]
+[name="Negoziante"]  Cer— ah, paga in valuta estera? Dollari di Lungmen? Allora forse le conviene fare prima un salto in banca.
+[name="Negoziante"]  Le faccio il cambio… Più o meno un milione e trecentomila dollari di Lungmen, direi?
+[Predicate(references="3")]
+[name="Negoziante"]  Uno scudo? E da quando il Cavaliere Radioso usa uno scudo?
+[name="Negoziante"]  Però abbiamo martelli da guerra, spade a doppio taglio e l'ultimo modello di spada-lancia. Vuole dare un'occhiata?
+[Predicate(references="1;2;3")]
+[stopmusic(fadetime=1)]
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[Background(image="bg_23_G08",screenadapt="coverall")]
+[character(name="avg_npc_121#3")]
+[playMusic(intro="$exciting_intro", key="$exciting_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[PlaySound(key="$livecrowd", volume=0.4, loop=false, channel="people")]
+[name="Greatmouth Mob"]  Testa a testa! Ancora una volta un colpo affilato del Cavaliere Scacciaincubi viene parato dal Cavaliere del Sangue, e il campione rade al suolo il terreno artificiale come se tagliasse il burro!
+[name="Greatmouth Mob"]  Sono già passati dieci minuti! E lo scontro, furioso come una tempesta, continua! Chi sarà il primo a mostrare segni di stanchezza sotto questi attacchi che sembrano non finire mai?!
+[character(name="avg_npc_121#2")]
+[name="Greatmouth Mob"]  —Ed eccolo! Il campione usa di nuovo le sue Arti! E schiva una spazzata dell'avversario!
+[name="Greatmouth Mob"]  Che i due si stiano ancora studiando con cautela?! Campione e Nightzmora: finora nessuno dei due ha preso l'iniziativa di scatenare le proprie Arti dell'Originium—
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Background(image="bg_23_G01",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[PlaySound(key="$e_skill_skulsrsword", volume=0.9)]
+[Blocker(a=0, fadetime=0.1, block=false)]
+[CameraShake(duration=0.2, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[PlaySound(key="$sheildimpact", volume=1)]
+[Blocker(a=0, fadetime=0.1, block=false)]
+[CameraShake(duration=0.2, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[PlaySound(key="$swordtsing3", volume=0.9)]
+[Blocker(a=0, fadetime=0.1, block=false)]
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[delay(time=1)]
+[character(name="avg_npc_225", fadetime=1)]
+[delay(time=1.5)]
+[name="Cavaliere Scacciaincubi"]  …Minoico, che addestramento hai avuto?
+[character(name="avg_npc_214_1#2$1")]
+[name="Cavaliere del Sangue"]  Purtroppo, prima di diventare cavaliere non ho avuto nessun vero addestramento al combattimento.
+[name="Cavaliere del Sangue"]  E anche dopo, ho imparato combattendo.
+[character(name="avg_npc_225")]
+[name="Cavaliere Scacciaincubi"]  …Un guerriero nato.
+[character(name="avg_npc_214_1#2$1")]
+[name="Cavaliere del Sangue"]  Ragazzo.
+[name="Cavaliere del Sangue"]  Non sono il tuo maestro. Ma se è un avversario che desideri, posso insegnarti una cosa.
+[name="Cavaliere del Sangue"]  La paura gonfiata a forza di spacconate non significa niente per chi lotta per vivere il presente.
+[playsound(key="$d_gen_walk_n")]
+Il Cavaliere del Sangue arretra di mezzo passo.
+Il sangue trasuda dalla sua armatura e si raccoglie a mezz'aria in un flusso.
+Una luce rossa avvolge la sua arma, come una lama del giudizio.
+[character(name="avg_npc_214_1#2$1")]
+[name="Cavaliere del Sangue"]  Rispondimi, Nightzmora. Nella storia dei tuoi sogni, in quella storia che va da più di mille anni fa fino a oggi—
+[name="Cavaliere del Sangue"]  —c'è mai stato anche solo un filo di speranza per gli infetti?
+[character(name="avg_npc_225")]
+[name="Cavaliere Scacciaincubi"]  …Tu…
+[character(name="avg_npc_214_1#2$1")]
+[name="Cavaliere del Sangue"]  Non tremare, Nightzmora! Tu, Nightzmora, che ti fai chiamare Kheshig!
+[name="Cavaliere del Sangue"]  Dov'è il tuo Khagan? Fallo venire avanti!
+[musicvolume(volume=0,fadetime=0.5)]
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Background(image="bg_23_G01",screenadapt="coverall")]
+[CameraEffect(effect="Grayscale", amount=0.8, keep=true)]
+[Character(name="avg_1014_nearl2_1#1$1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[name="Cavaliere Radioso"]  Dov'è il tuo Khagan?
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Background(image="bg_23_G05",screenadapt="coverall")]
+[Character(name="avg_npc_120")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[name="Vecchio cavaliere"]  Dov'è il tuo Khagan?
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Background(image="bg_county_1",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+Il tempo del Khagan è finito più di mille anni fa.
+Puoi trovarlo solo sui libri di storia, ragazzo.
+I Kheshig? Erano il seguito del Khagan, i guerrieri più valorosi di queste terre.
+Il Khagan conquistò molti luoghi, ma fece anche tanto male agli altri.
+Seminare la paura è nella natura dei Nightzmora, e la sete di conquista era quasi il pane quotidiano del Khagan.
+Però, Tola.
+Tu sei nato su questa terra, e troverai il tuo—
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[CameraEffect(effect="Grayscale", fadetime=0, amount=0, block=true)]
+[Background(image="bg_23_G01",screenadapt="coverall")]
+[delay(time=1)]
+[musicvolume(volume=0.4,fadetime=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[character(name="avg_npc_225")]
+[name="Cavaliere Scacciaincubi"]  …Padre, rivale, maestro, ideale.
+[name="Cavaliere Scacciaincubi"]  Davvero… cercavo queste cose in questa città?
+[name="Cavaliere Scacciaincubi"]  No! È ora di svegliarsi dal sogno.
+[name="Cavaliere Scacciaincubi"]  Questo è solo un ricordo da conservare. La strada del Cammino celeste che ho tracciato per me era segnata da tempo.
+[Dialog]
+[character]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[Background(image="bg_black",screenadapt="coverall")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[Subtitle(text="Il giovane cacciatore si mette sul Cammino celeste♪", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Parte dal sogno, verso le rive d'oro♪", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Nightzmora.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Un Nightzmora sta ritto nell'arena.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Le membra rilassate, la guardia piena di falle, lo sguardo che vaga chissà dove sotto l'elmo.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Canticchia un'antica canzone.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Finché la notte nera non gli imbratta lo sguardo♪Finché una torre d'ossa non si erge nel suo cuore♪", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Finché la cicuta non soffoca la patria sbiadita♪", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[subtitle]
+[delay(time=0.6)]
+[name="Cavaliere del Sangue"]  …
+[name="Cavaliere Scacciaincubi"]  …
+[name="Cavaliere del Sangue"]  Hai finito di pregare?
+[name="Cavaliere Scacciaincubi"]  La mia famiglia è morta. La mia gente si è smarrita.
+[playsound(key="$d_avg_originiumcastshort")]
+[name="Cavaliere Scacciaincubi"]  —Il Khagan è sulla punta della mia lama.
+[dialog]
+[Background]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Image(image="23_I08",x=0,y=0,xScale=0.83, yScale=0.83)]
+[Blocker(a=0, fadetime=3, block=false)]
+[delay(time=1)]
+[name="Cavaliere Scacciaincubi"]  Io—
+[delay(time=1)]
+[name="Cavaliere Scacciaincubi"]  —sono il Khagan di me stesso!
+[delay(time=2)]
+[CameraShake(duration=0.8, xstrength=50, ystrength=50, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Cavaliere Scacciaincubi"]  Avanti!
+[Dialog]
+[Dialog]
+[stopmusic(fadetime=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[image]
+[Character]
+[Background(image="bg_23_G05",screenadapt="coverall")]
+[delay(time=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[playMusic(intro="$nervous_intro", key="$nervous_loop", volume=0.4)]
+[Character(name="avg_npc_208_1#2",fadetime=1)]
+[delay(time=1)]
+[name="Monique"]  …Meteo: sereno. Niente vento. Una giornata perfetta per tirare con l'arco.
+[name="Monique"]  Bersagli: i due vertici di Rhodes Island. Una figura incappucciata di razza ignota e una Cautus.
+[Character(name="avg_npc_208_1#4")]
+[name="Monique"]  Umore… pessimo. Perché ogni volta c'è qualcuno che mi intralcia il lavoro.
+[dialog]
+[character]
+[playsound(key="$d_gen_walk_n")]
+[character(name="char_147_shining_1",fadetime=1.5)]
+[delay(time=2)]
+[name="Shining"]  …
+[Character(name="avg_npc_208_1#4")]
+[name="Monique"]  …Aggiunta: umore decisamente pessimo.
+[character(name="char_147_shining_1")]
+[name="Shining"]  Hai l'abitudine di tenere un diario?
+[Character(name="avg_npc_208_1")]
+[name="Monique"]  Chi lascerebbe apposta roba del genere? Per regalarla agli Adeptus Sprawiedliwi e aiutarli a condannarti?
+[character(name="char_147_shining_1")]
+[name="Shining"]  Allora sembra che tu sia una che si porta le proprie emozioni sul lavoro.
+[Character(name="avg_npc_208_1#2")]
+[name="Monique"]  …Una Confessarius, il Cavaliere Radioso, e quella Cautus che fa un effetto così strano.
+[name="Monique"]  Ma che diavolo è Rhodes Island?
+[character(name="char_147_shining_1")]
+[name="Shining"]  Finora non ho avuto occasione di chiedervelo… voi…
+[name="Shining"]  …dove avete sentito il nome “Confessarii”?
+[Character(name="avg_npc_208_1#2")]
+Non è la prima volta che Monique vede in azione la Sarkaz che ha davanti.
+Una scherma eccellente, mescolata ad Arti dell'Originium incomprensibili, forse stregoneria: insieme al Cavaliere Radioso aveva fermato una freccia del Ferro Nero.
+In cuor suo, Monique aveva già pensato che forse quel “fermare la freccia” non mostrasse ancora il vero volto di quella Sarkaz.
+Ma adesso è certa di una cosa.
+[name="Monique"]  …Non posso proprio dirtelo.
+[character(name="char_147_shining_1")]
+[name="Shining"]  E io non sono così tenera da lasciar andare una sicaria dopo averla vista tendere l'arco contro il Dottore e Amiya.
+[PlaySound(key="$b_char_defboost", volume=0.4)]
+[delay(time=1)]
+[name="Shining"]  E poi, al vostro “saluto” dell'altra volta non abbiamo ancora risposto. Sarebbe scortese.
+[Character(name="avg_npc_208_1#3")]
+[name="Monique"]  …Un bagliore…?
+[name="Monique"]  Tutti i compagni del Cavaliere Radioso amano luccicare così? Tutto questo splendore mi ha già stufata.
+[name="Monique"]  (È molto mite… non sento nemmeno aggressività… Stregoneria sarkaz?)
+[name="Monique"]  (No…)
+[name="Monique"]  (Quell'espressione… prova dolore per la sua stessa spada?)
+[character(name="char_147_shining_1")]
+[name="Shining"]  …
+[Character(name="avg_npc_208_1#6")]
+[name="Monique"]  …Non rispondi, eh.
+[name="Monique"]  Va bene. Vediamo quanto vali davvero.
+[stopmusic(fadetime=1)]
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[Background(image="bg_23_G08",screenadapt="coverall")]
+[playMusic(intro="$exciting_intro", key="$exciting_loop", volume=0.4)]
+[Blocker(a=0.4, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[character(name="avg_npc_121#2")]
+[name="Greatmouth Mob"]  —C-cosa è successo?
+[name="Greatmouth Mob"]  Mi ingannano gli occhi? Nell'arena si è alzata all'improvviso una nebbia nera… niente di strano, ma cos'è che sta comparendo nella nebbia—?
+[name="Greatmouth Mob"]  Quelle sono— b-bandiere? No, è un esercito?!
+[Character(name="avg_1014_nearl2_1#4$1")]
+[name="Cavaliere Radioso"]  …
+[name="Cavaliere Radioso"]  Questa è… la tua ossessione?
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Background(image="bg_23_G01",screenadapt="coverall")]
+[Blocker(a=0.4, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[character(name="avg_npc_225")]
+[name="Cavaliere Scacciaincubi"]  —
+[character(name="avg_npc_214_1#2$1")]
+[name="Cavaliere del Sangue"]  …Peccato.
+[name="Cavaliere del Sangue"]  Quei cavalieri che guardano da lontano, sugli spalti, non possono capire cosa provo adesso.
+[name="Cavaliere del Sangue"]  Stendardi al vento, corni che squillano, un esercito… un popolo, un'intera storia.
+[name="Cavaliere del Sangue"]  Ma—
+[name="Cavaliere del Sangue"]  —è questo il motivo per cui hai rinunciato al presente e cerchi la morte come un pazzo?
+[character(name="avg_npc_225")]
+[CameraShake(duration=0.8, xstrength=50, ystrength=50, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Cavaliere Scacciaincubi"]  —Hraah!
+[dialog]
+[character]
+[name="Greatmouth Mob"]  Il cavaliere Nightzmora va all'attacco! M-ma la nebbia nera avvolge l'arena, non riusciamo a vedere cosa stia succedendo!
+[name="Greatmouth Mob"]  C'è qualcosa che avanza nella nebbia?! Che la vera Arte del Cavaliere Scacciaincubi sia evocare i propri antenati?!
+[character(name="avg_npc_214_1#2$1")]
+[name="Cavaliere del Sangue"]  Ridicolo.
+[name="Cavaliere del Sangue"]  Ti manca solo il coraggio di guardare in faccia il tuo destino.
+Il Cavaliere del Sangue fa roteare la sua grande ascia. Sa di non avere davvero davanti un antico esercito di Kheshig.
+Ha davanti un giovane che vuole distruggersi.
+Un giovane che cerca di richiamare una vita passata.
+La nebbia nerissima sommerge l'armatura rosso sangue del Cavaliere del Sangue.
+Gli urti, il dolore: tutto fa capire che quelle evocazioni non sono né ombre né illusioni.
+Il Cavaliere del Sangue resta immobile. Aspetta. Aspetta l'attacco del Nightzmora in persona.
+[name="Cavaliere Scacciaincubi"]  (In una lingua antica) Cadi, eroe!
+[dialog]
+[Character(name="avg_npc_225", name2="avg_npc_214_1#2$1")]
+[characteraction(name="right", type="move", xpos=-100, power=5, fadetime=0.2, times=0.3, block=true)]
+[characteraction(name="left", type="move", xpos=100, power=5, fadetime=0.2, times=0.3, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=0.8, r=255, g=255, b=255, fadetime=0.03, block=true)]
+[PlaySound(key="$e_skill_skulsrsword", volume=1)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.5, block=true)]
+[Blocker(a=0.4, r=0, g=0, b=0, fadetime=0, block=true)]
+[CameraShake(duration=0.2, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[delay(time=1)]
+[characteraction(name="right", type="jump", xpos=100, power=5, fadetime=0.2, times=0.3, block=true)]
+[characteraction(name="left", type="jump", xpos=-100, power=5, fadetime=0.2, times=0.3, block=true)]
+[delay(time=1)]
+[character(name="avg_npc_214_1#2$1")]
+Il Cavaliere del Sangue soffoca un gemito.
+Persino la migliore armatura di Kazimierz, in un istante, lancia un lamento.
+La lama squarcia l'armatura, e anche un colosso come il Cavaliere del Sangue per poco non piega un ginocchio.
+[name="Cavaliere del Sangue"]  …
+[character(name="avg_npc_225")]
+[name="Cavaliere Scacciaincubi"]  —! La ferita non è abbastanza profonda, ngh!
+[character(name="avg_npc_214_1#2$1")]
+[name="Cavaliere del Sangue"]  Mi hai ferito.
+[name="Cavaliere del Sangue"]  Ma anche il mio sangue ha accarezzato la tua arma.
+[character(name="avg_npc_225")]
+[CameraShake(duration=0.8, xstrength=50, ystrength=50, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Cavaliere Scacciaincubi"]  (Una trappola—?!)
+[character(name="avg_npc_214_1#2$1")]
+[name="Cavaliere del Sangue"]  Non c'è da vergognarsi. La poca esperienza sul campo è sempre stata il tuo punto debole.
+[name="Cavaliere del Sangue"]  Mi sa che sei ancora molto lontano da quei famosi “Kheshig”.
+[dialog]
+[Character(name="avg_npc_225", name2="avg_npc_214_1#2$1")]
+[characteraction(name="right", type="move", xpos=-100, power=5, fadetime=0.2, times=0.3, block=true)]
+[characteraction(name="left", type="move", xpos=100, power=5, fadetime=0.2, times=0.3, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=0.8, r=255, g=255, b=255, fadetime=0.03, block=true)]
+[PlaySound(key="$e_skill_skulsrsword", volume=1)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.5, block=true)]
+[Blocker(a=0.4, r=0, g=0, b=0, fadetime=0, block=true)]
+[CameraShake(duration=0.4, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[delay(time=1)]
+[characteraction(name="right", type="jump", xpos=100, power=5, fadetime=0.5,block=true)]
+[characteraction(name="left", type="jump", xpos=-100, power=5, fadetime=0.5,block=true)]
+[delay(time=1)]
+[stopmusic(fadetime=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character]
+[Background(image="bg_23_G05",screenadapt="coverall")]
+[Character(name="avg_npc_208_1")]
+[playMusic(intro="$nervous_intro", key="$nervous_loop", volume=0.4)]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[PlaySound(key="$e_skill_skulsrsword", volume=0.9)]
+[Blocker(a=0, fadetime=0.1, block=false)]
+[CameraShake(duration=0.3, xstrength=20, ystrength=20, vibrato=30, randomness=90, fadeout=true, block=true)]
+[name="Monique"]  …Tu e il Cavaliere Radioso che fermate la freccia del Ferro Nero: una scena che fa davvero impressione. Neanche un Pegaso dalla Lancia d'Argento riuscirebbe a reggere così facilmente il castigo del Ferro Nero.
+[name="Monique"]  I miei informatori dicono che voi e il Cavaliere Radioso vi fate chiamare “Apostoli”, e che siete un'organizzazione che cura gli infetti.
+[Character(name="avg_npc_208_1#4")]
+[name="Monique"]  “Medici”, eh. A quanto pare dovrei buttare quell'informatore nella gabbia delle chele cupe.
+[character(name="char_147_shining_1")]
+[name="Shining"]  …Purtroppo, a me non piace combattere.
+[Character(name="avg_npc_208_1#2")]
+[name="Monique"]  …Ah, sì?
+[name="Monique"]  Un tempo ero nell'esercito di Victoria.
+[name="Monique"]  Senza un titolo nobiliare non potevo diventare ufficiale, e alla fine, durante un'esercitazione congiunta, la Camera di Commercio Generale mi ha portata via.
+[name="Monique"]  I miei superiori di allora, probabilmente, se la ridevano sotto i baffi per essersi liberati di una piantagrane.
+[character(name="char_147_shining_1")]
+[name="Shining"]  …
+[Character(name="avg_npc_208_1#6")]
+[name="Monique"]  Quindi ho una certa fiducia nella mia mira.
+[name="Monique"]  A questa distanza: se pari di fronte tre mie frecce, rinuncio ai piani contro Rhodes Island. Che ne dici?
+[character(name="char_147_shining_1")]
+[name="Shining"]  E come faccio a fidarmi di te?
+[Character(name="avg_npc_208_1")]
+[name="Monique"]  …Credici o no, l'Unione dei Senza Armatura ha mille modi per occuparsi di Rhodes Island.
+[name="Monique"]  Per esempio, spalmare un po' di sostanza volatile su quelle bambole che adesso tengono in mano senza il minimo sospetto…
+[character(name="char_147_shining_1")]
+[name="Shining"]  …
+[Character(name="avg_npc_208_1#4")]
+[name="Monique"]  Non guardarmi così. Organizzare una cosa del genere non è affatto difficile.
+[character(name="char_147_shining_1")]
+[name="Shining"]  Tre frecce.
+[Character(name="avg_npc_208_1#3")]
+[name="Monique"]  …Tre frecce.
+[name="Monique"]  Fiuu…
+[Character(name="avg_npc_208_1#5")]
+[name="Monique"]  Prima freccia.
+Monique incocca e tende l'arco, nella postura più classica di Victoria.
+Ai tempi dell'esercito, la giovane Monique faceva centro così a cento passi, e per questo era tenuta in grande considerazione.
+[dialog]
+[PlaySound(key="$d_avg_arrowshot")]
+[delay(time=2)]
+[CameraShake(duration=0.3, xstrength=15, ystrength=15, vibrato=30, randomness=90, fadeout=true)]
+[name="Monique"]  …!
+[dialog]
+[character(name="char_147_shining_1")]
+[delay(time=1)]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[PlaySound(key="$e_skill_skulsrsword", volume=0.9)]
+[Blocker(a=0, fadetime=0.1, block=false)]
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[name="Shining"]  Troppo debole, questa.
+La Sarkaz che ha davanti non ha nemmeno sguainato la spada.
+[Character(name="avg_npc_208_1#4")]
+Il risultato inatteso le accende di colpo una vampa soffocante nel petto, e una rabbia ostinata le monta dentro.
+[name="Monique"]  …Seconda freccia.
+Tende di nuovo l'arco.
+Una notte di pioggia, Monique aveva teso un agguato a un cavaliere da guerra di primo grado.
+Non era un eroe famoso, ma era pur sempre un veterano vero e proprio della guerra tra Ursus e Kazimierz.
+I suoi riflessi pronti gli fecero avvertire la freccia nell'ombra; i due vennero alle mani e precipitarono giù da un dirupo.
+Nei boschi di Kazimierz, all'inizio della primavera, il freddo pungeva ancora; l'inseguimento nella foresta fitta durò sette giorni e sette notti.
+Quando il dolore alle membra e il ronzio nelle orecchie erano ormai quasi insopportabili, Monique tese l'arco e finì il bersaglio mentre beveva a una sorgente.
+[character(name="char_147_shining_1")]
+[name="Shining"]  …La postura è cambiata, e anche lo sguardo.
+[name="Shining"]  Sembri una cacciatrice in attesa del momento giusto.
+[dialog]
+[PlaySound(key="$d_avg_arrowshot")]
+[delay(time=2)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.1, block=true)]
+[PlaySound(key="$e_skill_skulsrsword", volume=1)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[CameraShake(duration=0.3, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[delay(time=1)]
+[Character(name="avg_npc_208_1#5")]
+[name="Monique"]  —!
+La freccia respinta si spezza in due a mezz'aria.
+Un pezzo si pianta nel terreno, l'altro sparisce nel prato, facendo volar via alcune bestie piumate che chiacchieravano.
+[character(name="char_147_shining_1")]
+[name="Shining"]  Ma io non ho intenzione di diventare la tua preda.
+[Character(name="avg_npc_208_1#3")]
+[name="Monique"]  …I Confessarii sono tutti spadaccini come te?
+[Character(name="avg_npc_208_1#2")]
+[name="Monique"]  O dovrei chiedere: a Rhodes Island ce ne sono tanti come te?
+[character(name="char_147_shining_1")]
+[name="Shining"]  …
+[Character(name="avg_npc_208_1#4")]
+[name="Monique"]  (…Forse dovremmo rifare la valutazione del rischio su Rhodes Island…)
+[name="Monique"]  …Te lo dico francamente: sbarazzarsi di Rhodes Island è un incarico del consiglio d'amministrazione.
+[name="Monique"]  Ma presto non eseguirò più i loro ordini.
+[character(name="char_147_shining_1")]
+[name="Shining"]  …
+[Character(name="avg_npc_208_1")]
+[name="Monique"]  Non ci credi?
+[character(name="char_147_shining_1")]
+[name="Shining"]  No… anzi, non mi sorprende affatto.
+[name="Shining"]  Chi ci guida aveva già previsto questa possibilità.
+[name="Shining"]  E allora cosa vuoi dire? Che questo duello si regge sul tuo orgoglio?
+[Character(name="avg_npc_208_1#6")]
+[name="Monique"]  Voglio dire… che dovresti provare a dare tutto, Sarkaz.
+[Character(name="avg_npc_208_1#5")]
+[name="Monique"]  Ultima freccia.
+[dialog]
+[PlaySound(key="$d_avg_arrowshot")]
+[CameraShake(duration=0.3, xstrength=15, ystrength=15, vibrato=30, randomness=90, fadeout=true)]
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_23_G01",screenadapt="coverall")]
+[character(name="avg_npc_225")]
+[playMusic(intro="$exciting_intro", key="$exciting_loop", volume=0.4)]
+[Blocker(a=0.4, r=0, g=0, b=0, fadetime=1, block=true)]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Cavaliere Scacciaincubi"]  …Ngh!
+[character(name="avg_npc_214_1#2$1")]
+[name="Cavaliere del Sangue"]  È finita.
+[Dialog]
+[Character(name="avg_npc_225",name2="avg_npc_214_1#2$1")]
+[characteraction(name="right", type="jump",xpos=-100, power=5, block=true, fadetime=0.2, times=0.2)]
+[characteraction(name="left", type="jump",xpos=100,  power=5, block=true, fadetime=0.2, times=0.2)]
+[CameraShake(duration=1, xstrength=8, ystrength=6, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$sheildimpact")] 
+[Blocker(a=0.4, r=0, g=0, b=0, fadetime=0.25, block=true)]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$sheildimpact")] 
+[Blocker(a=0.4, r=0, g=0, b=0, fadetime=0.25, block=true)]
+[CameraShake(duration=0.2, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=true)]
+[delay(time=0.51)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[PlaySound(key="$d_sp_ballista")]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.5, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[CameraShake(duration=0.5, xstrength=50, ystrength=50, vibrato=30, randomness=90, fadeout=true, block=false)]
+[delay(time=0.51)]
+[characteraction(name="left", type="jump",xpos=-100, power=5, block=true, fadetime=0.2, times=0.3)]
+[characteraction(name="right", type="jump",xpos=100,  power=5, block=true, fadetime=0.2, times=0.3)]
+[delay(time=0.51)]
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Background(image="bg_23_G08",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[PlaySound(key="$livecrowd", volume=0.4, loop=false, channel="people")]
+[character(name="avg_npc_121")]
+[name="Greatmouth Mob"]  Che rimonta! Un colpo poderoso spazza via del tutto la nebbia nera che avvolgeva l'arena!
+[name="Greatmouth Mob"]  Con l'impeto di un'onda, le illusioni del Cavaliere Scacciaincubi vengono travolte in un istante!
+[name="Greatmouth Mob"]  Errore fatale, Nightzmora! Una mossa sbagliata! Contro il Cavaliere del Sangue, maestro delle Arti del sangue, sottovalutarlo nel corpo a corpo è stato il suo sbaglio più doloroso!!
+[Character(name="avg_1014_nearl2_1#1$1")]
+[name="Margaret"]  …Era davvero un'illusione? Sembrava quasi… una guerra.
+[musicvolume(volume=0,fadetime=1)]
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Background(image="bg_23_G01",screenadapt="coverall")]
+[character(name="avg_npc_225")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[name="Cavaliere Scacciaincubi"]  …Gaah… aah, aaah…
+[character(name="avg_npc_121")]
+[name="Greatmouth Mob"]  Cosa?! Dopo un colpo così, da distanza ravvicinata, il Cavaliere Scacciaincubi è ancora in piedi nell'arena?!
+[name="Greatmouth Mob"]  Incredibile! Che abbia ancora la forza di contrattac—
+[character(name="avg_npc_214_1#2$1")]
+[name="Cavaliere del Sangue"]  —Sono il Cavaliere del Sangue: chiedo di parlare con la giuria.
+[name="Cavaliere del Sangue"]  …Sì, ha perso i sensi. Se si aspetta ancora, rischia la vita. Dichiarate il risultato.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Background(image="bg_23_G08",screenadapt="coverall")]
+[musicvolume(volume=0.4,fadetime=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[character(name="avg_npc_121")]
+[name="Greatmouth Mob"]  —La giuria ha emesso il verdetto! Non c'è alcun dubbio: abbiamo il primo finalista del Kazimierz Major!
+[name="Greatmouth Mob"]  Il duello tra il Nightzmora e il campione! Paura contro paura! Abbiamo il risultato—!
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Greatmouth Mob"]  Permettetemi l'onore di annunciare il vincitore—
+[PlaySound(key="$livecrowd", volume=0.4, loop=false, channel="people")]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[Dialog]
+[character]
+Prima che Mob possa annunciare il nome del vincitore, in un angolo dell'arena, dietro quella vistosa transenna,
+un cavaliere infetto si alza in piedi per primo.
+[dialog]
+[Character(name="char_empty", name2="avg_npc_221", fadetime=1)]
+[PlaySound(key="$livecrowd", volume=0.4, loop=false, channel="people")]
+[CameraShake(duration=0.2, xstrength=30, ystrength=30, vibrato=20, randomness=80, fadeout=true, block=false)]
+[delay(time=1)]
+[name="Cavaliere infetto A"]  Cavaliere del Sangue!
+[Dialog]
+[PlaySound(key="$livecrowd", volume=0.4, loop=false, channel="people")]
+[delay(time=0.51)]
+[Character(name="avg_npc_220", name2="avg_npc_221",fadetime=0.7)]
+[delay(time=1)]
+[Character(name="avg_npc_220", name2="avg_npc_221",focus=1)]
+[CameraShake(duration=0.2, xstrength=30, ystrength=30, vibrato=20, randomness=80, fadeout=true, block=false)]
+[name="Cavaliere infetto B"]  Cavaliere del Sangue! Cavaliere del Sangue! Cavaliere del Sangue!
+[Character(name="avg_1014_nearl2_1#1$1")]
+[name="Margaret"]  Sono tutti… infetti?
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[Background(image="bg_23_G05",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[Character(name="avg_npc_220",fadetime=1.5)]
+[delay(time=2)]
+[name="Cavaliere infetto"]  Ha vinto il Cavaliere del Sangue! Viva il Cavaliere del Sangue!
+[Character(name="avg_npc_006")]
+[name="Infetto tra il pubblico"]  Cavaliere del Sangue! Cavaliere del Sangue!
+[name="Infetto tra il pubblico"]  Cavaliere del Sangue! Cavaliere del Sangue!
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Background(image="bg_black",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Subtitle(text="Cavaliere del Sangue! Cavaliere del Sangue! Cavaliere del Sangue!", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Cavaliere del Sangue! Cavaliere del Sangue! Cavaliere del Sangue!", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[subtitle]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[delay(time=1)]
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_23_G01",screenadapt="coverall")]
+[character(name="avg_npc_214_1#2$1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[name="Cavaliere del Sangue"]  …
+Cavaliere del Sangue! Cavaliere del Sangue! Cavaliere del Sangue!
+Cavaliere del Sangue! Cavaliere del Sangue! Cavaliere del Sangue!
+Il Cavaliere del Sangue alza lentamente la mano per salutare il pubblico.
+Poi si volta a guardare il Nightzmora, che ancora non è caduto.
+Alza lo sguardo: alle spalle del Nightzmora, lontanissimo, sugli spalti, c'è un altro cavaliere che incrocia lo sguardo del Cavaliere del Sangue.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Background(image="bg_23_G08",screenadapt="coverall")]
+[Character(name="avg_1014_nearl2_1#1$1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[name="Cavaliere Radioso"]  …
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Background(image="bg_23_G01",screenadapt="coverall")]
+[character(name="avg_npc_214_1#2$1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[name="Cavaliere del Sangue"]  …
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Background(image="bg_23_G08",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+Cavaliere del Sangue! Cavaliere del Sangue! Cavaliere del Sangue!
+[character(name="avg_npc_121")]
+[name="Greatmouth Mob"]  Ehm…
+[name="Greatmouth Mob"]  (La professionalità mi dice che non dovrei interrompere col microfono mentre il pubblico acclama, ma… sembrano quasi tutti infetti… va bene così?)
+[stopmusic(fadetime=1)]
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[Background(image="bg_23_G09",screenadapt="coverall")]
+[PlayMusic(intro="$distressed_intro", key="$distressed_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[name="Voce dalla TV"]  Cavaliere del Sangue! Cavaliere del Sangue! Cavaliere del Sangue!
+[dialog]
+[character(name="avg_npc_215_1#1",fadetime=1.5)]
+[delay(time=2)]
+[name="Cavaliere della Candela"]  …Ecco l'eroe degli infetti di Kazimierz, Margaret.
+[name="Cavaliere della Candela"]  Come pensi di affrontare quell'immagine che si sovrappone alla tua?
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_23_G02",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[name="Voce dalla TV"]  Cavaliere del Sangue! Cavaliere del Sangue! Cavaliere del Sangue!
+[dialog]
+[character(name="avg_npc_210_1#5",fadetime=1.5)]
+[delay(time=1.5)]
+[name="Ioleta Russell"]  Ecco cos'è un infetto… Dikaiopolis.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_23_G03",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[name="Voce dalla TV"]  Cavaliere del Sangue! Cavaliere del Sangue! Cavaliere del Sangue!
+[dialog]
+[Character(name="avg_npc_211_1#5", name2="avg_npc_212_1", fadetime=1.5)]
+[delay(time=2)]
+[Character(name="avg_npc_211_1#5", name2="avg_npc_212_1", focus=1,)]
+[name="Portavoce Malkiewicz"]  …L'eroe, il Cavaliere del Sangue. Che presa spropositata sulla folla.
+[name="Portavoce Malkiewicz"]  Il Cavaliere Radioso sarà anche un modello di resistenza, ma in fin dei conti chi ha davvero conquistato uno spazio per la sopravvivenza degli infetti è il Cavaliere del Sangue, Dikaiopolis.
+[name="Portavoce Malkiewicz"]  …Però, è da molto tempo che ha chinato il capo davanti a noi.
+[Character(name="avg_npc_211_1#5", name2="avg_npc_212_1", focus=2)]
+[name="Portavoce McKee"]  …Da uomo dei media, ammiro profondamente la sua proposta, signor Malkiewicz.
+[name="Portavoce McKee"]  Ma lo sa anche lei: questa… opinione pubblica è solo un'assicurazione morbida. Per essere sicuri che tutto fili liscio, dobbiamo predisporre anche delle misure più dure.
+[Character(name="avg_npc_211_1#7", name2="avg_npc_212_1", focus=1)]
+[name="Portavoce Malkiewicz"]  Certo.
+[name="Portavoce Malkiewicz"]  Solo che non vorrei che tutti quanti… si ritrovassero senza una via di ritorno.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_23_G07",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="avg_npc_032")]
+[delay(time=0.51)]
+[name="Spettatore entusiasta"]  Cavaliere del Sangue! Ha vinto il Cavaliere del Sangue!!
+[name="Spettatore entusiasta"]  Ahahah, lo sapevo che il Cavaliere del Sangue è invincibile! Il Cavaliere del Sangue è invincibile!
+[dialog]
+[CameraShake(duration=0.5, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Spettatore entusiasta"]  Uoh, che succede?
+[name="Spettatore entusiasta"]  Su quel tetto laggiù… sta sorgendo il sole?
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_23_G05",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="avg_npc_208_1#5")]
+[name="Monique"]  —
+[name="Monique"]  Tu—
+[character(name="char_147_shining_1")]
+La Sarkaz abbassa in silenzio le palpebre, come se non volesse che le sue Arti fossero viste.
+Un breve splendore, come quello del sole al tramonto, indugia ancora sulla punta della sua spada.
+Come se si fosse ricordata di qualcosa, la Sarkaz cambia subito il modo di impugnare la spada: se la stringe al petto.
+Come se quella spada non avesse dovuto uscire dal fodero.
+[Character(name="avg_npc_208_1#5")]
+[name="Monique"]  …
+[name="Monique"]  …Prima… come hai fatto…
+[name="Monique"]  È stregoneria sarkaz? No, eppure poco fa ho sentito chiaramente…
+Il respiro della vita? No. La forza dell'anima? No.
+Qualcosa di più essenziale: una visione incorporea, che si può sfiorare solo nei sogni o nelle allucinazioni dell'ubriachezza.
+[character(name="char_147_shining_1")]
+Ma non c'è alcun dubbio: poco fa, quella Sarkaz… brandiva alba e tramonto.
+[Character(name="avg_npc_208_1")]
+[name="Monique"]  …
+[name="Monique"]  …Tsk.
+[Character(name="avg_npc_208_1#4")]
+[name="Monique"]  Quel fendente di prima… tu…
+[name="Monique"]  Avresti potuto uccidermi!
+[character(name="char_147_shining_1")]
+[name="Shining"]  Ho solo parato le tue tre frecce, Senza Armatura.
+[name="Shining"]  Certo, se non manterrai la parola, lo farò.
+[Character(name="avg_npc_208_1#4")]
+[name="Monique"]  Tu—
+La sensazione di essere in trappola.
+Non può indietreggiare a caso, verrebbe raggiunta… Raggiunta da cosa? Da questa Sarkaz? O dalla sua spada?
+O da ciò che lei tiene in pugno… l'essenza stessa della vita?
+[name="Monique"]  …
+[character(name="char_147_shining_1")]
+[name="Shining"]  …Vuoi continuare?
+[Character(name="avg_npc_208_1#2")]
+[name="Monique"]  …No.
+[name="Monique"]  Anche nel lavoro, i patti vanno rispettati.
+[dialog]
+[PlaySound(key="$d_gen_transmissionget", volume=0.6)]
+[name="Monique"]  Ritiratevi. Interrompete il pedinamento del gruppo di Rhodes Island.
+[PlaySound(key="$transmission", volume=0.6)]
+[delay(time=0.8)]
+[character(name="char_147_shining_1")]
+[name="Shining"]  Grazie.
+[Character(name="avg_npc_208_1#2")]
+[name="Monique"]  …Ti faccio una domanda di poco conto.
+[character(name="char_147_shining_1")]
+[name="Shining"]  Per rispetto verso la parola che hai mantenuto, valuterò se risponderti.
+[Character(name="avg_npc_208_1#2")]
+[name="Monique"]  Per voi Sarkaz, tagliarsi le corna ha un qualche… significato?
+[character(name="char_147_shining_1")]
+[name="Shining"]  …Dipende dalla persona. Forse c'è chi pensa che essere Sarkaz sia di per sé una maledizione, e magari in questo modo nasconde la propria identità.
+[name="Shining"]  Oppure è il tramite di qualche stregoneria, il supporto di qualche Arte.
+[name="Shining"]  O ancora… la tradizione di qualche tribù fuori dal comune. Le possibilità sono tante, ma niente di certo.
+[Character(name="avg_npc_208_1#2")]
+[name="Monique"]  …
+[character(name="char_147_shining_1")]
+[name="Shining"]  Perché me lo chiedi?
+[Character(name="avg_npc_208_1#2")]
+[name="Monique"]  …No, niente.
+[Dialog]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[Image]

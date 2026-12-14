@@ -1,0 +1,413 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[stopmusic]
+[Dialog]
+[Background(image="bg_black",screenadapt="coverall")]
+[delay(time=1)]
+[PlaySound(key="$d_avg_snowstormflp", volume=1, loop=true, channel="bgs")]
+[Image(image="24_i01", fadetime=2, xScale=1.3, yScale=1.3)]
+[ImageTween(image="24_i01", tiled=true, xScaleTo=1.0, yScaleTo=1.0, duration=25, block=false)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Subtitle(text="Una forza esterna.", x=300, y=350, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Una minuscola forza esterna. Basta una spinta leggera…", x=300, y=350, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="E la valanga seppellirà tutta Kjerag, insieme ai complotti che nasconde e a tutto ciò che è accaduto.", x=300, y=350, alignment="center", size=24, delay=0.04, width=750)]
+[subtitle]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[StopSound(channel="bgs", fadetime=1)]
+[delay(time=3)]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[image]
+[stopmusic(fadetime=1)]
+[Character]
+[theater(mode=true)]
+[Background(screenadapt="showall", image="24_g9_manoravenue",x=0, y=-50, xScale=1.3, yScale=1.3)]
+[backgroundTween(xFrom=0, yFrom=-50, xTo=0, yTo=0, xScaleFrom=1.3, yScaleFrom=1.3, xScaleTo=1.3, yScaleTo=1.3, duration=5, block=false)]
+[Delay(time=2)]
+[playMusic(intro="$path_intro", key="$path_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2.5)]
+[theater(mode=false)]
+[character(name="avg_npc_222",name2="avg_npc_278_1#1$1",fadetime=1.5)]
+[delay(time=2)]
+[character(name="avg_npc_222",name2="avg_npc_278_1#1$1",focus=1)]
+[name="Dirigente in trasferta"]Ehi, capo, è solo una tavoletta di legno scadente. Perché la vendi a ben cinquanta sterline?
+[character(name="avg_npc_222",name2="avg_npc_278_1#1$1",focus=2)]
+[name="Mercante di Kjerag"]Eh, signore, qui si vede che lei non è del posto. Questa non è una tavoletta qualunque: è la benedizione di Kjeragandr, la dea del Regno delle Nevi.
+[name="Mercante di Kjerag"]Se Kjerag è al riparo dalle Catastrofi e ha potuto mettere radici su questa terra, è tutto merito della Sua protezione.
+[name="Mercante di Kjerag"]E il legno di questo amuleto viene dai sempreverdi della vetta della Jungfrau, la seconda montagna più alta della nostra Kjerag.
+[name="Mercante di Kjerag"]La conosce, la Jungfrau? Dice la leggenda che quella montagna sia nata dalle lacrime di Kjeragandr, cadute e ghiacciate.
+[name="Mercante di Kjerag"]Gli alberi bagnati dall'acqua di neve della montagna sono colmi dell'amore e della benedizione di Kjeragandr per questa terra, e un amuleto fatto con quel legno protegge chi va e chi viene, e tiene lontani sventure e malocchio.
+[name="Mercante di Kjerag"]Vedo che è la prima volta che viene a Kjerag. Vorrà portare qualche ricordino alla famiglia, in Victoria, no?
+[character(name="avg_npc_222",name2="avg_npc_278_1#1$1",focus=1)]
+[name="Dirigente in trasferta"]E tu come lo sai?
+[character(name="avg_npc_222",name2="avg_npc_278_1#1$1",focus=2)]
+[name="Mercante di Kjerag"]Eh, in questi due anni sono arrivati sempre più dipendenti delle grandi aziende, attirati dalla politica del signor Enciodes. Il suo accento l'ho riconosciuto al volo.
+[name="Mercante di Kjerag"]A chi arriva qui per la prima volta, come lei, consiglio proprio questo amuleto come ricordo.
+[name="Mercante di Kjerag"]Ha mai sentito parlare dei Tschäggättä? Sono mostri mangiatori di uomini che vivono nel cuore delle nostre montagne: facce orrende, quasi umani ma non del tutto, compaiono e spariscono come fantasmi.
+[name="Mercante di Kjerag"]Ma basta portare addosso questo amuleto benedetto dalla Corte dei Grani di Vite, e davanti alla maestà di Kjeragandr quelli si fanno piccoli piccoli e non possono farle niente.
+[name="Mercante di Kjerag"]Ci pensi: lo porta a casa e racconta alla sua famiglia che questo amuleto è protetto dal potere divino del Sacro monte di Kjerag. Ci fa pure una bella figura, no?
+[name="Mercante di Kjerag"]Ha fatto tanta strada per venire in trasferta fin qui a Kjerag, non vorrà mica tornare a casa senza niente di bello da regalare alla famiglia?
+[dialog]
+[character(name="avg_npc_222",name2="avg_npc_278_1#1$1",focus=1)]
+[name="Dirigente in trasferta"]…
+[name="Dirigente in trasferta"]…Tsk, e va bene, lo prendo. Uno per mia moglie e uno per mio figlio!
+[character(name="avg_npc_222",name2="avg_npc_278_1#1$1",focus=2)]
+[name="Mercante di Kjerag"]Benissimo, mi piacciono le persone generose come lei!
+[dialog]
+[character]
+[delay(time=1)]
+[name="？？？"]Secondo me, quel legno l'hanno tagliato su una montagna qualsiasi.
+[character(name="avg_npc_222",name2="avg_npc_278_1#1$1",focus=2)]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Mercante di Kjerag"]?!
+[dialog]
+[character]
+[PlaySound(key="$d_avg_snowbootwalk")]
+[character(name="avg_173_slchan_1",fadetime=1.5)]
+[delay(time=3)]
+[character(name="avg_npc_222",name2="avg_npc_278_1#1$1",focus=2)]
+[name="Mercante di Kjerag"]E t-tu che ne sai?!
+[character(name="avgnew_173_slchan_1#1$1")]
+[name="Ensia"]Prima di tutto, senza il permesso della famiglia Paleroche nessuno può scalare la Jungfrau.
+[character(name="avgnew_173_slchan_1#1$1")]
+[name="Ensia"]E poi, io non ho mai sentito di nessuno che sia arrivato in cima alla Jungfrau.
+[character(name="avgnew_173_slchan_1#1$1")]
+[name="Ensia"]Quando ho lasciato Kjerag, mi sono pure raccomandata con Weiss di avvisarmi se qualcuno ci fosse salito.
+[character(name="avg_npc_222",name2="avg_npc_278_1#1$1",focus=2)]
+[name="Mercante di Kjerag"]Come fai a sapere…
+[name="Mercante di Kjerag"]Un momento, quella coda… Non sarà mica la signorina Ensia?!
+[character(name="avg_npc_222",name2="avg_npc_278_1#1$1",focus=1)]
+[name="Dirigente in trasferta"]Ensia… T-tu… lei è la sorella del signor Enciodes?!
+[character(name="avgnew_173_slchan_1#2$1")]
+[name="Ensia"]Mm-hm?
+[character(name="avg_npc_222",name2="avg_npc_278_1#1$1",focus=1)]
+[name="Dirigente in trasferta"]Ehi, capo, mi stavi davvero imbrogliando?!
+[character(name="avg_npc_222",name2="avg_npc_278_1#1$1",focus=2)]
+[name="Mercante di Kjerag"]Ahi ahi, ahahah, si dice che la signorina Ensia ami scalare le montagne fin da piccola: di montagne innevate ne sa davvero più di noi gente comune.
+[name="Mercante di Kjerag"]In realtà la merce del mio negozio la compro dai cacciatori della montagna. Mi avranno imbrogliato loro, di sicuro.
+[name="Mercante di Kjerag"]Più tardi vado subito a fare i conti con loro!
+[name="Mercante di Kjerag"]Quanto a questo amuleto… signorina Ensia, che ne dice?
+[character(name="avgnew_173_slchan_1#1$1")]
+[name="Ensia"]Che sia benedetto dalla Corte dei Grani di Vite è vero: nessuno a Kjerag oserebbe falsificare il sigillo della Corte e offendere Kjeragandr.
+[character(name="avgnew_173_slchan_1#1$1")]
+[name="Ensia"]Se pensa di tenere lontani i famosi Tschäggättä con questo, se lo scordi. Ma come ricordo da portare a casa, secondo me va benissimo.
+[character(name="avgnew_173_slchan_1#1$1")]
+[name="Ensia"]Quindi basta abbassare un po' il prezzo!
+[character(name="avg_npc_222",name2="avg_npc_278_1#1$1",focus=2)]
+[name="Mercante di Kjerag"]Fiuu… Allora, se è così, lo porto subito a dieci sterline! Dunque, signore, lo compra ancora?
+[character(name="avg_npc_222",name2="avg_npc_278_1#1$1",focus=1)]
+[name="Dirigente in trasferta"]Se lo dice la sorella del signor Enciodes in persona, mi fido senz'altro.
+[character(name="avg_npc_222",name2="avg_npc_278_1#1$1",focus=1)]
+[name="Dirigente in trasferta"]Anche per te non dev'essere facile mandare avanti gli affari, capo. Ne prendo cinque!
+[character(name="avg_npc_222",name2="avg_npc_278_1#1$1",focus=2)]
+[name="Mercante di Kjerag"]Subito, subito.
+[character(name="avg_npc_222",name2="avg_npc_278_1#1$1",focus=2)]
+[name="Mercante di Kjerag"]E lei, signorina Ensia, desidera qualcosa? Tutto quello che le piace, lo prenda pure, del resto i miei affari vanno avanti grazie alla famiglia Silverash.
+[character(name="avgnew_173_slchan_1#1$1")]
+[name="Ensia"]No, no, pago normalmente.
+[character(name="avgnew_173_slchan_1#10$1")]
+[name="Ensia"]Vero, Dottore?
+[dialog]
+[Character(name="avgnew_173_slchan_1#10$1",focus=-1)]
+[Decision(options="Certo.;Per fortuna abbiamo cambiato parecchia valuta di Victoria e di Kazimierz.;Visto che è il territorio della tua famiglia, non potresti prendere quello che vuoi?", values="1;2;3")]
+[Predicate(references="1")]
+[Predicate(references="2")]
+[character(name="avgnew_173_slchan_1#1$1")]
+[name="Ensia"]Uffa, tanto, per quanta valuta tu abbia cambiato, si può spendere solo nei territori della nostra famiglia.
+[character(name="avgnew_173_slchan_1#1$1")]
+[name="Ensia"]E nei territori della nostra famiglia il posto più prospero è proprio questo porto commerciale, quindi, Dottore, puoi anche spendere tutti i tuoi soldi qui, non c'è problema.
+[Predicate(references="3")]
+[character(name="avgnew_173_slchan_1#1$1")]
+[name="Ensia"]Eh, Dottore, anche gli altri devono guadagnarsi da vivere.
+[character(name="avgnew_173_slchan_1#10$1")]
+[name="Ensia"]Però, se ci tieni davvero, possiamo provare a chiederlo al fratellone. Tanto il fratellone sistema sempre tutto!
+[Predicate(references="1;2;3")]
+[dialog]
+[character]
+[PlaySound(key="$d_avg_snowbootwalk")]
+[Character(name="char_198_blackd_1",fadetime=1)]
+[delay(time=1)]
+[name="Weiss"]Signorina Ensia, è quasi ora di andare alla stazione ad aspettare il treno.
+[character(name="avgnew_173_slchan_1#1$1")]
+[name="Ensia"]Ah, adesso abbiamo poco tempo. Dottore, andiamo!
+[dialog]
+[PlaySound(key="$d_avg_snowbootwalk")]
+[character(fadetime=1.5)]
+[delay(time=2)]
+[stopmusic(fadetime=2)]
+[delay(time=2)]
+[name="？？？"]Sta arrivando una bufera. Fa' attenzione, tu che vieni da lontano.
+[dialog]
+[delay(time=1)]
+[Decision(options="Chi sei?", values="1")]
+[Predicate(references="1")]
+[name="？？？"]Se non vuoi morire di freddo, sei ancora in tempo per andartene.
+[dialog]
+[Decision(options="……？", values="1")]
+[Predicate(references="1")]
+[character(name="avgnew_173_slchan_1#1$1")]
+[name="Ensia"]Dottore, che fai lì con la testa tra le nuvole?
+[dialog]
+[character(name="avgnew_173_slchan_1#1$1",focus=-1)]
+[Decision(options="Qualcuno mi ha parlato.", values="1")]
+[Predicate(references="1")]
+[character(name="avgnew_173_slchan_1#3$1")]
+[name="Ensia"]Mh? Ma accanto a te non c'è nessuno.
+[dialog]
+[character(name="avgnew_173_slchan_1#3$1",focus=-1)]
+[Decision(options="……？", values="1")]
+[Predicate(references="1")]
+[character(fadetime=0.5)]
+[delay(time=2)]
+Questa non è certo la stagione per godersi un caffè all'aperto.
+[PlaySound(key="$d_avg_snowstormflp", volume=0.8)]
+[playsound(key="$d_avg_paper1",delay=0.1, volume=0.8)]
+[backgroundTween(xFrom=0, yFrom=0, xTo=0, yTo=-50, xScaleFrom=1.3, yScaleFrom=1.3, xScaleTo=1.3, yScaleTo=1.3, duration=5, block=false)]
+Ti volti a guardare, ma vedi soltanto le tende parasole dai colori vivaci e i cartelloni pubblicitari della Karlan Trade.
+La terrazza deserta tace, come le montagne innevate in lontananza.
+Forse è stato il fruscio delle pagine di una rivista sul tavolo, sfogliate dal vento, a darti l'illusione che qualcuno seduto lì accanto ti stesse parlando.
+[PlaySound(key="$d_avg_snowstormflp", volume=0.4)]
+[dialog]
+[backgroundTween(xFrom=0, yFrom=-50, xTo=0, yTo=0, xScaleFrom=1.3, yScaleFrom=1.3, xScaleTo=1.3, yScaleTo=1.3, duration=2, block=false)]
+[delay(time=3)]
+[Background(screenadapt="showall", image="24_g9_manoravenue",x=0, y=0, xScale=1.3, yScale=1.3)]
+[character(name="avgnew_173_slchan_1#1$1",fadetime=0.7)]
+[delay(time=0.7)]
+[name="Ensia"]Dottore, smettila di sognare a occhi aperti. Andiamo, andiamo.
+[dialog]
+[character(name="avgnew_173_slchan_1#1$1",focus=-1)]
+[Decision(options="……", values="1")]
+[Predicate(references="1")]
+[character(fadetime=0.5)]
+[PlaySound(key="$d_avg_snowbootwalk", volume=1, channel="doc")]
+[PlaySound(key="$d_avg_snowbootwalk", volume=0.8, delay=0.2,channel="slchan")]
+[backgroundTween(xFrom=0, yFrom=0, xTo=0, yTo=0, xScaleFrom=1.3, yScaleFrom=1.3, xScaleTo=1.1, yScaleTo=1.1, duration=5, block=false)]
+[delay(time=2)]
+[dialog]
+[PlaySound(key="$d_avg_snowstormflp", volume=0.6)]
+[Blocker(a=0.1, r=1, g=1, b=1, fadetime=1, block=true)]
+[Blocker(a=0.2, r=1, g=1, b=1, fadetime=1, block=true)]
+[Blocker(a=0.1, r=1, g=1, b=1, fadetime=1, block=true)]
+[Blocker(a=0, r=1, g=1, b=1, fadetime=1, block=true)]
+[name="？？？"]Ci rivedremo.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[Background(image="24_g12_mountpath",screenadapt="coverall")]
+[Delay(time=1)]
+[PlayMusic(intro="$m_dia_street_intro", key="$m_dia_street_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]
+[character(name="avg_198_blackd_1#1$1",name2="avg_199_yak_1#1$1",fadetime=0.7)]
+[delay(time=0.7)]
+[character(name="avg_198_blackd_1#1$1",name2="avg_199_yak_1#1$1",focus=1)]
+[name="Weiss"]Matterhorn, eccoti. Il signore ti sta aspettando.
+[character(name="avg_198_blackd_1#1$1",name2="avg_199_yak_1#1$1",focus=2)]
+[name="Matterhorn"]Grazie per esserti dato tanto da fare in questo periodo, Weiss.
+[character(name="avg_198_blackd_1#1$1",name2="avg_199_yak_1#1$1",focus=2)]
+[name="Matterhorn"]Tu non vai?
+[character(name="avg_198_blackd_1#1$1",name2="avg_199_yak_1#1$1",focus=1)]
+[name="Weiss"]Dovevo andarci, ma il signore vuole invitare il Dottore ad accompagnarlo al Sacro monte per il Consiglio dei Tre Clan, e mi ha chiesto di restare a ricevere gli ospiti al posto tuo. Del resto anch'io faccio parte di Rhodes Island, in un certo senso.
+[character(name="avg_198_blackd_1#1$1",name2="avg_199_yak_1#1$1",focus=1)]
+[name="Weiss"]Hai protetto la signorina Ensia lontano da casa per tanto tempo: il signore pensa che anche tu ti meriti una vacanza.
+[character(name="avg_198_blackd_1#8$1",name2="avg_199_yak_1#1$1",focus=1)]
+[name="Weiss"]E poi, a quanto vedo, la signorina Ensia ti ha cacciato, vero?
+[character(name="avg_198_blackd_1#8$1",name2="avg_199_yak_1#9$1",focus=2)]
+[name="Matterhorn"]Ahah, sì. La signorina Ensia sta facendo un giro per negozi con il Dottore.
+[character(name="avg_198_blackd_1#1$1",name2="avg_199_yak_1#8$1",focus=2)]
+[name="Matterhorn"]Anche la signorina Ensia vuole che mi prenda una vacanza, così mi ha detto di non preoccuparmi per lei.
+[character(name="avg_198_blackd_1#1$1",name2="avg_199_yak_1#8$1",focus=1)]
+[name="Weiss"]Fratello e sorella, non c'è che dire.
+[character(name="avg_198_blackd_1#8$1",name2="avg_199_yak_1#8$1",focus=1)]
+[name="Weiss"]Allora, com'è tornare a casa stavolta?
+[character(name="avg_198_blackd_1#8$1",name2="avg_199_yak_1#8$1",focus=2)]
+[name="Matterhorn"]Il territorio si sviluppa in fretta, è cambiato moltissimo, quasi non lo riconosco più. Il signore è davvero all'altezza della sua fama.
+[character(name="avg_198_blackd_1#8$1",name2="avg_199_yak_1#8$1",focus=2)]
+[name="Matterhorn"]Allora approfitto della gentilezza del signore e della signorina Ensia: prima faccio un salto a casa a trovare papà e mamma, poi vado dal signore a mettermi a disposizione.
+[character(name="avg_198_blackd_1#8$1",name2="avg_199_yak_1#8$1",focus=2)]
+[name="Matterhorn"]E tu?
+[character(name="avg_198_blackd_1#5$1",name2="avg_199_yak_1#8$1",focus=1)]
+[name="Weiss"]Io?
+[character(name="avg_198_blackd_1#5$1",name2="avg_199_yak_1#8$1",focus=2)]
+[name="Matterhorn"]Anche tu è da un po' che non torni, no? L'ultima volta che ci siamo visti, non dovevi andare in Columbia con il signore?
+[character(name="avg_198_blackd_1#1$1",name2="avg_199_yak_1#8$1",focus=1)]
+[name="Weiss"]Non ho niente di urgente da fare. Mi basta poter tornare a fare due passi per strada.
+[character(name="avg_198_blackd_1#1$1",name2="avg_199_yak_1#8$1",focus=2)]
+[name="Matterhorn"]E quella tua vecchia amica della tua stessa gente? Si chiamava Monch, se non sbaglio. Quando c'è tempo, andiamo a mangiare qualcosa insieme.
+[character(name="avg_198_blackd_1#2$1",name2="avg_199_yak_1#8$1",focus=1)]
+[name="Weiss"]Ecco…
+[character(name="avg_198_blackd_1#8$1",name2="avg_199_yak_1#8$1",focus=1)]
+[name="Weiss"]…Vedremo quando sarà il momento.
+[musicvolume(volume=0.2, fadetime=1)]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Background(image="24_g5_guestroom",screenadapt="coverall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[musicvolume(volume=0.4, fadetime=1)]
+[character(name="avg_npc_252")]
+[name="Sharp"]…
+[Character(name="char_empty",name2="avg_npc_252",focus=2)]
+[PlaySound(key="$transmission",volume=1)]
+[delay(time=1)]
+[PlaySound(key="$d_gen_transmissionget",volume=1)]
+[CharacterCutin(widgetID="1", name="avg_422_aurora_1#1$1", style="cutin", fadestyle= "horiz_expand_center", fadetime=0.5, offsetx=-300, width=200, block=true)]
+[Character(name="char_empty",name2="avg_npc_252",focus=2)]
+[name="Sharp"]  Sono io.
+[Character(name="char_empty",name2="avg_npc_252",focus=-1)]
+[name="Aurora"]  Mi senti?
+[Character(name="char_empty",name2="avg_npc_252",focus=2)]
+[name="Sharp"] Ti sento.
+[Character(name="char_empty",name2="avg_npc_252",focus=-1)]
+[name="Aurora"] Perfetto, pare che il segnale della stazione base funzioni.
+[Character(name="char_empty",name2="avg_npc_252",focus=2)]
+[name="Sharp"] Mm.
+[Character(name="char_empty",name2="avg_npc_252",focus=2)]
+[name="Sharp"] Allora?
+[Character(name="char_empty",name2="avg_npc_252",focus=-1)]
+[name="Aurora"] Ho trovato qualche punto nascosto adatto a installare una stazione base per le comunicazioni. Comunque sia, installandola a Turicum non riusciremo mai a coprire tutta Kjerag.
+[Character(name="char_empty",name2="avg_npc_252",focus=-1)]
+[name="Aurora"] Questo è l'accesso meridionale di Kjerag, anzi, di fatto è l'unico passaggio che collega Kjerag con il mondo esterno.
+[Character(name="char_empty",name2="avg_npc_252",focus=-1)]
+[name="Aurora"] Creare una rete di comunicazioni qui è importantissimo, ma per coprire tutta Kjerag converrebbe piazzare qualche altra stazione base semplificata attorno alla zona dei laghi, al centro.
+[Character(name="char_empty",name2="avg_npc_252",focus=2)]
+[name="Sharp"] Non ti ho chiesto questo.
+[Character(name="char_empty",name2="avg_npc_252",focus=-1)]
+[name="Aurora"] …? Caposquadra, non mi hai mandata in giro per fare un sopralluogo?
+[Character(name="char_empty",name2="avg_npc_252",focus=2)]
+[name="Sharp"] Ti ho chiesto: è tanto che non torni a Kjerag. Come ti senti?
+[Character(name="char_empty",name2="avg_npc_252",focus=-1)]
+[name="Aurora"] Oh…
+[Character(name="char_empty",name2="avg_npc_252",focus=-1)]
+[name="Aurora"] A dire la verità, mi sembra incredibile. Quando ho lasciato Kjerag grazie al programma di formazione dei talenti della famiglia Silverash, sono partita proprio da qui.
+[Character(name="char_empty",name2="avg_npc_252",focus=-1)]
+[name="Aurora"] Allora, altro che stazione ferroviaria di confine: perfino Turicum era solo un paesino come tanti.
+[Character(name="char_empty",name2="avg_npc_252",focus=-1)]
+[name="Aurora"] Non avrei mai pensato che potesse cambiare così tanto. Adesso non ha niente da invidiare alle città del mondo esterno.
+[Character(name="char_empty",name2="avg_npc_252",focus=-1)]
+[name="Aurora"] Costruire una cosa del genere tra le montagne innevate… non oso nemmeno immaginare quanto sia stato difficile.
+[Character(name="char_empty",name2="avg_npc_252",focus=2)]
+[name="Sharp"] Bene.
+[Character(name="char_empty",name2="avg_npc_252",focus=-1)]
+[name="Aurora"] Caposquadra, dove siete adesso? Vi raggiungo.
+[Character(name="char_empty",name2="avg_npc_252",focus=2)]
+[name="Sharp"] Stiamo per prendere il treno per il Sacro monte Karlan.
+[Character(name="char_empty",name2="avg_npc_252",focus=2)]
+[name="Sharp"] Per ora non c'è bisogno che tu venga.
+[Character(name="char_empty",name2="avg_npc_252",focus=-1)]
+[name="Aurora"] Eh?
+[Character(name="char_empty",name2="avg_npc_252",focus=2)]
+[name="Sharp"] Mi avevi detto che la tua famiglia vive nella zona industriale sulla montagna.
+[Character(name="char_empty",name2="avg_npc_252",focus=-1)]
+[name="Aurora"] Sì.
+[Character(name="char_empty",name2="avg_npc_252",focus=2)]
+[name="Sharp"] Prima passa a casa.
+[Character(name="char_empty",name2="avg_npc_252",focus=2)]
+[name="Sharp"] Non c'è niente di più importante della famiglia.
+[Character(name="char_empty",name2="avg_npc_252",focus=-1)]
+[name="Aurora"] Però…
+[Character(name="char_empty",name2="avg_npc_252",focus=2)]
+[name="Sharp"] Ormai sei tornata tra le montagne innevate: è l'occasione giusta per andare a casa. Lo vuole anche il Dottore.
+[Character(name="char_empty",name2="avg_npc_252",focus=-1)]
+[name="Aurora"] Lo dice anche il Dottore?
+[Character(name="char_empty",name2="avg_npc_252",focus=-1)]
+[name="Aurora"] …Ho capito. Allora non me lo faccio ripetere due volte.
+[Character(name="char_empty",name2="avg_npc_252",focus=-1)]
+[name="Aurora"] Quanto al Dottore…
+[Character(name="char_empty",name2="avg_npc_252",focus=2)]
+[name="Sharp"] Ci sono io.
+[dialog]
+[delay(time=1)]
+[PlaySound(key="$radio")]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[name="Annuncio"] Il treno diretto ai piedi del Sacro monte Karlan è in partenza.
+[name="Annuncio"] I passeggeri non ancora a bordo sono pregati di salire.
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[delay(time=0.7)]
+[dialog]
+[Character(name="char_empty",name2="avg_npc_252",focus=2)]
+[name="Sharp"] Devo andare.
+[Character(name="char_empty",name2="avg_npc_252",focus=2)]
+[name="Sharp"] Riposati, Aurora.
+[PlaySound(key="$d_gen_transmissionget",volume=1)]
+[dialog]
+[CharacterCutin(widgetID="1", block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[background]
+[character]
+[Delay(time=1)]
+[Dialog]
+[stopmusic(fadetime=3)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=3, block=true)]
+[PlaySound(key="$d_avg_train", volume=0.4)]
+[Character]
+[Delay(time=2)]
+[PlaySound(key="$d_avg_trainwhistle", volume=0.4)]
+[playMusic(intro="$holiday_intro", key="$holiday_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]
+[PlaySound(key="$d_avg_trainlp", volume=0.6, loop=true, channel="bgs")]
+Tra il fischio del treno e il lieve gracchiare degli annunci, il convoglio diretto al Sacro monte si avvia lentamente.
+[dialog]
+[Image(image="24_i02", fadetime=2.5,xScale=2, yScale=2,x=-300, y=-100)]
+[ImageTween(xScaleTo=2, yScaleTo=2, duration=10,xTo=-180, yTo=-100,block=false)]
+[name="Ensia"]Dottore, ti dico io come si chiamano queste montagne.
+[name="Ensia"]Guarda, quella con il pendio un po' più dolce si chiama Jungfrau: l'ha battezzata la terza Santa.
+[name="Ensia"]Quella là, ripidissima, si chiama Matterhorn: è proprio da lì che Matterhorn ha preso il suo nome, sai?
+[dialog]
+[delay(time=2)]
+…
+Ensia parla a ruota libera del paesaggio che scorre fuori e di tutto ciò che riguarda Kjerag.
+[dialog]
+[delay(time=2)]
+[image]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Image(image="24_i02", fadetime=2,xScale=2, yScale=2,x=-700, y=0)]
+[ImageTween(xScaleTo=2, yScaleTo=2, duration=10,xTo=-800, yTo=50,block=false)]
+Courier ascolta in silenzio, con il sorriso di sempre, ma lo sguardo che di tanto in tanto lancia in lontananza tradisce un'emozione difficile da definire.
+[dialog]
+[delay(time=2)]
+[image]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Image(image="24_i02", fadetime=2,xScale=2, yScale=2,x=700, y=0)]
+[ImageTween(xScaleTo=2, yScaleTo=2, duration=10,xTo=800, yTo=50,block=false)]
+Sharp, appoggiato allo schienale, naviga su internet: scoprirà che i contenuti della rete di Kjerag sono molto più ricchi di quanto si aspettasse.
+[dialog]
+[delay(time=2)]
+[image]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Image(image="24_i02", fadetime=2,xScale=2, yScale=2,x=400, y=-100)]
+[ImageTween(xScaleTo=2, yScaleTo=2, duration=10,xTo=280, yTo=-100,block=false)]
+[delay(time=2)]
+Tu ascolti Ensia e intanto volgi lo sguardo fuori dal finestrino.
+Fuori, sul lago che riflette il cielo azzurro, resta ancora un sottile strato di ghiaccio. Alcuni abitanti del posto si sono radunati sulla riva bassa: chi attinge acqua, chi fa il bucato, tra chiacchiere e risate.
+Le montagne coperte di neve si ergono maestose: se provi ad alzare la testa per vederne le vette, il sole ti abbaglia.
+Sul fianco dolce della montagna, un giovane pastore spinge verso casa una mandria di bestie da pascolo. Vedendo la gente sul treno non si stupisce affatto, anzi alza la frusta per salutare.
+Poco lontano c'è il villaggio dove vive: il fumo dei camini sale lento, tutto è quieto e sereno.
+[dialog]
+[image]
+[Image(image="24_i02", fadetime=2, xScale=1.5, yScale=1.5)]
+[ImageTween(xScaleTo=1, yScaleTo=1, duration=20, ease="OutQuint", block=false)]
+Tutto ti riempie di serenità.
+[delay(time=1.5)]
+[dialog]
+Forse sarà un bel viaggio.
+[delay(time=1.5)]
+[dialog]
+[delay(time=3)]
+[Dialog]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=4, block=true)]
+[stopmusic(fadetime=4)]
+[Character]
+[Image]

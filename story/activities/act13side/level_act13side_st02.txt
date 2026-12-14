@@ -1,0 +1,551 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[stopmusic]
+[Dialog]
+[Background(image="bg_23_G09",screenadapt="coverall")]
+[Delay(time=1)]
+[PlayMusic(intro="$mist_intro", key="$mist_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="avg_237_gravel_1#4",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Gravel"]…Dottore?
+[name="Gravel"]Da quando ha lasciato il ristorante non fa che aggrottare la fronte, sa?
+[Character(name="avg_237_gravel_1#3")]
+[name="Gravel"]Se ha bisogno di riposare, posso—
+[dialog]
+[Decision(options="Che ne pensi della cena di stasera?;Secondo te, che tipo è Malkiewicz?", values="1;2")]
+[Predicate(references="1")]
+[Character(name="avg_237_gravel_1")]
+[name="Gravel"]Impeccabile, Dottore. A quanto pare, a questo genere di ricevimenti ormai ci ha fatto l'abitudine?
+[name="Gravel"]Si vedeva: anche se i membri del consiglio direttivo non si sono presentati di persona, tutti quei dirigenti d'azienda la tenevano in grande considerazione…
+[dialog]
+[Predicate(references="2")]
+[name="Gravel"]…Come le avevo già detto, per la faccenda del Cavaliere Radioso un portavoce si è assunto la colpa e si è dimesso.
+[name="Gravel"]Malkiewicz l'ha sostituito in via provvisoria; prima era solo una figura di secondo piano, un perfetto sconosciuto…
+[name="Gravel"]In lui resta ancora un po' di umanità genuina, che il mondo non ha ancora levigato… ma in un ambiente come quello di oggi, chissà quanto potrà durare.
+[Predicate(references="1;2")]
+[Dialog]
+[Decision(options="Pensi che il piano di Rhodes Island sia fattibile?", values="1")]
+[Predicate(references="1")]
+[Character(name="avg_237_gravel_1#2")]
+[name="Gravel"]…
+[Character(name="avg_237_gravel_1#6")]
+[name="Gravel"]Lasciamo stare questo, per ora… Lei si fida davvero di me?
+[name="Gravel"]Quella della Camera non è un'infiltrazione organizzata, di quelle che si vedono… Davanti al denaro e a una società che è cambiata davvero, anche se la Camera non facesse nulla, i cavalieri finirebbero comunque per piegarsi al capitale.
+[Character(name="avg_237_gravel_1#3")]
+[name="Gravel"]I riguardi che gli Adeptus Sprawiedliwi riservano a Rhodes Island sono quasi inseparabili dal Cavaliere Radioso. Anche così, una persona scrupolosa come lei… se non tratta gli Adeptus Sprawiedliwi con cautela, finirà per rimetterci.
+[Dialog]
+[Decision(options="Grazie dell'avvertimento.;Lo so benissimo.", values="1;2")]
+[Predicate(references="1;2")]
+[Decision(options="Allora, mi dici cosa ne pensi?;Quindi tu cosa suggerisci?", values="1;2")]
+[Predicate(references="1;2")]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[Character(name="avg_npc_211_1#3",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Portavoce Malkiewicz"]…Il Cavaliere del Rame Arrugginito… torna di nuovo in gara?
+[Character(name="avg_npc_211_1#3",name2="avg_npc_222",focus=2)]
+[name="Dipendente di un'azienda"]Sì… dopotutto l'Associazione dei Cavalieri, sulla base dei filmati e delle testimonianze di altri cavalieri, ha dimostrato al Consiglio Nazionale che quell'infetto è peggiorato da solo, per un uso eccessivo delle Arti.
+[name="Dipendente di un'azienda"]Anche la causa della morte è l'“oripatia”: il Cavaliere del Rame Arrugginito non ha responsabilità dirette, quindi…
+[Character(name="avg_npc_211_1#5",name2="avg_npc_222",focus=1)]
+[name="Portavoce Malkiewicz"]…Anche se fosse vero… dovremmo forse…
+[Character(name="avg_npc_211_1",name2="avg_npc_222",focus=1)]
+[name="Portavoce Malkiewicz"]Per ora puoi andare.
+[Character(name="avg_npc_211_1",name2="avg_npc_222",focus=2)]
+[name="Dipendente di un'azienda"]Sì.
+[dialog]
+[PlaySound(key="$d_gen_walk_n", volume=0.6)]
+[characteraction(name="right", type="move", xpos=300, fadetime=2,block=false)]
+[character(name="avg_npc_211_1#4",name2="char_empty",fadetime=0.5)]
+[delay(time=2)]
+[Character(name="avg_npc_211_1#4")]
+[name="Portavoce Malkiewicz"]…
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character]
+[CameraEffect(effect="Grayscale",keep=true, initamount=0, amount=1, block=true)]
+[Background(image="bg_23_G10",screenadapt="coverall")]
+[Character(name="avg_npc_221")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[name="Cavaliere infetto"]…
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character]
+[CameraEffect(effect="Grayscale", amount=0, block=true)]
+[Background(image="bg_23_G09",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="avg_npc_211_1#5")]
+[name="Portavoce Malkiewicz"]…Mi metta in linea con il vicegiudice del Consiglio Nazionale… sul numero privato.
+[Dialog]
+[PlaySound(key="$d_avg_telephonebusy",channel="bgs", volume=0.6, loop=true, block=false, volume=0.6)]
+[delay(time=0.6)]
+[soundvolume(channel="bgs",volume=0,fadetime=5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Subtitle(text="Il segnale di linea suona due volte.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="A Malkiewicz torna in mente all'improvviso la sua infanzia: sulla scrivania dello studio di suo padre c'era un telefono color ottone.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[subtitle]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[PlaySound(key="$d_gen_transmissionget", volume=0.6)]
+[Character(name="avg_npc_211_1#5",focus=-1)]
+[name="Voce al telefono"]…Signor portavoce, ha trovato una soluzione?
+[Character(name="avg_npc_211_1#4")]
+[name="Portavoce Malkiewicz"]Basta che il signor Czarny non abbia più le prove, giusto?
+[Character(name="avg_npc_211_1#4",focus=-1)]
+[name="Voce al telefono"]Certo… ma devo ricordarle che, se poi la cosa venisse a galla, ne risponderemmo entrambi.
+[name="Voce al telefono"]Perciò ucciderlo è la soluzione più sicura.
+[Character(name="avg_npc_211_1#5")]
+[name="Portavoce Malkiewicz"]Glielo garantisco.
+[name="Portavoce Malkiewicz"]Le garantisco che riuscirò davvero… a chiudere la bocca al signor Czarny.
+[Character(name="avg_npc_211_1#2")]
+[name="Portavoce Malkiewicz"]Sui metodi, la prego di non fare domande.
+[Character(name="avg_npc_211_1#2",focus=-1)]
+[name="Voce al telefono"]D'accordo… purché lei dimostri la sua buona fede.
+[name="Voce al telefono"]Domani stesso avvierò la revisione del processo a Olmer Ingra; entro sette giorni, se lei saprà darmi una risposta che dimostri abbastanza buona fede…
+[name="Voce al telefono"]…Olmer Ingra sparirà per sempre dai tornei cavallereschi.
+[Character(name="avg_npc_211_1#5")]
+[name="Portavoce Malkiewicz"]…Buona fede.
+[Character(name="avg_npc_211_1#5",focus=-1)]
+[name="Voce al telefono"]Sì. Come minimo, dovrà dimostrarmi che il signor Czarny “non tradirà mai, davvero”.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Subtitle(text="Malkiewicz ricorda, ricorda quel telefono color ottone.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="A quei tempi i telefoni non erano diffusi come oggi, e i cavi passavano sopra bar, locande e cantieri rumorosi.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Quando squillava, portava con sé, in silenzio, gioie e dolori.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Questa è la vita di Kazimierz… la vita moderna.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[subtitle]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Character(name="avg_npc_211_1#8")]
+[name="Portavoce Malkiewicz"]…Credo che lei debba capire una cosa…
+[name="Portavoce Malkiewicz"]Sta provocando un portavoce.
+[Character(name="avg_npc_211_1#8",focus=-1)]
+[name="Voce al telefono"]…
+[Character(name="avg_npc_211_1#5")]
+[name="Portavoce Malkiewicz"]Lo sappiamo bene entrambi: sono stato nominato solo per far fronte all'emergenza, e nel consiglio d'amministrazione non ho nessuno che mi copra le spalle.
+[name="Portavoce Malkiewicz"]Ma questo non significa che mi lascerò fare a pezzi da lei.
+[Character(name="avg_npc_211_1#2")]
+[name="Portavoce Malkiewicz"]Il comando dell'Unione dei Senza Armatura… un tempo era nelle mani del signor Czarny. E adesso…
+[Character(name="avg_npc_211_1#2",focus=-1)]
+[name="Voce al telefono"]…
+[name="Voce al telefono"]…La prego di non fraintendere, non sto sfidando il suo potere.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Subtitle(text="Il potere.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[subtitle]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Character(name="avg_npc_211_1#2",focus=-1)]
+[name="Voce al telefono"]Volevo solo ricordarglielo, perché la nostra collaborazione futura proceda senza intoppi.
+[name="Voce al telefono"]Visto che la mette così, non posso certo insistere oltre. Sarebbe davvero poco cortese.
+[name="Voce al telefono"]Mi basta la sua garanzia. In fondo Olmer Ingra è solo un nobile corrotto: non vale la pena di guastare i nostri rapporti per lui, non trova?
+[Character(name="avg_npc_211_1#5")]
+[name="Portavoce Malkiewicz"]…Esatto.
+[Character(name="avg_npc_211_1#2")]
+[name="Portavoce Malkiewicz"]Allora, mi sembra che non abbiamo altro da dirci.
+[Character(name="avg_npc_211_1#2",focus=-1)]
+[name="Voce al telefono"]—! Signor Malkiewicz, aspetti—
+[Dialog]
+[PlaySound(key="$transmission", volume=0.6)]
+[delay(time=1)]
+[Character(name="avg_npc_211_1#5")]
+[name="Portavoce Malkiewicz"]…
+[Character(name="avg_npc_211_1")]
+[name="Portavoce Malkiewicz"]…
+[Character(name="avg_npc_212_1")]
+[name="Portavoce McKee"]…Hai sorriso.
+[Character(name="avg_npc_211_1#3",name2="avg_npc_212_1",focus=1)]
+[name="Portavoce Malkiewicz"]…! Signor McKee, da quanto…
+[Character(name="avg_npc_211_1#3",name2="avg_npc_212_1",focus=2)]
+[name="Portavoce McKee"]Non ti avevo mai visto sorridere così, Malkiewicz, amico mio.
+[Character(name="avg_npc_211_1#4",name2="avg_npc_212_1",focus=1)]
+[name="Portavoce Malkiewicz"]Le serve qualcosa?
+[Character(name="avg_npc_211_1#4",name2="avg_npc_212_1",focus=2)]
+[name="Portavoce McKee"]Certo: l'ordine all'Unione dei Senza Armatura è già stato impartito ufficialmente, e la faccenda ci riguarda ancora, sia te che me. Però…
+[name="Portavoce McKee"]…Lascia stare, niente. Torna al lavoro.
+[Character(name="avg_npc_211_1#4",name2="avg_npc_212_1",focus=1)]
+[name="Portavoce Malkiewicz"]…Va bene, signor McKee.
+[dialog]
+[PlaySound(key="$d_gen_walk_n", volume=0.6)]
+[characteraction(name="left", type="move", xpos=-300, fadetime=2,block=false)]
+[character(name="char_empty",name2="avg_npc_212_1",fadetime=0.5)]
+[delay(time=2)]
+[Character(name="avg_npc_212_1#2")]
+[name="Portavoce McKee"]…
+[name="Portavoce McKee"]Il potere ha sempre un sapore dolcissimo, vero, Malkiewicz?
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=2)]
+[Character]
+[Background(image="bg_23_G05",screenadapt="coverall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[PlaySound(key="$d_gen_walk_n", volume=0.6)]
+[Character(name="avg_npc_209_1",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Roy"]…Le strade di sera sono proprio perfette per una passeggiata.
+[name="Roy"]Se non si deve lavorare, s'intende.
+[Character(name="avg_npc_209_1",name2="avg_npc_216", focus=2)]
+[name="Membro dell'Unione dei Senza Armatura"]Rapporto: la signora Monique ha raggiunto il punto stabilito con la sua squadra.
+[name="Membro dell'Unione dei Senza Armatura"]L'obiettivo dell'operazione è confermato: gli infetti nascosti in questa zona sono un centinaio circa.
+[Character(name="avg_npc_209_1#2",name2="avg_npc_216", focus=1)]
+[PlayMusic(intro="$escape_intro", key="$escape_loop", volume=0.4)]
+[name="Roy"]Ah, ammazzatene quanti potete: l'hanno detto i piani alti, si paga a capo.
+[name="Roy"]Solite regole: non si tocca nessuno dei nostri.
+[Character(name="avg_npc_209_1#2",name2="avg_npc_216", focus=2)]
+[name="Membro dell'Unione dei Senza Armatura"]Sissignore.
+[Dialog]
+[PlaySound(key="$d_gen_soldiersrun",volume=0.5)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Dialog]
+[Character]
+[Background(image="bg_23_G07",screenadapt="coverall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="avg_npc_221")]
+[name="Cavaliere infetto A"]Ehi, ehi! Ho sentito che qualcuno ha visto quelli dell'Unione dei Senza Armatura!
+[Character(name="avg_npc_221",name2="avg_npc_221",focus=2)]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Cavaliere infetto B"]C-cosa… Non è possibile, questo è il centro di Kawalerielki! Avrebbero il coraggio di fare una strage?!
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Dialog]
+[Character]
+[Background(image="bg_23_G07",screenadapt="coverall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="avg_430_fartth_1")]
+[name="Justyna"]…Sono troppo pochi.
+[Character(name="avg_npc_103nc_1",name2="avg_430_fartth_1",focus=1)]
+[name="Szewczyk"]Cosa? Wild Mane non ha attirato l'attenzione dell'Unione, come volevate?
+[Character(name="avg_npc_103nc_1",name2="avg_430_fartth_1",focus=2)]
+[name="Justyna"]Però sono troppo pochi.
+[name="Justyna"]Ci è sfuggito qualcosa…?
+[Character(name="avg_npc_103nc_1#2",name2="avg_430_fartth_1",focus=1)]
+[name="Szewczyk"]…
+[Character(name="avg_npc_103nc_1",name2="avg_430_fartth_1",focus=1)]
+[name="Szewczyk"]Preparati al peggio, Fartooth.
+[name="Szewczyk"]Non sottovalutare l'Unione dei Senza Armatura.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Dialog]
+[Character]
+[Background(image="bg_23_G10",screenadapt="coverall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="avg_npc_221",name2="avg_npc_221",focus=1)]
+[name="Cavaliere infetto A"]Presto, via di qui!
+[Character(name="avg_npc_221",name2="avg_npc_221",focus=2)]
+[name="Cavaliere infetto B"]Calmati, che cos'hai visto?
+[Character(name="avg_npc_221",name2="avg_npc_221",focus=1)]
+[name="Cavaliere infetto A"]U-u-un arco lungo blu…
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Cavaliere infetto A"]Ah, ah?! Ma che cazzo di scherzo è?!
+[name="Cavaliere infetto A"]Presto, avvisa gli altri, dividetevi e scappate, va bene anche nascondersi alla discarica!
+[name="Cavaliere infetto A"]Di' agli infetti comuni di non opporre resistenza, per nessun motivo—
+[Character(name="avg_npc_221",name2="avg_npc_221",focus=2)]
+[name="Cavaliere infetto B"]C-c-chi riesce a contattare l'ordine Pinus Sylvestris adesso… presto…
+[Dialog]
+[PlaySound(key="$d_gen_soldiersrun",volume=0.5)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Dialog]
+[Character]
+[Background(image="bg_23_G05",screenadapt="coverall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[PlaySound(key="$d_gen_walk_n")]
+[Character(name="avg_npc_209_1#6",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Roy"]…Ehehe… ehe…
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Dialog]
+[Character]
+[Background(image="bg_23_G07",screenadapt="coverall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(name="avg_npc_216")]
+[name="Membro dell'Unione dei Senza Armatura"]Rapporto: individuati tre infetti.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Dialog]
+[Character]
+[Background(image="bg_23_G05",screenadapt="coverall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(name="avg_npc_209_1#6",name2="avg_npc_216", focus=1)]
+[name="Roy"]Ehehe… ehe…
+[Character(name="avg_npc_209_1",name2="avg_npc_216", focus=1)]
+[name="Roy"]A proposito, vi ho parlato dell'offerta del consiglio d'amministrazione?
+[name="Roy"]Trecento monete d'oro per un infetto irregolare, il doppio per un cavaliere infetto.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[Background(image="bg_23_G07",screenadapt="coverall")]
+[Delay(time=1)]
+[PlaySound(key="$d_gen_soldiersrun",volume=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="avg_npc_216")]
+[name="Membro dell'Unione dei Senza Armatura"]Fermo!
+[Character(name="avg_npc_221")]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Cavaliere infetto"]…Maledizione! Mi hanno visto!
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[PlaySound(key="$d_gen_soldiersrun",volume=0.5)]
+[Dialog]
+[Character]
+[Background(image="bg_23_G05",screenadapt="coverall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[Character(name="avg_npc_209_1")]
+[name="Roy"]…Un infetto vale un biglietto per il Major. Un cavaliere infetto, mezza macchina di lusso.
+[name="Roy"]Dunque.
+[name="Roy"]Come dovremmo trattare una persona speciale che sul listino non c'è?
+[Character(name="avg_npc_209_1",name2="avg_npc_216", focus=2)]
+[name="Membro dell'Unione dei Senza Armatura"]Eh?
+[Character(name="avg_npc_209_1#6",name2="avg_npc_216", focus=1)]
+[name="Roy"]Quanti codici di segnali a mano vi hanno insegnato?
+[Character(name="avg_npc_209_1#6",name2="avg_npc_216", focus=2)]
+[name="Membro dell'Unione dei Senza Armatura"]Ah, mi pare… tre…
+[Character(name="avg_npc_209_1#2",name2="avg_npc_216", focus=1)]
+[name="Roy"]Mh, lasciate perdere, dimenticateli tutti. Se mi vedete… mh… schioccare le dita.
+[Character(name="avg_npc_209_1",name2="avg_npc_216", focus=1)]
+[name="Roy"]Se mi vedete schioccare le dita, entrate subito in azione, senza esitare.
+[Character(name="avg_npc_209_1",name2="avg_npc_216", focus=2)]
+[name="Membro dell'Unione dei Senza Armatura"]Sissignore.
+[Character(name="avg_npc_209_1#6",name2="avg_npc_216", focus=1)]
+[name="Roy"]Bene, vado a salutare.
+[stopmusic(fadetime=2)]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[PlayMusic(intro="$nervous_intro", key="$nervous_loop", volume=0.4)]
+[PlaySound(key="$d_gen_walk_n")]
+[Subtitle(text="Il Lapislazzuli Roy avanza, e i lampioni sfarfallano più volte.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Il selciato di mattoni grigi si allunga davanti a lui; la strada è deserta.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Sul ciglio di quella strada solitaria c'è una panchina.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="E sulla panchina siede una persona altrettanto solitaria.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[subtitle]
+[Character]
+[Background]
+[Image(image="23_I02_1",screenadapt="coverall")]
+[Blocker(a=0, fadetime=2, block=true)]
+[name="Młynar"]…
+[name="Młynar"]…
+[dialog]
+[PlaySound(key="$d_gen_walk_n")]
+[delay(time=3)]
+[Image(image="23_I02_2",screenadapt="coverall",fadetime=1)]
+[PlaySound(key="$bodyfalldown3", volume=0.5)]
+[delay(time=2)]
+[name="Roy"]Buonasera. Una bella serata, non trova?
+[name="Młynar"]…
+[name="Roy"]La disturbo mentre legge il giornale? L'edizione della sera parla solo del Cavaliere Radioso.
+[name="Roy"]Qui intorno non c'è anima viva, che desolazione. Dicono che da queste parti, ultimamente, non sia molto tranquillo…
+[name="Młynar"]…
+[name="Roy"]Ehm.
+[name="Roy"]Che ci fa qui tutto solo?
+[name="Młynar"]…
+[name="Roy"]…
+[name="Młynar"]Roy… ho appena finito di lavorare. Mi sto solo riposando un momento.
+[name="Roy"]Oh, quindi ha appena staccato, a quest'ora? Che stakanovista.
+[name="Roy"]Però… che lavoro avrebbe da queste parti?
+[name="Roy"]Da queste parti dovrebbero esserci solo infetti, immigrati clandestini e trafficanti del mercato nero, no?
+[name="Młynar"]Sto solo aspettando qualcuno.
+[name="Młynar"]Che c'è, vuoi sapere anche chi sto aspettando?
+[name="Roy"]No, no, no, ci mancherebbe.
+[name="Roy"]Aspetta qualcuno… mh, aspetta qualcuno. Non sarà mica una bella signora? Ah ah, scherzo…
+[name="Roy"]Ma noi siamo qui per lavoro.
+[name="Młynar"]…
+[name="Roy"]Devo chiedere a lei e ai suoi amici di farsi da parte.
+[name="Młynar"]…Tu fai il tuo lavoro, io faccio il mio.
+[name="Roy"]Si rende conto di quello che dice, Młynar?
+[name="Młynar"]Ho forse parlato in gallico?
+[name="Roy"]…Non faccia così, su. Con lei qui, i miei uomini potrebbero sbagliare per il nervosismo.
+[name="Młynar"]…
+[name="Roy"]Sigh.
+[name="Roy"]…Młynar, lo sa… quanta fatica dovrei fare… per ucciderla, adesso?
+[dialog]
+[stopmusic(fadetime=2)]
+Roy solleva lentamente la mano.
+Nell'ombra, i sicari dell'Unione dei Senza Armatura sono pronti a colpire.
+Forse è solo un'impressione, ma quei maestri dell'invisibilità, abituati a non farsi mai vedere, hanno la sensazione di essere completamente allo scoperto.
+Młynar Nearl.
+Cominciano a pregare, a pregare che Roy non dia nessun segnale—
+[dialog]
+[PlaySound(key="$d_gen_walk_n")]
+[name="Roy"]—!
+[name="Młynar"]…
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[PlayMusic(intro="$mist_intro", key="$mist_loop", volume=0.4)]
+[Image(image="23_I10",screenadapt="coverall")]
+[PlaySound(key="$d_gen_walk_n")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+Una Sarkaz dalle corna bianche, con una spada.
+[name="Roy"]…
+[name="Roy"]…Ah.
+[name="Roy"]È proprio… una bella signora, eh.
+[name="Shining"]Sono in ritardo?
+[name="Młynar"]No.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[PlaySound(key="$d_gen_walk_n")]
+[delay(time=1)]
+[Image(image="23_I02_3",screenadapt="coverall")]
+[PlaySound(key="$bodyfalldown3", volume=0.5)]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[name="Roy"]…
+[name="Młynar"]…
+[name="Shining"]…
+[name="Roy"]…
+[name="Młynar"]…
+[name="Shining"]…
+[name="Roy"]…
+[dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Image(image="23_I02_4",xScale=0.85, yScale=0.85, fadetime=0)]
+[ImageTween(xFrom=-30, xTo=0, duration=20, block=false)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[name="Młynar"]…Che hai da guardarmi?
+[name="Młynar"]Dovresti andare a lavorare, Roy.
+[name="Shining"]…
+[name="Roy"]…Mh…
+Lo sguardo di Roy incrocia per un istante quello della Sarkaz.
+Sta pensando a una cosa.
+A come svignarsela tra poco senza fare una figuraccia.
+[name="Roy"]Ah ah, ho appena cambiato idea. Vede, pare che dopo mezzanotte pioverà, e io non ho l'ombrello.
+[name="Roy"]Però…
+[name="Roy"]Posso dedurne che la famiglia Nearl intende proteggere gli infetti?
+[name="Młynar"]Fa' pure.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[image]
+[Dialog]
+[Character]
+[Background(image="bg_23_G05",screenadapt="coverall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[PlaySound(key="$d_gen_walk_n")]
+[Character(name="char_147_shining_1", fadetime=1,block=true)]
+[delay(time=1)]
+[name="Shining"]…Lei…
+[Character(name="avg_npc_108")]
+[name="Młynar"]Margaret ha vinto di nuovo.
+[name="Młynar"]Dovresti fermarla.
+[Character(name="char_147_shining_1",name2="avg_npc_108",focus=1)]
+[name="Shining"]…Mi dispiace.
+[name="Shining"]Se è questo che vuole fare, allora la sosterrò… sarò il suo pilastro.
+[Character(name="char_147_shining_1",name2="avg_npc_108",focus=2)]
+[name="Młynar"]…Tu? Una Sarkaz…
+[name="Młynar"]…
+[name="Młynar"]Per la faccenda degli infetti, faccio conto che Rhodes Island sia già stata avvisata.
+[Character(name="char_147_shining_1",name2="avg_npc_108",focus=1)]
+[name="Shining"]Grazie del suo aiuto… L'Unione dei Senza Armatura è un nemico temibile.
+[name="Shining"]Se lui si fosse ostinato a uccidere tutti gli infetti nascosti qui intorno, temo che non avremmo potuto impedirlo.
+[Character(name="char_147_shining_1",name2="avg_npc_108",focus=2)]
+[name="Młynar"]…Io me ne stavo solo seduto qui.
+[name="Młynar"]Tutto qui.
+[Character(name="char_147_shining_1",name2="avg_npc_108",focus=1)]
+[name="Shining"]…Se vuole sapere cosa ha passato Margaret in questi anni, sono disposta a raccontarle tutto quello che so.
+[name="Shining"]Certo, se preferisce chiederlo a lei di persona…
+[Character(name="char_147_shining_1#2",name2="avg_npc_108",focus=2)]
+[name="Młynar"]…Non mi interessa.
+[name="Młynar"]Mi è bastato guardarla negli occhi per capire.
+[name="Młynar"]Suo padre e sua madre, e persino io, un tempo: tutti abbiamo abbracciato quell'epoca sfolgorante.
+[Character(name="char_147_shining_1#2",name2="avg_npc_108",focus=1)]
+[name="Shining"]…Lei… è davvero la sua famiglia.
+[Character(name="char_147_shining_1",name2="avg_npc_108",focus=2)]
+[name="Młynar"]…Sai già quello che dovevi sapere. Da ora in poi, non muoverò un dito.
+[name="Młynar"]Puoi dirlo a Margaret, e a quella… “Rhodes Island”. Di' loro fino a che punto è marcio il Territorio dei Gran Cavalieri, sotto quella facciata scintillante.
+[name="Młynar"]Ma il consiglio più concreto è andarsene presto dal Territorio dei Gran Cavalieri, e da Kazimierz.
+[name="Młynar"]Fuggite da quest'epoca come potete: è una delle poche scelte giuste che restano a ciascuno.
+[dialog]
+[PlaySound(key="$d_gen_walk_n", volume=0.6)]
+[characteraction(name="right", type="move", xpos=300, fadetime=3,block=false)]
+[character(name="char_147_shining_1",name2="char_empty",fadetime=0.5)]
+[delay(time=2)]
+[Character(name="char_147_shining_1")]
+[name="Shining"]…Che persona complicata.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic]
+[Dialog]
+[Character]
+[Background(image="bg_23_G10",screenadapt="coverall")]
+[Delay(time=1)]
+[PlayMusic(intro="$darkness02_intro", key="$darkness02_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[Character(name="char_147_shining_1")]
+[name="Shining"]…
+[Character(name="avg_npc_221")]
+[name="Cavaliere infetto"]Tu… non avvicinarti!
+[name="Cavaliere infetto"]Maledizione, sei dell'Unione dei Senza Armatura? Tu—
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Cavaliere infetto"]N-no, aspetta, sei una Sarkaz?! Chi sei?
+[Character(name="char_147_shining_1",name2="avg_npc_221",focus=1)]
+[name="Shining"]Non ho intenzioni ostili. L'Unione dei Senza Armatura se n'è già andata.
+[Character(name="char_147_shining_1",name2="avg_npc_221",focus=2)]
+[name="Cavaliere infetto"]C-cosa stai dicendo…
+[Character(name="char_147_shining_1",name2="avg_npc_094",focus=2)]
+[name="Profugo infetto"]…Prima, prima questa Sarkaz si è messa davanti a quelli dell'Unione…
+[name="Profugo infetto"]Chi sei? Come osi metterti contro l'Unione dei Senza Armatura…?
+[Character(name="char_147_shining_1",name2="avg_npc_094",focus=1)]
+[name="Shining"]…Sono un medico, curo gli infetti.
+[Character(name="char_147_shining_1",name2="avg_npc_221",focus=2)]
+[name="Cavaliere infetto"]Una Sarkaz che dice di curare gli infetti? Ma…
+[Character(name="avg_npc_221",name2="avg_npc_094",focus=2)]
+[name="Profugo infetto"]…È così assurdo… che anzi mi sembra che non stia mentendo…
+[Character(name="char_147_shining_1",name2="avg_npc_221",focus=2)]
+[name="Cavaliere infetto"]Va bene… e allora cosa vuoi fare?
+[Character(name="char_147_shining_1",name2="avg_npc_221",focus=1)]
+[name="Shining"]Kazimierz offre cure agli infetti… e allora perché vi nascondete qui? Negli interstizi di questa città…
+[Character(name="char_147_shining_1",name2="avg_npc_221",focus=2)]
+[name="Cavaliere infetto"]…Non sei di Kazimierz?
+[name="Cavaliere infetto"]No, forse la maggior parte della gente di Kazimierz non lo sa… aspetta, hai detto che sei un medico per gli infetti…
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Cavaliere infetto"]T-tu vieni dall'Area 0…?!
+[Character(name="char_147_shining_1",name2="avg_npc_221",focus=1)]
+[name="Shining"]Vengo da un'azienda medica. L'Area 0 di cui parlate… è la zona dove vengono accolti gli infetti?
+[name="Shining"]Gli Adeptus Sprawiedliwi hanno finanziato un centro di cura per infetti, dove i cavalieri infetti vengono visitati e curati…
+[dialog]
+[character]
+Shining non ha fretta di andare avanti.
+Negli occhi degli infetti davanti a lei vede dubbio, sfiducia, paura, e un filo di speranza.
+[Character(name="char_147_shining_1",name2="avg_npc_221",focus=2)]
+[name="Cavaliere infetto"]…Davvero… non sei di Kazimierz. Ma certo, qui i Sarkaz li detestano, ehm, scusa, ma è così.
+[name="Cavaliere infetto"]…Hai curato degli infetti, laggiù?
+[Character(name="char_147_shining_1",name2="avg_npc_221",focus=1)]
+[name="Shining"]Sì.
+[Character(name="char_147_shining_1",name2="avg_npc_221",focus=2)]
+[name="Cavaliere infetto"]E non ti sembra strano…
+[name="Cavaliere infetto"]Una piattaforma mobile così grande, ormai è praticamente una prigione per i cavalieri infetti… Lo sai, no? I cavalieri infetti lì vengono visitati, curati, e intanto ci “vivono”.
+[name="Cavaliere infetto"]Se quella si può chiamare “vita”.
+[Character(name="char_147_shining_1",name2="avg_npc_221",focus=1)]
+[name="Shining"]…
+[Character(name="char_147_shining_1",name2="avg_npc_221",focus=2)]
+[name="Cavaliere infetto"]Bene, a quanto pare voi forestieri non sapete nemmeno questo.
+[Character(name="char_147_shining_1",name2="avg_npc_221",focus=1)]
+[name="Shining"]Ma se tutti gli infetti vivessero là…
+[Character(name="char_147_shining_1",name2="avg_npc_221",focus=2)]
+[name="Cavaliere infetto"]Lo spazio non basta, giusto?
+[name="Cavaliere infetto"]Gli infetti che possono ancora fruttare soldi tornano nell'arena, oppure continuano a fare qualche… lavoro manuale, di ogni genere.
+[name="Cavaliere infetto"]Quelli che non riescono a diventare cavalieri vengono mandati come schiavi a lavorare in nero… minatori, facchini, e sempre in condizioni pericolose.
+[name="Cavaliere infetto"]E se uno si fa male e non riesce più a fare nemmeno quei lavori…
+[name="Cavaliere infetto"]…Indovina, forestiera, indovina dove finiscono gli infetti dell'Area 0?
+[Character(name="char_147_shining_1",name2="avg_npc_221",focus=1)]
+[CameraShake(duration=0.3, xstrength=10, ystrength=10, vibrato=15, randomness=50, fadeout=true, block=false)]
+[name="Shining"]…!
+[Character(name="char_147_shining_1",name2="avg_npc_221",focus=2)]
+[name="Cavaliere infetto"]Voi pensate che sia un ospedale, i cavalieri pensano che sia una prigione. Ma te lo dico io: non è né l'uno né l'altra.
+[name="Cavaliere infetto"]Gli infetti vengono mandati là, lavati della loro dignità, spogliati del loro valore, e alla fine messi sul ceppo, alla mercé del macellaio.
+[name="Cavaliere infetto"]È un bel mattatoio, Sarkaz.
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=3, block=true)]
+[Dialog]
+[Character]
+[Image]

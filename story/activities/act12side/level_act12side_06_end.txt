@@ -1,0 +1,158 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[stopmusic]
+[Dialog]
+[largebg(imagegroup="bg_20_G04_1/bg_20_G04_2", solidwidth="920/920", solidheight=720,x=-720)]
+[character(name="avg_NPC_017_3")]
+[Delay(time=1)]
+[PlayMusic(intro="$chasing_intro", key="$chasing_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=2)]
+[name="D.D.D."]Non per niente sono le due eroine della “Cuor di topo, furia di drago”: quando c'è da combattere, non deludono mai!
+[name="D.D.D."]Hanno sistemato senza fatica chi le aveva accerchiate.
+[name="D.D.D."]Ma intanto il gruppo di testa ha già percorso metà della distanza a nuoto!
+[name="D.D.D."]“Cuor di topo, furia di drago”, ce la farete a recuperare?!
+[dialog]
+[character]
+[largebgtween(xFrom=-720,xTo=-180,  duration=1, ease="7", block=true)]
+[delay(time=1)]
+[playsound(key="$rungeneral")]
+[character(name="avg_1013_spchen_1#1",name2="avg_npc_196_1#1",fadetime=1)]
+[delay(time=1.5)]
+[character(name="avg_1013_spchen_1#1",name2="avg_npc_196_1#1",focus=1)]
+[name="Ch'en"]Cosa guardi? Bisogna nuotare.
+[character(name="avg_1013_spchen_1#1",name2="avg_npc_196_1#1",focus=2)]
+[name="Lin Yühsia"]Stavo pensando a una cosa.
+[character(name="avg_1013_spchen_1#1",name2="avg_npc_196_1#1",focus=1)]
+[name="Ch'en"]A cosa?
+[character(name="avg_1013_spchen_1#1",name2="avg_npc_196_1#1",focus=2)]
+[name="Lin Yühsia"]Visto che sospettiamo di Ernesto, e lui è rimasto indietro, in realtà dovremmo dare la precedenza a lui.
+[character(name="avg_1013_spchen_1#2",name2="avg_npc_196_1#1",focus=1)]
+[name="Ch'en"]Non hai tutti i torti.
+[character(name="avg_1013_spchen_1#1",name2="avg_npc_196_1#1",focus=1)]
+[name="Ch'en"]Ma non siamo ancora sicure che sia coinvolto.
+[name="Ch'en"]E poi, chiunque ci sia dietro, è evidente che non vuole farci vincere la gara.
+[name="Ch'en"]Ma “vincere la gara” è un obiettivo troppo generico.
+[character(name="avg_1013_spchen_1#1",name2="avg_npc_196_1#1",focus=2)]
+[name="Lin Yühsia"]Vuol dire che non vogliono farci salire sulla nave, lo so.
+[character(name="avg_1013_spchen_1#7",name2="avg_npc_196_1#1",focus=1)]
+[name="Ch'en"]Basta chiacchiere, stiamo perdendo.
+[character(name="avg_1013_spchen_1#7",name2="avg_npc_196_1#5",focus=2)]
+[name="Lin Yühsia"]Perdere? Impossibile.
+[name="Lin Yühsia"]Vai avanti tu. È da tanto che non faccio una cosa del genere, devo prepararmi un po'.
+[character(name="avg_1013_spchen_1#1",name2="avg_npc_196_1#5",focus=1)]
+[name="Ch'en"]…Va bene.
+[dialog]
+[characteraction(name="left", type="move", xpos=-300, fadetime=2,block=false)]
+[character(name="char_empty",name2="avg_npc_196_1#1",fadetime=0.5)]
+[delay(time=2)]
+[character]
+[largebgtween(xFrom=-180,xTo=-720,  duration=1, ease="1", block=true)]
+[delay(time=0.51)]
+[character(name="avg_NPC_017_3")]
+[name="D.D.D."]Dopo una breve discussione, chissà perché, delle due eroine è l'eroina Ch'en a entrare in acqua per prima.
+[name="D.D.D."]L'eroina Lin, invece, resta sulla spiaggia: si sta scaldando e intanto sembra raccogliere sabbia.
+[name="D.D.D."]Sappiamo già che il potere dell'eroina Lin è trasformare la sabbia in vetro e usarlo come arma: che voglia costruire con la sabbia un gran ponte di vetro sul mare?
+[dialog]
+[character]
+[largebgtween(xFrom=-720,xTo=-180,  duration=1, ease="1", block=true)]
+[delay(time=0.51)]
+[character(name="avg_npc_196_1#1")]
+[name="Lin Yühsia"]Papà, con la sabbia di qui, un ponte lo farebbe comparire di sicuro.
+[name="Lin Yühsia"]Ma io non ne sono capace.
+[name="Lin Yühsia"]Però ho il mio sistema.
+[name="Lin Yühsia"]Tutta questa sabbia dovrebbe bastare.
+[character(name="avg_npc_196_1#7")]
+[name="Lin Yühsia"]Dov'è Ch'en Hui-chieh… perfetto.
+[character(name="avg_npc_196_1#5")]
+[name="Lin Yühsia"]Fiuu… via!
+[Dialog]
+[delay(time=0.7)]
+[PlaySound(key="$rungeneral", volume=1)]
+[characteraction(name="middle", type="move", xpos=-300, fadetime=1,block=false)]
+[Character(fadetime=0.5)]
+[delay(time=2)]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Character(name="avg_1013_spchen_1#4",name2="avg_npc_196_1#5")]
+[characteraction(name="left", type="move", xpos=200,ypos=-150, fadetime=0.1,block=false)]
+[characteraction(name="right", type="move", xpos=900,ypos=500, fadetime=0.3,block=false)]
+[delay(time=0.51)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Delay(time=1)]
+[characteraction(name="right", type="jump", xpos=-1100,power=50,times=1, fadetime=0.5,block=false)]
+[delay(time=0.51)]
+[playsound(key="$fightgeneral")]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[characteraction(name="right", type="jump", xpos=-1100,power=50,times=1, fadetime=0.5,block=false)]
+[characteraction(name="left", type="move", ypos=-200, fadetime=0.4,block=false)]
+[Blocker(a=0, r=255,g=255, b=255, fadetime=0, block=true)]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=1, r=255,g=255, b=255, fadetime=0.03, block=true)]
+[Blocker(a=0, r=255,g=255, b=255, fadetime=0.5, block=true)]
+[delay(time=1)]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[character]
+[character(name="avg_NPC_017_3")]
+[largebg(imagegroup="bg_20_G04_1/bg_20_G04_2", solidwidth="920/920", solidheight=720,x=-720)]
+[delay(time=0.51)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Delay(time=1)]
+[name="D.D.D."]Q-questo è…
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="D.D.D."]L'eroina Lin sta davvero “camminando” sull'acqua!
+[Character(name="avg_npc_198_1#5")]
+[name="Candela"]No, non cammina: salta.
+[name="Candela"]In ogni punto in cui atterra c'è un appoggio di vetro, creato con la sabbia, che le serve per il salto successivo.
+[name="Candela"]E per risparmiare sabbia, se c'è qualcuno vicino, gli salta direttamente addosso e usa il suo corpo come trampolino.
+[character(name="avg_npc_198_1#3")]
+[name="Candela"]Ahahah, interessante, davvero interessante!
+[character(name="avg_NPC_017_3")]
+[name="D.D.D."]Ecco spiegato! È un modo di attraversare il mare mai visto prima!
+[name="D.D.D."]Vuol dire che le due si erano messe d'accordo: visto che vicino alla riva mancano i trampolini, l'eroina Ch'en fa da primo trampolino e spiana la strada all'eroina Lin.
+[name="D.D.D."]Ancora una volta le due ci mostrano il loro commovente spirito di squadra!
+[dialog]
+[character]
+[delay(time=1)]
+[character(name="avg_npc_203_1#1",name2="avg_npc_197_1#1",focus=1)]
+[name="Hoshiguma"]Ahahah, la trovata della signorina Lin è davvero inaspettata, ma secondo me non si erano messe d'accordo per niente.
+[character(name="avg_npc_203_1#1",name2="avg_npc_197_1#1",focus=2)]
+[name="Swire"]Infatti: il muso lungo della vecchia Ch'en, passato per un attimo nell'inquadratura, era troppo spassoso.
+[character(name="avg_npc_203_1#1",name2="avg_npc_197_1#1",focus=1)]
+[name="Hoshiguma"]Però! Chi l'avrebbe detto che quelle due, insieme, fossero così divertenti.
+[dialog]
+[character]
+[delay(time=1)]
+[character(name="avg_NPC_017_3")]
+[name="D.D.D."]In testa resta sempre la squadra “Dolce Estate”: il concorrente Jarvan punta al traguardo con uno slancio inarrestabile.
+[name="D.D.D."]Le altre squadre lo tallonano.
+[name="D.D.D."]Ma nessuno di loro si aspettava che alle loro spalle ci fosse ancora l'eroina Lin!
+[name="D.D.D."]Ha appena superato il terzo classificato!
+[name="D.D.D."]Anche la testa del secondo diventa il suo trampolino!
+[name="D.D.D."]Jarvan se n'è accorto, ma cosa può farci!
+[name="D.D.D."]Jarvan… anche Jarvan viene scavalcato senza pietà dall'eroina Lin!
+[name="D.D.D."]Prima, prima è la signorina Lin! Al primo posto c'è ancora la “Cuor di topo, furia di drago”!!!!!
+[name="D.D.D."]Che rimonta, roba da far ribollire il sangue!
+[dialog]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Character]
+[largebg]
+[character(name="avg_486_espumo_1#3")]
+[Background(image="bg_20_G02")]
+[delay(time=1)]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=1, block=true)]
+[name="Ernesto"]Ehi, non ci credo, hanno vinto anche così? Sul serio? Questo è un po' troppo, è barare.
+[character(name="avg_486_espumo_1#5")]
+[name="Ernesto"]Ahah, ahahahah…
+[character(name="avg_486_espumo_1#2")]
+[name="Ernesto"]E adesso, cosa mi conviene fare?
+[Dialog]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[Image]

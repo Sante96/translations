@@ -1,0 +1,521 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Subtitle(text="“Che tutti si alzino in piedi.”", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="“Che tutto torni nel silenzio.”", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="“Se le onde ti sembrano troppo rumorose, va' e placa il mare.”", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="“La civiltà prospera, le città avanzano rombando: l'unica cosa che può distruggerle sono loro stesse.”", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="“Non affidarlo al tempo: sono capaci di sconfiggere persino il tempo. Afferralo, affidalo a te stesso.”", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="“Affidalo a ciascuno.”", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[subtitle]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[delay(time=1)]
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_sportsbar",screenadapt="coverall")]
+[playMusic(intro="$bar_intro", key="$bar_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[name="Voce dalla TV"]  Una situazione senza precedenti al Major: i due campioni si sono recati insieme al Muro dei Campioni, una cosa mai vista prima!
+[name="Voce dalla TV"]  E non è tutto: la campionessa, il Cavaliere Radioso, ha rifiutato il premio dell'Associazione dei Cavalieri e se n'è andata da sola!
+[name="Voce dalla TV"]  Non c'è dubbio, è un vero e proprio sacrilegio.
+[Dialog]
+[Character(name="avg_npc_120#2", name2="avg_npc_101", focus=1)]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Vecchio cavaliere"]  Ahi ahi ahi…
+[Character(name="avg_npc_120#2", name2="avg_npc_101#2", focus=2)]
+[name="Vecchio artigiano"]  Vecchio mio, se non sei più in grado di combattere non fare l'eroe! Bastava lasciar fare a Maria e Zofia!
+[Character(name="avg_npc_120#2", name2="avg_npc_101#2", focus=1)]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Vecchio cavaliere"]  E tu hai la faccia tosta di dirlo a me!? Ahi—ahi ahi—
+[Dialog]
+[Character]
+[Character(name="avg_npc_107#2",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Marcin"]  …
+[Character(name="avg_npc_107#2", name2="avg_npc_101#3", focus=2)]
+[name="Vecchio artigiano"]  Che hai da fissare sempre quel tuo martello, Marcin? Una notte di riscaldamento e ti è venuta la nostalgia dei vecchi tempi?
+[Character(name="avg_npc_107#2", name2="avg_npc_101#3", focus=1)]
+[name="Marcin"]  …Un po', sì.
+[name="Marcin"]  Chissà come se la passano i Nearl…
+[stopmusic(fadetime=1)]
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_nearllivingroom",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[playMusic(intro="$distressed_intro", key="$distressed_loop", volume=0.4)]
+[delay=2]
+[character(name="avg_npc_061#7",fadetime=1.5)]
+[delay(time=1.5)]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Maria"]  Eh?
+[Character(name="avg_npc_108", name2="avg_npc_061#7", focus=2)]
+[name="Maria"]  …Zio… lasci per un po' il Territorio dei Gran Cavalieri?
+[Character(name="avg_npc_108", name2="avg_npc_061#7", focus=1)]
+[name="Młynar"]  Siete pur sempre delle Nearl. Smettetela di stare sempre a casa di Zofia, non è decoroso.
+[Character(name="avg_npc_108#2")]
+[name="Młynar"]  …Starò via per un po'. Nel frattempo… Margaret.
+[name="Młynar"]  …Hai davvero deciso di restare in Kazimierz?
+[Character(name="avg_1014_nearl2_1#1$1")]
+[name="Margaret"]  Sì.
+[Character(name="avg_npc_108")]
+[name="Młynar"]  …Dovresti sapere cosa ti aspetta.
+[name="Młynar"]  Nessuno ti capirà.
+[Character(name="avg_1014_nearl2_1#1$1")]
+[name="Margaret"]  …Certo. L'ho sempre saputo, fin dall'inizio.
+[Character(name="avg_npc_108")]
+[name="Młynar"]  …
+[name="Młynar"]  E allora così sia. Non abbiamo altro da dirci.
+[Dialog]
+[playsound(key="$d_gen_walk_n")]
+[character(fadetime=1.5)]
+[delay(time=2)]
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_kxstreet",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="avg_npc_108", name2="avg_npc_213_1", focus=2)]
+[name="Toland"]  …Come mai questo cambio improvviso?
+[Character(name="avg_npc_108", name2="avg_npc_213_1", focus=1)]
+[name="Młynar"]  …Toland…
+[Character(name="avg_npc_108", name2="avg_npc_213_1", focus=2)]
+[name="Toland"]  Ti è venuta all'improvviso la voglia di lasciare il Territorio dei Gran Cavalieri, eh? E per cosa?
+[Character(name="avg_npc_108", name2="avg_npc_213_1", focus=1)]
+[name="Młynar"]  …Ai tuoi occhi, cosa sono adesso?
+[Character(name="avg_npc_108", name2="avg_npc_213_1", focus=2)]
+[name="Toland"]  Che vuoi che ti dica? Non lo sai da solo?
+[name="Toland"]  —Ma, a dirla tutta, ci hai delusi tutti.
+[name="Toland"]  Potevi anche non essere ai vertici degli Adeptus Sprawiedliwi, potevi anche non essere quello che cambia il Consiglio Nazionale, ma almeno dovevi essere il nostro eroe. Il nostro Nearl.
+[name="Toland"]  Non so dove tu voglia andare una volta lasciata la città, ma devo dirtelo—a parte me, quasi tutti gli altri sono delusi. Se ti rivedono, non vedranno l'ora di ammazzarti.
+[Character(name="avg_npc_108", name2="avg_npc_213_1", focus=1)]
+[name="Młynar"]  E credi che riuscirebbero a battermi?
+[Character(name="avg_npc_108", name2="avg_npc_213_1", focus=2)]
+[name="Toland"]  Tsk.
+[Character(name="avg_npc_108#3", name2="avg_npc_213_1", focus=1)]
+[name="Młynar"]  Ho rinunciato a molte cose, Toland.
+[name="Młynar"]  …Eppure continuo spesso a cullare un'idea poco realistica.
+[name="Młynar"]  Che loro siano ancora da qualche parte.
+[Character(name="avg_npc_108#3", name2="avg_npc_213_1#2", focus=2)]
+[name="Toland"]  …
+[Character(name="avg_npc_108", name2="avg_npc_213_1#2", focus=1)]
+[name="Młynar"]  È il figlio maggiore di un eroe di guerra, è mio fratello, il cavaliere più forte della famiglia.
+[name="Młynar"]  E lei… è la persona più bella di Kazimierz. Elegante, distinta, come una pietra preziosa…
+[name="Młynar"]  Ai miei occhi erano i prediletti del cielo. Non dovevano sparire così… senza lasciare traccia.
+[Character(name="avg_npc_108#3", name2="avg_npc_213_1#2", focus=1)]
+[name="Młynar"]  Sono passati più di dieci anni.
+[name="Młynar"]  E non ho mai smesso di pensarci.
+[Character(name="avg_npc_108#3", name2="avg_npc_213_1#2", focus=2)]
+[name="Toland"]  Sono già quindici anni. All'epoca hai cercato così a lungo senza trovare niente, e adesso vuoi—
+[Character(name="avg_npc_108#2", name2="avg_npc_213_1#2", focus=1)]
+[name="Młynar"]  …È solo… un viaggio con le ferie pagate.
+[Character(name="avg_npc_108#2", name2="avg_npc_213_1#3", focus=2)]
+[name="Toland"]  Da solo?
+[Character(name="avg_npc_108#2", name2="avg_npc_213_1#3", focus=1)]
+[name="Młynar"]  Per un viaggio che forse non ha speranze, uno non basta?
+[Character(name="avg_npc_108#2", name2="avg_npc_213_1", focus=2)]
+[name="Toland"]  Non sei uno che… si lascia trascinare dall'entusiasmo del Cavaliere Radioso, quindi non ti chiederò perché hai deciso così all'improvviso—
+[name="Toland"]  Sai come trovarmi… come trovare “noi”.
+[Character(name="avg_npc_108#3", name2="avg_npc_213_1", focus=1)]
+[name="Młynar"]  …Quello che devo trovare sono io.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_23_G10",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=1.5)]
+[Character(name="avg_npc_122#2", name2="avg_1014_nearl2_1#1$1", focus=1)]
+[name="Sona"]  …Rhodes Island, eh.
+[Character(name="avg_npc_122#2", name2="avg_1014_nearl2_1#1$1", focus=2)]
+[name="Margaret"]  Lì possono curarvi, e non vi costringeranno a fare niente.
+[Character(name="avg_npc_122", name2="avg_1014_nearl2_1#1$1", focus=1)]
+[name="Sona"]  Se è l'organizzazione per cui il Cavaliere Radioso ha lavorato fin qui… allora ci si può fidare, no?
+[Character(name="avg_npc_122", name2="avg_1014_nearl2_1#1$1", focus=2)]
+[name="Margaret"]  …Sì.
+[name="Margaret"]  I loro ideali illumineranno tutta questa terra. Lo credo ancora, anche adesso.
+[Character(name="avg_npc_122#7", name2="avg_1014_nearl2_1#1$1", focus=1)]
+[name="Sona"]  Ci tornerai?
+[Character(name="avg_npc_122#7", name2="avg_1014_nearl2_1#6$1", focus=2)]
+[name="Margaret"]  …Un giorno, prima o poi, sì.
+[Character(name="avg_430_fartth_1", name2="avg_496_wdmane_1", focus=2)]
+[name="Iwona"]  E allora ci misuriamo un po', io e te?
+[Character(name="avg_430_fartth_1#4", name2="avg_496_wdmane_1", focus=1)]
+[name="Justyna"]  …I-Iwona!
+[Character(name="avg_430_fartth_1#4", name2="avg_496_wdmane_1#7", focus=2)]
+[CameraShake(duration=0.2, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Iwona"]  Che c'è? È normale voler sfidare la campionessa, no!
+[Character(name="avg_npc_123#4")]
+[name="Greynuty"]  Allora contate anche me.
+[name="Greynuty"]  Una leggendaria famiglia di cavalieri… Non vi incuriosisce?
+[Character(name="avg_1014_nearl2_1#6$1")]
+[name="Margaret"]  …Affare fatto. Quando sarà il momento, sarò a vostra disposizione.
+[Character(name="avg_npc_122#3", name2="avg_1014_nearl2_1#6$1", focus=1)]
+[name="Sona"]  Ahahah, questi qui, appena tirano un sospiro di sollievo, si scaldano subito…
+[Character(name="avg_npc_122#7", name2="avg_1014_nearl2_1#6$1", focus=1)]
+[name="Sona"]  Sapevi già da tempo di non essere infetta?
+[Character(name="avg_npc_122#3", name2="avg_1014_nearl2_1#6$1", focus=2)]
+[name="Margaret"]  …Sì.
+[Character(name="avg_npc_122#7", name2="avg_1014_nearl2_1#6$1", focus=1)]
+[name="Sona"]  Eppure hai voluto combattere lo stesso per gli infetti?
+[Character(name="avg_npc_122#7", name2="avg_1014_nearl2_1#6$1", focus=2)]
+[name="Margaret"]  Combatto solo per chi soffre.
+[stopmusic(fadetime=1)]
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_23_G03",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="avg_npc_211_1#7", name2="avg_npc_212_1", focus=1)]
+[name="Portavoce Malkiewicz"]  …
+[Character(name="avg_npc_211_1#7", name2="avg_npc_212_1", focus=2)]
+[name="Portavoce McKee"]  …Il consiglio d'amministrazione è furioso.
+[name="Portavoce McKee"]  A quanto pare, ci toccherà rinunciare a qualche mese di premi.
+[Character(name="avg_npc_211_1#7", name2="avg_npc_212_1", focus=1)]
+[name="Portavoce Malkiewicz"]  …Premi.
+[name="Portavoce Malkiewicz"]  Abbiamo trascinato in tutto questo la vita di tantissimi infetti, di cavalieri, perfino dei Senza Armatura, e le conseguenze si riducono ai premi?
+[Character(name="avg_npc_211_1#7", name2="avg_npc_212_1#2", focus=2)]
+[name="Portavoce McKee"]  …A questo proposito…
+[name="Portavoce McKee"]  Vieni con me, Malkiewicz, amico mio. È ora di parlare anche del tuo futuro.
+[dialog]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Character]
+[Image(image="23_I04",screenadapt="coverall", fadetime=0)]
+[Blocker(a=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[name="Portavoce McKee"]  …Quello che dicevi l'altra volta a proposito delle telefonate, ci ho ripensato: avevi ragione.
+[name="Portavoce Malkiewicz"]  Di chi aspettiamo la telefonata?
+[name="Portavoce McKee"]  …Di un giornalista.
+[name="Portavoce Malkiewicz"]  …Ehm… un giornalista? Dobbiamo rilasciare un'intervista?
+[name="Portavoce McKee"]  Molti lo chiamano così. È solo un soprannome.
+[name="Portavoce Malkiewicz"]  …Aspetta… il Giornalista… vuoi dire che…
+[dialog]
+[PlaySound(key="$d_avg_telephonering",volume=0.6)]
+[delay(time=1)]
+[playMusic(intro="$nervous_intro", key="$nervous_loop", volume=0.4)]
+[PlaySound(key="$d_gen_transmissionget",volume=0.6)]
+[name="Voce al telefono"]  McKee?
+[name="Portavoce McKee"]  …Sì. Ti presento chi c'è dall'altra parte del telefono: il presidente della Rose Paper Union… il “Giornalista”, Kain.
+[name="Portavoce Malkiewicz"]  …!
+[name="Voce al telefono"]  C'è anche Malkiewicz.
+[name="Portavoce Malkiewicz"]  Sì, è un onore parlare con lei…
+[name="Voce al telefono"]  Malkiewicz l'ho strappato a peso d'oro al Gruppo Mieszko. Sarà il mio braccio destro.
+[name="Voce al telefono"]  Quindi qui non ci sono estranei, McKee. Puoi chiamarmi padre.
+[name="Portavoce Malkiewicz"]  —
+[name="Portavoce McKee"]  …D'accordo, padre.
+[dialog]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Character]
+[Image]
+[delay(time=0.6)]
+[Background(image="bg_23_G03",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="avg_npc_212_1", focus=-1)]
+[name="Voce al telefono"]  Mh, tua madre come sta?
+[Character(name="avg_npc_212_1#6")]
+[name="Portavoce McKee"]  Benissimo, padre. Parla spesso di lei.
+[Character(name="avg_npc_212_1#6", focus=-1)]
+[name="Voce al telefono"]  E tu? Ti sei sposato?
+[Character(name="avg_npc_212_1#6")]
+[name="Portavoce McKee"]  …Io… non ancora.
+[name="Portavoce McKee"]  E lei, padre? Dove si trova… adesso?
+[Character(name="avg_npc_212_1#6", focus=-1)]
+[name="Voce al telefono"]  …In Columbia.
+[Character(name="avg_npc_212_1#3")]
+[name="Portavoce McKee"]  …Quando tornerà in Kazimierz?
+[Character(name="avg_npc_212_1#3", focus=-1)]
+[name="Voce al telefono"]  Ehehe… Non è ancora il momento, McKee.
+[name="Voce al telefono"]  Quei miopi non se ne accorgono, ma è la Columbia il vero nemico che minaccia Kazimierz.
+[name="Voce al telefono"]  I nostri giornali non arrivano ancora nelle loro città, la nostra voce non raggiunge ancora le orecchie della gente di Columbia.
+[name="Voce al telefono"]  Crescono a una velocità spaventosa. Dobbiamo arginarli… e conquistare i loro mercati.
+[Character(name="avg_npc_211_1#3")]
+[name="Portavoce Malkiewicz"]  …
+[Character(name="avg_npc_211_1#3", focus=-1)]
+[name="Voce al telefono"]  La partita tra le nazioni è così affascinante, McKee.
+[name="Voce al telefono"]  Ma quei… nobili. Puah. Chiusi in sé stessi… Victoria, Ursus, nazioni così potenti eppure così ottuse da far pena…
+[name="Voce al telefono"]  Malkiewicz.
+[Character(name="avg_npc_211_1#3")]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Portavoce Malkiewicz"]  Sì!
+[Character(name="avg_npc_211_1#3", focus=-1)]
+[name="Voce al telefono"]  Sei disposto a dare tutto per la Camera di Commercio Generale?
+[Character(name="avg_npc_211_1#7")]
+[name="Portavoce Malkiewicz"]  …
+[Character(name="avg_npc_211_1#7", focus=-1)]
+[name="Voce al telefono"]  Sei un uomo capace, l'ho capito da poche righe dei tuoi rapporti.
+[name="Voce al telefono"]  O forse… provi ancora compassione per quei cavalieri?
+[Character(name="avg_npc_211_1#6")]
+[name="Portavoce Malkiewicz"]  …
+[Character(name="avg_npc_211_1#6", focus=-1)]
+[name="Voce al telefono"]  A quanto pare ho colto nel segno.
+[name="Voce al telefono"]  Figliolo, prova a pensare a una cosa.
+[name="Voce al telefono"]  Quando le navi da guerra veloci di Kazimierz saranno molte più di quelle di Ursus, quando la Columbia sarà invasa dalle carovane e dalle merci di Kazimierz, quando le fortezze di confine saranno il doppio di oggi—
+[name="Voce al telefono"]  La guerra esisterà ancora? Ursus sarà ancora una minaccia? Kazimierz sarà ancora debole?
+[name="Voce al telefono"]  No, naturalmente.
+[name="Voce al telefono"]  I veri tarli di Kazimierz sono i cavalieri. Nobiltà ottusa, gloria… Hmph.
+[name="Voce al telefono"]  Ho saputo cos'è successo al Major. Gli Adeptus Sprawiedliwi credono forse di averci fatto una bella figura?
+[name="Voce al telefono"]  Gloria e bella figura: diamogliene quanta ne vogliono.
+[name="Voce al telefono"]  Il tempo e il popolo stanno dalla nostra parte. Bastano un paio di tornei e la gente dimenticherà lo scossone del Cavaliere Radioso, per gettarsi nel prossimo giro di consumi e svaghi.
+[name="Voce al telefono"]  Per loro, “discutere su quale cavaliere sia il più forte” o “discutere se i prezzi dei gadget dei cavalieri siano giusti” conta più di tutto il marciume che ci lasciamo dietro.
+[name="Voce al telefono"]  La nazione sta dalla nostra parte. Kazimierz non può più fare a meno delle basi economiche che le fornisce la Camera di Commercio Generale. E quei patetici cavalieri da guerra… quanti di loro si sono già piegati a noi di loro spontanea volontà.
+[name="Voce al telefono"]  Malkiewicz.
+[name="Voce al telefono"]  Questa volta hai la possibilità di scegliere.
+[Character(name="avg_npc_211_1#5")]
+[name="Portavoce Malkiewicz"]  …Prima di rispondere, posso farle una domanda?
+[Character(name="avg_npc_211_1#5", focus=-1)]
+[name="Voce al telefono"]  Parla pure.
+[Character(name="avg_npc_211_1#5")]
+[name="Portavoce Malkiewicz"]  …Il signor Czarny… è stato esiliato solo perché non è riuscito a impedire al Cavaliere Radioso di irrompere nella gara… Secondo il mio metro di giudizio, non ha senso.
+[name="Portavoce Malkiewicz"]  Perché?
+[Character(name="avg_npc_211_1#5", focus=-1)]
+[name="Voce al telefono"]  Perché… Czarny, ah, la svolta del tuo destino, Malkiewicz. Devo ringraziare anche lui.
+[name="Voce al telefono"]  Ma se ti dicessi che la scomparsa di Czarny—non ha alcun legame diretto con il Cavaliere Radioso?
+[Character(name="avg_npc_211_1#3")]
+[name="Portavoce Malkiewicz"]  —
+[Character(name="avg_npc_211_1#3", focus=-1)]
+[name="Voce al telefono"]  Se ti dicessi che il suo esilio è dipeso soltanto da una serie di vecchie lotte di potere, e che hanno trovato il pretesto giusto per mandarlo via?
+[name="Voce al telefono"]  —Czarny è stato esiliato dai suoi avversari politici, che hanno colto l'occasione quando è venuta a galla una storia di tangenti di qualche anno fa.
+[name="Voce al telefono"]  Non c'entrava niente il Cavaliere Radioso… non c'entrava niente il tuo destino. Spesso la verità è proprio questa: la verità dei tempi moderni è un'indifferenza suprema.
+[Character(name="avg_npc_211_1#3")]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Portavoce Malkiewicz"]  …!
+[Character(name="avg_npc_211_1#3", focus=-1)]
+[name="Voce al telefono"]  Malkiewicz, vieni.
+[name="Voce al telefono"]  Diventeremo la voce di questa terra.
+[stopmusic(fadetime=1)]
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_23_G05",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[playsound(key="$d_gen_walk_n")]
+[character(name="char_204_platnm_1",fadetime=1.5)]
+[delay(time=2)]
+[name="Platinum"]  …Eh?
+[playMusic(intro="$path_intro", key="$path_loop", volume=0.4)]
+[Character(name="avg_npc_209_1", name2="char_204_platnm_1", focus=1)]
+[name="Roy"]  Che c'è, non ti piace il nostro nuovo negozio?
+[Character(name="avg_npc_209_1", name2="char_204_platnm_1", focus=2)]
+[name="Platinum"]  Negozio… Voi… avete aperto un negozio?
+[Character(name="avg_npc_208_1")]
+[name="Monique"]  …Sei cieca?
+[Character(name="avg_npc_209_1", name2="char_204_platnm_1#3", focus=2)]
+[name="Platinum"]  No… ma… un negozio di sapone per le mani?
+[Character(name="avg_npc_209_1", name2="char_204_platnm_1#3", focus=1)]
+[name="Roy"]  I prodotti per la casa “Origi-Cloud” sono il marchio più amato degli ultimi anni—
+[name="Roy"]  —e la società che ha lanciato il marchio “Origi-Cloud” ha “tre titolari”.
+[Character(name="avg_npc_209_1", name2="char_204_platnm_1#6", focus=2)]
+[name="Platinum"]  …
+[Character(name="avg_npc_209_1", name2="char_204_platnm_1#6", focus=1)]
+[name="Roy"]  Molto presto quei tre titolari entreranno a far parte della Camera di Commercio Generale.
+[Character(name="avg_npc_209_1", name2="char_204_platnm_1#2", focus=2)]
+[name="Platinum"]  …Voi…
+[Character(name="avg_npc_209_1#6", name2="char_204_platnm_1#2", focus=1)]
+[name="Roy"]  …Sì, solo per poter entrare tra loro.
+[name="Roy"]  Più retroscena conosci, più ti accorgi di dove va il futuro.
+[name="Roy"]  Mercenari e sicari prima o poi passeranno di moda: non ne serviranno così tanti, e in fondo un sicario non fa altro che togliere vite… loro, invece, possono prendersi intere nazioni.
+[name="Roy"]  È anche questa una scelta dei tempi, Platino.
+[Character(name="avg_npc_209_1#6", name2="char_204_platnm_1#2", focus=2)]
+[name="Platinum"]  …
+[Character(name="avg_npc_209_1", name2="char_204_platnm_1#2", focus=1)]
+[name="Roy"]  Ah, già: vieni a farci da ragazza alla reception. Ci manca proprio una commessa. E sei anche carina, non dovrebbero esserci problemi.
+[Character(name="avg_npc_208_1")]
+[name="Monique"]  …Tsk.
+[Character(name="avg_npc_209_1#6", name2="char_204_platnm_1", focus=1)]
+[name="Roy"]  A breve organizzeremo una missione dell'Unione dei Senza Armatura che ci farà sparire tutti e tre nel nulla. Poi troveremo il miglior chirurgo plastico, ci rifaremo la faccia e diventeremo dei venditori scrupolosi.
+[Character(name="avg_npc_209_1#6", name2="char_204_platnm_1#3", focus=2)]
+[name="Platinum"]  Quindi… mentre gli infetti provocavano il grande blackout, voi… avete fatto fuori tutti quelli che tenevano i contatti diretti tra il consiglio d'amministrazione e l'Unione…
+[Character(name="avg_npc_209_1", name2="char_204_platnm_1#3", focus=1)]
+[name="Roy"]  …Se è stato così semplice, è anche merito loro.
+[name="Roy"]  Nel consiglio d'amministrazione ci sono un sacco di lotte, alla luce del sole e sotto banco.
+[name="Roy"]  Chi può disporre dell'Unione dei Senza Armatura ha un vantaggio schiacciante—e nessun consigliere osa manovrarla apertamente, né lascia che lo facciano gli altri.
+[name="Roy"]  Ed è proprio per questo che, tenendosi a bada a vicenda, hanno perso il controllo sull'Unione.
+[name="Roy"]  Ahah, ti racconto una barzelletta: la gente di Kazimierz non sa più come si chiami né dove si trovi il capo dell'organizzazione di sicari che assolda.
+[Character(name="avg_npc_209_1", name2="char_204_platnm_1#3", focus=2)]
+[name="Platinum"]  …Il Ferro Nero… esiste davvero?
+[Character(name="avg_npc_209_1#2", name2="char_204_platnm_1#3", focus=1)]
+[name="Roy"]  …Chi lo sa.
+[name="Roy"]  Forse il Ferro Nero è una persona sola, forse sono due. Forse il Ferro Nero è solo una facciata, forse il Ferro Nero è il nome in codice di quando noi due Lapislazzuli agiamo insieme.
+[name="Roy"]  Ma può anche darsi che il Ferro Nero stamattina ti sia passato accanto per strada, che in questo momento sia seduto a una riunione del consiglio d'amministrazione, o in vacanza in una villa in Sami.
+[Character(name="avg_npc_209_1#6", name2="char_204_platnm_1#3", focus=1)]
+[name="Roy"]  Nessuno lo sa. Ed è per questo che fanno paura.
+[name="Roy"]  …Un'ultima cosa: in ogni caso tu saresti dovuta morire, come capro espiatorio.
+[Character(name="avg_npc_209_1", name2="char_204_platnm_1#3", focus=1)]
+[name="Roy"]  Ti terremo d'occhio. Anche tu sei una Senza Armatura: non vorrai metterti contro di noi, vero?
+[Character(name="avg_npc_209_1", name2="char_204_platnm_1#5", focus=2)]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Platinum"]  …
+[name="Platinum"]  (Devo… scappare…)
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Background(image="bg_nearllivingroom",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1.5)]
+[character(name="avg_1014_nearl2_1#1$1",fadetime=1.5)]
+[delay(time=1)]
+[name="Margaret"]  …Dottore, Amiya.
+[character(name="char_002_amiya_1")]
+[name="Amiya"]  Ah… signorina Nearl.
+[Character(name="avg_1014_nearl2_1#1$1")]
+[name="Margaret"]  Vi ho chiesto di venire qui apposta per…
+[Dialog]
+[Decision(options="Niente addii.;Ci rivedremo, vero?", values="1;2")]
+[Predicate(references="1;2")]
+[Dialog]
+[Character(name="char_002_amiya_1", name2="avg_1014_nearl2_1#3$1", focus=2)]
+[name="Margaret"]  Ah…
+[name="Margaret"]  …Sì.
+[name="Margaret"]  Se Rhodes Island mi chiamerà, verrò di sicuro al vostro fianco, Dottore, Amiya.
+[Character(name="char_002_amiya_1#2", name2="avg_1014_nearl2_1#3$1", focus=1)]
+[name="Amiya"]  …Sì!
+[Character(name="char_002_amiya_1#2", name2="avg_1014_nearl2_1#6$1", focus=2)]
+[name="Margaret"]  …Ho vagato lontano da casa per molti anni. Solo adesso ho il tempo… di voltarmi a guardare la mia terra.
+[Character(name="char_002_amiya_1#2", name2="avg_1014_nearl2_1#2$1", focus=2)]
+[name="Margaret"]  Forse dovrei andare a rendere omaggio alla tomba del nonno…
+[Dialog]
+[Character]
+[playsound(key="$d_gen_walk_n")]
+[Character(name="char_147_shining_1", name2="char_179_cgbird_1", focus=0, fadetime=1)]
+[delay(time=1.5)]
+[Character(name="char_147_shining_1", name2="char_179_cgbird_1", focus=1)]
+[name="Shining"]  Nearl.
+[Character(name="char_002_amiya_1#6")]
+[name="Amiya"]  Ah… Dottore, noi intanto andiamo.
+[Character(name="char_002_amiya_1#2", name2="avg_1014_nearl2_1#2$1", focus=1)]
+[name="Amiya"]  Signorina Nearl! Abbi cura di te!
+[Dialog]
+[Decision(options="Alla prossima.;Abbi cura di te.;Ci rivedremo presto.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[characteraction(name="left", type="move", xpos=-300, fadetime=2,block=false)]
+[character(name="char_empty",name2="avg_1014_nearl2_1#1$1",fadetime=0.5)]
+[delay(time=2)]
+[Character(name="avg_1014_nearl2_1#1$1")]
+[name="Margaret"]  …Sì, abbiate cura di voi.
+[Character(name="char_147_shining_1", name2="char_179_cgbird_1", focus=1)]
+[name="Shining"]  È ora di salutarci, Nearl.
+[Character(name="avg_1014_nearl2_1#1$1")]
+[name="Margaret"]  …Shining.
+[name="Margaret"]  Io, in realtà…
+[Character(name="char_147_shining_1", name2="char_179_cgbird_1", focus=1)]
+[name="Shining"]  No, so cosa vuoi dire.
+[name="Shining"]  A Londinium andremo noi, di persona. Proprio come tu sei tornata qui.
+[name="Shining"]  Quei peccati… quel passato, li recideremo con le nostre mani.
+[Character(name="char_147_shining_1", name2="char_179_cgbird_1", focus=2)]
+[name="Nightingale"]  …Shining?
+[Character(name="char_147_shining_1", name2="char_179_cgbird_1", focus=1)]
+[name="Shining"]  Liz… forse, a un certo punto, arriverai a odiarmi.
+[name="Shining"]  Ma credimi, sarò sempre al tuo fianco.
+[Character(name="char_147_shining_1", name2="char_179_cgbird_1", focus=2)]
+[name="Nightingale"]  Io… come potrei mai odiarti?
+[Character(name="char_147_shining_1", name2="char_179_cgbird_1", focus=1)]
+[name="Shining"]  …
+[Character(name="avg_1014_nearl2_1#6$1")]
+[name="Margaret"]  Se allora avrai bisogno di me—
+[name="Margaret"]  Vi giuro—
+[name="Margaret"]  —che il Cavaliere Radioso, Margaret Nearl, combatterà per voi.
+[Dialog]
+[Character]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2.5, block=true)]
+[delay(time=1)]
+[Background(image="bg_23_G07",screenadapt="coverall")]
+[Delay(time=2)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=3, block=true)]
+[Subtitle(text="Le luci di Kawalerielki tornano a splendere, e il palazzo della Camera è illuminato a giorno.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Come la risposta che l'umanità ha spalmato sulla città.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Il sipario della notte comincia lentamente ad alzarsi.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="E la civiltà continua a prosperare.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[subtitle]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[delay(time=1)]
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[Background(image="bg_county_1",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+Tre giorni dopo, un villaggio fuori dal Territorio dei Gran Cavalieri
+[dialog]
+[character(name="avg_npc_122#7",fadetime=1.5)]
+[delay(time=1)]
+[name="Sona"]  …È qui?
+[Character(name="avg_npc_122#7", name2="avg_npc_213_1", focus=2)]
+[name="Toland"]  È un paesino niente male, vero?
+[Character(name="avg_npc_122#7", name2="avg_npc_213_1", focus=1)]
+[name="Sona"]  State sempre in posti come questo?
+[Character(name="avg_npc_122#7", name2="avg_npc_213_1", focus=2)]
+[name="Toland"]  All'inizio, i posti in cui stavo erano poco più che covi di ladri. Anche se avevo occhi e orecchie in tutte le città dei dintorni, al massimo mi muovevo nel mercato nero e nel sottobosco.
+[name="Toland"]  Ma poi… ho incontrato delle persone. Mi hanno fatto cambiare idea.
+[name="Toland"]  Vengo al punto: più tardi abbiamo combattuto contro i Martelli Arrugginiti. Li conosci? Un branco di pazzi…
+[name="Toland"]  In tanti credono che i Martelli Arrugginiti siano solo una banda di predoni, e invece no: in quella battaglia ho visto perfino dei ragazzini, degli adolescenti, con un tubo di ferro in mano.
+[name="Toland"]  Roba da matti, no?
+[Character(name="avg_npc_122#5", name2="avg_npc_213_1", focus=1)]
+[name="Sona"]  Oh… fa paura.
+[Character(name="avg_npc_122#5", name2="avg_npc_213_1#4", focus=2)]
+[name="Toland"]  …Ed è proprio questo che li rende spaventosi.
+[name="Toland"]  I Martelli Arrugginiti non sono nati per opporsi alla civiltà. Sono nati proprio dal progresso della civiltà.
+[name="Toland"]  Non aspettarti che abbiano davvero una via d'uscita o uno scopo: considerarli un gruppo razionale è già un errore in partenza—
+[name="Toland"]  Sono solo gli orfani della civiltà. Nascono quando la civiltà avanza ma non riesce a prendersi cura di tutti.
+[name="Toland"]  Senza casa, senza un posto dove andare, sopravvivono in terre selvagge e aride disseminate di Originium. Sono loro la Catastrofe.
+[name="Toland"]  Grazie a loro ci siamo uniti, e ci siamo anche resi conto di alcune cose…
+[name="Toland"]  Non vogliamo diventare pazzi come loro.
+[Character(name="avg_npc_122#7", name2="avg_npc_213_1#4", focus=1)]
+[name="Sona"]  …E quindi? Cosa dobbiamo fare?
+[Character(name="avg_npc_122#7", name2="avg_npc_213_1", focus=2)]
+[name="Toland"]  Voglio farti conoscere delle persone.
+[Character(name="avg_npc_122#7", name2="avg_npc_213_1", focus=1)]
+[name="Sona"]  Che persone?
+[Character(name="avg_npc_122#7", name2="avg_npc_213_1", focus=2)]
+[name="Toland"]  Qualche infetto.
+[Character(name="avg_npc_122#7", name2="avg_npc_213_1", focus=1)]
+[name="Sona"]  Infetti?
+[Character(name="avg_npc_122#7", name2="avg_npc_213_1", focus=2)]
+[name="Toland"]  Qualche contadino, qualche cavaliere.
+[Character(name="avg_npc_122#7", name2="avg_npc_213_1", focus=1)]
+[name="Sona"]  Che miscuglio, eh.
+[Character(name="avg_npc_122#7", name2="avg_npc_213_1", focus=2)]
+[name="Toland"]  Qualche operaio, qualche cacciatore di taglie.
+[name="Toland"]  Qualche capovillaggio che non riesce più a tirare avanti, qualche nobile allo stremo.
+[name="Toland"]  Qualche studente universitario, qualche analfabeta.
+[name="Toland"]  Qualcuno che cerca di cambiare Kazimierz. Qualcuno che Kazimierz ha cambiato.
+[Character(name="avg_npc_122#6", name2="avg_npc_213_1", focus=1)]
+[name="Sona"]  …
+[Character(name="avg_npc_122#6", name2="avg_npc_213_1", focus=2)]
+[name="Toland"]  Non fare quella faccia sorpresa: le vere sorprese cominciano adesso.
+[name="Toland"]  Sona, una volta mi hai chiesto che senso abbia sconfiggere la Camera di Commercio Generale, che senso abbiano i cavalieri.
+[name="Toland"]  Allora ti faccio io una domanda: prima che i mercanti prendessero il potere, prima che Kazimierz finisse stretta nel pugno della Camera di Commercio Generale—
+[name="Toland"]  —chi sfruttava i poveri e opprimeva la gente? Chi impiccava gli infetti, nascondendosi nelle torri costruite dal potere?
+[name="Toland"]  I cavalieri.
+[Character(name="avg_npc_122#7", name2="avg_npc_213_1", focus=1)]
+[name="Sona"]  …
+[Character(name="avg_npc_122#7", name2="avg_npc_213_1", focus=2)]
+[name="Toland"]  Non esiste che, solo perché sorge un nuovo male, dobbiamo rimettere in piedi il cattivo di prima. A che pro? Tanto a rimetterci siamo sempre noi.
+[name="Toland"]  Però, a dirla tutta, anche se il nome stesso della Camera di Commercio Generale puzza di marcio da ogni lettera… una cosa buona ce l'ha, ogni tanto.
+[name="Toland"]  Le persone dimenticate dalla città dovrebbero unirsi.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[PlaySound(key="$dooropenquite", volume=0.6)]
+[delay(time=1)]
+[Character(name="avg_npc_003",fadetime=1.5)]
+[delay(time=2)]
+[name="Ragazza sciupata"]  …Toland, lei sarebbe…
+[Character(name="avg_npc_122", name2="avg_npc_213_1", focus=2)]
+[name="Toland"]  Una cavaliera infetta del Territorio dei Gran Cavalieri. Abbiamo stretto un accordo di collaborazione.
+[name="Toland"]  Gli altri ci sono tutti?
+[Character(name="avg_npc_003")]
+[name="Ragazza sciupata"]  Sì, sono tutti dentro…
+[Character(name="avg_npc_122", name2="avg_npc_213_1#6", focus=2)]
+[name="Toland"]  Bene, entra anche tu, Clore…
+[name="Toland"]  Ormai è giorno.
+[Dialog]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[Image]

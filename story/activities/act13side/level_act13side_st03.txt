@@ -1,0 +1,946 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 卡西米尔 纯剧情3
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_black",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[playMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.4)]
+Confermato: Kawalerielki è in stato di emergenza.
+Codice del segnale corretto, confermato. Codice identificativo dell'unità corretto, confermato.
+A tutta la squadra, ascoltate i miei ordini.
+Via i travestimenti. Entriamo in città.
+[dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background(image="bg_23_G09",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="avg_237_gravel_1")]
+[name="Gravel"]  …Ci vorrà ancora un po' prima che la corrente torni del tutto.
+[name="Gravel"]  Gli operatori di Rhodes Island sono già tornati nelle loro stanze a riposare, come indicato. Se volete controllare di persona…
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  …Dottore, vorrei andare a vedere come stanno tutti.
+[name="Amiya"]  È successo tutto all'improvviso, forse qualche operatore non ha ben chiaro cosa stia succedendo. E con le proteste contro gli infetti di questi giorni, la tensione si è accumulata parecchio.
+[dialog]
+[Decision(options="Allora conto su di te, Amiya.;……;Sicura di non aver bisogno di una mano?",values="1;2;3")]
+[Predicate(references="1")]
+[Character(name="char_002_amiya_1#6")]
+[name="Amiya"]  Ah, non preoccuparti, Dottore.
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]  In questi giorni hai dovuto occuparti tu di tutte quelle trattative d'affari e di quegli impegni mondani… a dire il vero mi sento un po' in colpa.
+[Character(name="char_002_amiya_1#3")]
+[name="Amiya"]  Approfittane per riposarti un po'.
+[Predicate(references="2")]
+[Character(name="char_002_amiya_1#3")]
+[name="Amiya"]  …Ahah, devi essere proprio a pezzi, Dottore.
+[name="Amiya"]  Del resto è da ieri che non fai che parlare con quegli imprenditori. Ti sarà andata via la voce, no?
+[Predicate(references="3")]
+[Character(name="char_002_amiya_1#3")]
+[name="Amiya"]  Non preoccuparti, c'è la signorina Hibiscus, non dovrebbe andare storto niente.
+[name="Amiya"]  Vado solo a controllare come stanno tutti, torno subito.
+[Predicate(references="1;2;3")]
+[Character(name="avg_237_gravel_1", name2="char_002_amiya_1", focus=1)]
+[name="Gravel"]  Non si preoccupi, signorina Amiya. Mentre lei non c'è, mi prenderò io cura del Dottore.
+[Character(name="avg_237_gravel_1", name2="char_002_amiya_1#2", focus=2)]
+[name="Amiya"]  Ah… sì.
+[Character(name="avg_237_gravel_1", name2="char_002_amiya_1#3", focus=2)]
+[name="Amiya"]  Allora io scendo.
+[dialog]
+[PlaySound(key="$d_gen_walk_n", volume=0.6)]
+[characteraction(name="right", type="move", xpos=300, fadetime=2,block=false)]
+[character(name="avg_237_gravel_1",name2="char_empty",fadetime=0.5)]
+[delay(time=2)]
+[Character(name="avg_237_gravel_1")]
+[name="Gravel"]  …Dr. {@nickname}.
+[name="Gravel"]  Ultimamente la Camera di Commercio Generale si sta muovendo in un modo che potrebbe danneggiare Rhodes Island.
+[name="Gravel"]  E con questo blackout, temo che la prossima mossa sarà un complotto ancora più sfacciato.
+[name="Gravel"]  In questi giorni… la prego, non si allontani mai dalla mia vista. Certo, se fosse lei a voler restare al mio fianco di sua spontanea volontà, sarebbe ancora meglio.
+[dialog]
+[Decision(options="Le va di uscire a fare un giro?",values="1")]
+[Predicate(references="1")]
+[Character(name="avg_237_gravel_1#3")]
+[name="Gravel"]  …Ihihi, tutta questa galanteria all'improvviso… mi ha quasi colta alla sprovvista.
+[name="Gravel"]  Cosa c'è? È successo qualcosa di bello?
+[dialog]
+[Decision(options="Signorina Gravel, che cosa pensa della Camera di Commercio Generale?",values="1")]
+[Predicate(references="1")]
+[Character(name="avg_237_gravel_1#4")]
+[name="Gravel"]  …Non mi aveva già fatto una domanda simile? Cosa c'è, vuole sentire ancora un po' la mia voce? Faccia pure.
+[Character(name="avg_237_gravel_1#2")]
+[name="Gravel"]  Sono i tarli di Kazimierz.
+[name="Gravel"]  I mercanti si alleano, corrompono i cavalieri e le città, e alla fine ottengono quello che vogliono.
+[dialog]
+[Decision(options="No.",values="1")]
+[Predicate(references="1")]
+[Decision(options="La Camera di Commercio Generale, come dice il nome stesso, è solo un posto dove ci si “riunisce”.",values="1")]
+[Predicate(references="1")]
+[Decision(options="È l'interesse a tenerli legati, quindi si possono dividere eccome.",values="1")]
+[Predicate(references="1")]
+[Decision(options="È solo lo scontro con i cavalieri a farli sembrare un blocco unico.",values="1")]
+[Predicate(references="1")]
+[Character(name="avg_237_gravel_1#4")]
+[name="Gravel"]  …
+[name="Gravel"]  …Che cosa ha fatto?
+[dialog]
+[Decision(options="I membri del consiglio direttivo della Camera di Commercio Generale sono, grosso modo, di quattro tipi.",values="1")]
+[Predicate(references="1")]
+[Character(name="avg_237_gravel_1")]
+[name="Gravel"]  Ihi… Sono tutta orecchi.
+[dialog]
+[Decision(options="I radicali, impazienti di far avanzare i tempi e di abolire la classe dei cavalieri.",values="1")]
+[Predicate(references="1")]
+[Decision(options="I moderati, tradizionalisti ma solidi, che avanzano un passo alla volta.",values="1")]
+[Predicate(references="1")]
+[Decision(options="Gli opportunisti, senza alcuna posizione, che accorrono ovunque ci sia da guadagnare.",values="1")]
+[Predicate(references="1")]
+[Character(name="avg_237_gravel_1#4")]
+[name="Gravel"]  …E l'ultimo tipo?
+[dialog]
+[Decision(options="Per la Rhodes Island di oggi, è ancora troppo presto.",values="1")]
+[Predicate(references="1")]
+[Decision(options="Avvicinarli alla leggera sarebbe pericoloso.",values="1")]
+[Predicate(references="1")]
+[Character(name="avg_237_gravel_1#4")]
+[name="Gravel"]  …Vuol dire che dentro la Camera ci sono delle divisioni? E che lei… le ha già individuate?
+[dialog]
+[Decision(options="Divisioni è una parola grossa.;Tra loro una vera “unità” non può proprio esistere.;Arrivano tutti per il profitto, e per il profitto se ne vanno.",values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Character(name="avg_237_gravel_1#5")]
+[name="Gravel"]  …Ma lei è qui da pochissimo, e ha conosciuto solo una parte dei membri del consiglio direttivo tramite i contatti di un portavoce…
+[name="Gravel"]  Come può affermarlo con tanta sicurezza? Se sbagliasse a scegliere di chi fidarsi, le conseguenze andrebbero ben oltre ciò che gli Adeptus Sprawiedliwi possono sostenere…
+[dialog]
+[Decision(options="Rhodes Island non ha mai pensato di raggiungere i propri scopi contando sul sacrificio degli altri.;Non penserà davvero che abbia partecipato a quei ricevimenti senza mettere in conto qualche sacrificio?",values="1;2")]
+[Predicate(references="1;2")]
+[Character(name="avg_237_gravel_1")]
+[name="Gravel"]  …No.
+[Character(name="avg_237_gravel_1#6")]
+[name="Gravel"]  Certo che no.
+[stopmusic(fadetime=1.5)]
+[dialog]
+[character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background(image="bg_23_G04",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[playMusic(intro="$normal01_intro", key="$normal01_loop", volume=0.4)]
+[PlaySound(key="$fightgeneral")] 
+[CameraShake(duration=0.2, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[PlaySound(key="$fightgeneral")] 
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[PlaySound(key="$swordtsing3", volume=0.9)]
+[Blocker(a=0, fadetime=1.5, block=false)]
+[CameraShake(duration=0.5, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[PlaySound(key="$e_skill_skulsrsword", volume=0.9)]
+[Blocker(a=0, fadetime=1.5, block=false)]
+[CameraShake(duration=0.5, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[PlaySound(key="$fightgeneral")] 
+[CameraShake(duration=0.2, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[PlaySound(key="$e_skill_skulsrsword", volume=0.9)]
+[Blocker(a=0, fadetime=1.5, block=false)]
+[CameraShake(duration=0.5, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Character(name="avg_npc_209_1")]
+[name="Roy"]  Avete ancora tempo da perdere?
+[name="Roy"]  Il mandato di cattura contro gli infetti è già stato emesso. Quando gli effetti della Grande Separazione saranno passati, non avrete più vie di fuga.
+[Character(name="avg_npc_209_1#2")]
+[name="Roy"]  Ah, a proposito: si chiama “Grande Separazione” perché, quando manca l'energia del nucleo, le piattaforme della città vanno brevemente alla deriva…
+[Character(name="avg_npc_209_1#6")]
+[name="Roy"]  In questo momento i collegamenti tra le piattaforme attorno alla Camera sono tutti interrotti. Non potete scappare.
+[dialog]
+[character]
+[Character(name="avg_npc_123#6",name2="avg_npc_122#8",fadetime=1,block=true)]
+[delay(time=1)]
+[Character(name="avg_npc_123#6",name2="avg_npc_122#8",focus=1)]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Greynuty"]  …Ngh… maledizione…
+[Character(name="avg_npc_123#6",name2="avg_npc_122#8",focus=2)]
+[name="Sona"]  …Non mi sembra un avversario da battere a viso aperto.
+[Character(name="avg_npc_209_1")]
+[name="Roy"]  Grazie per aver finalmente capito quello che avresti dovuto capire da un pezzo. Allora te lo chiedo di nuovo: me la consegni, quella roba? In cambio posso lasciarvi andare.
+[Character(name="avg_npc_122#8")]
+[name="Sona"]  Ehi, da quando l'Unione dei Senza Armatura è così generosa?
+[Character(name="avg_npc_209_1#2")]
+[name="Roy"]  …Questione di umore, immagino. Dopo una lunga… lotta, finalmente vedo uno spiraglio di luce.
+[name="Roy"]  Dalle rovine di Bolívar alle pianure di Kazimierz, e alla fine fin qui.
+[name="Roy"]  Nessuna persona normale trova piacevole uccidere. Solo quegli idioti cresciuti nella bambagia si divertono a guardare gli altri sanguinare.
+[Character(name="avg_npc_209_1")]
+[name="Roy"]  Adesso tu puoi salvarmi, infetta, e io posso aiutarti a distruggere l'Unione dei Senza Armatura.
+[Character(name="avg_npc_122#2")]
+[delay(time=0.2)]
+[name="Sona"]  …Mi dispiace, ma anche se dicessi la verità, non ho intenzione di consegnarti questa roba.
+[Character(name="avg_npc_209_1#3")]
+[name="Roy"]  Perché?
+[Character(name="avg_npc_122#8")]
+[name="Sona"]  Siamo stanchi di vivere manovrati dagli altri, Unione dei Senza Armatura.
+[Character(name="avg_npc_123#6",name2="avg_npc_122#8",focus=2)]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Sona"]  Ashley!
+[Character(name="avg_npc_123#6")]
+[name="Greynuty"]  Ricevuto, assaggia un po' questa cannonata!
+[Character(name="avg_npc_209_1#5")]
+[name="Roy"]  —Ngh.
+[dialog]
+[character]
+[CameraShake(duration=1, xstrength=8, ystrength=6, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$d_sp_ballista")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.25, block=true)]
+[delay(time=0.5)]
+[Character(name="avg_npc_209_1#5")]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Roy"]  Coff coff… coff coff… ma che diavolo…
+[Character(name="avg_npc_123#6",name2="avg_npc_122#8",focus=2)]
+[name="Sona"]  Scappa, Ashley!
+[Character(name="avg_npc_123#6",name2="avg_npc_122#8",focus=1)]
+[name="Greynuty"]  Lo so!
+[dialog]
+[PlaySound(key="$rungeneral", volume=1)]
+[characteraction(name="left", type="move", xpos=-300, fadetime=0.8,block=false)]
+[characteraction(name="right", type="move", xpos=300, fadetime=0.8,block=false)]
+[character(name="char_empty",name2="char_empty",fadetime=0.5)]
+[delay(time=2)]
+[Character(name="avg_npc_209_1#5")]
+[name="Roy"]  …A correre all'impazzata nelle strutture della città, attenta a non scivolare nei motori: finiresti macinata.
+[name="Roy"]  Non mi scappi—
+[Character(name="avg_npc_209_1#3")]
+[name="Roy"]  —Ngh.
+[dialog]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$e_atk_arrow_h")]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0.25, block=true)]
+[CameraShake(duration=0.6, xstrength=5, ystrength=8, vibrato=30, randomness=90, block=true)]
+[Character(name="avg_npc_122#6")]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Sona"]  …!?
+[Character(name="avg_npc_123#6",name2="avg_npc_122#8",focus=2)]
+[name="Sona"]  Ashley! Attenta!
+[Character(name="avg_npc_123#6",name2="avg_npc_122#8",focus=1)]
+[name="Greynuty"]  —
+[dialog]
+[Character]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1.5, block=true)]
+[Background]
+[Image(image="23_I12", x=-120, y=-50, xScale=1.15, yScale=1.15, fadetime=0)]
+[ImageTween(xFrom=-120, yFrom=-50, xTo=0, yTo=0, xScaleFrom=1.15, yScaleFrom=1.15, xScaleTo=0.85, yScaleTo=0.85, duration=15, block=false)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$e_atk_arrow_h")]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0.25, block=true)]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, fadetime=0.5, block=true)]
+[PlaySound(key="$bodyfalldown3",volume=0.3)]
+Una freccia azzurra trapassa l'armatura del Cavaliere Flametail.
+Sona prova a pararla, ma la violenza dell'impatto le fa perdere il controllo del suo corpo minuto.
+Si dibatte a mezz'aria, scagliata verso la fenditura tra le piattaforme della città.
+[dialog]
+[name="Greynuty"]  Sona—!
+[delay(time=2)]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[image]
+[Background(image="bg_23_G04",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="avg_npc_209_1#2")]
+[name="Roy"]  (…Un po' storto. Ho avuto un attimo di buio davanti agli occhi…)
+[Character(name="avg_npc_209_1#5")]
+[name="Roy"]  (Un'illusione dovuta alla stanchezza…? No, qualcosa mi ha davvero disturbato…)
+[Character(name="avg_npc_123#6")]
+[CameraShake(duration=0.8, xstrength=50, ystrength=50, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Greynuty"]  —Roy—!
+[delay(time=0.5)]
+[Character(name="avg_npc_209_1#5")]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Roy"]  …!
+[dialog]
+[Character(name="avg_npc_123#6")]
+[PlaySound(key="$fightgeneral")] 
+[CameraShake(duration=0.2, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[PlaySound(key="$fightgeneral")] 
+[CameraShake(duration=0.2, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[PlaySound(key="$swordtsing3")] 
+[CameraShake(duration=0.5, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[PlaySound(key="$fightgeneral")] 
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Character(name="avg_npc_209_1#5")]
+[name="Roy"]  Hai perso la testa?
+[dialog]
+[Character(name="avg_npc_123#6",name2="avg_npc_209_1#5",focus=0)]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[PlaySound(key="$e_skill_skulsrsword", volume=0.9)]
+[Blocker(a=0, fadetime=1.5, block=false)]
+[CameraShake(duration=0.2, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[PlaySound(key="$e_skill_skulsrsword", volume=0.9)]
+[Blocker(a=0, fadetime=1.5, block=false)]
+[CameraShake(duration=0.4, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[CameraShake(duration=1, xstrength=8, ystrength=6, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_sp_ballista")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.25, block=true)]
+[Character(name="avg_npc_209_1#5")]
+[name="Roy"]  Tsk tsk tsk, sparare da così vicino… vuoi morire insieme a me?
+[Character(name="avg_npc_123#6")]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Greynuty"]  Tu… hai osato… fare questo a Sona…!
+[Character(name="avg_npc_209_1")]
+[name="Roy"]  …È stata un po' un'imprudenza, lo ammetto.
+[Character(name="avg_npc_209_1#5")]
+[name="Roy"]  Non ho ancora verificato se quel chip sia stato distrutto davvero. È rischioso, e non ho nessuna voglia di prendermene la responsabilità.
+[Character(name="avg_npc_123#6")]
+[name="Greynuty"]  Basta chiacchiere!
+[dialog]
+[character]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[PlaySound(key="$e_skill_skulsrsword", volume=0.9)]
+[Blocker(a=0, fadetime=1.5, block=false)]
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[PlaySound(key="$fightgeneral")] 
+[CameraShake(duration=0.2, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[CameraShake(duration=1, xstrength=8, ystrength=6, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_sp_ballista")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.25, block=true)]
+[delay(time=0.5)]
+[Character(name="avg_npc_209_1#5")]
+[name="Roy"]  (Che faccio? Faccio fuori in fretta Ashlock e cerco un modo per scendere a controllare il cadavere?)
+[Character(name="avg_npc_209_1#2")]
+[name="Roy"]  (No, è troppo pericoloso. E poi la corrente sta per tornare, non ho nessuna voglia di finire schiacciato tra due lastre d'acciaio.)
+[Character(name="avg_npc_123#6")]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Greynuty"]  Me la pagherai col sangue—!!
+[Character(name="avg_npc_209_1")]
+[name="Roy"]  Tutta dritta, senza finte… Da quando hai perso la ragione, leggerti è un gioco da ragazzi—
+[Character(name="avg_npc_123#6")]
+[name="Greynuty"]  —Ah, sì?
+[Character(name="avg_npc_209_1#5")]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Roy"]  !?
+[dialog]
+[CameraShake(duration=1, xstrength=8, ystrength=6, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.7, r=51, g=51, b=51, fadetime=0.5, block=true)]
+[PlaySound(key="$d_sp_ballista")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.25, block=true)]
+[Character(fadetime=0.6,block=true)]
+[delay(time=1.5)]
+[Character(name="avg_npc_209_1#5")]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Roy"]  Ngh, sono stato io a farmi cogliere impreparato?
+[dialog]
+[Character(name="avg_npc_209_1#3")]
+[delay(time=0.5)]
+[Character(name="avg_npc_209_1#2")]
+[name="Roy"]  …È scappata?
+[name="Roy"]  Allora tutta quella rabbia era una finta…?
+[stopmusic(fadetime=1.5)]
+[Dialog]
+[character]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_black",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[playMusic(intro="$plot_intro", key="$plot_loop", volume=0.4)]
+…Diventare un cavaliere per gli infetti.
+Combattere fino alla morte per gli infetti.
+È un onore per me.
+Un onore… morire per una causa gloriosa.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_23_G04",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="avg_npc_122#3",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Sona"]  …Mi sarebbe piaciuto dirlo con tutta la solennità del caso, ma… che sta succedendo?
+[Character(name="avg_npc_122#3",name2="avg_npc_215_1#5",focus=2)]
+[name="Cavaliere della Candela"]  Roy è ancora qui intorno, si accorgerà di sicuro delle mie Arti. Non possiamo trattenerci.
+[name="Cavaliere della Candela"]  Avvisa la tua compagna e dille di scappare. Se serve, la aiuterò io senza farmi vedere.
+[Character(name="avg_npc_122")]
+[playsound(key="$d_gen_transmissionget", volume=0.6)]
+[name="Sona"]  …Ehi, Ashley, sto bene.
+[name="Sona"]  Non farglielo capire e trova il modo di scappare. Mentre paravo la freccia per te ti ho infilato il chip in tasca, controlla.
+[name="Sona"]  Non serve che rispondi. Ci vediamo dopo.
+[playsound(key="$transmission", volume=0.6)]
+[dialog]
+[delay(time=0.5)]
+[Character(name="avg_npc_122#7",name2="avg_npc_215_1#5",focus=1)]
+[name="Sona"]  …Mi hai presa tu? Come hai fatto?
+[Character(name="avg_npc_122#7",name2="avg_npc_215_1#1",focus=2)]
+[name="Cavaliere della Candela"]  Le Arti si possono usare in mille modi. Chi in Leithanien studia con impegno, qualunque sia la natura delle sue Arti, riesce quasi sempre a padroneggiarne le forme di base.
+[Character(name="avg_npc_122#5",name2="avg_npc_215_1#1",focus=1)]
+[name="Sona"]  …Tu sei il Cavaliere della Candela, giusto?
+[name="Sona"]  Perché una Gran Cavaliere come te dovrebbe salvarmi… salvare un'infetta?
+[Character(name="avg_npc_122#5",name2="avg_npc_215_1#1",focus=2)]
+[name="Cavaliere della Candela"]  C'è una persona che vuole vederti.
+[Character(name="avg_npc_122#6",name2="avg_npc_215_1#1",focus=1)]
+[name="Sona"]  Chi?
+[Character(name="avg_npc_122#6",name2="avg_npc_215_1#1",focus=2)]
+[name="Cavaliere della Candela"]  Non posso ancora dirtelo.
+[Character(name="avg_npc_122#3",name2="avg_npc_215_1#1",focus=1)]
+[name="Sona"]  Ah… lo sai anche tu cosa stiamo combinando: paralizzare la città, attaccare la Camera… Non ho mica tempo per le gite fuori porta, eh?
+[Character(name="avg_npc_122#3",name2="avg_npc_215_1#2",focus=2)]
+[name="Cavaliere della Candela"]  …È comprensibile che tu non ti fidi di me.
+[Character(name="avg_npc_122#5",name2="avg_npc_215_1#2",focus=1)]
+[name="Sona"]  No, io mi fido di te.
+[name="Sona"]  Con certe persone basta uno sguardo: negli occhi gli leggi quello che pensano.
+[Character(name="avg_npc_122",name2="avg_npc_215_1#2",focus=1)]
+[name="Sona"]  Certo, non è un trucco infallibile, ma la situazione è urgente, no?
+[Dialog]
+[character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background(image="bg_23_G06",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="avg_npc_222")]
+[name="Dipendente di un'azienda"]  Sigh, ma guarda cosa mi doveva capitare… strade bloccate, nemmeno un taxi… anche stanotte non si torna a casa?
+[name="Dipendente di un'azienda"]  Maledetto caporeparto, “il report andava finito ieri”… col cavolo che si finisce in un giorno…
+[dialog]
+[character]
+[CameraShake(duration=1, xstrength=8, ystrength=6, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$d_sp_ballista")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.25, block=true)]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[PlaySound(key="$e_skill_skulsrsword", volume=0.9)]
+[Blocker(a=0, fadetime=1.5, block=false)]
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[PlaySound(key="$e_skill_skulsrsword", volume=0.9)]
+[Blocker(a=0, fadetime=1.5, block=false)]
+[CameraShake(duration=0.2, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Character(name="avg_npc_222")]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Dipendente di un'azienda"]  Uaaah, c-cosa succede!??
+[dialog]
+[character]
+[Character(name="avg_npc_208_1", name2="avg_npc_213_1",fadetime=1,block=true)]
+[delay(time=1)]
+[Character(name="avg_npc_208_1#5")]
+[name="Monique"]  Spostati, o trapasso anche te.
+[Character(name="avg_npc_222")]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Dipendente di un'azienda"]  Iiih— N-no, no, mi sposto subito—
+[Character(name="avg_npc_222",name2="avg_npc_213_1#3",focus=2)]
+[name="Toland"]  Non muoverti, ragazzo. Non vorrai mica che la testa ti voli via, eh?
+[Character(name="avg_npc_222",name2="avg_npc_213_1#3",focus=1)]
+[CameraShake(duration=0.3, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Dipendente di un'azienda"]  M-ma lei mi ha detto di spostarmi—
+[Character(name="avg_npc_222",name2="avg_npc_213_1",focus=2)]
+[name="Toland"]  Ti fideresti di una che non fa che dire che ti ammazza?
+[Character(name="avg_npc_222",name2="avg_npc_213_1",focus=1)]
+[name="Dipendente di un'azienda"]  Io— io—
+[Character(name="avg_npc_208_1#4")]
+[name="Monique"]  Toland, nasconderti dietro un civile non è un po' troppo meschino?
+[Character(name="avg_npc_222")]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Dipendente di un'azienda"]  Aaah—
+[Character(name="avg_npc_213_1")]
+[name="Toland"]  Non hai tutti i torti. Conto fino a tre?
+[dialog]
+[Character(name="avg_npc_222")]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Dipendente di un'azienda"]  V-vi prego, lasciatemi stare, lasciatemi stare!
+[Character(name="avg_npc_213_1")]
+[name="Toland"]  Uno.
+[Character(name="avg_npc_222")]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Dipendente di un'azienda"]  Iiiih—
+[Character(name="avg_npc_213_1")]
+[name="Toland"]  Due.
+[dialog]
+[character]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Character(name="avg_npc_208_1#2")]
+[name="Monique"]  …
+[Character(name="avg_npc_213_1")]
+[name="Toland"]  Tre!
+[Dialog]
+[Character(name="avg_npc_222")]
+[delay(time=1)]
+[PlaySound(key="$rungeneral", volume=0.6)]
+[Character(fadetime=0.8,block=true)]
+[Delay(time=1.5)]
+[Character(name="avg_npc_208_1#5", name2="avg_npc_213_1#5")]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[PlaySound(key="$e_skill_skulsrsword", volume=0.9)]
+[Blocker(a=0, fadetime=1.5, block=false)]
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[PlaySound(key="$e_skill_skulsrsword", volume=0.9)]
+[Blocker(a=0, fadetime=1.5, block=false)]
+[CameraShake(duration=0.2, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$e_atk_arrow_h")]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0.25, block=true)]
+[CameraShake(duration=0.6, xstrength=5, ystrength=8, vibrato=30, randomness=90, block=true)]
+[Character(name="avg_npc_222",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Dipendente di un'azienda"]  Due pazzi, sono due pazzi—
+[name="Dipendente di un'azienda"]  Dove porta questa strada— aspetta, quello è—
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Dipendente di un'azienda"]  Signor cavaliere! Nobile cavaliere!
+[name="Dipendente di un'azienda"]  Lavoro alla Rose Paper Union, mi aiuti! Ci conosce, vero? Parlerò di lei alla redazione! Laggiù ci sono due criminali—
+[dialog]
+[character]
+[Character(name="avg_npc_225",fadetime=1,block=true)]
+[PlaySound(key="$d_gen_walk_n", volume=0.6)]
+[delay(time=1)]
+[name="Cavaliere Scacciaincubi"]  …
+[Character(name="avg_npc_222")]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Dipendente di un'azienda"]  —Iiih—
+[Character(name="avg_npc_225")]
+[name="Cavaliere Scacciaincubi"]  …
+[PlaySound(key="$d_gen_walk_n", volume=0.6)]
+[Dialog]
+[character]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_23_G06",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="avg_npc_208_1", name2="avg_npc_213_1#5",focus=2)]
+[name="Toland"]  …Ma le tue frecce non finiscono mai?
+[Character(name="avg_npc_208_1", name2="avg_npc_213_1#5",focus=1)]
+[name="Monique"]  Tsk, è la prima volta che una preda mi sfugge per diversi minuti… Notevole, Toland Cash.
+[name="Monique"]  Il tuo scopo è trattenermi qui?
+[Character(name="avg_npc_208_1", name2="avg_npc_213_1",focus=2)]
+[name="Toland"]  Eh eh… E il tuo? Giocare con me?
+[Character(name="avg_npc_208_1", name2="avg_npc_213_1",focus=1)]
+[name="Monique"]  No. La tua testa vale parecchio, e a noi i soldi servono sempre.
+[Character(name="avg_npc_208_1", name2="avg_npc_213_1",focus=2)]
+[name="Toland"]  Oh? Hai a casa un fratellino gravemente malato? O un vecchio padre da mantenere?
+[Character(name="avg_npc_208_1", name2="avg_npc_213_1",focus=1)]
+[name="Monique"]  …Questo lavoro mi porta ricchezze che non puoi nemmeno immaginare, cacciatore di taglie.
+[name="Monique"]  Noi conosciamo le regole di questa società meglio di voi, meglio dei cavalieri, meglio di chiunque altro a Kazimierz.
+[name="Monique"]  Abbiamo solo scelto una scorciatoia. Quando la caccia di stanotte sarà finita, ci aspetterà un nuovo inizio.
+[Character(name="avg_npc_208_1")]
+[name="Monique"]  Ma adesso, a quanto pare, c'è un altro idiota che vuole mettersi in mezzo.
+[Character(name="avg_npc_213_1#5")]
+[name="Toland"]  …
+[dialog]
+[character]
+[Character(name="avg_npc_225",fadetime=1,block=true)]
+[PlaySound(key="$d_gen_walk_n", volume=0.6)]
+[delay(time=1)]
+[name="Cavaliere Scacciaincubi"]  …In questa città spenta, senza vita… si può ancora vedere un cielo notturno così.
+[name="Cavaliere Scacciaincubi"]  Questa sì che è la notte che conosco. Che questa mostruosità costruita dall'uomo resti arenata qui… e che questa città venga dissanguata: ben fatto, ribelli senza nome!
+[Character(name="avg_npc_213_1#4")]
+[name="Toland"]  …Che strano cavaliere. Con i duelli privati non ci si guadagna niente.
+[Character(name="avg_npc_208_1#4")]
+[name="Monique"]  Tsk, che pagliacciata.
+[stopmusic(fadetime=1.5)]
+[Dialog]
+[character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background(image="bg_sportsbar",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[playMusic(intro="$bar_intro", key="$bar_loop", volume=0.4)]
+[Character(name="avg_1014_nearl2_1#7$1",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Margaret"]  State tutti bene?
+[Character(name="avg_npc_061#5", name2="avg_1014_nearl2_1#7$1", focus=1)]
+[name="Maria"]  Margaret! Ho appena trovato la batteria di riserva… mmh… questa lampada meglio non accenderla, eh? Non credo che durerebbe molto…
+[Character(name="avg_npc_064_weapon_1#5")]
+[name="Zofia"]  …A quanto pare stanno tutti bene. Il vecchio V e Kowal sono usciti a controllare la situazione, tornano tra poco.
+[name="Zofia"]  E Młynar?
+[Character(name="avg_npc_061#5", name2="avg_npc_064_weapon_1", focus=1)]
+[name="Maria"]  Lo zio è rimasto a casa. Ha detto che per una volta che può staccare dal lavoro, vuole starsene un po' da solo…
+[name="Maria"]  E Shining e Nightingale?
+[Character(name="avg_npc_061#5", name2="avg_1014_nearl2_1#1$1", focus=2)]
+[name="Margaret"]  Temevano che l'Unione dei Senza Armatura avesse messo gli occhi sul Dottore, così sono tornate di corsa al centro di accoglienza per infetti.
+[Character(name="avg_npc_061#7", name2="avg_1014_nearl2_1#1$1", focus=1)]
+[name="Maria"]  …
+[Character(name="avg_npc_061#7", name2="avg_1014_nearl2_1#1$1", focus=2)]
+[name="Margaret"]  Va tutto bene: sono tutte e due persone molto affidabili.
+[Character(name="avg_npc_061#7", name2="avg_1014_nearl2_1#1$1", focus=1)]
+[name="Maria"]  No… è solo che… mi sembra di non sapere ancora niente di te…
+[Character(name="avg_npc_061#7", name2="avg_1014_nearl2_1#2$1", focus=2)]
+[name="Margaret"]  Scusami, sono stata io a insistere perché non aveste alcun contatto… Non posso trascinare il Dottore e gli altri nelle mie faccende.
+[Character(name="avg_npc_061#7", name2="avg_1014_nearl2_1#6$1", focus=2)]
+[name="Margaret"]  Ma forse prima o poi vi incontrerete e vi conoscerete. Forse un giorno, Maria, salirai anche tu su quella nave.
+[Character(name="avg_npc_061#7", name2="avg_1014_nearl2_1#7$1", focus=2)]
+[name="Margaret"]  La luce degli idealisti finirà per guidare tutti: anche se le loro strade sono diverse e le loro convinzioni lontane, niente può scuotere la volontà che hanno nel cuore.
+[Character(name="avg_npc_061#4", name2="avg_1014_nearl2_1#7$1", focus=1)]
+[name="Maria"]  …Proprio come…
+[Character(name="avg_npc_061#4", name2="avg_1014_nearl2_1#6$1", focus=2)]
+[name="Margaret"]  Proprio come i cavalieri dei romanzi cavallereschi.
+[dialog]
+[PlaySound(key="$dooropenquite", volume=0.6)]
+[character]
+[Character(name="avg_npc_120#2",fadetime=1,block=true)]
+[PlaySound(key="$d_gen_walk_n", volume=0.6)]
+[delay(time=1)]
+[name="Vecchio cavaliere"]  Sono tornato!
+[Character(name="avg_npc_101#3")]
+[name="Vecchio artigiano"]  È proprio tutto buio… scommetto che oggi il negozio di torce qui accanto resterà senza scorte…
+[Character(name="avg_npc_107", name2="avg_1014_nearl2_1#1$1", focus=1)]
+[name="Marcin"]  Margaret, sei arrivata.
+[Character(name="avg_npc_120", name2="avg_1014_nearl2_1#1$1", focus=1)]
+[name="Vecchio cavaliere"]  Fuori adesso è il caos più totale. Io dico che conviene starcene qui buoni buoni ad aspettare che torni la corrente, che ne dite?
+[Character(name="avg_npc_120", name2="avg_npc_101#2", focus=2)]
+[name="Vecchio artigiano"]  Starcene qui ad aspettare e basta? Ma oggi non c'era anche un incontro?
+[Character(name="avg_npc_101#2", name2="avg_1014_nearl2_1#1$1", focus=2)]
+[name="Margaret"]  Oggi doveva essere il giorno in cui si decideva il primo cavaliere ammesso ai quarti di finale.
+[Character(name="avg_npc_064_weapon_1#5", name2="avg_1014_nearl2_1#1$1", focus=1)]
+[name="Zofia"]  …Hai seguito le mosse del Cavaliere del Sangue?
+[Character(name="avg_npc_064_weapon_1#5", name2="avg_1014_nearl2_1#1$1", focus=2)]
+[name="Margaret"]  Un po'… In questa stagione è il re imbattuto, dalle selezioni fino al Major… e non solo…
+[name="Margaret"]  È anche l'eroe degli infetti.
+[stopmusic(fadetime=2)]
+[Dialog]
+[character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background(image="bg_23_G06",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2.5, block=true)]
+[playMusic(intro="$darkness02_intro", key="$darkness02_loop", volume=0.4)]
+[Character(name="avg_npc_122#5",name2="avg_npc_215_1#1",focus=1)]
+[name="Sona"]  …Dove stiamo andando? Non per lamentarmi, ma davvero non ho molto tempo…
+[Character(name="avg_npc_122#5",name2="avg_npc_215_1#1",focus=2)]
+[name="Cavaliere della Candela"]  È qui.
+[Character(name="avg_npc_122#6",name2="avg_npc_215_1#1",focus=1)]
+[name="Sona"]  …La sala del Muro dei Campioni?
+[Character(name="avg_npc_122#6",name2="avg_npc_215_1#1",focus=2)]
+[name="Cavaliere della Candela"]  È un incontro segreto, ti prego di non farne parola.
+[Character(name="avg_npc_122#7",name2="avg_npc_215_1#1",focus=1)]
+[name="Sona"]  È un cavaliere che vuole vedermi?
+[Character(name="avg_npc_122#7",name2="avg_npc_215_1#1",focus=2)]
+[name="Cavaliere della Candela"]  Un cavaliere, dici… Non hai torto: è davvero una cavaliera degna di rispetto.
+[Character(name="avg_npc_122#7",name2="avg_npc_215_1#1",focus=1)]
+[name="Sona"]  …
+[Character(name="avg_npc_122#7",name2="avg_npc_215_1#1",focus=2)]
+[name="Cavaliere della Candela"]  Eh eh, non agitarti… è una signora un po' avanti con gli anni.
+[name="Cavaliere della Candela"]  Entra pure prima tu.
+[Character(name="avg_npc_122#5",name2="avg_npc_215_1#1",focus=1)]
+[name="Sona"]  …Tu non entri?
+[Character(name="avg_npc_122#5",name2="avg_npc_215_1#1",focus=2)]
+[name="Cavaliere della Candela"]  Forse è una delle pochissime persone a Kazimierz che riescono a mettermi un po' di paura.
+[Character(name="avg_npc_122#6",name2="avg_npc_215_1#1",focus=1)]
+[name="Sona"]  Wow… anche il Cavaliere della Candela, che impugna la spada-candela, ha qualcuno di cui avere paura? E io come me la caverò?
+[Character(name="avg_npc_122#6",name2="avg_npc_215_1#2",focus=2)]
+[name="Cavaliere della Candela"]  …Forse per te è diverso.
+[Character(name="avg_npc_122#6",name2="avg_npc_215_1#1",focus=2)]
+[name="Cavaliere della Candela"]  Dopotutto, almeno sulla carta, è un po' come una madre adottiva per me.
+[Dialog]
+[character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background(image="bg_23_G02",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2.5, block=true)]
+[Character(name="avg_npc_122#7")]
+[name="Sona"]  (Lo stesso alimentatore d'emergenza della Camera… questo posto non risente del blackout della Grande Separazione…?)
+[Character(name="avg_npc_122#2")]
+[name="Sona"]  (I cavalieri e… la Camera…)
+[name="Sona"]  (…brillano ancora in questa notte buia.)
+[name="Sona"]  …
+[dialog]
+[character]
+Le luci tremolano.
+E interrompono i pensieri di Sona.
+I cavalieri e il capitale sono sfuggiti insieme a quel buio denso.
+Chi annegherà stanotte?
+[dialog]
+[Character(name="avg_npc_210_1",fadetime=1,block=true)]
+[PlaySound(key="$d_gen_walk_n", volume=0.6)]
+[delay(time=1)]
+[name="Cavaliere anziano"]  …Cavaliere Flametail, Sona.
+[name="Cavaliere anziano"]  Avvicinati, lascia che ti guardi bene.
+[Character(name="avg_npc_122#6")]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Sona"]  —!
+[name="Sona"]  Lei, lei è…!!
+[Character(name="avg_npc_210_1",name2="avg_npc_122#6",focus=1)]
+[name="Cavaliere anziano"]  Su, su. Oggi non sono venuta da te in veste ufficiale.
+[name="Cavaliere anziano"]  Ho saputo… che i cavalieri infetti hanno fatto un accordo con alcuni cavalieri degli Adeptus Sprawiedliwi.
+[name="Cavaliere anziano"]  Con l'Associazione dei Cavalieri e con Demian, consigliere degli Adeptus Sprawiedliwi.
+[Character(name="avg_npc_210_1",name2="avg_npc_122#5",focus=2)]
+[name="Sona"]  …
+[Character(name="avg_npc_210_1#2",name2="avg_npc_122#5",focus=1)]
+[name="Cavaliere anziano"]  Pur di sopravvivere nel Territorio dei Gran Cavalieri, gli infetti hanno accettato di portare avanti quest'operazione con la sua collaborazione.
+[name="Cavaliere anziano"]  La Grande Separazione delle Quattro Città… gli Adeptus Sprawiedliwi hanno tacitamente permesso che accadesse di nuovo.
+[Character(name="avg_npc_210_1#5",name2="avg_npc_122#5",focus=1)]
+[name="Cavaliere anziano"]  Guarda questo muro… questi cavalieri avrebbero dovuto diventare veri eroi, non finire sotto i riflettori in questo modo.
+[name="Cavaliere anziano"]  Sigh, non lo trovi… triste?
+[Character(name="avg_npc_210_1#5",name2="avg_npc_122#2",focus=2)]
+[name="Sona"]  …Triste, signora.
+[Character(name="avg_npc_210_1#5",name2="avg_npc_122#8",focus=2)]
+[name="Sona"]  Ma io sono triste perché gli infetti ancora oggi non ricevono un trattamento giusto, e per tutte le persone che affogano nei piaceri e nei desideri.
+[name="Sona"]  Per ogni abitante di Kazimierz… che lotta per vivere e fatica a ogni passo… sono triste.
+[Character(name="avg_npc_210_1",name2="avg_npc_122#8",focus=1)]
+[name="Cavaliere anziano"]  …Davvero un bel discorso d'insediamento, scoiattolina.
+[Character(name="avg_npc_210_1",name2="avg_npc_122#5",focus=2)]
+[name="Sona"]  Gli Adeptus Sprawiedliwi possono darci una vita normale?
+[Character(name="avg_npc_210_1",name2="avg_npc_122#5",focus=1)]
+[name="Cavaliere anziano"]  Pratiche, documenti ufficiali, atti legali riconosciuti dal Consiglio Nazionale. Certo, gli Adeptus Sprawiedliwi sistemeranno tutto per te. Te l'ha promesso il vecchio Demian.
+[name="Cavaliere anziano"]  Ma i cristalli di Originium che hai addosso?
+[Character(name="avg_npc_210_1",name2="avg_npc_122#6",focus=2)]
+[name="Sona"]  …
+[Character(name="avg_npc_210_1",name2="avg_npc_122#6",focus=1)]
+[name="Cavaliere anziano"]  Vi stimo, ordine Pinus Sylvestris, ma quelli che dovete superare sono problemi più sfumati.
+[name="Cavaliere anziano"]  Poi sarà Demian a mettersi in contatto con voi. Fidati di lui: i suoi metodi sono un po' goffi, ma le idee non gli mancano.
+[Character(name="avg_npc_210_1",name2="avg_npc_122#5",focus=2)]
+[name="Sona"]  …Va bene.
+[Character(name="avg_npc_210_1",name2="avg_npc_122#5",focus=1)]
+[name="Cavaliere anziano"]  …Bene, il mio ordine sta per arrivare. Va' a ricongiungerti con i tuoi compagni, presto.
+[name="Cavaliere anziano"]  E di' a Viviana che ogni tanto, quando ha tempo, venga a mangiare con me.
+[Character(name="avg_npc_210_1",name2="avg_npc_122#2",focus=2)]
+[name="Sona"]  …
+[Character(name="avg_npc_210_1",name2="avg_npc_122#8",focus=2)]
+[name="Sona"]  …Che cosa significa essere un cavaliere, signora?
+[Character(name="avg_npc_210_1#2",name2="avg_npc_122#8",focus=1)]
+[name="Cavaliere anziano"]  Ognuno ha una risposta diversa, bambina.
+[name="Cavaliere anziano"]  La mia non vorresti sentirla. Noi vecchi, sai, di strada ne abbiamo fatta fin troppa.
+[Character(name="avg_npc_210_1#6",name2="avg_npc_122#8",focus=1)]
+[name="Cavaliere anziano"]  Va', scoiattolina, va'.
+[name="Cavaliere anziano"]  Va' a vedere se il sole che sorge su Kazimierz è ancora così ardente.
+[Dialog]
+[character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background(image="bg_23_G04",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2.5, block=true)]
+[Character(name="avg_npc_209_1#3")]
+[name="Roy"]  …L'ho persa.
+[Character(name="avg_npc_209_1#2")]
+[name="Roy"]  Sarebbe più efficiente lanciare un'operazione di accerchiamento più tardi…?
+[PlaySound(key="$d_gen_transmissionget",volume=0.6)]
+[name="Roy"]  Sono io. Che succede?
+[Character(name="avg_npc_209_1#5")]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Roy"]  …Co… quanti?
+[PlaySound(key="$transmission",volume=0.6)]
+[Dialog]
+[character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_23_G06",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[PlaySound(key="$fightgeneral")] 
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[PlaySound(key="$fightgeneral")] 
+[CameraShake(duration=0.4, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[PlaySound(key="$fightgeneral")] 
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[playsound(key="$e_atk_magic_n", volume=0.4)]
+[CameraShake(duration=0.3, xstrength=4, ystrength=4, vibrato=20, randomness=30, fadeout=true)]
+[Blocker(a=0, fadetime=1.5, block=false)]
+[CameraShake(duration=2, xstrength=8, ystrength=6, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$d_sp_ballista")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.25, block=true)]
+[delay(time=1)]
+[Character(name="avg_npc_225")]
+[name="Cavaliere Scacciaincubi"]  …Una scherma eccellente.
+[Character(name="avg_npc_213_1")]
+[name="Toland"]  Sigh, non ho nessuna voglia di continuare a perdere tempo con te, amico cavaliere.
+[Character(name="avg_npc_208_1#5")]
+[name="Monique"]  …Questo pazzo…
+[Character(name="avg_npc_208_1#4")]
+[name="Monique"]  Ucciso Toland, mi ritiro subito.
+[PlaySound(key="$d_gen_transmissionget",volume=0.6)]
+[Character(name="avg_npc_208_1")]
+[name="Monique"]  …Sto giocando a nascondino con il “Capogilda” e un Nightzmora. Qualunque cosa sia, ne parliamo dopo.
+[Character(name="avg_npc_208_1#3")]
+[name="Monique"]  …
+[delay(time=0.5)]
+[Character(name="avg_npc_208_1")]
+[name="Monique"]  No… arrivo subito.
+[PlaySound(key="$transmission",volume=0.6)]
+[Character(name="avg_npc_208_1")]
+[name="Monique"]  Il gioco finisce qui, Toland.
+[Character(name="avg_npc_213_1")]
+[name="Toland"]  Scappi?
+[Character(name="avg_npc_208_1")]
+[name="Monique"]  No.
+[name="Monique"]  E vale anche per te, Nightzmora.
+[Character(name="avg_npc_213_1#3")]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Toland"]  —! Sei un Nightzmora!?
+[Character(name="avg_npc_225")]
+[name="Cavaliere Scacciaincubi"]  …
+[Character(name="avg_npc_208_1")]
+[name="Monique"]  Fermiamoci qui, per ora.
+[name="Monique"]  Sei venuto a Kawalerielki… per cercare i tuoi simili e una prova, giusto?
+[Character(name="avg_npc_225")]
+[name="Cavaliere Scacciaincubi"]  Non parlare con tanta leggerezza di una tradizione gloriosa, donna di Kazimierz. Non ne hai il diritto.
+[Character(name="avg_npc_208_1")]
+[name="Monique"]  No, è solo un consiglio da amica, Nightzmora.
+[name="Monique"]  Non sprecare le tue forze con noi.
+[Character(name="avg_npc_213_1")]
+[name="Toland"]  Su questo ha ragione.
+[Character(name="avg_npc_225")]
+[name="Cavaliere Scacciaincubi"]  …Parole vane…
+[Character(name="avg_npc_208_1#4")]
+[name="Monique"]  …Hmph. Addio per sempre, idiota.
+[Dialog]
+[character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_23_G06",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="avg_npc_222")]
+[name="Dipendente di un'azienda"]  Il traffico non è ancora ripartito? Ho sentito che in certe zone la corrente è già tornata…
+[Character(name="avg_npc_219")]
+[name="Cavaliere di Kazimierz"]  Con tutti questi danni, l'Associazione dei Cavalieri non dovrebbe risarcirci?!
+[Character(name="avg_npc_033")]
+[name="Turista"]  Giusto! Il governo dovrebbe rimborsarci le spese di viaggio!
+[Character(name="avg_npc_222")]
+[name="Dipendente di un'azienda"]  Sigh… speriamo che la carne fresca in frigo non sia andata a male…
+[dialog]
+[character]
+[Character(name="avg_npc_208_1")]
+[name="Monique"]  …Sicuro?
+[Character(name="avg_npc_209_1#2", name2="avg_npc_208_1", focus=1)]
+[name="Roy"]  Sigh.
+[name="Roy"]  Sai, uno qualunque di loro possiamo affrontarlo anche da soli.
+[name="Roy"]  Ma per due, dobbiamo unire le forze.
+[name="Roy"]  Tre, e sarebbe una battaglia durissima come non se ne sono mai viste.
+[name="Roy"]  Se sono tre o più… si possono considerare una squadra tattica, e l'Unione dei Senza Armatura non può permettersi una perdita del genere.
+[name="Roy"]  Se sono più delle dita di due mani, anche chiamando tutti i membri dell'Unione dei Senza Armatura, temo che li farebbero fuori fino all'ultimo.
+[Character(name="avg_npc_209_1#2", name2="avg_npc_208_1", focus=2)]
+[name="Monique"]  Lo so, li ho già visti. Risparmiati le premure.
+[name="Monique"]  Quanti ne hanno visti le sentinelle?
+[Character(name="avg_npc_209_1", name2="avg_npc_208_1", focus=1)]
+[name="Roy"]  Una quarantina.
+[Character(name="avg_npc_209_1", name2="avg_npc_208_1#4", focus=2)]
+[name="Monique"]  Pessimo… proprio adesso?
+[Character(name="avg_npc_209_1#2", name2="avg_npc_208_1#4", focus=1)]
+[name="Roy"]  …Già. Ho già avvisato il consiglio d'amministrazione.
+[name="Roy"]  Vogliono conquistare l'Alleanza delle Quattro Città?
+[Dialog]
+[character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background(image="bg_23_G03",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="avg_npc_212_1#5")]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Portavoce McKee"]  …Non è possibile!
+[name="Portavoce McKee"]  No, non è possibile… E i consulenti militari? E quelli che dovevano sorvegliare i cavalieri da guerra!?
+[name="Portavoce McKee"]  I cavalieri da guerra mobilitati l'ultima volta dagli Adeptus Sprawiedliwi, dov'erano al loro ultimo rapporto?
+[name="Portavoce McKee"]  …Cinquecentosettantatré chilometri.
+[Character(name="avg_npc_212_1#2")]
+[name="Portavoce McKee"]  Una normale squadra di cavalieri da guerra non avrebbe mai fatto in tempo a quella velocità… troppo veloci, sono troppo veloci…
+[name="Portavoce McKee"]  Che gli Adeptus Sprawiedliwi abbiano mobilitato un'altra unità alle spalle della Camera? No, non è possibile…
+[Character(name="avg_npc_212_1#3")]
+[name="Portavoce McKee"]  …Un momento.
+[name="Portavoce McKee"]  …La marcia forzata dei Pegasi dalla Lancia d'Argento… qual è il loro record più veloce…?
+[Character(name="avg_npc_212_1#5")]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Portavoce McKee"]  Ma… loro… hanno falsificato il codice identificativo militare…? Hanno perfino camuffato armature e lance?
+[Dialog]
+[character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_23_G06",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[Character(name="avg_npc_219")]
+[name="Cavaliere di Kazimierz"]  Mm? Non vi sembra che ci sia un po' più di luce?
+[Character(name="avg_npc_222")]
+[name="Dipendente di un'azienda"]  Guardate laggiù! Quella luce in fondo alla strada! Lì dev'essere tornata la corrente!
+[Character(name="avg_npc_033")]
+[name="Turista"]  Ma… le lampade sono ancora spente…
+[name="Turista"]  Sembra più… la luce della luna…?
+[dialog]
+[character]
+[stopmusic(fadetime=1)]
+La luce della luna.
+Il trionfo dei tubi di vetro elettrificati ha fatto a poco a poco dimenticare all'uomo moderno com'è davvero la luce della luna.
+Questa città, per un attimo sprofondata nel buio—
+—è già illuminata da un bagliore d'argento.
+[dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Character]
+[playMusic(intro="$tense_intro", key="$tense_loop", volume=0.4)]
+[Image(image="23_I01",x=0, y=0,  xScale=0.832, yScale=0.832, fadetime=0)]
+[ImageTween(yFrom=0, yTo=45, xScaleFrom=0.832, yScaleFrom=0.832, xScaleTo=1, yScaleTo=1, duration=30)]
+[Blocker(a=0, fadetime=2, block=true)]
+[delay(time=2)]
+[name="Curioso"]  …A-anche quelli sono cavalieri?
+[name="Cavaliere di Kazimierz"]  C-cavalieri da guerra!? Qui!?
+[dialog]
+I cavalieri attraversano la folla.
+Attraversano la città che tutti chiamano la città dei cavalieri.
+La città non riconosce questi cavalieri.
+Così come i cavalieri non riconoscono questa città.
+Vengono da lontane fortezze di frontiera.
+Addosso hanno un odore di terra che si sente distintamente.
+Misto a carne e sangue, a ossa bianche, agli innumerevoli eroi sepolti sui campi di battaglia.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[image]
+[Background(image="bg_23_G06",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="avg_npc_209_1")]
+[name="Roy"]  …Avvisa tutti i membri dell'Unione dei Senza Armatura: qualunque lavoro abbiano per le mani, lo interrompano.
+[name="Roy"]  Se non vogliono guai, non facciano niente. Nessuna mossa avventata, per nessun motivo.
+[Character(name="avg_npc_209_1", name2="avg_npc_208_1#3", focus=2)]
+[name="Monique"]  Mm.
+[Character(name="avg_npc_209_1#3", name2="avg_npc_208_1#3", focus=1)]
+[name="Roy"]  Monique?
+[Character(name="avg_npc_209_1#3", name2="avg_npc_208_1#3", focus=2)]
+[name="Monique"]  Laggiù… quell'uomo…
+[dialog]
+[character]
+[delay(time=1)]
+[Character(name="avg_npc_108",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Młynar"]  …
+[Character(name="avg_npc_108", name2="avg_npc_213_1", focus=2)]
+[name="Toland"]  …Nostalgia?
+[Character(name="avg_npc_108", name2="avg_npc_213_1", focus=1)]
+[name="Młynar"]  No.
+[Character(name="avg_npc_108", name2="avg_npc_213_1#4", focus=2)]
+[name="Toland"]  …Io invece ne ho parecchia.
+[name="Toland"]  Nostalgia di quando… mi illudevo ancora che questa terra non fosse poi così marcia. Era un'epoca piena di slancio.
+[Character(name="avg_npc_108#3", name2="avg_npc_213_1#4", focus=1)]
+[name="Młynar"]  …
+[Character(name="avg_npc_108#3", name2="avg_npc_213_1#2", focus=2)]
+[name="Toland"]  Se davvero non ti frullasse niente per la testa, non saresti qui, giusto?
+[Character(name="avg_npc_108#3", name2="avg_npc_213_1#5", focus=2)]
+[name="Toland"]  Młynar, guardati intorno: questa città dorme, nessuno se l'era mai immaginato.
+[name="Toland"]  E tu?
+[Dialog]
+[character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_23_G03",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[PlaySound(key="$rungeneral", volume=0.6)]
+[Character(name="avg_npc_223")]
+[name="Dipendente di un'azienda"]  Rapporto! Una parte delle linee di comunicazione è stata riparata—!
+[Character(name="avg_npc_212_1", name2="avg_npc_223", focus=1)]
+[name="Portavoce McKee"]  —Mi passi il vicegiudice del Consiglio Nazionale.
+[Character(name="avg_npc_212_1", name2="avg_npc_223", focus=2)]
+[name="Dipendente di un'azienda"]  Sì.
+[PlaySound(key="$d_gen_transmissionget",volume=0.6)]
+[Character(name="avg_npc_212_1#2")]
+[name="Portavoce McKee"]  …Signor vicegiudice?
+[name="Portavoce McKee"]  Sa già cosa sto per dire: questi cavalieri da guerra sono entrati nel Territorio dei Gran Cavalieri senza autorizzazione, violando la Seconda Legge—
+[Character(name="avg_npc_212_1#2",focus=-1)]
+[name="Voce al telefono"]  L'ex vicegiudice del Consiglio Nazionale Duke è stato arrestato a norma di legge con le accuse di corruzione, commercio illegale, omicidio e abuso d'ufficio, tra le altre.
+[Character(name="avg_npc_212_1#4")]
+[name="Portavoce McKee"]  …
+[Character(name="avg_npc_212_1#4",focus=-1)]
+[name="Voce al telefono"]  Pesi bene ogni parola, signor portavoce.
+[name="Voce al telefono"]  Il Territorio dei Gran Cavalieri è in stato di emergenza per il grande blackout, e gli Adeptus Sprawiedliwi hanno il diritto di inviare truppe in città durante uno stato di emergenza.
+[name="Voce al telefono"]  Ha altre domande?
+[Character(name="avg_npc_212_1#2")]
+[name="Portavoce McKee"]  …No. Scusi il disturbo, signore.
+[PlaySound(key="$transmission",volume=0.6)]
+[Character(name="avg_npc_211_1#7", name2="avg_npc_212_1#2", focus=1)]
+[name="Portavoce Malkiewicz"]  …Signor McKee.
+[Character(name="avg_npc_211_1#7", name2="avg_npc_212_1#2", focus=2)]
+[name="Portavoce McKee"]  …Mm.
+[Character(name="avg_npc_211_1#4", name2="avg_npc_212_1#2", focus=1)]
+[name="Portavoce Malkiewicz"]  Le comunicazioni sono state quasi del tutto ripristinate, signor McKee.
+[name="Portavoce Malkiewicz"]  Guardi come si danno da fare… Secondo lei, cos'è un telefono?
+[Character(name="avg_npc_211_1#4", name2="avg_npc_212_1#3", focus=2)]
+[name="Portavoce McKee"]  …? Uno strumento di comunicazione, ovviamente…
+[Character(name="avg_npc_211_1#5", name2="avg_npc_212_1#3", focus=1)]
+[name="Portavoce Malkiewicz"]  No. Il telefono è il fuso e l'aratro della società moderna, il canale con cui la si tesse.
+[name="Portavoce Malkiewicz"]  È un simbolo di grandezza, signor McKee.
+[Character(name="avg_npc_212_1#4")]
+[name="Portavoce McKee"]  …
+[dialog]
+McKee non dice una parola.
+All'improvviso avverte in Malkiewicz una sorta di forza imponente.
+In quest'uomo, che qualche mese fa era fallito con la sua impresa, un buono a nulla tutto inchini e sissignore, c'è una forza quasi innata.
+Quella forza l'ha già vista in molti altri.
+Per lo più sono finiti stritolati tra cambiamenti e lotte di potere; quanto a quelli sopravvissuti—
+—quasi tutti sono diventati, in un modo o nell'altro, parte del meccanismo.
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Image]

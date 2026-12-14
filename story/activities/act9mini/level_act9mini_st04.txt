@@ -1,0 +1,497 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 卡西米尔1.5-7
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_black",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]	
+[Subtitle(text="Justyna, sei salita di nuovo sul pagliaio.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Guardi sempre da quella parte. Stai di nuovo guardando il Territorio dei Gran Cavalieri?", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Lo so, certo che lo so cos'è il Territorio dei Gran Cavalieri: è il posto dove i signori cavalieri più forti si sfidano nei tornei, giusto?", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Me l'hai detto chissà quante volte, figurati se non me lo ricordo!", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[subtitle]
+[delay(timr=1.)]
+[Subtitle(text="……", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Ehi, Justyna, vuoi andarci davvero, fin laggiù?", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Lo so che quando non lavori nei campi ti alleni. Sì, al villaggio lo sanno tutti che hai sempre voluto diventare cavaliere. Riesci a cacciare i briganti che vengono a fare danni, quei delinquenti non sono alla tua altezza.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Però, Justyna, il Territorio dei Gran Cavalieri è così lontano… Se ci vai, tornerai?", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Tornerai? Davvero? Quando sarai diventata cavaliere?", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="…Allora è una promessa. Ti aspetteremo tutti, e quando tornerai coperta di gloria lo andremo a dire in giro: questo è il paese della cavaliera Justyna!", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[subtitle]
+[delay(time=1)]
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[Background(image="bg_23_G05",screenadapt="coverall")]
+[playMusic(intro="$nervous_intro", key="$nervous_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[playsound(key="$d_gen_walk_n")]
+[character(name="avg_npc_216",name2="avg_npc_216", fadetime=1.5)]
+[delay(time=2)]
+[character(name="avg_npc_216",name2="avg_npc_216", focus=1)]
+[name="Sicario dell'Unione dei Senza Armatura"]  Nessuna impronta, nessuna traccia di passaggio…
+[name="Sicario dell'Unione dei Senza Armatura"]  Non sono passati da questa parte.
+[character(name="avg_npc_216",name2="avg_npc_216", focus=2)]
+[name="Capo squadra dell'Unione dei Senza Armatura"]  La squadra dell'ospedale ha perso il bersaglio. Se vogliono scappare, da queste parti devono passarci per forza.
+[name="Capo squadra dell'Unione dei Senza Armatura"]  Restate all'erta e fate rapporto su ogni novità.
+[character(name="avg_npc_216",name2="avg_npc_216", focus=1)]
+[name="Sicario dell'Unione dei Senza Armatura"]  Ricevuto.
+[Dialog]
+[character(name="avg_npc_216",name2="avg_npc_216")]
+[delay(time=1)]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[character(name="avg_npc_216",name2="char_empty", fadetime=1)]
+[delay(time=2)]
+[name="Sicario dell'Unione dei Senza Armatura"]  …
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Sicario dell'Unione dei Senza Armatura"]  Mh?
+[dialog]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$e_atk_arrow_h")]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0.25, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[CameraShake(duration=0.6, xstrength=15, ystrength=15, vibrato=30, randomness=90, block=true)]
+[name="Sicario dell'Unione dei Senza Armatura"]  Ugh, ah…
+[CameraShake(duration=0.2, xstrength=20, ystrength=20, vibrato=30, randomness=90, block=true)]
+[dialog]
+[PlaySound(key="$bodyfalldown2", volume=1)]
+[character(fadetime=1.5)]
+[delay(time=1.5)]
+[character(name="avg_430_fartth_1",blackstart=0.2, blackend=0.7, fadetime=1.5)]
+[delay(time=2)]
+[name="？？？"]  …
+[dialog]
+[character]
+[character(name="avg_430_fartth_1",fadetime=1)]
+[delay(time=1)]
+[name="Justyna"]  …Andiamo.
+[name="Justyna"]  Si accorgeranno presto che qui c'è qualcosa che non va. Approfittiamone, vieni con me, svelto.
+[Character(name="avg_npc_103", name2="avg_430_fartth_1", focus=1)]
+[name="Cavaliere di Plastica"]  Non spetta a te darmi ordini, infetta.
+[name="Cavaliere di Plastica"]  Sistemare quei miserabili da una distanza simile, e con tanta facilità… Devo ammettere che qualche capacità ce l'hai.
+[name="Cavaliere di Plastica"]  Ma non fraintendere: questo non vuol dire che farò come dici tu.
+[Character(name="avg_npc_103", name2="avg_430_fartth_1#3", focus=2)]
+[name="Justyna"]  …
+[name="Justyna"]  Tutta questa zona è circondata dall'Unione dei Senza Armatura. Da solo, uscirne sarà difficile.
+[name="Justyna"]  Continueranno a darti la caccia.
+[Character(name="avg_npc_103", name2="avg_430_fartth_1#3", focus=1)]
+[name="Cavaliere di Plastica"]  E con ciò?
+[name="Cavaliere di Plastica"]  Gli farò rimpiangere la loro stupidità.
+[Character(name="avg_npc_103", name2="avg_430_fartth_1#3", focus=2)]
+[name="Justyna"]  …Difficile.
+[name="Justyna"]  Le tue ferite non sono ancora guarite. Sfuggire ai loro occhi e alle loro orecchie, adesso, sarà dura.
+[Character(name="avg_npc_103", name2="avg_430_fartth_1#3", focus=1)]
+[name="Cavaliere di Plastica"]  Hmpf… Maledetta Unione dei Senza Armatura.
+[name="Cavaliere di Plastica"]  Accetto di collaborare con voi, ma ricordatelo: è solo perché abbiamo lo stesso nemico. Farò pagare a quegli spregevoli assassini quello che hanno fatto!
+[Character(name="avg_npc_103", name2="avg_430_fartth_1#7", focus=2)]
+[name="Justyna"]  Ne parliamo dopo. Non siamo ancora del tutto fuori pericolo.
+[Character(name="avg_npc_103", name2="avg_430_fartth_1#7", focus=1)]
+[name="Cavaliere di Plastica"]  Non credo di avere molto altro di cui parlare con voi.
+[name="Cavaliere di Plastica"]  Ragazzina, ringrazia quel campione e le sue pretese assurde. Se non fosse stato per lui, non saresti mai arrivata a indossare quell'armatura e a stare qui a parlare con me.
+[Character(name="avg_npc_103", name2="avg_430_fartth_1#2", focus=2)]
+[name="Justyna"]  …
+[Character(name="avg_npc_103", name2="avg_430_fartth_1#7", focus=2)]
+[name="Justyna"]  Hai ragione.
+[name="Justyna"]  Un tempo ero molto grata al Cavaliere del Sangue.
+[Character(name="avg_npc_103", name2="avg_430_fartth_1#7", focus=1)]
+[name="Cavaliere di Plastica"]  Mh?
+[Character(name="avg_npc_103", name2="avg_430_fartth_1#2", focus=2)]
+[name="Justyna"]  …
+[Character(name="avg_npc_103", name2="avg_430_fartth_1#2", focus=1)]
+[name="Cavaliere di Plastica"]  Che c'è, sei rimasta senza parole?
+[Character(name="avg_npc_103", name2="avg_430_fartth_1#7", focus=2)]
+[name="Justyna"]  …L'incontro.
+[name="Justyna"]  Ho visto il tuo scontro con Maria Nearl, Szewczyk “Plastica”.
+[name="Justyna"]  Non mi piaci.
+[name="Justyna"]  In arena eri un po' meno insopportabile di adesso.
+[Character(name="avg_npc_103", name2="avg_430_fartth_1#7", focus=1)]
+[name="Cavaliere di Plastica"]  Quello che provi non ha importanza, ma bada al tono. Se la pensi così, non avresti dovuto portarmi via dall'ospedale.
+[Character(name="avg_npc_103", name2="avg_430_fartth_1#7", focus=2)]
+[name="Justyna"]  Sona ha ritenuto che fosse necessario. E poi—
+[Character(name="avg_npc_103", name2="avg_430_fartth_1#7", focus=1)]
+[name="Cavaliere di Plastica"]  E poi cosa. Sona, è questo il nome del vostro capo? Hmpf, sembra un'altra ragazzina…
+[Character(name="avg_npc_103", name2="avg_430_fartth_1#7", focus=2)]
+[name="Justyna"]  …Sona è una compagna.
+[name="Justyna"]  Adesso torniamo alla base. Sona e gli altri compagni ci stanno aspettando.
+[Character(name="avg_npc_103", name2="avg_430_fartth_1#7", focus=1)]
+[name="Cavaliere di Plastica"]  …Non credere che, solo perché per ora ho accettato di allearmi con voi, io sia uno di voi, cavaliera infetta.
+[Character(name="avg_npc_103", name2="avg_430_fartth_1#2", focus=2)]
+[name="Justyna"]  No… Non mi confondo. Tu non sei come noi.
+[Character(name="avg_npc_103", name2="avg_430_fartth_1#7", focus=2)]
+[name="Justyna"]  Però, Szewczyk “Plastica”, lo sai anche tu: da solo non puoi tenere testa all'Unione dei Senza Armatura.
+[Character(name="avg_npc_103", name2="avg_430_fartth_1#7", focus=1)]
+[name="Cavaliere di Plastica"]  …
+[name="Cavaliere di Plastica"]  Heh… Già, hai ragione.
+[name="Cavaliere di Plastica"]  È davvero ridicolo. Nella Kazimierz di oggi perfino un infetto può farsi chiamare cavaliere, e una banda di vigliacchi che trama nelle fogne come l'Unione dei Senza Armatura spadroneggia ovunque.
+[name="Cavaliere di Plastica"]  Ridicolo…
+[Character(name="avg_npc_103", name2="avg_430_fartth_1#2", focus=2)]
+[name="Justyna"]  …Prima riuniamoci con gli altri.
+[Character(name="avg_npc_103", name2="avg_430_fartth_1", focus=2)]
+[name="Justyna"]  Da soli siamo troppo deboli per combinare qualcosa.
+[stopmusic(fadetime=1)]
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[Background(image="bg_23_G07",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2.5, block=true)]
+Dieci giorni prima
+[delay(time=1)]
+[Dialog]
+[playMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.4)]
+[character(name="avg_npc_001",name2="avg_npc_002", fadetime=1.5)]
+[delay(time=2)]
+[dialog]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$e_atk_arrow_h")]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0.25, block=true)]
+[CameraShake(duration=0.2, xstrength=5, ystrength=8, vibrato=30, randomness=90, block=true)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$e_atk_arrow_h")]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0.25, block=true)]
+[CameraShake(duration=0.5, xstrength=5, ystrength=8, vibrato=30, randomness=90, block=true)]
+[character(name="avg_npc_001",name2="avg_npc_002")]
+[delay(time=0.51)]
+[PlaySound(key="$bodyfalldown1", volume=1)]
+[character(name="avg_npc_001",name2="char_empty", fadetime=1)]
+[delay(time=0.51)]
+[dialog]
+[PlaySound(key="$bodyfalldown2", volume=1)]
+[character(fadetime=1)]
+[delay(time=1.5)]
+[character(name="avg_430_fartth_1#6")]
+[name="Justyna"]  Voi non siete gente comune. Chi siete, si può sapere?!
+[name="Justyna"]  Non finiscono più…
+[character(name="avg_npc_001")]
+[name="Strano passante"]  …
+[character(name="avg_430_fartth_1#6")]
+[name="Justyna"]  Vi mescolate alla folla per colpirmi alle spalle?!
+[name="Justyna"]  Non sottovalutatemi—
+[dialog]
+[character]
+[character(name="avg_npc_123", blackstart=0.2, blackend=0.7,name2="avg_npc_122", blackstart2=0.2, blackend2=0.7, fadetime=1.5)]
+[delay(time=2)]
+[character(name="avg_npc_123", blackstart=0.2, blackend=0.7,name2="avg_npc_122", blackstart2=0.2, blackend2=0.7, focus=2)]
+[name="？？？"]  Aspetta! Ferma, non colpire!
+[name="？？？"]  …Ops, sono arrivata un po' tardi? Come mai è già diventata una mischia generale?
+[character(name="avg_npc_123", blackstart=0.2, blackend=0.7,name2="avg_npc_122", blackstart2=0.2, blackend2=0.7, focus=1)]
+[name="？？？"]  Si mette male, si mette proprio male.
+[name="？？？"]  Non perdere tempo. Ormai è andata così, possiamo solo portarla via.
+[character(name="avg_npc_123", blackstart=0.2, blackend=0.7,name2="avg_npc_122", blackstart2=0.2, blackend2=0.7, focus=2)]
+[name="？？？"]  Non c'è altro da fare.
+[character(name="avg_430_fartth_1#4")]
+[name="Justyna"]  Voi siete…
+[dialog]
+[character]
+[character(name="avg_npc_123",name2="avg_npc_122", fadetime=1.5)]
+[delay(time=2)]
+[character(name="avg_npc_123",name2="avg_npc_122", focus=2)]
+[name="Cavaliere Flametail"]  Buon pomeriggio, Cavaliere “Fartooth”. Non ti ho ancora fatto i complimenti per il titolo di cavaliere: è proprio una bella notizia.
+[name="Cavaliere Flametail"]  Ho visto gli articoli su di te. Sei popolarissima, eh?
+[character(name="avg_npc_123",name2="avg_npc_122", focus=1)]
+[name="Cavaliere Ashlock"]  Annunciare la fondazione di un ordine indipendente, polemiche a non finire, popolarità alle stelle? Hmpf, il risultato è che ti sei tirata addosso questo sciame di mosche.
+[character(name="avg_npc_001")]
+[name="Strano passante"]  Cavalieri infetti…
+[character(name="avg_npc_123",name2="avg_npc_122", focus=1)]
+[name="Cavaliere Ashlock"]  Piantala.
+[Dialog]
+[Character(name="avg_npc_001")]
+[Blocker(a=1, r=255,g=255, b=255, fadetime=0.03, block=true)]
+[PlaySound(key="$fightgeneral", volume=1)]
+[Blocker(a=0, r=255,g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[CameraShake(duration=0.3, xstrength=40, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$bodyfalldown1", volume=1)]
+[name="Strano passante"]  Ugh…
+[dialog]
+[character(fadetime=1)]
+[delay(time=1.5)]
+[character(name="avg_npc_123#7",name2="avg_npc_122", focus=2)]
+[name="Cavaliere Flametail"]  Va be', tanto ormai le mani le abbiamo menate, e gli abbiamo dato il pretesto che cercavano. Sigh.
+[character(name="avg_430_fartth_1#3")]
+[name="Justyna"]  Flametail, e Ashlock… Perché siete qui?
+[name="Justyna"]  …Sapete chi è questa gente?
+[character(name="avg_npc_123",name2="avg_npc_122", focus=2)]
+[name="Cavaliere Flametail"]  Eccome. Ma non è il posto adatto per stare qui a chiacchierare… Questi tizi vogliono sollevare un gran polverone: tra poco arriveranno di sicuro i giornalisti, e per te non sarebbe un bene.
+[name="Cavaliere Flametail"]  E poi, sei ferita, vero?
+[name="Cavaliere Flametail"]  Se ti fidi di noi, intanto vieni via con noi, e poi ti spieghiamo tutto con calma. Che ne dici?
+[character(name="avg_430_fartth_1#7")]
+[name="Justyna"]  …
+[character(name="avg_npc_123",name2="avg_npc_122", focus=1)]
+[name="Cavaliere Ashlock"]  Sona, detta così sembra che tu voglia rapirla.
+[character(name="avg_npc_123",name2="avg_npc_122#6", focus=2)]
+[name="Cavaliere Flametail"]  Eh? Davvero?
+[character(name="avg_npc_123#4",name2="avg_npc_122#6", focus=1)]
+[name="Cavaliere Ashlock"]  Sì.
+[character(name="avg_430_fartth_1#2")]
+[name="Justyna"]  …Mi fido.
+[character(name="avg_npc_123",name2="avg_npc_122#5", focus=2)]
+[name="Cavaliere Flametail"]  Mh? Cos'hai detto?
+[character(name="avg_430_fartth_1#8")]
+[name="Justyna"]  Dovunque andiate, portatemi con voi. Mi fido di voi.
+[name="Justyna"]  Voi e io…
+[name="Justyna"]  Siamo uguali. Mi fido di voi.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[Background(image="bg_23_G10",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[character(name="avg_430_fartth_1#3",fadetime=1.5)]
+[delay(time=2)]
+[name="Justyna"]  Questo posto è…
+[Character(name="avg_npc_122", name2="avg_430_fartth_1#3", focus=1)]
+[name="Cavaliere Flametail"]  Oh! Hai fatto prestissimo. Ti hanno già medicato le ferite?
+[Character(name="avg_npc_122", name2="avg_430_fartth_1", focus=2)]
+[name="Justyna"]  Sì.
+[name="Justyna"]  Le persone che stanno qui… sono tutte infette?
+[Character(name="avg_npc_122#4", name2="avg_430_fartth_1", focus=1)]
+[name="Cavaliere Flametail"]  Proprio così. Chi abita qui è infetto, tutti quanti. Quasi tutti si sono ammalati per qualche incidente, sfortuna loro, e hanno perso il lavoro e la casa: gente che non ha nessun altro posto dove andare.
+[Character(name="avg_npc_122", name2="avg_430_fartth_1", focus=1)]
+[name="Cavaliere Flametail"]  Vitto e alloggio qui sono ancora un po' spartani… ma meglio di niente, no?
+[Character(name="avg_npc_122", name2="avg_430_fartth_1#8", focus=2)]
+[name="Justyna"]  …
+[dialog]
+[character]
+[playsound(key="$d_gen_walk_n")]
+[character(name="avg_npc_123",fadetime=1)]
+[delay(time=1.5)]
+[name="Cavaliere Ashlock"]  Sona, Iwona ha qualche problema. Intanto vado a dare un'occhiata.
+[name="Cavaliere Ashlock"]  L'Unione dei Senza Armatura tornerà a muoversi. In questi giorni dirò anche agli altri di stare attenti.
+[Character(name="avg_npc_122", name2="avg_430_fartth_1", focus=1)]
+[name="Cavaliere Flametail"]  Lo so. Tranquilla, qui ci penso io.
+[Character(name="avg_npc_122", name2="avg_430_fartth_1", focus=2)]
+[name="Justyna"]  …
+[character(name="avg_npc_123")]
+[name="Cavaliere Ashlock"]  …
+[name="Cavaliere Ashlock"]  …Mh. Conto su di te.
+[dialog]
+[playsound(key="$d_gen_walk_n")]
+[character(fadetime=1)]
+[delay(time=1.5)]
+[Character(name="avg_npc_122", name2="avg_430_fartth_1", focus=2)]
+[name="Justyna"]  …Lei…
+[Character(name="avg_npc_122#5", name2="avg_430_fartth_1", focus=1)]
+[name="Cavaliere Flametail"]  Mh? Ah, parli di Ashley? È una brava ragazza, solo che a volte è un po' troppo rigida nel modo di parlare.
+[Character(name="avg_npc_122#5", name2="avg_430_fartth_1", focus=2)]
+[name="Justyna"]  Da quando ci siamo incontrate non mi ha mai rivolto la parola.
+[Character(name="avg_npc_122#3", name2="avg_430_fartth_1", focus=1)]
+[name="Cavaliere Flametail"]  Ahah… Forse Ashley è un po' timida con chi non conosce.
+[name="Cavaliere Flametail"]  …
+[Character(name="avg_npc_122#3", name2="avg_430_fartth_1", focus=2)]
+[name="Justyna"]  …
+[Character(name="avg_npc_122#2", name2="avg_430_fartth_1", focus=1)]
+[name="Cavaliere Flametail"]  (Sospira) Eh, va bene…
+[Character(name="avg_npc_122#5", name2="avg_430_fartth_1", focus=1)]
+[name="Cavaliere Flametail"]  In realtà Ashley pensa che tu sia diversa da noi, che forse non faremo la stessa strada.
+[name="Cavaliere Flametail"]  Insomma, sei una delle stelle di questo Major, hai appena ricevuto il titolo di cavaliere, sei sulla cresta dell'onda!
+[name="Cavaliere Flametail"]  Comunque la si guardi, hai davanti un futuro radioso!
+[Character(name="avg_npc_122#5", name2="avg_430_fartth_1", focus=2)]
+[name="Justyna"]  …No.
+[Character(name="avg_npc_122", name2="avg_430_fartth_1#2", focus=2)]
+[name="Justyna"]  Gli infetti… i cavalieri infetti non hanno nessun futuro radioso.
+[Character(name="avg_npc_122", name2="avg_430_fartth_1#2", focus=1)]
+[name="Cavaliere Flametail"]  Non sembrano parole di una che ha appena vinto un incontro.
+[Character(name="avg_npc_122", name2="avg_430_fartth_1", focus=2)]
+[name="Justyna"]  Pensavo che, se avevo ancora la possibilità di diventare cavaliere, c'era ancora speranza. Se avessi vinto gli incontri, forse…
+[Character(name="avg_npc_122#7", name2="avg_430_fartth_1", focus=1)]
+[name="Cavaliere Flametail"]  Forse avresti potuto guadagnarti il rispetto, essere considerata davvero un cavaliere, riprenderti la vita di prima?
+[Character(name="avg_npc_122#7", name2="avg_430_fartth_1", focus=2)]
+[name="Justyna"]  …Ci ho pensato.
+[name="Justyna"]  Però è impossibile. Un cavaliere infetto resta un infetto, non cambia niente.
+[Character(name="avg_npc_122#2", name2="avg_430_fartth_1", focus=1)]
+[name="Cavaliere Flametail"]  …Già. È proprio quello che ho detto ad Ashley.
+[Character(name="avg_npc_122#5", name2="avg_430_fartth_1", focus=1)]
+[name="Cavaliere Flametail"]  E poi, che importa essere cavaliere? Guarda quelli che ti hanno aggredita mescolandosi alla folla: a loro non importa se sei un cavaliere infetto o un cavaliere nobile.
+[Character(name="avg_npc_122#5", name2="avg_430_fartth_1", focus=2)]
+[name="Justyna"]  Quella gente… è quella che chiami Unione dei Senza Armatura?
+[Character(name="avg_npc_122#5", name2="avg_430_fartth_1#6", focus=2)]
+[name="Justyna"]  Assassini di cavalieri… Un nome odioso.
+[Character(name="avg_npc_122#8", name2="avg_430_fartth_1#6", focus=1)]
+[name="Cavaliere Flametail"]  Esatto, sono loro.
+[name="Cavaliere Flametail"]  Lavorano per la Camera di Commercio Generale ed eliminano di nascosto i cavalieri che non obbediscono… Si definiscono specialisti nel trattare con i cavalieri, e ne vanno pure fieri.
+[name="Cavaliere Flametail"]  Del resto, tra gli applausi e le donazioni del pubblico, quanta dignità resta anche ai cavalieri come si deve? Figurarsi a noi.
+[Character(name="avg_npc_122#8", name2="avg_430_fartth_1#7", focus=2)]
+[name="Justyna"]  …
+[name="Justyna"]  Anche questo attacco contro di me… è stato un ordine della Camera?
+[Character(name="avg_npc_122#8", name2="avg_430_fartth_1#7", focus=1)]
+[name="Cavaliere Flametail"]  Probabile. Sei troppo in vista, non vuoi entrare negli ordini che vengono a bussare alla tua porta, e in più te ne esci con certe dichiarazioni… Prima o poi sarebbero venuti a cercarti.
+[name="Cavaliere Flametail"]  Visto che non vuoi diventare la loro gallina dalle uova d'oro, non resta che farti uscire di scena in modo “disonorevole”, così non intralci i loro affari.
+[Character(name="avg_npc_122#8", name2="avg_430_fartth_1#2", focus=2)]
+[name="Justyna"]  …
+[Character(name="avg_npc_122#4", name2="avg_430_fartth_1#2", focus=1)]
+[name="Cavaliere Flametail"]  Allora, ti sembra assurdo essere aggredita per una ragione del genere?
+[Character(name="avg_npc_122#4", name2="avg_430_fartth_1#7", focus=2)]
+[name="Justyna"]  …Due volte tre settimane.
+[Character(name="avg_npc_122#6", name2="avg_430_fartth_1#7", focus=1)]
+[name="Cavaliere Flametail"]  Eh?
+[Character(name="avg_npc_122#6", name2="avg_430_fartth_1#7", focus=2)]
+[name="Justyna"]  Mentre venivo nel Territorio dei Gran Cavalieri, mi sono infettata per un incidente.
+[name="Justyna"]  Visto che ero infetta, mi hanno negato la registrazione come cavaliere; e siccome nessuna locanda mi accettava, ho vagato per tre settimane sulle piattaforme periferiche.
+[Character(name="avg_npc_122#7", name2="avg_430_fartth_1#7", focus=1)]
+[name="Cavaliere Flametail"]  Mh…
+[Character(name="avg_npc_122#7", name2="avg_430_fartth_1#7", focus=2)]
+[name="Justyna"]  Nella terza settimana, il Cavaliere del Sangue ha vinto il Major di quell'anno.
+[name="Justyna"]  Altre tre settimane dopo, è stato istituito e aperto ufficialmente lo sportello di registrazione per i cavalieri infetti.
+[name="Justyna"]  Ormai non mi restavano quasi più soldi, così sono andata a combattere sui ring del mercato nero, finché non sono riuscita a mettere insieme la tassa di registrazione.
+[Character(name="avg_npc_122#7", name2="avg_430_fartth_1#7", focus=1)]
+[name="Cavaliere Flametail"]  Dev'essere stata… dura.
+[Character(name="avg_npc_122#7", name2="avg_430_fartth_1#7", focus=2)]
+[name="Justyna"]  Le arene clandestine dei cavalieri infetti non sono molto diverse dal mercato nero.
+[name="Justyna"]  Dalle arene clandestine al Major, ho visto troppe cose assurde. Non mi stupisco più.
+[Character(name="avg_npc_122", name2="avg_430_fartth_1#7", focus=1)]
+[name="Cavaliere Flametail"]  Ahah, hai ragione… Nelle arene clandestine succedono cose ben più assurde di quelle che combina l'Unione dei Senza Armatura.
+[name="Cavaliere Flametail"]  È proprio perché tutti, chi più chi meno, ci siamo passati, che adesso ci ritroviamo qui insieme.
+[Character(name="avg_npc_122", name2="avg_430_fartth_1#2", focus=2)]
+[name="Justyna"]  …Qui ci sono anche tanti infetti comuni.
+[Character(name="avg_npc_122#7", name2="avg_430_fartth_1#2", focus=1)]
+[name="Cavaliere Flametail"]  Mh… come dire, con i tornei cavallereschi si guadagna parecchio, almeno abbastanza da riscattare queste persone che non hanno un posto dove andare.
+[name="Cavaliere Flametail"]  Così quei soldi servono almeno a qualcosa, no?
+[Character(name="avg_npc_122#7", name2="avg_430_fartth_1", focus=2)]
+[name="Justyna"]  …Sì.
+[Character(name="avg_npc_122", name2="avg_430_fartth_1", focus=1)]
+[name="Cavaliere Flametail"]  Ehehe, bene così.
+[Character(name="avg_npc_122", name2="avg_430_fartth_1#3", focus=2)]
+[name="Justyna"]  ?
+[Character(name="avg_npc_122", name2="avg_430_fartth_1#3", focus=1)]
+[name="Cavaliere Flametail"]  Hai un carattere molto più alla mano di quanto pensassimo… Quando ti ho parlato la prima volta, credevo davvero che fossi una persona fredda.
+[Character(name="avg_npc_122", name2="avg_430_fartth_1", focus=2)]
+[name="Justyna"]  …
+[Character(name="avg_npc_122#6", name2="avg_430_fartth_1", focus=1)]
+[name="Cavaliere Flametail"]  Oh? Perché sei di nuovo zitta?
+[Character(name="avg_npc_122#6", name2="avg_430_fartth_1", focus=2)]
+[name="Justyna"]  …Non lo so.
+[name="Justyna"]  Cosa si dice in momenti come questo… non lo so…
+[Character(name="avg_npc_122#3", name2="avg_430_fartth_1", focus=1)]
+[name="Cavaliere Flametail"]  Ehm.
+[name="Cavaliere Flametail"]  Va bene… Almeno adesso ho capito che sia tu sia Ashley siete timide con gli sconosciuti.
+[name="Cavaliere Flametail"]  E anche a questo tuo vizio di dire prima mezza frase mi ci sto quasi abituando. Mh, a parte che a volte è un po' difficile da capire, non c'è niente di male.
+[Character(name="avg_npc_122#3", name2="avg_430_fartth_1#8", focus=2)]
+[name="Justyna"]  …Comunque sia, grazie per avermi aiutata.
+[Character(name="avg_npc_122", name2="avg_430_fartth_1#8", focus=1)]
+[name="Cavaliere Flametail"]  Ma figurati, non c'è bisogno di tanti complimenti.
+[name="Cavaliere Flametail"]  A proposito, dove pensi di andare adesso? Se torni subito in pista, è probabile che quelli ti prendano di nuovo di mira, sai?
+[name="Cavaliere Flametail"]  Magari tra poco quello che è successo oggi finirà sui giornali. Prova a indovinare: come racconteranno la notizia?
+[Character(name="avg_npc_122", name2="avg_430_fartth_1", focus=2)]
+[name="Justyna"]  …Non lo so. Facciano come vogliono.
+[Character(name="avg_npc_122", name2="avg_430_fartth_1#2", focus=2)]
+[name="Justyna"]  Io… non so dove andare. Non ho un posto dove andare da tanto tempo.
+[Character(name="avg_npc_122", name2="avg_430_fartth_1#2", focus=1)]
+[name="Cavaliere Flametail"]  Mh…
+[name="Cavaliere Flametail"]  Detta così, forse sembrerà che voglia farmi ripagare il favore… ma non è un'idea del momento, giuro che ci pensavo da un sacco!
+[name="Cavaliere Flametail"]  Io, Ashley, e poi Iwona, l'hai vista anche tu, quella con la voce tonante.
+[Character(name="avg_npc_122", name2="avg_430_fartth_1", focus=2)]
+[name="Justyna"]  …Sì, me la ricordo.
+[Character(name="avg_npc_122", name2="avg_430_fartth_1", focus=1)]
+[name="Cavaliere Flametail"]  In realtà… su quella cosa che hai annunciato in pubblico, di voler fondare un ordine indipendente, la pensiamo allo stesso modo.
+[name="Cavaliere Flametail"]  Il nome l'ho scelto io: lo chiamiamo Pinus Sylvestris, l'ordine Pinus Sylvestris, un ordine tutto nostro.
+[Character(name="avg_npc_122", name2="avg_430_fartth_1#3", focus=2)]
+[name="Justyna"]  —!
+[Character(name="avg_npc_122", name2="avg_430_fartth_1#3", focus=1)]
+[name="Cavaliere Flametail"]  Se non hai altri posti dove andare, Justyna, perché non pensi di unirti a noi e di venire con noi?
+[Character(name="avg_npc_122", name2="avg_430_fartth_1#3", focus=2)]
+[name="Justyna"]  Questo è… un invito?
+[name="Justyna"]  …Sei sicura?
+[Character(name="avg_npc_122#5", name2="avg_430_fartth_1#3", focus=1)]
+[name="Cavaliere Flametail"]  Mh, non sono stata abbastanza diretta?
+[Character(name="avg_npc_122", name2="avg_430_fartth_1#8", focus=2)]
+[name="Justyna"]  …
+[name="Justyna"]  L'ordine Pinus Sylvestris…
+[name="Justyna"]  Va bene. Mi unisco a voi.
+[name="Justyna"]  —Noi… insieme.
+[dialog]
+[character]
+[stopmusic(fadetime=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[Background(image="bg_black",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1.5, block=true)]	
+[Subtitle(text="Justyna, stai per partire?", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Suona ancora una volta il tuo zufolo. Qualunque cosa, quando suoni tu piace a tutti.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="……", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Che bello.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="D'ora in poi sarà difficile sentire le tue melodie. Ci mancherai tantissimo.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Te ne vai così lontano da sola, come si fa a non preoccuparsi? Hai tanta paura della solitudine, ma ti vergogni sempre a dirlo, e te ne stai solo seduta in silenzio accanto agli altri.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Dici che il vento riporterà qui la tua voce?", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Diventerai cavaliere. Siamo tutti sicuri che diventerai un cavaliere straordinario, proprio come, come quel Cavaliere Radioso che ti piace tanto.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Buona fortuna, Justyna.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Ricordati di tornare spesso a trovarci.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[subtitle]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[delay(time=1)]
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2.5, block=true)]
+[Background(image="bg_23_G07",screenadapt="coverall")]
+[delay(time=1)]
+[PlayMusic(intro="$distressed_intro", key="$distressed_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[character(name="avg_430_fartth_1",fadetime=1.5)]
+[delay(time=2)]
+[name="Justyna"]  Fin qui non dovrebbero esserci problemi. Più avanti c'è qualcuno ad aspettarci. Siamo al sicuro.
+[name="Justyna"]  Come vanno le ferite?
+[Character(name="avg_npc_103", name2="avg_430_fartth_1", focus=1)]
+[name="Cavaliere di Plastica"]  Nessun problema, sono graffi che non vale nemmeno la pena di nominare. Piuttosto, voi cavalieri infetti avete la base dentro la città, e non ai margini o in un villaggio?
+[name="Cavaliere di Plastica"]  Nessuno permetterebbe a degli infetti di vivere in questa città. Che trucco avete usato?
+[Character(name="avg_npc_103", name2="avg_430_fartth_1", focus=2)]
+[name="Justyna"]  Nessun trucco.
+[name="Justyna"]  Con i soldi, non è così difficile.
+[Character(name="avg_npc_103", name2="avg_430_fartth_1", focus=1)]
+[name="Cavaliere di Plastica"]  Ah, i soldi… Giusto: con i soldi, da queste parti, non c'è niente di difficile.
+[name="Cavaliere di Plastica"]  Ma se trapela qualcosa, finirete tutti arrestati per aver violato la legge.
+[Character(name="avg_npc_103", name2="avg_430_fartth_1#7", focus=2)]
+[name="Justyna"]  Prima che qualcuno dica quello che non deve, ci penseranno le mie frecce.
+[name="Justyna"]  Non permetterò a nessuno di mettere in pericolo l'ordine Pinus Sylvestris.
+[Character(name="avg_npc_103", name2="avg_430_fartth_1#7", focus=1)]
+[name="Cavaliere di Plastica"]  Allora fammi strada, presto. Al solo pensiero che quella feccia dell'Unione dei Senza Armatura se ne va ancora in giro libera, non resisto un attimo di più. Ora che ho deciso di mettermi contro la Camera di Commercio Generale, più in fretta mi muovo, meglio è.
+[name="Cavaliere di Plastica"]  Portami dal vostro capo, il cavaliere infetto capace di costringere un'infetta del tuo calibro a tirarmi fuori dall'ospedale contro la sua volontà.
+[Character(name="avg_npc_103", name2="avg_430_fartth_1#2", focus=2)]
+[name="Justyna"]  …
+[Character(name="avg_npc_103", name2="avg_430_fartth_1", focus=2)]
+[name="Justyna"]  …Non contro la mia volontà.
+[Character(name="avg_npc_103", name2="avg_430_fartth_1", focus=1)]
+[name="Cavaliere di Plastica"]  —Cosa?
+[Character(name="avg_npc_103", name2="avg_430_fartth_1", focus=2)]
+[name="Justyna"]  La missione di salvare il Cavaliere di Plastica non l'ha chiesta Sona. Ci sono voluta andare io. Non è contro la mia volontà.
+[Character(name="avg_npc_103", name2="avg_430_fartth_1", focus=1)]
+[name="Cavaliere di Plastica"]  …Come sarebbe? Credevo che nessuno dei due provasse la minima simpatia per l'altro.
+[name="Cavaliere di Plastica"]  O vuoi dirmi che l'hai fatto per il bene della causa?
+[Character(name="avg_npc_103", name2="avg_430_fartth_1#2", focus=2)]
+[name="Justyna"]  No.
+[Character(name="avg_npc_103", name2="avg_430_fartth_1#3", focus=2)]
+[name="Justyna"]  È solo che… tu hai una famiglia.
+[Character(name="avg_npc_103", name2="avg_430_fartth_1#3", focus=1)]
+[name="Cavaliere di Plastica"]  Che vuoi dire… Non sarà che?!
+[name="Cavaliere di Plastica"]  Quei vermi… hanno osato mettere le mani su quel bambino?!
+[Character(name="avg_npc_103", name2="avg_430_fartth_1", focus=2)]
+[name="Justyna"]  Non preoccuparti, Sona l'ha fatto sorvegliare per tutto il tempo. I sicari dell'Unione si sono ritirati, non hanno fatto niente a tuo figlio.
+[Character(name="avg_npc_103", name2="avg_430_fartth_1", focus=1)]
+[name="Cavaliere di Plastica"]  …
+[name="Cavaliere di Plastica"]  Per questo, ti ringrazierò.
+[Character(name="avg_npc_103", name2="avg_430_fartth_1", focus=2)]
+[name="Justyna"]  Ringrazia Sona. Ha organizzato tutto lei.
+[name="Justyna"]  Quanto a me, non volere che ti succeda qualcosa non ha niente a che fare con il fatto che tu mi piaccia o no.
+[Character(name="avg_npc_103", name2="avg_430_fartth_1#2", focus=2)]
+[name="Justyna"]  È solo che, quando ho visto tuo figlio…
+[Character(name="avg_npc_103", name2="avg_430_fartth_1#7", focus=2)]
+[name="Justyna"]  Senza di te, quel bambino non avrebbe più una casa.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_black",screenadapt="coverall")]
+[character(name="avg_430_fartth_1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[name="Justyna"]  Justyna la cavaliera ha un paese natale, una famiglia e degli amici che aspettano il suo ritorno.
+[name="Justyna"]  Ma tutto questo non appartiene a Justyna l'infetta.
+[name="Justyna"]  …Gli infetti non hanno un posto dove andare.
+[name="Justyna"]  No, non solo gli infetti: qui, tante persone non hanno un posto a cui tornare.
+[name="Justyna"]  Io ormai non posso più tornare indietro.
+[name="Justyna"]  Se il vento potesse davvero riportare a casa la mia voce…
+[character(name="avg_430_fartth_1#2")]
+[name="Justyna"]  …
+[character(name="avg_430_fartth_1")]
+[name="Justyna"]  …allora, ti prego, taci: non dire niente, a parte la melodia del mio zufolo.
+[name="Justyna"]  Lascia che Justyna resti una ragazza semplice, comune… che sogna di diventare cavaliere.
+[Dialog]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[Image]
