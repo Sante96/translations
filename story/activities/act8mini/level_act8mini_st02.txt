@@ -1,0 +1,820 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+4:11 P.M. Meteo/Coperto, visibilità 10 km
+Nave madre di Rhodes Island, reparto medico
+[playMusic(intro="$path_intro", key="$path_loop", volume=0.4)]
+[Dialog]
+[delay]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_infirmary",screenadapt="coverall")]
+[Character(name="char_003_kalts_1#1",fadetime=0,block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=4, block=true)]
+[name="Kal'tsit"]Puoi togliere gli elettrodi.
+[dialog]
+[Decision(options="Qual è il risultato?;……;Mi sento la testa calda e pesante, che fastidio.", values="1;2;3")]
+[Predicate(references="1;2")]
+[Character(name="char_003_kalts_1#3")]
+[name="Kal'tsit"]Nessuna novità di rilievo.
+[Predicate(references="3")]
+[Character(name="char_003_kalts_1#3")]
+[name="Kal'tsit"]Riposati un po', questi sintomi spariranno presto.
+[Predicate(references="1;2;3")]
+[name="Kal'tsit"]Dr. {@nickname}, nell'ultimo mese e passa ti ho sottoposto a sette scansioni cerebrali, e i risultati sono stati sempre più o meno gli stessi.
+[name="Kal'tsit"]Il tuo lobo temporale mediale non presenta problemi, e i neuroni delle altre aree cerebrali sono attivi come quelli della maggior parte dei giovani.
+[Character(name="char_003_kalts_1#1")]
+[name="Kal'tsit"]Perciò, a mio giudizio, d'ora in poi non sarà più necessario che tu venga così spesso in reparto per sottoporti a questi esami fastidiosi.
+[dialog]
+[Decision(options="E allora cos'ha la mia memoria?", values="1")]
+[Predicate(references="1")]
+[name="Kal'tsit"]Non c'è dubbio che tu abbia perso molti ricordi—nemmeno tu, con la più accurata delle finzioni, potresti manipolare i risultati di tutti gli esami.
+[name="Kal'tsit"]Si tratta di memoria episodica: riguarda la percezione soggettiva della tua identità e, ancor di più, tutto ciò che hai vissuto prima di addormentarti nel Sarcofago di Chernobog.
+[name="Kal'tsit"]Al contrario, la tua memoria procedurale si è ripresa con estrema rapidità.
+[name="Kal'tsit"]Lo confermano sia i rapporti di Amiya e Dobermann, sia le mie osservazioni: la conclusione è chiara.
+[name="Kal'tsit"]Le capacità di comando sul campo che hai dimostrato durante i fatti di Chernobog non sono poi molto inferiori a quelle di un tempo.
+[dialog]
+[Decision(options="Perché succede questo?;……;Quindi servo ancora a qualcosa?", values="1;2;3")]
+[Predicate(references="1")]
+[name="Kal'tsit"]Le cause di un danno alla memoria sono molte: alcune non dipendono da noi, altre sono di natura soggettiva.
+[name="Kal'tsit"]Gli esami medici possono soltanto escludere lesioni organiche.
+[Predicate(references="2")]
+[name="Kal'tsit"]Certo, parli molto meno di un tempo.
+[name="Kal'tsit"]Dato che il tuo centro del linguaggio non è danneggiato, posso solo ipotizzare che la perdita della memoria episodica abbia cambiato in parte il tuo carattere.
+[Predicate(references="3")]
+[name="Kal'tsit"]Per Rhodes Island, il tuo valore va ben oltre il semplice “servire a qualcosa”.
+[name="Kal'tsit"]Anche se avessi davvero perso tutta la memoria, fino a ridurti a una persona comune e smarrita, Amiya non si pentirebbe della scelta di salvarti, e a Rhodes Island ci sarà sempre un posto per te.
+[Predicate(references="1;2;3")]
+[name="Kal'tsit"]In ogni caso, credo che le competenze che hai conservato avranno un ruolo decisivo, come in passato.
+[dialog]
+[Decision(options="Voglio poterti aiutare.;Voglio poter aiutare Amiya.", values="1;2")]
+[Predicate(references="1;2")]
+[name="Kal'tsit"]Lo so.
+[name="Kal'tsit"]E vedo anche quanto ti stai impegnando.
+[name="Kal'tsit"]Da quando abbiamo lasciato Lungmen viaggiamo nelle lande: gli operatori hanno bisogno di un po' di respiro, e anche Amiya può riposarsi come si deve.
+[Character(name="char_003_kalts_1#4")]
+[name="Kal'tsit"]Anche tu hai bisogno di tirare il fiato, o sbaglio?
+[dialog]
+[Decision(options="Mi serve solo un po' di tempo per adattarmi.;……;Non ho intenzione di fermarmi qui.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Character(name="char_003_kalts_1#1")]
+[name="Kal'tsit"]Con l'aiuto di PRTS, immagino che non ti servirà molto tempo per adattarti al lavoro a Rhodes Island.
+[name="Kal'tsit"]Però non voglio che ti sforzi oltre misura.
+[name="Kal'tsit"]Non è solo Rhodes Island ad aver faticato a rialzarsi da un disastro immane: ci sei anche tu, Dr. {@nickname}.
+[name="Kal'tsit"]I tuoi parametri fisici sono tornati più o meno nella norma, ma la tua memoria è ancora danneggiata e il tuo stato mentale non si può certo definire stabile.
+[Character(name="char_003_kalts_1#2")]
+[name="Kal'tsit"]In quanto paziente, lavorare troppo non ti fa affatto bene.
+[dialog]
+[Decision(options="Anche tu sei una paziente.;Anche Amiya è una paziente.", values="1;2")]
+[Predicate(references="1")]
+[Character(name="char_003_kalts_1#3")]
+[name="Kal'tsit"]Io? Grazie della premura.
+[Character(name="char_003_kalts_1#1")]
+[name="Kal'tsit"]Non posso dire di essermi abituata all'oripatia, ma ti assicuro che sono di sicuro l'ultima persona di cui preoccuparsi.
+[Predicate(references="2")]
+[name="Kal'tsit"]Amiya sa che ti preoccupi per lei, e ultimamente sta più attenta alla sua salute di prima.
+[name="Kal'tsit"]Devo ammettere che certe cose, se le dici tu, hanno davvero più effetto che se le dico io.
+[Predicate(references="1;2")]
+[name="Kal'tsit"]Dr. {@nickname}, in appena un mese hai preso in mano la gestione del personale di tutti i reparti della nave.
+[name="Kal'tsit"]Inoltre ti vedo spesso ripercorrere le battaglie passate insieme agli operatori di combattimento, per studiare come ottimizzare ancora le tattiche.
+[name="Kal'tsit"]Perfino poco fa, durante l'esame, non hai smesso un attimo di leggere. Erano i rapporti giornalieri della nuova recluta arrivata qualche giorno fa, vero?
+[Character(name="char_003_kalts_1#3")]
+[name="Kal'tsit"]E poi ho visto i tuoi appunti.
+[name="Kal'tsit"]Annotazioni sui dettagli più insignificanti degli operatori, lampi di genio improvvisi mentre ragionavi di tattica…
+[name="Kal'tsit"]E poi formule per calcolare l'efficienza operativa di Rhodes Island, persino scarabocchi di cui non capisco il senso: sono tutte prove evidenti della tua dedizione al lavoro.
+[name="Kal'tsit"]Anche se la maggior parte dei compiti si potrebbe svolgere con l'aiuto di PRTS, credo che questo sia il tuo modo preferito di lavorare.
+[dialog]
+[Decision(options="È solo un modo per mettere in ordine le idee.;Ai dati di PRTS manca un po' di calore umano.;Non avrai mica letto le lamentele su di te?!", values="1;2;3")]
+[Predicate(references="1")]
+[name="Kal'tsit"]Man mano che gli appunti si fanno più spessi, i tuoi ragionamenti migliorano davvero.
+[Predicate(references="2")]
+[name="Kal'tsit"]PRTS è solo uno strumento. Non dipendere troppo dagli strumenti è una buona abitudine di lavoro.
+[Predicate(references="3")]
+[name="Kal'tsit"]Ah, quelle erano lamentele? Preferisco considerarle complimenti nei miei confronti.
+[Predicate(references="1;2;3")]
+[name="Kal'tsit"]Tutte le tue capacità si stanno riprendendo rapidamente, e non solo perché la tua memoria procedurale si è conservata: è soprattutto merito del tuo impegno fuori dal comune.
+[name="Kal'tsit"]Un esercizio consapevole aiuterà il tuo cervello a tornare rapidamente allo stato precedente al sonno, e potrebbe persino far riaffiorare i tuoi ricordi più in fretta di quanto prevedessi.
+[dialog]
+[Decision(options="Vuoi che mi riprenda il prima possibile?", values="1")]
+[Predicate(references="1")]
+[name="Kal'tsit"]Sono il tuo medico, e non c'è medico che non desideri la pronta guarigione dei suoi pazienti.
+[name="Kal'tsit"]Solo che, se crollassi per il troppo lavoro, ne risentirebbe anche Amiya.
+[dialog]
+[Decision(options="Ti importa solo di Amiya?;……;Ho capito: ti preoccupi per me.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Character(name="char_003_kalts_1#3")]
+[name="Kal'tsit"]Queste emozioni che lasci trapelare ogni tanto ti distinguono molto dal te di un tempo, ed è una cosa interessante; ma se le rivolgi a me, non ce n'è alcun bisogno.
+[name="Kal'tsit"]Te l'ho detto molte volte: assicurarmi della tua salute fisica e mentale è sempre stato uno dei miei compiti.
+[Character(name="char_003_kalts_1#4")]
+[name="Kal'tsit"]Quindi sì: anche qui, e non solo sul campo di battaglia, mi preoccupo per te.
+[dialog]
+[Decision(options="Che strano sentirti parlare così con me.;……;D'accordo.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Character(name="char_003_kalts_1#2")]
+[name="Kal'tsit"]L'esame di oggi è finito.
+[Character(name="char_003_kalts_1#3")]
+[name="Kal'tsit"]Come ti ho detto, la settimana prossima alla stessa ora non dovrai più presentarti qui.
+[name="Kal'tsit"]I controlli fissi del mattino e della sera dovranno continuare ancora per un po'. Se ne occuperà Lancet-2 al posto mio.
+[name="Kal'tsit"]Se dovessimo accorgerci che il tuo stato fisico non ti permette di continuare a lavorare, dovrai tornare subito in reparto.
+[name="Kal'tsit"]Ora puoi tornare al lavoro, Dottore.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character]
+[Background(image="bg_corridor",screenadapt="coverall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+4:32 P.M. Meteo/Coperto, visibilità 7 km
+Nave madre di Rhodes Island, corridoio fuori dal ponte di comando
+[dialog]
+[playsound(key="$d_gen_walk_n")]
+[character(name="char_183_skgoat_1",fadetime=1.5)]
+[delay(time=3)]
+[Character(name="avg_npc_088",name2="char_183_skgoat_1",focus=1)]
+[name="Navigatore A"]Signorina Earthspirit, cosa la porta qui?
+[Character(name="avg_npc_088",name2="char_183_skgoat_1",focus=2)]
+[name="Earthspirit"]Ho aggiornato il rapporto di monitoraggio geologico che ho consegnato stamattina.
+[Character(name="avg_npc_088",name2="char_183_skgoat_1",focus=1)]
+[name="Navigatore A"]Già un aggiornamento? Signorina Earthspirit, non è da lei.
+[Character(name="avg_npc_088",name2="char_183_skgoat_1",focus=2)]
+[name="Earthspirit"]I dati cambiano in fretta. Altrimenti non avrei rinunciato al mio pisolino pomeridiano.
+[name="Earthspirit"]Per favore, consegni il rapporto al suo caposquadra. In fondo ci sono i miei suggerimenti.
+[Character(name="avg_npc_088",name2="char_183_skgoat_1",focus=1)]
+[name="Navigatore A"]Va bene. Un'allerta per vento forte, giusto?
+[name="Navigatore A"]Nessun problema: il reparto ingegneria ha rinforzato i pannelli frangivento con due giorni d'anticipo, e la logistica ha già avvisato tutti gli operatori di stare lontani dalle zone a rischio dei ponti esterni.
+[stopmusic(fadetime=2)]
+[Character(name="avg_npc_088",name2="char_183_skgoat_1",focus=2)]
+[name="Earthspirit"]Non solo. Legga più sotto.
+[Character(name="avg_npc_088",name2="char_183_skgoat_1",focus=1)]
+[playMusic(intro="$mist_intro", key="$mist_loop", volume=0.4)]
+[name="Navigatore A"]Ehm… possibile forte tempesta di vento lungo la rotta? Si consiglia di ridurre la velocità o di deviare?
+[name="Navigatore A"]Signorina Earthspirit, questa tempesta di cui parla, che livello di pericolo ha?
+[Character(name="avg_npc_088",name2="char_183_skgoat_1",focus=2)]
+[name="Earthspirit"]…Non lo so.
+[name="Earthspirit"]Ho solo ipotizzato una possibilità sulla base di alcune anomalie nei dati. Ho osservato che più avanti si sta formando più di un ciclone, e che si rafforzano più in fretta del previsto.
+[Character(name="avg_npc_088",name2="char_183_skgoat_1",focus=1)]
+[name="Navigatore A"]Non è una conclusione un po' troppo vaga?
+[name="Navigatore A"]Questa rotta è stata stabilita un mese fa, approvata, confermata e messa in atto da tutte le parti: cambiarla adesso all'ultimo momento avrebbe conseguenze enormi.
+[name="Navigatore A"]All'ultima riunione c'era anche lei, signorina Earthspirit, giusto? La valutazione del rischio della rotta che abbiamo scelto è minima: negli ultimi dieci anni, le carovane ufficiali da Lungmen a Leithanien sono passate spesso di qui.
+[Character(name="avg_npc_088",name2="char_183_skgoat_1",focus=2)]
+[name="Earthspirit"]Sì. In teoria abbiamo evitato le zone soggette a Catastrofi, e la probabilità di incidenti è bassa.
+[Character(name="avg_npc_088",name2="char_183_skgoat_1",focus=1)]
+[name="Navigatore A"]Quindi nemmeno lei ne è sicura?
+[name="Navigatore A"]I piani alti ci chiedono di allontanarci il prima possibile da Ursus e da Lungmen; se decidessimo all'ultimo di fare una deviazione, temo che perderemmo tempo.
+[Character(name="avg_npc_088",name2="char_183_skgoat_1",focus=2)]
+[name="Earthspirit"]…Lasciamo stare. Mi basta essere sicura che lei abbia ricevuto il mio avviso.
+[name="Earthspirit"]Quanto alle vostre valutazioni, non rientrano nelle mie competenze: non ho il diritto di intromettermi.
+[Character(name="avg_npc_088",name2="char_183_skgoat_1",focus=1)]
+[name="Navigatore A"]Signorina Earthspirit, non vada via così di fretta: da protocollo, vado ad avvisare il caposquadra e ne discutiamo…
+[dialog]
+[Decision(options="Non c'è tempo.", values="1")]
+[Predicate(references="1")]
+[Character(name="avg_npc_088",fadetime=0,block=true)]
+[name="Navigatore A"]Eh? Dottore?! Come mai si trova qui?
+[name="Navigatore A"]Durante la navigazione normale non sta sempre nel suo ufficio?
+[dialog]
+[Decision(options="Stavo per salire sul ponte di comando.", values="1")]
+[Predicate(references="1")]
+[name="Navigatore A"]Che coincidenza…
+[name="Navigatore A"]Visto che il rapporto l'ha preso lei, vuole andare di persona a spiegare la situazione al nostro caposquadra?
+[dialog]
+[Decision(options="La tempesta è alle porte, se ne accorgerà presto.;È un'emergenza, ne parlo direttamente con Amiya.", values="1;2")]
+[Predicate(references="1;2")]
+[name="Navigatore A"]Cosa? È così grave? Allora siamo nei guai…
+[Character(name="char_183_skgoat_1",fadetime=0,block=true)]
+[name="Earthspirit"]Dottore, mi credi?
+[dialog]
+[Decision(options="Credo ai fatti.;Credo nei miei operatori.", values="1;2")]
+[Predicate(references="1;2")]
+[name="Earthspirit"]Allora vengo con te sul ponte di comando. Continuerò a osservare i cicloni in tempo reale e riferirò ogni sviluppo a te e alla signorina Amiya.
+[dialog]
+[Decision(options="Grazie, è la soluzione migliore.;Non chiedi gli straordinari?", values="1;2")]
+[Predicate(references="1;2")]
+[name="Earthspirit"]Rientra nelle mie competenze.
+[dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background(image="bg_bridge",screenadapt="coverall")]
+[character]
+4:39 P.M. Meteo/Coperto, visibilità 4 km
+Nave madre di Rhodes Island, ponte di comando
+[Dialog]
+[Character(name="char_013_riop",name2="char_002_amiya_1",focus=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[name="Addetto al controllo centrale"]Rapporto: la velocità del vento davanti a noi sta aumentando rapidamente!
+[name="Addetto al controllo centrale"]La visibilità continua a calare: se il vento sale a questo ritmo, nel giro di pochi minuti scenderà sotto il chilometro!
+[Character(name="char_013_riop",name2="char_002_amiya_1",focus=2)]
+[name="Amiya"]Avete attivato la guida assistita in modalità tempesta di sabbia?
+[Character(name="char_013_riop",name2="char_002_amiya_1",focus=1)]
+[name="Addetto al controllo centrale"]È già attiva da prima, come aveva disposto lei.
+[name="Addetto al controllo centrale"]Ma, signorina Amiya, temo che questa non sia una normale tempesta di sabbia…
+[playMusic(intro="$tense_intro", key="$tense_loop", volume=0.4)]
+[Character(name="avg_npc_012")]
+[name="Navigatore B"]Santo cielo!
+[characteraction(name="middle", type="jump", power=5, times=2, fadetime=0.51,block=true)]
+[dialog]
+[delay(time=1)]
+[Character(name="avg_npc_012",name2="char_002_amiya_1#6",focus=2)]
+[name="Amiya"]Pavel, cosa vede?
+[Character(name="avg_npc_012",name2="char_002_amiya_1#6",focus=1)]
+[name="Navigatore B"]I sensori rilevano una formazione di nubi temporalesche davanti a noi!
+[Character(name="avg_npc_012",name2="char_002_amiya_1#6",focus=2)]
+[name="Amiya"]—
+[character(name="char_002_amiya_1#7")]
+[name="Amiya"]Attivate gli altoparlanti e avvisate tutta la nave: Rhodes Island sta per attraversare una zona di temporali, il livello d'allerta sale di un grado!
+[name="Amiya"]Controllo centrale, ridurre subito la velocità!
+[dialog]
+[character]
+[CameraShake(duration=2, xstrength=50, ystrength=50, vibrato=30, randomness=90, fadeout=true, block=false)]
+[delay(time=3)]
+[character(name="char_002_amiya_1#5")]
+[name="Amiya"]Uh… quanto balla…
+[character(name="char_002_amiya_1#2")]
+[name="Amiya"]Qual è la situazione?
+[Character(name="char_013_riop",name2="char_002_amiya_1",focus=1)]
+[name="Addetto al controllo centrale"]La pressione sulle paratie laterali sta salendo alle stelle!
+[name="Addetto al controllo centrale"]I pannelli frangivento più esterni sono danneggiati al settanta per cento, praticamente fuori uso!
+[name="Addetto al controllo centrale"]E poi… vicino allo scafo rileviamo diverse fonti di calore anomale, l'ampiezza energetica si avvicina alla soglia d'allarme!
+[character(name="char_002_amiya_1#2")]
+[name="Amiya"]Vuol dire che…
+[dialog]
+[Decision(options="Hai capito bene: è una Catastrofe.", values="1")]
+[Predicate(references="1")]
+[character(name="char_002_amiya_1#5")]
+[name="Amiya"]Ah, Dr. {@nickname}!
+[name="Amiya"]Cosa… sta succedendo?
+[dialog]
+[Decision(options="Non c'è tempo per spiegare.;È un temporale a supercella.", values="1;2")]
+[Predicate(references="1;2")]
+[character(name="char_002_amiya_1")]
+[name="Amiya"]Va bene… ho capito.
+[dialog]
+[delay(time=0.5)]
+[character(name="char_002_amiya_1#7")]
+[playsound(key="$d_gen_transmissionget")]
+[name="Amiya"]Allerta Catastrofe di livello rosso su tutta la nave!
+[name="Amiya"]Evacuare il ponte uno, tranne il personale del ponte di comando; tutto il personale non tecnico dei ponti dal due al sei si raduni al riparo nella zona centrale!
+[name="Amiya"]Controllo centrale, per ora mantenete la velocità minima…
+[character(name="char_002_amiya_1")]
+[name="Amiya"]Navigatore, quanto durerà questa tempesta di sabbia e fulmini?
+[character(name="avg_npc_012")]
+[name="Navigatore B"]Tempeste improvvise come questa di solito passano in un'ora o due…
+[Character(name="avg_npc_088")]
+[name="Navigatore A"]Caposquadra, è difficile dirlo. Meglio ascoltare cosa consigliano il Dottore e la signorina Earthspirit.
+[dialog]
+[Decision(options="Earthspirit, comunica a tutti i risultati dei tuoi calcoli.", values="1")]
+[Predicate(references="1")]
+[Character(name="char_183_skgoat_1",fadetime=0,block=true)]
+[name="Earthspirit"]Sì, Dottore.
+[name="Earthspirit"]Signor Pavel, quello che le ha dato il Dottore è il rapporto che ho completato un'ora fa.
+[Character(name="avg_npc_012",name2="char_183_skgoat_1",focus=1)]
+[name="Navigatore B"]…Diversi piccoli cicloni nel raggio di due chilometri? Non promette niente di buono!
+[name="Navigatore B"]Questa Catastrofe non è una normale tempesta di sabbia e fulmini… temo che diventerà una Catastrofe di vento della massima intensità!
+[Character(name="avg_npc_012",name2="char_183_skgoat_1",focus=2)]
+[name="Earthspirit"]Posso usare i sensori del ponte di comando?
+[Character(name="avg_npc_012",name2="char_183_skgoat_1",focus=1)]
+[name="Navigatore B"]Certo, signorina Earthspirit. Avrei dovuto accorgermene anch'io…
+[Character(name="avg_npc_012",name2="char_183_skgoat_1",focus=2)]
+[name="Earthspirit"]Non deve sentirsi in colpa, signor Pavel: è un fenomeno del tutto anomalo, fuori dalla portata delle normali previsioni sulle Catastrofi. Persino il più navigato dei Messaggeri delle Catastrofi avrebbe faticato a coglierne i segnali in tempo.
+[name="Earthspirit"]Senza il sostegno del Dottore, anch'io per poco non avrei scartato quei valori anomali come semplici errori.
+[dialog]
+[Decision(options="Siamo ancora in tempo per volgere la situazione a nostro favore.;……;Ho un bruttissimo presentimento.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Character(name="avg_npc_012",name2="char_183_skgoat_1",focus=2)]
+[name="Earthspirit"]Dottore, signorina Amiya, i piccoli cicloni davanti a noi stanno convergendo e si stanno intensificando.
+[name="Earthspirit"]In altre parole, sta per formarsi il nucleo di un ciclone a vortici multipli.
+[name="Earthspirit"]Una volta formato il nucleo, stimo che il ciclone raggiungerà i due chilometri di diametro e durerà almeno sette-otto ore.
+[character(name="char_002_amiya_1")]
+[name="Amiya"]Se Rhodes Island mantiene la velocità e si avvicina al nucleo della tempesta, cosa succede?
+[Character(name="char_013_riop",name2="char_002_amiya_1",focus=1)]
+[name="Addetto al controllo centrale"]Se finissimo dentro il ciclone, lo scafo di Rhodes Island potrebbe scontrarsi ad alta velocità con la polvere di Originium attiva sollevata dal vento: l'equivalente di centinaia di bombe di Originium della potenza massima fatte esplodere tutte insieme contro le murate.
+[name="Addetto al controllo centrale"]Quanto alle conseguenze, signorina Amiya, chiedo il permesso di non immaginarle.
+[Character(name="char_013_riop",name2="char_002_amiya_1",focus=2)]
+[name="Amiya"]Siamo ancora in tempo per invertire la rotta?
+[Character(name="char_013_riop",name2="char_002_amiya_1",focus=1)]
+[name="Addetto al controllo centrale"]Ci provo…
+[Character(name="char_013_riop",name2="avg_npc_012",focus=2)]
+[name="Navigatore B"]Il nucleo della tempesta cambia direzione molto in fretta, e può raggiungere una velocità massima di quasi mille chilometri orari.
+[Character(name="char_013_riop",name2="avg_npc_012",focus=1)]
+[name="Addetto al controllo centrale"]Allora non ci provo neanche.
+[name="Addetto al controllo centrale"]Signorina Amiya, anche ritirandoci a tutta velocità, se non azzecchiamo la direzione Rhodes Island non riuscirà a sfuggire alla tempesta.
+[Character(name="char_002_amiya_1",name2="avg_npc_012",focus=1)]
+[name="Amiya"]A quanto pare possiamo solo restare fermi qui.
+[name="Amiya"]Signor Pavel, mi serve una valutazione dei danni allo scafo.
+[Character(name="char_002_amiya_1",name2="avg_npc_012",focus=2)]
+[name="Navigatore B"]In base alle esperienze passate, se restassimo sette ore intere in una tempesta di sabbia e fulmini di queste dimensioni, i ponti dall'uno al sei subirebbero in media danni intorno al quindici per cento…
+[name="Navigatore B"]Il ponte uno sarebbe il più colpito, e non si possono escludere vittime tra il personale.
+[Character(name="char_002_amiya_1#4",name2="avg_npc_012",focus=1)]
+[name="Amiya"]…Sarebbe il danno più grave subito dalla nave madre di Rhodes Island nell'ultimo anno.
+[name="Amiya"]Ma sembra che non ci sia altra scelta…
+[dialog]
+[Decision(options="Una soluzione c'è.", values="1")]
+[Predicate(references="1")]
+[character(name="char_002_amiya_1#2")]
+[name="Amiya"]Dottore?
+[dialog]
+[Decision(options="Non è necessario subire questi danni.;Non vorrai mica fermarti un mese per riparare la nave, no?", values="1;2")]
+[Predicate(references="1;2")]
+[character(name="char_002_amiya_1")]
+[name="Amiya"]No, se ci fermassimo nelle lande, Rhodes Island potrebbe andare incontro ad altri rischi.
+[dialog]
+[Decision(options="Abbiamo ancora un'altra possibilità.;Se non possiamo ritirarci e non vogliamo fermarci, cos'altro possiamo fare?", values="1;2")]
+[Predicate(references="1;2")]
+[character(name="char_002_amiya_1")]
+[name="Amiya"]Dottore, vuoi dire… che dovremmo andare avanti?
+[Character(name="char_013_riop",name2="char_002_amiya_1",focus=1)]
+[name="Addetto al controllo centrale"]Impossibile, la visibilità è troppo bassa!
+[name="Addetto al controllo centrale"]Anche con la guida assistita, non riesco a trovare la strada! Noi di Sargon lo sappiamo tutti: buttarsi a capofitto in una tempesta di sabbia come questa è un suicidio!
+[Character(name="char_013_riop",name2="char_002_amiya_1",focus=2)]
+[name="Amiya"]Signor Kamal, capisco le sue preoccupazioni.
+[name="Amiya"]Però io mi fido del Dottore.
+[character(name="char_002_amiya_1#7")]
+[name="Amiya"]Dr. {@nickname}, te la senti di guidare Rhodes Island attraverso la zona della Catastrofe?
+[dialog]
+[Decision(options="Mi serve che Earthspirit continui a calcolare le coordinate dei cicloni in tempo reale.;Sì.;Mi serve che PRTS mi aiuti a calcolare la forma d'onda dell'energia dell'Originium in superficie.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[character(name="char_002_amiya_1#7")]
+[name="Amiya"]Bene, tutti quanti, per favore, collaborate con il Dottore.
+[Character(name="char_013_riop",name2="char_002_amiya_1",focus=1)]
+[name="Addetto al controllo centrale"]Calcolare una rotta sicura in così poco tempo… sembra quasi uno scherzo.
+[Character(name="char_013_riop",name2="char_002_amiya_1",focus=2)]
+[name="Amiya"]Se si tratta del Dottore, ce la farà di sicuro.
+[Character(name="char_013_riop",name2="char_002_amiya_1",focus=1)]
+[name="Addetto al controllo centrale"]Ho sentito parlare delle capacità del Dottore… ma pilotare una nave non è come comandare sul campo di battaglia!
+[Character(name="char_013_riop",name2="avg_npc_012",focus=2)]
+[name="Navigatore B"]Neanch'io ne sono convinto… Certo, non dubito delle capacità del Dottore, ma questo metodo di calcolo in tempo reale non l'ho mai sentito nominare…
+[dialog]
+[Character(name="char_183_skgoat_1")]
+[delay(time=1)]
+[name="Earthspirit"]…Potrebbe anche funzionare.
+[Character(name="char_183_skgoat_1",name2="avg_npc_012",focus=2)]
+[name="Navigatore B"]Signorina Earthspirit, lei capisce queste formule che il Dottore scrive a tutta velocità?
+[Character(name="char_183_skgoat_1",name2="avg_npc_012",focus=1)]
+[name="Earthspirit"]No.
+[name="Earthspirit"]Però mi sembrano familiari.
+[name="Earthspirit"]Ecco… una formula simile l'ho sentita nominare un paio di giorni fa da una giovane promessa appena arrivata a bordo, solo che quella del Dottore è molto più complessa e articolata.
+[dialog]
+[Decision(options="Ho dato la rotta al navigatore.;Se servono cambi di direzione immediati, conto sulla collaborazione del controllo centrale.;Amiya, è tutto pronto.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[character(name="char_002_amiya_1")]
+[name="Amiya"]Allora avanti tutta!
+[dialog]
+[Decision(options="Ti aiuto a dirigere le operazioni.;Lascia fare a me.", values="1;2")]
+[Predicate(references="1;2")]
+[Predicate(references="1")]
+[name="Amiya"]No, Dottore, così è troppo poco efficiente.
+[name="Amiya"]In questa situazione Rhodes Island ha bisogno di un solo comandante.
+[Predicate(references="2")]
+[name="Amiya"]Bene, Dottore, vieni un po' più avanti, al mio posto.
+[Predicate(references="1;2")]
+[character(name="char_002_amiya_1#7")]
+[name="Amiya"]Dr. {@nickname}, dal momento in cui ti ho visto comparire sul ponte di comando, ero certa che la situazione avrebbe preso una piega migliore.
+[name="Amiya"]Attenzione, a tutti sul ponte di comando—
+[name="Amiya"]Da questo momento, il comando della nave madre di Rhodes Island viene affidato interamente a Dr. {@nickname}!
+[dialog]
+[Decision(options="Avvisate Closure: tutti i compartimenti in modalità risparmio energetico!;Tutta l'energia ai motori!", values="1;2")]
+[Predicate(references="1;2")]
+[character(name="avg_npc_012")]
+[name="Navigatore B"]Sì, Dottore!
+[playsound(key="$d_gen_transmissionget")]
+[Delay(time=1)]
+[character(name="char_002_amiya_1")]
+[name="Amiya"]Comunicazione da Closure: i motori sono pronti, e lei spera che questa idea “da matti” funzioni…
+[Character(name="char_002_amiya_1",name2="char_183_skgoat_1",focus=2)]
+[name="Earthspirit"]Una follia ogni tanto non guasta.
+[Character(name="char_002_amiya_1",name2="char_013_riop",focus=2)]
+[name="Addetto al controllo centrale"]Se avessi saputo che avremmo guidato la nave in questo modo, mi sarei portato qualcosa da bere.
+[dialog]
+[Decision(options="Rhodes Island, avanti tutta!", values="1")]
+[Predicate(references="1")]
+[dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Character]
+[CameraShake(duration=-1, xstrength=30, ystrength=30, vibrato=30, randomness=60, fadeout=false, block=false)]
+[Image(image="bg_0_rhodes", fadetime=0, xScale=1.4, yScale=1.4,x=100)]
+[PlaySound(key="$smallearthquake",channel="bgs", volume=1,block=false,loop=false)]
+[ImageTween(image="bg_0_rhodes", fadetime=0.5, xScaleFrom=1.4, yScaleFrom=1.4, xScaleTo=1.2, yScaleTo=1.2,xFrom=100,xTo=-50,duration=30)]
+[Blocker(a=0, fadetime=1, block=true)]
+[Blocker(a=0, fadetime=1, block=true)]
+[name="Addetto al controllo centrale"]A questa velocità mi sanguina il naso!
+[name="Navigatore B"]Quello è perché ti ho dato una gomitata sul naso… Scusa, con tutto questo sballottamento non riesco proprio a controllare braccia e gambe.
+[name="Addetto al controllo centrale"]Gli ammortizzatori antivibrazione sono andati?
+[name="Navigatore B"]A quanto pare non sono solo io: è l'intera nave che sta andando in pezzi.
+[name="Navigatore B"]Signorina Earthspirit, lei non ha ancora staccato gli occhi dallo schermo…
+[name="Earthspirit"]Il ciclone numero due continua a spostarsi a trenta gradi sud-est, il ciclone numero tre… il numero quattro…
+[name="Amiya"]Dottore, prendimi la mano!
+[dialog]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[CameraShake(duration=0.2, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Character]
+[delay(time=0.6)]
+[image]
+[dialog]
+[Decision(options="Amiya, ti tengo.", values="1")]
+[Predicate(references="1")]
+[Background]
+[delay(time=0.5)]
+[Blocker(a=0.4, r=255,g=0,b=0, fadetime=0, block=true)]
+[PlaySound(key="$fightgeneral", volume=1)]
+[Blocker(a=0, r=255,g=0,b=0, fadetime=0.5, block=true)]
+[CameraShake(duration=0.5, xstrength=40, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, r=255,g=255, b=255, fadetime=0.1, block=true)]
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0, block=true)]
+[Background(image="bg_bridge",screenadapt="coverall")]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=2, block=true)]
+[character(name="char_002_amiya_1#5")]
+[name="Amiya"]Dottore, ti ho pestato un piede?
+[dialog]
+[Decision(options="Non fa niente, puoi stringere ancora più forte.;……;Le tue orecchie mi fanno il solletico sulla faccia.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[character(name="char_002_amiya_1#4")]
+[name="Amiya"]Adesso balla un po' meno, vero?
+[dialog]
+[Decision(options="Virare a destra!!!", values="1")]
+[Predicate(references="1")]
+[dialog]
+[CameraShake(duration=1, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_gen_explo_n")]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=1)]
+[Character(name="char_013_riop")]
+[name="Addetto al controllo centrale"]Hah… quel colpo di prima, non mi ero neanche accorto che stesse arrivando una raffica così forte: se la nave ci fosse finita dentro, a questa velocità chissà se saremmo riusciti a tenerla stabile!
+[Character(name="char_013_riop",name2="avg_npc_012",focus=2)]
+[name="Navigatore B"]…Una raffica discendente ha toccato il suolo?
+[character(name="char_183_skgoat_1")]
+[name="Earthspirit"]Mancano solo due minuti alla formazione del nucleo della tempesta.
+[dialog]
+[Decision(options="Mantenete la rotta attuale, avanti!", values="1")]
+[Predicate(references="1")]
+[Character(name="char_013_riop")]
+[name="Addetto al controllo centrale"]Aspettate, vedo il ciclone!
+[name="Addetto al controllo centrale"]Ce n'è uno a sinistra, e uno anche a destra!
+[name="Addetto al controllo centrale"]Ci stanno chiudendo in mezzo: ancora due o tre minuti e Rhodes Island ci finirà contro!
+[dialog]
+[Decision(options="Avanti.", values="1")]
+[Predicate(references="1")]
+[Character(name="char_013_riop")]
+[name="Addetto al controllo centrale"]È impossibile evitarli, lo spazio che ci resta è troppo poco!
+[dialog]
+[Decision(options="Fidati di me.", values="1")]
+[Predicate(references="1")]
+[Character(name="char_013_riop")]
+[name="Addetto al controllo centrale"]Dottore, io vorrei fidarmi di te!!!
+[name="Addetto al controllo centrale"]Ma non mi fido abbastanza di me stesso!
+[name="Addetto al controllo centrale"]E va bene, se la signorina Amiya fa quello che dici tu, lo faccio anch'io: dovessi legarmi la mano alla leva di comando, la spingo fino in fondo!
+[name="Addetto al controllo centrale"]Solo che mi pento tanto di aver accettato di fare cambio di turno con quella peste di George…
+[dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Character]
+[CameraShake(duration=-1, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=false, block=false)]
+[delay(time=0.5)]
+[Image(image="avg_7_9",xScale=1.2,yScale=1.2, fadetime=0)]
+[PlaySound(key="$blizzard",channel="bgs", volume=1,block=false,loop=false)]
+[ImageTween(xFrom=-128, xTo=128, duration=5, block=false)]
+[Blocker(a=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[Background(image="bg_black",screenadapt="coverall",fadetime=2)]
+[name="Earthspirit"]Settantacinque metri, cinquanta metri, trenta metri…
+[name="Navigatore B"](Deglutisce nervosamente) Non avevo mai osservato un ciclone da Catastrofe così da vicino…
+[name="Amiya"]Dottore…
+[dialog]
+[Decision(options="Amiya, hai paura?;……;Mi stai stritolando la mano.", values="1;2;3")]
+[Predicate(references="1")]
+[name="Amiya"]Sono un po' tesa, ma non ho paura.
+[Predicate(references="2")]
+[name="Amiya"]Sono un po' tesa. Ma non preoccuparti, Dottore, non ho paura.
+[Predicate(references="3")]
+[name="Amiya"]Scusa, Dottore, sono un po' tesa. Ma non ho paura.
+[Predicate(references="1;2;3")]
+[name="Amiya"]In passato, insieme a te, Dottore, ho vissuto tanti momenti come questo.
+[name="Amiya"]Più ci si avvicina alla disperazione, più è splendido lo spettacolo che tutti, con la speranza nel cuore, riescono a vedere.
+[name="Amiya"]Dottore, me l'hai insegnato tu.
+[dialog]
+[Decision(options="La speranza nasce dall'impegno di chi non si arrende fino all'ultimo istante.", values="1")]
+[Predicate(references="1")]
+[name="Amiya"]Sì, Dottore, una volta hai detto esattamente le stesse parole.
+[dialog]
+[PlaySound(key="$alarmenter",channel="bgs", volume=1,block=false,loop=true)]
+[Blocker(a=0.4, r=255,g=0,b=0, fadetime=0.7, block=true)]
+[Blocker(a=0, r=255,g=0,b=0, fadetime=0.7, block=true)]
+[Blocker(a=0.4, r=255,g=0,b=0, fadetime=0.7, block=true)]
+[StopSound(channel="bgs", fadetime=0)]
+[Blocker(a=0, r=255,g=0,b=0, fadetime=0.7, block=true)]
+[Blocker(a=0.4, r=255,g=0,b=0, fadetime=0.7, block=false)]
+[playsound(key="$d_gen_transmissionget")]
+“Allarme rosso, allarme rosso…”
+“Attenzione a tutto il personale, prepararsi all'impatto!”
+[name="Amiya"]Anche questa crisi la supereremo insieme!
+[Image(fadetime=1)]
+[Musicvolume(volume=0,fadetime=1)]
+[Background(image="bg_black",screenadapt="coverall",fadetime=2)]
+[dialog]
+[character]
+[delay(time=1)]
+[CameraShake(duration=1, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[stopmusic(fadetime=3)]
+[PlaySound(key="$d_gen_explo_n")]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=1, block=true)]
+[delay(time=2.5)]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=3, block=true)]
+[delay(time=2)]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[Background(image="bg_0_rhodes3",screenadapt="coverall",fadetime=5)]
+[CameraShake(duration=3, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=4, block=true)]
+[delay(time=2)]
+[dialog]
+[playMusic(intro="$warm_intro", key="$warm_loop", volume=0.4)]
+[Decision(options="Sì, ce l'abbiamo fatta.;Guarda.;I miei calcoli erano esatti al millimetro.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[name="Amiya"]Il vento si è calmato… e anche il colore del cielo è cambiato.
+[name="Navigatore B"]Rapporto: Rhodes Island ha lasciato la zona della Catastrofe!!
+[name="Navigatore B"]I danni su tutti i ponti sono inferiori al cinque per cento, e nessuno si è fatto male!
+[dialog]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[StopSound(channel="bgs", fadetime=1)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Character]
+[Background(image="bg_bridge",screenadapt="coverall")]
+[delay(time=0.6)]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=2, block=true)]
+[Musicvolume(volume=0.4,fadetime=1)]
+[character(name="char_002_amiya_1#4")]
+[name="Amiya"]Meno male…
+[Character(name="char_013_riop",name2="avg_npc_012",focus=1)]
+[name="Addetto al controllo centrale"]Il naso, che male, che male… Pavel, lo sai che mi hai di nuovo colpito il naso?
+[Character(name="char_013_riop",name2="avg_npc_012",focus=2)]
+[name="Navigatore B"]E allora? Siamo vivi, capisci?
+[Character(name="char_013_riop",name2="avg_npc_012",focus=1)]
+[name="Addetto al controllo centrale"]E va bene, mi devi una bevuta.
+[Character(name="char_013_riop",name2="avg_npc_012",focus=2)]
+[name="Navigatore B"]Ordina pure quello che vuoi, stavo per fare un errore enorme.
+[name="Navigatore B"]Dottore, per fortuna c'eri tu!
+[Character(name="char_183_skgoat_1")]
+[name="Earthspirit"]Dottore, calcoli davvero magistrali.
+[Character(name="char_013_riop")]
+[name="Addetto al controllo centrale"]Dottore, il tuo modo di comandare è sempre così da brivido? Ahah, la prossima volta portami di nuovo con te!
+[Character(name="avg_npc_088")]
+[name="Navigatore A"]Dottore, ma come ha fatto? Sembra quasi che conosca qualche Arte profetica: ha messo piede sul ponte di comando proprio un attimo prima che finissimo dentro la Catastrofe!
+[dialog]
+[Decision(options="A dire il vero, anch'io avevo il cuore in gola.;……;Non dovremmo festeggiare?", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[character(name="char_002_amiya_1#2")]
+[name="Amiya"]Dottore…
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Subtitle(text="Amiya ti abbraccia all'improvviso, e ti accorgi che le mani che ti stringono la vita premono ancora più forte di quando la nave si è lanciata nella tempesta.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[subtitle]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[delay(time=1)]
+[character(name="char_002_amiya_1#10")]
+[name="Amiya"]Grazie… grazie di stare al mio fianco.
+[stopmusic(fadetime=3)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[Background(image="bg_room_2")]
+[Delay(time=3)]
+[playMusic(intro="$newhope01_intro", key="$newhope01_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[Character(name="char_003_kalts_1#3",fadetime=0.3,block=true)]
+[name="Kal'tsit"]Una bella prova.
+[dialog]
+[Decision(options="Ho fatto solo il mio dovere.;……;Grazie del complimento.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[name="Kal'tsit"]Il rapporto tra la velocità di autoreplicazione dell'Originium e l'incremento di energia—hai applicato queste conoscenze al calcolo delle traiettorie di una Catastrofe di vento.
+[name="Kal'tsit"]In passato hai già dimostrato capacità simili, aiutando i compagni di allora a ridurre i danni delle calamità. Per questo c'era chi ti considerava un'autorità in fatto di Catastrofi.
+[name="Kal'tsit"]Ma qui ci siamo solo tu e io, e sappiamo entrambi qual è la tua vera specialità.
+[dialog]
+[Decision(options="E qual è la mia specialità?;……;Di nuovo? Non lo so.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[name="Kal'tsit"]Quella formula… te la ricordi ancora.
+[dialog]
+[Decision(options="Prima non me la ricordavo.;Mi è saltata fuori dalla testa da sola.", values="1;2")]
+[Predicate(references="1;2")]
+[name="Kal'tsit"]È una formula che hai creato tu, con le tue mani, un tempo.
+[name="Kal'tsit"]Nell'ultimo mese hai consultato una gran quantità di materiale sull'Originium e sulle Catastrofi, e nei tuoi appunti hai lasciato moltissimi calcoli.
+[name="Kal'tsit"]Forse la crisi ha spinto il tuo cervello a ripescare ricordi profondi, o forse l'hai riscoperta nelle conoscenze che avevi lasciato tu.
+[name="Kal'tsit"]Se sei in grado di ricordare questa formula, vuol dire che conservi ancora una conoscenza di base della natura dell'Originium.
+[name="Kal'tsit"]In altre parole, non hai mai dimenticato chi sei: una persona che studia l'Originium.
+[dialog]
+[Decision(options="Voglio continuare a studiarlo.;È come se fosse la mia missione.", values="1;2")]
+[Predicate(references="1;2")]
+[name="Kal'tsit"]Consideri lo studio dell'Originium la tua missione; eppure, le nostre azioni non dovrebbero mai essere vincolate soltanto da una missione.
+[name="Kal'tsit"]Dr. {@nickname}, che cosa rende così forte il tuo desiderio di studiare l'Originium?
+[dialog]
+[Decision(options="Tu e Amiya avete entrambe l'oripatia.;Questa terra è piena di sofferenze nate dall'Originium.;Voglio porre fine a questa sciagura.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[name="Kal'tsit"]Tempo fa ho sentito un'altra risposta.
+[name="Kal'tsit"]Quella risposta somigliava molto a ciò che hai detto oggi, eppure era completamente diversa.
+[name="Kal'tsit"]Chi la pronunciò aveva una sete istintiva di verità sconosciute, e non esitava a gettarsi anima e corpo nel salvare vite.
+[name="Kal'tsit"]Eppure, a volte, salvare significa anche distruggere—me l'ha detto la stessa persona.
+[name="Kal'tsit"]Allora, quella risposta è ancora lì, in fondo al tuo cervello?
+[dialog]
+[Decision(options="Vale anche se non me la ricordo?;……;Se lo dici tu.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[name="Kal'tsit"]Amiya dice che oggi, sul ponte di comando, sembravi un vero “oracolo”.
+[dialog]
+[Decision(options="Ho solo fatto bene i compiti.;……;Perché mi stai fissando?", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[name="Kal'tsit"]Dr. {@nickname}, dovrei credere nella scienza.
+[name="Kal'tsit"]Quando sono arrivati i risultati del primo esame sul tuo cervello, temevo che ci fossero stati errori nella procedura; così c'è stato un secondo esame, un terzo… fino al settimo.
+[name="Kal'tsit"]La ragione mi diceva che tre risultati ripetuti bastavano a dimostrare che non stavi mentendo.
+[name="Kal'tsit"]Hai davvero perso una quantità notevole di ricordi: non ricordi cosa hai fatto a Theresa, e hai dimenticato perché ti trovi qui.
+[name="Kal'tsit"]Tutto questo ha creato una grande… divergenza tra te e la persona che conoscevo un tempo.
+[name="Kal'tsit"]Eppure, proprio come quando ti ho fatto fare il settimo esame, in questo momento torno a dubitare: chi è davvero la persona che ho davanti?
+[name="Kal'tsit"]Quanto del passato è rimasto, e quanto di nuovo sta germogliando?
+[dialog]
+[Decision(options="Ti stai di nuovo facendo guidare dalle emozioni.;Sette esami sono stati davvero una tortura!", values="1;2")]
+[Predicate(references="1")]
+[name="Kal'tsit"]Forse. Non lo nego. Ciò che ti riguarda riesce sempre a smuovere facilmente le mie emozioni.
+[name="Kal'tsit"]Ma nasce anche da una razionalità portata all'estremo.
+[name="Kal'tsit"]Spero che tu capisca: gli esami possono avere margini d'errore, e quando si tratta di te, non posso più permettermi errori.
+[Predicate(references="2")]
+[name="Kal'tsit"]Per questo, ti chiedo scusa.
+[name="Kal'tsit"]Comunque, avere un quadro più preciso di come procede il recupero della tua memoria ha anche dei benefici concreti per la tua salute.
+[Predicate(references="1;2")]
+[dialog]
+[Decision(options="C'è una cosa che volevo chiederti da tanto tempo.", values="1")]
+[Predicate(references="1")]
+[dialog]
+[Decision(options="A parte il tuo ruolo di medico, vuoi che io recuperi la memoria?", values="1")]
+[Predicate(references="1")]
+[name="Kal'tsit"]…Le cose hanno spesso due facce, e così anche i sentimenti delle persone. 
+[name="Kal'tsit"]Non ho mai nascosto l'odio che provo per il te del passato, ma… per quanto non voglia ammetterlo, l'odio non è tutto.
+[dialog]
+[Decision(options="Vuoi tutte le capacità della persona di un tempo.;Provi nostalgia per la persona che odi?;Vuoi conoscere la verità sul passato.", values="1;2;3")]
+[Predicate(references="1")]
+[name="Kal'tsit"]Se mi servisse solo la forza, credo che tu ce la faresti anche adesso, anzi… potresti fare persino meglio.
+[Predicate(references="2")]
+[Character(name="char_003_kalts_1#3")]
+[name="Kal'tsit"]…Nostalgia?
+[name="Kal'tsit"]È una parola troppo semplice. Le lingue di questa terra si sono evolute per migliaia di anni, e ancora non sono riuscita a trovare la parola giusta per riassumere quello che provo nei tanti momenti in cui penso a te.
+[Predicate(references="3")]
+[name="Kal'tsit"]Senza dubbio voglio conoscere quella risposta.
+[name="Kal'tsit"]Sentirla dalla tua bocca sarebbe la cosa migliore, ma non rinuncerò a cercare la verità anche per altre strade.
+[Predicate(references="1;2;3")]
+[name="Kal'tsit"]Ora tocca a me fare una domanda.
+[name="Kal'tsit"]Dr. {@nickname}, vuoi recuperare la memoria?
+[dialog]
+[Decision(options="Sì.;No.", values="1;2")]
+[Predicate(references="1;2")]
+[name="Kal'tsit"]Che tu risponda sì o no, vedo la tua esitazione.
+[name="Kal'tsit"]Una volta recuperata la memoria, molte delle tue domande avranno una risposta, ma non tutte le risposte ti soddisferanno.
+[name="Kal'tsit"]Saprai da dove nascono tutti i sentimenti che si riversano sul te di adesso: l'odio mio e di W, la fiducia incondizionata di Amiya, o… quelli ancora più antichi.
+[name="Kal'tsit"]Troppi ricordi, emozioni troppo violente, ti riempiranno il cervello in un istante—
+[name="Kal'tsit"]Credimi, in quei momenti non si prova soltanto stanchezza.
+[name="Kal'tsit"]E la cosa ancora più spaventosa è che, quando il passato verrà davvero a cercarti, dovrai fare una scelta.
+[name="Kal'tsit"]E se i ricordi fossero troppo forti, se cancellassero senza fatica tutti i tuoi sforzi di adesso e ti trascinassero di nuovo in quell'abisso da cui per innumerevoli anni non hai trovato via d'uscita?
+[name="Kal'tsit"]Se il te di adesso venisse sconfitto, tutto ciò che hai costruito con tanta fatica crollerebbe, e la tua vita potrebbe non appartenerti mai più.
+[name="Kal'tsit"]Perciò te lo chiedo di nuovo—
+[name="Kal'tsit"]Dr. {@nickname}, te la senti?
+[dialog]
+[Decision(options="……", values="1")]
+[Predicate(references="1")]
+[name="Kal'tsit"]Se avremo abbastanza fortuna, non dovrai rispondere a questa domanda tanto presto.
+[name="Kal'tsit"]Dr. {@nickname}, devo ringraziarti: in questo mese e passa mi hai fatto vedere alcune possibilità nuove.
+[name="Kal'tsit"]Soprattutto oggi, quando ho scoperto che ricordi ancora quella formula.
+[Character(name="char_003_kalts_1#4")]
+[name="Kal'tsit"]A quanto pare, non siamo solo noi due a prepararci per quel giorno.
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]Lo sospettavo da tempo: un apparecchio domestico di ripristino fisiologico non può avere un guasto che cancella la memoria—
+[name="Kal'tsit"]Soprattutto, non può cancellare in modo selettivo proprio la parte che più probabilmente influenzerebbe le tue scelte, conservando invece quella che per te ha più significato.
+[name="Kal'tsit"]Dr.{@nickname}…
+[name="Kal'tsit"]Credo che lei si fidasse di te ancora più di quanto io abbia mai capito.
+[name="Kal'tsit"]Se è così, anche noi dobbiamo continuare a impegnarci.
+[name="Kal'tsit"]Come ti ho detto innumerevoli volte, ti aiuterò, finché resteremo dalla stessa parte.
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[Background(image="bg_rhodescom",screenadapt="coverall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]
+7:43 P.M. Meteo/Coperto
+Nave madre di Rhodes Island, sala di comando
+[PlaySound(key="$doorknockquite", volume=1)]
+[delay(time=1)]
+[name="？？？"]Prof, è qui?
+[dialog]
+[Decision(options="Eyjafjalla? Avanti, entra.", values="1")]
+[Predicate(references="1")]
+[Character(name="char_empty")]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[characteraction(name="middle", type="move", xpos=200, fadetime=0.3, block=true)]
+[delay(time=0.51)]
+[characteraction(name="middle", type="move", xpos=-200, fadetime=1, block=false)]
+[Character(name="char_180_amgoat_1")]
+[delay(time=2)]
+[name="Eyjafjalla"]Prof, mi hanno detto che voleva vedermi…
+[dialog]
+[Decision(options="Questa è per te.", values="1")]
+[Predicate(references="1")]
+[name="Eyjafjalla"]È la mia domanda per entrare nel reparto operativo… eh? È stata approvata?
+[Character(name="char_180_amgoat_1#6")]
+[name="Eyjafjalla"]Che bello! Tutti dicevano che, per via della mia malattia, lei e la signorina Amiya non avreste mai dato il permesso.
+[dialog]
+[Decision(options="Ho convinto Amiya.", values="1")]
+[Predicate(references="1")]
+[Character(name="char_180_amgoat_1#1")]
+[name="Eyjafjalla"]Quindi l'ha approvata lei di persona? Grazie…
+[dialog]
+[Decision(options="Il rapporto che hai consegnato stamattina ha aiutato Rhodes Island a superare una crisi.", values="1")]
+[Predicate(references="1")]
+[Character(name="char_180_amgoat_1#5")]
+[name="Eyjafjalla"]La crisi di cui parla è… la Catastrofe di oggi pomeriggio?
+[name="Eyjafjalla"]Prof, ha letto la mia analisi?
+[dialog]
+[Decision(options="Le tue osservazioni sui segni di espansione dei giacimenti di Originium erano molto precise.;Hai previsto la Catastrofe a partire dall'aumento dell'attività dell'Originium in superficie.", values="1;2")]
+[Predicate(references="1;2")]
+[Character(name="char_180_amgoat_1#1")]
+[name="Eyjafjalla"]Ho solo avanzato un'ipotesi.
+[name="Eyjafjalla"]Dicevano tutti che in questa zona la densità dei giacimenti di Originium vicino alla superficie è molto bassa, ma una situazione identica l'avevo già vista vicino ai vulcani nel sud di Leithanien…
+[name="Eyjafjalla"]Anche una piccola quantità di Originium, nelle condizioni giuste, può proliferare rapidamente in poco tempo.
+[name="Eyjafjalla"]Un paio di giorni fa, dopo le cure quotidiane, stavo facendo la mia solita passeggiata vicino ai dormitori, e su un campione di sabbia depositato su un oblò ho osservato un fenomeno simile.
+[name="Eyjafjalla"]Nei terreni sabbiosi, un'esplosione di energia dell'Originium fa salire rapidamente la temperatura del suolo, e così aumenta di molto la probabilità di grandi Catastrofi di vento…
+[Character(name="char_180_amgoat_1#3")]
+[name="Eyjafjalla"]Ah… mi scusi, Prof, quando comincio a parlare di queste cose non mi fermo più…
+[dialog]
+[Decision(options="Prego, continua.", values="1")]
+[Predicate(references="1")]
+[Character(name="char_180_amgoat_1#2")]
+[name="Eyjafjalla"]Il resto l'ha già letto nel rapporto, vero?
+[name="Eyjafjalla"]Prof, non me lo sarei mai aspettato: con tutto il lavoro che ha, legge perfino i rapporti che scriviamo così, alla buona.
+[dialog]
+[Decision(options="Ho letto anche la tua tesi.;La tua ricerca è molto interessante.;Ho detto che mi impegno tanto, eppure c'è ancora un sacco di gente convinta che io usi qualche Arte.", values="1;2;3")]
+[Predicate(references="1;2")]
+[Character(name="char_180_amgoat_1#1")]
+[name="Eyjafjalla"]Prof, la mia ricerca le interessa?
+[Predicate(references="3")]
+[Character(name="char_180_amgoat_1#4")]
+[name="Eyjafjalla"]Esistono davvero Arti dell'Originium così prodigiose?
+[name="Eyjafjalla"]…
+[name="Eyjafjalla"]…
+[dialog]
+[delay(time=1)]
+[Character(name="char_180_amgoat_1#6")]
+[characteraction(name="middle", type="jump", power=20, fadetime=0.5,block=false)]
+[name="Eyjafjalla"]Ah… ho capito, Prof, sta scherzando.
+[Character(name="char_180_amgoat_1#1")]
+[Predicate(references="1;2;3")]
+[name="Eyjafjalla"]Se non avesse tanto da fare, mi piacerebbe proprio restare ancora un po' a chiacchierare con lei.
+[Predicate(references="1;2;3")]
+[Character(name="char_180_amgoat_1#1")]
+[dialog]
+[Decision(options="Aspetta che finisca questo lavoro.;Intanto guardati pure intorno.", values="1;2")]
+[Predicate(references="1;2")]
+[Character(name="char_180_amgoat_1#1")]
+[name="Eyjafjalla"]Prof, quanti libri ha sulla scrivania…
+[name="Eyjafjalla"]“Costumi e usanze della Grande Yan”, “La torre senza leggende”, “Note di osservazione sulla giustizia di Columbia”, “Conquista e assimilazione”… Prof, sono tutti libri che legge di solito?
+[name="Eyjafjalla"]Che varietà… non somiglia per niente alle librerie dei professori che conosco.
+[dialog]
+[Decision(options="Credo che questo sia quello che ti interessa di più.", values="1")]
+[Predicate(references="1")]
+[name="Eyjafjalla"]Sono i suoi… appunti di ricerca sulle Catastrofi?
+[dialog]
+[Decision(options="Sono solo appunti di lettura.;Ci ho scritto qualche ipotesi, niente di che.;Diciamo che è una bozza.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Character(name="char_180_amgoat_1#6")]
+[name="Eyjafjalla"]Grazie… grazie davvero. Prof, li studierò con la massima attenzione!
+[Character(name="char_180_amgoat_1#1")]
+[name="Eyjafjalla"]Se avrò delle domande, posso venire a parlarne con lei?
+[dialog]
+[Decision(options="Quando vuoi.;Sarai sempre la benvenuta.;Basta che riesca a sbrigare in fretta il resto del lavoro.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Subtitle(text="La giovane studiosa stringe forte gli appunti che le hai dato, alza la testa e ti guarda con decisione.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[subtitle]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[delay(time=1)]
+[Character(name="char_180_amgoat_1#1")]
+[name="Eyjafjalla"]Prof… da quando sono arrivata a Rhodes Island, le belle sorprese non sono mancate.
+[name="Eyjafjalla"]La stabilizzazione dell'oripatia mi ha dato molta più fiducia nel mio futuro, e le persone come lei mi hanno fatto vedere la speranza di poter andare avanti.
+[name="Eyjafjalla"]Se perfino lei si impegna così tanto, che motivo abbiamo noi di arrenderci?
+[name="Eyjafjalla"]—Prof.
+[Character(name="char_180_amgoat_1#6")]
+[name="Eyjafjalla"]Anche nei giorni che verranno, la prego, continui a guidare Rhodes Island.
+[Dialog]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=3, block=true)]
+[stopmusic(fadetime=3)]
+[Character]
+[Image]

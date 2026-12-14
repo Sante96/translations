@@ -1,0 +1,508 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[stopmusic]
+[Dialog]
+[Delay(time=2)]
+[Background(image="bg_black",screenadapt="coverall")]
+[name="？？？"]Le mie parole non contano. Si vive davvero solo quando si mette in pratica la propria volontà, istante dopo istante.
+[name="？？？"]Va' a conoscere questa terra di persona. Un pensiero che sia solo tuo ha bisogno degli anni per essere forgiato.
+[name="？？？"]Kal'tsit, spero che tu…
+[dialog]
+[delay(time=3)]
+5:39 P.M. Meteo/Sereno 
+All'aperto, ponte di Rhodes Island
+[playMusic(intro="$drift_intro", key="$drift_loop", volume=0.4)]
+[dialog]
+[delay(time=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[Image(image="avg_ac8mi_sidebyside_dusk",y=-180,fadetime=0,xScale=1.5,yScale=1.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=false)]
+[ImageTween(xScale=1.5,yScale=1.5,yFrom=-180, yTo=-150, duration=20,ease="OutQuad",block=false)]
+[delay(time=2)]
+[name="Kal'tsit"]Ultimamente hai molto da fare, eh? Ci sono tante questioni da sbrigare.
+[name="Kal'tsit"]Anche riposare il giusto è necessario. Di recente i tuoi parametri fisiologici hanno avuto qualche piccola oscillazione: continuerò a tenerli sotto controllo.
+[name="Kal'tsit"]A proposito, stasera Blaze verrà a farti rapporto. È stata lei a guidare l'incursione di ieri.
+[dialog]
+[delay(time=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Image]
+[Background(image="bg_rhodescom",screenadapt="coverall")]
+[cameraEffect(effect="Grayscale", keep=true, amount=0.7, fadetime=0)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[Delay(time=1)]
+1:23 A.M. Meteo/Pioggia 
+Sala di comando operativo provvisoria di Babel
+[dialog]
+[delay(time=0.51)]
+[PlaySound(key="$doorknockquite", volume=1)]
+[delay(time=1)]
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]Fuori dalla porta c'è Scout. Era lui a capo dell'operazione di ieri notte.
+[name="Kal'tsit"]È uno dei rari fallimenti nel suo stato di servizio, da quando combatte per Babel.
+[Character(name="avg_npc_048")]
+[name="Dottore"]Avanti.
+[dialog]
+[character]
+[playsound(key="$dooropenquite")]
+[playsound(key="$d_gen_walk_n")]
+[character(name="avg_npc_026",fadetime=1.5)]
+[delay(time=2)]
+[name="Scout"]Comandante, signora, vi trovo insieme. Riferisco in breve quanto è accaduto ieri notte.
+[name="Scout"]Mentre la squadra ripuliva il campo di battaglia, ha trovato tracce nemiche che si potevano seguire. Ho giudicato che fosse l'occasione per scoprire la posizione del nemico, ho insistito per inseguirle e siamo finiti in un'imboscata.
+[name="Scout"]La responsabilità è mia. Sono pronto ad accettare un provvedimento disciplinare.
+[Character(name="avg_npc_048")]
+[name="Dottore"]Non è una decisione da vecchio mercenario sarkaz.
+[character(name="avg_npc_026")]
+[name="Scout"]Purtroppo, in quel momento l'esperienza non mi ha messo in guardia.
+[Character(name="avg_npc_048")]
+[name="Dottore"]L'esperienza non si risveglia per cose che non sono ancora successe. Dopo l'imboscata non è morto nessuno della squadra: segno che durante la ritirata il tuo comando è stato lucido e appropriato.
+[name="Dottore"]Meriti un encomio, non una punizione.
+[character(name="avg_npc_026")]
+[name="Scout"]Non capisco come si arrivi a questa conclusione.
+[Character(name="avg_npc_048")]
+[name="Dottore"]Se la disciplina militare non sa distinguere tra premi e punizioni, perde la sua ragion d'essere. Scout, questo lo sai di certo.
+[name="Dottore"]Perché tieni tanto al suo onore? Mi serve un motivo.
+[character(name="avg_npc_026")]
+[name="Scout"]…Signora Kal'tsit, come sta Reyka?
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]È fuori pericolo.
+[dialog]
+[character]
+[delay(time=1)]
+[character(name="avg_npc_026")]
+Scout fa per dire qualcosa, ma si trattiene.
+[dialog]
+[Character(name="avg_npc_048")]
+[name="Dottore"]Dentro di te c'è una lotta. Nemmeno sul campo di battaglia ti ho mai visto così in difficoltà. Se ci dici cosa pensi, forse potremo…
+[character(name="avg_npc_026")]
+[name="Scout"]Insisto perché Reyka non riceva alcuna punizione.
+[Character(name="avg_npc_048")]
+[name="Dottore"]Perché è orfana? La disciplina militare non può reggere una pietà senza freni.
+[character(name="avg_npc_026")]
+[name="Scout"]Il padre di Reyka era un mercenario sarkaz, morto nella guerra civile.
+[Character(name="avg_npc_048")]
+[name="Dottore"]A Kazdel non è certo una novità.
+[character(name="avg_npc_026")]
+[name="Scout"]La madre di Reyka soffre di una grave forma di oripatia e non è in grado di crescerla. Quando Sua Altezza Theresa lo ha saputo, ha cominciato ad aiutare la famiglia economicamente.
+[Character(name="avg_npc_048")]
+[name="Dottore"]Nemmeno questo ha niente di speciale. Se non c'è un motivo più convincente…
+[character(name="avg_npc_026")]
+[name="Scout"]Reyka si è arruolata solo per ripagare la gentilezza di Sua Altezza.
+[name="Scout"]Una volta mi ha detto che combattere per Sua Altezza è il suo unico desiderio, tutta la sua vita…
+[Character(name="avg_npc_048")]
+[name="Dottore"]Continua, Scout. Ti ascolto.
+[character(name="avg_npc_026")]
+[name="Scout"]…A Kazdel i bambini hanno di rado dei desideri, o qualcosa da proteggere.
+[name="Scout"]Vengono solo trascinati in guerra, e poi muoiono in battaglia.
+[Character(name="avg_npc_048")]
+[name="Dottore"]Quindi vuoi preservare l'onore di Reyka e tenere vivo il suo desiderio di proteggere Sua Altezza.
+[dialog]
+[character]
+Scout non risponde: il veterano di mille battaglie è tornato a chiudersi nel silenzio.
+Il Dottore si alza lentamente e allunga una mano per dare una pacca sulla spalla di Scout. È qualcosa che Kal'tsit non si aspettava.
+[Character(name="avg_npc_048")]
+[name="Dottore"]Se prima ti ho offeso, perdonami. Sapevo che dovevi avere un ottimo motivo.
+[name="Dottore"]La mia decisione è che nessuno sarà punito. Ma una soluzione del genere danneggia la disciplina, e attirerà sicuramente delle critiche.
+[name="Dottore"]Scout, spero che in futuro tu e la tua squadra rispondiate ai dubbi con i fatti.
+[character(name="avg_npc_026")]
+[name="Scout"]Senz'altro. Comandante, signora, mi congedo.
+[Character(name="avg_npc_048")]
+[name="Dottore"]Prima di andare, promettimi una cosa. Metti almeno la tua vita e il tuo onore sullo stesso piano di quelli dei tuoi compagni.
+[character(name="avg_npc_026")]
+[name="Scout"]Lo farò.
+[stopmusic(fadetime=2)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[character]
+[cameraEffect(effect="Grayscale", keep=true, amount=0, fadetime=0)]
+[Background(image="bg_black",screenadapt="coverall")]
+[delay(time=1)]
+[delay(time=1)]
+[Image(image="avg_ac8mi_sidebyside_dusk",y=-150,fadetime=0,xScale=1.4,yScale=1.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=false)]
+[ImageTween(xScale=1.4,yScale=1.4,yFrom=-150, yTo=-100, duration=20,ease="OutQuad",block=false)]
+[delay(time=2)]
+[name="Kal'tsit"]…Inoltre, è possibile che Closure venga da te per discutere della questione di Londinium: le preme molto sapere qual è la mia posizione in merito.
+[name="Kal'tsit"]Puoi condividere con lei un po' di più del processo decisionale: dopotutto, è anche lei un potenziale membro della squadra operativa.
+[name="Kal'tsit"]Naturalmente, potete anche… parlare d'altro.
+[dialog]
+[delay(time=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Image]
+[Background(image="bg_lungmencommand",screenadapt="coverall")]
+[cameraEffect(effect="Grayscale", keep=true, amount=0.7, fadetime=0)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[Delay(time=1)]
+[PlayMusic(intro="$m_dia_street_intro", key="$m_dia_street_loop", volume=0.4)]
+[Delay(time=1)]
+11:27 A.M. Meteo/Sereno 
+Ufficio dell'ingegnere capo di Rhodes Island
+[dialog]
+[Character(name="char_003_kalts_1#2",name2="char_007_closre_1",fadetime=0.5)]
+[delay(time=0.51)]
+[Character(name="char_003_kalts_1#2",name2="char_007_closre_1",focus=1)]
+[name="Kal'tsit"]Cos'altro c'è, stavolta.
+[Character(name="char_003_kalts_1#2",name2="char_007_closre_1",focus=2)]
+[name="Closure"]Kal'tsit, per la faccenda di Londinium avete deciso?
+[Character(name="char_003_kalts_1",name2="char_007_closre_1",focus=1)]
+[name="Kal'tsit"]Ne stiamo ancora discutendo: l'operazione in sé comporta dei rischi reali. Come mai te ne interessi tutto a un tratto.
+[Character(name="char_003_kalts_1",name2="char_007_closre_1",focus=2)]
+[name="Closure"]Ho paura che tu sia di cattivo umore, tutto qui. Lo so che in fondo ci vuoi andare, ma devi tenere conto dei pericoli che correrebbe Rhodes Island.
+[name="Closure"]E tormentarsi è la cosa che consuma più energie.
+[Character(name="char_003_kalts_1",name2="char_007_closre_1",focus=1)]
+[name="Kal'tsit"]Non c'è nessun tormento. La sicurezza di Rhodes Island viene sempre prima di tutto.
+[Character(name="char_003_kalts_1",name2="char_007_closre_1",focus=2)]
+[name="Closure"]Sarebbe bello se un giorno potessi fare quello che ti pare.
+[name="Closure"]A me non la dai a bere: con l'amicizia che avevi con Theresa, dalla faccenda di Londinium non puoi restare fuori.
+[Character(name="char_003_kalts_1",name2="char_007_closre_1",focus=1)]
+[name="Kal'tsit"]Sua Altezza non c'entra. Mi interessano solo i pro e i contro dell'operazione per Rhodes Island.
+[Character(name="char_003_kalts_1",name2="char_007_closre_1#6",focus=2)]
+[name="Closure"]Ecco, sei fatta così: hai sempre la responsabilità sulla bocca. Almeno ogni tanto dovresti pensare un po' anche a te stessa.
+[Character(name="char_003_kalts_1",name2="char_007_closre_1#4",focus=2)]
+[name="Closure"]Lasciamo le rogne al Dottore e andiamo a bere qualcosa noi due, a sfogarci un po'. Che ne dici?
+[Character(name="char_003_kalts_1",name2="char_007_closre_1#4",focus=1)]
+[name="Kal'tsit"]Il Dottore ha già abbastanza da fare.
+[Character(name="char_003_kalts_1",name2="char_007_closre_1",focus=2)]
+[name="Closure"]Anche questo è vero. Con l'amnesia il Dottore ha avuto un bel cambiamento, ma la mania del lavoro è rimasta tale e quale.
+[Character(name="char_003_kalts_1",name2="char_007_closre_1#2",focus=2)]
+[name="Closure"]A dire il vero, prima il Dottore aveva sempre un'aria severissima. Molto meglio adesso.
+[Character(name="char_003_kalts_1",name2="char_007_closre_1#2",focus=1)]
+[name="Kal'tsit"]Perché adesso è più facile prendersi gioco del Dottore?
+[name="Kal'tsit"]Ho saputo che il tapis roulant che hai fatto provare al Dottore l'ultima volta si sollevava in aria senza motivo, e per farlo riatterrare bisognava guardare una pubblicità promozionale.
+[Character(name="char_003_kalts_1",name2="char_007_closre_1#2",focus=2)]
+[name="Closure"]Era una super offerta a tempo limitato! Volevo far risparmiare il Dottore.
+[Character(name="char_003_kalts_1#2",name2="char_007_closre_1#2",focus=1)]
+[name="Kal'tsit"]Ho bisogno che tu pensi un po' di più al Dottore. Nessuno vuole prendersi uno spavento quando è già sommerso dal lavoro.
+[Character(name="char_003_kalts_1#2",name2="char_007_closre_1#6",focus=2)]
+[name="Closure"]Va bene, va bene. Perché sei diventata così seria tutto a un tratto?
+[name="Closure"]Forse è che il Dottore di prima mi metteva un po' in soggezione, e adesso mi viene sempre voglia di combinare qualche scherzo.
+[name="Closure"]Soprattutto in quell'ultimo periodo, il Dottore si comportava in modo sempre più strano…
+[Character(name="char_003_kalts_1#2",name2="char_007_closre_1#6",focus=1)]
+[name="Kal'tsit"]Basta così, Closure. Il discorso finisce qui. E ti proibisco di parlarne al Dottore.
+[Character(name="char_003_kalts_1#2",name2="char_007_closre_1",focus=2)]
+[name="Closure"]Tranquilla, so quando fermarmi. A proposito, Kal'tsit: prima di partire per Londinium voglio ristrutturare l'“area da pianificare”, o almeno rinforzare il materiale dello scafo.
+[name="Closure"]È una bella spesa, lo so, ma da ingegnere affidabile quale sono, credo che un investimento del genere sia assolutamente necessario.
+[Character(name="char_003_kalts_1#2",name2="char_007_closre_1#2",focus=2)]
+[name="Closure"]Quindi ho già deciso a nome del reparto ingegneria: tre giorni e tre notti di lavoro senza sosta, e l'“area da pianificare” tornerà come nuova!
+[Character(name="char_003_kalts_1",name2="char_007_closre_1#2",focus=1)]
+[name="Kal'tsit"]Non serve. L'“area da pianificare” è il punto più solido di tutta la nave.
+[Character(name="char_003_kalts_1",name2="char_007_closre_1#2",focus=2)]
+[name="Closure"]Ehm ehm, su questo ho voce in capitolo io. Proprio sotto l'“area da pianificare” c'è l'hangar dei droni, e l'hangar non è sorretto da nessun pilastro.
+[name="Closure"]Se la parte sopra venisse danneggiata, il soffitto dell'hangar si deformerebbe, e allora…
+[Character(name="char_003_kalts_1",name2="char_007_closre_1#6",focus=2)]
+[name="Closure"]Kal'tsit, perché mi fissi così? Mi fai paura.
+[Character(name="char_003_kalts_1",name2="char_007_closre_1#6",focus=1)]
+[name="Kal'tsit"]Sei tu che ci vuoi entrare, tutto qui.
+[Character(name="char_003_kalts_1",name2="char_007_closre_1",focus=2)]
+[name="Closure"]E va bene, lo ammetto: sono l'ingegnere capo e c'è una zona in cui non posso entrare. Sono curiosa!
+[Character(name="char_003_kalts_1",name2="char_007_closre_1",focus=1)]
+[name="Kal'tsit"]Ho le mie ragioni.
+[Character(name="char_003_kalts_1",name2="char_007_closre_1",focus=2)]
+[name="Closure"]A tenersi sempre dentro i segreti si finisce per scoppiare.
+[name="Closure"]Kal'tsit, quando condividerai con me almeno un po' di quello che sai? Non caricarti tutto sulle spalle da sola.
+[Character(name="char_003_kalts_1",name2="char_007_closre_1",focus=1)]
+[name="Kal'tsit"]Forse… un giorno succederà.
+[Character(name="char_003_kalts_1",name2="char_007_closre_1",focus=2)]
+[name="Closure"]E va bene.
+[delay(time=0.5)]
+[Dialog]
+[Character(name="char_empty", name2="char_007_closre_1", fadetime=1.5)]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[delay(time=2)]
+[Character(name="char_empty", name2="char_007_closre_1#6")]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Closure"]Eh? Hai appena ceduto, per caso?!
+[stopmusic(fadetime=3)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[character]
+[cameraEffect(effect="Grayscale", keep=true, amount=0, fadetime=0)]
+[Background(image="bg_black",screenadapt="coverall")]
+[delay(time=1)]
+[Image(image="avg_ac8mi_sidebyside_dusk",y=0,fadetime=0,xScale=1.3,yScale=1.3)]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=3, block=false)]
+[ImageTween(xScale=1.3,yScale=1.3,yFrom=0, yTo=30, duration=20,ease="OutQuad",block=false)]
+[delay(time=2)]
+[name="Kal'tsit"]Oggi si completerà il trasferimento dei pazienti nella contea di Connor. A breve dovrai rivalutare le difese del punto di accoglienza.
+[name="Kal'tsit"]Il reparto medico ti girerà i dati più tardi.
+[name="Kal'tsit"]In futuro le questioni di questo tipo passeranno gradualmente agli operatori d'élite, così non disperderai energie che servono per questioni più importanti.
+[dialog]
+[delay(time=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Image]
+[Background(image="bg_infirmary",screenadapt="coverall")]
+[cameraEffect(effect="Grayscale", keep=true, amount=0.7, fadetime=0)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[Delay(time=1)]
+[PlayMusic(intro="$warm_intro", key="$warm_loop", volume=0.4)]
+[Delay(time=1)]
+[Character(name="char_016_medic",fadetime=0.5)]
+[delay(time=0.51)]
+[Character(name="char_016_medic")]
+[name="Operatore medico"]Scusate il disturbo, svegliatevi tutti. La dottoressa Kal'tsit sta per cominciare il solito giro di visite.
+[Character(name="avg_npc_006")]
+[name="Infetto comune A"]Stasera il giro è parecchio in anticipo… Eh? Ci sono anche tanti operatori della logistica.
+[Character(name="avg_npc_005",name2="avg_npc_006",focus=1)]
+[name="Infetto comune B"]Ma quando ti decidi a farti curare dalla dottoressa Kal'tsit questa tua smemoratezza?
+[name="Infetto comune B"]La ragazza del reparto medico è passata da noi tutti i giorni per una settimana, a dire che ci avrebbero trasferiti tutti nel punto di accoglienza medica provvisorio della contea di Connor. Le hai fatto sprecare il fiato per niente!
+[Character(name="char_016_medic")]
+[name="Operatore medico"]Ahah, non fa niente, signore. Dopotutto è stata una decisione piuttosto improvvisa.
+[name="Operatore medico"]Ve lo ripeto ancora una volta: prossimamente la nave madre di Rhodes Island svolgerà una serie di esercitazioni simulate nei dintorni di Victoria.
+[name="Operatore medico"]Per la vostra sicurezza, abbiamo deciso di trasferirvi temporaneamente nel punto di accoglienza medica della contea di Connor.
+[name="Operatore medico"]Non preoccupatevi: le strutture sanitarie della contea di Connor sono complete, e gran parte del personale medico verrà con voi.
+[Character(name="avg_npc_006",name2="char_003_kalts_1",focus=1)]
+[name="Infetto comune A"]Visto? Questa sì che è la nostra Ari—
+[Character(name="avg_npc_006",name2="char_003_kalts_1",focus=1)]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Infetto comune A"]Aaah, dottoressa Kal'tsit! Da quanto è qui accanto a me? Ma guardi che vista che ho…
+[dialog]
+[Character(name="avg_npc_006",name2="char_003_kalts_1",focus=2)]
+[name="Kal'tsit"]Non si preoccupi, sono appena arrivata.
+[character(name="char_003_kalts_1")]
+[name="Kal'tsit"]Ari, passami le analisi del sangue di oggi di questo paziente.
+[dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[character]
+[delay(time=0.1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[character(name="char_003_kalts_1")]
+[name="Kal'tsit"]Mh, si sta riprendendo in fretta, e l'oripatia non mostra alcun segno di peggioramento.
+[Character(name="avg_npc_006",name2="char_003_kalts_1",focus=1)]
+[name="Infetto comune A"]Se oggi sono ancora qui, lo devo tutto a lei. Quando ho avuto la crisi acuta di oripatia, lei è rimasta a curarmi un giorno e una notte senza chiudere occhio, e solo così io…
+[Character(name="avg_npc_006",name2="char_003_kalts_1",focus=2)]
+[name="Kal'tsit"]È solo il mio dovere di medico.
+[name="Kal'tsit"]Ora le leggerò l'accordo relativo al trasferimento: dopo la lettura dovrà firmarlo. In base all'articolo 4 del “Regolamento di Rhodes Island sulla presa in carico dei pazienti di oripatia”…
+[Character(name="avg_npc_006",name2="char_003_kalts_1",focus=1)]
+[name="Infetto comune A"]Dottoressa, si riposi, non c'è bisogno di leggere. Mi fido ciecamente di Rhodes Island: mi faccia firmare e basta.
+[Character(name="avg_npc_006",name2="char_003_kalts_1",focus=2)]
+[name="Kal'tsit"]La ringrazio. Ma leggere l'accordo per intero serve anche a tutelare i suoi diritti.
+[character(name="char_003_kalts_1")]
+[name="Kal'tsit"]Ari, il tempo stringe e potremmo non avere abbastanza braccia per spostare i pazienti. Vai a vedere in corridoio se c'è qualcuno che può darci una mano.
+[character(name="char_016_medic")]
+[name="Operatore medico"]Va bene.
+[dialog]
+[delay(time=1)]
+[name="Operatore medico"]Ah, Dottore? Buon pomeriggio! Cosa ci fa qui?
+[dialog]
+[Decision(options="Buon pomeriggio.;……;Quanto tempo.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[character(name="char_016_medic")]
+[name="Operatore medico"]Dottore, ha un momento? Ci mancano braccia per trasferire i pazienti, e forse ci servirebbe il suo aiuto…
+[dialog]
+[Decision(options="Sì, ce l'ho.;…D'accordo.;Aiuto molto volentieri.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[character(name="char_003_kalts_1")]
+[name="Kal'tsit"]…Viste le tue attuali condizioni fisiche, non ti consiglio di fare lavori pesanti.
+[dialog]
+[Decision(options="Tanto non ho niente di meglio da fare.;…Farò del mio meglio.;Almeno lasciami provare! Non sottovalutarmi!", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[character(name="avg_npc_005")]
+[name="Infetto comune B"]Dottore… non sarà mica il comandante di Rhodes Island? La persona di cui la piccola Ari parla tutti i giorni, sempre a tesserne le lodi?
+[character(name="char_016_medic")]
+[name="Operatore medico"]S-signore, non dica sciocchezze! Dottore, prima stavo solo presentando loro Rhodes Island!
+[dialog]
+[Decision(options="Non sono così in gamba come dice lei.;……;Sono davvero così affascinante?", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[character(name="avg_npc_006")]
+[name="Infetto comune A"]Farmi trasferire dal comandante di Rhodes Island in persona? Non se ne parla…
+[character(name="char_003_kalts_1")]
+[name="Kal'tsit"]Non si faccia problemi. Anche nei lavori più umili, a Rhodes Island tutti hanno il dovere di dare una mano. Il titolo di comandante sul campo non cambia niente.
+[dialog]
+[character]
+[Decision(options="Il tempo stringe. Cominciamo il trasferimento.;Risparmiamo tempo.;Mettiamoci al lavoro.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Decision(options="Qus, vieni a sollevare la parte superiore del corpo del signore, e fai attenzione ai cavi dell'apparecchiatura medica.", values="1")]
+[Predicate(references="1")]
+[character(name="avg_npc_012")]
+[name="Operatore della logistica"]Ricevuto. Ari, e questo strumento nuovo cos'è? Non l'avevo mai visto.
+[dialog]
+[Decision(options="Dissolutore di cristalli, modello sperimentale CR-01 della Rhine Lab, con circuito di Originium integrato.", values="1")]
+[Predicate(references="1")]
+[Decision(options="Nei pazienti di oripatia in fase intermedia e avanzata il corpo si riempie di cristalli, e gli organi si danneggiano e si rompono facilmente.", values="1")]
+[Predicate(references="1")]
+[Decision(options="Il dissolutore scioglie i cristalli rilasciando energia concentrata in modo ordinato.", values="1")]
+[Predicate(references="1")]
+[character(name="char_016_medic")]
+[name="Operatore medico"]Esatto! Visto? L'avevo detto, il Dottore sa proprio tutto.
+[character(name="avg_npc_012")]
+[dialog]
+[Decision(options="Qus, non sollevarlo così.;Qus, fermati.;Qus, alt!", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Decision(options="Con la sinistra unisci le mani del paziente e appoggiale al lato del tuo collo, con la destra stringi bene le gambe…", values="1")]
+[Predicate(references="1")]
+[character(name="avg_npc_012")]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Operatore della logistica"]M-mi scusi! Al corso di trasporto dei feriti sul campo tenuto dalla dottoressa Kal'tsit non ho seguito con molta attenzione, e tante cose non me le ricordo…
+[character(name="char_003_kalts_1")]
+[name="Kal'tsit"]È un corso che va consolidato con la pratica. Ma tu, Dottore, come facevi a saperlo? Mi risulta che durante il corso fossi in missione a Sargon.
+[dialog]
+[Decision(options="Mi è uscito d'istinto.;……;Forse sono un genio.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[stopmusic(fadetime=2)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[character]
+[cameraEffect(effect="Grayscale", keep=true, amount=0, fadetime=0)]
+[Background(image="bg_black",screenadapt="coverall")]
+[delay(time=1)]
+[delay(time=1)]
+[Image(image="avg_ac8mi_sidebyside_dusk",y=-50,fadetime=0,xScale=1.2,yScale=1.2)]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=3, block=false)]
+[ImageTween(xScale=1.2,yScale=1.2,yFrom=-50, yTo=-25, duration=20,ease="OutQuad",block=false)]
+[delay(time=2)]
+[name="Kal'tsit"]Un'ultima cosa: in questo periodo Amiya è presa da tutte le valutazioni per il viaggio a Londinium. Trova un po' di tempo anche per occuparti di lei.
+[name="Kal'tsit"]È la leader di Rhodes Island, ma è anche una bambina.
+[dialog]
+[delay(time=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=3, block=true)]
+[Image]
+[Background(image="bg_rhodescom",screenadapt="coverall")]
+[cameraEffect(effect="Grayscale", keep=true, amount=0.7, fadetime=0)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[Delay(time=1)]
+[playMusic(intro="$newhope01_intro", key="$newhope01_loop", volume=0.4)]
+[Delay(time=1)]
+2:29 A.M. Meteo/Coperto 
+Sala di comando operativo provvisoria di Babel
+[dialog]
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]Sei la leader di Babel, ma sei anche malata di oripatia. Ti prego, abbi cura di te.
+[name="Kal'tsit"]Ti consiglio di smettere di lavorare e di andare subito a riposare.
+[Character(name="avg_npc_056")]
+[name="Theresa"]Kal'tsit, sei sempre così premurosa… Ah, Dottore, entra pure: non stavamo parlando di niente di riservato.
+[dialog]
+[character]
+[playsound(key="$d_gen_walk_n")]
+[character(name="avg_npc_048",fadetime=1.5)]
+[delay(time=2)]
+[name="Dottore"]Ho sentito tutto. Altezza, dovresti davvero dormire abbastanza.
+[name="Dottore"]La riunione di guerra di ieri sera aveva un'atmosfera delicata: deve averti tolto parecchie energie.
+[Character(name="avg_npc_056")]
+[name="Theresa"]Non preoccuparti. Piuttosto, Dottore, devo scusarmi per le parole di alcuni partecipanti. Non volevano offendere, erano solo un po' agitati.
+[name="Theresa"]Temono per la mia sicurezza, ma io so bene che il Dottore ha di certo considerato ogni possibilità. È la soluzione migliore.
+[Character(name="avg_npc_048")]
+[name="Dottore"]Theresis vuole riprendersi l'iniziativa. Sa bene che il tuo punto di forza è anche il tuo punto debole.
+[name="Dottore"]Ma quello che non può immaginare è quanto sei disposta a sacrificare per i Sarkaz.
+[name="Dottore"]Quando le truppe guidate da Ascalon compariranno in paese, capirà di aver già perso.
+[Character(name="avg_npc_056")]
+[name="Theresa"]Sai sempre come rassicurare. Dottore, ascoltarti mi rimette in forze più di una dormita.
+Sul volto stanco di Theresa compare un sorriso sollevato, che si fa ancora più dolce quando lei guarda verso la porta.
+[dialog]
+[Character(name="avg_npc_056")]
+[name="Theresa"]Vieni, entra. Qui, siediti accanto a me.
+[Character]
+[name="Cautus minuta"]M-ma…
+[Character(name="avg_npc_056")]
+[name="Theresa"]Non stare lì a sbirciare, qui non ci sono estranei, Amiya.
+[dialog]
+[character]
+[playsound(key="$d_gen_walk_n")]
+[character(name="avg_npc_051",fadetime=1.5)]
+[delay(time=2)]
+[name="Amiya"]Dottore, dottoressa Kal'tsit, b-buonasera.
+[name="Amiya"]Non l'ho fatto apposta a stare sveglia fino a così tardi.
+[Character(name="avg_npc_056")]
+[name="Theresa"]Nessuno ti rimprovera. Fammi indovinare: un brutto sogno?
+[Character(name="avg_npc_051")]
+[name="Amiya"]N-no… Mi sono svegliata sentendo i soldati che si radunavano.
+[name="Amiya"]Mi sono affacciata alla finestra, e mi sembrava che la sorellona Ascalon stesse preparando gli altri guerrieri per un lungo viaggio…
+[Character(name="avg_npc_048")]
+[name="Dottore"]Hanno una missione da compiere.
+[Character(name="avg_npc_051")]
+[name="Amiya"]Ma… ma la sorellona Ascalon ha detto che non si sarebbe mai allontanata da Sua Altezza e da me, nemmeno di un passo.
+[name="Amiya"]Avevo paura che fosse successo qualcosa, così ho pensato di venire di nascosto a dare un'occhiata in sala comando…
+[Character(name="avg_npc_056")]
+[name="Theresa"]Amiya, Amiya… Il Dottore ha affidato ad Ascalon un piccolo incarico: torneranno presto.
+[name="Theresa"]Pensaci: le battaglie guidate dal Dottore non si sono sempre risolte in fretta?
+[Character(name="avg_npc_051")]
+[name="Amiya"]È… è vero. Se è un'idea del Dottore, sono più tranquilla.
+[name="Amiya"]Con il Dottore ci si sente sempre al sicuro.
+[Character(name="avg_npc_048")]
+[name="Dottore"]Amiya, dovresti andare a riposare.
+[Character(name="avg_npc_051")]
+[name="Amiya"]Vado subito! Buonanotte!
+[dialog]
+[playsound(key="$d_gen_walk_n")]
+[character(fadetime=1.5)]
+[delay(time=1.5)]
+[dialog]
+[Character(name="avg_npc_056")]
+[name="Theresa"]Che bambina adorabile…
+[name="Theresa"]Dottore, prima che arrivassi ero davvero preoccupata… per la sicurezza della nave Rhodes Island durante l'assenza di Ascalon.
+[Character(name="avg_npc_048")]
+[name="Dottore"]È normale preoccuparsi.
+[name="Dottore"]Allungare il fronte e intanto accerchiare un paesino senza alcun valore strategico. Il vero obiettivo di Theresis è impossibile da capire.
+[Character(name="avg_npc_056")]
+[name="Theresa"]La mia incolumità viene dopo. Mi preoccupa di più coinvolgere i ricercatori e i bambini a bordo.
+[name="Theresa"]Ma, come ha detto Amiya, tu sai davvero far sentire al sicuro. E i risultati ottenuti sotto il tuo comando non lasciano spazio a dubbi.
+[name="Theresa"]Dottore, Kal'tsit, il giorno in cui vinceremo la guerra non dovrebbe essere lontano, vero?
+[stopmusic(fadetime=2)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[character]
+[cameraEffect(effect="Grayscale", keep=true, amount=0, fadetime=0)]
+[Background(image="bg_black",screenadapt="coverall")]
+[delay(time=1)]
+[Image(image="avg_ac8mi_sidebyside_dusk",y=-20,fadetime=0,xScale=1.1,yScale=1.1)]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=3, block=false)]
+[ImageTween(xScale=1.1,yScale=1.1,yFrom=-20, yTo=20, duration=30,ease="OutQuad",block=false)]
+[delay(time=1)]
+[name="Kal'tsit"]Tutto ciò di cui ti ho parlato è fuori dalla tua agenda ordinaria…
+[name="Kal'tsit"]Dottore, mi stai ascoltando?
+[dialog]
+[delay(time=1)]
+[Decision(options="Ti ascolto.;……;Ti sento forte e chiaro.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Image]
+[playMusic(intro="$loneliness_intro", key="$loneliness_loop", volume=0.4)]
+[Image(image="avg_ac8mi_melancholic_kalts",xScale=1.1, yScaleFrom=1.1,x=50, fadetime=0)]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=3, block=false)]
+[ImageTween(xScale=1.1, yScaleFrom=1.1,xFrom=50, xTo=-50, duration=50,ease="Linear", block=false)]
+[Blocker(a=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[name="Kal'tsit"]Dottore, cosa significa vivere davvero?
+[dialog]
+[Decision(options="È una domanda un po' improvvisa.;…Non ci ho mai pensato.;Una domanda fin troppo profonda.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[name="Kal'tsit"]Obbedire alla volontà altrui, perdere ogni ragione per andare avanti: questo è vivere?
+[dialog]
+[Decision(options="Quello è solo un morto che cammina.;……;Quello è un robot, no?", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[name="Kal'tsit"]Conservare il corpo, ma con i ricordi strappati via: questo è vivere?
+[dialog]
+[Decision(options="Forse sarebbe una vita un po' smarrita.;……;Stai parlando di me?", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[name="Kal'tsit"]Se dovessi scegliere tra le due, Dottore, cosa sceglieresti?
+[dialog]
+[Decision(options="Sceglierei di essere una persona, non una marionetta.;Sceglierei la libertà.;Chi vorrebbe essere una macchina?", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Subtitle(text="Kal'tsit ti rivolge uno sguardo carico di significato.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[subtitle]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[delay(time=1)]
+[name="Kal'tsit"]La libertà ha un prezzo.
+[name="Kal'tsit"]Risvegliarti dopo aver perso la memoria, doverti battere per forza, dover assistere per forza ai sacrifici. Lungo questa strada non ti abbiamo lasciato molte scelte…
+[name="Kal'tsit"]…Guardami negli occhi. Dimmi, Dottore: per cosa combatti davvero?
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Subtitle(text="In questo istante i ricordi riaffiorano senza sosta: tutto ciò che è accaduto dal tuo risveglio a Chernobog ti scorre davanti nitido, gioia e dolore intrecciati…", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Una risposta si fa sempre più chiara nella tua mente. La pronunci quasi d'istinto—", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[subtitle]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Decision(options="Combatto per ribellarmi al mio destino.;Combatto per Rhodes Island.;Combatto per proteggere questa terra.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[delay(time=1)]
+[name="Kal'tsit"]Allora, ti prego, non dimenticare la risposta che hai appena dato.
+[name="Kal'tsit"]Anche se nessuno può capirlo, dobbiamo continuare per questa strada.
+[name="Kal'tsit"]Dottore, anche tu troverai la tua strada.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=3, block=true)]
+[image]
+[Dialog]
+[stopmusic(fadetime=3)]
+[Character]
+[Image]

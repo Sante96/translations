@@ -1,0 +1,557 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_black",screenadapt="coverall")]
+[playMusic(intro="$path_intro", key="$path_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+06:50 A.M.  Meteo/Sereno
+Nave madre di Rhodes Island, dormitori degli operatori
+[PlaySound(key="$rungeneral", volume=0.6)]
+[dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_room_2",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="avg_173_slchan_1",fadetime=1,block=true)]
+[Delay(time=1)]
+[name="Cliffheart"]  Buongiorno!
+[name="Cliffheart"]  Oh, la porta non è chiusa a chiave… Allora entro, eh!
+[name="Cliffheart"]  Courier! Zio Matterhorn! Dove siete—
+[Character(name="avg_173_slchan_1#2")]
+[name="Cliffheart"]  Mh, non c'è nessuno?
+[Character(name="avg_173_slchan_1")]
+[name="Cliffheart"]  Con le abitudini dello zio Matterhorn e di Courier, a quest'ora dovrebbero proprio essere già in piedi… Se non sono in camera, vuol dire che sono già usciti?
+[name="Cliffheart"]  Niente da fare, devo andare a vedere!
+[dialog]
+[character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_corridor",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="char_empty")]
+[PlaySound(key="$rungeneral", volume=0.6)]
+[characteraction(name="middle", type="move", xpos=200, fadetime=0.3, block=true)]
+[delay(time=0.51)]
+[characteraction(name="middle", type="move", xpos=-200, fadetime=1, block=false)]
+[Character(name="avg_173_slchan_1",fadetime=0.7)]
+[delay(time=2)]
+[Character(name="char_198_blackd_1",fadetime=1,block=true)]
+[Delay(time=1)]
+[name="Courier"]  Mh? Signorina Ensia, cosa succede di così presto… Aspetti, non corra così nel corridoio, è pericoloso!
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[Character(name="avg_173_slchan_1")]
+[name="Cliffheart"]  Ah! Ecco Courier!
+[name="Cliffheart"]  Tranquillo, non succede niente—Uaaah!
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1#2",focus=1)]
+[name="Courier"]  Ehi, attenzione!
+[dialog]
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1#2",focus=2)]
+[characteraction(name="right", type="jump", power=20, fadetime=0.5,block=false)]
+[delay(time=1)]
+[delay(time=1)]
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1#2",focus=2)]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Cliffheart"]  Fiuu… c'è mancato poco, poco davvero. Ma che ci fa un pacco qui?
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1#5",focus=2)]
+[name="Cliffheart"]  Grazie, Courier.
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1#5",focus=1)]
+[name="Courier"]  Insomma, le avevo detto di stare attenta: e se fosse caduta davvero?
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1",focus=2)]
+[name="Cliffheart"]  Eh eh, lo sapevo che tu mi avresti presa al volo di sicuro.
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1",focus=1)]
+[name="Courier"]  Sigh. La signorina Ensia è perfino diventata un'operatrice, eppure è sempre così sbadata…
+[dialog]
+[PlaySound(key="$d_gen_walk_n", volume=0.6)]
+[Character(name="char_199_yak_1#3",fadetime=1,block=true)]
+[Delay(time=1)]
+[name="Matterhorn"]  Che c'è, Courier? È successo qualcosa?
+[Character(name="char_198_blackd_1",name2="char_199_yak_1#3",focus=1)]
+[name="Courier"]  Matterhorn.
+[Character(name="avg_173_slchan_1",name2="char_199_yak_1#3",focus=1)]
+[name="Cliffheart"]  Buongiorno, zio Matterhorn!
+[Character(name="avg_173_slchan_1",name2="char_199_yak_1#5",focus=2)]
+[name="Matterhorn"]  Ah, è la signorina Ensia. Buongiorno.
+[name="Matterhorn"]  Si è abituata alla vita a Rhodes Island? È raro vederla in piedi così presto… Si prepara per una missione?
+[Character(name="char_198_blackd_1",name2="char_199_yak_1#5",focus=1)]
+[name="Courier"]  O magari semplicemente non si è ancora abituata ai letti di qui? Dopotutto la signorina Ensia è molto esigente quando si tratta di dormire bene.
+[name="Courier"]  Il letto della signorina Ensia, nella vecchia casa di famiglia, l'aveva aiutata a sceglierlo Matterhorn quando era ancora piccolissima, vero? Da allora la signorina non ha mai voluto cambiarlo… e senza la sua copertina stretta tra le braccia non c'era verso di farla dormire.
+[Character(name="char_198_blackd_1",name2="char_199_yak_1#4",focus=2)]
+[name="Matterhorn"]  Mh, in effetti è così…
+[Character(name="avg_173_slchan_1#2",name2="char_199_yak_1#4",focus=1)]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Cliffheart"]  A-aspetta, Courier, non dire stupidaggini! Non sono mica così viziata!
+[Character(name="avg_173_slchan_1#4",name2="char_199_yak_1#4",focus=1)]
+[name="Cliffheart"]  Non sottovalutare un'avventuriera, eh? Andare a letto presto e alzarmi presto lo so fare benissimo! Se in montagna non riesci a dormire e a recuperare le forze, non diventerai mai una brava alpinista!
+[name="Cliffheart"]  Anche col freddo più pungente e con l'aria più rarefatta, io riesco a dormire!
+[Character(name="avg_173_slchan_1#4",name2="char_199_yak_1#5",focus=2)]
+[name="Matterhorn"]  Signorina Ensia… è proprio cresciuta.
+[Character(name="avg_173_slchan_1",name2="char_199_yak_1#5",focus=1)]
+[name="Cliffheart"]  (sottovoce) E poi la mia copertina me la sono portata dietro, quindi figurati se non riesco a dormire.
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1",focus=1)]
+[name="Courier"]  Ah, alla fine se l'è portata.
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1#2",focus=2)]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Cliffheart"]  E che c'è di male?!
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1",focus=2)]
+[name="Cliffheart"]  Basta, basta, lasciamo perdere!
+[name="Cliffheart"]  Courier, zio Matterhorn, uscite così presto e con dei pacchi: partite per una missione?
+[name="Cliffheart"]  Mh, a giudicare dalla quantità di bagagli, non è un viaggio breve… Tornate a casa?
+[Character(name="avg_173_slchan_1",name2="char_199_yak_1",focus=2)]
+[name="Matterhorn"]  Esatto. Tra poco ci prepariamo a partire.
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1",focus=1)]
+[name="Courier"]  Già. Dobbiamo riportare a casa alcune cose. Anche il signor SilverAsh ha parecchie faccende da sbrigare, e sia io che Matterhorn dobbiamo tornare a dargli una mano.
+[name="Courier"]  Signorina Ensia, ha qualcosa da farci portare al signor SilverAsh? Io e Matterhorn lo faremo molto volentieri.
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1",focus=2)]
+[name="Cliffheart"]  Mh, è vero che avrei delle cose da dare al fratellone, però… però stavolta non è solo questo!
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1",focus=1)]
+[name="Courier"]  Non solo…?
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1#3",focus=2)]
+[name="Cliffheart"]  Ecco, ehm.
+[name="Cliffheart"]  Uffa, Courier, vieni un attimo…!
+[Character(name="avg_173_slchan_1",name2="char_199_yak_1#3",focus=1)]
+[name="Cliffheart"]  Zio Matterhorn, ci vediamo più tardi in mensa, io e Courier andiamo avanti! Poi saluta da parte mia il fratellone e Gnosis!
+[delay(time=0.5)]
+[PlaySound(key="$rungeneral", volume=0.6)]
+[characteraction(name="left", type="move", xpos=-300, fadetime=1,block=false)]
+[Character(name="char_empty", name2="char_199_yak_1#3", focus=1)]
+[dialog]
+[delay(time=2)]
+[Character(fadetime=0.6)]
+[Character(name="char_198_blackd_1")]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Courier"]  Ehi, aspetti, signorina Ensia, piano, così mi tira giù i vestiti…!
+[Character(name="char_198_blackd_1")]
+[Dialog]
+[delay(time=0.7)]
+[PlaySound(key="$rungeneral", volume=0.6)]
+[characteraction(name="middle", type="move", xpos=-300, fadetime=1,block=false)]
+[Character(fadetime=0.5)]
+[delay(time=2)]
+[Character(name="char_199_yak_1#4")]
+[name="Matterhorn"]  …
+[name="Matterhorn"]  Signorina Ensia…
+[dialog]
+[character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background(image="bg_bridge",screenadapt="coverall")]
+[PlaySound(key="$rungeneral", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="avg_173_slchan_1",fadetime=1,block=true)]
+[Delay(time=1)]
+[name="Cliffheart"]  Fiuu… Bene, qui dovremmo essere a posto.
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1",focus=1)]
+[name="Courier"]  Ha evitato apposta Matterhorn: c'è qualcosa che vuole dire soltanto a me…?
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1#4",focus=2)]
+[name="Cliffheart"]  Una cosa c'è, in effetti…
+[name="Cliffheart"]  Allora te lo dico? Courier, mi terrai il segreto, vero?
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1#4",focus=1)]
+[name="Courier"]  Mah, dipende da cosa si tratta. Se è qualcosa che potrebbe essere pericoloso, temo che lo dirò al signor SilverAsh, sa?
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1#2",focus=2)]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Cliffheart"]  Eeeh—ma dai! Perché tu e lo zio Matterhorn state sempre dalla parte del fratellone?!
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1#2",focus=1)]
+[name="Courier"]  Ahah, del resto il signor SilverAsh lo fa per il suo bene, signorina Ensia.
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1",focus=2)]
+[name="Cliffheart"]  Hmpf… Va bene, te lo dico davvero, eh? Non è niente di pericoloso, quindi non devi assolutamente dirlo al fratellone!
+[name="Cliffheart"]  Senti, Courier, stavolta avete in programma di salire sul Sacro monte?
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1",focus=1)]
+[name="Courier"]  Per ora non ne ho sentito parlare. Ma tutto dipende da come deciderà il signor SilverAsh, e non è detto che il signor Gnosis e la signorina Degenbrecher non abbiano qualche nuovo piano.
+[name="Courier"]  Come mai lo chiede all'improvviso… C'entra di nuovo la signorina Enya?
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1#4",focus=2)]
+[name="Cliffheart"]  Mh. A te non si può nascondere niente.
+[name="Cliffheart"]  In realtà ho scritto una lettera alla sorellona Enya…
+[name="Cliffheart"]  Quando ero a casa, il fratellone era così severo che non riuscivo mai a scappare di nascosto a trovarla, e prima di partire per Rhodes Island non sono riuscita a vederla neanche una volta.
+[name="Cliffheart"]  E da quando sono a Rhodes Island le occasioni sono ancora meno: è da un sacco di tempo che non vedo la sorellona!
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1#4",focus=1)]
+[name="Courier"]  Signorina Ensia…
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1#4",focus=2)]
+[name="Cliffheart"]  Quindi… Courier, potresti farmi il favore di portare questa lettera sul Sacro monte?
+[name="Cliffheart"]  Voglio solo chiederle come sta, se fare la Santa è faticoso, e dirle di non preoccuparsi per me… Solo questo, giuro che nella lettera non ho scritto niente di strano!
+[name="Cliffheart"]  Al fratellone queste cose non interessano, è da un sacco che non parliamo come si deve, e lo zio Matterhorn di sicuro mi direbbe solo di aspettare ancora un po'…
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Cliffheart"]  Quindi ti prego! Courier, posso contare solo su di te!
+[dialog]
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1",focus=1)]
+[delay(time=1.5)]
+[name="Courier"]  …Mi dispiace, signorina Ensia.
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1#2",focus=2)]
+[name="Cliffheart"]  …
+[name="Cliffheart"]  Allora… non si può?
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1#2",focus=1)]
+[name="Courier"]  Non è che non voglia, è solo che… di recente la situazione a Kjerag è cambiata e si è fatta complicata, e la Corte dei Grani di Vite non ci permetterà di avere contatti con la Santa.
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1#2",focus=2)]
+[name="Cliffheart"]  Eh?
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1#2",focus=1)]
+[name="Courier"]  Quindi, anche se la lettera arrivasse fin lassù, temo che difficilmente finirebbe nelle mani della signorina Enya.
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1#4",focus=2)]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Cliffheart"]  Io, io non ne sapevo niente, il fratellone non mi ha mai detto niente di tutto questo…
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1#4",focus=1)]
+[name="Courier"]  Sapere troppo non è per forza un bene. Il signore lo fa per il suo bene, signorina Ensia: non vuole che si angusti troppo. Anche mandarla a Rhodes Island è stato un modo per proteggerla.
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1#4",focus=2)]
+[name="Cliffheart"]  …Fa sempre così.
+[name="Cliffheart"]  Dice di volerci proteggere e non mi fa sapere niente, e intanto la sorellona è salita lo stesso sul Sacro monte e se n'è andata di casa.
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1#4",focus=1)]
+[name="Courier"]  La signorina Enya, allora, non aveva scelta…
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1#4",focus=2)]
+[name="Cliffheart"]  …
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1#3",focus=2)]
+[name="Cliffheart"]  Uff… Basta, basta! Chiudiamo qui!
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1#3",focus=1)]
+[name="Courier"]  Eh?
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1",focus=2)]
+[name="Cliffheart"]  Non fare quella faccia, Courier: se le cose stanno così, lasciamo perdere la lettera!
+[name="Cliffheart"]  Anche se non mi va giù, non posso farci niente, no?
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1",focus=1)]
+[name="Courier"]  Signorina…
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1",focus=2)]
+[name="Cliffheart"]  Però promettimi che non lo dirai al fratellone, eh? Se lo scopre, di sicuro ricomincia con le prediche, e io non voglio sorbirmene un'altra: le orecchie mi fanno già i calli!
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1",focus=1)]
+[name="Courier"]  Se il signor SilverAsh sentisse che opinione ha di lui la signorina, ci resterebbe male.
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1",focus=2)]
+[name="Cliffheart"]  Il fratellone? Figurati! Ha un sacco da fare, lui. Hmpf.
+[name="Cliffheart"]  Allora non vi trattengo oltre. Io prima vado a cercare Closure, per chiederle se è arrivata la roba che le avevo chiesto di comprare… Ehm, però se vado da lei a quest'ora, non è che mi sbatte fuori dalla porta?
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1",focus=1)]
+[name="Courier"]  Con le abitudini della signorina Closure, a quest'ora è molto probabile che sia appena andata a dormire: anche bussando, temo che nessuno risponderà.
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1",focus=2)]
+[name="Cliffheart"]  Giusto. Allora ci vado più tardi.
+[name="Cliffheart"]  Ah, giusto: stavolta ricordati di riportarmi un bel po' di formaggini di latte di bestia gobbuta e di carne sfilacciata. Fuori non si trovano da nessuna parte, ed è da una vita che non li mangio!
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1",focus=1)]
+[name="Courier"]  Ahah, non si preoccupi: Matterhorn ha preparato una lista lunghissima, e non mancherà niente di quello che piace alla signorina.
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1#5",focus=2)]
+[name="Cliffheart"]  Fantastico! Allora buon viaggio! Lo zio Matterhorn ti starà aspettando in mensa da un pezzo, sbrigati!
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1#5",focus=1)]
+[name="Courier"]  Grazie dell'augurio. Torneremo il prima possibile.
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1",focus=2)]
+[name="Cliffheart"]  Ciao ciao, fate attenzione!
+[PlaySound(key="$d_gen_walk_n", volume=0.6)]
+[dialog]
+[characteraction(name="left", type="move", xpos=-300, fadetime=2,block=false)]
+[character(name="char_empty",name2="avg_173_slchan_1",fadetime=0.5)]
+[delay(time=2)]
+[Character(name="avg_173_slchan_1")]
+[name="Cliffheart"]  (saluta con la mano)
+[Character(name="avg_173_slchan_1#4")]
+[name="Cliffheart"]  …
+[name="Cliffheart"]  Uff… niente da fare, alla fine. Me l'aspettavo, ma è difficile non restarci male.
+[name="Cliffheart"]  Hmpf, stupido fratellone: mandare Courier e lo zio Matterhorn a tenermi d'occhio non serve a niente, io non mi arrendo mica.
+[name="Cliffheart"]  Chissà se Closure è riuscita a procurarmi l'attrezzatura da alpinismo per le montagne innevate… Uffa, non ce la faccio più ad aspettare: ma a che ora si alza Closure?!
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Cliffheart"]  Sorellona Enya… aspettami!
+[dialog]
+[character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background(image="bg_forest",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="char_016_medic")]
+[name="Operatore medico"]  Anche l'ultimo ferito è stato medicato. Per fortuna nessuno si è fatto male sul serio.
+[name="Operatore medico"]  Anche questa missione è andata a buon fine! Adesso dobbiamo attraversare questo bosco e rientrare passando di qui, lungo il confine tra Leithanien e Victoria…
+[Character(name="char_016_medic",name2="avg_173_slchan_1",focus=2)]
+[name="Cliffheart"]  Ah, scusate, io non torno insieme a voi.
+[Character(name="char_016_medic",name2="avg_173_slchan_1",focus=1)]
+[name="Operatore medico"]  Eh? Cliffheart, devi ancora fare qualcosa?
+[Character(name="char_016_medic",name2="avg_173_slchan_1#3",focus=2)]
+[name="Cliffheart"]  Mh. Ho una cosetta da sbrigare.
+[Character(name="char_016_medic",name2="avg_173_slchan_1",focus=2)]
+[name="Cliffheart"]  Non preoccuparti, devo solo fare una piccola deviazione per una faccenda personale, non tornerò tardi!
+[Character(name="char_016_medic",name2="avg_173_slchan_1",focus=1)]
+[name="Operatore medico"]  Però…
+[Character(name="char_016_medic",name2="avg_173_slchan_1",focus=2)]
+[name="Cliffheart"]  Niente paura, niente paura: d'ora in poi agisco a titolo personale, non creerò problemi a Rhodes Island… Al ritorno spiegherò tutto io stessa alla dottoressa Kal'tsit!
+[Character(name="char_016_medic",name2="avg_173_slchan_1",focus=1)]
+[name="Operatore medico"]  Non è questo che mi preoccupa…
+[name="Operatore medico"]  Sigh… E va bene, Cliffheart, ma mi raccomando, stai attenta, eh.
+[Character(name="char_016_medic",name2="avg_173_slchan_1",focus=2)]
+[name="Cliffheart"]  Nessun problema!
+[dialog]
+[character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background(image="bg_corridor",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[PlaySound(key="$d_gen_walk_n", volume=0.6)]
+[Character(name="avg_npc_012")]
+[name="Operatore Guardia"]  Mh? Ma guarda, Courier!
+[Character(name="char_198_blackd_1",name2="avg_npc_012",focus=1)]
+[name="Courier"]  Salve.
+[Character(name="char_198_blackd_1",name2="avg_npc_012",focus=2)]
+[name="Operatore Guardia"]  Ehilà. È un pezzo che non ti si vede: sei appena tornato?
+[Character(name="char_198_blackd_1",name2="avg_npc_012",focus=1)]
+[name="Courier"]  Sì. Stavolta a casa c'era parecchio da fare, e ci è voluto molto più tempo del previsto.
+[Character(name="char_198_blackd_1",name2="avg_npc_012",focus=2)]
+[name="Operatore Guardia"]  Anche Matterhorn e quella ragazzina, Cliffheart, erano con te?
+[Character(name="char_198_blackd_1",name2="avg_npc_012",focus=1)]
+[name="Courier"]  Matterhorn sì, era con me, ma la signorina non è venuta con noi.
+[name="Courier"]  (A pensarci, da quando sono tornato non ho ancora visto la signorina Ensia…)
+[Character(name="char_198_blackd_1",name2="avg_npc_012",focus=2)]
+[name="Operatore Guardia"]  Ah, no? Scusa, allora devo aver capito male.
+[name="Operatore Guardia"]  Qualche tempo fa ho visto la ragazzina preparare un borsone pieno di attrezzatura da alpinismo per le montagne innevate e uscire equipaggiata di tutto punto, e ho pensato che tornasse a casa con voi.
+[Character(name="char_198_blackd_1",name2="avg_npc_012",focus=1)]
+[name="Courier"]  Attrezzatura da alpinismo… e per di più per le montagne innevate? Questo… ne è sicuro?
+[Character(name="char_198_blackd_1",name2="avg_npc_012",focus=2)]
+[name="Operatore Guardia"]  Sicurissimo. A dirla tutta, siccome anch'io ho la stessa passione, spesso con la ragazzina ci mettiamo d'accordo per comprare l'attrezzatura insieme: con gli sconti si risparmia un bel po'!
+[name="Operatore Guardia"]  Se non ricordo male, dalle vostre parti le montagne innevate non mancano, giusto?
+[Character(name="char_198_blackd_1",name2="avg_npc_012",focus=1)]
+[name="Courier"]  Ah, sì, in effetti parecchie.
+[name="Courier"]  (Signorina Ensia, non sarà mica che…)
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Courier"]  (Scalare direttamente le montagne innevate per portare la lettera alla signorina Enya?… Conoscendo la signorina Ensia, è possibile, eccome…)
+[name="Courier"]  (…Non sarà vero, spero?)
+[Character(name="char_198_blackd_1",name2="avg_npc_012",focus=2)]
+[name="Operatore Guardia"]  La prossima volta, se capita, vorrei prendermi qualche giorno di ferie e fare un giro dalle vostre parti: non ho mai provato a scalare una montagna innevata, e allora dovrò chiedere aiuto a voi del posto.
+[Character(name="char_198_blackd_1",name2="avg_npc_012",focus=1)]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Courier"]  (No, niente da fare, non riesco a stare tranquillo!)
+[name="Courier"]  (Devo andare subito a controllare… Avrei dovuto immaginarlo: figurarsi se la signorina Ensia si arrendeva così facilmente!)
+[name="Courier"]  (Se è davvero così, devo assolutamente fermarla!)
+[Character(name="char_198_blackd_1",name2="avg_npc_012",focus=1)]
+[name="Courier"]  Mi scusi, devo andare!
+[delay(time=0.5)]
+[PlaySound(key="$rungeneral", volume=0.6)]
+[characteraction(name="left", type="move", xpos=-300, fadetime=1,block=false)]
+[Character(name="char_empty", name2="avg_npc_012", focus=1)]
+[dialog]
+[delay(time=2)]
+[Character(fadetime=0.6)]
+[Character(name="avg_npc_012")]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Operatore Guardia"]  Ehi, aspetta, perché scappi? Ti dispiace così tanto che venga a farmi un giro da voi?!
+[dialog]
+[character]
+[name="Courier"]  Scusi, c'è una cosa urgente che devo verificare—
+[name="Courier"]  Kjerag accoglie tutti volentieri! La prossima volta, se capita, le farò da guida di sicuro!
+[stopmusic(fadetime=1)]
+[dialog]
+[character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background(image="bg_desert_1",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[playMusic(intro="$drift_intro", key="$drift_loop", volume=0.4)]
+[Character(name="avg_173_slchan_1",fadetime=1,block=true)]
+[Delay(time=1)]
+[name="Cliffheart"]  Si prende questa strada… e poi verso ovest…
+[name="Cliffheart"]  Oh! Eccola, eccola.
+[name="Cliffheart"]  Quella piccola punta bianca… Ah, quindi viste da fuori le montagne innevate di Kjerag fanno questo effetto.
+[name="Cliffheart"]  Mh, da lontano non si capisce davvero quanto sia difficile scalare quella vetta: sembra persino carina, il nostro Sacro monte.
+[name="Cliffheart"]  In realtà, arrivare in cima a quella punta è difficilissimo, e chi non ci ha mai provato di persona non lo capirà mai.
+[name="Cliffheart"]  …Un po' come noi Silverash.
+[name="Cliffheart"]  Gli estranei non potranno mai capirlo…
+[Character(name="avg_173_slchan_1", focus=-1)]
+[name="？？？"]  Mh, che peccato. Anche io e Matterhorn, per la signorina Ensia, siamo degli estranei?
+[name="？？？"]  Sarà pure la verità, ma sentirselo dire fa comunque un po' male.
+[Character(name="avg_173_slchan_1#2")]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Cliffheart"]  —!
+[PlaySound(key="$rungeneral", volume=0.6)]
+[dialog]
+[Character(name="char_198_blackd_1",fadetime=1,block=true)]
+[Delay(time=1)]
+[name="Courier"]  Finalmente l'ho raggiunta.
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1#2",focus=2)]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Cliffheart"]  Courier?!
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1#2",focus=1)]
+[name="Courier"]  Per fortuna la signorina Ensia non conosce bene il terreno: in questo tratto ha proceduto con molta cautela e ha perso parecchio tempo, altrimenti forse non sarei riuscito a raggiungerla.
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1#2",focus=2)]
+[name="Cliffheart"]  Aspetta, p-perché sei qui, Courier?!
+[name="Cliffheart"]  Eppure io—mmh.
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1#2",focus=1)]
+[name="Courier"]  È tardi per tapparsi la bocca, sa? “Eppure non ho detto a nessuno del mio piano”: è questo che voleva dire?
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1#3",focus=2)]
+[name="Cliffheart"]  Mmh…
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1#3",focus=1)]
+[name="Courier"]  Quando ha capito che non l'avrei aiutata a consegnare la lettera, ha preparato l'attrezzatura da alpinismo per le montagne innevate e ha accettato la missione con la destinazione più vicina a Kjerag.
+[name="Courier"]  Una volta conclusa la missione, ha lasciato che il resto della squadra rientrasse a Rhodes Island e ha fatto una deviazione da sola per “sbrigare una faccenda personale”…
+[name="Courier"]  Degna della signorina Ensia: un'intraprendenza fuori dal comune.
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1#3",focus=2)]
+[name="Cliffheart"]  Però mi hai beccata lo stesso…
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1#3",focus=1)]
+[name="Courier"]  Con tutti questi indizi, se non avessi capito le sue intenzioni sarei stato proprio uno sciocco.
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1#4",focus=2)]
+[name="Cliffheart"]  Ehm.
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1#4",focus=1)]
+[name="Courier"]  Signorina Ensia, voleva di nuovo scalare il Sacro monte a mani nude?
+[name="Courier"]  Oppure pensava di irrompere da sola nella residenza della Santa, solo per consegnare una lettera alla signorina Enya, senza curarsi minimamente della propria incolumità?
+[name="Courier"]  E se le fosse successo qualcosa alla Corte dei Grani di Vite? Ci ha pensato?
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1#4",focus=2)]
+[name="Cliffheart"]  …
+[name="Cliffheart"]  Fin da piccola, ogni volta che sgattaiolavo fuori a giocare, il fratellone e tu mi beccavate sempre: non ho mai pensato di riuscire a nascondervelo.
+[name="Cliffheart"]  Hai ragione, era proprio questo il mio piano. Se ho sfidato il Sacro monte una volta, posso sfidarlo una seconda.
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1#4",focus=1)]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Courier"]  Non posso essere d'accordo. È troppo pericoloso!
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1#4",focus=2)]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Cliffheart"]  Ma non posso starmene lì senza fare niente!
+[name="Cliffheart"]  Non posso… Non posso vedere i rapporti tra il fratellone e la sorellona Enya peggiorare sempre di più e far finta di niente!
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1#4",focus=1)]
+[name="Courier"]  …
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1#4",focus=2)]
+[name="Cliffheart"]  Il giorno in cui la sorellona Enya se n'è andata di casa, io ero nascosta lì vicino. Lo sapevo che lei non voleva andarsene; eravamo convinte che il fratellone ci avrebbe protette, ma lui non l'ha impedito… Non ha impedito a quelle persone di portarla via.
+[name="Cliffheart"]  Pensavo che la sorellona avrebbe pianto, e invece no.
+[name="Cliffheart"]  L'ho guardata uscire dalla porta, e dentro di me ho pensato che sarebbe stato meglio se avesse pianto.
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1#4",focus=1)]
+[name="Courier"]  …
+[name="Courier"]  Il signor SilverAsh… ha anche lui le sue difficoltà.
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1#4",focus=2)]
+[name="Cliffheart"]  Lo so. Anche se voi non mi dite mai niente, non sono scema: me ne accorgo.
+[name="Cliffheart"]  Da quando è tornato da Victoria e ha fondato quella società, anche tu e lo zio Matterhorn siete sempre più indaffarati: lo so benissimo.
+[name="Cliffheart"]  Non voglio dare la colpa al fratellone. Però, Courier, tu l'hai mai vista, la Santa di Kjerag?
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1#4",focus=1)]
+[name="Courier"]  La signorina Enya?… No, lei intende “la Santa”.
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1#4",focus=2)]
+[name="Cliffheart"]  Esatto. La Santa della nostra Kjerag.
+[name="Cliffheart"]  Io l'ho vista una volta, da lontano.
+[name="Cliffheart"]  All'inizio ero felicissima di poter vedere la sorellona Enya, ma… quella volta ho visto soltanto la Santa del Sacro monte, come congelata nel ghiaccio: guardava da lontano verso di me, ma era come se non mi vedesse affatto.
+[name="Cliffheart"]  Da quel momento ho capito che la sorellona, sul Sacro monte, non sta di certo vivendo la vita che vuole davvero.
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1#4",focus=1)]
+[name="Courier"]  …Forse, dalle posizioni in cui ci troviamo ora, è difficile capire cosa provano gli altri… Ma credo che la signorina Enya non sia più quella di allora.
+[name="Courier"]  La Santa ha un'importanza straordinaria per Kjerag, e forse la situazione della signorina Enya non è poi così brutta. Ha nelle mani un'intera religione, la fede di Kjerag…
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1#4",focus=2)]
+[name="Cliffheart"]  Non è la stessa cosa. Non è affatto la stessa cosa.
+[name="Cliffheart"]  Gli altri possono dire che la Santa è nobile, gloriosa, e non capire quello che proviamo noi, ma io vedo molto di più—noi siamo fratelli e sorelle!
+[name="Cliffheart"]  Se fratelli e sorelle smettono di cercare di capirsi, magari, magari un giorno arriveranno a considerarsi nemici. E allora cosa si fa?!
+[name="Cliffheart"]  Non posso aspettare che quel giorno arrivi davvero. Ho paura… per questo devo fare qualcosa.
+[name="Cliffheart"]  Almeno, almeno voglio chiedere di persona alla sorellona Enya se sta bene o no…
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1#4",focus=1)]
+[name="Courier"]  E se la risposta fosse no?
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1#4",focus=2)]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Cliffheart"]  Allora scalo il Sacro monte e me la riprendo, a costo di portarla via di nascosto o di strapparla di lì con la forza!
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1#4",focus=1)]
+[name="Courier"]  …
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1#4",focus=2)]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Cliffheart"]  Sono seria. Lo farò davvero!
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1#4",focus=1)]
+[name="Courier"]  …Pfff, ahahah.
+[name="Courier"]  Insomma, come se le cose fossero così semplici…
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1#2",focus=2)]
+[name="Cliffheart"]  Ehi, perché ridi di me proprio adesso? Sto dichiarando la mia determinazione! Sei proprio cattivo, Courier!
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1#2",focus=1)]
+[name="Courier"]  La determinazione di rapire qualcuno di nascosto o con la forza?
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1#3",focus=2)]
+[name="Cliffheart"]  Ehm, quello era solo il caso peggiore.
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1#3",focus=1)]
+[name="Courier"]  Allora non resta che pregare che il caso peggiore non arrivi mai. La signorina Ensia che scala la montagna per rapire qualcuno… santo cielo, solo a pensarci mi viene il mal di testa.
+[name="Courier"]  A quanto pare, qualunque cosa io dica, lei non cambierà idea, vero?
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1#4",focus=2)]
+[name="Cliffheart"]  Esatto.
+[name="Cliffheart"]  Non sto scherzando: quello che dico, lo faccio!
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1#4",focus=1)]
+[name="Courier"]  Anche se io continuassi a ostacolarla, o persino se raccontassi tutto al signor SilverAsh—
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1#4",focus=2)]
+[name="Cliffheart"]  Anche se il fratellone fosse contrario, anche se mi chiudesse da qualche parte, non mi arrenderei. Non sottovalutarmi, eh: rinchiudermi non è mica così facile!
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1#4",focus=1)]
+[name="Courier"]  Sigh…
+[delay(time=1.5)]
+[name="Courier"]  Non c'è niente da fare: la signorina Ensia, quando dice una cosa, la fa, ed è impossibile fermarla. Se perfino il signor SilverAsh non ci riesce, a quanto pare non mi resta che arrendermi.
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1#2",focus=2)]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Cliffheart"]  !
+[name="Cliffheart"]  Vuoi dire che…
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1#2",focus=1)]
+[name="Courier"]  Mi dia la lettera.
+[name="Courier"]  Piuttosto che stare in ansia d'ora in poi, senza sapere quando le verrà in mente di fare qualche pazzia, è più sicuro che io l'aiuti a trovare un modo.
+[name="Courier"]  Sigh, mi mette proprio in difficoltà, signorina Ensia.
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1#5",focus=2)]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Cliffheart"]  Grazie, Courier!!
+[name="Cliffheart"]  Se il fratellone non è proprio d'accordo e, quando lo scopre, vuole punirti, digli che ti ho costretto io!
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1#5",focus=1)]
+[name="Courier"]  Ahah, magari il signore si lasciasse convincere così facilmente.
+[name="Courier"]  Però… forse non è nemmeno una brutta cosa. (sottovoce)
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1",focus=2)]
+[name="Cliffheart"]  Mh? Cos'hai detto?
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1",focus=1)]
+[name="Courier"]  Niente. Parlavo un po' tra me e me.
+[name="Courier"]  Però mettiamo in chiaro una cosa: anche se ho accettato di aiutarla, al massimo posso provare a portare la lettera al monastero lì vicino, e poi vedere se c'è un modo per farla arrivare sulla montagna senza dare nell'occhio.
+[name="Courier"]  Quello è già il punto più vicino alla zona controllata dalla Corte dei Grani di Vite; più su sulla montagna… non è più una zona dove si possa entrare e uscire liberamente.
+[name="Courier"]  E non posso garantirle che la signorina Enya riceverà davvero la sua lettera.
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1",focus=2)]
+[name="Cliffheart"]  Nessun problema! Che tu sia disposto ad aiutarmi è già tantissimo: almeno possiamo provarci… E se non funziona, mi inventerò qualcos'altro!
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1",focus=1)]
+[name="Courier"]  L'idea di arrampicarsi direttamente fin lassù, però, sarebbe meglio togliersela dalla testa.
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1#5",focus=2)]
+[name="Cliffheart"]  Eh eh!
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1#5",focus=1)]
+[name="Courier"]  (Ahah… a vederla così, non ha nessuna intenzione di arrendersi.)
+[name="Courier"]  (Se mai quel giorno arriverà davvero, il signor SilverAsh avrà un bel mal di testa…)
+[stopmusic(fadetime=1.5)]
+[dialog]
+[character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background(image="bg_canteen",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[playMusic(intro="$warm_intro", key="$warm_loop", volume=0.4)]
+[Character(name="char_007_closre_1#5",fadetime=1,block=true)]
+[Delay(time=1)]
+[name="Closure"]  Un'altra scodella!
+[Character(name="char_007_closre_1#5",name2="avg_173_slchan_1#3",focus=2)]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Cliffheart"]  Accidenti, non ce la faccio più… Ho perso io.
+[Character(name="char_007_closre_1#4",name2="avg_173_slchan_1#3",focus=1)]
+[name="Closure"]  Eh eh, chi te l'ha fatto fare di sfidare a chi mangia di più un'ingegnera digiuna da tre giorni? Questo è niente: ho così fame che potrei ingoiare una bestia da carne intera!
+[Character(name="char_007_closre_1#4",name2="avg_173_slchan_1#2",focus=2)]
+[name="Cliffheart"]  Ti sei di nuovo chiusa nell'officina? Cosa stai costruendo stavolta?
+[name="Cliffheart"]  Aspetta, ma nessuno ti ha portato da mangiare? Come hai fatto a restare a digiuno tre giorni… E le tue macchinette?
+[Character(name="char_007_closre_1#4",name2="avg_173_slchan_1#2",focus=1)]
+[name="Closure"]  Eh eh, per sbaglio ho impostato il controllo d'accesso della porta al livello massimo, e in più avevo le cuffie: non ho sentito nessuno bussare.
+[name="Closure"]  Mica l'ho fatto apposta! Lo scontro con quelli di Reunion stavolta ha danneggiato un sacco di apparecchiature, e a ripararle mi è venuto il mal di testa: senza un po' di musica, quel lavoro non si può fare.
+[Character(name="char_007_closre_1#4",name2="avg_173_slchan_1",focus=2)]
+[name="Cliffheart"]  Ecco perché… Meno male che oggi Amiya è venuta a tirarti fuori.
+[Character(name="char_007_closre_1#5",name2="avg_173_slchan_1",focus=1)]
+[name="Closure"]  Basta, basta, a tavola niente prediche!
+[Character(name="char_007_closre_1",name2="avg_173_slchan_1",focus=1)]
+[name="Closure"]  A proposito, stavolta vuoi comprare altra attrezzatura da alpinismo? Quella per le montagne innevate che ti ho procurato sei mesi fa, come mai poi non te l'ho mai vista usare?
+[name="Closure"]  Ah, se c'è qualche problema di qualità dimmelo pure, vado a spaccare… cioè, vado a fare due chiacchiere col produttore.
+[Character(name="char_007_closre_1",name2="avg_173_slchan_1",focus=2)]
+[name="Cliffheart"]  Ah, quella… no, la roba va benissimo, è solo che per ora non mi serve più.
+[Character(name="char_007_closre_1",name2="avg_173_slchan_1",focus=1)]
+[name="Closure"]  Mmh…
+[Character(name="char_007_closre_1",name2="avg_173_slchan_1",focus=-1)]
+[name="Courier"]  Se la usasse davvero, sarei io a preoccuparmi parecchio.
+[Character(name="avg_173_slchan_1#2")]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Cliffheart"]  Questa voce è… Courier!
+[PlaySound(key="$d_gen_walk_n", volume=0.6)]
+[dialog]
+[Character(name="char_198_blackd_1",fadetime=1,block=true)]
+[Delay(time=1)]
+[name="Courier"]  Buon pomeriggio a entrambe.
+[Character(name="char_007_closre_1",name2="char_198_blackd_1",focus=1)]
+[name="Closure"]  Oh, ciao. Sei appena tornato da una missione? Come mai sei da solo?
+[Character(name="char_007_closre_1",name2="char_198_blackd_1",focus=2)]
+[name="Courier"]  Gli altri sono andati prima dal Dottore.
+[name="Courier"]  Quanto a me, sono qui per consegnare una cosa.
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1",focus=2)]
+[name="Cliffheart"]  La sorellona Enya—ehm ehm, “lei” ha risposto di nuovo?
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1",focus=1)]
+[name="Courier"]  Esatto.
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1#3",focus=2)]
+[name="Cliffheart"]  Evviva! Allora come l'altra volta, andiamo a parlarne di là! Courier… Courier?
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1#2",focus=2)]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Cliffheart"]  Che hai… non hai una bella faccia. Non sarà, non sarà successo qualcosa alla sorellona Enya?! O magari al fratellone—
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1#2",focus=1)]
+[name="Courier"]  Ehi, niente panico, non è così…
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1#4",focus=2)]
+[name="Cliffheart"]  Ma allora che succede?!
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1#4",focus=1)]
+[name="Courier"]  …
+[name="Courier"]  Mh… è un po' difficile da spiegare. Comunque, signorina Ensia, qui c'è una cosa che il signor SilverAsh le chiede di consegnare.
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1#2",focus=2)]
+[name="Cliffheart"]  Devo consegnarla… io?
+[Character(name="char_198_blackd_1",name2="avg_173_slchan_1#2",focus=1)]
+[name="Courier"]  Sì.
+[dialog]
+[character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background(image="bg_black",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="char_198_blackd_1")]
+[name="Courier"]  È un invito, da consegnare al Dottore—
+[Dialog]
+[Character]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Image]
