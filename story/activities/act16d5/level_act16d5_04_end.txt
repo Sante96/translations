@@ -1,0 +1,364 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[Background(image="bg_town",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[PlayMusic(intro="$path_intro", key="$path_loop", volume=0.4)]
+[delay(time=1)]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[PlaySound(key="$d_gen_walk_n",delai=0.5, volume=0.5)]
+[Character(name="avg_npc_142#1",name2="char_455_nothing_1#3",fadetime=1)]
+[delay(time=1)]
+[Character(name="avg_npc_142#1",name2="char_455_nothing_1#3",focus=1)]
+[name="Bambina"]Uuh, uuuh…
+[Character(name="avg_npc_142#1",name2="char_455_nothing_1#4",focus=2)]
+[name="Mr. Nothing"]Piccolina, guarda, il cielo si sta schiarendo. Abbiamo fatto un bel po' di strada, ormai ci siamo quasi: non piangere, eh.
+[Character(name="avg_npc_142#1",name2="char_455_nothing_1#4",focus=1)]
+[name="Bambina"]Uuh…
+[Character(name="avg_npc_142#1",name2="char_455_nothing_1#4",focus=2)]
+[name="Mr. Nothing"]Dai, con il fratellone qui accanto sei al sicuro.
+[Character(name="avg_npc_142#1",name2="char_455_nothing_1#3",focus=2)]
+[name="Mr. Nothing"]Sigh… Non piangere, non piangere, si vede già il giardino: siamo quasi arrivati.
+[Dialog]
+[Character]
+[delay(time=1)]
+[PlayMusic(intro="$corrosion_intro", key="$corrosion_loop", volume=0.4)]
+[Character(name="avg_npc_143#2",enter="left",name2="char_empty",fadetime=1)]
+[delay(time=1)]
+[Character(name="avg_npc_143#2", name2="avg_npc_143#2",enter2="left",fadetime=1.5)]
+[delay(time=1.5)]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Spettro d'inchiostro"]Gaah!
+[Character(name="avg_npc_142#1",name2="char_455_nothing_1#3",focus=1)]
+[characteraction(name="left", type="move", xpos=100, fadetime=1.2,block=true)]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Bambina"]Iiiih—!
+[delay(time=1.2)]
+[Character(name="avg_npc_142#1",name2="char_455_nothing_1#3",focus=2)]
+[characteraction(name="right", type="move", xpos=100, fadetime=1.2,block=true)]
+[name="Mr. Nothing"]M-ma perché ce n'è uno anche qui! Non avevano paura del sole!?
+[delay(time=1.2)]
+[name="Mr. Nothing"]Su, tu… sali sulle mie spalle e tieniti forte!
+[Dialog]
+[characteraction(name="right", type="move", xpos=-150, fadetime=0.6,block=true)]
+[delay(time=0.6)]
+[characteraction(name="right", type="move", ypos=-40, fadetime=0.6,block=true)]
+[delay(time=0.6)]
+[characteraction(name="left", type="move", xpos=100, fadetime=0.6,block=true)]
+[delay(time=0.7)]
+[characteraction(name="left", type="jump", ypos=185,power=50,times=1, fadetime=0.6,block=true)]
+[delay(time=0.8)]
+[characteraction(name="right", type="move", ypos=50, fadetime=0.6,block=false)]
+[characteraction(name="left", type="jump", ypos=30,power=30,times=1, fadetime=0.6,block=false)]
+[delay(time=1)]
+[PlaySound(key="$rungeneral", volume=1)]
+[characteraction(name="left", type="move", xpos=1000,fadetime=1.2,block=false)]
+[characteraction(name="right",  type="move", xpos=1000,fadetime=1.2,block=false)]
+[delay(time=1.7)]
+[Dialog]
+[Character(name="avg_npc_143#2",enter="left")]
+[delay(time=0.7)]
+[characteraction(name="middle", type="jump",power=60, fadetime=0.7,times=3,block=true)]
+[name="Spettro d'inchiostro"]Gaah!
+[Dialog]
+[characteraction(name="middle", type="exit",direction="right",fadetime=0.7,block=false)]
+[delay(time=1)]
+[Character(name="avg_npc_143#2",enter="left",name2="char_empty")]
+[characteraction(name="left", type="exit",direction="right",fadetime=0.7,block=false)]
+[delay(time=0.51)]
+[Character(name="avg_npc_143#2",enter="left",name2="char_empty")]
+[characteraction(name="left", type="exit",direction="right",fadetime=0.7,block=false)]
+[delay(time=1)]
+[Character]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Bambina"]Signore! Signore, corri più veloce!
+[Dialog]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Mr. Nothing"]Non, non tirarmi i capelli! Mi cadono gli occhiali, mi cadono!
+[Dialog]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Spettro d'inchiostro"]Gaah! Gaah!
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character]
+[Character(name="avg_npc_144#3",name2="avg_npc_141#2")]
+[Delay(time=1.2)]
+[Background(image="bg_town",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1.2)]
+[Character(name="avg_npc_144#3",name2="avg_npc_141#2",focus=1)]
+[name="Kroos"]…Però, quel Nothing, a correre è velocissimo.
+[Character(name="avg_npc_144#3",name2="avg_npc_141#2",focus=2)]
+[name="Paesano"]Eroina, che cosa dice?
+[Character(name="avg_npc_144#1",name2="avg_npc_141#2",focus=1)]
+[name="Kroos"]Mm? Ah, niente. Voi correte a rifugiarvi in giardino, alla sorveglianza qui fuori ci penso io.
+[Dialog]
+[characteraction(name="right", type="exit",direction="right",fadetime=1,block=false)]
+[characteraction(name="left", type="move", xpos=200, fadetime=1,block=false)]
+[delay(time=1)]
+[name="Kroos"]Mm…
+[name="Kroos"]Quel piccolo spettro d'inchiostro, con quella stazza, sembra un po' più veloce di una normale lumaca di Originium… Però mi pare che stia andando un po' in confusione?
+[name="Kroos"]Davvero non riesce a stare dietro a Nothing…? Ma guarda un po'.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character]
+[Character(name="avg_npc_142#1",name2="char_455_nothing_1#3",focus=2)]
+[characteraction(name="right", type="move", xpos=-150, fadetime=0.5,block=true)]
+[characteraction(name="left", type="move", xpos=100,ypos=215, fadetime=0.5,block=true)]
+[delay(time=0.51)]
+[characteraction(name="left", type="move", xpos=-1010,fadetime=0.5,block=false)]
+[characteraction(name="right",  type="move", xpos=-1010,fadetime=0.5,block=false)]
+[delay(time=1)]
+[Dialog]
+[Background(image="bg_town",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=2)]
+[name="Spettro d'inchiostro"]Ga… gaah… gaah…
+[Dialog]
+[PlaySound(key="$rungeneral", volume=1)]
+[characteraction(name="left", type="move", xpos=1000,fadetime=1.5,block=false)]
+[characteraction(name="right",  type="move", xpos=1000,fadetime=1.5,block=false)]
+[delay(time=1.5)]
+[name="Mr. Nothing"]Prendi questo! Eh! Hah! Yah!
+[characteraction(name="left",type="jump",xpos=100,power=40,times=1,fadetime=0.5,block=false)]
+[characteraction(name="right",type="jump",xpos=100,power=30,times=1,fadetime=0.5,block=false)]
+[PlaySound(key="$bottlebroken", volume=1)]
+[delay(time=0.55)]
+[characteraction(name="left",type="jump",xpos=-200,power=40,times=1,fadetime=0.5,block=false)]
+[characteraction(name="right",type="jump",xpos=-200,power=30,times=1,fadetime=0.5,block=false)]
+[PlaySound(key="$bottlebroken", volume=1)]
+[PlaySound(key="$bottlebroken", volume=0.7,delay=0.7)]
+[delay(time=0.55)]
+[characteraction(name="left",type="jump",xpos=100,power=40,times=2,fadetime=0.5,block=false)]
+[characteraction(name="right",type="jump",xpos=100,power=30,times=2,fadetime=0.5,block=false)]
+[Dialog]
+[PlaySound(key="$bottlebroken", volume=1)]
+[PlaySound(key="$bottlebroken", volume=0.6,delay=0.3)]
+[PlaySound(key="$bottlebroken", volume=0.7,delay=0.7)]
+[delay(time=1)]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Mr. Nothing"]Ah ah! Adesso non passi più, eh!
+[PlaySound(key="$rungeneral", volume=1)]
+[characteraction(name="left", type="move", xpos=1000,fadetime=1,block=false)]
+[characteraction(name="right",  type="move", xpos=1000,fadetime=1,block=false)]
+[delay(time=1)]
+[Character]
+[Character(name="avg_npc_143#2",name2="char_empty",enter="left",fadetime=0.5)]
+[name="Spettro d'inchiostro"]Ga!?
+[Dialog] 
+[Character(name="avg_npc_143#2",name2="char_empty",focus=-1)]
+[name="Bambina"]Signore! Ma non puoi correre più veloce!
+[name="Mr. Nothing"]Era una vita che volevo farlo! Come i divi dei film di arti marziali: quando li inseguono per strada, devono sempre rovesciare qualcosa!
+[Dialog]
+[PlaySound(key="$fightgeneral", volume=1)]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=true)]
+[PlaySound(key="$fightgeneral", volume=1)]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=true)]
+[PlaySound(key="$fightgeneral", volume=1)]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=true)]
+[name="Bambina"]Co-corri! Corri!
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=true)]
+[name="Mr. Nothing"]Non picchiarmi in testa! Mi hai preso per una bestia da soma!?
+[Dialog]
+[delay(time=0.6)]
+[Character(name="avg_npc_143#2",name2="char_empty")]
+[delay(time=0.7)]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=true)]
+[name="Spettro d'inchiostro"]Gaaah—!
+[Dialog]
+[characteraction(name="left",type="move",xpos=-100,fadetime=0.8,block=false)]
+[delay(time=1)]
+[characteraction(name="left",type="jump",xpos=200,power=50,times=1,fadetime=0.51,block=false)]
+[delay(time=0.51)]
+[characteraction(name="left",type="exit",direction="right",fadetime=1,block=false)]
+[delay(time=1.5)]
+[Character]
+[Character(name="avg_npc_143#2",enter="left",name2="char_empty")]
+[characteraction(name="left", type="exit",direction="right",fadetime=0.7,block=false)]
+[delay(time=0.51)]
+[Character(name="avg_npc_143#2",enter="left",name2="char_empty")]
+[characteraction(name="left", type="exit",direction="right",fadetime=0.7,block=false)]
+[delay(time=0.51)]
+[Character]
+[Character(name="avg_npc_142#1",name2="char_455_nothing_1#3",focus=2)]
+[characteraction(name="right", type="move", xpos=40, fadetime=0.6,block=true)]
+[name="Mr. Nothing"]Mi ha aggirato!? Con il sole alto in cielo! Non dicevano che questi cosi hanno paura della luce?
+[delay(time=0.6)]
+[Character(name="avg_npc_142#1",name2="char_455_nothing_1#3",focus=1)]
+[characteraction(name="left", type="move", xpos=400, fadetime=0.6,block=true)]
+[name="Bambina"]Ai-aiuto!
+[Character(name="avg_npc_142#1",name2="char_455_nothing_1#3",focus=2)]
+[characteraction(name="right", type="move", xpos=-400, fadetime=1.2,block=true)]
+[name="Mr. Nothing"]Tsk! Ehi, piccola, tu vai avanti, io—
+[Dialog]
+[Character]
+[delay(time=1.2)]
+[Character(name="avg_npc_143#2",enter="left")]
+[name="Spettro d'inchiostro"]Ga!
+[Dialog]
+[stopmusic(fadetime=0)]
+[PlaySound(key="$p_imp_arrow_h", volume=1)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[characteraction(name="left",type="move",xpos=-50,fadetime=1,block=false)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.5, block=true)]
+[characteraction(name="middle",type="move",xpos=-100,ypos=20,fadetime=0.8,block=false)]
+[Character(fadetime=0.6)]
+[name="Spettro d'inchiostro"]Ga!?
+[Dialog]
+[delay(time=1)]
+[Character(name="avg_npc_143#2",enter="left")]
+[delay(time=0.51)]
+[PlaySound(key="$p_imp_arrow_h", volume=1)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=true)]
+[characteraction(name="left",type="move",xpos=-50,fadetime=1,block=false)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.5, block=true)]
+[characteraction(name="middle",type="move",xpos=-100,ypos=50,fadetime=0.8,block=false)]
+[Character(fadetime=0.6)]
+[delay(time=1)]
+[Character(name="avg_npc_143#2",enter="left",fadetime=1)]
+[delay(time=1.2)]
+[characteraction(name="middle",type="jump",power=50,times=1,fadetime=0.6,block=false)]
+[Character(name="avg_npc_143#1")]
+[delay(time=0.6)]
+[characteraction(name="middle",type="jump",power=50,times=1,fadetime=0.6,block=false)]
+[Character(name="avg_npc_143#2")]
+[delay(time=0.6)]
+[characteraction(name="middle",type="jump",power=50,times=1,fadetime=0.6,block=false)]
+[Character(name="avg_npc_143#1")]
+[delay(time=1)]
+[PlaySound(key="$p_imp_arrow_h", volume=1)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=true)]
+[characteraction(name="left",type="move",xpos=-50,fadetime=1,block=false)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.5, block=true)]
+[characteraction(name="middle",type="move",xpos=-100,ypos=50,fadetime=0.8,block=false)]
+[Character(fadetime=0.6)]
+[name="Spettro d'inchiostro"]Ga… ga…
+[Dialog]
+[delay(time=2)]
+[Character(name="char_455_nothing_1#6",name2="avg_npc_142#2",focus=1)]
+[characteraction(name="left", type="jump",power=30,times=3, fadetime=1,block=false)]
+[name="Mr. Nothing"]…È la benefattrice Kroos! Ahi ahi, mia grande benefattrice, se poteva darmi una mano, poteva farlo un po' prima, eh! Ehm, do-dov'è?
+[Dialog]
+[Character]
+[delay(time=1)]
+[Character(name="avg_npc_144#1",fadetime=1)]
+[delay(time=1)]
+[name="Kroos"]Sono qui.
+[delay(time=1)]
+[PlayMusic(intro="$path_intro", key="$path_loop", volume=0.4)]
+[Character(name="char_455_nothing_1#6",name2="avg_npc_142#2",focus=2)]
+[name="Bambina"]Ah…! Si-signorina, da dove sei spuntata?
+[Character(name="char_455_nothing_1#6",name2="avg_npc_142#2",focus=1)]
+[name="Mr. Nothing"]Wow! Non per niente è una tiratrice fuori dal comune: appare e scompare come un fantasma, atterra senza un rumore, davvero un—
+[Character(name="char_455_nothing_1#6",name2="avg_npc_142#2",focus=2)]
+[name="Bambina"]Signorina! Grazie per aver salvato il signore!
+[Character(name="char_455_nothing_1#3",name2="avg_npc_142#2",focus=1)]
+[name="Mr. Nothing"]Ehm.
+[Character(name="avg_npc_144#1")]
+[name="Kroos"]Corri subito a casa. La tua mamma ti sta cercando da un sacco.
+[Character(name="avg_npc_142#2")]
+[name="Bambina"]Sì!
+[Dialog]
+[characteraction(name="middle", type="exit",direction="right",fadetime=1.5,block=false)]
+[delay(time=2)]
+[Character(name="avg_npc_144#1",name2="char_455_nothing_1#3",focus=2)]
+[name="Mr. Nothing"]Benefattrice, perché non corre subito ad aiutare Lava e Saga? Qui resto io di guardia, ci penso io a tutto.
+[Character(name="avg_npc_144#1",name2="char_455_nothing_1#3",focus=1)]
+[name="Kroos"]…Non avevi appena giurato e spergiurato a Lava che saresti tornato ad aiutarla?
+[Character(name="avg_npc_144#1",name2="char_455_nothing_1#3",focus=2)]
+[name="Mr. Nothing"]B-benefattrice, non avrà mica l'orecchio che sente a mille miglia…
+[Character(name="avg_npc_144#1",name2="char_455_nothing_1#3",focus=1)]
+[name="Kroos"]No.
+[name="Kroos"]Come mai tieni sempre in mano quel ventaglio?
+[Character(name="avg_npc_144#1",name2="char_455_nothing_1#6",focus=2)]
+[name="Mr. Nothing"]Eh, è d'obbligo! Questo ventaglio è l'oggetto a cui tengo di più: me lo ha regalato la mia venerata maestra, non riesco proprio a separarmene!
+[name="Mr. Nothing"]E poi, eh eh, con un ventaglio in mano non sembro più distinto?
+[Character(name="avg_npc_144#3",name2="char_455_nothing_1#6",focus=1)]
+[name="Kroos"]Mmh…
+[name="Kroos"]Come mai quello spettro d'inchiostro di prima è arrivato fin qui senza problemi? Qui è giorno, no?
+[Character(name="avg_npc_144#3",name2="char_455_nothing_1#6",focus=2)]
+[name="Mr. Nothing"]Me lo chiedo anch'io! Mi ha fatto sputare l'anima, quel coso!
+[Character(name="avg_npc_144#1",name2="char_455_nothing_1#6",focus=1)]
+[name="Kroos"]Mm… Comunque, prima andiamo a cercare la piccola Lava.
+[Dialog]
+[Character(name="avg_npc_144#1",name2="char_455_nothing_1#6")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Delay(time=2)]
+[Background(image="bg_pawnshop",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]
+[Character(name="char_362_Saga",name2="char_1011_purgatory_1",focus=2)]
+[name="Lava"]…Si è fatto silenzio.
+[name="Lava"]Siamo chiaramente al limite della notte, qui si vede appena un filo d'alba: perché nessun mostro viene a caricare da questa parte?
+[Character(name="char_362_Saga",name2="char_1011_purgatory_1",focus=1)]
+[name="Saga"]Lo trovo strano anch'io: non c'era mai stata tanta calma, no?
+[Character(name="avg_npc_139#5")]
+[name="Dawn"]Un po' di calma non è una buona cosa?
+[Character(name="char_362_Saga")]
+[name="Saga"]Eh! È vero anche questo: finalmente posso tirare il fiato!
+[Dialog]
+[characteraction(name="middle", type="jump",power=10,ypos=-20,times=2, fadetime=0.7,block=false)]
+[delay(time=0.7)]
+[name="Saga"]Uff!
+[Character(name="avg_npc_139#5")]
+[name="Dawn"]Attenta, non schiacciare la merce.
+[Character(name="char_1011_purgatory_1")]
+[name="Lava"]…
+[Character(name="char_362_Saga",name2="char_1011_purgatory_1",focus=2)]
+[name="Lava"]Saga, quella Fanciulla del Crepuscolo di cui parlavi prima… chi sarebbe?
+[Character(name="char_362_Saga",name2="char_1011_purgatory_1",focus=1)]
+[name="Saga"]Ma la Fanciulla del Crepuscolo della bella leggenda “La Fanciulla del Crepuscolo vola verso la luna”, naturalmente! Ah, ancora oggi non riesco a dimenticare quegli occhi—
+[Character(name="char_362_Saga",name2="char_1011_purgatory_1",focus=2)]
+[name="Lava"]…???
+[Character(name="avg_npc_139#5")]
+[name="Dawn"]Saga, parla più piano. La signorina Lava ha una faccia sempre più strana.
+[Character(name="char_362_Saga")]
+[name="Saga"]Oh, scusa, scusa, mi sono fatta prendere dalla fretta. A respingere gli spettri d'inchiostro sarai stanca anche tu, signorina Lava. Perché non ci sediamo a bere una tazza di tè e facciamo una bella chiacchierata?
+[Character(name="avg_npc_139#5")]
+[name="Dawn"]Bene, allora vado a preparare il tè per voi due.
+[Character(name="avg_npc_139#5",name2="char_362_Saga",focus=2)]
+[name="Saga"]Ah, giusto, prima vorrei chiederti una cosa: signorina Dawn, conosci un modo per andarsene da qui?
+[Character(name="avg_npc_139#5",name2="char_362_Saga",focus=1)]
+[name="Dawn"]No.
+[Character(name="avg_npc_139#5",name2="char_362_Saga",focus=2)]
+[name="Saga"]Non lo sai?
+[Character(name="avg_npc_139#1",name2="char_362_Saga",focus=1)]
+[name="Dawn"](Scuote piano la testa)
+[Character(name="avg_npc_139#5",name2="char_362_Saga")]
+[Dialog]
+[stopmusic(fadetime=1.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.7, r=0, g=0, b=0, fadetime=1, block=true)]
+[Subtitle(text="Dawn alza la testa e guarda fuori dalla porta, lungo la strada, lontano.", x=250, y=370, alignment="center", size=24, delay=0.1, width=900)]
+[delay(time=2)]
+[Subtitle]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=1)]
+[Subtitle(text="Non oso alzare la voce—", x=250, y=370, alignment="center", size=24, delay=0.1, width=900)]
+[Subtitle(text="—per timore di disturbare chi abita nei cieli.", x=250, y=370, alignment="center", size=24, delay=0.1, width=900)]
+[delay(time=1)]
+[Subtitle]
+[delay(time=1)]
+[PlayMusic(intro="$mist_intro", key="$mist_loop", volume=0.4,crossfade=2)]
+[Character(name="avg_npc_138#3")]
+[Background(image="bg_landscape",screenadapt="coverall")]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=1.5)]
+[name="Cantastorie"]…
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[Image]

@@ -1,0 +1,503 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[Background(image="bg_plankroad",xscale=1,ysclae=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[PlayMusic(intro="$longmenbat_intro", key="$longmenbat_loop", volume=0.4)]
+[Delay(time=1)]
+[PlaySound(key="$rungeneral", volume=1)]
+[Character(name="avg_npc_140#1",fadetime=0.7)]
+[delay(time=1)]
+[name="Paesano"]C'è ancora qualcuno qui!? Correte a rifugiarvi dal signore!
+[name="Paesano"]Verso est, presto!
+[Dialog]
+[PlaySound(key="$rungeneral", volume=1)] 
+[character(fadetime=1)]
+[Delay(time=2)]
+[Character(name="char_1011_purgatory_1#4")]
+[name="Lava"]…Da quando ho fatto caso al cielo me ne sono resa conto: qui, più si va verso ovest, più ci si avvicina alla notte…
+[Character(name="char_455_nothing_1#6")]
+[name="Mr. Nothing"]Allora adesso stiamo andando “da mezzogiorno verso il tramonto”? È persino poetico.
+[Character(name="char_1011_purgatory_1#4")]
+[name="Lava"]…Però non torna. La distanza “dal giorno alla notte” è troppo breve: quanti passi abbiamo fatto?
+[Character(name="char_362_Saga#1")]
+[name="Saga"]La lunghezza di un rotolo dipinto a volte cambia, e i paesaggi qua e là sono bizzarri e stravaganti. Le persone del dipinto si sono date delle regole per il loro mondo, ma in fin dei conti è tutto finto. È inevitabile, no?
+[Character(name="char_1011_purgatory_1#5")]
+[name="Lava"]Appunto, dicevo— aspetta, cosa?
+[Character(name="char_362_Saga#2")]
+[name="Saga"]Eh?
+[Character(name="char_1011_purgatory_1#5")]
+[name="Lava"]Hai appena detto—
+[Dialog]
+[character]
+[delay(time=1)]
+[CameraShake(duration=0.5, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="？？？"]Uaaaaah—!
+[Character(name="char_1011_purgatory_1#5",name2="char_362_Saga#2",focus=1)]
+[name="Lava"]—! C'è ancora qualcuno qui!?
+[Character(name="char_1011_purgatory_1#5",name2="char_362_Saga#6",focus=2)]
+[name="Saga"]Di qua!
+[Dialog]
+[character(fadetime=0.5)]
+[Character(name="avg_npc_143#2",name2="avg_npc_141#1")]
+[delay(time=1)]
+[characteraction(name="left", type="jump",power=60, fadetime=0.7,times=3,block=true)]
+[Delay(time=1)]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Paesano"]A-aiuto!
+[Dialog]
+[characteraction(name="left", type="move", xpos=100,fadetime=0.5,block=true)]
+[Delay(time=1)]
+[character]
+[Character(name="char_362_Saga#6")]
+[name="Saga"]Niente paura, arrivo io!
+[PlaySound(key="$rungeneral", volume=1)]
+[Dialog]
+[characteraction(name="middle", type="move",xpos=-200,fadetime=1,block=true)]
+[character]
+[delay(time=1)]
+[Character(name="avg_npc_143#2",name2="avg_npc_141#1")]
+[Delay(time=1)]
+[characteraction(name="right", type="move",xpos=800,block=true,fadetime=1.5)]
+[Character(name="avg_npc_143#2",name2="char_empty")]
+[delay(time=1.5)]
+[characteraction(name="right", type="move", xpos=-950, fadetime=0.2, block=false)]
+[Character(name="avg_npc_143#2", name2="char_362_Saga#6",fadetime=0.2)]
+[PlaySound(key="$e_skill_skulsrsword",volume=1)]
+[CameraShake(duration=0.7, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.03, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.5, block=true)]
+[delay(time=0.51)]
+[name="Spettro d'inchiostro"]Gaah—
+[Dialog]
+[characteraction(name="right", type="move",xpos=150, fadetime=1, block=false)]
+[Character(name="avg_npc_143#2",name2="char_362_Saga#5")]
+[characteraction(name="left", type="move", xpos=-100,ypos=50, fadetime=1, block=true)]
+[Character(name="char_empty", name2="char_362_Saga#5",fadetime=0.5)]
+[delay(time=2)]
+[character]
+[Character(name="char_362_Saga#2",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Saga"]Mm, come pensavo: una volta abbattuti diventano macchie d'inchiostro. Che stranezza, che stranezza.
+[Dialog]
+[character]
+[Character(name="char_362_Saga#2", name2="char_455_nothing_1#6",fadetime=1,block=true)]
+[PlaySound(key="$rungeneral", volume=1)]
+[delay(time=1)]
+[Character(name="char_362_Saga#2", name2="char_455_nothing_1#6",focus=2)]
+[name="Mr. Nothing"]Maestra, che bravura!
+[Dialog]
+[Character(name="avg_npc_141#1", name2="char_362_Saga#5",focus=2)]
+[name="Saga"]Non abbassare la guardia! E tu, ragazza, corri verso est, presto!
+[Character(name="avg_npc_141#1", name2="char_362_Saga#5",focus=1)]
+[name="Paesano"]Sì, sì! State attenti anche voi!
+[Character(name="avg_npc_141#1", name2="char_362_Saga#5")]
+[Dialog]
+[characteraction(name="left", type="exit", direction="right",block=true,fadetime=1.5)]
+[delay(time=1.51)]
+[character]
+[Character(name="char_362_Saga#5", name2="char_1011_purgatory_1#4",focus=2)]
+[name="Lava"]…A quanto pare ci sono ancora parecchi abitanti che non hanno fatto in tempo a scappare.
+[Character(name="char_362_Saga#5", name2="char_1011_purgatory_1#4",focus=1)]
+[name="Saga"]Forse è successo tutto troppo all'improvviso, e non hanno fatto in tempo a—
+[Dialog]
+[character]
+[delay(time=1)]
+[Character(name="avg_npc_143#2",name2="avg_npc_142#1")]
+[delay(time=1)]
+[characteraction(name="left", type="jump",power=60, fadetime=0.7,times=3,block=true)]
+[Delay(time=1)]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Bambina"]Papà? Mamma?
+[Dialog]
+[delay(time=1)]
+[Character(name="char_362_Saga#5", name2="char_455_nothing_1#3",focus=2)]
+[name="Mr. Nothing"]L-laggiù c'è una bambina!
+[Character(name="char_362_Saga#6", name2="char_455_nothing_1#3",focus=1)]
+[characteraction(name="left", type="move",xpos=-200, fadetime=0.6,times=3,block=true)]
+[name="Saga"]Oh no— a terra, presto!
+[delay(time=0.51)]
+[Character(name="char_362_Saga#6", name2="char_455_nothing_1#3",focus=2)]
+[name="Mr. Nothing"]Non c'è tempo!
+[Dialog]
+[character]
+[Character(name="avg_npc_143#2",name2="avg_npc_142#1")]
+[name="Bambina"]Uuh… uaaaah…
+[Dialog]
+[characteraction(name="left", type="move", xpos=100,fadetime=0.7,block=true)]
+[Delay(time=0.7)]
+[PlaySound(key="$p_imp_arrow_h", volume=1)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.04, block=true)]
+[CameraShake(duration=0.5, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.5, block=true)]
+[delay(time=0.7)]
+[characteraction(name="left", type="move", xpos=-400,fadetime=1,block=true)]
+[Character(name="char_empty",name2="avg_npc_142#1",fadetime=0.5)]
+[delay(time=1)]
+[name="Bambina"]Ah!
+[Dialog]
+[character]
+[delay(time=1)]
+[Character(name="avg_npc_142#1",name2="char_empty")]
+[PlaySound(key="$rungeneral", volume=1)]
+[Character(name="avg_npc_142#1",name2="char_455_nothing_1#3",enter2="right",fadetime=1)]
+[delay(time=1)]
+[Character(name="avg_npc_142#1",name2="char_455_nothing_1#3",focus=2)]
+[name="Mr. Nothing"]Uoh, per un pelo!
+[Character(name="avg_npc_142#1",name2="char_455_nothing_1#4",focus=2)]
+[name="Mr. Nothing"]Ti sei fatta male?
+[Character(name="avg_npc_142#1",name2="char_455_nothing_1#4",focus=1)]
+[name="Bambina"]Uuuh… no… uuuh…
+[Dialog]
+[character]
+[delay(time=0.6)]
+[Character(name="char_455_nothing_1#6",name2="char_1011_purgatory_1#1",focus=1)]
+[name="Mr. Nothing"]Prima… prima qualcosa ha trafitto la gola di quel coso, vero…?
+[Character(name="char_455_nothing_1#6",name2="char_1011_purgatory_1#3",focus=2)]
+[name="Lava"]È stata Kroos. Che angolo di tiro micidiale.
+[Character(name="char_455_nothing_1#3",name2="char_1011_purgatory_1#3",focus=1)]
+[name="Mr. Nothing"]M-ma dov'è?
+[Character(name="char_455_nothing_1#3",name2="char_1011_purgatory_1#1",focus=2)]
+[name="Lava"]Lascia perdere, non la troverai. Basta sapere che c'è. Adesso la priorità è far uscire tutti gli abitanti da questo buio.
+[character(name="char_362_Saga#3")]
+[name="Saga"]Oh, che intesa perfetta! Davvero, non ne avevo mai vista una così.
+[Dialog]
+[character]
+[delay(time=0.6)]
+[Character(name="avg_npc_142#1")]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=true)]
+[name="Bambina"]Uuh… uuuh…
+[Character(name="char_455_nothing_1#3",name2="char_1011_purgatory_1#1",focus=1)]
+[name="Mr. Nothing"]M-ma dobbiamo portarci dietro questa bambina?
+[Character(name="char_455_nothing_1#3",name2="char_1011_purgatory_1#4",focus=2)]
+[name="Lava"]…Tu intanto portala via di qui, in un posto sicuro. Ce la fai?
+[Character(name="char_455_nothing_1#6",name2="char_1011_purgatory_1#4",focus=1)]
+[CameraShake(duration=0.5, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[characteraction(name="left", type="jump",power=40, fadetime=0.5,times=1,block=true)]
+[name="Mr. Nothing"]Ma certo! Ci mancherebbe!
+[Dialog]
+[delay(time=0.6)]
+[Character(name="char_455_nothing_1#3",name2="char_1011_purgatory_1#4",focus=1)]
+[characteraction(name="left", type="move", xpos=100,fadetime=0.6,block=true)]
+[name="Mr. Nothing"]Però— proprio non me la sento di abbandonare le mie benefattrici e mettermi al riparo da solo! Che peccato non poter dare la vita e versare il mio sangue al fianco delle mie benefattrici—
+[delay(time=0.6)]
+[Character(name="char_455_nothing_1#3",name2="char_1011_purgatory_1#1",focus=2)]
+[characteraction(name="left",type="jump",power=20,xpos=-100,fadetime=0.5,times=1,block=true)]
+[name="Lava"]Puoi portare prima la bambina dal signor Bolliombrelli, e poi tornare da noi.
+[Character(name="char_455_nothing_1#6",name2="char_1011_purgatory_1#1",focus=1)]
+[name="Mr. Nothing"]Ah ah ah… eh… va bene, lo farò, lo farò.
+[Dialog]
+[Character(name="avg_npc_142#1",name2="char_455_nothing_1#4",focus=2)]
+[name="Mr. Nothing"]Piccolina, vieni con il fratellone, ti va?
+[Character(name="avg_npc_142#1",name2="char_455_nothing_1#4",focus=1)]
+[name="Bambina"]Uuh… uuh… signore, hai visto la mia mamma…? Uuh…
+[Character(name="avg_npc_142#1",name2="char_455_nothing_1#4",focus=2)]
+[name="Mr. Nothing"]Che ne dici se il fratellone ti porta a cercare la mamma?
+[Character(name="avg_npc_142#1",name2="char_455_nothing_1#4",focus=1)]
+[name="Bambina"]Uh… sì… grazie, signore…
+[Dialog]
+[Character(name="char_455_nothing_1#3",name2="char_1011_purgatory_1#1",focus=1)]
+[name="Mr. Nothing"]…Coff. Benefattrice mia, allora io… vado avanti?
+[Character(name="char_455_nothing_1#3",name2="char_1011_purgatory_1#1",focus=2)]
+[name="Lava"]Sì.
+[Dialog]
+[Character(name="char_455_nothing_1#6",name2="char_1011_purgatory_1#1")]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[musicvolume(volume=0,fadetime=1)]
+[Character]
+[Character(name="avg_npc_138#4")]
+[Delay(time=2)]
+[Background(image="bg_landscape",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1.5)]
+[name="Cantastorie"]…
+[Character(name="avg_npc_140#2")]
+[name="Paesano"]Signore, basteranno Saga e quei tre eroi?
+[Character(name="avg_npc_138#4")]
+[name="Cantastorie"]…
+[Character(name="avg_npc_140#2")]
+[name="Paesano"]Signore?
+[Character(name="avg_npc_138#4")]
+[name="Cantastorie"]…Non c'è problema.
+[Dialog]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[character(fadetime=1)]
+[delay(time=2)]
+[Character(name="avg_npc_140#2",name2="avg_npc_141#2",focus=1)]
+[name="Paesano A"]Che succede? Il signore oggi è di cattivo umore? Ieri si è dimenticato di dormire?
+[Character(name="avg_npc_140#2",name2="avg_npc_141#2",focus=2)]
+[name="Paesano B"]Il signore è un uomo raffinato e gentile, non è il tipo che cambia umore da un momento all'altro.
+[Character(name="avg_npc_140#2",name2="avg_npc_141#2",focus=1)]
+[name="Paesano A"]Sarà stanco perché si preoccupa sempre per noi. Dovremmo avere più riguardo per lui e lasciarlo dormire.
+[Dialog]
+[Character(name="avg_npc_140#2",name2="avg_npc_141#2")]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[musicvolume(volume=0.4,fadetime=1)]
+[Character(name="avg_npc_143#2", name2="char_362_Saga#5")]
+[Delay(time=2)]
+[Background(image="bg_plankroad",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1.5)]
+[name="Saga"]Purifica i sei sensi!
+[Dialog]
+[PlaySound(key="$e_skill_skulsrsword",volume=1)]
+[CameraShake(duration=0.7, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.03, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.5, block=true)]
+[delay(time=0.51)]
+[name="Spettro d'inchiostro"]Gaah!
+[characteraction(name="left", type="move", xpos=-100,ypos=50, fadetime=0.5, block=true)]
+[Character(name="char_empty", name2="char_362_Saga#6",fadetime=0.5)]
+[delay(time=2)]
+[Dialog]
+[character]
+[delay(time=0.7)]
+[Character(name="char_362_Saga#6", name2="avg_npc_143#2")]
+[name="Saga"]Recidi le passioni!
+[Dialog]
+[PlaySound(key="$e_skill_skulsrsword",volume=1)]
+[CameraShake(duration=0.7, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.03, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.5, block=true)]
+[delay(time=0.51)]
+[name="Spettro d'inchiostro"]Gaah!
+[characteraction(name="right", type="move", xpos=100,ypos=-50, fadetime=0.5, block=true)]
+[Character(name="char_362_Saga#6", name2="char_empty",fadetime=0.5)]
+[delay(time=2)]
+[Dialog]
+[character]
+[delay(time=0.7)]
+[Character(name="avg_npc_143#2", name2="char_362_Saga#6")]
+[name="Saga"]Tofu fritto!
+[Dialog]
+[PlaySound(key="$e_skill_skulsrsword",volume=1)]
+[CameraShake(duration=0.7, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.03, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.5, block=true)]
+[delay(time=0.51)]
+[name="Spettro d'inchiostro"]Ga, gaah?
+[characteraction(name="left", type="move", xpos=-100,ypos=50, fadetime=0.5, block=true)]
+[Character(name="char_empty",blackstart=0.99,blackend=1, name2="char_362_Saga#6",fadetime=0.5)]
+[delay(time=2)]
+[Character(name="char_empty", name2="char_362_Saga#6",fadetime=0.5)]
+[Dialog]
+[character]
+[delay(time=0.7)]
+[Character(name="char_362_Saga#1", name2="char_1011_purgatory_1",focus=2)]
+[name="Lava"]…Però, sei proprio forte.
+[Character(name="char_362_Saga#1", name2="char_1011_purgatory_1",focus=1)]
+[name="Saga"]Sono cresciuta in un tempio fin da piccola, e a forza di vedere e sentire ho imparato un pochino a usare la spada, tutto qui.
+[Character(name="char_362_Saga#1", name2="char_1011_purgatory_1",focus=2)]
+[name="Lava"]E questo lo chiami un pochino?
+[Character(name="char_362_Saga#5", name2="char_1011_purgatory_1",focus=1)]
+[name="Saga"]Non farci caso! Lascia che ti apra la strada, benefattrice Lava!
+[Character(name="char_362_Saga#5", name2="char_1011_purgatory_1")]
+[characteraction(name="left", type="exit", direction="left",block=true,fadetime=1.5)]
+[Dialog]
+[delay(time=1.5)]
+[character]
+[delay(time=1)]
+[Character(name="avg_npc_143#2", name2="avg_npc_143#2")]
+[delay(time=1)]
+[characteraction(name="left", type="move", xpos=-50,fadetime=0.6,block=true)]
+[delay(time=0.51)]
+[characteraction(name="left", type="move", xpos=-50,fadetime=0.6,block=true)]
+[name="Spettro d'inchiostro"]Ga… gaah!
+[Dialog]
+[delay(time=0.6)]
+[Character(name="avg_npc_143#1", name2="avg_npc_143#2")]
+[characteraction(name="left", type="exit", direction="left",block=true,fadetime=1)]
+[characteraction(name="right", type="jump",power=40, fadetime=0.5,times=1,block=true)]
+[delay(time=0.51)]
+[Character(name="char_empty", name2="avg_npc_143#1")]
+[characteraction(name="right", type="exit", direction="left",block=true,fadetime=0.5)]
+[delay(time=1.5)]
+[Character(name="char_1011_purgatory_1")]
+[name="Lava"]Quei mostri cominciano ad avere paura di te… A proposito, gli spettri d'inchiostro sono intelligenti?
+[Dialog]
+[delay(time=1)]
+[Character(name="avg_npc_143#2", name2="char_empty")]
+[characteraction(name="left", type="jump",power=40, fadetime=1,times=3,block=true)]
+[name="Spettro d'inchiostro"]Ga! Gaah! Gaah gaah!
+[Character(name="avg_npc_143#2", name2="char_362_Saga#5",enter2="right")]
+[stopmusic(time=0.5)]
+[delay(time=0.6)]
+[Character(name="avg_npc_143#2", name2="char_362_Saga#2")]
+[name="Saga"]Mm?
+[Character(name="char_1011_purgatory_1")]
+[name="Lava"]Perché ti sei fermata?
+[Dialog]
+[character]
+[delay(time=1)]
+[Character(name="avg_npc_143#2", name2="char_362_Saga#4",focus=1)]
+[characteraction(name="left", type="jump",power=40, fadetime=1,times=3,block=true)]
+[name="Spettro d'inchiostro"]Ga, ga-gaah, gaah gaah…
+[Character(name="avg_npc_143#2", name2="char_362_Saga#4",focus=2)]
+[name="Saga"]Mm, mm mm, mm…
+[Character(name="char_1011_purgatory_1")]
+[name="Lava"]Ehi!? Riesci pure a capire cosa dice quel coso!?
+[Character(name="avg_npc_143#2", name2="char_362_Saga#4",focus=2)]
+[name="Saga"]Un pochino. Guarda, benefattrice: questo spettro d'inchiostro non ha fatto niente di male. Se si pente sinceramente e non tormenterà più la gente del paese, lasciamolo andare.
+[Character(name="avg_npc_143#2", name2="char_362_Saga#4",focus=1)]
+[characteraction(name="left", type="jump",power=40, fadetime=1,times=3,block=true)]
+[name="Spettro d'inchiostro"]Gaah!
+[Character(name="char_1011_purgatory_1")]
+[name="Lava"]…Sei sicura?
+[Character(name="avg_npc_143#2", name2="char_362_Saga#1",focus=2)]
+[name="Saga"]Tranquilla, so quel che faccio.
+[Character(name="avg_npc_143#2", name2="char_362_Saga#1",focus=1)]
+[name="Spettro d'inchiostro"]Ga…
+[stopmusic(fadetime=1)]
+[Dialog]
+[Character(name="avg_npc_143#1", name2="char_362_Saga#1")]
+[characteraction(name="left", type="exit", direction="left",block=true,fadetime=1)]
+[delay(time=1)]
+[character]
+[PlayMusic(intro="$path_intro", key="$path_loop", volume=0.4)]
+[delay(time=1)]
+[Character(name="char_362_Saga#1", name2="char_1011_purgatory_1",focus=2)]
+[name="Lava"]Qui intorno si è calmato un po'… Non dovrebbero esserci altri abitanti rimasti. Adesso possiamo parlare?
+[Character(name="char_362_Saga#1", name2="char_1011_purgatory_1",focus=1)]
+[name="Saga"]Che faccia seria, benefattrice Lava. Ho forse fatto qualcosa di sbagliato?
+[Character(name="char_362_Saga#1", name2="char_1011_purgatory_1",focus=2)]
+[name="Lava"]No, niente del genere. È solo che prima hai detto… rotolo dipinto? Sembra che tu conosca bene questo posto.
+[Character(name="char_362_Saga#1", name2="char_1011_purgatory_1",focus=1)]
+[name="Saga"]Ma certo, è da un bel po' che vado peregrinando da queste parti.
+[Character(name="char_362_Saga#1", name2="char_1011_purgatory_1",focus=2)]
+[name="Lava"]Questo posto non sembra proprio adatto a “peregrinare”.
+[Character(name="char_362_Saga#1", name2="char_1011_purgatory_1",focus=1)]
+[name="Saga"]Quanto può essere grande un rotolo dipinto?
+[Character(name="char_362_Saga#1", name2="char_1011_purgatory_1",focus=2)]
+[name="Lava"]Che vuoi dire… siamo dentro un dipinto?
+[Character(name="char_362_Saga#1", name2="char_1011_purgatory_1",focus=1)]
+[name="Saga"]Proprio così.
+[Character(name="char_362_Saga#1", name2="char_1011_purgatory_1",focus=2)]
+[name="Lava"]…Ma che vuol dire, insomma?
+[Character(name="char_362_Saga#1", name2="char_1011_purgatory_1",focus=1)]
+[name="Saga"]Ah, ho capito! Voi, come me, siete finiti per sbaglio tra questi monti e fiumi—
+[Character(name="char_362_Saga#1", name2="char_1011_purgatory_1",focus=2)]
+[name="Lava"]Eh?
+[Character(name="char_362_Saga#1", name2="char_1011_purgatory_1",focus=1)]
+[name="Saga"]All'epoca stavo solo attraversando il territorio di Kou-wu, in Yan, e mi è venuta l'idea di andare a far visita ai discendenti di quel grande maestro.
+[name="Saga"]Sotto le cascate del monte Hui-ch'i c'era un panorama meraviglioso, così ho passato la notte in una capanna di montagna, e non mi aspettavo che, chiusi e riaperti gli occhi, mi sarei ritrovata qui.
+[Character(name="char_362_Saga#1", name2="char_1011_purgatory_1",focus=2)]
+[name="Lava"]A-aspetta, che vuol dire? Anche tu stavi cercando “Dusk”?
+[Character(name="char_362_Saga#1", name2="char_1011_purgatory_1",focus=1)]
+[name="Saga"]Dusk? Questo nome non l'ho mai sentito…
+[name="Saga"]Io cercavo quel pittore di Yan di cui si dice: “Basta un tratto abbozzato perché sorga un monte: dove altro cercare l'eleganza?”
+[name="Saga"]Però, a fare due conti, temevo che quel pittore non fosse più a questo mondo, quindi volevo solo visitare la casa dove aveva vissuto, tutto qui.
+[Character(name="char_362_Saga#1", name2="char_1011_purgatory_1",focus=2)]
+[name="Lava"]Insomma, anche tu sei andata prima al monte Hui-ch'i, a Kou-wu, in Yan, e poi senza sapere come sei finita qui, giusto!?
+[Character(name="char_362_Saga#1", name2="char_1011_purgatory_1",focus=1)]
+[name="Saga"]Mm, è proprio così, non lo nego. Ma perché ti agiti tanto, benefattrice?
+[Character(name="char_362_Saga#1", name2="char_1011_purgatory_1",focus=2)]
+[name="Lava"]E poi dici che questo posto è un rotolo dipinto—
+[Character(name="char_362_Saga#1", name2="char_1011_purgatory_1",focus=1)]
+[name="Saga"]Cielo, terra e persone: niente qui ha senso. Benefattrice Lava, non te n'eri accorta?
+[Character(name="char_362_Saga#1", name2="char_1011_purgatory_1",focus=2)]
+[name="Lava"]Questo lo so anch'io, ma perché proprio un dipinto…?
+[Character(name="char_362_Saga#1", name2="char_1011_purgatory_1",focus=1)]
+[name="Saga"]Non è facile da spiegare neanche per me, ma questa P'o-shan è… più o meno il centesimo rotolo dipinto che attraverso nei miei viaggi! Almeno, dove mi trovo, lo so benissimo.
+[Character(name="char_362_Saga#1", name2="char_1011_purgatory_1",focus=2)]
+[name="Lava"]Ma… quelle persone sono vive e vegete, il tè ha un sapore, la frutta si può mangiare…
+[name="Lava"]È solo l'effetto di una qualche Arte? Ma se fosse l'effetto di un'Arte… che razza di…
+[Character(name="char_362_Saga#1", name2="char_1011_purgatory_1",focus=1)]
+[name="Saga"]Su questo non ho la minima idea. Se non avessi avuto la fortuna di intravedere la verità di questo mondo, forse non mi sarei nemmeno accorta di dove mi trovo.
+[name="Saga"]Qui le Catastrofi non arrivano, e ogni creatura di ogni mondo segue le proprie regole, dentro i propri confini: una meraviglia indescrivibile. Se resto qui, è anche un po' per stare tranquilla, non lo nego.
+[Character(name="char_362_Saga#1", name2="char_1011_purgatory_1",focus=2)]
+[name="Lava"]Questo…
+[Character(name="char_362_Saga#1", name2="char_1011_purgatory_1",focus=1)]
+[name="Saga"]Ah ah, la tua faccia confusa è più che comprensibile, benefattrice. Anch'io, la prima volta che vidi la Fanciulla del Crepuscolo, avevo la tua stessa espressione…
+[Character(name="char_362_Saga#1", name2="char_1011_purgatory_1",focus=2)]
+[name="Lava"]Aspetta… chi hai detto che hai visto!?
+[Character(name="char_362_Saga#6", name2="char_1011_purgatory_1",focus=1)]
+[name="Saga"]Ho visto la— un momento, quella luce laggiù non sarà il banco dei pegni della padrona? Non è andata a mettersi al riparo, non va bene per niente!
+[Dialog]
+[PlaySound(key="$rungeneral", volume=1)]
+[characteraction(name="left", type="exit", direction="left",block=true,fadetime=0.5)]
+[delay(time=1)]
+[Character(name="char_362_Saga#6", name2="char_1011_purgatory_1",focus=2)]
+[name="Lava"]Aspettami!
+[Dialog]
+[PlaySound(key="$rungeneral", volume=1)]
+[characteraction(name="right", type="exit", direction="left",block=true,fadetime=1)]
+[delay(time=1)]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="avg_npc_139#5",name2="char_empty")]
+[Delay(time=1)]
+[Background(image="bg_pawnshop",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]
+[name="Negoziante"]…
+[Dialog]
+[Character(name="avg_npc_139#5",name2="avg_npc_143#1",enter2="right",fadetime=1)]
+[delay(time=0.6)]
+[Character(name="avg_npc_139#5",name2="avg_npc_143#1",focus=2)]
+[CameraShake(duration=0.5, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Spettro d'inchiostro"]Gaah…
+[Character(name="avg_npc_139#5",name2="avg_npc_143#1",focus=1)]
+[name="Negoziante"]…Su, su, non agitarti così.
+[name="Negoziante"]Perché sei venuto a spaventare la gente? Che cosa ti ha detto lei?
+[Character(name="avg_npc_139#5",name2="avg_npc_143#1",focus=2)]
+[characteraction(name="right", type="jump",power=60, fadetime=0.7,times=3,block=true)]
+[delay(time=1)]
+[Character(name="avg_npc_139#5",name2="avg_npc_143#1",focus=1)]
+[name="Negoziante"]Ah… capisco… è sempre la stessa.
+[Dialog]
+[character]
+[Delay(time=1)]
+[PlaySound(key="$rungeneral", volume=1)]
+[delay(time=0.7)]
+[Character(name="char_362_Saga#6",name2="char_1011_purgatory_1")]
+[delay(time=0.51)]
+[Character(name="char_362_Saga#6",name2="char_1011_purgatory_1",focus=1)]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=true)]
+[name="Saga"]Padrona!
+[Dialog]
+[character]
+[Character(name="avg_npc_139#5",name2="avg_npc_143#2")]
+[characteraction(name="right", type="jump",power=60, fadetime=0.3,times=1,block=true)]
+[delay(time=0.51)]
+[Character(name="avg_npc_139#5",name2="avg_npc_143#2",focus=1)]
+[name="Negoziante"]…Va'.
+[Character(name="avg_npc_139#5",name2="avg_npc_143#1",focus=2)]
+[name="Spettro d'inchiostro"]Ga…
+[Dialog]
+[Character(name="avg_npc_139#5",name2="avg_npc_143#1")]
+[characteraction(name="right", type="exit", direction="left",block=true,fadetime=1)]
+[Character(name="avg_npc_139#5",name2="char_empty")]
+[delay(time=1.5)]
+[Character(name="char_362_Saga#1",name2="char_1011_purgatory_1",focus=1)]
+[name="Saga"]Padrona, stai bene?
+[Character(name="avg_npc_139#5")]
+[name="Negoziante"]Sto bene… E lei sarebbe…?
+[Character(name="char_362_Saga",name2="char_1011_purgatory_1",focus=1)]
+[name="Saga"]Oh, questa benefattrice è Lava, una dei forestieri di cui si parlava tanto.
+[Character(name="avg_npc_139#5")]
+[name="Negoziante"]Piacere di conoscerla.
+[Character(name="char_362_Saga",name2="char_1011_purgatory_1",focus=1)]
+[name="Saga"]Lei è la proprietaria di questo banco dei pegni. Si chiama semplicemente Dawn, come l'alba.
+[Character(name="char_362_Saga",name2="char_1011_purgatory_1",focus=2)]
+[name="Lava"]…Non è stata attaccata da cose strane?
+[Character(name="avg_npc_139#5")]
+[name="Dawn"]Non ne ho viste.
+[Character(name="char_362_Saga",name2="char_1011_purgatory_1",focus=2)]
+[name="Lava"]…
+[Character(name="char_362_Saga",name2="char_1011_purgatory_1",focus=1)]
+[name="Saga"]Signorina Dawn, non sappiamo se quegli spettri d'inchiostro torneranno: possiamo nasconderci qui per tenere d'occhio la situazione?
+[Character(name="avg_npc_139#5")]
+[name="Dawn"]…Mm, va bene.
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[Image]

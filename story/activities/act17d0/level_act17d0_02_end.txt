@@ -1,0 +1,447 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[stopmusic]
+[Dialog]
+[Background(image="bg_deserttownD")]
+[character(name="char_456_ash_1#2")]
+[PlayMusic(intro="$warchaos_intro", key="$warchaos_loop", volume=0.4)]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=2)]
+[character(name="char_456_ash_1#2")]
+[name="Ash"]Cessate il fuoco! Attenti ai civili!
+[character(name="char_459_tachak_1")]
+[name="Tachanka"]Scappano, Cohen!
+[character(name="char_456_ash_1#2")]
+[name="Ash"]Lasciali perdere, proteggi gli altri!
+[dialog]
+[character]
+[delay(time=1)]
+[character(name="char_458_rfrost_1#2")]
+[name="Frost"]Venite a dare una mano, qui ci sono dei feriti.
+[character(name="char_457_blitz_1#1")]
+[name="Blitz"]Prima portiamoli dentro.
+[character(name="char_456_ash_1#3")]
+[name="Ash"]Dottore! Sta bene?
+[character(name="avg_npc_160_1#1")]
+[name="Miarow"]Sono qui! Sto bene!
+[dialog]
+[character]
+[delay(time=1)]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Paesano infetto"]La mia gamba! Mi si è rotta la gamba! La mia gamba!
+[dialog]
+[PlaySound(key="$rungeneral")]
+[Character(name="char_empty",name2="avg_npc_160_1#2",enter2="left",fadetime=2)]
+[delay(time=2)]
+[name="Miarow"]Calma, la gamba ce l'hai ancora, è solo lussata. Stringi i denti.
+[dialog]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[delay(time=1)]
+[name="Bambina infetta"]Mamma… mamma…
+[dialog]
+[PlaySound(key="$rungeneral")]
+[characteraction(name="right", type="move", xpos=-400, fadetime=1,block=true)]
+[delay(time=2)]
+[name="Miarow"]Qualcuno ha visto la mamma di Algar?
+[dialog]
+[name="Cittadino ferito"]Aiuto… aiu…
+[dialog]
+[PlaySound(key="$rungeneral")]
+[characteraction(name="right", type="move", xpos=400, fadetime=1,block=true)]
+[delay(time=2)]
+[name="Miarow"]Le bende stanno per finire…
+[dialog]
+[character]
+[delay(time=1)]
+[character(name="char_456_ash_1#2")]
+[name="Ash"]Bastardi, *parolaccia*!
+[character(name="char_457_blitz_1#1")]
+[name="Blitz"]Laggiù c'è un incendio?
+[character(name="char_456_ash_1#2")]
+[name="Ash"]Da quella parte… non c'è il centro del paese?
+[character(name="char_459_tachak_1")]
+[name="Tachanka"]A quanto pare non hanno attaccato solo qui.
+[character(name="avg_npc_160_1#2")]
+[name="Miarow"]Perché? Dove sono finite le guardie del feudo?
+[character(name="char_459_tachak_1")]
+[name="Tachanka"]Lasci perdere le guardie del feudo.
+[name="Tachanka"]Si sentono combattimenti dappertutto, la faccenda si complica. Non possiamo restare qui, è troppo allo scoperto.
+[name="Tachanka"]Prima portiamo quei feriti dietro l'edificio!
+[Character(name="avg_npc_163",name2="avg_npc_165",focus=2)] 
+[name="Paesano infetto"]Mostri! Sono tornati i mostri!
+[Character(name="avg_npc_163",name2="avg_npc_165",focus=1)] 
+[name="Donna infetta"]Aiuto! 
+[character(name="char_456_ash_1#2")]
+[name="Ash"]Non finisce più!
+[name="Ash"]Alexsandr! Sali sul tetto e coprici!
+[character(name="char_459_tachak_1")]
+[name="Tachanka"]Ricevuto.
+[character(name="char_456_ash_1#2",name2="avg_npc_160_1#1",focus=1)]
+[name="Ash"]Non c'è tempo, dottore. Dobbiamo andarcene da qui.
+[character(name="char_456_ash_1#2",name2="avg_npc_160_1#1",focus=2)]
+[name="Miarow"]Ma dove possiamo andare?
+[character(name="char_456_ash_1#2",name2="avg_npc_160_1#1",focus=1)]
+[name="Ash"]Per prima cosa al suo ambulatorio.
+[character(name="char_456_ash_1#2",name2="avg_npc_160_1#1",focus=2)]
+[name="Miarow"]E gli infetti…
+[character(name="char_456_ash_1#2",name2="avg_npc_160_1#1",focus=1)]
+[name="Ash"]Non si preoccupi, intanto portiamo tutti al suo ambulatorio.
+[character(name="char_456_ash_1#2",name2="avg_npc_160_1#1",focus=2)]
+[name="Miarow"]…D'accordo.
+[dialog]
+[character(name="char_456_ash_1#2",name2="avg_npc_160_1#1")]
+[delay(time=0.6)]
+[PlaySound(key="$rungeneral")]
+[characteraction(name="right", type="exit", direction="right",fadetime=1.5)]
+[delay(time=2)]
+[character(name="char_empty",name2="avg_npc_164")]
+[delay(time=1.5)]
+[CameraShake(duration=1, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[characteraction(name="right", type="move", ypos=-80, fadetime=1, block=true)]
+[delay(time=1)]
+[PlaySound(key="$rungeneral")]
+[delay(time=1)]
+[character(name="avg_npc_160_1#3",name2="avg_npc_164",enter="left",fadetime=1)]
+[delay(time=1)]
+[name="Miarow"]Qualcuno mi dia una mano! Non riesce più a camminare!
+[dialog]
+[characteraction(name="left", type="move", xpos=220, fadetime=0.51, block=true)]
+[delay(time=0.51)]
+[characteraction(name="left", type="move", ypos=-50, fadetime=0.51, block=true)]
+[delay(time=1)]
+[characteraction(name="left", type="move", ypos=50, fadetime=0.8, block=true)]
+[characteraction(name="right", type="jump",power=30,times=1, ypos=80, fadetime=1, block=true)]
+[delay(time=2)]
+[character]
+[character(name="char_457_blitz_1#1",name2="char_456_ash_1#2",focus=2)]
+[name="Ash"]Kötz, controlla se c'è ancora qualcuno nascosto nelle case, poi porta tutti quelli della comunità all'ambulatorio.
+[name="Ash"]Fai attenzione!
+[character(name="char_457_blitz_1#1",name2="char_456_ash_1#2",focus=1)]
+[name="Blitz"]Ricevuto.
+[character(name="char_456_ash_1#2")]
+[name="Ash"]…
+[dialog]
+[delay(time=1)]
+[name="Ash"]…Un vero disastro.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[PlaySound(key="$rungeneral")]
+[Character]
+[Background(image="bg_indoor4")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=2)]
+[character(name="char_456_ash_1#2")]
+[name="Ash"]Più di quaranta persone… Ci sono tutti?
+[character(name="avg_npc_160_1#3")]
+[name="Miarow"]Sì…
+[name="Miarow"]Tutti quelli che abbiamo salvato… sono qui.
+[character(name="char_456_ash_1#1")]
+[name="Ash"]Quanti ne mancano?
+[character(name="avg_npc_160_1#3")]
+[name="Miarow"]Parecchi si sono dispersi, forse sono andati verso il paese.
+[character(name="avg_npc_160_1#1")]
+[name="Miarow"]Ma alcuni anziani… non hanno fatto in tempo…
+[character(name="char_457_blitz_1#3",name2="avg_npc_160_1#1",focus=1)]
+[name="Blitz"]Non ci pensi, non è colpa sua.
+[name="Blitz"]Questi mostri, da dove vengono? Sono bestie da guerra addestrate?
+[character(name="char_457_blitz_1#3",name2="avg_npc_160_1#1",focus=2)]
+[name="Miarow"]Non lo so… Non avevo mai visto niente del genere.
+[character(name="char_456_ash_1#1")]
+[name="Ash"]Quando quei facinorosi hanno tirato fuori le armi, questi mostri sono sbucati da sottoterra.
+[Dialog]
+[character]
+[delay(time=1)]
+[CameraShake(duration=1,ystrength=10, vibrato=10, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$p_atk_smg_h",volume=1)]
+[delay(time=1)]
+[CameraShake(duration=0.3,ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$dooropenquite")]
+[Character(name="char_empty")]
+[PlaySound(key="$rungeneral", volume=1)]
+[characteraction(name="middle", type="move", xpos=-200, fadetime=0.3, block=true)]
+[delay(time=0.51)]
+[characteraction(name="middle", type="move", xpos=200, fadetime=1, block=false)]
+[Character(name="char_459_tachak_1",fadetime=0.7)]
+[delay(time=2)]
+[name="Tachanka"]Chi se ne frega da dove vengono, sono davvero troppi!
+[Character(name="char_459_tachak_1",name2="char_456_ash_1#2",focus=2)]
+[name="Ash"]Com'è la situazione qui intorno?
+[Character(name="char_459_tachak_1",name2="char_456_ash_1#2",focus=1)]
+[name="Tachanka"]Un disastro.
+[name="Tachanka"]Dalla parte del paese si sente combattere, non so cosa stia succedendo.
+[Character(name="char_456_ash_1#2",name2="char_458_rfrost_1#1",focus=1)]
+[name="Ash"]Quante munizioni ci restano?
+[Character(name="char_456_ash_1#2",name2="char_458_rfrost_1#1",focus=2)]
+[name="Frost"]Poche. Mi rimangono quattro caricatori, e se Alexsandr finisce le munizioni siamo nei guai.
+[name="Frost"]Le munizioni non sono ancora il problema principale: questa casa non reggerà a lungo.
+[name="Frost"]Con la stazza di quei mostri, basta che ce ne sfuggano uno o due per sfondare questo muro. Non possiamo tenere la posizione, dobbiamo inventarci qualcosa.
+[Character(name="char_456_ash_1#2",name2="avg_npc_160_1#3",focus=1)]
+[name="Ash"]Dottore, come stanno i malati?
+[Character(name="char_456_ash_1#2",name2="avg_npc_160_1#3",focus=2)]
+[name="Miarow"]Molti sono feriti, posso solo fare qualche medicazione sommaria.
+[name="Miarow"]Le bende e l'alcol stanno finendo.
+[Character(name="char_459_tachak_1",name2="char_458_rfrost_1#1",focus=2)]
+[name="Frost"]C'è modo di uscire dal paese, per ora?
+[Character(name="char_459_tachak_1",name2="char_458_rfrost_1#1",focus=1)]
+[name="Tachanka"]E una volta usciti dal paese, dove andiamo? Con tutta questa gente?
+[character(name="char_456_ash_1#1")]
+[name="Ash"]Senza cibo né acqua, andare nelle lande desolate per loro significa morire.
+[name="Ash"]Non credo che questi mostri smetteranno di attaccarci. Nelle lande desolate la situazione non potrebbe che peggiorare: niente coperture, nessun posto dove nascondersi, e poi abbiamo visto tutti come sanno scavare…
+[character(name="avg_npc_160_1#3")]
+[name="Miarow"]Conosco un posto… Forse lì saremmo al sicuro.
+[name="Miarow"]Nella parte sud del paese c'è un edificio molto particolare. Forse è il posto più sicuro del paese, quasi quanto la villa del signore.
+[character(name="char_456_ash_1#1")]
+[name="Ash"]Mi spieghi meglio.
+[character(name="avg_npc_160_1#3")]
+[name="Miarow"]Tempo fa un'organizzazione medica chiamata Rhodes Island ha preso in affitto un terreno ai margini del paese.
+[name="Miarow"]Poi hanno assunto degli operai, hanno scavato parecchia terra e roccia e lì hanno costruito una casa molto solida.
+[name="Miarow"]…Forse è la casa più solida della zona? Sembra una fortezza.
+[character(name="char_456_ash_1#1")]
+[name="Ash"]Come fa a sapere che questa “Rhodes Island” sarà disposta ad aiutarci?
+[character(name="avg_npc_160_1#3")]
+[name="Miarow"]In quella casa c'è solo un custode. Lo conosco, gli ho comprato delle forniture mediche.
+[Character(name="char_459_tachak_1",name2="char_456_ash_1#1",focus=1)]
+[name="Tachanka"]Tanta terra e roccia: con ogni probabilità hanno scavato un seminterrato.
+[name="Tachanka"]Sembra il rifugio di qualche mercenario.
+[Character(name="char_459_tachak_1",name2="char_456_ash_1#1",focus=2)]
+[name="Ash"]Non mi sembra affidabile.
+[Character(name="char_459_tachak_1",name2="char_456_ash_1#1",focus=1)]
+[name="Tachanka"]A meno che non abbiamo un'alternativa migliore, io dico di andare a vedere.
+[name="Tachanka"]Senza cibo né acqua, restare in questa casupola di fango è come aspettare la morte.
+[character(name="avg_npc_160_1#3")]
+[name="Miarow"]La casa è ai margini del paese. Possiamo arrivarci passando fuori dall'abitato, così nessuno ci vedrà.
+[character(name="char_456_ash_1#2")]
+[name="Ash"]…Mmh…
+[Character(name="char_456_ash_1#1",name2="char_457_blitz_1#3",focus=1)]
+[name="Ash"]Kötz, il tuo scudo funziona ancora?
+[Character(name="char_456_ash_1#1",name2="char_457_blitz_1#3",focus=2)]
+[name="Blitz"]È mezzo scudo. Per pestare qualcuno va ancora bene… credo.
+[Character(name="char_456_ash_1#1",name2="char_457_blitz_1#3",focus=1)]
+[name="Ash"]Mi serve qualcuno che venga con me: almeno il dottore dev'essere protetto.
+[Character(name="char_456_ash_1#1",name2="char_457_blitz_1#2",focus=2)]
+[name="Blitz"]Vengo io. Male che vada, le pallottole al posto del dottore me le prendo io.
+[Character(name="char_456_ash_1#2",name2="char_457_blitz_1#2",focus=1)]
+[name="Ash"]Non dire sciocchezze.
+[dialog]
+[character]
+[delay(time=1)]
+[Character(name="char_456_ash_1#1",name2="char_458_rfrost_1#1",focus=1)]
+[name="Ash"]Io e Kötz accompagniamo il dottore a vedere quel “rifugio”. Tina, tu resta qui ad aiutare Alexsandr.
+[Character(name="char_456_ash_1#1",name2="char_458_rfrost_1#1",focus=2)]
+[name="Frost"]Ricevuto.
+[Character(name="char_456_ash_1#2",name2="avg_npc_160_1#3",focus=1)]
+[name="Ash"]Dottore, qualunque cosa succeda d'ora in poi, segua i miei ordini.
+[Character(name="char_456_ash_1#2",name2="avg_npc_160_1#3",focus=2)]
+[name="Miarow"]Va bene.
+[Character(name="char_456_ash_1#2",name2="char_457_blitz_1#3",focus=1)]
+[name="Ash"]Kötz, proteggi il dottore.
+[Character(name="char_456_ash_1#2",name2="char_457_blitz_1#3",focus=2)]
+[name="Blitz"]Ci penso io a lui.
+[Dialog]
+[PlaySound(key="$rungeneral")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[Background(image="bg_safehouseoutdoorN")]
+[PlayMusic(intro="$suspenseful_intro", key="$suspenseful_loop", volume=0.4)]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]
+[PlaySound(key="$rungeneral")]
+[Character(name="char_empty",name2="char_457_blitz_1#1",focus=2,enter2="left",fadetime=2)]
+[delay(time=2)]
+[name="Blitz"]Non si vedono luci. Che non ci sia nessuno?
+[dialog]
+[characteraction(name="right", type="move", xpos=50, fadetime=0.51, block=false)]
+[delay(time=0.51)]
+[PlaySound(key="$rungeneral")]
+[Character(name="char_456_ash_1#2",name2="char_457_blitz_1#1",enter="left",fadetime=1)]
+[delay(time=1)]
+[name="Ash"]Non avvicinatevi ancora, la porta di questa casa è stata sfondata.
+[dialog]
+[character(name="avg_npc_160_1#3")]
+[name="Miarow"]Anche qui…
+[character(name="char_457_blitz_1#1")]
+[name="Blitz"]Che cosa vogliono questi facinorosi? Saccheggiare tutto come briganti qualsiasi?
+[Dialog]
+[character]
+[delay(time=1)]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Occphen"]Aiu… aiuto…
+[name="Occphen"]Aiuto! Chiunque! Salvatemi!
+[name="Occphen"]Io… io non voglio ancora morire… maledizione…
+[Dialog]
+[delay(time=1)]
+[Character(name="avg_npc_160_1#3",name2="char_456_ash_1#2",focus=1)]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[characteraction(name="left", type="move", xpos=50, fadetime=0.3, block=false)]
+[name="Miarow"]È il custode!
+[dialog]
+[Character(name="avg_npc_160_1#3",name2="char_456_ash_1#2",focus=2)]
+[characteraction(name="right", type="move", xpos=-50, fadetime=0.3, block=false)]
+[name="Ash"]Non si muova, resti qui.
+[delay(time=0.51)]
+[name="Ash"]Vado a vedere.
+[dialog]
+[PlaySound(key="$rungeneral")]
+[characteraction(name="right", type="move", xpos=800, fadetime=1.2, block=false)]
+[delay(time=2)]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character]
+[Character(name2="avg_npc_012")]
+[Background(image="bg_safehouseoutdoorN")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=2)]
+[name="Occphen"]…Se l'avessi saputo, non avrei mai accettato questo lavoro…
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Occphen"]Non voglio morire qui…
+[Dialog]
+[PlaySound(key="$rungeneral")]
+[Character(name="char_456_ash_1#2",name2="avg_npc_012",enter="left",fadetime=1)]
+[delay(time=2)]
+[Character(name="char_456_ash_1#2",name2="avg_npc_012",focus=2)]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Occphen"]Chi sei?!
+[Character(name="char_456_ash_1#1",name2="avg_npc_012",focus=1)]
+[name="Ash"]Non si muova, ha una gamba rotta.
+[Dialog]
+[Character(name="char_456_ash_1#1",name2="avg_npc_012",focus=2)]
+[name="Occphen"]Mer… mercenari…
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Occphen"]Non uccidermi! Ti prego! Te l'ho detto, non so davvero dov'è la chiave! Sono solo il custode!
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Occphen"]Credimi! Non lo so davvero!
+[Character(name="char_456_ash_1#3",name2="avg_npc_012",focus=1)]
+[name="Ash"]Si calmi! Sono qui per aiutarla.
+[Character(name="char_456_ash_1#3",name2="avg_npc_012",focus=2)]
+[name="Occphen"]Tu… tu non sei con quelli…
+[dialog]
+[characteraction(name="right", type="move", xpos=-30, fadetime=0.3, block=false)]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)] 
+[name="Occphen"]Salvami! Ti prego, salvami!
+[Character(name="char_456_ash_1#3",name2="avg_npc_012",focus=1)]
+[name="Ash"]Ho detto: si calmi!
+[character(name="char_456_ash_1#1")]
+[name="Ash"]Kötz! Porta qui il dottore!
+[dialog]
+[character]
+[stopmusic(fadetime=1)]
+[delay(time=1)]
+[Dialog]
+[Character(name="char_empty", name2="avg_npc_012")]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[characteraction(name="left", type="move", xpos=-200, fadetime=0.3, block=true)]
+[delay(time=0.51)]
+[characteraction(name="left", type="move", xpos=200, fadetime=1, block=false)]
+[Character(name="avg_npc_160_1#3", name2="avg_npc_012",fadetime=0.7)]
+[delay(time=1.5)]
+[Character(name="avg_npc_160_1#3", name2="avg_npc_012",focus=1)]
+[name="Miarow"]Signor Occphen… la sua gamba…
+[Character(name="avg_npc_160_1#3", name2="avg_npc_012",focus=2)]
+[name="Occphen"]Lei… lei è quel medico degli infetti!
+[name="Occphen"]Grazie al cielo!
+[Character(name="avg_npc_160_1#3", name2="avg_npc_012",focus=1)]
+[name="Miarow"]Stia tranquillo, mi faccia vedere la gamba…
+[dialog]
+[delay(time=1)]
+[characteraction(name="left", type="move", xpos=200, fadetime=1, block=false)]
+[delay(time=1)]
+[characteraction(name="left", type="move", ypos=-50, fadetime=0.7, block=false)]
+[delay(time=1.5)]
+[character]
+[delay(time=1)]
+[PlayMusic(intro="$darkalley_intro", key="$darkalley_loop", volume=0.4)]
+[Character(name="char_456_ash_1#1",name2="char_457_blitz_1#3",focus=2)]
+[name="Blitz"]Accidenti, questa casa l'hanno messa a soqquadro.
+[Character(name="char_456_ash_1#1",name2="char_457_blitz_1#3",focus=1)]
+[name="Ash"]Dentro la casa sembra molto più piccola che da fuori.
+[Character(name="char_456_ash_1#1",name2="char_457_blitz_1#3",focus=2)]
+[name="Blitz"]Porte segrete, intercapedini, muri esterni rinforzati… I rifugi sono tutti così, no?
+[Character(name="char_456_ash_1#1",name2="char_457_blitz_1#3",focus=1)]
+[name="Ash"]Che cos'è?
+[Character(name="char_456_ash_1#1",name2="char_457_blitz_1#3",focus=2)]
+[name="Blitz"]Un apparecchio radio? L'hanno ridotto in pezzi.
+[name="Blitz"]Così grosso, fa un po' vintage. Allora in questo mondo esistono apparecchi del genere.
+[Character(name="char_456_ash_1#1",name2="char_457_blitz_1#3",focus=1)]
+[name="Ash"]Hanno perfino le auto, non c'è da stupirsi che abbiano la radio.
+[name="Ash"]Nella catapecchia dove stavamo prima c'erano anche altri “elettrodomestici rotti”: un frigorifero, dei ventilatori, un bollitore… anche se nessuno di quegli oggetti funzionava davvero a corrente.
+[name="Ash"]Proprio come questa radio, proprio come l'auto che abbiamo rimediato.
+[Character(name="char_456_ash_1#1",name2="char_457_blitz_1#3",focus=2)]
+[name="Blitz"]Tutte queste macchine hanno un dispositivo che contiene un cristallo nero. Immagino che sia quella la loro fonte di energia.
+[dialog]
+[character]
+[delay(time=1)]
+[Character(name="avg_npc_160_1#3", name2="avg_npc_012",focus=2)]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Occphen"]Ahi ahi ahi! Piano, dottore!
+[Character(name="avg_npc_160_1#3", name2="avg_npc_012",focus=1)]
+[name="Miarow"]Resista!
+[name="Miarow"]…Meno male, non è grave: l'osso non è rotto.
+[dialog]
+[character]
+[delay(time=0.6)]
+[Character(name="char_456_ash_1#1",name2="avg_npc_012",focus=1)]
+[name="Ash"]È lei il responsabile di questo posto?
+[Character(name="char_456_ash_1#1",name2="avg_npc_012",focus=2)]
+[name="Occphen"]Questo è… l'ufficio distaccato di Rhodes Island. Io… io in realtà sono solo il custode.
+[character(name="char_457_blitz_1#3")]
+[name="Blitz"]Mi lasci indovinare: quei facinorosi sono piombati qui e le hanno chiesto di aprire la porta del seminterrato, ma lei, fedele al suo dovere, ha continuato a fare il finto tonto, così l'hanno pestato e l'hanno lasciato qui a morire?
+[Character(name="avg_npc_012")]
+[name="Occphen"]…Più o meno è andata così.
+[Character(name="char_457_blitz_1#3",name2="avg_npc_012",focus=2)]
+[name="Occphen"]Un momento, come fate a sapere che c'è un seminterrato?
+[Character(name="char_457_blitz_1#2",name2="avg_npc_012",focus=1)]
+[name="Blitz"]Ci è cascato! In realtà siamo i rinforzi dei facinorosi, venuti apposta per farla cantare.
+[Character(name="char_457_blitz_1#2",name2="avg_npc_012",focus=2)]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Occphen"]Cosa??
+[Character(name="char_456_ash_1#2",name2="char_457_blitz_1#2",focus=1)]
+[name="Ash"]Kötz!
+[Character(name="char_456_ash_1#2",name2="char_457_blitz_1#2",focus=2)]
+[name="Blitz"]Non te la prendere, volevo solo alleggerire l'atmosfera.
+[Character(name="avg_npc_160_1#3", name2="avg_npc_012",focus=2)]
+[name="Occphen"]Voi… voi chi siete, esattamente?
+[Character(name="avg_npc_160_1#4", name2="avg_npc_012",focus=1)]
+[name="Miarow"]Non si preoccupi, la signorina Cohen e gli altri sono brave persone. Hanno sempre protetto gli abitanti della comunità degli infetti.
+[Character(name="avg_npc_160_1#4", name2="avg_npc_012",focus=2)]
+[name="Occphen"]Hanno attaccato anche la comunità degli infetti??
+[name="Occphen"]Questo… è il caos totale.
+[name="Occphen"]E le guardie del feudo? Dove sono le guardie del signor Tulla?
+[Character(name="avg_npc_160_1#1", name2="avg_npc_012",focus=1)]
+[name="Miarow"]Le guardie del feudo non si sono mai fatte vedere. Forse anche loro sono nei guai…
+[dialog]
+[character]
+[delay(time=1)]
+[character(name="char_456_ash_1#1")]
+[name="Ash"]Signor custode, abbiamo bisogno del suo aiuto.
+[Character(name="avg_npc_012")]
+[name="Occphen"]Ma come posso aiutarvi? Adesso non riesco nemmeno a stare in piedi.
+[character(name="char_456_ash_1#2")]
+[name="Ash"]Anche i malati del paese sono stati attaccati: la comunità degli infetti ha subito gravi perdite, tra le persone e gli edifici.
+[name="Ash"]Abbiamo bisogno che apra il rifugio e li lasci nascondere qui.
+[Character(name="avg_npc_012")]
+[name="Occphen"]Questo…
+[character(name="char_457_blitz_1#3")]
+[name="Blitz"]In cambio, noi garantiremo la sua sicurezza. Può fidarsi di noi.
+[Character(name="avg_npc_012")]
+[name="Occphen"]Ma… ma…
+[name="Occphen"]In base al contratto che ho firmato con Rhodes Island, l'intero rifugio è proprietà di Rhodes Island.
+[name="Occphen"]…Non ho l'autorità per…
+[name="Occphen"]…
+[name="Occphen"]…Sigh… Infetti…
+[name="Occphen"]Fateli venire. Meglio perdere il lavoro che la vita.
+[character(name="avg_npc_160_1#4")]
+[name="Miarow"]Grazie! Signor Occphen!
+[Dialog]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[Image]

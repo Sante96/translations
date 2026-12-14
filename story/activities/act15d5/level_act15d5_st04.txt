@@ -1,0 +1,696 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_black",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+Sorella nostra, Hildegard. Oggi ti salutiamo prima della partenza.
+Che la luce rischiari il tuo cammino, che la devozione e la fede ti accompagnino per sempre.
+Le campane del Monastero di Landen attraverseranno il lungo… eh? Cosa?
+Ehm, le campane del Monastero di Landen attraverseranno il lungo scorrere degli anni, portando con sé questi secoli di… vino!?
+Ehi, com'è che è rimasto del vino? Da dove… eh, l'avete portato di nascosto senza dirlo al vecchio? Ssst! Ssst!
+Insomma, che la gloria secolare di Landen sia con te! Hildegard! Vieni a darci una mano! Aiutaci ad aprire la botte!
+Ehehe, per un addio non può mancare questo, no? Prima che torni il vecchio: cin cin!
+…
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character]
+[Background(image="bg_ltroom",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[playMusic(intro="$path_intro", key="$path_loop", volume=0.4)]
+[PlaySound(key="$doorknockquite", volume=0.6)]
+[Character(name="char_332_archet",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Hildegard"]  Ah… mi sono addormentata?
+[Dialog]
+[Character]
+[PlaySound(key="$doorknockquite", volume=0.6)]
+[Character(name="char_332_archet#3")]
+[name="Hildegard"]  Qualcuno bussa… è già quest'ora!?
+[Dialog]
+[Character]
+[PlaySound(key="$dooropenquite", volume=0.6)]
+[PlaySound(key="$d_gen_walk_n", volume=0.6)]
+[Character(name="char_325_bison_1",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Bison"]  Buongiorno, sorella Hildegard.
+[Character(name="char_325_bison_1", name2="char_332_archet#4", focus=2)]
+[name="Hildegard"]  …Buongiorno, o forse buon pomeriggio, signor Bison. Era da tanto che non dormivo in un letto, e mi sa che mi sono un po' lasciata andare.
+[Character(name="char_325_bison_1", name2="char_332_archet#4", focus=1)]
+[name="Bison"]  Dopo un viaggio così lungo è comprensibile. Sono venuto a confermarle il programma di oggi: spero di non aver disturbato il suo riposo.
+[Character(name="char_325_bison_1", name2="char_332_archet#5", focus=2)]
+[name="Hildegard"]  Ma si figuri. Anzi, grazie a voi per tutto il disturbo.
+[Character(name="char_325_bison_1", name2="char_332_archet#5", focus=1)]
+[name="Bison"]  Da Laterano… da un paese così lontano fino a Lungmen: non dev'essere stato un viaggio facile.
+[Character(name="char_325_bison_1", name2="char_332_archet#5", focus=2)]
+[name="Hildegard"]  Già.
+[name="Hildegard"]  È la prima volta che mi allontano così tanto da Laterano… A quanto pare, viaggiare per lunghe distanze non è solo ammirare il paesaggio.
+[Character(name="char_325_bison_1", name2="char_332_archet#5", focus=1)]
+[name="Bison"]  Ahah, persino i corrieri più navigati ricorrono a ogni sorta di espediente per tenere su il morale…
+[Character(name="char_325_bison_1", name2="char_332_archet#3", focus=2)]
+[name="Hildegard"]  Neanche per i corrieri è facile, eh.
+[Character(name="char_325_bison_1", name2="char_332_archet#3", focus=1)]
+[name="Bison"]  Allora, signorina Hildegard, l'alloggio di stanotte è stato di suo gradimento?
+[Character(name="char_325_bison_1", name2="char_332_archet#5", focus=2)]
+[name="Hildegard"]  Sì. È vicinissimo al centro e costa pochissimo: ha proprio buon occhio.
+[Character(name="char_325_bison_1", name2="char_332_archet#5", focus=1)]
+[name="Bison"]  In realtà non deve preoccuparsi delle spese. La MountainDash Logistics le rimborserà i costi del soggiorno a Lungmen.
+[Character(name="char_325_bison_1", name2="char_332_archet#5", focus=2)]
+[name="Hildegard"]  No, come membro del Monastero di Landen non desidero dipendere dal denaro altrui. Mi perdoni.
+[name="Hildegard"]  Tanto più che sono venuta fin qui proprio per risolvere i tanti problemi del monastero: non posso approfittare troppo dell'ospitalità altrui per godermela io.
+[Character(name="char_325_bison_1", name2="char_332_archet#5", focus=1)]
+[name="Bison"]  Capisco… Davvero uno spirito ammirevole.
+[Character(name="char_325_bison_1", name2="char_332_archet#5", focus=2)]
+[name="Hildegard"]  È solo una delle materie obbligatorie, niente di più.
+[Character(name="char_325_bison_1", name2="char_332_archet#5", focus=1)]
+[name="Bison"]  L'incontro con il signor Eurill è fissato per domani sera. Posso chiederle che programmi ha per oggi?
+[Character(name="char_325_bison_1", name2="char_332_archet#5", focus=2)]
+[name="Hildegard"]  Mmh… farò un giretto qui intorno. È la prima volta che vengo in Yan.
+[Character(name="char_325_bison_1", name2="char_332_archet#5", focus=1)]
+[name="Bison"]  In tal caso, desidera che le organizzi una guida o un accompagnatore?
+[Character(name="char_325_bison_1", name2="char_332_archet#5", focus=2)]
+[name="Hildegard"]  Ah, no. Preferisco guardarmi un po' intorno per conto mio. È solo per soddisfare la mia curiosità, non vorrei disturbarvi.
+[Character(name="char_325_bison_1", name2="char_332_archet#5", focus=1)]
+[name="Bison"]  Se è così… allora la lascio alla sua passeggiata.
+[Character(name="char_325_bison_1", name2="char_332_archet#5", focus=2)]
+[name="Hildegard"]  Grazie per la comprensione.
+[Character(name="char_325_bison_1", name2="char_332_archet#3", focus=2)]
+[name="Hildegard"]  …Mi scusi la domanda: il signor Eurill è suo padre, vero?
+[Character(name="char_325_bison_1", name2="char_332_archet#3", focus=1)]
+[name="Bison"]  Mh? Ah, sì. Perché?
+[Character(name="char_325_bison_1", name2="char_332_archet#5", focus=2)]
+[name="Hildegard"]  No, mi perdoni l'indiscrezione. È solo che, sul lavoro, lei tratta il signor Eurill in tutto e per tutto come un superiore…
+[Character(name="char_325_bison_1", name2="char_332_archet#5", focus=1)]
+[name="Bison"]  Ah, se mi appoggiassi sempre al fatto di essere figlio del mio vecchio, come potrei mai scavalcare quel muro?
+[Character(name="char_325_bison_1", name2="char_332_archet#5", focus=2)]
+[name="Hildegard"]  …Ahah, allora anche lei è un uomo molto ambizioso, signor Bison.
+[Character(name="char_325_bison_1", name2="char_332_archet#5", focus=1)]
+[name="Bison"]  Ma no. Se non mi trovassi così bene a parlare con lei, sorella Hildegard, certi discorsi non li farei mai con una cliente.
+[name="Bison"]  Allora, non la disturbo più…
+[name="Bison"]  Però, se avrà tempo, mi piacerebbe sentire qualche storia su Laterano. Come lei è curiosa di Lungmen, anch'io su quel posto… ho sempre fantasticato parecchio.
+[Character(name="char_325_bison_1", name2="char_332_archet#5", focus=2)]
+[name="Hildegard"]  Volentieri.
+[Character(name="char_325_bison_1")]
+[name="Bison"]  Bene, le auguro una piacevole giornata.
+[Dialog]
+[PlaySound(key="$d_gen_walk_n", volume=0.6)]
+[Character(fadetime=1,block=true)]
+[Delay(time=2)]
+[Character(name="char_332_archet")]
+[name="Hildegard"]  …Lungmen, eh.
+[name="Hildegard"]  Non ho un gran budget per fare la turista… ma un giro me lo faccio.
+[name="Hildegard"]  Del resto, “le occasioni e la fede si trovano tra i mercati e le campane”.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Background(image="bg_lungmen_m",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="avg_npc_032", name2="avg_npc_033", focus=2)]
+[name="Abitante di Lungmen"]  Tuo padre è troppo testardo! Questa è Lungmen, dai!
+[Character(name="avg_npc_032", name2="avg_npc_033", focus=1)]
+[name="Abitante di Lungmen"]  Ma questo mestiere, al mio paese, si tramanda da generazioni…
+[Character(name="avg_npc_032", name2="avg_npc_033", focus=2)]
+[name="Abitante di Lungmen"]  Ma in che epoca viviamo? Col lavoro fatto a mano come si fanno i soldi?
+[Character(name="avg_npc_032", name2="avg_npc_033", focus=1)]
+[name="Abitante di Lungmen"]  …Hai ragione. Devo proprio convincere mio padre.
+[Character(name="char_332_archet")]
+[name="Hildegard"]  …
+[Character(name="avg_npc_032", name2="avg_npc_033", focus=2)]
+[name="Abitante di Lungmen"]  Quanti numeri mancano prima di noi?
+[Character(name="avg_npc_032", name2="avg_npc_033", focus=1)]
+[name="Abitante di Lungmen"]  Abbiamo il 21, manca poco, tra un attimo tocca a noi. Ma com'è che questa pasticceria è così presa d'assalto…
+[Character(name="char_332_archet#4")]
+[name="Hildegard"]  …Io ho il 31.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="char_332_archet#3",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Hildegard"]  Che dolce…
+[name="Hildegard"]  Mh?
+[Character(name="char_383_snsant_1")]
+[name="Snowsant"]  Ah…?
+[Character(name="char_383_snsant_1")]
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Snowsant"]  Eh… l-lei è per caso l'ospite venuta da Laterano?
+[Character(name="char_332_archet#3", name2="char_383_snsant_1", focus=1)]
+[name="Hildegard"]  Mh? Mi conosce?
+[Character(name="char_332_archet#3", name2="char_383_snsant_1", focus=2)]
+[name="Snowsant"]  Ah, sì… Per certi motivi, al momento casa mia è inabitabile, e l'L.G.D. mi ha sistemata nello stesso albergo dove sta lei… ehm, in realtà sono proprio nella stanza di fronte alla sua…
+[Character(name="char_332_archet#5", name2="char_383_snsant_1", focus=1)]
+[name="Hildegard"]  Ah, ecco… che coincidenza, allora.
+[name="Hildegard"]  Oh, mi scusi, avrei dovuto presentarmi per prima. Appartengo al Monastero di Landen, a Laterano. Mi chiami pure Hildegard. E lei è…?
+[Character(name="char_332_archet#5", name2="char_383_snsant_1", focus=2)]
+[name="Snowsant"]  N-n-non c'è bisogno di essere così formale con me, sono solo un'ingegnera qualunque… nome in codice da ingegnere: Snowsant…
+[name="Snowsant"]  …Però, come mai una persona del suo rango non alloggia in una suite un po' più di lusso?
+[Character(name="char_332_archet#5", name2="char_383_snsant_1", focus=1)]
+[name="Hildegard"]  Ahahah… diciamo che ho i miei motivi, ma soprattutto lo faccio per ricordare a me stessa una cosa. E non c'è bisogno di essere così cerimoniosa con me: in questo momento sono solo in viaggio.
+[name="Hildegard"]  Tieni, ne vuoi?
+[Character(name="char_332_archet#5", name2="char_383_snsant_1", focus=2)]
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Snowsant"]  Questi sono… pasticcini?
+[Character(name="char_332_archet#5", name2="char_383_snsant_1", focus=1)]
+[name="Hildegard"]  Siccome erano famosi ne ho presi due in più, ma non pensavo che avessero un sapore così deciso.
+[name="Hildegard"]  Però, se una cosa del genere riesce ad avere tanto successo, forse certi prodotti del monastero non sono adatti a Lungmen…
+[Character(name="char_332_archet#5", name2="char_383_snsant_1", focus=2)]
+[name="Snowsant"]  Posso davvero prenderli?!
+[Character(name="char_332_archet#3", name2="char_383_snsant_1", focus=1)]
+[name="Hildegard"]  Eh? Ah, certo.
+[Character(name="char_332_archet#3", name2="char_383_snsant_1", focus=2)]
+[name="Snowsant"]  G-grazie…
+[Character(name="char_332_archet#3", name2="char_383_snsant_1", focus=1)]
+[name="Hildegard"]  (Sembra una bestia gobbuta a digiuno da tre giorni…) Ehm ehm, mangia piano, eh.
+[Character(name="char_332_archet#5", name2="char_383_snsant_1", focus=1)]
+[name="Hildegard"]  …Snowsant, giusto? Ti andrebbe di fare ancora un pezzo di strada con me?
+[Character(name="char_332_archet#5", name2="char_383_snsant_1", focus=2)]
+[name="Snowsant"]  Gulp, ah. N-nessun problema, Vostra Signoria! Oggi sono in ferie!
+[Character(name="char_332_archet#2", name2="char_383_snsant_1", focus=1)]
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Hildegard"]  N-non chiamarmi Vostra Signoria, mi fai sentire un po' in imbarazzo…
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Background(image="bg_lmstreet_1",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="char_332_archet#5", name2="char_383_snsant_1", focus=1)]
+[name="Hildegard"]  Senza accorgermene, si è già fatta notte.
+[name="Hildegard"]  Giorni senza il suono delle campane…
+[Character(name="char_332_archet#3", name2="char_383_snsant_1", focus=2)]
+[name="Snowsant"]  Sorellona Hildegard, c'è qualcosa che non va?
+[Character(name="char_332_archet#3", name2="char_383_snsant_1", focus=1)]
+[name="Hildegard"]  Ah, no. Pensavo solo che il tempo vola.
+[Character(name="char_332_archet#3", name2="char_383_snsant_1", focus=2)]
+[name="Snowsant"]  Del resto oggi è giorno di festa, e il traffico è terribile: abbiamo fatto solo un giretto in centro a Lungmen, ed è già buio.
+[Character(name="char_332_archet#3", name2="char_383_snsant_1", focus=1)]
+[name="Hildegard"]  …Snowsant, e la Columbia com'è?
+[Character(name="char_332_archet#3", name2="char_383_snsant_1", focus=2)]
+[name="Snowsant"]  Mh? Fammi pensare… i-insomma, è tutto scintillante, molto tecnologico, e…
+[name="Snowsant"]  Un po' disumano…?
+[name="Snowsant"]  C-certo, io sono stata solo all'istituto di ricerca e nei dintorni: anzi, a più di due chilometri dal posto di lavoro non ci sono proprio mai andata!
+[name="Snowsant"]  Uuh, quella vita casa-lavoro, lavoro-casa… mi viene il mal di stomaco…
+[Character(name="char_332_archet#5", name2="char_383_snsant_1", focus=1)]
+[name="Hildegard"]  Ahah… fai finta che non te l'abbia chiesto, non sforzarti.
+[name="Hildegard"]  Sigh.
+[Character(name="char_332_archet#5", name2="char_383_snsant_1", focus=2)]
+[name="Snowsant"]  …Sorellona Hildegard, il Monastero di Landen… che posto è? Io ho sentito parlare solo dell'Ufficio Notarile…
+[Character(name="char_332_archet#5", name2="char_383_snsant_1", focus=1)]
+[name="Hildegard"]  …Il pane.
+[Character(name="char_332_archet#5", name2="char_383_snsant_1", focus=2)]
+[name="Snowsant"]  Il pane?
+[Character(name="char_332_archet#5", name2="char_383_snsant_1", focus=1)]
+[name="Hildegard"]  È un monastero antico, costruito tra campi di grano e colline.
+[name="Hildegard"]  All'inizio serviva ad addestrare i guerrieri a difesa del Papa. La differenza più grande rispetto all'Ufficio Notarile e ai Cavalieri Papali è che il Monastero di Landen accoglie gente da tutti i paesi di questa terra.
+[name="Hildegard"]  Però…
+[Character(name="char_332_archet#5", name2="char_383_snsant_1", focus=2)]
+[name="Snowsant"]  Gulp, però…?
+[Character(name="char_332_archet", name2="char_383_snsant_1", focus=1)]
+[name="Hildegard"]  Però negli ultimi anni c'è stata troppa pace! L'Ufficio Notarile ci ha portato via quasi tutto il lavoro! Quest'anno non abbiamo avuto neanche un novizio! E i vecchi si rifiutano di darci fondi, perché il monastero deve imparare a cavarsela da solo!
+[name="Hildegard"]  …Sta per fallire. Lo storico Monastero di Landen sta per fallire per problemi finanziari!!
+[Character(name="char_332_archet", name2="char_383_snsant_1", focus=2)]
+[name="Snowsant"]  Sorellona Hildegard, si può dire “fallire” per un monastero…?
+[Character(name="char_332_archet#4", name2="char_383_snsant_1", focus=1)]
+[name="Hildegard"]  …È la parola più azzeccata, non ci si può fare niente.
+[name="Hildegard"]  Ehm ehm.
+[Character(name="char_332_archet#4", name2="char_383_snsant_1", focus=2)]
+[name="Snowsant"]  Ed è per questo che hai lasciato Laterano?
+[Character(name="char_332_archet", name2="char_383_snsant_1", focus=1)]
+[name="Hildegard"]  …In qualche modo bisogna pur fare. Per fortuna il monastero ha una certa fama: c'è chi pensa che ci sia rimasta solo la facciata, ma almeno abbiamo ancora un grande campo di grano…
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Background(image="bg_ltroom",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="char_332_archet#5", name2="char_383_snsant_1", focus=1)]
+[name="Hildegard"]  Grazie per oggi, Snowsant, ti ho fatto perdere tutta la giornata.
+[Character(name="char_332_archet#5", name2="char_383_snsant_1", focus=2)]
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Snowsant"]  N-non fa niente! Tanto oggi non avevo altri impegni…
+[name="Snowsant"]  Io sono nella stanza 152: se ti serve qualcos'altro, sorellona, puoi venire da me… Finché non finiscono di sistemare casa mia, starò qui!
+[Character(name="char_332_archet#5", name2="char_383_snsant_1", focus=1)]
+[name="Hildegard"]  D'accordo.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Background(image="bg_bar_1",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="avg_npc_030",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Eurill"]  Ah, sorella Hildegard, benvenuta.
+[Character(name="char_332_archet#5", name2="avg_npc_030", focus=1)]
+[name="Hildegard"]  Signor Eurill, è un onore incontrarla.
+[Character(name="char_332_archet#5", name2="avg_npc_030", focus=2)]
+[name="Eurill"]  Ma si figuri. Si rilassi, sorella Hildegard: la nostra cultura aziendale non ama gli incontri troppo ingessati.
+[Character(name="char_332_archet#5", name2="avg_npc_030", focus=1)]
+[name="Hildegard"]  D'accordo…
+[Character(name="char_332_archet#5", name2="avg_npc_030", focus=2)]
+[name="Eurill"]  Dunque, riguardo alle condizioni commerciali per gli scambi tra il Monastero di Landen e Lungmen—
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character]
+[Background(image="bg_lmstreet_1",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="char_332_archet#5", name2="avg_npc_030", focus=1)]
+[name="Hildegard"]  …Lei è davvero in gamba. Aveva già preparato tutti i piani da tempo: in realtà oggi doveva solo illustrarmeli, giusto?
+[Character(name="char_332_archet#5", name2="avg_npc_030", focus=2)]
+[name="Eurill"]  Ma cosa dice.
+[Character(name="char_332_archet#5", name2="avg_npc_030", focus=1)]
+[name="Hildegard"]  …Un lavoro perfetto. Con le conoscenze che ho ora, nel campo dei corrieri non posso nemmeno lontanamente starle al passo.
+[Character(name="char_332_archet#5", name2="avg_npc_030", focus=2)]
+[name="Eurill"]  Ahahah, ricevere l'approvazione di una religiosa di un monastero di Laterano è un onore, per me.
+[Character(name="char_332_archet#5", name2="avg_npc_030", focus=1)]
+[name="Hildegard"]  Signor Eurill, mi perdoni l'ardire: vorrei farle qualche domanda a titolo personale.
+[name="Hildegard"]  Perché ha scelto il Monastero di Landen?
+[name="Hildegard"]  Per un'azienda delle dimensioni della MountainDash Logistics, se volesse aprire nuove rotte per i corrieri e perfezionare le sue procedure…
+[Character(name="char_332_archet#5", name2="avg_npc_030", focus=2)]
+[name="Eurill"]  Ma cosa dice: poter collaborare con un'istituzione antica come il Monastero di Landen è per noi un grande onore.
+[Character(name="char_332_archet#3", name2="avg_npc_030", focus=1)]
+[name="Hildegard"]  …
+[Character(name="char_332_archet#3", name2="avg_npc_030", focus=2)]
+[name="Eurill"]  —Lei lo sa fin dove può arrivare, al massimo, un'azienda di logistica?
+[Character(name="char_332_archet#3", name2="avg_npc_030", focus=1)]
+[name="Hildegard"]  Come?
+[Character(name="char_332_archet#3", name2="avg_npc_030", focus=2)]
+[name="Eurill"]  Persino la mia MountainDash Logistics arriva soltanto fino a Lungmen e alle cinque città-stato di Yan che la circondano.
+[Character(name="char_332_archet#3", name2="avg_npc_030", focus=1)]
+[name="Hildegard"]  …E Ursus, o Victoria? Lungmen è un nodo fondamentale di Yan verso l'esterno, quindi all'estero…
+[Character(name="char_332_archet#3", name2="avg_npc_030", focus=2)]
+[name="Eurill"]  Al contrario di quanto pensa la maggior parte della gente comune, per un'azienda di logistica è difficilissimo combinare qualcosa fuori dal paese in cui è registrata.
+[name="Eurill"]  Anche dopo un regolare passaggio di frontiera, quasi tutte le aziende di logistica civili devono passare il lavoro ai partner locali o agli enti governativi dei corrieri: non c'è paese così tollerante da lasciare che i corrieri di un altro scorrazzino a piacere sul suo territorio.
+[name="Eurill"]  Naturalmente… questo è solo il funzionamento “alla luce del sole”. Ma la zona grigia non rientra in ciò di cui dobbiamo discutere: non ci faccia caso.
+[Character(name="char_332_archet#3", name2="avg_npc_030", focus=1)]
+[name="Hildegard"]  Ah, ecco…
+[Character(name="char_332_archet#3", name2="avg_npc_030", focus=2)]
+[name="Eurill"]  Proprio come dice lei, i costi per creare collegamenti stabili sotto ogni aspetto, dalle informazioni ai punti di transito, sono del tutto sproporzionati rispetto ai profitti delle merci del monastero.
+[name="Eurill"]  Già solo il costo di una stazione per i Messaggeri delle Catastrofi è altissimo.
+[name="Eurill"]  Però questa è una strada che porta a Laterano. Lei dovrebbe capire che cosa significa.
+[name="Eurill"]  È solo un tassello del progetto che ho in mente. In fondo a questa strada, i corrieri supereranno le barriere di cultura e di razza, e le nostre mani potranno raggiungere tutta questa terra.
+[name="Eurill"]  So che, per tanti motivi, è quasi impossibile da realizzare. La razza, la cultura, la storia, e le Catastrofi che ogni tanto vengono a complicare le cose.
+[name="Eurill"]  Su questa terra ci sono troppi fattori che impediscono ai paesi di fare fronte comune.
+[name="Eurill"]  Forse dovremo superare delle guerre, resistere alle Catastrofi; forse questa impresa non potrà mai andare avanti senza intoppi su una terra così divisa e piena di barriere—
+[name="Eurill"]  Ma questo non significa… che ai ponti non sia permesso esistere.
+[name="Eurill"]  E allora dobbiamo prima provare a fendere i marosi.
+[name="Eurill"]  Per certe vie ho saputo che… il Papa in persona sembra guardare con molta indulgenza a idee di questo tipo. Per questo Laterano potrebbe essere il primo passo in una delle direzioni che vogliamo tentare.
+[Character(name="char_332_archet#3", name2="avg_npc_030", focus=1)]
+[name="Hildegard"]  …
+[Character(name="char_332_archet#3", name2="avg_npc_030", focus=2)]
+[name="Eurill"]  Sorella Hildegard?
+[Character(name="char_332_archet#5", name2="avg_npc_030", focus=1)]
+[name="Hildegard"]  No, mi scusi, non pensavo di sentire un discorso così…
+[name="Hildegard"]  …Suo figlio sa di questo suo, ehm, grandioso progetto?
+[Character(name="char_332_archet#5", name2="avg_npc_030", focus=2)]
+[name="Eurill"]  Certo che no, deve ancora farsi le ossa. Come ho detto, quest'impresa non si fa dall'oggi al domani: non sarò io a costruire quel ponte con le mie mani. Forse lo farà lui. O forse nemmeno lui.
+[name="Eurill"]  Ma è mio figlio, e tanto basta.
+[Character(name="char_332_archet#5", name2="avg_npc_030", focus=1)]
+[name="Hildegard"]  …Collaborare con la vostra compagnia sarà un'esperienza preziosa per il Monastero di Landen.
+[Character(name="char_332_archet#5", name2="avg_npc_030", focus=2)]
+[name="Eurill"]  L'onore è tutto mio, sorella Hildegard.
+[Character(name="char_332_archet#5", name2="avg_npc_030", focus=1)]
+[name="Hildegard"]  …A dire il vero, signor Eurill, io la penso in modo molto semplice. Amo il mio monastero, e credo che le sue ottime tradizioni meritino di continuare.
+[name="Hildegard"]  Per questo non voglio che finisca qui.
+[name="Hildegard"]  Rispetto alle sue aspirazioni, le nostre motivazioni sembrano un po' egoiste.
+[Character(name="char_332_archet#5", name2="avg_npc_030", focus=2)]
+[name="Eurill"]  Assolutamente no, sorella Hildegard. Riconoscere con tutto il cuore la casa che si ama, e prendersene cura, non è affatto una cosa da poco.
+[name="Eurill"]  —E non deve preoccuparsi di portare troppi guai al monastero: la posizione del Monastero di Landen è solo quella del Monastero di Landen, niente di più.
+[Character(name="char_332_archet#5", name2="avg_npc_030", focus=1)]
+[name="Hildegard"]  Ehehe, non intendevo questo. Si preoccupa troppo, signor Eurill.
+[Character(name="char_332_archet#5", name2="avg_npc_030", focus=2)]
+[name="Eurill"]  Ma no, è lei a essere notevole, sorella Hildegard: alla sua età io non ero affatto così calmo e posato.
+[name="Eurill"]  Si è fatto tardi. Domani sera daremo una cena in suo onore, sorella Hildegard; fino ad allora si riposi bene.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Background(image="bg_ltroom",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="char_332_archet#5",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Hildegard"]  …Tutto liscio come l'olio. Che uomo straordinario.
+[name="Hildegard"]  Però…
+[Character(name="char_332_archet#4")]
+[name="Hildegard"]  Uff, a quanto pare qui non c'è più niente da fare per me…
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+Cosa posso fare io, adesso?
+Non lo so.
+Trovarmi un lavoro? Ma come potrei, in fretta…
+[Background(image="bg_ltroom",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Dialog]
+[PlaySound(key="$d_sp_ballista")]
+[Blocker(a=1, r=0.95, g=0.95, b=0.95, fadetime=0.2, block=true)]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0.25, block=true)]
+[CameraShake(duration=2, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Delay(time=0.7)]
+[Character(name="char_332_archet#3")]
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Hildegard"]  Uh— c-che succede?
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character]
+[Background(image="bg_lmstreet_1",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="char_101_sora_1",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Sora"]  Perché finisce sempre così…
+[Character(name="char_101_sora_1", name2="char_201_moeshd#2", focus=2)]
+[name="Croissant"]  Ormai dovresti esserci abituata, no?
+[Character(name="char_101_sora_1", name2="char_201_moeshd#2", focus=1)]
+[name="Sora"]  Abituata a finire al centro dell'attenzione per qualche esplosione imprevista mentre andiamo a lavorare?
+[Character(name="char_101_sora_1", name2="char_201_moeshd#2", focus=2)]
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Croissant"]  Aspetta… l'ho visto! Al ladro! Non scappare!
+[Character]
+[Dialog]
+[PlaySound(key="$d_sp_ballista")]
+[Blocker(a=1, r=0.95, g=0.95, b=0.95, fadetime=0.2, block=true)]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0.25, block=true)]
+[CameraShake(duration=2, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Delay(time=0.7)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character]
+[Background(image="bg_ltroom",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="char_332_archet#3")]
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Hildegard"]  Wow… è questo lo spiegamento di forze che serve per prendere un ladro…? Chissà cosa ha rubato di così grave…
+[Dialog]
+[Character]
+[PlaySound(key="$doorknockquite", volume=0.6)]
+[delay(time=2)]
+[Character(name="char_332_archet#3")]
+[name="Hildegard"]  Chi è?
+[Dialog]
+[Character]
+[name="Snowsant"]  Sono io!
+[Character(name="char_332_archet#3")]
+[name="Hildegard"]  Avanti!
+[Dialog]
+[Character]
+[PlaySound(key="$d_gen_walk_n", volume=0.6)]
+[Character(name="char_383_snsant_1", fadetime=1,block=true)]
+[delay(time=1)]
+[name="Snowsant"]  Ah… non ti disturbo, sorellona?
+[Character(name="char_332_archet#5", name2="char_383_snsant_1", focus=1)]
+[name="Hildegard"]  No, figurati. C'è qualcosa?
+[Character(name="char_332_archet#5", name2="char_383_snsant_1", focus=2)]
+[name="Snowsant"]  …E-ecco, è solo che da sola non so b-b-bene cosa fare, perché ieri a quest'ora ero tutta presa a migliorare il mio drone pulitore in miniatura n. 23…
+[Character(name="char_332_archet#3", name2="char_383_snsant_1", focus=1)]
+[name="Hildegard"]  …N. 23?
+[Character(name="char_332_archet#3", name2="char_383_snsant_1", focus=2)]
+[name="Snowsant"]  Ah, ehm, sì, perché volevo provare a fare un circuito di Originium ancora più semplice, e alla fine ho dato fuoco alle tende… ecco…
+[name="Snowsant"]  Uuh… l'assicurazione ce l'avevo… ma il saldo della carta…
+[Character(name="char_332_archet#5", name2="char_383_snsant_1", focus=1)]
+[name="Hildegard"]  V-va bene, va bene, non fa niente. Anzi, arrivi proprio al momento giusto: conosci quelle persone là sotto?
+[Character(name="char_332_archet#5", name2="char_383_snsant_1", focus=2)]
+[name="Snowsant"]  Là sotto? A proposito, prima c'era un gran baccano…
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character]
+[Background(image="bg_park",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="char_101_sora_1")]
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Sora"]  Texas! Sta venendo dalla tua parte.
+[Character(name="char_102_texas_1")]
+[name="Texas"]  Ok!
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character]
+[Background(image="bg_ltroom",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="char_332_archet#3", name2="char_383_snsant_1", focus=2)]
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Snowsant"]  Uaaah… s-sono quelle della Penguin Logistics…
+[Character(name="char_332_archet#3", name2="char_383_snsant_1", focus=1)]
+[name="Hildegard"]  …Ah. Mi sembra di aver già sentito questo nome.
+[name="Hildegard"]  E loro… ehm, bloccano uno scooter elettrico in mezzo alla strada, in pieno centro, facendo derapare un'auto?
+[Character(name="char_332_archet#3", name2="char_383_snsant_1", focus=2)]
+[name="Snowsant"]  Ehm, sì, succede spesso.
+[Character(name="char_332_archet#3", name2="char_383_snsant_1", focus=1)]
+[name="Hildegard"]  Succede spesso, eh…
+[name="Hildegard"]  Sai come si chiamano?
+[Character(name="char_332_archet#3", name2="char_383_snsant_1", focus=2)]
+[name="Snowsant"]  Eh? Ah, per certe questioni di lavoro, in realtà, le vedo piuttosto spesso…
+[name="Snowsant"]  Quella lupa così affascinante alla guida è Texas. Quella sorellona piena di energia che insegue la gente col martello si chiama Croissant…
+[Character(name="char_332_archet", name2="char_383_snsant_1", focus=1)]
+[name="Hildegard"]  (Non sembrano nomi veri. Forse dovrei pensarci anch'io…)
+[Character(name="char_332_archet", name2="char_383_snsant_1", focus=2)]
+[name="Snowsant"]  Ah, e quella sorellona carina che sta cercando di separarli è Sora… Una volta era un'idol famosissima. Immagino che al monastero queste cose non arrivino, vero?
+[Character(name="char_332_archet", name2="char_383_snsant_1", focus=1)]
+[name="Hildegard"]  Un'idol?
+[Character(name="char_332_archet", name2="char_383_snsant_1", focus=2)]
+[name="Snowsant"]  Cioè, ehm, una cantante, una star, quel genere di cosa.
+[Character(name="char_332_archet", name2="char_383_snsant_1", focus=1)]
+[name="Hildegard"]  Una star…
+[name="Hildegard"]  Il monastero ha le sue regole e i suoi precetti, ma in realtà non sono poi così severi… almeno negli ultimi anni.
+[name="Hildegard"]  Che effetto fa essere una star?
+[Character(name="char_332_archet", name2="char_383_snsant_1", focus=2)]
+[name="Snowsant"]  Vorrei saperlo anch'io…
+[name="Snowsant"]  Ah, la TV via rete intercity di questo albergo dovrebbe avere le registrazioni dei concerti on demand: perché non lo provi direttamente…?
+[Character(name="char_332_archet#5", name2="char_383_snsant_1", focus=1)]
+[name="Hildegard"]  …Tanto è ancora presto.
+[Character(name="char_332_archet#5", name2="char_383_snsant_1", focus=2)]
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Snowsant"]  A-allora vediamo… mmh… si paga…? Mh? Questo programma è gratuito…
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_Festival_2",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[PlaySound(key="$livecrowd", volume=0.4, loop=false, channel="people")]
+[delay(time=1)]
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+A dire il vero, ci avevo pensato.
+Avevo pensato che il mondo là fuori potesse avere un aspetto che non avevo mai visto.
+[Dialog]
+[Background(image="bg_lungmen_m",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background(image="bg_desert_3",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background(image="bg_cher_0",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background(image="bg_ltstreet1",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Background(image="bg_ltroom",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="char_332_archet#3")]
+[name="Hildegard"]  …
+[name="Hildegard"]  Ah, è già così tardi—
+[Character(name="char_383_snsant_1")]
+[name="Snowsant"]  Zzz… zzz…
+[Character(name="char_332_archet#5")]
+[name="Hildegard"]  Accidenti…
+[name="Hildegard"]  Scusami… buonanotte, Snowsant.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=3, block=true)]
+[Character]
+[Background(image="bg_lmstreet_1",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[Character(name="char_332_archet#5",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Hildegard"]  Uaaah—
+[name="Hildegard"]  E invece guardarlo mi ha svegliata del tutto…
+[name="Hildegard"]  La televisione, eh. Anche al monastero, a dire il vero, c'era una TV…
+[name="Hildegard"]  Attraverso un riquadro così piccolo si può vedere tutta questa terra…
+[name="Hildegard"]  …Un'idol…
+[name="Hildegard"]  No no no, ma cosa vado a pensare—
+[name="Hildegard"]  Mmh…
+[name="Hildegard"]  …Anche i cavalieri di Kazimierz non sembrano male… però i tornei cavallereschi hanno sempre qualcosa di strano… Se ne avrò l'occasione, andrò a dare un'occhiata.
+[name="Hildegard"]  …Anche gli incantatori di Leithanien sembrano godere di grande prestigio. Se ricordo bene, sorella Angelica, finiti gli studi, è andata proprio a Leithanien… mi pare per perfezionarsi in un conservatorio…?
+[name="Hildegard"]  Sigh.
+[name="Hildegard"]  …Che stelle luminose, stanotte.
+[Character]
+[name="？？？"]  I poeti trovano le parole per descrivere le stelle, i viandanti si perdono in mille pensieri davanti alla notte, e io ho già deciso quale stella porterà il mio nome.
+[Dialog]
+[Character(name="char_105_emper", fadetime=1,block=true)]
+[delay(time=1)]
+[name="Emperor"]  Buonasera, signorina.
+[Character(name="char_105_emper", name2="char_332_archet#3", focus=2)]
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Hildegard"]  …L-lei chi è?
+[Character(name="char_105_emper", name2="char_332_archet#3", focus=1)]
+[name="Emperor"]  Oh, ti ho vista uscire dal mio bar, poco fa. In quel momento ero impegnato a sistemare un piccolo incidente.
+[Character(name="char_105_emper", name2="char_332_archet#3", focus=2)]
+[name="Hildegard"]  Ehm… ma quello non è della MountainDash Logistics…
+[Character(name="char_105_emper", name2="char_332_archet#3", focus=1)]
+[name="Emperor"]  Eurill? Che quel bue scemo l'abbia comprato è vero, ma il barista di quel posto resto sempre e solo io! L'anima di un bar è il barista! E io sono la sua anima!
+[Character(name="char_105_emper", name2="char_332_archet#3", focus=2)]
+[name="Hildegard"]  …
+[Character(name="char_105_emper", name2="char_332_archet#3", focus=1)]
+[playsound(key="$d_gen_transmissionget", volume=0.6)]
+[name="Emperor"]  Oh… aspetta, aspetta.
+[Character(name="char_105_emper")]
+[CameraShake(duration=0.6, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Emperor"]  Cosa? Roba falsa? Ve l'hanno scambiata?
+[name="Emperor"]  E allora che aspettate? Fategli saltare in aria la nave! Sì! L'ho detto io! Cosa? Certo che dovete portarmi con voi, volete tenervi tutto il divertimento?!
+[Character(name="char_332_archet#3")]
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Hildegard"]  (Comunque la si guardi, è roba illegale, no—!?)
+[Character(name="char_105_emper", name2="char_332_archet#3", focus=1)]
+[name="Emperor"]  Cosa ti ha detto Eurill?
+[Character(name="char_105_emper", name2="char_332_archet#3", focus=2)]
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Hildegard"]  Come potrei—
+[Character(name="char_105_emper", name2="char_332_archet#3", focus=1)]
+[name="Emperor"]  Oh, lo so: il solito tentativo di trovare una possibilità con qualche progetto di collaborazione. Che fatica, povero lui.
+[name="Emperor"]  Questa terra è uno spettacolo, piccola.
+[Character(name="char_105_emper", name2="char_332_archet#3", focus=2)]
+[name="Hildegard"]  Ma perché all'improvviso—
+[Character(name="char_105_emper", name2="char_332_archet#3", focus=1)]
+[name="Emperor"]  Però tu, per ora, sei un po' a corto di spirito d'iniziativa.
+[name="Emperor"]  Tranquilla, mi stai simpatica. Del resto Paul Landen è un bravo ragazzo, mi piace quando posa il fucile e prende in mano la penna!
+[Dialog]
+[Character]
+[PlaySound(key="$drift", volume=0.6)]
+[delay(time=1)]
+[Character(name="char_102_texas_1")]
+[name="Texas"]  Li abbiamo trovati, capo.
+[Character(name="char_332_archet#3")]
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Hildegard"]  Asp—
+[Character(name="char_105_emper")]
+[name="Emperor"]  Non c'è tempo da perdere! È ora di mandarli a fondo nel fiume!
+[Dialog]
+[Character]
+[PlaySound(key="$sportscarstart", volume=0.6)]
+[delay(time=1)]
+[Character(name="char_332_archet#3",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Hildegard"]  Eh…
+[name="Hildegard"]  Paul Landen… il fondatore del monastero? Ma che accidenti stava dicendo quel tipo strano…
+[name="Hildegard"]  …Esistono anche persone così, allora.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Background(image="bg_bar_1",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[Character(name="char_332_archet", name2="avg_npc_030", focus=1)]
+[name="Hildegard"]  …Signor Eurill, so che è scortese, ma prima di lasciare Lungmen c'è una domanda che vorrei farle a tutti i costi.
+[Character(name="char_332_archet", name2="avg_npc_030", focus=2)]
+[name="Eurill"]  Dica pure.
+[Character(name="char_332_archet#3", name2="avg_npc_030", focus=1)]
+[name="Hildegard"]  Perché sempre in questo bar?
+[Character(name="char_332_archet#3", name2="avg_npc_030", focus=2)]
+[name="Eurill"]  Ahahah… l'ho appena rilevato da un conoscente. L'atmosfera mi piace molto: non è rumoroso, non è sporco, è elegante e luminoso.
+[name="Eurill"]  Di solito i bar non sono così, almeno a Lungmen. Non so a Laterano… ma immagino che una religiosa con i bar non abbia niente a che fare.
+[Character(name="char_332_archet#5", name2="avg_npc_030", focus=1)]
+[name="Hildegard"]  Non proprio. La domenica, il dormitorio delle religiose non è poi tanto diverso da un bar.
+[Character(name="char_332_archet#5", name2="avg_npc_030", focus=2)]
+[name="Eurill"]  Ahah, adesso capisco perché io e lei andiamo così d'accordo, sorella Hildegard.
+[name="Eurill"]  Ma soprattutto, a un certo punto mi sono innamorato all'improvviso del nome di questo bar—
+[name="Eurill"]  —“Confini del Mondo”.
+[name="Eurill"]  In questo preciso momento, siamo ai “Confini del Mondo”.
+[Character(name="char_332_archet#5", name2="avg_npc_030", focus=1)]
+[name="Hildegard"]  …Ah, ecco.
+[Character(name="char_332_archet#5", name2="avg_npc_030", focus=2)]
+[name="Eurill"]  Allora, perché questo progetto porti ai risultati sperati: cin cin.
+[Character(name="char_332_archet#5", name2="avg_npc_030", focus=1)]
+[name="Hildegard"]  Cin cin.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character]
+[Background(image="bg_lungmen_n",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="char_332_archet#5", name2="avg_npc_030", focus=2)]
+[name="Eurill"]  Quando parte?
+[Character(name="char_332_archet#5", name2="avg_npc_030", focus=1)]
+[name="Hildegard"]  Era previsto per domattina alle nove.
+[Character(name="char_332_archet#5", name2="avg_npc_030", focus=2)]
+[name="Eurill"]  Oh… era previsto?
+[Character(name="char_332_archet#5", name2="avg_npc_030", focus=1)]
+[name="Hildegard"]  …Ho cambiato idea.
+[Character(name="char_332_archet#5", name2="avg_npc_030", focus=2)]
+[name="Eurill"]  Qualunque cosa abbia in mente, le serve l'aiuto dei nostri corrieri?
+[Character(name="char_332_archet#5", name2="avg_npc_030", focus=1)]
+[name="Hildegard"]  …Non serve. Del resto, questa volta non ho lasciato il monastero solo per una o due faccende.
+[name="Hildegard"]  Quello che conta di più è trovare dove la mia fede possa dare frutto.
+[Character(name="char_332_archet#5", name2="avg_npc_030", focus=2)]
+[name="Eurill"]  Capisco. È arrivata a una conclusione?
+[Character(name="char_332_archet#2", name2="avg_npc_030", focus=1)]
+[name="Hildegard"]  Mmh…
+[name="Hildegard"]  …Difficile chiamarla una conclusione…
+[name="Hildegard"]  Però…
+[name="Hildegard"]  Vorrei vedere ancora un po'. Questa terra, in realtà… è un po' più interessante di quanto pensassi.
+[Character(name="char_332_archet#2", name2="avg_npc_030", focus=2)]
+[name="Eurill"]  Una risposta proprio da giovane. Anch'io avrei una piccola domanda da sottoporle, sorella.
+[Character(name="char_332_archet#5", name2="avg_npc_030", focus=1)]
+[name="Hildegard"]  Troppo onore. Chieda pure.
+[Character(name="char_332_archet#5", name2="avg_npc_030", focus=2)]
+[name="Eurill"]  Secondo lei… la nostra impresa, anche in futuro, potrà davvero essere riconosciuta? Le altre voci di Laterano non finiranno per schierarsi contro di noi?
+[Character(name="char_332_archet#5", name2="avg_npc_030", focus=1)]
+[name="Hildegard"]  Il valore delle cose non andrebbe deciso prima che accadano. Noi, almeno, scegliamo di portare un po' più di rispetto a tutte le cose e a tutti gli esseri.
+[Character(name="char_332_archet#5", name2="avg_npc_030", focus=2)]
+[name="Eurill"]  È anche questo un precetto del monastero?
+[Character(name="char_332_archet#5", name2="avg_npc_030", focus=1)]
+[name="Hildegard"]  È solo il buon senso di Laterano. O forse, signor Eurill, voleva solo mettere alla prova l'atteggiamento attuale del Monastero di Landen?
+[Character(name="char_332_archet#5", name2="avg_npc_030", focus=2)]
+[name="Eurill"]  Ma no. Ero solo curioso di sapere con che spirito lavora chi collabora con me adesso.
+[name="Eurill"]  Dei miei affari, naturalmente, non dubito. Solo che, quando certe cose vanno oltre gli affari, non posso fare a meno di tenere conto dell'opinione altrui.
+[name="Eurill"]  Lei che ne pensa?
+[Character(name="char_332_archet#5", name2="avg_npc_030", focus=1)]
+[name="Hildegard"]  …Al Monastero di Landen si racconta una parabola.
+[name="Hildegard"]  Si dice che in una chiesa di Laterano ci fosse un affresco grandioso, che raffigurava gli eroi antichi in lotta per la fede.
+[name="Hildegard"]  Artisti da ogni dove venivano ad ammirarlo: chi lo lodava, chi lo criticava, e chi sceglieva un silenzio ponderato.
+[name="Hildegard"]  —Finché, da un paesino di Leithanien, arrivò un arricchito.
+[name="Hildegard"]  L'arricchito era corpulento e non aveva voglia di salire i gradini della chiesa, così guardò da lontano verso una delle finestre; e attraverso la finestra vide, nel dipinto, una bestia mostruosa e deforme.
+[name="Hildegard"]  Subito il mercante cominciò a denigrare l'affresco: prima disse che era indecente che la santa Laterano esponesse un'opera così orrenda.
+[name="Hildegard"]  Poi aggiunse che, anche solo come bestia, aveva un'infinità di difetti.
+[Character(name="char_332_archet#5", name2="avg_npc_030", focus=2)]
+[name="Eurill"]  Una bestia?
+[Character(name="char_332_archet#5", name2="avg_npc_030", focus=1)]
+[name="Hildegard"]  Non sapeva che ciò che aveva visto non era affatto una bestia dell'affresco, ma la sagoma di un soprammobile e di un candelabro della chiesa, che per caso gli avevano dato quell'illusione.
+[name="Hildegard"]  Non aveva nemmeno salito quei gradini, eppure dai frammenti superficiali che aveva visto aveva ricavato un giudizio ancora più superficiale.
+[name="Hildegard"]  Secondo lei, da dove nasce il problema?
+[Character(name="char_332_archet#5", name2="avg_npc_030", focus=2)]
+[name="Eurill"]  —Dalla superbia, e dal pregiudizio.
+[Character(name="char_332_archet#5", name2="avg_npc_030", focus=1)]
+[name="Hildegard"]  La parabola si intitola proprio “La bestia superba”. Ma se uno chiedesse: “Perché mai la chiesa ha costruito una scalinata così alta?”, anche quella, in effetti, sarebbe una forma di superbia.
+[name="Hildegard"]  Quello che lei vuole fare è spezzare ogni superbia, o almeno, in mezzo alle superbie inconciliabili tra paesi, terre e razze, trovare una strada grazie alla vocazione del corriere.
+[name="Hildegard"]  E tra queste c'è perfino la superbia della natura e della vita stessa: le Catastrofi.
+[name="Hildegard"]  …A dire il vero, credo che sia molto difficile.
+[Character(name="char_332_archet#5", name2="avg_npc_030", focus=2)]
+[name="Eurill"]  Qualcuno deve pur fare da gradino per gli altri.
+[Character(name="char_332_archet#5", name2="avg_npc_030", focus=1)]
+[name="Hildegard"]  …Ed è anche questo che mi rassicura. Quando si parla di soldi, bisogna parlare di soldi; ma adesso, con lei, signor Eurill, non stiamo parlando solo di soldi…
+[name="Hildegard"]  Stiamo parlando di un'impresa che vale. Ammiro profondamente la sua capacità di realizzare le cose.
+[Character(name="char_332_archet#5", name2="avg_npc_030", focus=2)]
+[name="Eurill"]  Ahahah, se la pensa così, sono del tutto tranquillo.
+[name="Eurill"]  Se ne avrà l'occasione, porti mio figlio a fare un giro a Laterano.
+[Character(name="char_332_archet#5", name2="avg_npc_030", focus=1)]
+[name="Hildegard"]  Certamente.
+[Character(name="char_332_archet#5", name2="avg_npc_030", focus=2)]
+[name="Eurill"]  Del resto, da quando ha avuto a che fare con Mostima, la sua idea di “corriere” non è più così ristretta. Bene così— mh? Perché quella faccia?
+[Character(name="char_332_archet", name2="avg_npc_030", focus=1)]
+[name="Hildegard"]  …Mi è sembrato di sentire un nome difficile da ignorare.
+[Character(name="char_332_archet", name2="avg_npc_030", focus=2)]
+[name="Eurill"]  Oh? Allora è così famosa? Pensavo che la sua fama non andasse oltre l'ambiente dei corrieri.
+[Character(name="char_332_archet", name2="avg_npc_030", focus=1)]
+[name="Hildegard"]  …Però, da quando è stata esiliata, non ho più sentito granché su di lei.
+[name="Hildegard"]  I Sankta se la cavano bene ovunque, immagino. Del resto sono Sankta.
+[Character(name="char_332_archet", name2="avg_npc_030", focus=2)]
+[name="Eurill"]  Ahah, ben detto.
+[name="Eurill"]  …A proposito, Emperor mi ha chiesto di darle questo.
+[Character(name="char_332_archet#3", name2="avg_npc_030", focus=1)]
+[name="Hildegard"]  Mh? Emperor?
+[Character(name="char_332_archet#3", name2="avg_npc_030", focus=2)]
+[name="Eurill"]  Un tipo formidabile. Un po' svitato, ma assolutamente affidabile.
+[Character(name="char_332_archet#3", name2="avg_npc_030", focus=1)]
+[name="Hildegard"]  …Questo è… un indirizzo? È… un'azienda?
+[name="Hildegard"]  Rho… Rhodes Island… si legge così?
+[Character(name="avg_npc_030")]
+[name="Eurill"]  Ah… ogni tanto bisogna fidarsi del gusto di Emperor in fatto di soci. E si fidi anche di me: quella gente è uno spettacolo, proprio come questa terra.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=3, block=true)]
+[Image]

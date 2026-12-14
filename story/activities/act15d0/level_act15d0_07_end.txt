@@ -1,0 +1,382 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 
+[Dialog]
+[stopmusic]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[Background(image="bg_prison_corridor",screenadapt="coverall")]
+[Character(name="avg_npc_135#1",name2="char_empty")]
+[delay(time=1)]
+[playMusic(intro="$farce_intro", key="$farce_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[characteraction(name="left", type="move", xpos=-70, fadetime=0.5, block=true)]
+[delay(time=0.55)]
+[characteraction(name="left", type="move", xpos=140, fadetime=0.7, block=true)]
+[delay(time=0.75)]
+[characteraction(name="left", type="move", xpos=-70, fadetime=0.5, block=true)]
+[delay(time=1)]
+[Character(name="avg_npc_135#4",name2="char_empty",focus=1)]
+[name="Barton"]Tsk, maledizione, dove diavolo è finita la tessera…
+[Character(name="avg_npc_135#2",name2="char_empty",focus=1)]
+[name="Barton"]Non l'avrò mica tirata giù con lo sciacquone mentre ero al cesso?
+[dialog]
+[PlaySound(key="$rungeneral", volume=1)]
+[Character(name="avg_npc_135#2",name2="avg_npc_134",enter2="right",fadetime=1)]
+[delay(time=0.51)]
+[Character(name="avg_npc_135#4",name2="avg_npc_134")]
+[characteraction(name="left", type="jump", xpos=-20, power=70, times=1, fadetime=0.3)]
+[Character(name="avg_npc_135#4",name2="avg_npc_134",focus=2)]
+[name="Guardia A"]Capo Barton, che succede?
+[delay(time=1)]
+[CameraShake(duration=0.5, xstrength=40, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[characteraction(name="left", type="move", xpos=150,fadetime=0.3)]
+[characteraction(name="right", type="jump", xpos=50, power=80, times=1, fadetime=0.3)]
+[Character(name="avg_npc_135#4",name2="avg_npc_134",focus=1)]
+[name="Barton"]Fatti gli affari tuoi!
+[dialog]
+[delay(title_test=0.51)]
+[characteraction(name="right", type="move", xpos=70,fadetime=1,block=true)]
+[delay(time=1.1)]
+[Character(name="avg_npc_135#4",name2="avg_npc_134",focus=2)]
+[name="Guardia A"]Sì, sì!
+[dialog]
+[CameraShake(duration=0.5, xstrength=20, ystrength=20, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Character(name="avg_npc_135#4",name2="avg_npc_134")]
+[PlaySound(key="$rungeneral", volume=1)]
+[characteraction(name="right", type="exit", direction="right")]
+[delay(time=1)]
+[Character]
+[delay(time=0.7)]
+[Character(name="char_empty",name2="avg_npc_136#1",blackstart2=0.14,blackend2=0.4)]
+[delay(time=0.51)]
+[Character(name="avg_npc_134",enter="left",name2="avg_npc_136#1",blackstart2=0.14,blackend2=0.4,fadetime=1)]
+[delay(time=1)]
+[CameraShake(duration=0.5, xstrength=10, ystrength=10, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Character(name="avg_npc_134",name2="avg_npc_136#1",blackstart2=0.14,blackend2=0.4,focus=1)]
+[name="Guardia A"]Tsk, e che si dà tante arie…
+[Character(name="avg_npc_134",name2="avg_npc_136#4",blackstart2=0.14,blackend2=0.4,focus=2)]
+[name="Guardia B"]Forse… qualcuno gli ha di nuovo rovinato la giornata.
+[Character(name="avg_npc_134",name2="avg_npc_136#4",blackstart2=0.14,blackend2=0.4,focus=1)]
+[name="Guardia A"]Ehi, scommetto che è Anthony.
+[name="Guardia A"]Non so bene come sia andata, ma sembra che qualcuno voglia farlo fuori.
+[name="Guardia A"]Barton non fa che vantarsi tutti i giorni di quanto sia perfetto e ben organizzato il nostro carcere: adesso starà rodendosi il fegato.
+[Character(name="avg_npc_134",name2="avg_npc_136#1",blackstart2=0.14,blackend2=0.4,focus=2)]
+[name="Guardia B"]Siamo guardie anche noi.
+[Character(name="avg_npc_134",name2="avg_npc_136#1",blackstart2=0.14,blackend2=0.4,focus=1)]
+[name="Guardia A"]Ehi, mica sono contento che qualcuno cerchi di ammazzarlo. È solo che vederlo girare storto mi mette di buonumore.
+[name="Guardia A"]E poi, diciamocelo chiaro: in tutti questi anni, quante porcherie abbiamo visto fare a Randal e a Barton?
+[name="Guardia A"]Secondo me Randal lo sa benissimo da dove vengono questi sicari: si è solo preso i soldi e non ha voglia di occuparsene.
+[Character(name="avg_npc_134",name2="avg_npc_136#4",blackstart2=0.14,blackend2=0.4,focus=2)]
+[name="Guardia B"]…Può darsi.
+[Dialog]
+[Delay(time=1)]
+[stopmusic(fadetime=2)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Background(image="bg_prison_commandroom",screenadapt="coverall")]
+[playMusic(intro="$stranger_intro", key="$stranger_loop", volume=0.4)]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[Dialog]
+[Character(name="char_264_Mountain_1#5")]
+[delay(time=1)]
+[PlaySound(key="$fightgeneral", volume=1)]
+[CameraShake(duration=1, xstrength=40, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Character(name="char_451_robin#6")]
+[name="Robin"]Ngh…
+[dialog]
+[characteraction(name="middle", type="move", ypos=-40,fadetime=0.6, block=true)]
+[PlaySound(key="$bodyfalldown1", volume=1)]
+[CameraShake(duration=0.6, xstrength=20, ystrength=20, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Delay(time=0.6)]
+[Character(name="char_451_robin#6",name2="char_264_Mountain_1#6",focus=2)]
+[name="Anthony"]Non muoverti, Robin.
+[name="Anthony"]Non costringermi a ucciderti.
+[Character(name="char_451_robin#6",name2="char_264_Mountain_1#5",focus=1)]
+[name="Robin"]…
+[Character(name="char_214_kafka_1#2")]
+[name="Kafka"]Uff, chi l'avrebbe mai detto: non mi sono nemmeno accorta che la talpa eri tu, Robin.
+[name="Kafka"]Magari hai proprio la stoffa per questo mestiere.
+[Character(name="char_451_robin#6",name2="char_264_Mountain_1#4",focus=2)]
+[name="Anthony"]Un momento, che cos'hai in mano?
+[Character(name="char_214_kafka_1#2")]
+[name="Kafka"]Quello è il detonatore dell'esplosivo?!
+[Character(name="char_451_robin#6",name2="char_264_Mountain_1#4",focus=2)]
+[name="Anthony"]Kafka, presto, attivi il meccanismo che fa sprofondare la torre!
+[dialog]
+[Character]
+[delay(time=1)]
+[Character(name="char_451_robin#3")]
+[PlaySound(key="$tokenset", volume=1)]
+[delay(time=1)]
+[Character]
+[CameraShake(duration=1.5, xstrength=40, ystrength=40, vibrato=40, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_gen_explo_n", volume=1)]
+[PlaySound(key="$d_gen_explo_n", volume=0.6,delay=0.2)]
+[PlaySound(key="$d_gen_explo_n", volume=0.2,delay=0.4)]
+[delay(time=2)]
+[Character(name="char_214_kafka_1#2")]
+[CameraShake(duration=1, xstrength=10, ystrength=10, vibrato=10, randomness=90, fadeout=true, block=false)]
+[name="Kafka"]Uaah! Va tutto a fuoco!
+[Character(name="char_264_Mountain_1#4")]
+[name="Anthony"]Presto!
+[dialog]
+[Character(name="char_214_kafka_1#5")]
+[delay(time=0.51)]
+[characteraction(name="middle", type="move", xpos=-100, fadetime=0.5, block=true)]
+[name="Kafka"]Non mi ricordo più quale fosse!
+[characteraction(name="middle", type="move", xpos=200, fadetime=0.5, block=true)]
+[name="Kafka"]E poi sembrano tutti fuori uso!
+[characteraction(name="middle", type="move", xpos=-100, fadetime=0.5, block=true)]
+[name="Kafka"]Ah, trovato, dev'essere questo pulsante!
+[name="Kafka"]Ti prego, ti prego, funziona!
+[CameraShake(duration=1, xstrength=10, ystrength=10, vibrato=10, randomness=90, fadeout=true, block=false)]
+[name="Kafka"]Premo!
+[dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Character]
+[CameraShake(duration=3, xstrength=10, ystrength=10, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Image(image="avg_ac15_6",xScale=1, yScale=1, fadetime=0)]
+[Blocker(a=0, fadetime=1, block=true)]
+[delay(time=1)]
+[name="Kafka"]Mi sa che non si muove quasi niente… Non sarà davvero rotto?!
+[name="Anthony"]Robin, perché l'hai fatto?
+[name="Robin"]Io…
+[dialog]
+[delay(time=0.51)]
+[PlaySound(key="$sheildimpact", volume=1)]
+[CameraShake(duration=0.5, xstrength=40, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[delay(time=0.65)]
+[CameraShake(duration=500, xstrength=20, ystrength=20, vibrato=30, randomness=90, fadeout=false, block=false)]
+[delay(time=0.7)]
+[name="Kafka"]Si muove!
+[dialog]
+[delay(time=1)]
+[musicvolume(volume=0.15,fadetime=1)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[image]
+[CameraShake(stop=true)]
+[Character(name="avg_npc_135#2",name2="char_empty")]
+[characteraction(name="left", type="move", xpos=300, ypos=-60,fadetime=0.9, block=true)]
+[Background(image="bg_prison_corridor",xscale=1.4,yscale=1.4,y=40)]
+[delay(time=1)]
+[characteraction(name="left", type="jump", xpos=-75, ypos=15, power=20, times=1, fadetime=0.9,block=false)]
+[BackgroundTween(yFrom=40,yTo=20,duration=0.7,else="OutSine", block=false)]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=1, block=true)]
+[characteraction(name="left", type="jump", xpos=-75,  ypos=15,power=20, times=1, fadetime=0.9,block=false)]
+[BackgroundTween(yFrom=20,yTo=0,duration=0.7,else="OutSine", block=false)]
+[delay(time=1)]
+[characteraction(name="left", type="jump", xpos=-75, ypos=15, power=20, times=1, fadetime=0.9,block=false)]
+[BackgroundTween(yFrom=0,yTo=-20,duration=0.7,else="OutSine", block=false)]
+[delay(time=1)]
+[characteraction(name="left", type="jump", xpos=-75, ypos=15, power=20, times=1, fadetime=0.9,block=false)]
+[BackgroundTween(yFrom=-20,yTo=-40,duration=0.7,else="inSine", block=false)]
+[delay(time=1.2)]
+[Character(name="avg_npc_135#4",name2="char_empty")]
+[CameraShake(duration=0.5, xstrength=20, ystrength=20, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Barton"]*Gergo columbiano*
+[dialog]
+[delay(time=0.6)]
+[Character(name="avg_npc_135#2",name2="char_empty")]
+[name="Barton"]Lasciamo perdere, non mi ricordo nemmeno quand'è stata l'ultima volta che sono salito all'ultimo piano.
+[name="Barton"]La prossima volta dico a Randal di farmene un'altra.
+[name="Barton"]Tsk.
+[dialog]
+[PlaySound(key="$rungeneral", volume=1)]
+[Character(name="avg_npc_135#2",name2="avg_npc_134",enter2="right",fadetime=1)]
+[delay(time=1)]
+[Character(name="avg_npc_135#2",name2="avg_npc_134",focus=2)]
+[name="Guardia A"]Capo Barton, ma lei…
+[dialog]
+[CameraShake(duration=0.5, xstrength=20, ystrength=20, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Character(name="avg_npc_135#4",name2="avg_npc_134",focus=1)]
+[characteraction(name="right", type="move", xpos=40,ypos=-20,fadetime=0.3,block=false)]
+[name="Barton"]Eh?
+[delay(time=0.51)]
+[dialog]
+[Character(name="avg_npc_135#4",name2="avg_npc_134",focus=2)]
+[name="Guardia A"]Che cosa vuole fare?
+[delay(time=1.2)]
+[dialog]
+[CameraShake(duration=0.5, xstrength=40, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[characteraction(name="left", type="move", xpos=20,ypos=-20,fadetime=0.3)]
+[characteraction(name="right", type="jump", xpos=80,ypos=-20, power=80, times=0.5, fadetime=0.4)]
+[name="Barton"]Vado su a vedere come se la cava quella feccia con le pulizie!
+[delay(time=0.6)]
+[dialog]
+[Character(name="avg_npc_135#4",name2="avg_npc_134")]
+[musicvolume(volume=0.4,fadetime=1)]
+[PlaySound(key="$sheildimpact", volume=1)]
+[CameraShake(duration=0.5, xstrength=40, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[delay(time=0.65)]
+[CameraShake(duration=500, xstrength=20, ystrength=20, vibrato=30, randomness=90, fadeout=false, block=false)]
+[PlaySound(key="$alarmenter",channel="bgs", volume=1,block=false,loop=true)]
+[Blocker(a=0.4, r=255,g=0,b=0, fadetime=0.7, block=true)]
+[Blocker(a=0, r=255,g=0,b=0, fadetime=0.7, block=true)]
+[Blocker(a=0.4, r=255,g=0,b=0, fadetime=0.7, block=true)]
+[Blocker(a=0, r=255,g=0,b=0, fadetime=0.7, block=true)]
+[Blocker(a=0.4, r=255,g=0,b=0, fadetime=0.7, block=false)]
+[Character(name="avg_npc_135#4",name2="avg_npc_134",focus=2)]
+[name="Guardia A"]Che… che succede?!
+[Character(name="avg_npc_135#4",name2="avg_npc_134",focus=1)]
+[Blocker(a=0, r=0,g=0,b=0, fadetime=0, block=true)]
+[name="Barton"]Ma che roba è, che diavolo succede?!
+[dialog]
+[delay(time=0.51)]
+[Blocker(a=1, r=0,g=0,b=0, fadetime=0.6, block=true)]
+[Image(image="avg_ac15_6_2",xScale=1.3, yScale=1.3,y=100)]
+[BackgroundTween( yFrom=100,yTo=-100, duration=30, block=false)]
+[CameraShake(duration=500, xstrength=20, ystrength=20, vibrato=30, randomness=90, fadeout=false, block=false)]
+[Blocker(a=0, r=0,g=0,b=0, fadetime=0.6, block=true)]
+[delay(time=1)]
+[name="Anthony"]Si aggrappi a qualcosa, Kafka!
+[name="Kafka"]Anthony, laggiù! Robin sta per essere sbalzata dentro l'ascensore!
+[name="Anthony"]…
+[name="Anthony"]Tieniti forte a me, Robin!
+[name="Robin"]Perché…
+[name="Anthony"]Non è il momento di parlare!
+[name="Anthony"]Stringi i denti, e non morderti la lingua!
+[dialog]
+[stopsound(channel="bgs")]
+[CameraShake(duration=3, xstrength=50, ystrength=50, vibrato=60, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_gen_explo_n", volume=1)]
+[PlaySound(key="$d_gen_explo_n", volume=1,delay=0.05)]
+[PlaySound(key="$d_gen_explo_n", volume=1,delay=0.1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[delay(time=0.5)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[stopmusic]
+[Background(image="bg_black",screenadapt="coverall")]
+[image]
+[delay(time=4)]
+[Character(name="char_214_kafka_1#5")]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1.5)]
+[name="Kafka"]Anthony, tu e Robin state bene?
+[dialog]
+[Character]
+[Character(name="char_451_robin#3",name2="char_264_Mountain_1#6",fadetime=2)]
+[delay(time=2)]
+[Character(name="char_451_robin#3",name2="char_264_Mountain_1#6",focus=2)]
+[name="Anthony"]Io sto bene, Robin è fra le mie braccia.
+[name="Anthony"]Sembra che l'impianto elettrico di tutto il carcere sia andato in tilt: qui è buio pesto.
+[name="Anthony"]Per noi è un'occasione.
+[Character(name="char_214_kafka_1#4")]
+[name="Kafka"]Mm.
+[name="Kafka"]Prima ho avuto l'impressione che la torre avesse sfondato di netto un piano intero.
+[name="Kafka"]Adesso dovremmo essere più o meno al secondo piano sotterraneo. L'infermeria è ancora un po' lontana.
+[Character(name="char_451_robin#3",name2="char_264_Mountain_1#1",focus=2)]
+[name="Anthony"]Bene. Andiamo, prima che le guardie si riprendano.
+[dialog]
+[delay(time=1)]
+[playMusic(intro="$m_dia_street_intro", key="$m_dia_street_loop", volume=0.4)]
+[name="Anthony"]Robin, tutto bene?
+[Character(name="char_451_robin#6",name2="char_264_Mountain_1#5",focus=1)]
+[name="Robin"]…
+[name="Robin"]Io… è davvero una buona cosa che stia bene?
+[Character(name="char_451_robin#6",name2="char_264_Mountain_1#5",focus=2)]
+[name="Anthony"]Sì, lo è.
+[name="Anthony"]Non devi farne un dramma.
+[name="Anthony"]Dopotutto te l'avevo detto fin dall'inizio: “Puoi continuare a provare a uccidermi”.
+[name="Anthony"]E se pensi che quello che hai fatto sia un tradimento, allora lascia che ti dica una cosa:
+[name="Anthony"]temo che fra noi non ci fosse un rapporto abbastanza stretto da poter parlare di fiducia.
+[Character(name="char_214_kafka_1#2")]
+[name="Kafka"]Eh? Nemmeno con me?
+[Character(name="char_264_Mountain_1#5")]
+[name="Anthony"]Nemmeno con lei.
+[Character(name="char_214_kafka_1#2")]
+[name="Kafka"]Eh, Anthony, sei proprio senza cuore.
+[Character(name="char_264_Mountain_1#5")]
+[name="Anthony"]Semmai, il problema sarebbe fidarsi ciecamente di qualcuno che si conosce solo da qualche mese.
+[name="Anthony"]Certo, sono un po' deluso, ma tutto qui.
+[Character(name="char_451_robin#6",name2="char_264_Mountain_1#5",focus=2)]
+[name="Anthony"]Però sono curioso: i sentimenti che hai mostrato nel tempo passato con noi non erano una recita, questo lo capisco.
+[name="Anthony"]Che cosa ti ha spinta a fare questa scelta, Robin?
+[Character(name="char_451_robin#6")]
+[name="Robin"]…
+[dialog]
+[delay(time=1)]
+[name="Robin"]Mio padre guadagnava un sacco di soldi, ed era buono con me. Ero orgogliosa di lui.
+[name="Robin"]Ma un giorno la sua azienda è fallita all'improvviso.
+[name="Robin"]Da allora non ha più avuto successo in niente.
+[name="Robin"]E così è cambiato: ha cominciato a bere, a diventare irascibile, a odiare tutto quello che aveva intorno.
+[name="Robin"]Per questo mia madre l'ha lasciato, lui si è riempito di debiti, e alla fine è finito in ospedale per problemi al fegato e un sacco di complicazioni che non riesco nemmeno a capire.
+[name="Robin"]Mia madre ha sempre insistito perché andassi a vivere con lei.
+[name="Robin"]Ma io non ho mai dimenticato quanto mio padre fosse buono con me un tempo.
+[name="Robin"]Volevo fare qualcosa per lui, così ho rinunciato a molte delle mie passioni e ho provato tanti lavori, ma le spese mediche di mio padre erano davvero troppo alte.
+[name="Robin"]Finché un giorno qualcuno è venuto da me e mi ha detto che poteva darmi un sacco di soldi, se avessi ucciso una persona per lui.
+[Character(name="char_451_robin#6",name2="char_264_Mountain_1#5",focus=2)]
+[name="Anthony"]E quella persona ero io.
+[name="Anthony"]Capisco. Io non posso prometterti niente, e così hai fatto questa scelta.
+[Character(name="char_451_robin#3",name2="char_264_Mountain_1#5",focus=1)]
+[name="Robin"]No, in realtà lui è proprio qui in carcere, travestito da guardia per sorvegliarti. Si chiama Jesselton.
+[name="Robin"]Dopo che mi hai fatto l'invito, è venuto da me e mi ha detto…
+[name="Robin"]…che è stato l'ultimo colpo di coda della famiglia Simon a far fallire l'azienda di mio padre.
+[Character(name="char_451_robin#3",name2="char_264_Mountain_1#6",focus=2)]
+[name="Anthony"]…Una cosa del genere, davvero.
+[name="Anthony"]Se è così, temo che non solo non dovrei biasimarti, ma dovrei anche chiederti scusa.
+[Character(name="char_451_robin#6",name2="char_264_Mountain_1#5",focus=1)]
+[name="Robin"]No, non chiedermi scusa, non è questo che volevo dire.
+[Character(name="char_451_robin#3",name2="char_264_Mountain_1#5",focus=1)]
+[name="Robin"]Non è così, Anthony.
+[name="Robin"]Anch'io in realtà penso che sia sbagliato, che non vada bene.
+[Character(name="char_451_robin#6",name2="char_264_Mountain_1#5",focus=1)]
+[name="Robin"]Ma mi sono arresa.
+[name="Robin"]Non so cos'altro fare, se non questo. Non lo so.
+[musicvolume(volume=0, fadetime=1)]
+[Character(name="char_451_robin#6")]
+[name="Robin"]Sono così stanca… mia madre vuole che io scelga, mio padre vuole che io scelga, la vita vuole che io scelga, Jesselton vuole che io scelga, e anche tu vuoi che io scelga.
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=30, randomness=90, fadeout=true, block=true)]
+[name="Robin"]Io non voglio scegliere, non voglio giudicare ogni cosa, se è giusta o sbagliata, se è buona o cattiva. Non voglio.
+[CameraShake(duration=0.3, xstrength=40, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=true)]
+[name="Robin"]Sono così stanca… perché?!
+[Character(name="char_451_robin#6",name2="char_264_Mountain_1#5",focus=2)]
+[name="Anthony"]Ma non puoi lasciare agli altri il diritto di scegliere, Robin.
+[name="Anthony"]Devi riflettere da sola su ogni cosa, fare ogni scelta e assumerti la responsabilità di ogni scelta.
+[name="Anthony"]Altrimenti non riuscirai mai a essere padrona del tuo destino.
+[name="Anthony"]È la lezione più importante che ho imparato in questi anni passati in questo carcere.
+[name="Anthony"]La forza è importante, e lo è anche l'intelligenza, ma la cosa più importante è il coraggio: il coraggio di pagare il prezzo delle proprie scelte.
+[name="Anthony"]Anch'io ho paura di sbagliare, ma non posso sottrarmi alle scelte per questo.
+[name="Anthony"]Un tempo pensavo di non avere nessuno su cui contare perché non avevo ancora trovato la persona giusta, ma poi ho capito che quella persona non esiste.
+[name="Anthony"]Possiamo contare solo su noi stessi.
+[Character(name="char_451_robin#6",name2="char_264_Mountain_1#5",focus=1)]
+[name="Robin"]…
+[Character(name="char_451_robin#6",name2="char_264_Mountain_1#6",focus=2)]
+[name="Anthony"]Mi dispiace di non essermi accorto prima della tua sofferenza, Robin.
+[name="Anthony"]E ci tengo a ribadirti che quello che hai fatto ha davvero rischiato di mandare all'aria il mio piano di evasione, quindi non dirò tanto facilmente che ti perdono.
+[name="Anthony"]Ma da persona che ha vissuto una sofferenza simile alla tua, spero che per ora tu possa mettere da parte questa faccenda.
+[name="Anthony"]Devi guardarti dentro di nuovo, e chiederti che cosa vuoi fare davvero.
+[musicvolume(volume=0.4, fadetime=1)]
+[Character(name="char_451_robin#6")]
+[name="Robin"]Che cosa voglio… fare davvero…
+[dialog]
+[delay(time=0.7)]
+[Character(name="char_451_robin#6",name2="char_264_Mountain_1#5",focus=2)]
+[name="Anthony"]Più avanti c'è la stanza di Domma. Puoi pensarci con calma.
+[Character(name="char_451_robin#3",name2="char_264_Mountain_1#5",focus=1)]
+[name="Robin"]…Forse non mi crederai, ma Jesselton ha saputo da me tutto il vostro piano di evasione. Di sicuro vi sta aspettando da qualche parte.
+[Character(name="char_451_robin#3",name2="char_264_Mountain_1#5",focus=2)]
+[name="Anthony"]Ho capito.
+[stopmusic(fadetime=1)]
+[Character]
+[name="？？？"]No, no, non c'è bisogno di preoccuparsi di non trovarmi. Sono proprio qui ad aspettarvi.
+[delay(time=1)]
+[Character(name="char_264_Mountain_1#6")]
+[name="Anthony"]?!
+[Character(name="char_451_robin#2")]
+[name="Robin"]Viene dalla stanza di Domma!
+[Character(name="char_264_Mountain_1#6")]
+[name="Anthony"]Non sarà…!
+[dialog]
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=false)]
+[PlaySound(key="$rungeneral", volume=1)]
+[PlaySound(key="$rungeneral", volume=0.7,delay=0.4)]
+[PlaySound(key="$rungeneral", volume=0.5,delay=0.6)]
+[Character(fadetime=1)]
+[delay(time=4)]
+[Character]
+[Image]
