@@ -1,0 +1,182 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_temple_1",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[playMusic(intro="$bat_Imfxingback_intro", key="$bat_Imfxingback_loop", volume=0.4)]
+[PlaySound(key="$d_gen_walk_n")]
+[Character(name="char_416_zumama_1",fadetime=1,block=true)]
+[delay(time=2)]
+[PlaySound(key="$livecrowd", volume=0.2, loop=false, channel="people")]
+[name="Archosauria A"]  Eunectes! Eunectes!
+[name="Archosauria B"]  Falli fuori tutti, Eunectes!
+[name="Archosauria C"]  Gran Capo! Gran Capo!
+[name="Archosauria D"]  Eunectes, sposami!
+[Character(name="avg_npc_071")]
+[name="Guerriero Archosauria"]  …Eunectes, alla fine sei venuta.
+[name="Guerriero Archosauria"]  Credevo che saresti rimasta rintanata nella tua foresta pluviale, senza il coraggio di venire.
+[Character(name="char_416_zumama_1")]
+[name="Eunectes"]  La foresta pluviale è bella.
+[Character(name="avg_npc_071")]
+[name="Guerriero Archosauria"]  Hmph, i Tiacauh che si rintanano nella foresta pluviale sono tutti dei codardi!
+[Character(name="char_416_zumama_1")]
+[name="Eunectes"]  Se sono una codarda o no, lo scoprirai subito.
+[Character(name="char_187_ccheal_1#3")]
+[name="Gavial"]  Quella Zumama… anche se ha addosso qualche strano aggeggio in più, è sempre la stessa.
+[name="Gavial"]  Ah, Dottore, non te ne ho ancora parlato per bene, vero?
+[name="Gavial"]  Quella ragazza sul palco si chiama Zumama. Non siamo della stessa tribù, ma una volta stavamo vicine e abbiamo più o meno la stessa età: si può dire che siamo cresciute insieme.
+[name="Gavial"]  Non è una che parla molto, ma in realtà è forte.
+[name="Gavial"]  Però, a un certo punto, ha cominciato a fare cose strane: menava ancora forte, ma quando non aveva niente da fare se ne stava sempre per conto suo ad armeggiare con aggeggi strani.
+[name="Gavial"]  Dopo, la sua tribù si è trasferita, e ci siamo viste sempre meno.
+[name="Gavial"]  Ho sentito che è ancora molto forte, ma che si è presa una strana malattia: parla con il vuoto.
+[name="Gavial"]  A Rhodes Island ho anche cercato apposta i sintomi: mi sembrava un disturbo psichico, ma adesso sembra piuttosto normale.
+[name="Gavial"]  All'ultima cerimonia pensavo che sarebbe venuta, e invece niente. Mi è un po' dispiaciuto.
+[name="Gavial"]  Non pensavo che adesso si facesse chiamare Eunectes. Ora che è arrivata, per quello lassù non c'è più speranza.
+[Dialog]
+[character]
+[PlaySound(key="$fightgeneral")] 
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Character(name="avg_npc_071")]
+[name="Guerriero Archosauria"]  Guah!
+[character]
+[Dialog]
+[PlaySound(key="$livecrowd", volume=0.2, loop=false, channel="people")]
+[Character(name="char_187_ccheal_1#5")]
+[name="Gavial"]  Ah, lo sapevo! Anche lei è diventata più forte. Che voglia di sfidarla, adesso!
+[Character(name="char_187_ccheal_1#5", name2="char_411_tomimi_1", focus=2)]
+[name="Tomimi"]  Lo sapevo, Zumama è fortissima, però…
+[Character(name="char_187_ccheal_1#3", name2="char_411_tomimi_1", focus=1)]
+[name="Gavial"]  Mh? Quelli laggiù sono…
+[Character]
+[name="Archosauria"]  Eunectes, siamo qui per sfidarti.
+[Character(name="char_416_zumama_1")]
+[name="Eunectes"]  Voi chi siete?
+[Character(name="avg_npc_071")]
+[name="Archosauria"]  Sono Uda, capotribù della Fiamma Furiosa!
+[Character(name="avg_npc_070")]
+[name="Archosauria"]  Sono Aruna, capotribù degli Sfregiati!
+[Character(name="avg_npc_071", name2="avg_npc_070", focus=0)]
+[name="Uda e Aruna"]  Ragazzi, all'attacco!
+[Dialog]
+[character]
+[PlaySound(key="$d_gen_soldiersrun", volume=0.6)]
+[delay(time=1)]
+[Character(name="char_416_zumama_1")]
+[name="Eunectes"]  Venite tutti insieme?
+[Character(name="avg_npc_071")]
+[name="Uda"]  Eh, tra noi abbiamo fatto un pat… come si dice?
+[Character(name="avg_npc_071", name2="avg_npc_070", focus=2)]
+[name="Aruna"]  Idiota, si dice patto!
+[Character(name="avg_npc_071")]
+[name="Uda"]  Ah, giusto, un patto!
+[Character(name="avg_npc_070")]
+[name="Aruna"]  Non pensare di diventare Gran Capo così facilmente!
+[Character(name="char_416_zumama_1")]
+[name="Eunectes"]  Non l'ho mai pensato. Però non sapevo che foste così uniti.
+[Character(name="avg_npc_071")]
+[name="Uda"]  Sono affari nostri.
+[Character(name="avg_npc_070")]
+[name="Aruna"]  Ehi, è solo che non sopporto che una che armeggia con le macchine come te diventi Gran Capo!
+[Dialog]
+[character]
+[delay(time=1)]
+[Decision(options="Alla cerimonia si può salire in tanti?;……;Non dovrebbe essere uno contro uno?",values="1;2;3")]
+[Predicate(references="1")]
+[Character(name="char_411_tomimi_1")]
+[name="Tomimi"]  Eh? Mh, sì.
+[Predicate(references="2")]
+[Character(name="char_187_ccheal_1")]
+[name="Gavial"]  Dottore, a giudicare dalla tua faccia… non penserai mica che la cerimonia sia una specie di torneo sul ring?
+[Predicate(references="3")]
+[Character(name="char_411_tomimi_1")]
+[name="Tomimi"]  Eh? Ma così non ci vorrebbe un sacco di tempo?
+[Predicate(references="1;2;3")]
+[Character(name="char_187_ccheal_1")]
+[name="Gavial"]  Spesso, per orgoglio, si combatte uno contro uno, ma l'unica regola della cerimonia è che, con qualunque mezzo, chi resta in piedi alla fine diventa Gran Capo.
+[name="Gavial"]  Portarsi dietro gli scagnozzi è ovviamente il modo più semplice ed efficace.
+[Decision(options="Con qualunque mezzo?;……;Allora potrei diventare capo anch'io.",values="1;2;3")]
+[Predicate(references="1")]
+[Character(name="char_187_ccheal_1")]
+[name="Gavial"]  Dottore, non vorrai mica salire anche tu? Ti consiglio di lasciar perdere.
+[Predicate(references="2")]
+[Character(name="char_187_ccheal_1")]
+[name="Gavial"]  Ah, Dottore, di sicuro adesso stai pensando a qualcosa di losco.
+[Predicate(references="3")]
+[Character(name="char_187_ccheal_1#3")]
+[name="Gavial"]  Ahahah, Dottore, mi spiace, ma tu non puoi.
+[Predicate(references="1;2;3")]
+[Character(name="char_187_ccheal_1")]
+[name="Gavial"]  Quando dico con qualunque mezzo, non intendo quelli a cui stai pensando tu, Dottore.
+[name="Gavial"]  Qui la gente è semplice: qualunque cosa debba fare, l'unica idea che le viene è andare all'attacco in tanti.
+[name="Gavial"]  Gli stratagemmi contorti e subdoli, qui, non li usa nessuno.
+[name="Gavial"]  A dire il vero, anche dopo tutti questi anni a Rhodes Island, io con certi giochetti non sono brava.
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1", focus=2)]
+[name="Tomimi"]  Sì, e poi anche andare all'attacco in gruppo ha i suoi rischi.
+[Character(name="char_187_ccheal_1#3", name2="char_411_tomimi_1", focus=1)]
+[name="Gavial"]  Ahah, esatto: dopo lo scontro capita spesso che si scannino tra loro.
+[Character(name="char_187_ccheal_1#3")]
+[name="Gavial"]  E d'altra parte, è vero che si può usare qualunque mezzo, ma tu, Dottore, prova pure a usare i tuoi metodi per sbarazzarti degli altri.
+[name="Gavial"]  Ti garantisco che alla fine ti salteranno addosso tutti insieme.
+[Decision(options="Non dipingermi così male.;……;Che gente genuina.",values="1;2;3")]
+[Predicate(references="1")]
+[Character(name="char_187_ccheal_1#3")]
+[name="Gavial"]  Ahahah, dico solo la verità.
+[Predicate(references="2")]
+[Character(name="char_187_ccheal_1#3")]
+[name="Gavial"]  Ahah, è raro vederti alzare gli occhi al cielo, Dottore.
+[Predicate(references="3")]
+[Character(name="char_187_ccheal_1")]
+[name="Gavial"]  Già, anch'io ho capito solo dopo essermene andata quanto fosse genuina la mia terra.
+[name="Gavial"]  Prima pensavo che la gente fosse uguale dappertutto.
+[Predicate(references="1;2;3")]
+[Character(name="char_187_ccheal_1")]
+[name="Gavial"]  Anche se credo che tu, Dottore, sapresti fare in modo che nessuno si accorga del tuo zampino… sai qual è la differenza decisiva?
+[Decision(options="I muscoli?;……;L'aspetto?",values="1;2;3")]
+[Predicate(references="1")]
+[Character(name="char_187_ccheal_1#2")]
+[name="Gavial"]  Esatto! Hai l'aria debolissima.
+[Predicate(references="2")]
+[Character(name="char_187_ccheal_1#2")]
+[name="Gavial"]  Ehi, Dottore, non mettere il broncio e ascoltami!
+[Predicate(references="2")]
+[Character(name="char_187_ccheal_1")]
+[name="Gavial"]  Si può dire così: in fondo, Dottore, hai l'aria di chi vola via al primo soffio di vento.
+[Predicate(references="1;2;3")]
+[Character(name="char_187_ccheal_1")]
+[name="Gavial"]  Comunque, per dirla chiara, per diventare Gran Capo c'è in realtà una sola condizione.
+[name="Gavial"]  Ed è… essere abbastanza forti, avere i pugni abbastanza duri, saper menare abbastanza bene!
+[Character(name="char_187_ccheal_1#3", name2="char_411_tomimi_1", focus=1)]
+[name="Gavial"]  Vero, Tomimi?
+[Character(name="char_187_ccheal_1#3", name2="char_411_tomimi_1#2", focus=2)]
+[name="Tomimi"]  Eh, sì, sì!
+[Character(name="char_187_ccheal_1#2", name2="char_411_tomimi_1#2", focus=1)]
+[name="Gavial"]  Però è strano: mi ricordo che quei due non andavano mica d'accordo, e invece si sono alleati.
+[Character(name="char_187_ccheal_1#2", name2="char_411_tomimi_1#2", focus=2)]
+[name="Tomimi"]  Mmh, forse hanno fatto amicizia dopo che te ne sei andata, Gavial.
+[Character(name="char_187_ccheal_1#2", name2="char_411_tomimi_1#2", focus=1)]
+[name="Gavial"]  Va be', può darsi.
+[name="Gavial"]  Mh? Tomimi, non avevi detto che anche Zumama è capotribù? E i suoi scagnozzi?
+[Character(name="char_187_ccheal_1#2", name2="char_411_tomimi_1", focus=2)]
+[name="Tomimi"]  Eh, a dire il vero è così: non si vede molta gente della sua tribù.
+[name="Tomimi"]  Guarda là: quelli vestiti un po' diversamente sono dei suoi.
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1", focus=1)]
+[name="Gavial"]  Uh, hanno un equipaggiamento niente male, però sono davvero pochi.
+[name="Gavial"]  Eh, vuoi vedere che questa qui vuole fare come me e mettere al tappeto tutti da sola? Interessante!
+[name="Gavial"]  A proposito, Tomimi, non dovevi partecipare anche tu?
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1", focus=2)]
+[name="Tomimi"]  Eh, sì, non c'è fretta.
+[name="Tomimi"]  Zumama è fortissima, gli Sfregiati non possono batterla di sicuro: aspetto che si stanchi e poi salgo io.
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1", focus=1)]
+[name="Gavial"]  Oho, sei diventata furba, Tomimi.
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1#3", focus=2)]
+[name="Tomimi"]  Ehehe, anch'io voglio diventare Gran Capo sul serio! E poi…
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1#3", focus=1)]
+[name="Gavial"]  E poi?
+[Character(name="char_187_ccheal_1")]
+[name="Gavial"]  Ah, ne parliamo dopo, si comincia!
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Dialog]
+[Character]
+[Image]

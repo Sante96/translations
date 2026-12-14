@@ -1,0 +1,215 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_jungle_1",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[playMusic(intro="$farce_intro", key="$farce_loop", volume=0.4)]
+[Character(name="char_187_ccheal_1#2")]
+[name="Gavial"]  Allora, com'è che sei venuta ad attaccare con questi Archosauria?
+[Character(name="char_187_ccheal_1#2", name2="char_337_utage_1", focus=2)]
+[name="Utage"]  Mah, ho visto che qui c'era un villaggio e ho pensato che fare una bella rissa sarebbe stato divertente…
+[Character(name="char_337_utage_1", name2="char_201_moeshd#3", focus=2)]
+[name="Croissant"]  …Che dire, sei sempre tu. Quando c'è da combattere diventi un'altra persona.
+[Character(name="char_337_utage_1", name2="char_201_moeshd#3", focus=1)]
+[name="Utage"]  Uuuh, scusatemi.
+[Character(name="char_187_ccheal_1", name2="char_337_utage_1", focus=1)]
+[name="Gavial"]  Però, com'è che riesci a comandare questa gente, se non parlate la stessa lingua?
+[Character(name="char_187_ccheal_1", name2="char_337_utage_1", focus=2)]
+[name="Utage"]  Su questo, a dire il vero, non lo so bene neanche io.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_jungleentrance",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="char_337_utage_1")]
+[name="Utage"]  Ah, mi si è rovinata la manicure, che palle.
+[name="Utage"]  Il kit per le unghie chissà dov'è volato quando siamo cadute, che palle per due.
+[name="Utage"]  Con tutte queste botte ho sudato un sacco, e con quest'aria umida ho i vestiti fradici, che palle per tre.
+[name="Utage"]  E poi io stavo solo camminando, perché questi Archosauria continuano a venire a fare a botte con me? Che palle per quattro.
+[Character(name="char_337_utage_1")]
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[name="Utage"]  E poi, alla fine, io ci sono venuta solo perché mi avevano detto che era un posto perfetto per le vacanze, ma questo che c'entra con un posto di villeggiatura?!
+[Character(name="char_337_utage_1")]
+[Delay(time=1)]
+[name="Utage"]  Mh? Qualcuno si sta avvicinando di soppiatto? Quelli sono… Archosauria?
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_jungle_1",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="char_337_utage_1")]
+[name="Utage"]  E così ho suonato tutti quelli che mi si erano avvicinati.
+[name="Utage"]  Poi ne sono arrivati altri, e ho suonato anche quelli.
+[name="Utage"]  Alla fine, non so perché, hanno cominciato a trattarmi con un sacco di rispetto.
+[Character(name="char_337_utage_1", name2="avg_npc_075", focus=2)]
+[name="Inam"]  Ah, ho capito. Forse ti hanno presa per un animale strano, dato che qui nessuno è fatto come te.
+[Character(name="char_337_utage_1", name2="avg_npc_075", focus=1)]
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[name="Utage"]  Eh?! Una ragazza giovane e carina come me, che c'entra con un animale?!
+[Character(name="char_337_utage_1", name2="avg_npc_075", focus=2)]
+[name="Inam"]  Ehm, a essere sincera, visto con gli occhi di un Archosauria, sembri davvero un tipo strambo.
+[name="Inam"]  E poi, tra la gente che ti segue, ho visto il capotribù del Grande Albero. Gliel'ho chiesto, e dice che adesso la capotribù del Grande Albero sei tu.
+[Character(name="char_337_utage_1", name2="avg_npc_075", focus=1)]
+[name="Utage"]  Eh?
+[Character(name="char_337_utage_1", name2="avg_npc_075", focus=2)]
+[name="Inam"]  In pratica hai sconfitto il capo di una tribù, e loro ti considerano la nuova capotribù. Per questo ti seguono.
+[Character(name="char_337_utage_1", name2="avg_npc_075", focus=1)]
+[name="Utage"]  Eh? Ma se non capiscono neanche quello che dico, come funziona?! Io pensavo che mi venissero dietro per divertimento…
+[Character(name="char_337_utage_1", name2="avg_npc_075", focus=2)]
+[name="Inam"]  Qui, basta essere abbastanza forti.
+[Character(name="char_337_utage_1", name2="avg_npc_075", focus=1)]
+[name="Utage"]  E adesso come faccio, Dottore…
+[Decision(options="Arrangiati.;……;Perché non resti qui a fare la capotribù?",values="1;2;3")]
+[Predicate(references="1")]
+[Character(name="char_337_utage_1")]
+[name="Utage"]  Uuuh, il Dottore è senza cuore!
+[Predicate(references="2")]
+[Character(name="char_337_utage_1")]
+[name="Utage"]  Uuh, Dottore, non guardarmi in quel modo, dai.
+[name="Utage"]  Mica l'ho fatto apposta…
+[Predicate(references="3")]
+[Character(name="char_337_utage_1")]
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[name="Utage"]  Eh, neanche per sogno! Io una vita senza tv e senza aria condizionata non la faccio!
+[Predicate(references="1;2;3")]
+[Character(name="char_187_ccheal_1")]
+[name="Gavial"]  Lasciamo stare. Almeno abbiamo trovato te e Croissant: adesso manca solo Blaze.
+[Character(name="char_187_ccheal_1", name2="char_337_utage_1", focus=2)]
+[name="Utage"]  Alla sorellona Blaze non sarà successo niente, dai. Non riesco proprio a immaginarmela nei guai.
+[Character(name="char_201_moeshd")]
+[name="Croissant"]  Già. A proposito, Dottore, adesso che facciamo? Andiamo al tempio per la cerimonia di cui parlava Gavial?
+[Character(name="char_187_ccheal_1")]
+[name="Gavial"]  Ah, già, dimenticavo che voi non lo sapete. Dottore, spiegaglielo tu.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_black",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[PlaySound(key="$d_gen_walk_n", volume=0.6)]
+Spieghi a Utage e Croissant la situazione.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_jungle_1",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="char_201_moeshd")]
+[name="Croissant"]  Mmh mmh, ecco com'è. Quindi adesso dobbiamo andare da questa Zumama a riprenderci il motore, giusto?
+[Character(name="char_187_ccheal_1", name2="char_201_moeshd", focus=1)]
+[name="Gavial"]  Esatto.
+[Character(name="char_187_ccheal_1", name2="char_337_utage_1", focus=2)]
+[name="Utage"]  Eh? La cerimonia è già finita?
+[Character(name="char_187_ccheal_1", name2="char_337_utage_1", focus=1)]
+[name="Gavial"]  Già.
+[Character(name="char_187_ccheal_1", name2="char_337_utage_1", focus=2)]
+[name="Utage"]  Allora sono venuta per niente!
+[name="Utage"]  Pazienza, tanto da come ne parlate non sembra una cosa che mi interesserebbe granché.
+[name="Utage"]  Piuttosto, Gavial, non avevi detto che qui era perfetto per le vacanze?!
+[Character(name="char_187_ccheal_1", name2="char_337_utage_1", focus=1)]
+[name="Gavial"]  Eh? Non ti sembra un bel posto?
+[Character(name="char_187_ccheal_1", name2="char_337_utage_1", focus=2)]
+[name="Utage"]  Be', sì, è vero, non dico di no!
+[name="Utage"]  Però qui non c'è niente che faccia vacanza!
+[Character(name="char_187_ccheal_1#2", name2="char_337_utage_1", focus=1)]
+[name="Gavial"]  E cosa farebbe vacanza, scusa?
+[Character(name="char_187_ccheal_1#2", name2="char_337_utage_1", focus=2)]
+[name="Utage"]  Il mare, ovvio! La spiaggia, gli ombrelloni, il gelato!
+[name="Utage"]  Apposta mi ero pure presa un costume nuovo, e me l'ero già messo sotto i vestiti prima di partire!
+[Character(name="char_337_utage_1", name2="char_201_moeshd", focus=2)]
+[name="Croissant"]  Eh, io invece sono venuta semplicemente perché non avevo niente da fare…
+[Character(name="char_187_ccheal_1#2", name2="char_201_moeshd#3", focus=1)]
+[name="Gavial"]  Ehm, io roba del genere non te l'ho mai promessa.
+[Character(name="char_187_ccheal_1#2", name2="char_337_utage_1", focus=2)]
+[name="Utage"]  Non avevi detto che si poteva fare il bagno?!
+[Character(name="char_187_ccheal_1#3", name2="char_337_utage_1", focus=1)]
+[name="Gavial"]  Questo sì, c'è. Nel cuore della foresta c'è una grande cascata: lì possiamo sguazzare quanto vogliamo.
+[name="Gavial"]  E per andare alla tribù di Zumama dobbiamo per forza passare dalla grande cascata.
+[name="Gavial"]  Altro che te: il costume me lo sono portato anch'io, solo che non l'ho ancora tirato fuori.
+[Character(name="char_187_ccheal_1#3", name2="char_337_utage_1", focus=2)]
+[name="Utage"]  Davvero? Evvai!
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_jungle_1",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="avg_npc_075")]
+[name="Inam"]  A quanto pare li hai trovati.
+[Character(name="char_187_ccheal_1", name2="avg_npc_075", focus=1)]
+[name="Gavial"]  Grazie a te, Inam. Ti devo un favore.
+[Character(name="char_187_ccheal_1", name2="avg_npc_075", focus=2)]
+[name="Inam"]  Figurati.
+[name="Inam"]  Ah, già, e Tomimi? Non doveva essere con voi?
+[Character(name="char_187_ccheal_1", name2="avg_npc_075", focus=1)]
+[name="Gavial"]  Non lo so, a quanto pare aveva delle cose sue da sbrigare. Ci ritroveremo più avanti.
+[Character(name="char_187_ccheal_1", name2="avg_npc_075", focus=2)]
+[name="Inam"]  Va bene, allora vi dispiace portarle questi libri?
+[Character(name="char_187_ccheal_1", name2="avg_npc_075", focus=1)]
+[name="Gavial"]  Fammi vedere… “Donne di città”, “Impara la gestione aziendale in 100 giorni”, “Come diventare un'esperta di moda”…
+[Character(name="char_187_ccheal_1", name2="avg_npc_075", focus=1)]
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[name="Gavial"]  Ma che razza di libri sono?!
+[Character(name="char_187_ccheal_1", name2="avg_npc_075", focus=2)]
+[name="Inam"]  È con questi libri che ha imparato la lingua di Sargon e le cose sul mondo di fuori. Ah, le basi gliele ho insegnate io, ovvio.
+[Character(name="char_337_utage_1", name2="avg_npc_075", focus=1)]
+[name="Utage"]  Mmh, imparare la lingua di Sargon con questa roba dev'essere difficilissimo.
+[Character(name="char_337_utage_1", name2="avg_npc_075", focus=2)]
+[name="Inam"]  Già. Ma lei l'ha imparata proprio così: una lettera alla volta, una parola alla volta.
+[name="Inam"]  A dire il vero, più che la fatica di studiare, all'inizio faceva male vederla così agitata, senza sapere da dove cominciare.
+[name="Inam"]  È anche per questo che ho deciso di insegnarle la lingua di Sargon.
+[Character(name="char_187_ccheal_1", name2="avg_npc_075", focus=2)]
+[name="Inam"]  Gavial, per starti dietro si sta impegnando tantissimo.
+[Character(name="char_187_ccheal_1", name2="avg_npc_075", focus=1)]
+[name="Gavial"]  …Lo so anche senza che me lo dici tu.
+[Character(name="char_187_ccheal_1", name2="avg_npc_075", focus=2)]
+[name="Inam"]  Però neanch'io conosco così bene il mondo di fuori, e ogni volta posso portare solo pochi libri, quindi non so mica se quello che impara da lì le serve davvero a qualcosa, ahahah.
+[Character(name="char_187_ccheal_1", name2="avg_npc_075", focus=1)]
+[name="Gavial"]  …Ecco perché mi sembrava un po' strana.
+[name="Gavial"]  Aspetta, non dirmi che la lingua di Sargon l'hai insegnata tu anche a Zumama?
+[Character(name="char_187_ccheal_1", name2="avg_npc_075", focus=2)]
+[name="Inam"]  No. Anzi, la cosa incuriosisce anche me. Si è fatta procurare da me dei libri sulle macchine, sì, ma è come se la lingua di Sargon l'avesse imparata da un giorno all'altro.
+[name="Inam"]  E adesso la insegna anche alla gente della sua tribù.
+[Character(name="char_187_ccheal_1")]
+[name="Gavial"]  …Dottore, tu che ne pensi?
+[Decision(options="Ha delle belle ambizioni.;……;Quanto costa questa pietra?",values="1;2;3")]
+[Predicate(references="1")]
+[Character(name="char_187_ccheal_1")]
+[name="Gavial"]  Allora la pensi anche tu così, Dottore…
+[Predicate(references="2")]
+[Character(name="char_187_ccheal_1")]
+[name="Gavial"]  Vuoi dire che devo arrivarci da sola?
+[name="Gavial"]  Eh, d'accordo, allora risolverò la faccenda a modo mio.
+[Predicate(references="3")]
+[Character(name="avg_npc_075")]
+[name="Inam"]  Visto che è il tuo primo acquisto, te la lascio a 300 monete di Sargon.
+[Character(name="char_337_utage_1")]
+[name="Utage"]  Il Dottore se ne frega proprio, eh.
+[Predicate(references="1;2;3")]
+[Character(name="char_201_moeshd")]
+[name="Croissant"]  Eh, però secondo me insegnare la lingua di Sargon non è una brutta cosa. Se potesse comunicare col mondo di fuori, la gente di qui vivrebbe meglio, no?
+[Character(name="avg_npc_075", name2="char_201_moeshd", focus=1)]
+[name="Inam"]  Forse. Io però penso che, anche senza questa cosiddetta vita migliore, la vita di qui basti e avanzi.
+[name="Inam"]  Anche se voi gente di città probabilmente non lo potete capire.
+[Character(name="avg_npc_075", name2="char_201_moeshd#4", focus=2)]
+[name="Croissant"]  Dici…?
+[Character(name="char_337_utage_1", name2="char_201_moeshd", focus=1)]
+[name="Utage"]  Ah, io un pochino lo capisco! Anche il mio paese, a Higashi, è in campagna.
+[Character(name="char_337_utage_1", name2="char_201_moeshd", focus=2)]
+[name="Croissant"]  Eh? Io pensavo che tu, Utage, con tutto quello che sai sulle mode, fossi cresciuta per forza in città.
+[Character(name="char_337_utage_1", name2="char_201_moeshd", focus=1)]
+[name="Utage"]  Macché, macché, è solo che queste cose mi interessano parecchio.
+[Character(name="avg_npc_075")]
+[name="Inam"]  Uaaah, che sonno, vado a farmi un pisolino.
+[PlaySound(key="$d_gen_walk_n", volume=0.6)]
+[Character(name="avg_npc_075")]
+[name="Inam"]  Nella mia tribù, tutto quello che è esposto fuori è in vendita. Se vi piace qualcosa, fatevi fare da interprete da Gavial.
+[Decision(options="Aspetta.", values="1")]
+[Predicate(references="1")]
+[Character(name="avg_npc_075")]
+[name="Inam"]  Mh?
+[Decision(options="Anch'io avrei un favore da chiederti.", values="1")]
+[Predicate(references="1")]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Dialog]
+[Character]
+[Image]

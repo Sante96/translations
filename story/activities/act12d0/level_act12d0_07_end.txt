@@ -1,0 +1,231 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_village_2",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[playMusic(intro="$farce_intro", key="$farce_loop", volume=0.4)]
+[Character(name="char_2013_cerber_1")]
+[name="Ceobe"]  Non ci credo che la Reunion sia così forte! Hmph, ma Kay non perderà!
+[Character(name="char_187_ccheal_1#2")]
+[name="Gavial"]  Tsk, quella scema.
+[Dialog]
+[Character]
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Character(name="char_187_ccheal_1",name2="char_2013_cerber_1")]
+[PlaySound(key="$fightgeneral")] 
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[delay(time=1)]
+[Character(name="char_187_ccheal_1")]
+[name="Gavial"]  Svegliati!
+[Dialog]
+[Character]
+[Character(name="char_2013_cerber_1",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Ceobe"]  Mh? Dove sono?
+[delay(time=1)]
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Character(name="char_2013_cerber_1")]
+[name="Ceobe"]  Ah, Gavial! E c'è anche tutta la compagnia!
+[Decision(options="Buongiorno.;……;(Darle uno scappellotto)",values="1;2;3")]
+[Predicate(references="1")]
+[Character(name="char_2013_cerber_1")]
+[name="Ceobe"]  Ehehe, buongiorno, Dottore.
+[Predicate(references="2")]
+[Character(name="char_2013_cerber_1")]
+[name="Ceobe"]  Mmh, il Dottore ha una faccia un po' spaventosa. Ho fatto qualcosa di male?
+[name="Ceobe"]  Dottore, non arrabbiarti, ti prego…
+[Predicate(references="3")]
+[Character(name="char_2013_cerber_1")]
+[name="Ceobe"]  Uuuh, che male alla testa, Dottore.
+[name="Ceobe"]  Perché mi hai dato una botta in testa all'improvviso…
+[Predicate(references="1;2;3")]
+[Character(name="char_187_ccheal_1", name2="char_2013_cerber_1",focus=1)]
+[name="Gavial"]  Almeno sembra che sia tornata in sé.
+[name="Gavial"]  Kay, ti ricordi come sei arrivata qui?
+[Character(name="char_187_ccheal_1", name2="char_2013_cerber_1",focus=2)]
+[name="Ceobe"]  …Mmh, non mi ricordo!
+[Character(name="char_187_ccheal_1", name2="char_2013_cerber_1",focus=1)]
+[name="Gavial"]  Va bene.
+[name="Gavial"]  Su, sdraiati, che ti controllo e vedo se hai qualche altro problema. E la prossima volta non scappare.
+[Character(name="char_187_ccheal_1", name2="char_2013_cerber_1",focus=2)]
+[name="Ceobe"]  Va bene~ Eh, ma dove siamo?
+[Character(name="char_187_ccheal_1", name2="char_2013_cerber_1",focus=1)]
+[name="Gavial"]  Siamo… tsk, non so come spiegartelo. Comunque, tu stai sdraiata e basta!
+[Character(name="char_187_ccheal_1", name2="char_2013_cerber_1",focus=2)]
+[name="Ceobe"]  Ooh…
+[Dialog]
+[Character]
+[stopmusic(fadetime=2)]
+[Character(name="char_416_zumama_1#2", fadetime=1,block=true)]
+[delay(time=1)]
+[name="Eunectes"]  Gavial, che diavolo stai combinando?
+[Character(name="char_187_ccheal_1#2", name2="char_416_zumama_1#2", focus=1)]
+[name="Gavial"]  Tsk, spiegartelo è una seccatura. Comunque aspetta un attimo.
+[Character(name="char_187_ccheal_1#2", name2="char_416_zumama_1#2", focus=2)]
+[name="Eunectes"]  …
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_village_2",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+Dieci minuti dopo
+[Character(name="char_187_ccheal_1", name2="char_2013_cerber_1",focus=1)]
+[name="Gavial"]  Fatto, niente di grave. Vai a stare vicino al Dottore e non scappare, eh? Se scappi ancora, niente biscotti al miele.
+[Character(name="char_187_ccheal_1", name2="char_2013_cerber_1",focus=2)]
+[name="Ceobe"]  Oh! Biscotti al miele!
+[Dialog]
+[Character]
+[PlaySound(key="$rungeneral", volume=0.6)]
+[playMusic(intro="$nervous_intro", key="$nervous_loop", volume=0.4)]
+[Character(name="char_416_zumama_1",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Eunectes"]  Hai finito?
+[Character(name="char_187_ccheal_1", name2="char_416_zumama_1", focus=1)]
+[name="Gavial"]  Ho finito.
+[Character(name="char_187_ccheal_1", name2="char_416_zumama_1", focus=2)]
+[name="Eunectes"]  Allora, Gavial, che diavolo stai combinando?
+[Character(name="char_187_ccheal_1", name2="char_416_zumama_1", focus=1)]
+[name="Gavial"]  Uff, è un po' complicato da spiegare. Comunque, sono venuta a cercare te.
+[Character(name="char_187_ccheal_1", name2="char_416_zumama_1", focus=2)]
+[name="Eunectes"]  Il motore non te lo restituisco.
+[Character(name="char_187_ccheal_1#4", name2="char_416_zumama_1", focus=1)]
+[name="Gavial"]  C'è anche la questione del motore, ma ti cercavo per un'altra cosa.
+[Character(name="char_187_ccheal_1#4", name2="char_416_zumama_1", focus=2)]
+[name="Eunectes"]  Un'altra cosa?
+[Character(name="char_187_ccheal_1#4", name2="char_416_zumama_1", focus=1)]
+[name="Gavial"]  Hai mandato i tuoi a scavare il ferro?
+[Character(name="char_187_ccheal_1#4", name2="char_416_zumama_1", focus=2)]
+[name="Eunectes"]  Sì.
+[Character(name="char_187_ccheal_1#4", name2="char_416_zumama_1", focus=1)]
+[name="Gavial"]  …Tsk.
+[Dialog]
+[Character]
+[PlaySound(key="$fightgeneral")] 
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[PlaySound(key="$fightgeneral")] 
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[PlaySound(key="$fightgeneral")] 
+[CameraShake(duration=0.2, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[PlaySound(key="$fightgeneral")] 
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Character(name="char_187_ccheal_1#4", name2="char_416_zumama_1#2", focus=2)]
+[name="Eunectes"]  Gavial, non pensavo che fossi una che non sa perdere.
+[name="Eunectes"]  Non hai mandato giù la sconfitta contro il Bruttone?
+[Character(name="char_187_ccheal_1#4", name2="char_416_zumama_1#2", focus=1)]
+[name="Gavial"]  No, quell'affare che chiami Bruttone è davvero niente male: la sconfitta l'ho accettata senza riserve.
+[name="Gavial"]  Ma se, pur di estrarre minerale, sei disposta a far prendere l'oripatia ai tuoi, allora come medico devo fermarti.
+[Character(name="char_187_ccheal_1#4", name2="char_416_zumama_1", focus=2)]
+[name="Eunectes"]  Mh? Oripatia? Ah, parli del mal di pietra.
+[name="Eunectes"]  Non l'ho fatto.
+[Character(name="char_187_ccheal_1#2", name2="char_416_zumama_1", focus=1)]
+[name="Gavial"]  Eh?
+[Character(name="char_187_ccheal_1#2", name2="char_416_zumama_1", focus=2)]
+[name="Eunectes"]  Gli ho detto un sacco di volte di non avvicinarsi alle parti più profonde della miniera.
+[Character(name="char_187_ccheal_1#4", name2="char_416_zumama_1", focus=1)]
+[name="Gavial"]  Eppure uno dei tuoi si è preso l'oripatia!
+[Character(name="char_187_ccheal_1#4", name2="char_416_zumama_1", focus=2)]
+[name="Eunectes"]  C'è sempre qualcuno che non ubbidisce e ci va lo stesso, questo non posso impedirlo. Dico bene, Yogi?
+[Character(name="avg_npc_070", name2="char_416_zumama_1", focus=1)]
+[name="Yogi"]  Sì. Mio fratello voleva estrarre più minerale per la Gran Capo, per questo ha rischiato andando nel profondo della miniera.
+[Character(name="char_187_ccheal_1#2", name2="avg_npc_070", focus=1)]
+[name="Gavial"]  Eh? E dirlo prima, no?!
+[Character(name="char_187_ccheal_1#2", name2="avg_npc_070", focus=2)]
+[name="Yogi"]  Tu non me l'hai chiesto.
+[stopmusic(fadetime=2)]
+[Character(name="char_187_ccheal_1#2", name2="avg_npc_070", focus=1)]
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Gavial"]  Una cosa così importante…!
+[Decision(options="L'hai detto tu: qui l'oripatia non la prende sul serio nessuno.;……;In effetti non gliel'hai chiesto.",values="1;2;3")]
+[Predicate(references="1")]
+[Character(name="char_187_ccheal_1#2")]
+[name="Gavial"]  Tsk, va bene.
+[Predicate(references="2")]
+[Character(name="char_187_ccheal_1#2")]
+[name="Gavial"]  Dottore, non dirmi che davvero non gliel'ho chiesto?!
+[Predicate(references="3")]
+[Character(name="char_187_ccheal_1#2")]
+[name="Gavial"]  Tsk, Dottore, pure tu mi remi contro!
+[Predicate(references="1;2;3")]
+[Character(name="char_416_zumama_1")]
+[name="Eunectes"]  E poi…
+[Character(name="char_187_ccheal_1#2")]
+[name="Gavial"]  Ehi, perché ti spogli all'improvviso?
+[name="Gavial"]  Mh?! Il tuo corpo…
+[Character(name="char_187_ccheal_1#2", name2="char_416_zumama_1", focus=2)]
+[name="Eunectes"]  Fin da piccola ho sempre scorrazzato per la miniera, è normale che mi sia presa il mal di pietra.
+[name="Eunectes"]  Ma posso anche dire che nessuno sa meglio di me dove si trovano, nella miniera, le pietre che fanno ammalare.
+[Character(name="char_187_ccheal_1#3", name2="char_416_zumama_1", focus=1)]
+[name="Gavial"]  …
+[name="Gavial"]  Ah, ecco.
+[name="Gavial"]  Va bene, allora ti ho accusata ingiustamente. Scusami, eh, Zumama.
+[Character(name="char_187_ccheal_1#3", name2="char_416_zumama_1#5", focus=2)]
+[name="Eunectes"]  Non fa niente.
+[Character(name="char_337_utage_summer_1#3")]
+[name="Utage"]  Eh, avete già fatto pace così?!
+[name="Utage"]  Di solito in questi casi non si dovrebbe tenere duro tutti e due e poi darsele per trecento round?
+[Character(name="char_337_utage_summer_1#3", name2="char_201_moeshd_summer", focus=2)]
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Croissant"]  Non sperare in queste cose, dai!
+[Decision(options="Gavial non è il tipo.;……;Peccato.",values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Character(name="char_187_ccheal_1", name2="char_416_zumama_1", focus=1)]
+[name="Gavial"]  Allora parliamo dell'altra faccenda.
+[name="Gavial"]  Il nostro motore ce l'hai tu, giusto?
+[Character(name="char_187_ccheal_1", name2="char_416_zumama_1", focus=2)]
+[name="Eunectes"]  Sì.
+[Character(name="char_187_ccheal_1", name2="char_416_zumama_1", focus=1)]
+[name="Gavial"]  Ce lo puoi restituire? Altrimenti non riusciamo a tornare a casa.
+[Character(name="char_187_ccheal_1", name2="char_416_zumama_1", focus=2)]
+[name="Eunectes"]  No.
+[name="Eunectes"]  Se vuoi tornare a casa, posso farti accompagnare da qualcuno.
+[Character(name="char_187_ccheal_1", name2="char_416_zumama_1", focus=1)]
+[name="Gavial"]  Non se ne parla, Kal'tsit si arrabbierebbe.
+[name="Gavial"]  Proprio non si può, in nessun modo?
+[Character(name="char_187_ccheal_1", name2="char_416_zumama_1", focus=2)]
+[name="Eunectes"]  In nessun modo.
+[Character(name="char_337_utage_summer_1#3")]
+[name="Utage"]  Oh, a quanto pare si combatte comunque.
+[Character(name="char_187_ccheal_1", name2="char_416_zumama_1", focus=1)]
+[name="Gavial"]  A quanto pare si passa alle mani.
+[Character(name="char_187_ccheal_1", name2="char_416_zumama_1", focus=2)]
+[name="Eunectes"]  Era la mia intenzione fin dall'inizio.
+[playMusic(intro="$exciting_intro", key="$exciting_loop", volume=0.4)]
+[Dialog]
+[playsound(key="$smallearthquake", volume=0.6)]
+[CameraShake(duration=2, xstrength=4, ystrength=4, vibrato=20, randomness=30, fadeout=true)]
+[delay(time=1)]
+[CameraShake(duration=0.5, xstrength=4, ystrength=10, vibrato=20, randomness=30, fadeout=true)]
+[delay(time=0.5)]
+[CameraShake(duration=0.5, xstrength=4, ystrength=10, vibrato=20, randomness=30, fadeout=true)]
+[delay(time=0.5)]
+[CameraShake(duration=0.5, xstrength=4, ystrength=10, vibrato=20, randomness=30, fadeout=true)]
+[delay(time=0.5)]
+[Character(name="char_187_ccheal_1#3")]
+[name="Gavial"]  Eh, dobbiamo batterci con questo affare? Divertente!
+[Character]
+[name="Gran Sacerdote"]  Ehilà, salve a tutti!
+[Character(name="char_416_zumama_1#6")]
+[name="Eunectes"]  …Gran Sacerdote, perché hai già tirato fuori il Bruttone?
+[Character]
+[name="Gran Sacerdote"]  Cosa? Non dobbiamo combattere contro Gavial? Non serve? Se non serve lo riporto dentro, devo ancora collaudare il motore.
+[Character(name="char_416_zumama_1")]
+[name="Eunectes"]  …Serve, ma non adesso. Ho ancora delle cose da dire.
+[Character]
+[name="Gran Sacerdote"]  Oh, va bene, allora parla pure. Quando c'è da combattere chiamami!
+[Character(name="char_416_zumama_1")]
+[name="Eunectes"]  Sì.
+[Character(name="char_187_ccheal_1#3", name2="char_416_zumama_1", focus=1)]
+[name="Gavial"]  Ehi, prima avete parlato del motore?
+[Character(name="char_187_ccheal_1#3", name2="char_416_zumama_1", focus=2)]
+[name="Eunectes"]  Esatto. Il tuo motore adesso è montato sul Bruttone. Se lo vuoi, prenditelo con la forza.
+[Character(name="char_187_ccheal_1#5", name2="char_416_zumama_1", focus=1)]
+[name="Gavial"]  Eh, allora fatti sotto!
+[Character(name="char_416_zumama_1#2")]
+[name="Eunectes"]  Seguimi, ce la vediamo in piazza.
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Dialog]
+[Character]
+[Image]

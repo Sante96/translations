@@ -1,0 +1,209 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_temple_1",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[playMusic(intro="$bat_Imfxingback_intro", key="$bat_Imfxingback_loop", volume=0.4)]
+[PlaySound(key="$fightgeneral")] 
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[name="Teppista Archosauria A"]  Gah…
+[name="Teppista Archosauria B"]  T-troppo forte…
+[Character(name="avg_npc_071")]
+[name="Uda"]  Sei brava, te lo concedo!
+[Character(name="avg_npc_070")]
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[name="Aruna"]  Eunectes, non montarti la testa!
+[name="Aruna"]  Ragazzi, all'attacco!
+[Character]
+[Dialog]
+[Character(name="char_416_zumama_1#2")]
+[name="Eunectes"]  …
+[Character(name="char_411_tomimi_1")]
+[name="Tomimi"]  Mmh, Zumama è proprio fortissima, come c'era da aspettarsi.
+[name="Tomimi"]  Anche se è da sola, un Archosauria qualunque non è alla sua altezza, proprio come succede con Gavial.
+[name="Tomimi"]  Però…
+[Decision(options="Sembri conoscerla bene.;……;Che ragazza fichissima.",values="1;2;3")]
+[Predicate(references="1")]
+[Character(name="char_411_tomimi_1#2")]
+[name="Tomimi"]  Sì, Zumama e Gavial sono sempre state le due più forti di queste parti.
+[name="Tomimi"]  Ma per quanto ne so, Zumama non ha mai battuto Gavial!
+[Predicate(references="2")]
+[Character(name="char_411_tomimi_1#2")]
+[name="Tomimi"]  Dottore, là fuori gente così forte dev'essere rarissima!
+[name="Tomimi"]  Ma Gavial è ancora più forte!
+[Predicate(references="3")]
+[Character(name="char_411_tomimi_1#2")]
+[name="Tomimi"]  Mmh, anche se è vero che Zumama è fichissima.
+[name="Tomimi"]  Ma Gavial lo è ancora di più!
+[Predicate(references="1;2;3")]
+[Character(name="char_411_tomimi_1#2")]
+[name="Tomimi"]  Vero, Gavial?
+[name="Tomimi"]  Eh, dov'è Gavial?
+[Character(name="avg_npc_071", name2="avg_npc_070", focus=1)]
+[name="Archosauria A"]  Ehi, guardate, quella è…!
+[Character(name="avg_npc_071", name2="avg_npc_070", focus=2)]
+[name="Archosauria B"]  L'ho vista prima, mentre venivo qui: è—
+[Character(name="avg_npc_070", name2="avg_npc_072", focus=2)]
+[name="Archosauria C"]  È tornata davvero!
+[Character(name="char_416_zumama_1")]
+[name="Eunectes"]  Tu sei—
+[Dialog]
+[Character]
+[PlaySound(key="$livecrowd", volume=0.2, loop=false, channel="people")]
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Tutti"]  Gavial!
+[Character(name="char_411_tomimi_1")]
+[name="Tomimi"]  Uaaaah, Gavial è salita dritta sul palco!
+[Character]
+[Dialog]
+[PlaySound(key="$d_gen_walk_n", volume=0.6)]
+[Character(name="char_187_ccheal_1#3",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Gavial"]  Quanto tempo, Zumama!
+[name="Gavial"]  Anzi, adesso dovrei chiamarti capotribù Eunectes, giusto?
+[Character(name="char_187_ccheal_1#3", name2="char_416_zumama_1#2", focus=2)]
+[name="Eunectes"]  Sei tornata davvero, Gavial.
+[Character(name="char_187_ccheal_1#3", name2="char_416_zumama_1#2", focus=1)]
+[name="Gavial"]  Già, me l'ha chiesto Tomimi.
+[name="Gavial"]  Mh? Aspetta, parli anche tu la lingua di Sargon?
+[Character(name="char_187_ccheal_1#3", name2="char_416_zumama_1#2", focus=2)]
+[name="Eunectes"]  …Visto che la parli anche tu, allora è davvero la lingua del mondo di fuori.
+[name="Eunectes"]  L'ho studiata a lungo.
+[name="Eunectes"]  …Pensavo che non saresti più tornata.
+[Character(name="char_187_ccheal_1#3", name2="char_416_zumama_1#2", focus=1)]
+[name="Gavial"]  Tornerò. Non adesso, ma un giorno tornerò. Questa è casa mia.
+[Character(name="char_187_ccheal_1#3", name2="char_416_zumama_1#2", focus=2)]
+[name="Eunectes"]  …Vuoi diventare Gran Capo?
+[Character(name="char_187_ccheal_1#3", name2="char_416_zumama_1#2", focus=1)]
+[name="Gavial"]  No, in realtà dovevo solo parlarti di una cosa: potevo anche aspettare la fine degli scontri.
+[name="Gavial"]  Ma sei diventata così forte… come faccio a trattenermi!
+[Dialog]
+[Character(name="char_187_ccheal_1#3")]
+[PlaySound(key="$fightgeneral")] 
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[PlaySound(key="$fightgeneral")] 
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Character(name="char_416_zumama_1#2")]
+[PlaySound(key="$fightgeneral")] 
+[CameraShake(duration=0.2, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[PlaySound(key="$fightgeneral")] 
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[delay(time=1)]
+[Character(name="char_187_ccheal_1", name2="char_416_zumama_1", focus=2)]
+[name="Eunectes"]  Sei diventata davvero un medico?
+[Character(name="char_187_ccheal_1", name2="char_416_zumama_1", focus=1)]
+[name="Gavial"]  Già.
+[name="Gavial"]  Eh, là fuori sono un medico piuttosto famoso!
+[Character(name="char_187_ccheal_1", name2="char_416_zumama_1", focus=2)]
+[name="Eunectes"]  Che sorpresa.
+[Character(name="char_187_ccheal_1", name2="char_416_zumama_1", focus=1)]
+[name="Gavial"]  E tu? L'ultima volta non hai partecipato perché armeggiavi con le tue cose, no? Hai finalmente finito?
+[Character(name="char_187_ccheal_1", name2="char_416_zumama_1#3", focus=2)]
+[name="Eunectes"]  …Sì.
+[name="Eunectes"]  Lo vedrai fra poco.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_temple_1",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="char_411_tomimi_1#4")]
+[name="Tomimi"]  Uuuh, Gavial non aveva detto che non sarebbe scesa in campo…
+[Decision(options="Gavial ti ha sorpresa?;……;Questa è Gavial.",values="1;2;3")]
+[Predicate(references="1")]
+[Character(name="char_411_tomimi_1#2")]
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Tomimi"]  Eh? N-no, non è vero! È s-solo che…
+[Predicate(references="2")]
+[Character(name="char_411_tomimi_1#2")]
+[name="Tomimi"]  Anche il Dottore non riesce a staccarle gli occhi di dosso…
+[name="Tomimi"]  Uuh, è vero che è fichissima, però…
+[Predicate(references="3")]
+[Character(name="char_411_tomimi_1#4")]
+[name="Tomimi"]  Uuh, detto così, non ha torto.
+[Predicate(references="1;2;3")]
+[Dialog]
+[Character]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[Blocker(a=0, fadetime=1.5, block=false)]
+[CameraShake(duration=0.5, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[PlaySound(key="$fightgeneral")] 
+[CameraShake(duration=0.5, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[PlaySound(key="$fightgeneral")] 
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[PlaySound(key="$livecrowd", volume=0.7, loop=false, channel="people")]
+[Character(name="char_416_zumama_1#2",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Eunectes"]  …Sei ancora così forte, Gavial.
+[Character(name="char_187_ccheal_1", name2="char_416_zumama_1#2", focus=1)]
+[name="Gavial"]  Ehi, nemmeno tu scherzi, Zumama!
+[Character(name="char_187_ccheal_1", name2="char_416_zumama_1", focus=2)]
+[name="Eunectes"]  Però ti affidi troppo ai tuoi pugni.
+[Character(name="char_187_ccheal_1#2", name2="char_416_zumama_1", focus=1)]
+[name="Gavial"]  Eh?
+[Character(name="char_187_ccheal_1#2", name2="char_416_zumama_1", focus=2)]
+[name="Eunectes"]  I tuoi pugni ti permettono di fare molte cose, perciò non pensi mai di usare qualcos'altro.
+[name="Eunectes"]  È il tuo limite. Ed è anche il limite di tutti noi.
+[Character(name="char_187_ccheal_1#4", name2="char_416_zumama_1", focus=1)]
+[name="Gavial"]  Ma di che stai parlando?
+[stopmusic(fadetime=2)]
+[Character(name="char_416_zumama_1#2")]
+[name="Eunectes"]  Sto dicendo che è ora di cambiare.
+[Dialog]
+[Character]
+[playsound(key="$smallearthquake", volume=0.6)]
+[CameraShake(duration=2, xstrength=4, ystrength=4, vibrato=20, randomness=30, fadeout=true)]
+Al ritmo cadenzato di un “Oh, issa! Oh, issa!”, qualcosa di enorme sembra avvicinarsi al tempio attraverso la foresta.
+“Cammina” lento ma saldo: ancora non lo si vede per intero, eppure dà già la sensazione che nulla possa resistergli.
+[CameraShake(duration=0.5, xstrength=4, ystrength=10, vibrato=20, randomness=30, fadeout=true)]
+[delay(time=0.5)]
+[CameraShake(duration=0.5, xstrength=4, ystrength=10, vibrato=20, randomness=30, fadeout=true)]
+[delay(time=0.5)]
+[CameraShake(duration=0.5, xstrength=4, ystrength=10, vibrato=20, randomness=30, fadeout=true)]
+[delay(time=0.5)]
+[Character(name="char_416_zumama_1#2")]
+[name="Eunectes"]  Sei davvero forte, Gavial.
+[name="Eunectes"]  All'inizio volevo usarlo dopo essere diventata Gran Capo.
+[name="Eunectes"]  Ora, invece, devo usarlo contro di te.
+[name="Eunectes"]  Ma il risultato non cambia.
+[name="Eunectes"]  Cambierà questo posto.
+[Character(name="char_187_ccheal_1#3")]
+[name="Gavial"]  Non so di cosa parli, ma io non vado giù così facilmente!
+[Character(name="char_416_zumama_1#2")]
+[name="Eunectes"]  No, andrai giù facilmente.
+[name="Eunectes"]  …Gran Sacerdote, mira, fuoco!
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Image(image="ac12_4",xScale=1.05, yScale=1.05,screenadapt="coverall")]
+[playMusic(intro="$bat_ironguy_intro", key="$bat_ironguy_loop", volume=0.4)]
+[Blocker(a=0, fadetime=2, block=false)]
+[name="Gavial"]  Cosa? Quello è…?!
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Image]
+[Blocker(a=0, fadetime=1, block=false)]
+[CameraShake(duration=1, xstrength=8, ystrength=6, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$d_sp_ballista")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.25, block=true)]
+[CameraShake(duration=3, xstrength=8, ystrength=6, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=1, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$d_sp_ballista")]
+[Background(image="bg_temple_2",fadetime=1,screenadapt="coverall")]
+[Blocker(a=1, r=0.95, g=0.95, b=0.95, fadetime=0.3, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[Character(name="char_416_zumama_1#2",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Eunectes"]  Visto? Te l'avevo detto, Gavial.
+[name="Eunectes"]  Ma usarlo contro di te non era il mio vero scopo.
+[name="Eunectes"]  Con i pugni non c'è futuro, Gavial.
+[name="Eunectes"]  D'ora in poi, è l'era delle macchine.
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Dialog]
+[Character]
+[Image]

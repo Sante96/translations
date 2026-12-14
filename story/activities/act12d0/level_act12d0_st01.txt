@@ -1,0 +1,323 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_temple_2",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[playMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.4)]
+[Character(name="char_187_ccheal_1#2",fadetime=1,block=true)]
+[delay(time=2)]
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Gavial"]  Ssh, ahi… fa un po' male…
+[Character(name="char_187_ccheal_1#2", name2="char_411_tomimi_1#2", focus=2)]
+[CameraShake(duration=0.6, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Tomimi"]  Gavial, finalmente ti sei svegliata! Stai bene?!
+[Character(name="char_187_ccheal_1#2", name2="char_411_tomimi_1#2", focus=1)]
+[name="Gavial"]  Sì, sì, sto bene, è solo un graffio.
+[name="Gavial"]  Piuttosto, quell'affare è la macchina su cui Zumama armeggiava da tutto questo tempo?
+[Character(name="char_187_ccheal_1#2", name2="char_411_tomimi_1", focus=2)]
+[name="Tomimi"]  Sì, pare che si chiami “Coso Enorme e Brutto”. Che rabbia, come ha potuto…
+[Character(name="char_187_ccheal_1#5", name2="char_411_tomimi_1", focus=1)]
+[name="Gavial"]  Ma è fichissimo!
+[Character(name="char_187_ccheal_1#5", name2="char_411_tomimi_1", focus=2)]
+[name="Tomimi"]  Come ha potuto ridurti… eh? Come?
+[name="Tomimi"]  Ma, ma quel bestione ti ha messa al tappeto, Gavial…
+[Character(name="char_187_ccheal_1#3", name2="char_411_tomimi_1", focus=1)]
+[name="Gavial"]  Però è davvero forte, eh. Anche se l'ho visto solo di sfuggita prima di svenire.
+[Character(name="char_187_ccheal_1#3", name2="char_411_tomimi_1", focus=2)]
+[name="Tomimi"]  Mmh, in effetti…
+[Character(name="char_187_ccheal_1#3", name2="char_411_tomimi_1", focus=1)]
+[name="Gavial"]  Comunque, non avrei mai pensato che riuscisse davvero a costruire una cosa del genere.
+[name="Gavial"]  Anche Closure ogni tanto tira fuori qualche aggeggio strambo, ma questo di Zumama lascerebbe a bocca aperta perfino lei, ahah.
+[Character(name="char_187_ccheal_1#3", name2="char_411_tomimi_1", focus=2)]
+[name="Tomimi"]  Eh? A Rhodes Island ci sono tante cose del genere?
+[Decision(options="Sì.;……;Nessuna così brutta.",values="1;2;3")]
+[Predicate(references="1")]
+[Character(name="char_411_tomimi_1")]
+[name="Tomimi"]  Uaaah, Rhodes Island fa paura…
+[Predicate(references="2")]
+[Character(name="char_187_ccheal_1")]
+[name="Gavial"]  Ahah, Rhodes Island è un posto che va oltre tutto quello che la tua testolina può immaginare.
+[Predicate(references="3")]
+[Character(name="char_187_ccheal_1")]
+[name="Gavial"]  Ahah, a pensarci è proprio vero: se Closure vedesse quella macchina, uscirebbe di testa.
+[Predicate(references="1;2;3")]
+[Character(name="char_187_ccheal_1#2", name2="char_411_tomimi_1", focus=1)]
+[name="Gavial"]  Mh? Perché il tempio è crollato?
+[Character(name="char_187_ccheal_1#2", name2="char_411_tomimi_1", focus=2)]
+[name="Tomimi"]  L'ha buttato giù quel mostro a cannonate.
+[Character(name="char_187_ccheal_1#2", name2="char_411_tomimi_1", focus=1)]
+[name="Gavial"]  Ah, quindi la cerimonia è già finita?
+[Character(name="char_187_ccheal_1#2", name2="char_411_tomimi_1", focus=2)]
+[name="Tomimi"]  Sì.
+[Character(name="char_187_ccheal_1#2", name2="char_411_tomimi_1", focus=1)]
+[name="Gavial"]  Vuol dire che adesso la Gran Capo è Zumama?
+[Character(name="char_187_ccheal_1#2", name2="char_411_tomimi_1", focus=2)]
+[name="Tomimi"]  Sì…
+[name="Tomimi"]  All'inizio erano tutti sotto shock, però…
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_temple_2",screenadapt="coverall")]
+[Blocker(a=0, fadetime=2, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="char_416_zumama_1")]
+[name="Eunectes"]  Perché ho distrutto il tempio? È semplice.
+[name="Eunectes"]  Voglio farvi capire che questa tradizione deve finire.
+[name="Eunectes"]  Con i pugni si possono battere dieci persone. Una come Gavial forse ne batte cento. Ma se sono di più?
+[name="Eunectes"]  Neanche Gavial ce la farebbe.
+[name="Eunectes"]  Ecco il limite di chi conta solo sui pugni.
+[name="Eunectes"]  Gli strumenti, invece, sono un'altra cosa. Questo “Coso Enorme e Brutto” costruito dalla nostra tribù ha battuto Gavial senza fatica, e senza fatica ha fatto crollare il tempio.
+[name="Eunectes"]  Ecco la forza degli strumenti.
+[name="Eunectes"]  E con gli strumenti potete diventare forti così anche voi!
+[name="Eunectes"]  Perciò, da oggi, comincia l'era delle macchine!
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_temple_2",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1", focus=2)]
+[name="Tomimi"]  Li ha convinti tutti, e così…
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1", focus=1)]
+[name="Gavial"]  E così è diventata lei la Gran Capo. Uff, stavolta ho perso proprio.
+[Decision(options="Non ti brucia?;……;Mi raccomando, non fare la cattiva perdente, Gavial.",values="1;2;3")]
+[Predicate(references="1")]
+[Character(name="char_187_ccheal_1")]
+[name="Gavial"]  Mh? No, una sconfitta è una sconfitta.
+[Predicate(references="2")]
+[Character(name="char_187_ccheal_1")]
+[name="Gavial"]  Ehi, Dottore, non serve che cerchi parole per consolarmi: non ci sto male, davvero.
+[Predicate(references="3")]
+[Character(name="char_187_ccheal_1")]
+[name="Gavial"]  Hmph, ovvio. Per chi mi hai presa?
+[Predicate(references="1;2;3")]
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1", focus=1)]
+[name="Gavial"]  Ah, però, Tomimi, scusami: col casino che ho combinato, è finito tutto prima ancora che toccasse a te.
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1", focus=2)]
+[name="Tomimi"]  …Non fa niente. Anche se fossi salita io per prima, credo che sarebbe finita allo stesso modo.
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1", focus=1)]
+[name="Gavial"]  Be', su questo hai ragione.
+[Character(name="char_187_ccheal_1")]
+[name="Gavial"]  Allora, Dottore, adesso che facciamo?
+[Decision(options="Cerchiamo il motore e gli altri.;……;Facciamo i turisti?",values="1;2;3")]
+[Predicate(references="1")]
+[Character(name="char_187_ccheal_1")]
+[name="Gavial"]  Ah, giusto: comunque vada, senza il motore non torniamo a casa.
+[name="Gavial"]  E poi, a proposito, alla cerimonia non s'è fatto vedere nessuno dei nostri. Non si saranno mica persi?
+[Predicate(references="2")]
+[Character(name="char_187_ccheal_1")]
+[name="Gavial"]  Non ci hai ancora pensato neanche tu, Dottore? Nessun problema, pensaci con calma: le vacanze non sono mica finite.
+[Predicate(references="3")]
+[Character(name="char_187_ccheal_1")]
+[name="Gavial"]  Ahah, è proprio questo che mi piace di te, Dottore! Allora cerchiamo il motore e gli altri, e intanto facciamo un po' i turisti!
+[Predicate(references="1;2;3")]
+[Character(name="char_411_tomimi_1")]
+[name="Tomimi"]  Ehm, ecco…
+[Character(name="char_187_ccheal_1")]
+[name="Gavial"]  Mh? Quei due laggiù…
+[Character(name="avg_npc_070", name2="avg_npc_071", focus=1)]
+[name="Archosauria A"]  Ehi, fratello, stai bene?!
+[Character(name="avg_npc_070", name2="avg_npc_071", focus=2)]
+[name="Archosauria B"]  Sto bene, è solo che mi sento un po'…
+[Character(name="avg_npc_070", name2="avg_npc_071", focus=1)]
+[name="Archosauria A"]  Fratello! Fratello!
+[name="Archosauria A"]  Uno sciamano! C'è uno sciamano qui?!
+[Character(name="char_187_ccheal_1")]
+[name="Gavial"]  Ehi, fammi dare un'occhiata.
+[Character(name="char_187_ccheal_1", name2="avg_npc_070", focus=2)]
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Archosauria A"]  Gavial? Non eri morta?
+[Character(name="char_187_ccheal_1#2", name2="avg_npc_070", focus=1)]
+[name="Gavial"]  Non muoio mica così facilmente.
+[name="Gavial"]  Basta chiacchiere: stendi tuo fratello a terra e fammelo visitare.
+[Character(name="char_187_ccheal_1#2", name2="char_411_tomimi_1", focus=1)]
+[name="Gavial"]  Tomimi, portami la mia borsa medica.
+[Character(name="char_187_ccheal_1#2", name2="char_411_tomimi_1#2", focus=2)]
+[name="Tomimi"]  Ah, sì, sì!
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_temple_2",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="char_187_ccheal_1", name2="avg_npc_070", focus=2)]
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Archosauria A"]  Mio fratello se la caverà?!
+[Character(name="char_187_ccheal_1#2", name2="avg_npc_070", focus=1)]
+[name="Gavial"]  Non è morto, ma non è messo bene.
+[Character(name="char_187_ccheal_1#4")]
+[name="Gavial"]  Respiro corto, espettorato schiumoso con tracce di sangue… Mh? Cristalli di Originium sulla pelle?!
+[name="Gavial"]  …Dottore, a una prima diagnosi direi che è un'insufficienza cardiaca causata dall'oripatia.
+[Character(name="char_187_ccheal_1#4", name2="avg_npc_070", focus=2)]
+[name="Archosauria A"]  Cosa?
+[Character(name="char_187_ccheal_1#2", name2="avg_npc_070", focus=1)]
+[name="Gavial"]  È il mal di pietra. I sintomi non sono ancora gravi e nella borsa ho dei farmaci d'emergenza, ma va curato subito.
+[name="Gavial"]  Tiratelo su, non deve stare sdraiato. Intanto gli do un po' d'ossigeno.
+[Character(name="char_187_ccheal_1#2", name2="avg_npc_070", focus=2)]
+[name="Archosauria A"]  Anche questo è colpa del mal di pietra? Tsk, gliel'avevo detto a mio fratello, di non strafare.
+[Character(name="char_187_ccheal_1#4", name2="avg_npc_070", focus=1)]
+[name="Gavial"]  …
+[name="Gavial"]  Ehi, come ti chiami?
+[Character(name="char_187_ccheal_1#4", name2="avg_npc_070", focus=2)]
+[name="Archosauria A"]  Mi chiamo Yogi, e lui è mio fratello Yota.
+[Character(name="char_187_ccheal_1#2", name2="avg_npc_070", focus=1)]
+[name="Gavial"]  Di che tribù sei?
+[Character(name="char_187_ccheal_1#2", name2="avg_npc_070", focus=2)]
+[name="Yogi"]  Della tribù di Eunectes.
+[Character(name="char_187_ccheal_1#4")]
+[name="Gavial"]  …
+[Character(name="char_187_ccheal_1#4", name2="char_411_tomimi_1#4", focus=2)]
+[name="Tomimi"]  Gavial, che ti prende? Hai una faccia che fa paura.
+[Character(name="char_187_ccheal_1#4", name2="char_411_tomimi_1#4", focus=1)]
+[name="Gavial"]  Zitta un attimo.
+[Character(name="char_187_ccheal_1#4", name2="avg_npc_070", focus=1)]
+[name="Gavial"]  Ti faccio un'altra domanda: per costruire il suo mostro d'acciaio, Zumama vi ha mandati a scavare nelle miniere?
+[Character(name="char_187_ccheal_1#4", name2="avg_npc_070", focus=2)]
+[name="Yogi"]  Sì, perché?
+[Character(name="char_187_ccheal_1#4")]
+[name="Gavial"]  …
+[name="Gavial"]  Scusami, Dottore, ma a quanto pare, costi quel che costi, devo andare a fare una visitina a Zumama.
+[Decision(options="Per via del “mal di pietra”?;……;Pare che il giro turistico debba aspettare.",values="1;2;3")]
+[Predicate(references="1")]
+[Character(name="char_187_ccheal_1#2")]
+[name="Gavial"]  Sei proprio il Dottore: hai capito al volo a cosa stavo pensando.
+[Predicate(references="2")]
+[Character(name="char_187_ccheal_1#2")]
+[name="Gavial"]  Con quel cervello che ti ritrovi, Dottore, ci avrai già pensato anche tu.
+[Predicate(references="3")]
+[Character(name="char_187_ccheal_1#4")]
+[name="Gavial"]  Scusami, Dottore, ma questa cosa devo farla per forza.
+[Predicate(references="1;2;3")]
+[Character(name="char_187_ccheal_1#4")]
+[name="Gavial"]  Dottore, qui non abbiamo quasi nessun contatto col mondo esterno: per te e per gli altri operatori dev'essere un posto molto arretrato.
+[name="Gavial"]  Però anche un posto così ha i suoi lati buoni. L'hai sentito anche tu: qui l'oripatia è solo una malattia come un'altra, che chiamano “mal di pietra”.
+[name="Gavial"]  Ogni tanto qualcuno se la prende, e c'è anche chi ne muore. Ma per noi non ha niente di speciale, perché di qualsiasi malattia si può morire.
+[name="Gavial"]  Chi ha l'oripatia lo si accudisce come qualunque altro malato, e l'unica cosa che si sa di questa malattia è che andando nelle miniere la si può prendere.
+[name="Gavial"]  Per questo, già da tantissimo tempo, nelle miniere non ci va quasi più nessuno.
+[Decision(options="E la tua oripatia…", values="1")]
+[Predicate(references="1")]
+[Character(name="char_411_tomimi_1#5")]
+[name="Tomimi"]  Gavial si è ammalata per salvare me.
+[Character(name="char_187_ccheal_1#4", name2="char_411_tomimi_1#5", focus=1)]
+[name="Gavial"]  Già. Quando questa ragazzina di Tomimi era ancora piccola, una volta si è infilata giù nel profondo della miniera. Io sono andata a salvarla e, quando sono tornata, mi ero ammalata.
+[name="Gavial"]  Per fortuna lei non l'ha presa.
+[Character(name="char_187_ccheal_1#4", name2="char_411_tomimi_1#5", focus=2)]
+[name="Tomimi"]  Magari l'avessi presa io al posto di Gavial…
+[Character(name="char_187_ccheal_1#2", name2="char_411_tomimi_1#5", focus=1)]
+[name="Gavial"]  Non dirlo neanche per scherzo. Ammalarsi è brutto per chiunque: se ti ammali, vuol dire solo che hai avuto sfortuna.
+[Character(name="char_187_ccheal_1#2", name2="char_411_tomimi_1#6", focus=2)]
+[name="Tomimi"]  Uuh…
+[Decision(options="Quindi ti hanno davvero emarginata, ed è per questo che te ne sei andata?", values="1")]
+[Predicate(references="1")]
+[Character(name="char_187_ccheal_1#2")]
+[name="Gavial"]  Dottore, me l'hai già chiesto un sacco di volte, eh.
+[name="Gavial"]  Da quando mi sono ammalata, gli altri della tribù non mi lasciavano fare più niente: niente caccia, niente raduni.
+[name="Gavial"]  E la peggiore era proprio lei, Tomimi, questa ragazzina: è venuta via dalla sua tribù apposta per starmi appiccicata tutto il giorno, e faceva tutto lei al posto mio, così io non potevo fare niente.
+[name="Gavial"]  Alla fine non volevano farmi partecipare neanche alla cerimonia.
+[name="Gavial"]  Pian piano tutti hanno cominciato a trattarmi come per dire “Gavial, tu non devi fare niente, ci pensiamo noi”… Ma non era questo che volevo.
+[Character(name="char_411_tomimi_1#7")]
+[name="Tomimi"]  Da allora Gavial non sorrideva quasi più…
+[Character(name="char_187_ccheal_1#4")]
+[name="Gavial"]  Così, in un attacco di rabbia, a metà cerimonia mi sono lanciata da sola nella mischia e li ho suonati tutti.
+[Character(name="char_187_ccheal_1#4", name2="char_411_tomimi_1#6", focus=2)]
+[name="Tomimi"]  Uuh, è tutta colpa mia, che volevo prendermi cura di Gavial a tutti i costi…
+[Decision(options="…In effetti, anche questo è un modo di emarginare qualcuno.;……;Che bello, la vorrei anch'io un'emarginazione così!",values="1;2;3")]
+[Predicate(references="1")]
+[Character(name="char_187_ccheal_1#4")]
+[name="Gavial"]  Il fatto è che, da noi, chi non sa combattere o non ha energia è un buono a nulla.
+[name="Gavial"]  Preferisco mille volte che mi si lasci fare qualcosa di pericoloso, piuttosto che vedermi togliere la libertà e non poter fare niente.
+[Predicate(references="2")]
+[Character(name="char_187_ccheal_1#2")]
+[name="Gavial"]  Dottore, ti sembra ridicolo, vero?
+[name="Gavial"]  A dire il vero sembra ridicolo anche a me. Solo dopo essermene andata ho scoperto quanto fosse odiata, là fuori, l'oripatia.
+[name="Gavial"]  Mi ci è voluto un sacco di tempo per capire davvero come stavano le cose.
+[Predicate(references="3")]
+[Character(name="char_187_ccheal_1#4")]
+[name="Gavial"]  Tsk, Dottore, occhio a come parli, o ti prendo a pugni.
+[name="Gavial"]  Lo so cosa intendi: là fuori, per chi ha l'oripatia, essere disprezzati è la normalità.
+[name="Gavial"]  Ma per me, a quei tempi, era una vera tortura.
+[Predicate(references="1;2;3")]
+[Character(name="char_187_ccheal_1#4")]
+[name="Gavial"]  No, aspetta, mi hai fatto andare fuori strada: non è questo che volevo dire.
+[name="Gavial"]  Mh? Cos'è che stavo dicendo?
+[Decision(options="Il mostro d'acciaio.;……;I soldi che mi devi.",values="1;2;3")]
+[Predicate(references="1")]
+[Character(name="char_187_ccheal_1#2")]
+[name="Gavial"]  Ah, giusto.
+[Predicate(references="2")]
+[Character(name="char_187_ccheal_1#2")]
+[name="Gavial"]  Dottore, aiutami un po' anche tu a ricordare.
+[name="Gavial"]  Ah, mi è tornato in mente.
+[Predicate(references="3")]
+[Character(name="char_187_ccheal_1#4")]
+[name="Gavial"]  Stronzate.
+[Character(name="char_187_ccheal_1#2")]
+[name="Gavial"]  Ah, ecco, mi è tornato in mente.
+[Predicate(references="1;2;3")]
+[Character(name="char_187_ccheal_1#4")]
+[name="Gavial"]  Volevo dire che prima, quando l'ho visto, non ci ho riflettuto, ma a pensarci bene per quel mostro ci è voluto chiaramente un sacco di ferro.
+[name="Gavial"]  Se ci aggiungi quello che ha detto Zumama… vuol dire che quella lì ha di sicuro mandato i suoi a scavare il ferro.
+[Character(name="char_411_tomimi_1#2")]
+[name="Tomimi"]  Ora che ci penso, in effetti ne avevo sentito parlare.
+[Character(name="char_187_ccheal_1#4")]
+[name="Gavial"]  Fin qui, pazienza: se scavano solo ai margini, non è un gran problema.
+[name="Gavial"]  Ma ora che c'è gente che si ammala, non posso starmene a guardare.
+[name="Gavial"]  La sua era delle macchine, o quel che è, non m'interessa. Ma se se ne frega della vita degli altri, allora mi tocca darle un paio di pugni.
+[Decision(options="Hai il mio appoggio.;……;Sei diventata un bravo medico, Gavial.",values="1;2;3")]
+[Predicate(references="1")]
+[Character(name="char_187_ccheal_1")]
+[name="Gavial"]  Grazie, Dottore.
+[Predicate(references="2")]
+[Character(name="char_187_ccheal_1#2")]
+[name="Gavial"]  Oh oh, anche il tuo sguardo si è fatto tagliente, Dottore.
+[Predicate(references="3")]
+[Character(name="char_187_ccheal_1#2")]
+[name="Gavial"]  Eh, ovvio.
+[Predicate(references="1;2;3")]
+[Character(name="char_187_ccheal_1#2", name2="char_411_tomimi_1", focus=2)]
+[name="Tomimi"]  Gavial…
+[Character(name="char_411_tomimi_1")]
+[name="Tomimi"]  …
+[Character(name="char_187_ccheal_1#2", name2="char_411_tomimi_1", focus=1)]
+[name="Gavial"]  Tomimi, dov'è la tribù di Zumama?
+[Character(name="char_187_ccheal_1#2", name2="char_411_tomimi_1", focus=2)]
+[name="Tomimi"]  Eh? Non lo so nemmeno io.
+[Character(name="char_187_ccheal_1#2", name2="avg_npc_070", focus=2)]
+[name="Yogi"]  Ehi, Gavial, di come vuoi fare il medico non me ne frega niente. Mio fratello come sta, insomma?
+[Character(name="char_187_ccheal_1#2", name2="avg_npc_070", focus=1)]
+[name="Gavial"]  Mh? Capisci la lingua di Sargon che parliamo noi?
+[Character(name="char_187_ccheal_1#2", name2="avg_npc_070", focus=2)]
+[name="Yogi"]  Certo, perché il capotribù ce la insegna.
+[Character(name="char_187_ccheal_1#2", name2="avg_npc_070", focus=1)]
+[name="Gavial"]  …Ma che diavolo ha in mente quella Zumama?
+[Character(name="char_187_ccheal_1#2", name2="char_411_tomimi_1", focus=1)]
+[name="Gavial"]  Tsk, lasciamo stare. Comunque, Tomimi, fai portare quest'uomo alla tua tribù dai tuoi, e di' a Lancet-2, che è lì, di cominciare a curarlo.
+[Character(name="char_187_ccheal_1#2", name2="avg_npc_070", focus=2)]
+[name="Yogi"]  Ehi, che vuoi fare?!
+[Character(name="char_187_ccheal_1#4", name2="avg_npc_070", focus=1)]
+[name="Gavial"]  Se non vuoi che tuo fratello muoia, affidalo a me. Fidati.
+[Character(name="char_187_ccheal_1#4", name2="char_411_tomimi_1", focus=2)]
+[name="Tomimi"]  …Se è così, lo riporto indietro anch'io insieme a loro.
+[Character(name="char_187_ccheal_1#2", name2="char_411_tomimi_1", focus=1)]
+[name="Gavial"]  Mh? Non vieni con me?
+[Character(name="char_187_ccheal_1#2", name2="char_411_tomimi_1", focus=2)]
+[name="Tomimi"]  Ah, n-no, non è così! Certo che voglio venire con te, Gavial, è solo che ho delle cose da preparare. Poi vi raggiungo!
+[Character(name="char_187_ccheal_1#2", name2="char_411_tomimi_1", focus=1)]
+[name="Gavial"]  Che cose? Ti serve una mano?
+[Character(name="char_187_ccheal_1#2", name2="char_411_tomimi_1", focus=2)]
+[name="Tomimi"]  N-no, non serve! Me la cavo da sola!
+[name="Tomimi"]  Gavial, ti ricordi la grande cascata? Ci ritroviamo lì!
+[Character(name="char_187_ccheal_1#2", name2="char_411_tomimi_1", focus=1)]
+[name="Gavial"]  D'accordo.
+[Character(name="char_187_ccheal_1#2", name2="avg_npc_070", focus=2)]
+[name="Yogi"]  Va bene, sei Gavial, mi fido di te. Ma vengo anch'io!
+[Character(name="char_187_ccheal_1#4", name2="avg_npc_070", focus=1)]
+[name="Gavial"]  Non serve, venire non ti servirebbe a niente. E poi ho un compito per te.
+[Character(name="char_187_ccheal_1#4", name2="avg_npc_070", focus=2)]
+[name="Yogi"]  Quale?
+[Character(name="char_187_ccheal_1#4", name2="avg_npc_070", focus=1)]
+[name="Gavial"]  Torna da Zumama e dille che devo parlarle.
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Dialog]
+[Character]
+[Image]

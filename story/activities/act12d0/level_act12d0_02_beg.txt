@@ -1,0 +1,277 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 
+[stopmusic]
+[Dialog]
+[Dialog]
+[playMusic(intro="$path_intro", key="$path_loop", volume=0.4)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Background(image="bg_aerialview",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background(image="bg_jungleentrance",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[PlaySound(key="$leaveshake", volume=0.6)]
+[delay(time=2)]
+[Character(name="char_187_ccheal_1")]
+[name="Gavial"]  Questa foresta pluviale è sempre la stessa.
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1", focus=2)]
+[name="Tomimi"]  È tanto che non ci venivi, eh, Gavial?
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1", focus=1)]
+[name="Gavial"]  Questo posto non mi è mai piaciuto: l'aria è umida, il terreno è molle, non c'è niente di solido.
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1", focus=2)]
+[name="Tomimi"]  Però adesso tante tribù si sono trasferite nella foresta pluviale.
+[Character(name="char_187_ccheal_1")]
+[name="Gavial"]  Davvero? …Ah, Dottore, eccoti in piedi. Hai dormito bene stanotte?
+[Decision(options="Abbastanza.;……;Sono in formissima.",values="1;2;3")]
+[Predicate(references="1")]
+[Character(name="char_187_ccheal_1")]
+[name="Gavial"]  Ti adatti bene, Dottore. Pensavo che non avresti mai sopportato di dormire all'aperto in un posto così.
+[Predicate(references="2")]
+[Character(name="char_187_ccheal_1")]
+[name="Gavial"]  Ahah, si capisce dai tuoi occhi.
+[Predicate(references="3")]
+[Character(name="char_187_ccheal_1")]
+[name="Gavial"]  Mh, ti crederei, se non continuassi a massaggiarti le tempie.
+[Predicate(references="1;2;3")]
+[Character(name="char_187_ccheal_1")]
+[name="Gavial"]  Te l'avevo detto, Dottore: preparati, da qui in avanti sarà tutto così.
+[name="Gavial"]  Tieni, con quello che ho trovato qui intorno ho fatto una zuppa che ti rimette in sesto. Bevi.
+[name="Gavial"]  Ehi, a proposito: prima non lo sapevo, ma facendo un giro qui intorno ho scoperto che in questa foresta pluviale ci sono parecchie piante medicinali.
+[Dialog]
+[Character]
+[Character(name="char_411_tomimi_1")]
+[name="Tomimi"]  …Gavial che si prende cura di qualcuno…
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1", focus=2)]
+[name="Tomimi"]  G-Gavial, anch'io non ho dormito bene…
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1", focus=1)]
+[name="Gavial"]  Eh? E tu saresti un'Archosauria?
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1", focus=2)]
+[name="Tomimi"]  Archosauria… uuh, Gavial ha proprio dimenticato il nostro vero nome…
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1", focus=1)]
+[name="Gavial"]  Mh? Ah, me n'ero dimenticata. Si dice Tiacauh.
+[name="Gavial"]  Da quando me ne sono andata, la parola Tiacauh non l'ho più usata. Dottore, segnatelo anche tu: qui da noi non ci si distingue per razza.
+[name="Gavial"]  Se proprio vogliamo distinguerci per razza, vediamo… io sono un'Archosauria, quella lì di Zumama è una Phidia, e poi ci sono i Liberi… sì, più o meno sono queste tre.
+[name="Gavial"]  Ma qui ci chiamiamo tutti Tiacauh: nella nostra lingua vuol dire “chi è valoroso in battaglia”.
+[name="Gavial"]  E poi, anche se credo che non ti servirà, questo posto noi lo chiamiamo Acahualla, che nella nostra lingua vuol dire “terra dove la foresta cresce fitta”.
+[name="Gavial"]  Su, basta frignare. Sveglia anche i tuoi, è ora di partire.
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1#5", focus=2)]
+[name="Tomimi"]  Uuuh…
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1#5", focus=2)]
+[name="Tomimi"]  Rhodes Island… Dottore…
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1#5", focus=1)]
+[name="Gavial"]  Ah, giusto, “compagnia” vuol dire…
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1", focus=2)]
+[name="Tomimi"]  Ah, questo lo so! Dopo che te ne sei andata, Gavial, mi sono informata sul mondo di fuori!
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1", focus=1)]
+[name="Gavial"]  Oh? A pensarci, in effetti anche il tuo modo di vestire è diverso da prima.
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1#2", focus=2)]
+[name="Tomimi"]  Sì, è un look che va tantissimo di moda là fuori!
+[Character(name="char_187_ccheal_1#2")]
+[name="Gavial"]  Io di moda non ci capisco niente. È così, Dottore?
+[Decision(options="L'ho visto sulle riviste.;……;Non lo so.",values="1;2;3")]
+[Predicate(references="1")]
+[Character(name="char_411_tomimi_1")]
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Tomimi"]  Lo sapevo, l'ha visto anche il Dottore!
+[Predicate(references="2")]
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1", focus=2)]
+[name="Tomimi"]  Gavial, a quanto pare il Dottore di moda non ne capisce molto.
+[Predicate(references="3")]
+[Character(name="char_187_ccheal_1#3")]
+[name="Gavial"]  Ahah, anche il Dottore a volte non sa le cose.
+[Predicate(references="1;2;3")]
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1", focus=1)]
+[name="Gavial"]  A proposito, Tomimi, intanto spiega un po' al Dottore com'è la situazione qui. Sono stata via così tanto che non so se è cambiato qualcosa.
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1#3", focus=2)]
+[name="Tomimi"]  Va bene!
+[name="Tomimi"]  Mmh, vediamo, se devo spiegarlo a qualcuno di fuori… ecco, bisogna cominciare dalle tribù.
+[dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Image(image="ac12_11",xScale=1, yScale=1, fadetime=0)]
+[Blocker(a=0, fadetime=2, block=true)]
+[dialog]
+[Character]
+[name="Tomimi"]  Guardi questa mappa: qui è dove è arrivata Gavial, e questo è il percorso che abbiamo fatto.
+[name="Tomimi"]  Tutta questa grande zona coperta di giungla è Acahualla.
+[dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Image(fadetime=0)]
+[Image(image="ac12_8",xScale=1, yScale=1, fadetime=0)]
+[Blocker(a=0, fadetime=2, block=true)]
+[Character(name="char_411_tomimi_1")]
+[name="Tomimi"]  Per tradizione, ogni tanto tutte le tribù di Acahualla, grandi e piccole, eleggono un Gran Capo con una cerimonia.
+[name="Tomimi"]  Ah, la cerimonia consiste nel combattere: chi riesce a battere tutti gli sfidanti e a farsi riconoscere dagli altri ottiene il diritto di sfidare il Gran Capo in carica.
+[name="Tomimi"]  Se sconfigge il Gran Capo in carica, diventa il nuovo Gran Capo.
+[name="Tomimi"]  E il potere del Gran Capo… mmh, tutte le tribù fanno quello che dice!
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1", focus=1)]
+[name="Gavial"]  Ma allora non è cambiato quasi niente.
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1", focus=2)]
+[name="Tomimi"]  Sì, invece.
+[Character(name="char_411_tomimi_1")]
+[name="Tomimi"]  Il Gran Capo di prima, Juan, beveva troppo: la moglie l'ha inseguito fino all'orlo di un dirupo, lui si è buttato giù e non è più tornato. La cerimonia dell'ultima volta doveva eleggere il suo successore.
+[name="Tomimi"]  Però, per colpa di Gavial, l'ultima volta il Gran Capo non è stato eletto, e dopo che Gavial se n'è andata nessuna tribù voleva più riconoscere le altre.
+[name="Tomimi"]  Così adesso le tribù sono tutte in lotta tra loro.
+[dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Image(fadetime=0)]
+[Blocker(a=0, fadetime=1, block=true)]
+[delay(time=0.5)]
+[Decision(options="Il Gran Capo di prima…?", values="1")]
+[Predicate(references="1")]
+[Character(name="char_411_tomimi_1#2")]
+[name="Tomimi"]  Mh? Da noi è una cosa normalissima.
+[name="Tomimi"]  Secondo il mio papà, Juan è stato uno dei Gran Capi rimasti in carica più a lungo: di solito il Gran Capo cambia ogni due o tre anni.
+[name="Tomimi"]  Appena il Gran Capo non c'è più, si fa la cerimonia per eleggerne uno nuovo.
+[Decision(options="Per colpa di Gavial?", values="1")]
+[Predicate(references="1")]
+[Character(name="char_187_ccheal_1")]
+[name="Gavial"]  Eh? Ah, giusto, questa storia non l'ho mai raccontata a quelli di Rhodes Island.
+[name="Gavial"]  Quella volta, alla cerimonia, li ho presi a botte tutti e poi me ne sono andata.
+[Decision(options="Perché ti avevano emarginata?;Tutti?!", values="1;2")]
+[Predicate(references="1;2")]
+[Character(name="char_187_ccheal_1")]
+[name="Gavial"]  Già, ero furiosa, e li ho pestati tutti.
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1", focus=1)]
+[name="Gavial"]  Va be', lasciamo perdere per ora. Adesso ci sono tribù forti?
+[Character(name="char_411_tomimi_1")]
+[name="Tomimi"]  Sì.
+[name="Tomimi"]  Al momento ci sono alcune tribù piuttosto forti.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character]
+[Image(image="ac12_7",xScale=1.1, yScale=1.1, fadetime=0)]
+[Blocker(a=0, fadetime=2, block=false)]
+[ImageTween(xFrom=0, yFrom=0, xTo=-30, yTo=0, xScale=1.1, yScale=1.1, duration=15, block=false)]
+[name="Tomimi"]  La prima è la tribù di Eunectes, guidata da Zumama.
+[name="Tomimi"]  Ha stabilito la tribù dall'altra parte della foresta pluviale, vicino ai giacimenti, e controlla la maggior parte delle risorse di metallo.
+[name="Tomimi"]  Nella loro tribù hanno sempre amato costruire strani attrezzi e armi, e hanno inglobato parecchie piccole tribù dei dintorni.
+[dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[dialog]
+[Image(image="ac12_5",xScale=1.1, yScale=1.1, fadetime=0)]
+[Blocker(a=0, fadetime=2, block=false)]
+[ImageTween(xFrom=0, yFrom=0, xTo=30, yTo=0, xScale=1.1, yScale=1.1, duration=15, block=false)]
+[name="Tomimi"]  La seconda è la tribù di Flint, quella di Kemar.
+[name="Tomimi"]  I Tiacauh della foresta pluviale non vivono riuniti in tribù come noi: vivono più sparpagliati, e di solito non hanno contatti con noi.
+[name="Tomimi"]  Ma adesso, senza più un Gran Capo a tenerle a freno, molte tribù sono entrate nella foresta pluviale, e così anche lì ora ce ne sono parecchie.
+[name="Tomimi"]  Quella di Kemar è una di queste.
+[name="Tomimi"]  Credono nella propria forza, e anche loro si sono presi un territorio.
+[dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[dialog]
+[Character]
+[Image(image="ac12_9",xScale=1, yScale=1, fadetime=0)]
+[Blocker(a=0, fadetime=2, block=true)]
+[name="Tomimi"]  E poi c'è una tribù un po' particolare, che conosci anche tu, Gavial: la tribù di Inam.
+[name="Tomimi"]  La sua tribù si chiama proprio “Compagnia commerciale di Inam”. La gente lì è un po' strana: non ama molto combattere, preferisce fare affari.
+[name="Tomimi"]  Però sono parecchi, non bisogna sottovalutarli.
+[dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Image(fadetime=0)]
+[Background(image="bg_jungleentrance",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1", focus=1)]
+[name="Gavial"]  Che Zumama abbia stabilito la tribù vicino alle miniere me lo immagino: già da allora le piaceva costruirsi armi e roba del genere.
+[name="Gavial"]  Non pensavo che adesso fosse a capo di una tribù. “Eunectes”, suona bene!
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1", focus=2)]
+[name="Tomimi"]  Sì, ora la tribù di Eunectes di Zumama è anche la più potente, e tutti pensano che il prossimo capo sarà sicuramente lei.
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1", focus=1)]
+[name="Gavial"]  Quella lì è sempre stata in gamba.
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1", focus=2)]
+[name="Tomimi"]  Ehm, Gavial, davvero non hai intenzione di diventare Gran Capo?
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1", focus=1)]
+[name="Gavial"]  No, adesso là fuori ho delle cose da fare.
+[Character(name="char_187_ccheal_1")]
+[name="Gavial"]  Vero, Dottore?
+[Decision(options="Sì.;……;Potresti anche restare.",values="1;2;3")]
+[Predicate(references="1")]
+[Character(name="char_411_tomimi_1#5")]
+[name="Tomimi"]  Ah, ecco…
+[Predicate(references="2")]
+[Character(name="char_285_medic2_1")]
+[name="Lancet-2"]  Mmh, Gavial è schietta o crudele…?
+[Predicate(references="3")]
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1", focus=1)]
+[name="Gavial"]  Ehi, un giorno tornerò qui, ma non adesso.
+[Predicate(references="1;2;3")]
+[Character(name="char_187_ccheal_1#3", name2="char_411_tomimi_1", focus=1)]
+[name="Gavial"]  Però nella lettera non dicevi che anche tu volevi diventare capo, e che eri piena di fiducia?
+[Character(name="char_187_ccheal_1#3", name2="char_411_tomimi_1#3", focus=2)]
+[name="Tomimi"]  Sì, sì!
+[name="Tomimi"]  Mi sono preparata come si deve!
+[Character(name="char_187_ccheal_1#3", name2="char_411_tomimi_1#3", focus=1)]
+[name="Gavial"]  Allora non vedo l'ora di vederti all'opera!
+[Dialog]
+[Character]
+[delay(time=1)]
+[PlaySound(key="$fightgeneral", volume=0.4)] 
+[CameraShake(duration=0.4, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[PlaySound(key="$fightgeneral", volume=0.4)] 
+[CameraShake(duration=0.4, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Character(name="char_187_ccheal_1#2")]
+[name="Gavial"]  Mh? Mi sembra di sentire rumori di lotta.
+[name="Gavial"]  Di là. Andiamo a vedere.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background(image="bg_jungleentrance",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="avg_npc_071", name2="avg_npc_070", focus=1)]
+[PlaySound(key="$fightgeneral")] 
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Archosauria A"]  Allora, parli o no?!
+[Character(name="avg_npc_071", name2="avg_npc_070", focus=2)]
+[name="Archosauria B"]  No!
+[Character(name="avg_npc_071", name2="avg_npc_070", focus=1)]
+[name="Archosauria A"]  Tsk, hai fegato.
+[Character(name="char_187_ccheal_1")]
+[name="Gavial"]  Oh, stanno facendo a botte. Dottore, lasciali perdere, andiamo avanti. Succede sempre.
+[Character(name="avg_npc_071", name2="avg_npc_070", focus=1)]
+[PlaySound(key="$fightgeneral")] 
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[PlaySound(key="$fightgeneral")] 
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[name="Archosauria A"]  Sei finito, Codasottile! Oggi ti faccio ammettere a ogni costo che le code grosse sono meglio!
+[Character(name="avg_npc_071", name2="avg_npc_070", focus=2)]
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Archosauria B"]  Sogna! Non mi arrenderò mai!
+[Character(name="char_187_ccheal_1#2")]
+[name="Gavial"]  Mh?
+[name="Gavial"]  Ehi, tu laggiù, come hai detto?!
+[Character(name="avg_npc_071")]
+[name="Archosauria A"]  Chi sei? Non sarai anche tu della tribù della Coda Sottile?!
+[Character(name="char_187_ccheal_1#2")]
+[name="Gavial"]  No, ma tu pensi davvero che le code grosse siano meglio?
+[Character(name="avg_npc_071")]
+[name="Archosauria A"]  Eh? Ovvio! Guarda la mia coda: robusta, potente, piena! Cosa c'è di meglio di una bella coda grossa così?!
+[Character(name="char_187_ccheal_1#2")]
+[name="Gavial"]  Tsk, questa non posso far finta di non averla sentita!
+[name="Gavial"]  Guarda la mia coda sottile: snella, raffinata, dalle linee ben definite, e ci posso pure tenere le cose! Questa sì che è una coda!
+[Character(name="avg_npc_070")]
+[name="Archosauria B"]  Esatto, la coda sottile è la migliore! Coff, coff!
+[Character(name="avg_npc_071", name2="avg_npc_070", focus=1)]
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Archosauria A"]  Eh? Una coda come la tua, nascosta dietro il sedere, non si vede nemmeno!
+[Character(name="char_187_ccheal_1#4")]
+[name="Gavial"]  È la tua che non va: grossa così, non riesci neanche a sederti come si deve!
+[Dialog]
+[Character]
+[Decision(options="Per cosa stanno litigando?", values="1")]
+[Predicate(references="1")]
+[Character(name="char_411_tomimi_1")]
+[name="Tomimi"]  Ah, Gavial sta discutendo con quel tipo sullo spessore delle code.
+[name="Tomimi"]  Da noi capita spesso: la coda è la parte di cui un Archosauria va più fiero. Ci si confronta di continuo, e ci sono anche tribù nate attorno allo spessore della coda.
+[name="Tomimi"]  Quello che litiga con Gavial dev'essere della tribù della Coda Grossa.
+[Character(name="avg_npc_071")]
+[name="Archosauria A"]  *Parolaccia*, fratelli, uscite fuori tutti!
+[name="Archosauria A"]  Oggi vi faccio capire una volta per tutte quanto sono belle le code grosse!
+[Character(name="char_411_tomimi_1#2")]
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Tomimi"]  Ah, sono tantissimi. Dottore, io vado ad aiutare Gavial.
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Dialog]
+[Character]
+[Image]

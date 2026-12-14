@@ -1,0 +1,232 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_jungleentrance",screenadapt="coverall")]
+[playMusic(intro="$path_intro", key="$path_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="avg_npc_071", name2="char_187_ccheal_1#1", focus=1)]
+[name="Archosauria A"]  Uh, q-questo mulinello della morte… e questo fermaglio… t-tu sei Gavial!
+[Character(name="avg_npc_071", name2="char_187_ccheal_1#3", focus=2)]
+[name="Gavial"]  In persona!
+[Character(name="avg_npc_071")]
+[name="Archosauria A"]  Maledizione, ci è andata proprio male a trovare te.
+[name="Archosauria A"]  Ma anche se sei Gavial, non riuscirai a scuotere la nostra fede nelle code grosse!
+[Dialog]
+[Character]
+[PlaySound(key="$rungeneral", volume=0.9)]
+[delay(time=1)]
+[Character(name="char_187_ccheal_1#4")]
+[name="Gavial"]  Se fate tanto i gradassi, allora non scappate!
+[Character(name="char_187_ccheal_1#2")]
+[name="Gavial"]  Dottore, andiamo. Se li incontriamo di nuovo, li sistemo la prossima volta.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_jungleentrance",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1", focus=2)]
+[name="Tomimi"]  Gavial, perché li hai lasciati andare?
+[name="Tomimi"]  Prima, in una situazione così, li avresti inseguiti tutti e messi al tappeto, finché non ti fossi sfogata.
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1", focus=1)]
+[name="Gavial"]  Già, prima avrei fatto così.
+[name="Gavial"]  Ma adesso penso che siano piuttosto carini. Vero, Dottore?
+[Decision(options="Non ci ho capito niente, ma è vero.;……;Tu che li pesti sei meno carina.",values="1;2;3")]
+[Predicate(references="1")]
+[Character(name="char_187_ccheal_1")]
+[name="Gavial"]  Detto da me può sembrare strano, ma qui sono tutti dei sempliciotti.
+[name="Gavial"]  Ah, là fuori bisogna sempre spremersi le meningi: a volte questo posto mi manca.
+[Predicate(references="2")]
+[Character(name="char_187_ccheal_1")]
+[name="Gavial"]  Ehi, Dottore, non penserai anche tu che le code grosse siano meglio?
+[name="Gavial"]  Guarda che non sono d'accordo, eh!
+[Predicate(references="3")]
+[Character(name="char_187_ccheal_1")]
+[name="Gavial"]  Ah! Il fatto che li trovi carini non mi impedisce di pestarli.
+[name="Gavial"]  Come si dice… ah, giusto: sono due cose diverse!
+[Predicate(references="1;2;3")]
+[Character(name="char_411_tomimi_1")]
+[name="Tomimi"]  Gavial… sei davvero diversa da prima.
+[Character(name="char_187_ccheal_1#2")]
+[name="Gavial"]  Mh? Aspetta un po', Tomimi, ragazzina.
+[Character(name="char_187_ccheal_1#2", name2="char_411_tomimi_1#2", focus=2)]
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Tomimi"]  Eh?
+[Character(name="char_187_ccheal_1#2", name2="char_411_tomimi_1#2", focus=1)]
+[name="Gavial"]  Non ci vediamo da qualche anno, e la tua coda è diventata ancora più grossa.
+[Character(name="char_187_ccheal_1#2", name2="char_411_tomimi_1#2", focus=2)]
+[CameraShake(duration=0.6, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Tomimi"]  Eeeh!
+[Character(name="char_187_ccheal_1#2", name2="char_411_tomimi_1#2", focus=1)]
+[name="Gavial"]  Non sarai mica anche tu dalla parte delle code grosse?
+[Character(name="char_187_ccheal_1#2", name2="char_411_tomimi_1#4", focus=2)]
+[name="Tomimi"]  No, no! Non l'ho mica voluto io che diventasse così grossa!
+[name="Tomimi"]  Uuh, anch'io vorrei una coda sottile come quella di Gavial…
+[Character(name="char_187_ccheal_1#2", name2="char_411_tomimi_1#4", focus=1)]
+[name="Gavial"]  Ah sì? Tsk tsk, povera piccola.
+[name="Gavial"]  Però, guardandoti combattere prima, ho visto che le tue Arti sono diventate davvero forti.
+[Character(name="char_187_ccheal_1#2", name2="char_411_tomimi_1#2", focus=2)]
+[name="Tomimi"]  D-davvero?!
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1#2", focus=1)]
+[name="Gavial"]  Sì. Potresti tranquillamente venire a Rhodes Island a fare l'operatrice.
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1#2", focus=2)]
+[name="Tomimi"]  Ope… ratrice?
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1#2", focus=1)]
+[name="Gavial"]  Un operatore è, ehm… insomma, uno che lavora. Io, per esempio, sono un'operatrice medica.
+[name="Gavial"]  Mi pare che, quando me ne sono andata, stessi ancora imparando dagli sciamani.
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1#3", focus=2)]
+[name="Tomimi"]  Sì! Mi sono allenata ogni giorno perché Gavial potesse tornare!
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1#3", focus=1)]
+[name="Gavial"]  Per me?
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1#2", focus=2)]
+[name="Tomimi"]  Ah… mmh, cioè, per poterti aiutare quando saresti tornata! Come poco fa!
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1#2", focus=1)]
+[name="Gavial"]  Be', in effetti mi hai aiutata.
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1#3", focus=2)]
+[name="Tomimi"]  Ehehe… Gavial mi ha fatto un complimento.
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1#3", focus=1)]
+[name="Gavial"]  Bene, comunque sia, proseguiamo. Mi pare che il tempio non sia molto lontano, giusto?
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1#2", focus=2)]
+[name="Tomimi"]  Sì.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_jungleentrance",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="avg_npc_071", name2="avg_npc_070", focus=1)]
+[name="Archosauria A"]  Il Gran Capo sarà di sicuro Eunectes, la loro tribù è fortissima.
+[Character(name="avg_npc_071", name2="avg_npc_070", focus=2)]
+[name="Archosauria B"]  Già, e anche lei è fortissima. Una volta dicevano tutti che, dopo Gavial, c'era solo Eunectes, e ora che Gavial non c'è più…
+[Character(name="avg_npc_070", name2="avg_npc_072", focus=2)]
+[name="Archosauria C"]  Ehi, guardate là!
+[Character(name="avg_npc_070", name2="avg_npc_072", focus=1)]
+[name="Archosauria B"]  Ma quella è… Gavial?
+[Character(name="avg_npc_071")]
+[name="Archosauria A"]  Ehi, Gavial, finalmente sei tornata!
+[Character(name="char_187_ccheal_1#3")]
+[name="Gavial"]  Oh, quanto tempo!
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_jungleentrance",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="avg_npc_071", name2="avg_npc_070", focus=1)]
+[name="Archosauria A"]  Ehi, che bella questa piuma che hai alla cintura, dove l'hai presa?
+[Character(name="avg_npc_071", name2="avg_npc_070", focus=2)]
+[name="Archosauria B"]  L'ho scambiata con un'arma dalla sorellona Inam.
+[Character(name="avg_npc_070", name2="avg_npc_072", focus=2)]
+[name="Archosauria C"]  Ah, che fortuna la vostra tribù: la sorellona Inam riesce a procurarsi di tutto. Vorrei venire anch'io nella vostra tribù.
+[Character(name="avg_npc_070", name2="avg_npc_072", focus=1)]
+[name="Archosauria B"]  Non si può, la sorellona Inam odia la troppa gente. Ma se vi serve qualcosa, potete chiedere a me!
+[Character(name="avg_npc_071", name2="avg_npc_070", focus=1)]
+[name="Archosauria A"]  Affare fatto! …Ehi, guarda là.
+[Character(name="avg_npc_071", name2="avg_npc_072", focus=2)]
+[name="Archosauria C"]  Ma quella… è Gavial!
+[Character(name="avg_npc_070", name2="avg_npc_072", focus=1)]
+[name="Archosauria B"]  È tornata davvero?!
+[Character(name="avg_npc_072")]
+[name="Archosauria C"]  Gavial, allora non eri morta!
+[Character(name="char_187_ccheal_1#4")]
+[CameraShake(duration=0.6, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Gavial"]  Sono vivissima!
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_jungleentrance",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="avg_npc_071", name2="avg_npc_070", focus=1)]
+[name="Archosauria A"]  Fratello, non strafare. Hai il mal di pietra, è meglio che te ne stai a casa sdraiato.
+[Character(name="avg_npc_071", name2="avg_npc_070", focus=2)]
+[name="Archosauria B"]  Smettila, cos'è una malattietta in confronto alla cerimonia!
+[Character(name="avg_npc_071", name2="avg_npc_070", focus=1)]
+[name="Archosauria A"]  Sarà anche una malattietta, ma resta una malattia! E poi, se la gente vedesse che a mio fratello crescono pietre sulla coda, che vergogna!
+[name="Archosauria A"]  E poi, senza Gavial, il Gran Capo sarà di sicuro Zumama!
+[Character(name="avg_npc_071", name2="avg_npc_070", focus=2)]
+[name="Archosauria B"]  Io voglio proprio esserci quando Zumama diventerà capo!
+[name="Archosauria B"]  Accidenti, non avrei dovuto disobbedire a Zumama… Mh? Fratellino, guarda là!
+[Character(name="avg_npc_071", name2="avg_npc_070", focus=1)]
+[name="Archosauria A"]  Non ci credo, quella è… Gavial?!
+[name="Archosauria A"]  Che sia tornata per contendersi il titolo di Gran Capo?
+[Character(name="avg_npc_071", name2="avg_npc_070", focus=2)]
+[name="Archosauria B"]  …Fratellino, scusa, ma a questo punto devo proprio andare a vedere la cerimonia.
+[Character(name="avg_npc_071", name2="avg_npc_070", focus=1)]
+[name="Archosauria A"]  Sì, fratello, a questo punto non si può proprio non andare.
+[Character(name="char_411_tomimi_1")]
+[name="Tomimi"]  Uh, quei due sembrano della tribù di Eunectes…
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_jungleentrance",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[PlaySound(key="$livecrowd", volume=0.2, loop=false, channel="people")]
+[Character(name="avg_npc_071", name2="avg_npc_070", focus=2)]
+[name="Archosauria B"]  È proprio Gavial! Finalmente sei tornata!
+[Character(name="avg_npc_071", name2="avg_npc_070", focus=1)]
+[name="Archosauria A"]  Gavial, io ho sempre creduto in te!
+[Character(name="avg_npc_071", name2="avg_npc_070", focus=2)]
+[name="Archosauria C"]  Ehi, gente, guardate, è Gavial!
+[Character]
+[name="Archosauria"]  Gavial, Gavial, Gavial!
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1", focus=1)]
+[name="Gavial"]  Che gente chiassosa… meglio affrettare il passo.
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1#3", focus=2)]
+[name="Tomimi"]  Sì, in fondo tutti amano la cerimonia, e tutti amano Gavial!
+[name="Tomimi"]  Ah, Gavial, guarda quel cartello lì davanti.
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1#3", focus=1)]
+[name="Gavial"]  Vediamo… tsk, che scrittura schifosa… ah, c'è scritto “Mahuizzotia”.
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1#2", focus=2)]
+[name="Tomimi"]  Eccoci.
+[stopmusic(fadetime=3)]
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background(image="bg_temple_1",screenadapt="coverall")]
+[playMusic(intro="$bat_Imfxingback_intro", key="$bat_Imfxingback_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[delay(time=2)]
+[Character(name="char_187_ccheal_1#2")]
+[name="Gavial"]  Eh, come mai c'è musica qui?
+[name="Gavial"]  E questa musica ha qualcosa di familiare…
+[name="Gavial"]  Ehi, Dottore, ma questa non è una canzone delle AUS?!
+[Dialog]
+[PlaySound(key="$livecrowd", volume=0.4, loop=false, channel="people")]
+[Decision(options="Proprio così.;……;Davvero?", values="1;2;3")]
+[Predicate(references="1")]
+[name="Gavial"]  Vero?
+[name="Gavial"]  Non me ne intendo molto, ma ogni tanto la sentivo mettere dagli altri e me la ricordo.
+[Predicate(references="2")]
+[name="Gavial"]  Dottore, non lasciarti rapire dalla musica!
+[Predicate(references="3")]
+[name="Gavial"]  A Rhodes Island ci sono un sacco di fan di questa band: non posso sbagliarmi.
+[Predicate(references="1;2;3")]
+[Character(name="char_187_ccheal_1#2", name2="char_411_tomimi_1", focus=2)]
+[name="Tomimi"]  Ah, è proprio una canzone delle AUS.
+[Character(name="char_187_ccheal_1#3", name2="char_411_tomimi_1", focus=1)]
+[name="Gavial"]  Come fai a conoscere le AUS anche tu?!
+[Character(name="char_187_ccheal_1#3", name2="char_411_tomimi_1", focus=2)]
+[name="Tomimi"]  Più o meno l'anno scorso è passato di qui un gruppo di strane forestiere che si facevano chiamare AUS.
+[name="Tomimi"]  Prima hanno tenuto un concerto alla tribù di Inam, e dopo quel concerto molti Tiacauh hanno cominciato a trattarle come messaggere della “Mahuizzotia”.
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1", focus=1)]
+[name="Gavial"]  Eh?
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1", focus=2)]
+[name="Tomimi"]  Poi le hanno pregate di restare, e loro hanno suonato qui per parecchio tempo, quasi sempre al tempio.
+[name="Tomimi"]  Le ho sentite anch'io una volta: era una musica davvero potente e bellissima… e si sentiva anche una grande abilità con le Arti.
+[name="Tomimi"]  Da allora, molti Tiacauh si sono innamorati di questa musica.
+[name="Tomimi"]  Poi un giorno sono sparite all'improvviso, e tutti dicevano che erano tornate nell'abbraccio degli antenati.
+[name="Tomimi"]  Ma io lo sapevo che se n'erano solo andate, come te, Gavial.
+[name="Tomimi"]  La musica che si sente qui dev'essere di quegli affari chiamati “casse” che hanno lasciato partendo: qualcuno li avrà portati fin qui. Prima di andarsene, pare che abbiano lasciato anche un sacco di loro dischi.
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1", focus=1)]
+[name="Gavial"]  Casse?
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1", focus=2)]
+[name="Tomimi"]  Sì. Siccome per usarle servono le Arti, possono farlo solo i sacerdoti e gli sciamani, e di solito stanno nella tribù di Inam.
+[Character(name="char_187_ccheal_1#5", name2="char_411_tomimi_1", focus=1)]
+[name="Gavial"]  Ahahah, questa band è proprio uno spirito libero.
+[name="Gavial"]  E la loro musica è una vera carica: non sono ancora entrata e mi ribolle già il sangue. Comincio a farmele piacere!
+[name="Gavial"]  Andiamo, Dottore, entriamo a goderci la cerimonia con un po' di musica!
+[PlaySound(key="$livecrowd", volume=0.4, loop=false, channel="people")]
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Dialog]
+[Character]
+[Image]

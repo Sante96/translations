@@ -1,0 +1,445 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_village_2",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[playMusic(intro="$nervous_intro", key="$nervous_loop", volume=0.4)]
+[Character(name="char_187_ccheal_1#4", name2="char_411_tomimi_1#2", focus=1)]
+[name="Gavial"]  È finita, Tomimi.
+[Character(name="char_187_ccheal_1#4", name2="char_411_tomimi_1#2", focus=2)]
+[name="Tomimi"]  …N-non ancora!
+[Character(name="char_411_tomimi_1#2")]
+[name="Tomimi"]  Nurul, Peta!
+[Character(name="avg_npc_012")]
+[name="Dylan"]  Dottore!
+[Character(name="char_285_medic2_1")]
+[name="Lancet-2"]  Dottore—!
+[Character(name="char_187_ccheal_1#2", name2="char_411_tomimi_1#2", focus=2)]
+[name="Tomimi"]  Se non volete che ai vostri compagni succeda qualcosa…
+[Character(name="char_187_ccheal_1#4", name2="char_411_tomimi_1#2", focus=1)]
+[name="Gavial"]  Non farmi arrabbiare, Tomimi!
+[Character(name="char_187_ccheal_1#4", name2="char_411_tomimi_1#2", focus=2)]
+[name="Tomimi"]  …Se non resti qui, Gavial, io non mi fermo!
+[Character(name="avg_npc_012")]
+[name="Dylan"]  Salvami, Dottore!
+[Character(name="char_285_medic2_1")]
+[name="Lancet-2"]  Dottore, ho tanta paura, uuuh…
+[Decision(options="Il compito che vi avevo affidato è fatto?;……;Niente paura! Arrivo a salvarvi!",values="1;2;3")]
+[Predicate(references="1")]
+[Character(name="avg_npc_012")]
+[name="Dylan"]  Dottore, non rovinare tutto, dai. La ragazzina ci mette tutto il cuore, reggerle il gioco non ti ammazza mica.
+[Character(name="char_285_medic2_1")]
+[name="Lancet-2"]  Uff, la gente di qui è così ingenua… A dire il vero, ingannarla mi pesa un po' sulla coscienza. Anche se un cuore non ce l'ho.
+[Predicate(references="2")]
+[Character(name="avg_npc_012")]
+[name="Dylan"]  Ehi, Dottore, non guardarmi in quel modo.
+[name="Dylan"]  Niente paura, sono pur sempre un operatore di Rhodes Island: se non riuscissi a sbrigare una cosetta del genere, saremmo messi male.
+[Predicate(references="3")]
+[Character(name="char_285_medic2_1")]
+[name="Lancet-2"]  Dottore—!
+[Decision(options="Lancet-2！", values="4")]
+[Predicate(references="4")]
+[Character(name="char_285_medic2_1")]
+[name="Lancet-2"]  Dottore—!
+[Character(name="avg_npc_012")]
+[name="Dylan"]  Uau, voi due recitate con più impegno di me.
+[Predicate(references="1;2;4")]
+[stopmusic(fadetime=1)]
+[Character(name="char_411_tomimi_1")]
+[name="Tomimi"]  Eh?
+[Character(name="avg_npc_073")]
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Archosauria"]  Quando vi siete liberati?!
+[Character(name="avg_npc_012")]
+[name="Dylan"]  Ahah, scusate, in realtà non eravamo legati fin dall'inizio.
+[Character(name="char_187_ccheal_1")]
+[name="Gavial"]  Dottore, non dirmi che avevi già previsto che Tomimi l'avrebbe fatto?
+[playMusic(intro="$farce_intro", key="$farce_loop", volume=0.4)]
+[Decision(options="Certo.;……;Sarebbe stato difficile non accorgersene.",values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Character(name="char_411_tomimi_1#4")]
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Tomimi"]  C-c-come ha fatto a scoprirlo?!
+[Decision(options="Primo: l'esitazione che hai avuto la prima volta che hai parlato di Zumama.", values="1")]
+[Predicate(references="1")]
+[Character(name="char_187_ccheal_1#2")]
+[name="Gavial"]  Eh? Esitazione?
+[Decision(options="Poi, alla cerimonia: il panico quando Gavial è scattata all'improvviso.", values="1")]
+[Predicate(references="1")]
+[Character(name="char_411_tomimi_1#4")]
+[name="Tomimi"]  …
+[Decision(options="Infine… Dylan, la roba?", values="1")]
+[Predicate(references="1")]
+[Character(name="avg_npc_012")]
+[name="Dylan"]  Ah, l'ho messa dentro Lancet-2.
+[Character(name="char_285_medic2_1")]
+[name="Lancet-2"]  Uuh… Se non fosse per il Dottore, non lascerei mica che qualcuno mi mettesse le cose dentro così facilmente, eh.
+[Character(name="char_416_zumama_1")]
+[name="Eunectes"]  …
+[Character(name="char_187_ccheal_1")]
+[name="Gavial"]  Questo è… un lanciarazzi?
+[Character(name="avg_npc_012", name2="char_187_ccheal_1", focus=1)]
+[name="Dylan"]  Sì, l'abbiamo trovato nella tribù di Tomimi.
+[Character(name="avg_npc_012", name2="char_187_ccheal_1", focus=2)]
+[name="Gavial"]  Non mi dire che…
+[Character(name="avg_npc_012", name2="char_187_ccheal_1", focus=1)]
+[name="Dylan"]  Esatto: la colpevole che ci ha abbattuti è proprio questa ragazzina.
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1", focus=1)]
+[name="Gavial"]  Tomimi.
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1#4", focus=2)]
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Tomimi"]  Uuuh, ho sbagliato, Gavial.
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1#4", focus=1)]
+[name="Gavial"]  Vieni qui.
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1#4", focus=2)]
+[name="Tomimi"]  Uuuh…
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1#4", focus=1)]
+[name="Gavial"]  Stenditi sulle mie ginocchia.
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1#4", focus=2)]
+[name="Tomimi"]  Gavial, non picchiarmi, lo so che ho sbagliato…
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1#4", focus=1)]
+[name="Gavial"]  Eh no, troppo comodo.
+[name="Gavial"]  Ai mocciosi disubbidienti si sculaccia la coda, ovvio!
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1#4", focus=2)]
+[name="Tomimi"]  Uuuh…
+[Dialog]
+[PlaySound(key="$fightgeneral")] 
+[CameraShake(duration=0.4, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[PlaySound(key="$fightgeneral")] 
+[CameraShake(duration=0.4, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[PlaySound(key="$fightgeneral")] 
+[CameraShake(duration=0.4, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[delay(time=1)]
+[Character(name="char_2013_cerber_1")]
+[name="Ceobe"]  La sculacciata sulla coda… sembra che faccia tanto male…
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1#6", focus=1)]
+[name="Gavial"]  Hai capito di aver sbagliato?
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1#6", focus=2)]
+[name="Tomimi"]  Ho capito, uuuh…
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1#6", focus=1)]
+[name="Gavial"]  Se l'hai capito, va bene.
+[Character(name="char_187_ccheal_1")]
+[name="Gavial"]  Comunque, a questo punto dovrebbe essere tutto a posto, Dottore.
+[Decision(options="Che stanchezza.;……;Strano che tu non abbia usato quella mossa… il mulinello, o come si chiama.",values="1;2;3")]
+[Predicate(references="1")]
+[Character(name="char_187_ccheal_1")]
+[name="Gavial"]  Ahahah, in effetti di cose ne sono successe parecchie, una dietro l'altra.
+[Predicate(references="2")]
+[Character(name="char_187_ccheal_1")]
+[name="Gavial"]  Ehi, Dottore, non starai mica dormendo in piedi?
+[Predicate(references="3")]
+[Character(name="char_187_ccheal_1")]
+[name="Gavial"]  Ovvio che non volevo fare male a quella bambina di Tomimi. Uff, comunque sono un po' stanca anch'io.
+[Predicate(references="1;2;3")]
+[Character(name="char_285_medic2_1")]
+[name="Lancet-2"]  Questo bestione… a prima vista sembra bruttino, ma questi spigoli, questo design rude, questi collegamenti disordinati ma efficaci… a guardarlo bene ha una sua bellezza particolare.
+[name="Lancet-2"]  Mmh, è proprio il tipo da sposare.
+[Character(name="char_285_medic2_1", name2="char_187_ccheal_1", focus=2)]
+[name="Gavial"]  Oh, Lancet-2, vai subito a vedere se il motore si può ancora salvare.
+[Character(name="char_285_medic2_1", name2="char_187_ccheal_1", focus=1)]
+[name="Lancet-2"]  Eh? Non mi dire che il motore è dentro questo bestione?!
+[Character(name="char_285_medic2_1", name2="char_187_ccheal_1", focus=2)]
+[name="Gavial"]  Già, e l'abbiamo fatto saltare in aria.
+[Character(name="char_285_medic2_1", name2="char_187_ccheal_1", focus=1)]
+[name="Lancet-2"]  Ah, povero motore, povero bestione.
+[Character(name="char_285_medic2_1", name2="avg_npc_012", focus=1)]
+[name="Lancet-2"]  Signor Dylan, può venire a darmi una mano?
+[Character(name="char_285_medic2_1", name2="avg_npc_012", focus=2)]
+[name="Dylan"]  Agli ordini.
+[Character(name="char_416_zumama_1#6")]
+[name="Eunectes"]  …
+[Character(name="char_187_ccheal_1")]
+[name="Gavial"]  Ehi, Zumama, che hai? Perché te ne stai lì impalata?
+[Character(name="char_187_ccheal_1", name2="char_416_zumama_1#6", focus=2)]
+[name="Eunectes"]  Gavial, Gavial!
+[Character(name="char_187_ccheal_1", name2="char_416_zumama_1#6", focus=1)]
+[name="Gavial"]  Eh? Che c'è?
+[Character(name="char_187_ccheal_1", name2="char_416_zumama_1#6", focus=2)]
+[name="Eunectes"]  Quella, quella!
+[Character(name="char_187_ccheal_1", name2="char_416_zumama_1#6", focus=1)]
+[name="Gavial"]  Quale cosa?
+[Character(name="char_187_ccheal_1", name2="char_416_zumama_1#6", focus=2)]
+[name="Eunectes"]  Quella, quella macchina che si muove e parla, che cos'è?!
+[Character(name="char_187_ccheal_1", name2="char_416_zumama_1#6", focus=1)]
+[name="Gavial"]  Ah, parli di Lancet-2? È una nostra compagna.
+[Character(name="char_187_ccheal_1", name2="char_416_zumama_1#6", focus=2)]
+[name="Eunectes"]  P-posso parlarle?
+[Character(name="char_187_ccheal_1", name2="char_416_zumama_1#6", focus=1)]
+[name="Gavial"]  E perché no?
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_village_2",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="char_416_zumama_1#4")]
+[name="Eunectes"]  Ehm, ciao.
+[Character(name="char_285_medic2_1", name2="char_416_zumama_1#4", focus=1)]
+[name="Lancet-2"]  Ciao?
+[Character(name="char_285_medic2_1", name2="char_416_zumama_1", focus=2)]
+[name="Eunectes"]  Tu sei una macchina?
+[Character(name="char_285_medic2_1", name2="char_416_zumama_1", focus=1)]
+[name="Lancet-2"]  Il mio nome commerciale è piattaforma operativa a sei ruote Raythean Exister™ S Typer 62, appartengo a Rhodes Island, nome in codice Lancet-2.
+[Character(name="char_285_medic2_1", name2="char_416_zumama_1#5", focus=2)]
+[name="Eunectes"]  Ooh!
+[Character(name="char_285_medic2_1", name2="char_416_zumama_1#5", focus=1)]
+[name="Lancet-2"]  Sì, possiedo un certo grado di intelligenza. Se le domande non sono troppo difficili, dovrei riuscire a risponderti.
+[name="Lancet-2"]  Tra l'altro, essendo una piattaforma operativa a uso medico, le mie conoscenze riguardano soprattutto la medicina: tienilo presente, per favore.
+[Character(name="char_285_medic2_1", name2="char_416_zumama_1#5", focus=2)]
+[name="Eunectes"]  ^%&$*#(#…!!!!!
+[Character(name="char_285_medic2_1", name2="char_416_zumama_1#5", focus=1)]
+[name="Lancet-2"]  Ti serve qualcosa?
+[Character(name="char_285_medic2_1", name2="char_416_zumama_1#6", focus=2)]
+[name="Eunectes"]  Posso abbracciarti?
+[Character(name="char_285_medic2_1", name2="char_416_zumama_1#6", focus=1)]
+[name="Lancet-2"]  Eh?
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_village_2",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="char_187_ccheal_1")]
+[name="Gavial"]  Ma che fa quella? Le si è fuso il cervello?
+[Character(name="avg_npc_074")]
+[name="Gran Sacerdote"]  Non è ovvio? Quella macchina l'ha lasciata senza fiato.
+[Character(name="char_187_ccheal_1#2")]
+[name="Gavial"]  Eh?
+[Character(name="avg_npc_074")]
+[name="Gran Sacerdote"]  Proprio come quando ha visto per la prima volta una città mobile! Anzi, una macchina che si muove e parla da sola le ha fatto un effetto ancora più grande!
+[name="Gran Sacerdote"]  Altro che lei, anch'io sono emozionatissimo, sai!
+[name="Gran Sacerdote"]  Oh, bellissima signorina, posso avere l'onore di invitarla a un appuntamento?
+[name="Gran Sacerdote"]  Conosco il posto più bello di tutta la foresta pluviale: andiamoci e passiamo insieme un meraviglioso pomeriggio!
+[Character(name="char_285_medic2_1")]
+[name="Lancet-2"]  Eh, m-mi stanno invitando?!
+[name="Lancet-2"]  Che faccio, sono un pochino contenta… Dottore, devo accettare?
+[Decision(options="Accetta pure.;……;Guai a chi mi porta via la mia Lancet-2!",values="1;2;3")]
+[Predicate(references="1")]
+[Character(name="char_416_zumama_1#2")]
+[name="Eunectes"]  Gran Sacerdote, non mettertici anche tu, o non sperare che mi ricordi di tutti questi anni di amicizia.
+[Predicate(references="2")]
+[Character(name="char_017_homura_summer")]
+[name="Blaze"]  A dire il vero, adesso mi sento esattamente come il Dottore.
+[name="Blaze"]  Mi viene un po' da ridere.
+[Predicate(references="3")]
+[Character(name="char_285_medic2_1")]
+[name="Lancet-2"]  Eh, Dottore, se te ne esci così all'improvviso, non sono ancora pronta…
+[Predicate(references="1;2;3")]
+[Character(name="char_416_zumama_1")]
+[name="Eunectes"]  …
+[name="Eunectes"]  Gavial, da voi riescono a costruire macchine così?
+[Character(name="char_187_ccheal_1", name2="char_416_zumama_1", focus=1)]
+[name="Gavial"]  Eh? Ehm, credo che Closure ce la farebbe.
+[Character(name="char_187_ccheal_1", name2="char_416_zumama_1", focus=2)]
+[name="Eunectes"]  Bene. Ho deciso, Gavial.
+[name="Eunectes"]  In quel posto che si chiama Rhodes Island serve altra gente? Voglio unirmi anch'io a voi.
+[Character(name="char_187_ccheal_1#2", name2="char_416_zumama_1", focus=1)]
+[name="Gavial"]  Eh?
+[Character(name="char_187_ccheal_1#2", name2="char_416_zumama_1", focus=2)]
+[name="Eunectes"]  Voglio venire da voi a imparare la meccanica.
+[Character(name="char_187_ccheal_1#2", name2="char_416_zumama_1", focus=1)]
+[name="Gavial"]  Cosa?
+[Character(name="char_187_ccheal_1#2", name2="char_416_zumama_1", focus=2)]
+[name="Eunectes"]  Ci avevo già pensato, ad andare fuori a studiare, ma per via della tribù non l'avevo mai preso sul serio. Adesso credo che sia una buona occasione.
+[Character(name="char_187_ccheal_1#2", name2="char_411_tomimi_1#2", focus=2)]
+[name="Tomimi"]  A-allora vengo anch'io!
+[Character(name="char_187_ccheal_1#2", name2="char_411_tomimi_1#2", focus=1)]
+[name="Gavial"]  Cosa?!
+[Character(name="char_187_ccheal_1#2", name2="char_411_tomimi_1#2", focus=2)]
+[name="Tomimi"]  Se le cose stanno così, non resta che passare al piano di riserva… Mi basta stare vicino a Gavial!
+[name="Tomimi"]  Gavial, anch'io so combattere, posso esserti di sicuro d'aiuto!
+[Character(name="char_187_ccheal_1#2")]
+[name="Gavial"]  Ehm, Dottore, adesso che si fa?
+[Decision(options="Possono venire, ma non garantisco niente.;……;L'hai combinata tu, io non c'entro.",values="1;2;3")]
+[Predicate(references="1")]
+[name="Gavial"]  Già, tanto i test per operatori possono farli tutte e due.
+[Predicate(references="2")]
+[name="Gavial"]  Eh, Dottore, non tormentarla, mi raccomando.
+[Predicate(references="3")]
+[name="Gavial"]  Dot—to—re—!
+[Predicate(references="1;2;3")]
+[Character(name="char_187_ccheal_1#2", name2="char_411_tomimi_1", focus=1)]
+[name="Gavial"]  Lascia stare. Intanto tu va' col Dottore e impara qualcosa.
+[Character(name="char_187_ccheal_1#2", name2="char_411_tomimi_1", focus=2)]
+[name="Tomimi"]  Sì!
+[Character(name="char_017_homura_summer")]
+[name="Blaze"]  Ehi, Gavial, vieni a tradurmi cosa sta dicendo questa qui.
+[Character(name="char_415_flint_1#3")]
+[name="Flint"]  …
+[Character(name="char_187_ccheal_1")]
+[name="Gavial"]  Eh? Kemar?
+[Character(name="char_187_ccheal_1",name2="char_415_flint_1#3",focus=2)]
+[name="Flint"]  Io la seguirò.
+[Character(name="char_017_homura_summer",name2="char_187_ccheal_1",focus=2)]
+[name="Gavial"]  Dice che vuole venire con te.
+[Character(name="char_017_homura_summer",name2="char_187_ccheal_1",focus=1)]
+[name="Blaze"]  Ah, va bene. Picchia forte, come operatrice non dovrebbe avere problemi.
+[Character(name="char_187_ccheal_1",name2="char_415_flint_1#3",focus=1)]
+[name="Gavial"]  Dice che va bene.
+[Character(name="char_187_ccheal_1",name2="char_415_flint_1#5",focus=2)]
+[name="Flint"]  Bene.
+[Character(name="char_187_ccheal_1#2")]
+[name="Gavial"]  Mh? Aspetta, se se ne va Zumama, se ne va Tomimi e se ne va pure Kemar, le tribù come faranno?
+[Decision(options="E quando te ne sei andata tu, non ci hai pensato?",values="1")]
+[Predicate(references="1")]
+[name="Gavial"]  Ahahah, in quel momento ero furiosa, che vuoi!
+[Character(name="char_187_ccheal_1", name2="char_416_zumama_1#4", focus=2)]
+[name="Eunectes"]  È vero… Non posso abbandonare la mia tribù.
+[Character(name="avg_npc_074")]
+[name="Gran Sacerdote"]  Oh, su questo, secondo me, non dovete preoccuparvi troppo!
+[Character]
+[name="Archosauria A"]  Non sarà forte come Gavial, ma il Bruttone è comunque fortissimo.
+[name="Archosauria B"]  Vero, vero, anch'io voglio costruirne uno per giocarci.
+[name="Archosauria C"]  Tanto il tempio è distrutto: facciamo una gara a chi costruisce la macchina migliore, e chi la fa più forte diventa Gran Capo, che ne dite?
+[name="Archosauria D"]  Ehi, fare a botte è molto più divertente!
+[name="Archosauria C"]  Eh, anche questo è vero: neanche alle botte si può rinunciare. Come si fa?
+[name="Archosauria A"]  Ma quanto siete scemi! Basta fare a botte e gareggiare con le macchine allo stesso tempo!
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Gruppo di Archosauria"]  Ottima idea!
+[Character(name="avg_npc_074")]
+[name="Gran Sacerdote"]  Visto? In realtà non avete nessun motivo di preoccuparvi.
+[name="Gran Sacerdote"]  Da quello che ho visto io, quando chi comanda si scervella sul futuro, è proprio la gente comune ad adattarsi più in fretta.
+[name="Gran Sacerdote"]  Se vi dicessi che il primo Gran Capo, in realtà, fu un guerriero Tiacauh che duecento anni fa si proclamò tale da solo, e che prima di allora non c'era nessuna usanza di eleggere un Gran Capo, cosa pensereste?
+[Character(name="avg_npc_074",name2="char_416_zumama_1",focus=2)]
+[name="Eunectes"]  …Gran Sacerdote, perché non me l'hai mai detto?
+[Character(name="avg_npc_074",name2="char_416_zumama_1",focus=1)]
+[name="Gran Sacerdote"]  Oh, non credevo che fosse importante, no? Volevo solo dirti che la gente è tenace: non smette di vivere solo perché una tradizione scompare all'improvviso.
+[name="Gran Sacerdote"]  Anzi, l'ho sempre trovato strano: una tradizione è solo un rito per riunire le persone.
+[name="Gran Sacerdote"]  Ma quando una tradizione va avanti per qualche decina d'anni, vi convincete senza un motivo che sia sacra, intoccabile.
+[name="Gran Sacerdote"]  In realtà non è affatto così!
+[name="Gran Sacerdote"]  Per questo, quando hai detto che volevi far saltare in aria il tempio, ti ho dato ragione alzando tutte e due le mani, tutti e due i piedi e anche la coda!
+[name="Gran Sacerdote"]  Oh, no, aspetta, se alzo mani e piedi non posso alzare la coda… Mh? Forse potrei stendermi a pancia in giù? Fammi provare!
+[Character(name="avg_npc_074",name2="char_416_zumama_1",focus=2)]
+[name="Eunectes"]  …Ho capito.
+[Character(name="char_187_ccheal_1")]
+[name="Gavial"]  Ma tu quanti anni hai?
+[Character(name="avg_npc_074")]
+[name="Gran Sacerdote"]  Gli anni? Me li sono dimenticati.
+[name="Gran Sacerdote"]  E poi questo è il vostro modo di contare il tempo, con me non c'entra niente! Anche se, in effetti, ho solo dimenticato quando sono nato!
+[Character(name="char_187_ccheal_1")]
+[name="Gavial"]  Va bene… Comunque sia, qualcuno che faccia il Gran Capo ci vuole.
+[Character(name="char_187_ccheal_1", name2="avg_npc_075", focus=2)]
+[name="Inam"]  Ehi, ho sentito che Gavial e Zumama si sono sfidate di nuovo. Avete già finito?
+[Character(name="char_187_ccheal_1#2", name2="avg_npc_075", focus=1)]
+[name="Gavial"]  Mh?
+[Character(name="char_187_ccheal_1#2", name2="avg_npc_075", focus=2)]
+[name="Inam"]  Gavial, perché mi guardi così?
+[Character(name="char_187_ccheal_1#5", name2="avg_npc_075", focus=1)]
+[name="Gavial"]  Inam, ti andrebbe di fare la Gran Capo?
+[Character(name="char_187_ccheal_1#5", name2="avg_npc_075", focus=2)]
+[name="Inam"]  Eh?
+[Dialog]
+[stopmusic(fadetime=3)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=3, block=true)]
+[character]
+[Background(image="bg_corridor",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[PlayMusic(intro="$tech_intro", key="$tech_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Character(name="char_003_kalts_1",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Kal'tsit"]  In altre parole, dopo una serie di peripezie, siete finalmente riusciti a recuperare il motore e, dopo una riparazione d'emergenza, vi siete messi a fatica sulla via del ritorno.
+[Character(name="char_017_homura_3#1")]
+[name="Blaze"]  S-sì, esatto!
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  Dottore, mi pare di averti detto che il velivolo è un mezzo di trasporto molto prezioso.
+[Decision(options="Era una situazione particolare.;……;Non è colpa mia.",values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  Visto che il velivolo si può ancora riparare, non ti rimprovererò più di tanto. Però le spese di riparazione verranno detratte dallo stipendio tuo e di Blaze.
+[Character(name="char_017_homura_3#10", name2="char_003_kalts_1", focus=1)]
+[name="Blaze"]  Eh, anche dal mio…?
+[Character(name="char_017_homura_3#10", name2="char_003_kalts_1", focus=2)]
+[name="Kal'tsit"]  Un'operatrice d'élite deve assumersi più responsabilità.
+[Character(name="char_017_homura_3#10", name2="char_003_kalts_1", focus=1)]
+[name="Blaze"]  Ehm, va bene.
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  Quanto alle tre persone che avete portato con voi, visto che secondo voi hanno la stoffa per diventare operatrici, se ne occuperà il Dottore.
+[name="Kal'tsit"]  Gavial, sei soddisfatta di questo ritorno a casa?
+[Character(name="char_003_kalts_1", name2="char_187_ccheal_1", focus=2)]
+[name="Gavial"]  Mh? Soddisfatta sì. Neanch'io mi aspettavo che succedesse tutto questo, è stato divertente.
+[Character(name="char_003_kalts_1", name2="char_187_ccheal_1", focus=1)]
+[name="Kal'tsit"]  A dire il vero, avevo preparato un piano nel caso il Dottore non ti avesse riportata indietro.
+[Character(name="char_003_kalts_1", name2="char_187_ccheal_1", focus=2)]
+[name="Gavial"]  Perché?
+[Character(name="char_003_kalts_1", name2="char_187_ccheal_1", focus=1)]
+[name="Kal'tsit"]  Perché pensavo che ci fosse la possibilità che restassi nella tua terra.
+[Character(name="char_003_kalts_1", name2="char_187_ccheal_1", focus=2)]
+[name="Gavial"]  Eh? Kal'tsit, così mi offendi, però.
+[Character(name="char_003_kalts_1", name2="char_187_ccheal_1", focus=1)]
+[name="Kal'tsit"]  Ma tu non ti sei mai abituata alla vita qui fuori. Ancora oggi ti scontri a modo tuo, con violenza, con quello che succede ogni giorno su questa terra.
+[name="Kal'tsit"]  Diciamo così: se un giorno chiedessi di prenderti una pausa o di andartene, non ne sarei sorpresa.
+[Character(name="char_187_ccheal_1")]
+[name="Gavial"]  Ehi, Dottore, non ci ho capito molto, ma Kal'tsit si sta preoccupando per me, giusto?
+[Decision(options="Sì.;……;Forse.",values="1;2;3")]
+[Predicate(references="1")]
+[Character(name="char_003_kalts_1")] 
+[name="Kal'tsit"]  Dr. {@nickname}, se non hai altro da fare, puoi andare.
+[Predicate(references="2")]
+[Character(name="char_187_ccheal_1")]
+[name="Gavial"]  Tsk, in questi momenti il Dottore adora fare finta di niente.
+[name="Gavial"]  Allora lo prendo come se ti preoccupassi per me.
+[Predicate(references="3")]
+[Character(name="char_187_ccheal_1")]
+[name="Gavial"]  Sei proprio Kal'tsit: hai mandato in confusione perfino il Dottore.
+[Predicate(references="1;2;3")]
+[Character(name="char_187_ccheal_1")]
+[name="Gavial"]  Kal'tsit, io non me ne vado.
+[name="Gavial"]  Se allora ho deciso di andarmene, c'era anche un motivo: volevo davvero fare il medico.
+[name="Gavial"]  Certo, a quei tempi non pensavo proprio che sarei riuscita a diventarlo davvero, ma adesso sono contenta della decisione che ho preso.
+[name="Gavial"]  Dal punto di vista della medicina moderna, da noi è quasi come se i medici non ci fossero: chi si ammala se la cava o muore da solo, e al massimo per qualche malattia facile da curare c'è qualche rimedio della nonna.
+[name="Gavial"]  Se non me ne fossi andata, non avrei mai saputo com'è fatta davvero questa terra.
+[name="Gavial"]  Non avrei mai saputo che di tante malattie non si deve per forza morire, non avrei mai saputo che chi ha l'oripatia viene disprezzato, non avrei mai saputo che salvare la gente mi rende felice quanto picchiarla.
+[name="Gavial"]  Certo, là fuori è tutto davvero complicato: spesso non capisco cosa vuole certa gente, e non capisco neanche perché si debba arrivare a combattere.
+[name="Gavial"]  Ma adesso sono un medico, e il mio sogno è curare l'oripatia.
+[name="Gavial"]  C'è un posto, su questa terra, più adatto di questo per imparare a fare il medico?
+[Character(name="char_003_kalts_1", name2="char_187_ccheal_1", focus=1)]
+[name="Kal'tsit"]  Temo proprio di no.
+[Character(name="char_003_kalts_1", name2="char_187_ccheal_1#3", focus=2)]
+[name="Gavial"]  E allora, appunto. E poi voi ogni giorno vi ammazzate di fatica più di me: che senso ha che vi preoccupiate per me?
+[name="Gavial"]  Se proprio vuoi saperlo, Kal'tsit, semmai dovrei essere io a preoccuparmi per te.
+[name="Gavial"]  Mentre non c'ero, non ti sarai mica presa il mio lavoro di testa tua, sfiancandoti?
+[Character(name="char_003_kalts_1", name2="char_187_ccheal_1#3", focus=1)]
+[name="Kal'tsit"]  Niente affatto.
+[Character(name="char_003_kalts_1", name2="char_187_ccheal_1", focus=2)]
+[name="Gavial"]  Meglio così. Io vado a controllare l'oripatia di Zumama, voi chiacchierate pure con calma.
+[Character(name="char_017_homura_3#1")]
+[name="Blaze"]  Ah, allora io vado a vedere come sta Kemar… ah, no, adesso si chiama Flint. Vado a darle un'occhiata: con la storia della lingua, ho paura che si metta di nuovo a fare a botte con qualcuno…
+[Character(name="char_187_ccheal_1#3")]
+[name="Gavial"]  Dottore, Tomimi dovrebbe essere alla lezione di cultura generale: quando hai finito, ricordati di passare a darle un'occhiata.
+[Character(name="char_003_kalts_1", name2="char_187_ccheal_1#3", focus=1)]
+[name="Kal'tsit"]  Gavial.
+[Character(name="char_003_kalts_1", name2="char_187_ccheal_1", focus=2)]
+[name="Gavial"]  Mh?
+[Character(name="char_003_kalts_1", name2="char_187_ccheal_1", focus=1)]
+[name="Kal'tsit"]  Bentornata.
+[Character(name="char_003_kalts_1", name2="char_187_ccheal_1#5", focus=1)]
+[name="Gavial"]  Ahah.
+[Character(name="char_017_homura_3#1")]
+[name="Blaze"]  Eh, e io?!
+[Character(name="char_017_homura_3#1", name2="char_003_kalts_1", focus=2)]
+[name="Kal'tsit"]  La tua prossima missione era pronta già dalla settimana scorsa. In teoria sei in ritardo da un bel po'.
+[Character(name="char_017_homura_3#10", name2="char_003_kalts_1", focus=1)]
+[name="Blaze"]  Ah…
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[character]
+[Background(image="bg_corridor",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="char_003_kalts_1")] 
+[name="Kal'tsit"]  …
+[name="Kal'tsit"]  Per te dev'essere stato un viaggio un po' fuori dal senso comune.
+[name="Kal'tsit"]  Ma, proprio come il carattere di Gavial, è anche la prova di quanto questa terra sia piena di vita.
+[name="Kal'tsit"]  Nel lungo scorrere del tempo, molte cose hanno perso i loro colori di un tempo, e ciò che un tempo era scontato oggi è diventato raro e prezioso.
+[name="Kal'tsit"]  Siamo costretti a cercare la luce che filtra dalle crepe tra le persone, e a considerarlo normale.
+[name="Kal'tsit"]  Spero che questo viaggio abbia fatto capire a te e agli operatori che erano con te che certe cose non sono poi così irraggiungibili.
+[character]
+[name="Closure"]  Kal'tsit, c'è la riunione!
+[Character(name="char_003_kalts_1")] 
+[name="Kal'tsit"]  Lo so.
+[name="Kal'tsit"]  Allora, Dr. {@nickname}, c'è un sacco di lavoro che ti aspetta.
+[name="Kal'tsit"]  Spero che questa vacanza ti abbia dato abbastanza riposo.
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[Dialog]
+[Character]
+[Image]

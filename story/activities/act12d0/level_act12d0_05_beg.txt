@@ -1,0 +1,227 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_jungleentrance",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[playMusic(intro="$farce_intro", key="$farce_loop", volume=0.4)]
+[Character(name="char_187_ccheal_1")]
+[name="Gavial"]  Dottore, ormai siamo nel cuore della foresta pluviale.
+[name="Gavial"]  Qui è ancora più umido di prima, e gli alberi sono ancora più fitti.
+[name="Gavial"]  Guarda dove metti i piedi, non inciampare.
+[name="Gavial"]  Più avanti c'è una tribù, possiamo andare a dare un'occhiata.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background(image="bg_jungle_1",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="avg_npc_075",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Inam"]  Uaaah, che noia… quasi quasi mi faccio un pisolino…
+[Character(name="char_187_ccheal_1")]
+[name="Gavial"]  Inam!
+[Character(name="char_187_ccheal_1", name2="avg_npc_075", focus=2)]
+[name="Inam"]  Gavial? Ho sentito che alla cerimonia Zumama ti ha battuta. Che ci fai da queste parti?
+[Character(name="char_187_ccheal_1", name2="avg_npc_075", focus=1)]
+[name="Gavial"]  Le notizie ti arrivano in fretta, eh, Inam.
+[name="Gavial"]  Però, quando me l'ha detto Tomimi, non ci credevo: e invece tu sei diventata davvero la capa di una tribù.
+[Character(name="char_187_ccheal_1", name2="avg_npc_075", focus=2)]
+[name="Inam"]  Mica l'ho voluto io. È questa gente che ha deciso di seguirmi di testa sua, che ci posso fare?
+[Character(name="char_187_ccheal_1", name2="avg_npc_075", focus=1)]
+[name="Gavial"]  Come mai non sei venuta alla cerimonia?
+[Character(name="char_187_ccheal_1", name2="avg_npc_075", focus=1)]
+[name="Gavial"]  Dottore, questa è Inam, quella di cui ti parlava Tomimi.
+[Decision(options="Piacere.;……;Ciao!",values="1;2;3")]
+[Predicate(references="1")]
+[Character(name="avg_npc_075")]
+[name="Inam"]  Uh, qualcuno da fuori, in carne e ossa.
+[Predicate(references="2")]
+[Character(name="char_187_ccheal_1", name2="avg_npc_075", focus=2)]
+[name="Inam"]  Gavial, è qualcuno che ti sei portata da fuori? Quanta timidezza.
+[Character(name="char_187_ccheal_1", name2="avg_npc_075", focus=1)]
+[name="Gavial"]  Al Dottore non piace molto parlare, tutto qui.
+[Predicate(references="3")]
+[Character(name="char_187_ccheal_1", name2="avg_npc_075", focus=2)]
+[name="Inam"]  Ehi! Gavial, questa tua conoscenza è solare proprio come te.
+[Predicate(references="1;2;3")]
+[Character(name="char_187_ccheal_1#2", name2="avg_npc_075", focus=1)]
+[name="Gavial"]  Mh? Inam, come mai anche tu parli la lingua di Sargon?
+[Character(name="char_187_ccheal_1#2", name2="avg_npc_075", focus=2)]
+[name="Inam"]  Ufficialmente io sono la messaggera di questa zona.
+[Character(name="char_187_ccheal_1", name2="avg_npc_075", focus=1)]
+[name="Gavial"]  La messaggera? Eh?
+[Character(name="char_187_ccheal_1", name2="avg_npc_075", focus=2)]
+[name="Inam"]  Tu… uff, lascia stare. Da come reagisci, almeno si capisce che sai già cos'è una messaggera.
+[name="Inam"]  Non come gli altri: anche se gli dico “messaggera”, non sanno neanche di cosa parlo.
+[Character(name="char_187_ccheal_1", name2="avg_npc_075", focus=1)]
+[name="Gavial"]  Aspetta, e da quando saresti una messaggera?
+[Character(name="char_187_ccheal_1", name2="avg_npc_075", focus=2)]
+[name="Inam"]  Lo sono da sempre…
+[name="Inam"]  Questo è pur sempre territorio di Sargon, eh. Non crederai mica che Sargon non sappia proprio niente di questa zona.
+[Character(name="char_187_ccheal_1", name2="avg_npc_075", focus=1)]
+[name="Gavial"]  Cosa, non è così?
+[Character(name="char_187_ccheal_1", name2="avg_npc_075", focus=2)]
+[name="Inam"]  Certo che no. A quanto ne so, qualche centinaio di anni fa questa zona era una miniera di un insediamento di Sargon.
+[name="Inam"]  Ma poi, per via di una Catastrofe, quella città mobile se n'è andata e la miniera è stata abbandonata.
+[name="Inam"]  Quelli che sono rimasti allora, più quelli che sono tornati dopo, sono più o meno la gente che ci vive oggi.
+[name="Inam"]  Pare che una volta anche le autorità avessero pensato di portare qui la città mobile più vicina per rimettere in uso la zona.
+[name="Inam"]  Più di dieci anni fa: quella volta che sai anche tu.
+[Character(name="char_187_ccheal_1", name2="avg_npc_075", focus=1)]
+[name="Gavial"]  Ah, quella volta. L'abbiamo vista sia io che Zumama, e da quel giorno lei è diventata un po' strana.
+[Character(name="char_187_ccheal_1", name2="avg_npc_075", focus=2)]
+[name="Inam"]  Davvero? Mah, alla fine non so neanche perché ci abbiano rinunciato. Forse hanno fatto dei rilievi e hanno scoperto che questa zona mineraria non valeva poi così tanto.
+[name="Inam"]  Del resto, se parcheggiassero una città da queste parti, sarebbe troppo lontana da tutte le altre.
+[name="Inam"]  Ho sentito dire che tanto tempo fa questa terra di nessuno era piuttosto prospera, anche se non so quanto tempo fa.
+[name="Inam"]  Lasciamo perdere. Comunque io, più o meno a… mh? Quanti anni avevo? Vabbè, comunque, appena diventata messaggera mi hanno spedita qui.
+[Character(name="char_187_ccheal_1", name2="avg_npc_075", focus=1)]
+[name="Gavial"]  Ah.
+[Character(name="char_187_ccheal_1", name2="avg_npc_075", focus=2)]
+[name="Inam"]  Uff, per una volta che trovo qualcuno con cui parlare di queste cose, non potresti almeno far finta che ti interessi?
+[Character(name="char_187_ccheal_1", name2="avg_npc_075", focus=1)]
+[name="Gavial"]  Che seccatura. Però, se sei la messaggera, com'è che non ti ho mai vista andare via da qui?
+[Character(name="char_187_ccheal_1", name2="avg_npc_075", focus=2)]
+[name="Inam"]  Ma è ovvio: questo posto è talmente isolato che, a parte andare in città a comprare qualcosa, di lettere da spedire non ce n'è mai!
+[name="Inam"]  Da quando faccio la messaggera fino a oggi, l'unica persona che se n'è andata davvero e ha mantenuto i contatti con questo posto sei tu!
+[name="Inam"]  Visto che non avevo proprio niente da fare, ho cominciato ad andare nella città più vicina a comprare un po' di roba per scambiarla con la gente di qui.
+[name="Inam"]  E col tempo sono diventata la Inam che commercia, come dicono tutti.
+[Character(name="char_187_ccheal_1", name2="avg_npc_075", focus=1)]
+[name="Gavial"]  Ah, ecco. Prima non me n'ero mai accorta.
+[Character(name="char_187_ccheal_1", name2="avg_npc_075", focus=2)]
+[name="Inam"]  Com'eri prima, sarebbe stato strano se te ne fossi accorta…
+[name="Inam"]  Comunque, anche se in pratica sono cresciuta in città, adesso preferisco la vita di qui.
+[name="Inam"]  È semplice, che c'è di male?
+[Character(name="char_187_ccheal_1", name2="avg_npc_075", focus=1)]
+[name="Gavial"]  In effetti mi è sempre sembrato che tu non fossi poi tanto diversa dagli altri Liberi della foresta.
+[Character(name="char_187_ccheal_1", name2="avg_npc_075", focus=2)]
+[name="Inam"]  Lo prendo come un complimento. Allora, che ti serve da me?
+[Character(name="char_187_ccheal_1", name2="avg_npc_075", focus=1)]
+[name="Gavial"]  Prima una domanda: che storia è quella delle AUS? Non le avrai chiamate tu?
+[Character(name="char_187_ccheal_1", name2="avg_npc_075", focus=2)]
+[name="Inam"]  Le AUS? Ma figurati! Sono un gruppo che conosce perfino una come me, che non ha visto niente del mondo: come potrei farle venire io?
+[name="Inam"]  Anzi, quando le ho viste, ero io la più sorpresa di tutti, sai?
+[name="Inam"]  Erano solo di passaggio, davvero. E in quei giorni gli ho pure fatto da interprete.
+[name="Inam"]  Ah, a parlarne mi gaso tutta! Arrivi giusto in tempo: con chi non le conosce non so neanche come vantarmene.
+[name="Inam"]  Ho anche un loro disco autografato, lo vuoi vedere?
+[Character(name="char_187_ccheal_1", name2="avg_npc_075", focus=1)]
+[name="Gavial"]  Lascia stare, non sono una loro fan. Mi sembrava solo un po' strano, tutto qui.
+[Character(name="char_187_ccheal_1", name2="avg_npc_075", focus=2)]
+[name="Inam"]  Mah, a quanto pare in tutto questo tempo là fuori non ti sei fatta un gusto migliore, Gavial.
+[Character(name="char_187_ccheal_1", name2="avg_npc_075", focus=1)]
+[name="Gavial"]  Vuoi che ti prenda a pugni? Piuttosto: io e il Dottore stiamo andando da Zumama, e passando di qui volevamo rifornirci da te.
+[Character(name="char_187_ccheal_1", name2="avg_npc_075", focus=2)]
+[name="Inam"]  Va bene. Di solito si fa a baratto, ma visto che ormai sai come funziona là fuori, puoi pagarmi anche coi soldi veri.
+[name="Inam"]  …Ah, aspetta, con tutte le tue domande mi hai fatto andare in confusione: quasi dimenticavo che anch'io dovevo parlarti di una cosa.
+[Character(name="char_187_ccheal_1", name2="avg_npc_075", focus=1)]
+[name="Gavial"]  Eh?
+[Character(name="char_187_ccheal_1", name2="avg_npc_075", focus=2)]
+[name="Inam"]  Per caso hai un'amica che si chiama Croissant?
+[Character(name="char_187_ccheal_1", name2="avg_npc_075", focus=1)]
+[name="Gavial"]  Croissant? È con noi, la stiamo cercando! L'hai vista?
+[Character(name="char_187_ccheal_1", name2="avg_npc_075", focus=2)]
+[name="Inam"]  Prova a dare un'occhiata al mercato.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_village",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="avg_npc_071", name2="avg_npc_070", focus=1)]
+[name="Archosauria A"]  Venghino, signori, venghino! Sculture di legno appena intagliate!
+[Character(name="avg_npc_071", name2="avg_npc_070", focus=2)]
+[name="Archosauria B"]  Guardate qua! Minerale tramandato dalla generazione di mio nonno! Ci fate armi affilatissime, garantito!
+[Decision(options="C'è perfino un mercato come si deve.;……;Che vivacità.",values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Character(name="avg_npc_075")]
+[name="Inam"]  Ahah, gliel'ho insegnato io a gridare così. Rende bene l'idea, no?
+[name="Inam"]  Ecco, Croissant è laggiù.
+[Dialog]
+[Character]
+[Character(name="char_201_moeshd",fadetime=1,block=true)]
+[delay(time=2)]
+In un angolo del mercato, Croissant è impegnata in un braccio di ferro con un Archosauria.
+Croissant indica il minerale che l'altro tiene in mano, poi la conchiglia che tiene in mano lei. L'altro scuote la testa.
+Croissant aggrotta la fronte e agita la mano, come chi si rassegna a un doloroso sacrificio.
+Dalla tasca tira fuori un sasso, indica di nuovo la conchiglia, poi il minerale dell'altro. Lui ci pensa un po', e stavolta annuisce.
+Per tutto lo scambio Croissant mantiene un'aria afflitta, ma appena l'altro si volta il suo viso si illumina di un sorriso.
+[delay(time=1)]
+[Character(name="char_201_moeshd")]
+[name="Croissant"]  Che bello questo minerale, eh! Mmh mmh, stavolta ci ho guadagnato~
+[delay(time=1)]
+[PlaySound(key="$d_gen_walk_n", volume=0.6)]
+[Character(name="char_187_ccheal_1#3")]
+[name="Gavial"]  Croissant, che ci fai qui a fare affari?
+[Character(name="char_201_moeshd")]
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Croissant"]  Gavial, Dottore! Ehilà, finalmente eccovi!
+[Decision(options="Tutto a posto?;……;Riesci a comunicare con la gente di qui?",values="1;2;3")]
+[Predicate(references="1")]
+[Character(name="char_201_moeshd")]
+[name="Croissant"]  Tutto a posto, tutto a posto, sto benone~
+[Predicate(references="2")]
+[Character(name="char_201_moeshd")]
+[name="Croissant"]  Ahahah, Dottore, non fare quella faccia, dai.
+[Character(name="char_201_moeshd")]
+[name="Croissant"]  Stavo giusto per farmi accompagnare da Inam al tempio a cercarvi.
+[Predicate(references="3")]
+[Character(name="char_201_moeshd")]
+[name="Croissant"]  Eh, no, però per fare affari non serve mica parlare la stessa lingua!
+[Predicate(references="1;2;3")]
+[Character(name="avg_npc_075")]
+[name="Inam"]  L'altro ieri l'ho trovata per caso per strada. Sembrava una forestiera, così l'ho portata qui.
+[name="Inam"]  Questa ragazza è bravissima a fare affari. Non parla la loro lingua, ma ha trovato il modo di farsi capire dai miei con la lingua dei mercanti, e si è ambientata subito.
+[Character(name="char_187_ccheal_1")]
+[name="Gavial"]  Si vede. Croissant, hai incontrato qualcun altro?
+[Character(name="char_187_ccheal_1", name2="char_201_moeshd", focus=2)]
+[name="Croissant"]  No. L'ho chiesto anche a Inam, ma neanche lei ha saputo niente del genere.
+[Character(name="char_187_ccheal_1", name2="char_201_moeshd", focus=1)]
+[name="Gavial"]  Va bene, almeno tu stai bene. Mancano Utage e Blaze. Per Blaze, che si è buttata giù per prima di sua iniziativa, non mi preoccupo più di tanto. Quanto a Utage…
+[PlaySound(key="$rungeneral", volume=0.6)]
+[Character(name="avg_npc_073")]
+[stopmusic(fadetime=2)]
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Archosauria"]  Inam, guai! Un gruppo di Archosauria sta piombando sulla nostra tribù!
+[Character(name="avg_npc_073", name2="avg_npc_075", focus=2)]
+[name="Inam"]  Cosa? Quale tribù ha avuto la faccia tosta?
+[Character(name="avg_npc_073", name2="avg_npc_075", focus=1)]
+[name="Archosauria"]  Sembra la tribù del Grande Albero! Ma a guidarli c'è un tipo strambo con una spada!
+[Character(name="avg_npc_073", name2="avg_npc_075", focus=2)]
+[name="Inam"]  Eh? Un tipo strambo?
+[Decision(options="Che succede?", values="1")]
+[Predicate(references="1")]
+[Character(name="avg_npc_075")]
+[name="Inam"]  I miei dicono che un tipo strambo con una spada sta piombando qui con un branco di Archosauria. Che diavolo sarebbe, un tipo strambo con una spada?!
+[Character(name="avg_npc_075", name2="char_201_moeshd#4", focus=2)]
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[name="Croissant"]  Aspetta, con una spada, strambo… Non sarà mica Utage?!
+[Character(name="avg_npc_075", name2="char_201_moeshd#4", focus=1)]
+[name="Inam"]  È una vostra compagna? Tsk, comunque sia, sembra che siano già entrati. Gavial, e anche tu laggiù col cappuccio: datemi una mano!
+[Character(name="avg_npc_075", name2="char_201_moeshd#2", focus=2)]
+[name="Croissant"]  Ah, vengo anch'io!
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_jungle_1",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="char_337_utage_1")]
+[name="Utage"]  Forza, ragazzi, all'attacco!
+[name="Utage"]  Eh, tanto non capite cosa dico, però forza, eh~
+[name="Utage"]  Ahah, all'inizio mi scocciava un po', ma andare in giro a fare a botte con questa banda non è niente male, dai.
+[Character(name="char_187_ccheal_1#2")]
+[name="Gavial"]  Ehi, Utage, ma che diavolo stai facendo?!
+[Character(name="char_337_utage_1")]
+[name="Utage"]  Ehi, Gavial, Croissant, e anche il Dottore! Ciaooo!
+[Character(name="char_187_ccheal_1#4")]
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Gavial"]  Ciao un corno! Perché hai portato questa gente ad attaccare il villaggio?!
+[Character(name="char_337_utage_1")]
+[name="Utage"]  Eh? Questo è il tuo paese, Gavial? Allora niente saccheggio.
+[Character(name="char_201_moeshd#4")]
+[name="Croissant"]  Fai fermare anche gli altri!
+[Character(name="char_337_utage_1")]
+[name="Utage"]  Ehm, però, ecco, loro non capiscono quello che dico.
+[Character(name="char_187_ccheal_1#4")]
+[name="Gavial"]  Tsk, non c'è altro da fare: mettiamo al tappeto tutti questi idioti.
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Dialog]
+[Character]
+[Image]

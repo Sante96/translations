@@ -1,0 +1,230 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_black",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[playMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.4)]
+[Delay(time=1)]
+Qui c'è tutto ciò che desideri.
+L'attimo di quiete che tanto bramavi, una terra senza guerre, l'abbraccio di una madre.
+La tua coscienza si espande all'infinito, spezzi le catene: ora la libertà è tua.
+[Dialog]
+[delay(time=1)]
+[Decision(options="Cos'è la libertà?;Finalmente, la libertà!", values="1;2")]
+[Predicate(references="1")]
+Nel senso comune, la libertà è uno stato relativo: significa assenza di vincoli. Ma chi dice così, spesso, resta comunque vincolato dal proprio corpo.
+La tua, invece, è libertà vera.
+[Predicate(references="2")]
+Esatto, anima cara: la libertà è tua per sempre, per sempre e ancora per sempre.
+[Predicate(references="1;2")]
+Sei come un sasso ostinato nel lungo fiume del tempo: la corrente si porterà via le tue responsabilità, il tuo destino, i tuoi desideri, i tuoi legami, ma tu, soltanto tu, resterai qui per l'eternità.
+Non possiedi niente, e niente possiede te.
+[Decision(options="Non c'è niente di più bello!;Responsabilità, destino, desideri, legami…", values="1;2")]
+[Predicate(references="1")]
+Ora comprendi ogni cosa: stai parlando con un'entità sconosciuta. Dovresti provare un sacro timore, e offrirle il tuo sangue più puro.
+Oppure, più semplicemente, hai perso i sensi per un urto e stai facendo una conversazione senza senso con una proiezione della tua mente.
+[Decision(options="Fonderò qui il mio regno!;No, ci ho ripensato: preferisco il dolore.", values="3;4")]
+[Predicate(references="3")]
+Scelta magnifica, Maestà. Questo luogo è più vasto della terra intera: qui puoi costruire tutto ciò che desideri.
+Dunque, per prima cosa, fondiamo uno Stato. Che ne dici di chiamarlo Stato dell'Esistenza?
+Uno Stato fondato sul nulla resterà in piedi per l'eternità—
+Oh no, maledizione: pare che la nostra grande impresa debba interrompersi qui.
+Come un raggio di luce che filtra tra le tende, un indolenzimento fortissimo invade all'istante tutta la tua coscienza.
+[Predicate(references="4")]
+Ti piace il dolore, ti piace darti senza risparmio, ti piace gettarti tra le fiamme di tua volontà, ti piace farti del male.
+Le persone intelligenti cercano sempre un fallimento della misura giusta, qualche perdita da arginare in tempo: credono che sia il modo più efficace per crescere.
+Non montarti la testa, Eccellenza del Dipartimento del Nulla.
+E allora, per cominciare, eccoti un po' del dolore che ami tanto—
+Da ogni muscolo del tuo corpo arriva un indolenzimento atroce.
+[Predicate(references="2")]
+Soldato, hai sopportato innumerevoli dolori e assistito a innumerevoli sconfitte, e ben poche di queste cose ti hanno dato gioia.
+Eppure è grazie a loro che hai fatto tutta questa strada. Sono veleno, sono catene, non ti danno pace.
+Certe cose ormai non si possono rimediare, e altre non tocca a te portarle sulle spalle.
+[Decision(options="Hai ragione, è ora che mi riposi.;No, c'è qualcuno che mi aspetta.",values="5;6")]
+[Predicate(references="5")]
+Bene, tesoro, così va bene.
+Rilassati: ti canterò una ninna nanna, e dormirai per sempre, senza che niente ti disturbi.
+Oh, però, proprio mentre stai per addormentarti, all'improvviso ti assale una sensazione fortissima: è dolore!
+[Predicate(references="6")]
+Oh, sì, lo ammetto: sono bravi ragazzi.
+Ma ci hai mai pensato? Possono andare avanti anche senza di te: non sei tu a dover rispondere di loro.
+Le tue responsabilità, il tuo destino, i tuoi desideri, i tuoi legami con loro: e se fosse tutto solo un tuo delirio?
+…Va bene, so che hai già deciso. E allora eccoti una sorpresa: esatto, proprio il dolore che ami tanto!
+Da ogni muscolo del tuo corpo arriva un indolenzimento atroce.
+[Predicate(references="3;4;5;6")]
+Subito dopo, arriva una voce lontana ma familiare.
+[name="？？？"]  …tore, Dottore!
+Amiya? No, non è lei: questa voce è più matura di quella di Amiya.
+[name="？？？"]  Sta qui per terra da un'eternità e ancora non si sveglia. Che seccatura.
+[Dialog]
+[PlaySound(key="$fightgeneral")]
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[PlaySound(key="$fightgeneral")]
+[CameraShake(duration=0.2, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true)]
+[Delay(time=0.55)]
+[PlaySound(key="$fightgeneral")]
+[CameraShake(duration=0.7, xstrength=10, ystrength=12, vibrato=30, randomness=120, fadeout=true, block=true)]
+…E più violenta.
+Senti qualcosa colpire più volte quella che dovrebbe essere la tua guancia: a quanto pare, chi parla ha anche l'ottima qualità di mantenere la parola.
+[name="？？？"]  E adesso? Non si sveglia neanche così… Tanto Amiya non c'è: proviamo ad afferrare il Dottore e a fargli fare qualche giro di mulinello.
+[name="？？？"]  Il mulinello? È divertente? Voglio farlo anch'io!
+Pare che stiano per passare alle maniere forti; e questa seconda voce, che si è appena intromessa, ha un che di innocente.
+In una situazione del genere, la bella qualità dell'innocenza significa una cosa sola: fa sul serio.
+[Decision(options="No, voglio tornare indietro!;Aprire gli occhi",values="1;2")]
+[Predicate(references="1")]
+Oh, che peccato: certi viaggi non dipendono dalla tua volontà, e l'occasione di intraprendere questo l'hai ormai persa.
+Ma non agitarti, di occasioni ce ne saranno tante. E ora, apriamo gli occhi…
+[Predicate(references="2")]
+[Predicate(references="1;2")]
+[PlayMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.8, crossfade=1, delay=0.5)]
+[Blocker(a=1, r=0,g=0, b=0, block=true)]
+[Background(image="bg_desert_1",x=-100, y=-50,xScale=1.3, yScale=1.3, fadetime=2)]
+[Image(image="ac12_1",x=0,y=0,xScale=1, yScale=1)]
+[Dialog]
+[Blocker(a=0.7, r=0, g=0, b=0,fadetime=0.8, block=true)]
+[Blocker(a=1, r=0, g=0, b=0,fadetime=0.2, block=true)]
+[Blocker(a=0, r=0, g=0, b=0,fadetime=2,block=false)]
+[Delay(time=1)]
+[Delay(time=2)]
+[name="Ceobe"]  Gavial, come si fa il mulinello?
+[name="Gavial"]  Il mulinello è così: prendi l'altro per le gambe o per le braccia, e cominci a girare su te stessa.
+[name="Gavial"]  Quando ti sembra che basti, molli la presa.
+[name="Ceobe"]  Sembra divertentissimo! Posso provare?
+[name="Gavial"]  Certo, il Dottore poi l'afferro io al volo… Mh?
+[name="Gavial"]  Dottore, finalmente hai aperto gli occhi.
+[CameraShake(duration=0.5, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Ceobe"]  Ah, il Dottore ha aperto gli occhi!
+[name="Gavial"]  Kay, non saltare addosso al Dottore così di colpo: con te sopra, rischia di perdere di nuovo i sensi.
+[name="Ceobe"]  Oh, scusa, Dottore!
+[Dialog]
+[character]
+[stopmusic(fadetime=2)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[image]
+[Background(image="bg_desert_1",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[PlayMusic(intro="$farce_intro", key="$farce_loop", volume=0.8, crossfade=1, delay=0.5)]
+[Character(name="char_187_ccheal_1", name2="char_2013_cerber_1",fadetime=2,block=true)]
+[delay(time=2)]
+[Decision(options="State bene?;……;Poco fa mi hai dato degli schiaffi?",values="1;2;3")]
+[Predicate(references="1")]
+[Character(name="char_187_ccheal_1", name2="char_2013_cerber_1",focus=1)]
+[name="Gavial"]  Tutto a posto. Da quest'altezza, è una sciocchezza.
+[Character(name="char_187_ccheal_1", name2="char_2013_cerber_1",focus=2)]
+[name="Ceobe"]  Anch'io sto bene!
+[Predicate(references="2")]
+[Character(name="char_187_ccheal_1#3")]
+[name="Gavial"]  Ehi, non dirmi, Dottore… hai di nuovo perso la memoria per una caduta?
+[Decision(options="Ho perso la memoria.;Signorina, e lei chi è?",values="4;5")]
+[Predicate(references="4")]
+[Character(name="char_187_ccheal_1")]
+[name="Gavial"]  Dottore, non dimenticare che sono un medico.
+[Predicate(references="5")]
+[Character(name="char_187_ccheal_1#3")]
+[name="Gavial"]  Fai ancora battute, quindi niente di grave.
+[Predicate(references="3")]
+[Character(name="char_187_ccheal_1#3")]
+[name="Gavial"]  Eccome se te li ho dati.
+[Predicate(references="1;3;4;5")]
+[Character(name="char_187_ccheal_1", name2="char_2013_cerber_1",focus=1)]
+[name="Gavial"]  Comunque, Dottore, ti spiego la situazione in due parole.
+[name="Gavial"]  In poche parole: siamo precipitati.
+[Character(name="char_187_ccheal_1", name2="char_2013_cerber_1",focus=2)]
+[name="Ceobe"]  Siamo caduti da altissimo! Fiuuu—! Bum! Così.
+[Decision(options="Un po' più nel dettaglio.;……;Così è troppo poco!",values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Character(name="char_187_ccheal_1", name2="char_2013_cerber_1",focus=1)]
+[name="Gavial"]  Tsk, va bene. In breve, Dottore, hai avuto sfortuna: durante l'attacco l'esplosione è avvenuta proprio vicino al tuo posto, lo spostamento d'aria ti ha fatto volare contro la parete e hai perso i sensi.
+[name="Gavial"]  Non preoccuparti, le ferite te le ho già fasciate io: niente di grave. E poi, rispetto ai tuoi primi tempi a Rhodes Island, il tuo fisico è migliorato parecchio. Niente male, Dottore.
+[Character(name="char_187_ccheal_1", name2="char_2013_cerber_1",focus=2)]
+[name="Ceobe"]  Uuh, Dottore, scusa, dovevo prenderti al volo, ma il rumore dell'esplosione mi ha spaventata…
+[Character(name="char_187_ccheal_1", name2="char_2013_cerber_1",focus=1)]
+[name="Gavial"]  Non è colpa tua. A dire il vero, nemmeno io mi aspettavo che quei mocciosi avessero pure armi antiaeree.
+[Decision(options="Quindi te l'aspettavi, un attacco?", values="1")]
+[Predicate(references="1")]
+[Character(name="char_187_ccheal_1")]
+[name="Gavial"]  Certo, non te l'avevo detto? Dalle mie parti la gente ama menare le mani, anche se nessuno di loro riesce a battermi.
+[Decision(options="E gli altri?", values="1")]
+[Predicate(references="1")]
+[Character(name="char_187_ccheal_1")]
+[name="Gavial"]  Durante la caduta, per controllare la quota, gli altri si sono lanciati a metà strada.
+[name="Gavial"]  Per proteggerti, io e Ceobe ci siamo lanciate per ultime.
+[name="Gavial"]  Ah, giusto, Lancet-2 dovrebbe essere rimasta sul velivolo.
+[Decision(options="E il velivolo?", values="1")]
+[Predicate(references="1")]
+[Character(name="char_187_ccheal_1")]
+[name="Gavial"]  Se non ricordo male, è da quella parte. Ecco, dovrebbe essere subito dopo quel pendio.
+[Decision(options="Andiamo prima a dare un'occhiata.", values="1")]
+[Predicate(references="1")]
+[Character(name="char_187_ccheal_1")]
+[name="Gavial"]  D'accordo.
+[Dialog]
+[character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_desert_2",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[name="Gavial"]  Guarda, quello è il nostro velivolo.
+[name="Gavial"]  Uh, sta fumando. Ho idea che non si possa più usare.
+[name="Gavial"]  Però sembra che si possa ancora riparare.
+[name="Ceobe"]  Dottore, Gavial, c'è gente vicino al velivolo!
+[name="Gavial"]  Mh? Quelli sono…
+[Dialog]
+[character]
+[stopmusic(fadetime=3)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_desert_2",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[CameraShake(duration=0.5, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Character(name="char_285_medic2_1")]
+[name="Lancet-2"]  Per favore, non avvicinatevi. Anche se ho il dovere di proteggere le proprietà di Rhodes Island, sono soltanto un'apparecchiatura medica, uuh…
+[PlayMusic(intro="$nervous_intro", key="$nervous_loop", volume=0.8, crossfade=0.5)]
+[Character(name="avg_npc_071", name2="avg_npc_070", focus=1)]
+[name="Archosauria A"]  Ehi, sembra che questa macchina sappia parlare.
+[Character(name="avg_npc_071", name2="avg_npc_070", focus=2)]
+[name="Archosauria B"]  Già, non solo dal cielo è caduta una macchina così incredibile, ma dentro c'è pure una macchina che parla!
+[Character(name="avg_npc_070")]
+[name="Archosauria C"]  Ehi, secondo voi non è che dentro c'è una persona?
+[Character(name="avg_npc_071", name2="avg_npc_070", focus=1)]
+[name="Archosauria A"]  Boh. E se ci portassimo via anche questa? Al capo piacerà di sicuro.
+[Character(name="avg_npc_071", name2="avg_npc_070", focus=2)]
+[name="Archosauria B"]  Ben detto, fratelli, carichiamocela in spalla!
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Character(name="char_285_medic2_1")]
+[name="Lancet-2"]  Aiutooo—
+[character]
+[Dialog]
+[PlaySound(key="$rungeneral", volume=1)]
+[Character(name="char_187_ccheal_1#4",fadetime=1,block=true)]
+[delay(time=0.6)]
+[name="Gavial"]  Giù le mani!
+[Character(name="avg_npc_071")]
+[name="Archosauria A"]  …&% (Chi va là?!)
+[Character(name="char_187_ccheal_1#4")]
+[name="Gavial"]  Osate rubare la nostra roba? Siete stanchi di vivere!
+[Character(name="avg_npc_071", name2="avg_npc_070", focus=1)]
+[name="Archosauria A"]  …￥%%# (Chi lo dice che è roba vostra? È caduta dal cielo!)
+[Character(name="avg_npc_071", name2="avg_npc_070", focus=2)]
+[name="Archosauria B"]  !@#%…& (Esatto, siamo arrivati prima noi, quindi è nostra!)
+[Character(name="char_187_ccheal_1#2")]
+[name="Gavial"]  Tsk, non hanno tutti i torti.
+[Decision(options="Gavial, cosa stanno dicendo?", values="1")]
+[Predicate(references="1")]
+[Character(name="char_187_ccheal_1")]
+[name="Gavial"]  Mh? Ah, giusto, dimenticavo che voi non capite la lingua di qui.
+[name="Gavial"]  Anche questa è Sargon, ma qui nessuno parla la normale lingua di Sargon.
+[name="Gavial"]  Facciamo così: se c'è qualcosa che devi sapere, te lo traduco io.
+[name="Gavial"]  Per il resto, cerca di intuire!
+[Character(name="avg_npc_071", name2="avg_npc_070", focus=1)]
+[name="Archosauria A"]  …&*# (Cos'avete da confabulare laggiù, bastardi!)
+[Character(name="char_187_ccheal_1#3")]
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Gavial"]  Dicevo che, se questa roba è vostra, mi basta stendervi tutti e diventa mia!
+[Character(name="avg_npc_071", name2="avg_npc_070", focus=2)]
+[name="Archosauria B"]  &&…!@ (Cosa? Questa donna è troppo arrogante! Fratelli, addosso!)
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Dialog]
+[Character]
+[Image]

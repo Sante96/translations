@@ -1,0 +1,482 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 中秋 史尔特尔
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[playMusic(intro="$path_intro", key="$path_loop", volume=0.4)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background(image="bg_laccolith",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+7:10 A.M.  Meteo/Sereno
+Estrema periferia di Kazdel
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background(image="bg_county_1",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[PlaySound(key="$d_gen_walk_n")]
+[Character(name="char_350_surtr_1#3",fadetime=1,blo=true)]
+[delay(time=2)]
+[name="Surtr"]  La destinazione della missione è questa?
+[Dialog]
+[PlaySound(key="$d_gen_walk_n")]
+[Character(name="char_219_meteo_1",fadetime=1,blo=true)]
+[delay(time=2)]
+[name="Meteorite"]  A giudicare dalle immagini dovrebbe essere proprio qui: il villaggio mobile di Bellony.
+[name="Meteorite"]  Più che un villaggio mobile, direi che l'intero villaggio è un gigantesco carrello da miniera.
+[name="Meteorite"]  Estrae il minerale con le trivelle alimentate a Originium che si porta dietro: così è autosufficiente, e vendendo le risorse in eccesso alle città vicine ci guadagna pure.
+[name="Meteorite"]  E se trova grandi rovine, può addirittura chiedere alle grandi città mobili dei dintorni di finanziare gli scavi.
+[Character(name="char_350_surtr_1#6",name2="char_219_meteo_1",focus=1)]
+[name="Surtr"]  Sarà pure così, ma questo villaggio è proprio malridotto.
+[name="Surtr"]  Polvere dappertutto, recinzioni a pezzi. La gente va e viene, eppure nessuno si prende la briga di sistemare niente.
+[name="Surtr"]  Non sembra un posto molto interessante.
+[Character(name="char_350_surtr_1#6",name2="char_219_meteo_1",focus=2)]
+[name="Meteorite"]  Gran parte di Terra non è interessante, ma anche chi vive nei posti noiosi ha la sua vita.
+[Character]
+[Dialog]
+[PlaySound(key="$rungeneral", volume=0.9)]
+[name="Bambino gracile"]  Aspetta, ridammelo!
+[name="Bambino dispettoso"]  Che vuoi! Non avevi detto tu che questi gelati ce li saremmo divisi tutti?
+[name="Bambino gracile"]  Non correre! Prima di arrivare a casa li avrai già fatti sciogliere!
+[name="Bambino gracile"]  Scemo, dammeli!
+[name="Bambino dispettoso"]  Neanche per sogno, corro più veloce di te, li porto io a papà!
+[name="Bambino gracile"]  Aspettami!!
+[PlaySound(key="$rungeneral", volume=0.9)]
+[Character]
+[Dialog]
+[delay(time=1)]
+[Character(name="char_350_surtr_1#6",name2="char_219_meteo_1",focus=2)]
+[name="Meteorite"]  C'è tanta gente che lotta per sopravvivere in posti così difficili, ma questo non vuol dire che sia infelice.
+[Character(name="char_350_surtr_1#6",name2="char_219_meteo_1",focus=1)]
+[name="Surtr"]  Corrono di qua e di là per un gelato qualunque, incuranti del chiasso intorno, e continueranno così finché non saranno grandi.
+[name="Surtr"]  E questa sarebbe felicità?
+[Character(name="char_350_surtr_1#6",name2="char_219_meteo_1",focus=2)]
+[name="Meteorite"]  …Ti sei arrabbiata, per caso?
+[Character(name="char_350_surtr_1#3",name2="char_219_meteo_1",focus=1)]
+[name="Surtr"]  Figurati se mi arrabbio perché dei mocciosi corrono all'impazzata senza badare agli altri e sollevano un polverone.
+[Character(name="char_350_surtr_1#3",name2="char_219_meteo_1",focus=2)]
+[name="Meteorite"]  (Altroché se si è arrabbiata.)
+[Dialog]
+[Character]
+[PlaySound(key="$d_gen_walk_n")]
+[Character(name="avg_npc_006",fadetime=1,blo=true)]
+[delay(time=2)]
+[name="Capovillaggio"]  Scusate, scusate tanto, siete voi due le operatrici mandate da Rhodes Island?
+[name="Capovillaggio"]  Perdonate l'attesa.
+[Character(name="avg_npc_006",name2="char_219_meteo_1",focus=2)]
+[name="Meteorite"]  Ah, sì, salve. Lei è il nostro referente sul posto?
+[Character(name="avg_npc_006",name2="char_219_meteo_1",focus=1)]
+[name="Capovillaggio"]  Ah, sì, sì, il sottoscritto è l'attuale capovillaggio di Bellony. Vi faccio strada io: su, non restate qui impalate, andiamo dentro, da questa parte.
+[Character(name="avg_npc_006",name2="char_219_meteo_1",focus=2)]
+[name="Meteorite"]   Grazie per il disturbo.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Background(image="bg_rhodescom",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+Prima della partenza per la missione
+Sala di comando di Rhodes Island
+[Character(name="char_003_kalts_1",fadetime=1,blo=true)]
+[delay(time=1)]
+[name="Kal'tsit"]   Il villaggio di Bellony, al confine di Kazdel, è un tipico villaggio minerario. Qualche mese fa uno scavo ha provocato una frana, e la miniera è rimasta completamente sigillata.
+[name="Kal'tsit"]   La frana non ha solo distrutto la miniera: ha anche bloccato il percorso del villaggio, e con esso le vie commerciali su cui Bellony ha sempre contato.
+[name="Kal'tsit"]   Negli ultimi mesi il villaggio ha continuato a chiedere aiuto alle città mobili vicine, ma nessuna si è mostrata disposta a risolvere la situazione.
+[name="Kal'tsit"]   Stavolta vorrei che andassi tu, Meteorite, a fare un primo sopralluogo e a valutare la situazione sul posto.
+[name="Kal'tsit"]   Una volta riportati i primi dati, potremo avviare un piano di soccorso.
+[Character(name="char_219_meteo_1")]
+[name="Meteorite"]  Ricevuto. Non sembra una missione particolarmente difficile.
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]   I problemi del villaggio non sembrano legati a Catastrofi o all'oripatia, ma muoviti comunque con cautela.
+[Character(name="char_219_meteo_1")]
+[name="Meteorite"]  Ricevuto, però…
+[Character(name="char_350_surtr_1")]
+[name="Surtr"]  …
+[Character(name="char_219_meteo_1")]
+[name="Meteorite"]  Viene anche Surtr? Questa missione non è così difficile, no?
+[Character(name="char_350_surtr_1")]
+[name="Surtr"]  In quella zona c'è qualcosa che voglio verificare.
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  Surtr ha chiesto di unirsi alla missione per motivi personali, e dopo le dovute verifiche abbiamo approvato la richiesta.
+[Character(name="char_350_surtr_1")]
+[name="Surtr"]  Non ti sarò di peso. Basta che tu non faccia caso a me.
+[Character(name="char_219_meteo_1")]
+[name="Meteorite"]  …
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Background(image="bg_county_1",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="avg_npc_006",name2="char_219_meteo_1",focus=1)]
+[name="Capovillaggio"]  Il villaggio non è grande. Vi chiedo di aspettare qui un momento, intanto vado dentro a prendere degli attrezzi.
+[Character(name="avg_npc_006",name2="char_219_meteo_1",focus=2)]
+[name="Meteorite"]  Ah, gli attrezzi di base per le prospezioni li abbiamo portati noi.
+[Character(name="avg_npc_006",name2="char_219_meteo_1",focus=1)]
+[name="Capovillaggio"]  Al momento l'ingresso della miniera, ai margini del villaggio, è chiuso con un dispositivo di blocco speciale.
+[name="Capovillaggio"]  Senza gli attrezzi speciali per sbloccarlo non c'è modo di aprirlo. Non per vantarmi, ma quanto a scavi il nostro villaggio di esperienza ne ha parecchia.
+[Character(name="avg_npc_006",name2="char_350_surtr_1",focus=2)]
+[name="Surtr"]  Eppure siete rimasti bloccati qui.
+[Character(name="avg_npc_006",name2="char_350_surtr_1",focus=1)]
+[name="Capovillaggio"]  Ah ah ah, verissimo.
+[Character(name="avg_npc_006",name2="char_219_meteo_1",focus=2)]
+[name="Meteorite"]  Ah, mi scusi, non lo ha detto con cattiveria. Ehi, così sei proprio maleducata!
+[Character(name="avg_npc_006",name2="char_219_meteo_1",focus=1)]
+[name="Capovillaggio"]  Mi vergogno a dirlo: il villaggio avrà pure esperienza negli scavi, ma una frana così grossa proprio non ce l'aspettavamo.
+[name="Capovillaggio"]  Parte delle trivelle è rimasta sepolta nella zona della frana, e per sicurezza il villaggio non se la sente di mandarci nessuno.
+[name="Capovillaggio"]  Anche se stavolta riceveremo l'aiuto di Rhodes Island, in futuro dovremo studiare meglio come affrontare queste cose.
+[name="Capovillaggio"]  Voi intanto riposatevi un po', aspettate che vado a preparare tutto.
+[Character(name="avg_npc_006",name2="char_219_meteo_1",focus=2)]
+[name="Meteorite"]  Va bene, faccia pure con comodo.
+[Dialog]
+[Character]
+[PlaySound(key="$d_gen_walk_n")]
+[delay(time=2)]
+[Character(name="char_219_meteo_1")]
+[name="Meteorite"]  …
+[Character(name="char_219_meteo_1",name2="char_350_surtr_1",focus=2)]
+[name="Surtr"]  …
+[Character(name="char_219_meteo_1",name2="char_350_surtr_1",focus=1)]
+[name="Meteorite"]  Insomma, con gli altri sei proprio poco cortese.
+[Character(name="char_219_meteo_1",name2="char_350_surtr_1#6",focus=2)]
+[name="Surtr"]  Ho solo detto come stanno le cose.
+[Character(name="char_219_meteo_1")]
+[name="Meteorite"]  Uhm… uhm…
+[name="Meteorite"]  (Che imbarazzo.)
+[name="Meteorite"]  (Avevo sentito dire che Surtr è un tipo difficile, ma non pensavo di non trovare proprio niente da dirle.)
+[Character(name="char_350_surtr_1")]
+[name="Surtr"]  …(Prende appunti)
+[Character(name="char_219_meteo_1",name2="char_350_surtr_1",focus=1)]
+[name="Meteorite"]  Stai annotando la situazione del villaggio?
+[Character(name="char_219_meteo_1",name2="char_350_surtr_1",focus=2)]
+[name="Surtr"]  No.
+[Character(name="char_219_meteo_1",name2="char_350_surtr_1",focus=1)]
+[name="Meteorite"]  E allora…
+[Character(name="char_219_meteo_1",name2="char_350_surtr_1",focus=2)]
+[name="Surtr"]  …
+[Character(name="char_219_meteo_1",name2="char_350_surtr_1",focus=1)]
+[name="Meteorite"]  …
+[stopmusic(fadetime=2)]
+[Character(name="char_219_meteo_1",name2="char_350_surtr_1",focus=2)]
+[name="Surtr"]  …Non lo sai? Credevo che il mio fascicolo potessero leggerlo tutti.
+[Character(name="char_219_meteo_1",name2="char_350_surtr_1",focus=1)]
+[name="Meteorite"]  Leggerlo l'ho letto, ma…
+[Character(name="char_350_surtr_1")]
+[playMusic(intro="$drift_intro", key="$drift_loop", volume=0.4)]
+Surtr. Il fascicolo parlava di questa ragazza.
+Un disturbo della memoria di origine sconosciuta, che si ripercuote sulle sue capacità cognitive.
+È come se nella sua testa convivessero moltissimi ricordi tutti insieme. Sono così tanti che Surtr non riesce affatto a distinguere quali siano veri e quali falsi.
+Così la ragazza va in cerca, uno dopo l'altro, dei luoghi che ha nei ricordi.
+[Character(name="char_219_meteo_1",name2="char_350_surtr_1",focus=1)]
+[name="Meteorite"]  Quindi i motivi personali di cui parlava la dottoressa Kal'tsit sono proprio questi: vicino a questo villaggio c'è un posto che somiglia a uno dei tuoi ricordi?
+[Character(name="char_219_meteo_1",name2="char_350_surtr_1",focus=2)]
+[name="Surtr"]  Quando la dottoressa Kal'tsit mi ha dato le informazioni su questa zona, l'ho sentita familiare.
+[name="Surtr"]  E nelle foto e nei rapporti c'erano un sacco di immagini che mi sembrava di aver già visto.
+[Character(name="char_219_meteo_1",name2="char_350_surtr_1",focus=1)]
+[name="Meteorite"]  E ora che sei sul posto, che hai visto il villaggio, ti è tornato in mente qualcosa?
+[Character(name="char_219_meteo_1",name2="char_350_surtr_1",focus=2)]
+[name="Surtr"]  Niente di niente. Attraversando il villaggio, guardando i bambini che passavano, le casupole malridotte… somigliavano alle immagini che ho nei ricordi, eppure erano completamente diverse.
+[name="Surtr"]  Non so nemmeno io perché.
+[Character(name="char_219_meteo_1",name2="char_350_surtr_1",focus=1)]
+[name="Meteorite"]  Hai controllato ogni angolo del villaggio?
+[Character(name="char_219_meteo_1",name2="char_350_surtr_1",focus=2)]
+[name="Surtr"]  A colpo d'occhio, non mi è sfuggito niente.
+[Character(name="char_219_meteo_1",name2="char_350_surtr_1",focus=1)]
+[name="Meteorite"]  Perché più tardi non chiediamo agli abitanti? Magari il villaggio che ricordi è com'era qualche anno fa? E nel frattempo l'hanno ricostruito?
+[Character(name="char_219_meteo_1",name2="char_350_surtr_1",focus=2)]
+[name="Surtr"]  …Può darsi.
+[Character]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+Anche l'odore di piante secche nell'aria è identico a quello dei ricordi.
+A occhi chiusi, è come trovarsi in strade conosciute.
+Anche il rumore dei passi dei bambini che mi corrono accanto sembra quello degli amici che si rincorrevano nei ricordi.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+Ma quando apro gli occhi, il paesaggio davanti a me resta quello di un posto sconosciuto.
+[Character(name="char_219_meteo_1")]
+[name="Meteorite"]  Visto che la dottoressa Kal'tsit ha affidato questa missione a me, ti aiuto anch'io con le ricerche.
+[name="Meteorite"]  Quando avremo finito di indagare sulla frana nella miniera, lascia che ti aiuti a cercare indizi nel villaggio.
+[Character(name="char_219_meteo_1",name2="char_350_surtr_1",focus=2)]
+[name="Surtr"]  Non serve, posso cavarmela da sola.
+[Character(name="char_219_meteo_1")]
+[name="Meteorite"]  …
+[Character(name="char_350_surtr_1")]
+[name="Surtr"]  …
+[Character(name="char_219_meteo_1",name2="char_350_surtr_1",focus=1)]
+[name="Meteorite"]  …Non riuscire a trovare il proprio passato, non riuscire a trovare casa… so più o meno cosa si prova.
+[Character(name="char_219_meteo_1",name2="char_350_surtr_1",focus=2)]
+[name="Surtr"]  …
+[Character(name="char_219_meteo_1",name2="char_350_surtr_1",focus=1)]
+[name="Meteorite"]  Per la dignità dei Sarkaz, per dare una casa ai Sarkaz, anch'io, insieme a tanti altri compagni, continuo a darmi da fare.
+[Character(name="char_219_meteo_1",name2="char_350_surtr_1",focus=2)]
+[name="Surtr"]  Il mio caso è diverso.
+[Character(name="char_219_meteo_1",name2="char_350_surtr_1",focus=1)]
+[name="Meteorite"]  Forse è diverso, o forse è uguale, chissà?
+[name="Meteorite"]  Forse, in fondo, stiamo solo cercando un posto a cui tornare.
+[name="Meteorite"]  Ma quando si cerca qualcosa con lo sguardo fisso sull'ignoto che si ha davanti, non ci si può permettere di non notare quello che si ha accanto.
+[name="Meteorite"]  Me l'ha fatto capire Amiya.
+[Character(name="char_219_meteo_1",name2="char_350_surtr_1",focus=2)]
+[name="Surtr"]  …
+[Character(name="avg_npc_006")]
+[name="Capovillaggio"]  Scusate l'attesa, possiamo partire subito!
+[name="Capovillaggio"]  Io sono pronto!
+[Character(name="char_219_meteo_1")]
+[name="Meteorite"]  Comunque sia, pensiamo prima di tutto a portare a termine la nostra missione.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Background(image="bg_caveentrance",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[PlaySound(key="$d_gen_walk_n")]
+[Character(name="char_219_meteo_1")]
+[name="Meteorite"]  Questo è…
+[Character(name="avg_npc_006")]
+[name="Capovillaggio"]  Sì, è qui che c'è stata la frana. Mi raccomando, attente a dove mettete i piedi.
+[name="Capovillaggio"]  L'imbocco dello scavo è proprio qui. La frana ha fatto sprofondare il terreno tutt'intorno, e ora tutta quest'area è stata chiusa.
+[name="Capovillaggio"]  Questa galleria era anche il passaggio verso il villaggio vicino: da quando si è ostruita non possiamo più scambiare merci con loro.
+[Character(name="char_350_surtr_1#5")]
+[name="Surtr"]  …!
+[Character(name="char_219_meteo_1")]
+[name="Meteorite"]  Surtr?
+[Character(name="char_350_surtr_1#5")]
+[name="Surtr"]  Questa strada… mi sembra di ricordarla.
+[Character(name="char_219_meteo_1")]
+[name="Meteorite"]  Capovillaggio, che rapporti ci sono tra il vostro villaggio e quello vicino?
+[Character(name="avg_npc_006")]
+[name="Capovillaggio"]   Anche quello vicino è un villaggio minerario come il nostro. Siccome i villaggi della zona fanno tutti lo stesso mestiere, ci frequentiamo spesso.
+[name="Capovillaggio"]   C'è chi va e viene, e capita persino che qualcuno si trasferisca da un villaggio all'altro.
+[name="Capovillaggio"]   Ma con la frana nella miniera la strada di collegamento è bloccata. Quelli del villaggio accanto avranno ripreso a scavare per conto loro, immagino.
+[Character(name="char_350_surtr_1")]
+[Character]
+[Dialog]
+[Blocker(a=0.5, r=0, g=0, b=0, fadetime=1, block=true)]
+Il tracciato di questa strada, questa direzione.
+Sempre più familiari.
+In passato andavo e venivo spesso da qui, ne sono certa.
+Le sagome familiari dei bambini sembrano corrermi accanto, e in un attimo svaniscono tra le rocce che ostruiscono il passaggio.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="avg_npc_006")]
+[name="Capovillaggio"]  Volete andare al villaggio vicino?
+[name="Capovillaggio"]  Una volta riaperta la strada, dovremmo riuscire a contattarli in fretta.
+[Character(name="char_219_meteo_1",name2="char_350_surtr_1",focus=1)]
+[name="Meteorite"]  Sarebbe davvero perfetto… Surtr?
+[Character(name="char_350_surtr_1#5")]
+[name="Surtr"]  Io non ho intenzione di aspettare tanto.
+[stopmusic(fadetime=1)]
+[Character(name="char_219_meteo_1")]
+[name="Meteorite"]  Eh?
+[Character(name="avg_npc_006")]
+[name="Capovillaggio"]  Eh??
+[Character(name="char_350_surtr_1#5")]
+[name="Surtr"]  Fatevi da parte!
+[Character]
+[Dialog]
+[Blocker(a=0.5, r=0, g=0, b=0, fadetime=1, block=true)]
+[Dialog]
+[PlaySound(key="$d_sp_ballista")]
+[Blocker(a=1, r=0.95, g=0.95, b=0.95, fadetime=0.2, block=true)]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0.25, block=true)]
+[CameraShake(duration=1.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[playMusic(intro="$nervous_intro", key="$nervous_loop", volume=0.4)]
+[Character(name="char_219_meteo_1")]
+[name="Meteorite"]  Surtr, aspetta! Lo so che hai fretta di capire, ma adesso la miniera non è per niente sicura!
+[name="Meteorite"]  Se ti spingi dentro così, rischi di metterti in pericolo!
+[Character(name="char_350_surtr_1")]
+[name="Surtr"]  Meteorite, tu aspettami qui fuori e sorvegliami l'ingresso!
+[Character(name="avg_npc_006")]
+[name="Capovillaggio"]  Questa ragazza! Ha sfondato l'imbocco della frana e si è lanciata dentro!?
+[Character(name="char_219_meteo_1")]
+[name="Meteorite"]  Ehi, aspetta!
+[Character(name="avg_npc_006")]
+[name="Capovillaggio"]  No! Non entri anche lei, per carità!
+[name="Capovillaggio"]  Là dentro potrebbero esserci altre frane!
+[Character(name="char_219_meteo_1")]
+[name="Meteorite"]  Accidenti! Surtr!
+[stopmusic(fadetime=1)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=3, block=true)]
+[Character]
+[Background(image="bg_cave_2",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[playMusic(intro="$drift_intro", key="$drift_loop", volume=0.4)]
+[PlaySound(key="$d_gen_walk_n")]
+[Character(name="char_350_surtr_1",fadetime=1,block=true)]
+[delay(time=3)]
+[Character]
+Nel cuore della miniera si vedono chiaramente i segni degli scavi meccanici.
+Il cunicolo serpeggia in avanti, come a guidare Surtr.
+[Character(name="char_350_surtr_1")]
+[name="Surtr"]  …Questa dev'essere la strada per il villaggio vicino.
+[Dialog]
+[PlaySound(key="$d_sp_ballista")]
+[Blocker(a=1, r=0.95, g=0.95, b=0.95, fadetime=0.2, block=true)]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0.25, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.5, block=true)]
+[PlaySound(key="$e_skill_skulsrsword",volume=0.5,block=true)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.25, block=true)]
+[CameraShake(duration=0.6, xstrength=5, ystrength=8, vibrato=30, randomness=90, block=true)]
+[Character(name="char_350_surtr_1#6")]
+[name="Surtr"]  Ed è diventata un nido di lumache di Originium.
+[name="Surtr"]  A quanto pare, in questi mesi le cavità aperte dagli scavi sono state invase da queste bestiole.
+[name="Surtr"]  Che seccatura.
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.5, block=true)]
+[PlaySound(key="$e_skill_skulsrsword",volume=0.5,block=true)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.25, block=true)]
+[CameraShake(duration=0.6, xstrength=5, ystrength=8, vibrato=30, randomness=90, block=true)]
+[Character]
+[Dialog]
+[Character(name="char_350_surtr_1#5")]
+[name="Surtr"]  Questo è…
+[Character]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+Dei bambini che si tengono per mano attraversano la strada davanti a lei.
+Aggirano le innumerevoli tracce delle lumache di Originium.
+E scompaiono nel buio più avanti.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="char_350_surtr_1#5")]
+[name="Surtr"]  Eh?
+[Dialog]
+[PlaySound(key="$d_sp_ballista")]
+[Blocker(a=1, r=0.95, g=0.95, b=0.95, fadetime=0.2, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.25, block=true)]
+[CameraShake(duration=1.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Background(image="bg_caveentrance",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="char_219_meteo_1")]
+[name="Meteorite"]  Questa esplosione!
+[Character(name="avg_npc_006")]
+[name="Capovillaggio"]  Non sarà un'altra frana!
+[name="Capovillaggio"]  Quella ragazzina è in pericolo! E adesso come si fa!?
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Background(image="bg_black",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Dialog]
+Le strade dei miei ricordi erano piene di odore di terra, non di piante secche.
+Gli amici dei miei ricordi non si rincorrevano con un gelato in mano.
+Le case si somigliano molto, ma non sono le stesse.
+E non solo per qualche piccola differenza nel progetto: materiali e struttura sono completamente diversi.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Background(image="bg_cave_2",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="char_350_surtr_1#3")]
+[name="Surtr"]  Ah, mi sono ferita. Ahi, mi sono sbucciata il palmo della mano.
+[name="Surtr"]  Non pensavo che un giorno mi sarei distratta al punto da farmi sorprendere dalle lumache di Originium.
+[name="Surtr"]  Tsk.
+[Character(name="char_350_surtr_1#5")]
+[name="Surtr"]  Questo… questo è…
+[name="Surtr"]  Sotto la miniera c'è un'altra enorme cavità sotterranea?
+[Character]
+[Dialog]
+[Blocker(a=0.5, r=0, g=0, b=0, fadetime=1, block=true)]
+Un fruscio. Sono le lumache di Originium.
+Un fruscio.
+Un fruscio.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="char_350_surtr_1")]
+[name="Surtr"]  Dentro questa enorme cavità… ci sono le rovine di una città?
+[Character]
+[Dialog]
+[Blocker(a=0.5, r=0, g=0, b=0, fadetime=1, block=true)]
+Surtr si trova in una cavità ancora più profonda, sotto terra.
+Oltre alla luce delle lumache di Originium, si intravedono le sagome di alcune case, sepolte alla rinfusa tra le rocce.
+I mattoni della strada, i mattoni dei muri.
+Comunque la si guardi, è tutto sepolto da tanto, tantissimo tempo.
+Decine di anni? Centinaia?
+Surtr non lo sa, ma per lei una cosa è certa: ha trovato quello che cercava.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[stopmucis(fadetime=2)]
+[Background(image="bg_caveentrance",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[Character(name="char_219_meteo_1")]
+[name="Meteorite"]  È qui!
+[Dialog]
+[PlaySound(key="$d_sp_ballista")]
+[Blocker(a=1, r=0.95, g=0.95, b=0.95, fadetime=0.2, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.25, block=true)]
+[CameraShake(duration=1.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Character(name="char_219_meteo_1")]
+[name="Meteorite"]  !!
+[name="Meteorite"]  Surtr!
+[Dialog]
+[PlaySound(key="$d_gen_walk_n")]
+[Character(name="char_350_surtr_1",fadetime=1,block=true)]
+[delay(time=2)]
+[name="Surtr"]  Ah, grazie a te, Meteorite, che mi hai fissato la posizione: così è stato più facile sfondare la roccia da dentro e uscire.
+[Character(name="char_219_meteo_1",name2="char_350_surtr_1",focus=1)]
+[name="Meteorite"]  Che cosa hai combinato! Perché ti sei cacciata da sola in un posto così pericoloso!
+[Character(name="char_219_meteo_1",name2="char_350_surtr_1",focus=2)]
+[name="Surtr"]  Sono solo entrata a fare un sopralluogo, no?
+[name="Surtr"]  Già che c'ero, ho scoperto la causa della frana interna: sotto la miniera c'è un nido di lumache di Originium, dentro un'enorme cavità.
+[name="Surtr"]  Gli scavi hanno aumentato la pressione sui sostegni sottostanti, ed è crollato tutto.
+[name="Surtr"]  Per risolvere il problema ho distrutto il nido delle lumache là sotto, e ho sfruttato la frana per sigillare tutta la cavità.
+[name="Surtr"]  Abbiamo saltato i rilievi di base, ma direi che il problema è risolto.
+[Character(name="avg_npc_006")]
+[name="Capovillaggio"]  Ah!
+[Character(name="char_219_meteo_1")]
+[name="Meteorite"]  Eh?
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=3, block=true)]
+[Character]
+[Background(image="bg_county_1",screenadapt="coverall")]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[Character(name="char_219_meteo_1")]
+[name="Meteorite"]  Quindi, guarda caso, hai risolto tutto da sola, e la strada per il villaggio vicino non l'hai trovata?
+[Character(name="char_219_meteo_1",name2="char_350_surtr_1",focus=2)]
+[name="Surtr"]  Già, l'ho capito strada facendo: non era il villaggio vicino, e non è nemmeno questo.
+[name="Surtr"]  A quanto pare mi sono sbagliata. Qui non ci sono i ricordi che cercavo.
+[Character(name="char_219_meteo_1",name2="char_350_surtr_1",focus=1)]
+[name="Meteorite"]  Proprio tu, che annoti sempre tutto con tanta precisione, ti sei sbagliata?
+[Character(name="char_219_meteo_1",name2="char_350_surtr_1",focus=2)]
+[name="Surtr"]  Pare di sì.
+[Character(name="char_219_meteo_1",name2="char_350_surtr_1",focus=1)]
+[name="Meteorite"]  …Una cosa del genere è capitata anche a me.
+[name="Meteorite"]  Mentre insegui un obiettivo, quando ti ci avvicini finisci sempre per incappare in un fallimento dopo l'altro.
+[name="Meteorite"]  Ma io mi sono appoggiata a chi avevo accanto, ed è solo grazie a loro se sono riuscita a tenere duro fino a oggi.
+[Character(name="char_219_meteo_1",name2="char_350_surtr_1",focus=2)]
+[name="Surtr"]  Io ormai ci sono abituata.
+[name="Surtr"]  Del resto, non è la prima volta che scopro che un posto dei miei ricordi non corrisponde.
+[Character(name="char_219_meteo_1",name2="char_350_surtr_1",focus=1)]
+[name="Meteorite"]  Però, anche se oggi non l'hai trovato, non vuol dire che tu non abbia una casa a cui tornare, no?
+[Character(name="char_219_meteo_1",name2="char_350_surtr_1",focus=2)]
+[name="Surtr"]  Quindi intendi dire che posso appoggiarmi anche a te?
+[Character(name="char_219_meteo_1",name2="char_350_surtr_1",focus=1)]
+[name="Meteorite"]  Ehm, non è che non intendessi questo…
+[Character(name="avg_npc_006")]
+[name="Capovillaggio"]  Signorine! Ho già avvisato gli altri al villaggio!
+[name="Capovillaggio"]  Stanno già preparando una squadra di esplorazione vera e propria! Se è come dice lei, signorina, allora possiamo cominciare a preparare la ripresa dei lavori in miniera.
+[Character(name="char_219_meteo_1",name2="avg_npc_006",focus=1)]
+[name="Meteorite"]  Vi prego, prima di esplorare più a fondo aspettate che riportiamo i dati raccolti alla nave madre di Rhodes Island.
+[name="Meteorite"]  Se ci fosse un altro incidente, ci rimettereste più di quanto guadagnate.
+[Character(name="char_219_meteo_1",name2="avg_npc_006",focus=2)]
+[name="Capovillaggio"]  Ah ah, nessun problema, è che sono tutti contentissimi. Dobbiamo proprio ringraziarvi, signorine.
+[name="Capovillaggio"]  Se non vi dispiace, restate al villaggio per stanotte.
+[name="Capovillaggio"]  Lasciate che vi offriamo un'accoglienza come si deve!
+[Character(name="char_219_meteo_1",name2="avg_npc_006",focus=1)]
+[name="Meteorite"]  Ecco…
+[Character(name="char_350_surtr_1")]
+[name="Surtr"]  Dobbiamo tornare in fretta, quindi temo che non potremo accettare l'invito.
+[name="Surtr"]  Però…
+[name="Surtr"]  Potrei avere un gelato?
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Dialog]
+[Character]
+[Image]

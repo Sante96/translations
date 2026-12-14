@@ -1,0 +1,169 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_temple_1",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[playMusic(intro="$bat_Imfxingback_intro", key="$bat_Imfxingback_loop", volume=0.4)]
+[PlaySound(key="$d_gen_walk_n")]
+[Character(name="char_187_ccheal_1",fadetime=1,block=true)]
+[delay(time=0.6)]
+[name="Gavial"]  Dottore, ho fatto un giretto, ma degli altri nessuna traccia.
+[name="Gavial"]  A quanto pare dovremo andare a cercarle nella foresta pluviale, finita la cerimonia.
+[Character(name="avg_npc_070")]
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Peta"]  —! (Grido di vittoria)
+[PlaySound(key="$livecrowd", volume=0.2, loop=false, channel="people")]
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1", focus=2)]
+[name="Tomimi"]  Ah, ha vinto Peta.
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1", focus=1)]
+[name="Gavial"]  Questo Peta è proprio in gamba, mi viene quasi voglia di sfidarlo.
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1", focus=2)]
+[name="Tomimi"]  Sì, è un guerriero della mia tribù.
+[name="Tomimi"]  Però di sicuro non è forte come Gavial.
+[Character(name="char_187_ccheal_1#3", name2="char_411_tomimi_1", focus=1)]
+[name="Gavial"]  Ahah, chi può dirlo.
+[Character(name="char_187_ccheal_1#3", name2="char_411_tomimi_1#3", focus=2)]
+[name="Tomimi"]  Gavial, già da piccola, per poco non è diventata Gran Capo! Figurati se perde contro Peta!
+[Decision(options="Da piccola?",values="1")]
+[Predicate(references="1")]
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1#3", focus=1)]
+[name="Gavial"]  Mh? Ah, quella volta.
+[name="Gavial"]  Quando ero molto piccola, una volta ho partecipato alla cerimonia, perché mi sembrava divertente.
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1#3", focus=2)]
+[name="Tomimi"]  Sì, e già allora Gavial era fortissima!
+[Dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=1, initr=2, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_temple_1",screenadapt="coverall",block=true)]
+[Character(fadetime=0)]
+[cameraEffect(effect="Grayscale", keep=true, amount=1, fadetime=0)]
+[Blocker(a=0, fadetime=1, block=true)]
+[name="Guerriero Archosauria"]  Gah…
+[Character(name="avg_npc_070")]
+[name="Campione Archosauria"]  Il più forte della tribù Volontà delle Terre Selvagge è tutto qui!
+[Character(name="char_411_tomimi_1#2")]
+[name="Tomimi"]  C-che forza…
+[Character]
+[name="Archosauria A"]  Tsk, il guerriero della nostra tribù battuto così facilmente…
+[name="Archosauria B"]  Andiamo tutti insieme!
+[name="Archosauria A"]  Non si può, anche col numero non ce la faremmo… stavolta ci tocca arrenderci…
+[Character(name="avg_npc_070")]
+[name="Campione Archosauria"]  Chi altro vuole sfidarmi?! Se non c'è nessuno, allora sarò io a sfidare il Gran Capo!
+[Character(name="char_187_ccheal_1#3")]
+[name="Gavial"]  Io!
+[Character(name="avg_npc_070")]
+[name="Campione Archosauria"]  Tu sei… l'orfana della tribù Volontà delle Terre Selvagge, Gavial?
+[name="Campione Archosauria"]  Ho sentito dire che tra i ragazzini sei una che mena forte, ma i mocciosi non possono partecipare alla cerimonia. Torna a casa a bere il latte ancora per qualche anno.
+[Character(name="char_187_ccheal_1#3")]
+[name="Gavial"]  Hmph, parla quando mi avrai battuta!
+[Character(name="avg_npc_070")]
+[name="Campione Archosauria"]  Ah! Da vera orfana, non hai paura di morire, eh!
+[Character(name="char_187_ccheal_1#3")]
+[name="Gavial"]  La gente della mia tribù è la mia famiglia! Basta chiacchiere, combattiamo o no?!
+[Character(name="avg_npc_070")]
+[name="Campione Archosauria"]  Hmph, mocciosa, te la sei cercata!
+[Dialog]
+[Character]
+[PlaySound(key="$fightgeneral")] 
+[CameraShake(duration=0.2, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[PlaySound(key="$fightgeneral")] 
+[CameraShake(duration=0.2, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Character]
+[delay(time=1)]
+[name="Campione Archosauria"]  N-non è possibile… solo due pugni…
+[Character(name="char_411_tomimi_1#2")]
+[name="Tomimi"]  Gavial, che forza…
+[Character(name="char_187_ccheal_1#5")]
+[name="Gavial"]  Hmph, tutto qui!
+[name="Gavial"]  Chi altro vuole sfidarmi?!
+[Dialog]
+[Blocker(a=1, initr=2, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_temple_1",screenadapt="coverall",block=true)]
+[Character(fadetime=0)]
+[cameraEffect(effect="Grayscale", keep=true, amount=0, fadetime=0)]
+[Blocker(a=0, fadetime=2, block=true)]
+[Decision(options="Gavial è orfana?",values="1")]
+[Predicate(references="1")]
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1", focus=2)]
+[name="Tomimi"]  Gavial non gliel'ha mai detto?
+[Character(name="char_187_ccheal_1")]
+[name="Gavial"]  Non te l'ho mai detto?
+[name="Gavial"]  Oh, a quanto pare non te l'ho detto davvero. In fondo non è una cosa così importante.
+[name="Gavial"]  Non so chi siano i miei genitori, ma qui non è una cosa rara.
+[name="Gavial"]  Dottore, forse non riesci a immaginarlo, ma qui morire è facilissimo.
+[name="Gavial"]  Non serve neanche una Catastrofe (anzi, qui la gente non sa nemmeno cosa siano le Catastrofi): un raffreddore, un po' di maltempo, e magari muore parecchia gente.
+[name="Gavial"]  Immagino che anche i miei genitori se ne siano andati così, per niente.
+[name="Gavial"]  Ah, lasciamo stare. Ti basta sapere che fin da piccola mi ha cresciuta tutta la tribù.
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1#5", focus=2)]
+[name="Tomimi"]  Gavial…
+[Decision(options="Dev'essere stata dura.;……;Almeno adesso sei più sana di chiunque.",values="1;2;3")]
+[Predicate(references="1")]
+[Character(name="char_187_ccheal_1")]
+[name="Gavial"]  Smettila, Dottore, così sembra che io faccia pena.
+[name="Gavial"]  Non sono l'unica orfana: da noi è normale che più famiglie crescano insieme qualche orfano.
+[Predicate(references="2")]
+[Character(name="char_187_ccheal_1")]
+[name="Gavial"]  Dottore, non pensarci troppo.
+[name="Gavial"]  Anch'io ho scoperto solo dopo essermene andata che non è una cosa normale.
+[name="Gavial"]  Anzi, è proprio questo che mi ha convinta ancora di più a studiare medicina.
+[Predicate(references="3")]
+[Character(name="char_187_ccheal_1")]
+[name="Gavial"]  Ahah, esatto.
+[Predicate(references="1;2;3")]
+[Decision(options="E com'è finita la cerimonia di quella volta?",values="1")]
+[Predicate(references="1")]
+[Character(name="char_187_ccheal_1")]
+[name="Gavial"]  Quella volta…
+[playMusic(intro="$bat_Imfxingback_intro", key="$bat_Imfxingback_loop", volume=0.4)]
+[Character]
+[name="？？？"]  Ti ho trovato, maledetto cacciatore di taglie!
+[Character(name="avg_npc_070")]
+[name="Peta"]  Chi va là?!
+[Character(name="char_187_ccheal_1#2")]
+[name="Gavial"]  Mh? Questa voce…
+[character]
+[Dialog]
+[PlaySound(key="$rungeneral", volume=1)]
+[Character(name="char_2013_cerber_1",fadetime=1,block=true)]
+[delay(time=0.6)]
+[name="Ceobe"]  Ridammi il Dottore!
+[Character(name="avg_npc_070")]
+[name="Peta"]  Ma di che parli?
+[Character(name="char_187_ccheal_1#2")]
+[name="Gavial"]  Kay?!
+[name="Gavial"]  Tomimi, non avevi detto ai tuoi di legarla e riportarla alla tribù?
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1", focus=2)]
+[name="Tomimi"]  Eh, sì?
+[Character(name="char_187_ccheal_1", name2="char_411_tomimi_1", focus=1)]
+[name="Gavial"]  Questa ragazzina ha una bella forza: si sarà liberata e basta…
+[Character(name="char_2013_cerber_1")]
+[name="Ceobe"]  Cacciatore di taglie, consegnami il Dottore!
+[name="Ceobe"]  Altrimenti ti inseguirò fino ai confini del mondo e non ti darò tregua!
+[Character(name="char_187_ccheal_1")]
+[name="Gavial"]  Tsk, a quanto pare questa sciocchina non si è ancora ripresa.
+[character]
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Peta"]  Guah!
+[Character(name="char_411_tomimi_1#2")]
+[name="Tomimi"]  Peta è volato via!
+[character]
+[PlaySound(key="$livecrowd", volume=0.2, loop=false, channel="people")]
+[name="Archosauria A"]  Ha fatto fuori Peta!
+[name="Archosauria B"]  Sembra fortissima…
+[name="Archosauria C"]  Da dove salta fuori questa svitata?! Di che tribù è?!
+[name="Archosauria A"]  Boh, non si capisce neanche cosa dice!
+[name="Archosauria B"]  Chi se ne frega, basta batterla, no?
+[Character(name="char_187_ccheal_1#3")]
+[name="Gavial"]  Tsk, questi hanno preso Kay per una nuova sfidante…
+[Character(name="char_187_ccheal_1#3", name2="char_411_tomimi_1", focus=2)]
+[name="Tomimi"]  Gavial, andiamo ad aiutarla?
+[Character(name="char_187_ccheal_1#3", name2="char_411_tomimi_1", focus=1)]
+[name="Gavial"]  Aspetta. In combattimento questa sciocchina è fortissima, una situazione così la regge. Se saliamo adesso, ci prendiamo solo qualche colpo per sbaglio.
+[name="Gavial"]  Però temo che finirà in un gran caos. Dottore, guida un po' gli uomini di Tomimi per tenere la situazione sotto controllo.
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Dialog]
+[Character]
+[Image]
