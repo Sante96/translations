@@ -1,0 +1,626 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_coldforest",screenadapt="showall")]
+[Delay(time=1)]
+[playMusic(intro="$ponder_intro", key="$ponder_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[Character(name="avg_npc_724_1#7$1",name2="avg_npc_241",fadetime=0.7,block=true)]
+[delay(time=1)]
+[Character(name="avg_npc_724_1#7$1",name2="avg_npc_241",focus=2)]
+[name="Soldato di guardia"]So cosa stai pensando, ma i tuoi strilli non ci distrarranno.
+[Character(name="avg_npc_724_1#7$1",name2="avg_npc_241",focus=1)]
+[name="Selmon"]Davvero? Laggiù sembra che si stiano azzuffando. Non dovete andare a dare una mano?
+[Character(name="avg_npc_724_1#7$1",name2="avg_npc_241",focus=2)]
+[name="Soldato di guardia"]Silenzio.
+[Character(name="avg_npc_724_1#6$1",name2="avg_npc_241",focus=1)]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Selmon"]Ah, non urlarmi addosso, Victoriano!
+[Dialog]
+[Character(name="avg_npc_724_1#6$1",name2="avg_npc_241")]
+[Delay(time=0.5)]
+[PlaySound(key="$bullet_loading",volume=0.8)]
+[PlaySound(key="$d_avg_gunload",volume=1,delay=0.7)]
+[delay(time=1.2)]
+[Character(name="avg_npc_724_1#5$1",name2="avg_npc_241",focus=1)]
+[characteraction(name="left", type="shake", power=5, times=100, fadetime=0.3, block=false)]
+[name="Selmon"]Ugh—!
+[Character(name="avg_npc_724_1#5$1",name2="avg_npc_241",focus=2)]
+[name="Soldato di guardia"]Silenzio, o ti ritrovi col cranio spaccato.
+[Character(name="avg_npc_724_1#6$1",name2="avg_npc_241",focus=1)]
+[name="Selmon"]Voi… Victoriani, con che diritto…?
+[Character(name="avg_npc_724_1#6$1",name2="avg_npc_241",focus=2)]
+[name="Soldato di guardia"]Non darti troppa importanza, Tarana. Non ho pregiudizi né odio verso di voi: al massimo, mi fate pena.
+[name="Soldato di guardia"]Non siete altro che una forza politica che viene sfruttata, una pedina nelle mani di un duca.
+[name="Soldato di guardia"]Per educazione siamo stati fin troppo gentili con voi, ma sappi che se una banda di profughi muore qui, a noi non costa niente.
+[Dialog]
+[Character(fadetime=0.3)]
+[Delay(time=0.5)]
+[PlaySound(key="$d_gen_transmissionget",volume=0.6)]
+[delay(time=1)]
+[Character(name="avg_npc_241")]
+[name="Soldato di guardia"]…Sono arrivati gli ordini?
+[name="Soldato di guardia"]Se servono rinforzi, facciamo come ha disposto il capitano: prima sistemiamo quelli che sono qui.
+[Dialog]
+[stopmusic(fadetime=1.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2,block=true)]
+[Character]
+[Background(image="34_g9_tent",screenadapt="coverall")]
+[Delay(time=0.5)]
+[playMusic(intro="$escape_intro", key="$escape_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=0.5)]
+[PlaySound(key="$d_gen_transmissionget",volume=0.6)]
+[Character(name="avg_npc_241")]
+[name="Soldato della Squadra operazioni speciali"]Il bersaglio fugge in direzione della prima squadra. Prima e seconda squadra, continuate l'inseguimento, tutti gli altri ripiegano.
+[name="Soldato della Squadra operazioni speciali"]Lasciamo che si riuniscano, e le arrestiamo tutte insieme.
+[Dialog]
+[Character(fadetime=1)]
+[Delay(time=1)]
+[Character(name="char_empty", name2="avg_1020_reed2_1#6$1")]
+[delay(time=0.2)]
+[characteraction(name="left", type="move", xpos=-500, fadetime=0.3, block=true)]
+[delay(time=0.5)]
+[PlaySound(key="$rungeneral", volume=0.6)]
+[characteraction(name="left", type="move", xpos=500, fadetime=1, block=false)]
+[Character(name="avg_222_bpipe_1#2", name2="avg_1020_reed2_1#1$1",fadetime=0.7)]
+[delay(time=1)]
+[Character(name="avg_222_bpipe_1#2",name2="avg_1020_reed2_1#1$1",focus=1)]
+[name="Bagpipe"]Reed, come hai fatto a seminare quell'investigatore? Io e Chenchen stavamo proprio venendo a salvarti!
+[Character(name="avg_222_bpipe_1#2",name2="avg_1020_reed2_1#1$1",focus=2)]
+[name="Reed"]…
+[Character(name="avg_222_bpipe_1#1",name2="avg_1020_reed2_1#1$1",focus=1)]
+[name="Bagpipe"]Ehi, non stare lì imbambolata.
+[name="Bagpipe"]Da questa parte ce ne sono di meno, approfittiamone per sfondare!
+[Character(name="avg_222_bpipe_1#1",name2="avg_1020_reed2_1#7$1",focus=2)]
+[name="Reed"]…Gli altri… sono ancora dalle parti del bosco?
+[Character(name="avg_222_bpipe_1#1",name2="avg_1020_reed2_1#7$1",focus=1)]
+[name="Bagpipe"]Credo di sì. Prima troviamo il modo di uscire di qui, poi andiamo a salvarli!
+[Dialog]
+[Character(name="avg_npc_662_1#1$1")]
+[delay(time=0.2)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.03, block=true)]
+[PlaySound(key="$e_atk_arrow_h", volume=1)]
+[PlaySound(key="$d_avg_arrow_rain", volume=0.8)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.5, block=true)]
+[delay(time=0.2)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.1, block=true)]
+[CameraShake(duration=0.5, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$swordtsing1")]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.1, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.1, block=true)]
+[PlaySound(key="$swordtsing2")]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.1, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.1, block=true)]
+[PlaySound(key="$swordtsing1")]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.1, block=true)]
+[delay(time=0.2)]
+[PlaySound(key="$d_avg_pendrop",volume=0.7)]
+[delay(time=1)]
+[name="Ch'en"]—Ci sono dei balestrieri?
+[Character(name="avg_npc_241")]
+[name="Soldato della Squadra operazioni speciali"]Credevate davvero di poter scappare?
+[Character(name="avg_npc_662_1#7$1")]
+[name="Ch'en"]Questi balestrieri prima non avevano attaccato.
+[name="Ch'en"]Hanno altri uomini appostati, non si sa quanti.
+[Character(name="avg_npc_662_1#3$1")]
+[name="Ch'en"]Farci accogliere da così tante truppe scelte… che onore.
+[Character(name="avg_222_bpipe_1#6",name2="avg_1020_reed2_1#7$1",focus=1)]
+[name="Bagpipe"]Ma per quanti siano, adesso possiamo solo farci strada uno alla volta.
+[Character(name="avg_222_bpipe_1#6",name2="avg_1020_reed2_1#7$1",focus=2)]
+[name="Reed"]No… aspetta, Bagpipe.
+[name="Reed"]Oltre a noi, devono affrontare anche altri avversari…
+[Character(name="avg_222_bpipe_1#2",name2="avg_1020_reed2_1#7$1",focus=1)]
+[name="Bagpipe"]Eh, hai ragione. Stanno spostando le squadre.
+[Character(name="avg_npc_662_1#1$1")]
+[name="Ch'en"]…Sono rapidissimi: dev'essere un piano di battaglia deciso in anticipo. Il varco che abbiamo davanti potrebbe essere stato lasciato apposta per noi.
+[Character(name="avg_222_bpipe_1#4")]
+[name="Bagpipe"]Ma chi potrebbe mai arrivare, in mezzo a queste terre selvagge…
+[Character(name="avg_npc_241")]
+[name="Soldato della Squadra operazioni speciali"]Forze armate nemiche in vista!
+[name="Soldato della Squadra operazioni speciali"]Pronti a lanciare le granate, attenti alla squadra esca.
+[Character(name="avg_222_bpipe_1#7")]
+[name="Bagpipe"]…
+[Dialog]
+[character(fadetime=0)]
+[PlaySound(key="$d_gen_soldiersrun",volume=1)]
+[Character(name="avg_npc_244",name2="avg_npc_244",fadetime=1,block=true)]
+[delay(time=2.5)]
+[Character(fadetime=0.5)]
+Le truppe che emergono dalla notte sono identiche ai fantasmi apparsi per le strade della Contea di Hillock.
+Bagpipe stringe la lancia d'assedio.
+[Dialog]
+[PlaySound(key="$d_avg_cloakmovement",volume=0.7)]
+[Character(name="avg_222_bpipe_1#4")]
+[name="Bagpipe"]…Dublinn.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1,block=true)]
+[Character]
+[Background(image="bg_coldforest",screenadapt="coverall")]
+[Delay(time=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=0.5)]
+[Character(name="avg_npc_241",name2="avg_4017_puzzle_1#10$1",focus=1)]
+[name="Soldato della Squadra operazioni speciali"]L'identità del comandante nemico è confermata: è come aveva previsto lei.
+[Character(name="avg_npc_241",name2="avg_4017_puzzle_1#10$1",focus=2)]
+[name="Fischer"]Il capitano della Guardia d'Acciaio Rosso… È venuto a salvare quella Draco nelle vesti di uomo di Dublinn?
+[Character(name="avg_npc_241",name2="avg_4017_puzzle_1#6$1",focus=2)]
+[name="Fischer"]…Proprio come pensavo.
+[name="Fischer"]La faccenda potrebbe trasformarsi in uno scontro aperto tra due granduchi, ma il campo di battaglia che il Duca di Ferro ha scelto per sé dovrebbe essere la città della Contea di Trent: in un momento come questo non si spingeranno troppo in là.
+[Character(name="avg_npc_241",name2="avg_4017_puzzle_1#1$1",focus=2)]
+[name="Fischer"]Continuiamo ad aspettare il momento giusto.
+[Dialog]
+[stopmusic(fadetime=1.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1,block=true)]
+[Character]
+[Background(image="34_g9_tent",screenadapt="coverall")]
+[Delay(time=0.5)]
+[playMusic(intro="$tense_intro", key="$tense_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[Character(name="avg_npc_244", name2="char_empty")]
+[name="Soldato di Dublinn"]Bersaglio individuato, la priorità è catturarla…
+[Dialog]
+[characteraction(name="right", type="jump", xpos=200, power=0, times=1, fadetime=0.1, block=true)]
+[delay(time=0.2)]
+[PlaySound(key="$d_avg_runstop")]
+[characteraction(name="right", type="jump", xpos=-200, power=0, times=1, fadetime=0.2, block=true)]
+[Character(name="avg_npc_244", name2="avg_222_bpipe_1#6",fadetime=0.3)]
+[delay(time=0.1)]
+[PlaySound(key="$d_avg_metallicclick", volume=1)]
+[CameraShake(duration=0.5, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.2, block=false)]
+[characteraction(name="left", type="jump", xpos=-100, power=15, times=2, fadetime=0.5,block=true)]
+[Delay(time=0.2)]
+[Character(name="avg_npc_244", name2="avg_222_bpipe_1#6",focus=1)]
+[name="Soldato di Dublinn"]Ugh…!
+[Character(name="avg_npc_244", name2="avg_222_bpipe_1#6",focus=2)]
+[name="Bagpipe"]Togliti di mezzo.
+[Character(name="avg_npc_244", name2="avg_222_bpipe_1#6",focus=1)]
+[name="Soldato di Dublinn"]La tua arma… sei un soldato di Victoria? Ha un soldato di Victoria al suo fianco?
+[Character(name="avg_npc_244", name2="avg_222_bpipe_1#7",focus=2)]
+[name="Bagpipe"]Ah, è così strano? Qui è pieno di soldati di Victoria.
+[Dialog]
+[Character(fadetime=0)]
+[Character(name="avg_npc_244")]
+[name="Soldato di Dublinn"]Prima separate le tre! Non perdete tempo con chi non è il bersaglio!
+[name="Soldato di Dublinn"]—Il bersaglio è sotto il nostro controllo, la terza squadra ripieghi con il bersaglio!
+[Character(name="avg_222_bpipe_1#2")]
+[name="Bagpipe"]Il bersaglio… parlate di Reed?
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2,block=true)]
+[Character]
+[Background(image="34_g9_tent",screenadapt="coverall")]
+[Delay(time=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[Character(name="char_empty",name2="avg_1020_reed2_1#6$1",focus=2)]
+[name="Reed"]Ngh…!
+[Dialog]
+[PlaySound(key="$d_gen_walk_n",volume=0.6)]
+[Character(name="avg_npc_228_1#1",name2="avg_1020_reed2_1#6$1",fadetime=1,block=true)]
+[Delay(time=1.5)]
+[Character(name="avg_npc_228_1#1",name2="avg_1020_reed2_1#6$1",focus=1)]
+[name="Harmonie"]Da quanto tempo, Loughshinny… Siamo vecchie amiche, noi due?
+[name="Harmonie"]Non agitarti, e non scaldarti: non credo che ti piaccia salutare con la violenza un'amica che non vedi da tanto, giusto?
+[Character(name="avg_npc_228_1#1",name2="avg_1020_reed2_1#7$1",focus=2)]
+[name="Reed"]…
+[Character(name="avg_npc_228_1#1",name2="avg_1020_reed2_1#7$1",focus=1)]
+[name="Harmonie"]Che peccato, avresti potuto andartene.
+[name="Harmonie"]Sai, la Leader aveva già chiuso un occhio sulla tua fuga.
+[Character(name="avg_npc_228_1#1",name2="avg_1020_reed2_1#1$1",focus=2)]
+[name="Reed"]…Vuoi portarmi via?
+[name="Reed"]Ma io non posso tornare. Lì non ci sarà più posto per me.
+[Character(name="avg_npc_228_1#1",name2="avg_1020_reed2_1#7$1",focus=2)]
+[name="Reed"]No, lì… non c'è mai stato posto per me.
+[Character(name="avg_npc_228_1#1",name2="avg_1020_reed2_1#7$1",focus=1)]
+[name="Harmonie"]Ma certo, non ti piace il tuo ruolo di ombra, non ti fidi di quella gente radunata dalle bugie uscite dalla tua stessa bocca.
+[name="Harmonie"]Ma se non con Dublinn, dove potresti andare? Dove troverai un rifugio, tu che sei una Draco?
+[Character(name="avg_npc_228_1#1",name2="avg_1020_reed2_1#2$1",focus=2)]
+[name="Reed"]Io…
+[Character(name="avg_npc_228_1#1",name2="avg_1020_reed2_1#2$1",focus=1)]
+[name="Harmonie"]Loughshinny, povera Loughshinny… Sai che provo davvero compassione per te?
+[name="Harmonie"]In fondo, è solo quando si parla di poesie inventate e di parole tanto belle quanto vuote che mi rivolgi qualche frase in più, proprio come una vecchia amica.
+[name="Harmonie"]Se tu avessi una vita tutta tua, se volessi percorrere le antiche brughiere come un poeta, o soltanto chiuderti in una vecchia casupola a leggere tutto il giorno e a vivere facendo la copista… sarebbero tutti bellissimi sogni.
+[name="Harmonie"]Quindi, la vita a bordo di quella nave doveva essere più che soddisfacente, no? Perché non sei rimasta buona buona nascosta?
+[Character(name="avg_npc_228_1#1",name2="avg_1020_reed2_1#12$1",focus=2)]
+[name="Reed"]…La Leader lo sa, vero?
+[name="Reed"]Nella Contea di Hillock, le trame di quegli ambiziosi hanno fatto morire tanti civili innocenti. Lei… lo sapeva già da tempo?
+[Character(name="avg_npc_228_1#1",name2="avg_1020_reed2_1#12$1",focus=1)]
+[name="Harmonie"]Sei tu quella che la conosce meglio di tutti. Perché vieni a chiederlo a me?
+[Character(name="avg_npc_228_1#7",name2="avg_1020_reed2_1#12$1",focus=1)]
+[name="Harmonie"]Se non fossero morti nella mischia della Contea di Hillock, la Leader se ne sarebbe occupata di persona.
+[Character(name="avg_npc_228_1#2",name2="avg_1020_reed2_1#12$1",focus=1)]
+[name="Harmonie"]Che peccato. L'“Oratore” e i suoi, per esempio: se nella Contea di Hillock avessero eseguito gli ordini da bravi, senza tramare alle sue spalle, sarebbero potuti restare qualche giorno in più al fianco della Leader. 
+[name="Harmonie"]Se Mandragora avesse portato a termine a Londinium il compito della Leader e riportato indietro la “Spia”, non avrebbe dovuto fare quella misera fine accanto alle fogne.
+[Character(name="avg_npc_228_1#1",name2="avg_1020_reed2_1#12$1",focus=1)]
+[name="Harmonie"]…E se tu fossi semplicemente sfuggita al tuo destino e fossi rimasta nascosta, nemmeno io avrei voluto riportarti a Dublinn.
+[Character(name="avg_npc_228_1#1",name2="avg_1020_reed2_1#2$1",focus=2)]
+[name="Reed"]…
+[Dialog]
+[Character(name="avg_npc_228_1#1",name2="avg_1020_reed2_1#2$1",focus=-1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Subtitle(text="Devo fuggire.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Ma dove posso andare?", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[subtitle]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[delay(time=0.5)]
+[Character(name="avg_npc_228_1#1",name2="avg_1020_reed2_1#2$1",focus=1)]
+[name="Harmonie"]Ringrazia il cielo che a trovarti per prima sia stata io: io sono disposta a darti tempo.
+[name="Harmonie"]Se adesso davanti a te ci fosse l'“Ufficiale”, ti ucciderebbe nell'istante stesso in cui esiti.
+[Character(name="avg_npc_228_1#1",name2="avg_1020_reed2_1#2$1",focus=2)]
+[name="Reed"]No… vogliono soltanto che io sia un'ombra. Non vivrò mai più così…
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1,block=true)]
+[musicvolume(volume=0.2, fadetime=1)]
+[Character]
+[Background(image="bg_black",screenadapt="coverall")]
+[Delay(time=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.2, block=true)]
+[Delay(time=0.2)]
+Agitare una lancia tra le ceneri dev'essere molto più facile che trafiggere corpi di carne e sangue.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.1,block=true)]
+[Character]
+[Background(image="34_g9_tent",screenadapt="coverall")]
+[Delay(time=0.5)]
+[musicvolume(volume=0.4, fadetime=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[Character(name="avg_npc_244",name2="avg_npc_244")]
+[Delay(time=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[PlaySound(key="$d_avg_spear",volume=1)]
+[PlaySound(key="$p_imp_gunlance_n",volume=1,delay=0.2)]
+[PlaySound(key="$p_imp_gunlance_n", volume=1, loop=false, channel="lance",delay=0.4)]
+[CameraShake(duration=0.7, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Delay(time=0.5)]
+[PlaySound(key="$bodyfalldown1", volume=1)]
+[Character(fadetime=1)]
+[Delay(time=1)]
+[Character(name="avg_222_bpipe_1#1")]
+[name="Bagpipe"]Hah—! Con questo non dovreste più rialzarvi!
+[name="Bagpipe"]Reed, come stai—
+[Dialog]
+[Character(fadetime=0.5)]
+[Delay(time=0.7)]
+[Dialog]
+[PlaySound(key="$d_avg_originiumcastshort",volume=1)]
+[PlaySound(key="$firemag_n",volume=1,delay=0.4)]
+[PlaySound(key="$b_char_fireharm",volume=1,delay=0.7)]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0, block=true)]
+[Blocker(a=1,r=0.95, g=0.95, b=0.95, fadetime=0.3, block=true)]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=1, block=true)]
+[delay(time=1)]
+[name="Reed"]…Non guardare.
+[Dialog]
+[Delay(time=1)]
+Ogni volta che usa le sue Arti, Reed chiude gli occhi.
+Bagpipe no. Bagpipe vede la fiammella che si accende sulla punta della lancia.
+Ma certo, non l'aveva già vista nella Contea di Hillock? Quell'incantatrice di Dublinn ai piedi della statua in piazza, che osservava con freddezza le strade in fiamme, la vita e la morte di innumerevoli persone.
+Lei si fidava di Outcast, si fidava di Rhodes Island… e per questo non aveva voluto dare credito all'impressione di quella rapida occhiata.
+[Dialog]
+[Character(name="avg_222_bpipe_1#5")]
+[name="Bagpipe"]Tu sei…
+[Character(name="avg_npc_662_1#4$1")]
+[name="Ch'en"]Bagpipe, come va lì da te? Riesci ad attirare insieme quelli di Dublinn e gli scagnozzi dei servizi segreti?
+[Character(name="avg_222_bpipe_1#5")]
+[multiline(name="Bagpipe")]Eh?
+[Character(name="avg_222_bpipe_1#1")]
+[multiline(name="Bagpipe")]Sì, nessun problema!
+[Dialog]
+[Character(fadetime=0)]
+[Character(name="avg_npc_244", name2="avg_222_bpipe_1#6",focus=2)]
+[name="Bagpipe"]Ehi, non ti permetto di prendere Reed! Togliti di mezzo!
+[Dialog]
+[Character(name="avg_npc_244", name2="avg_222_bpipe_1#6")]
+[delay(time=0.2)]
+[PlaySound(key="$d_avg_runstop")]
+[characteraction(name="right", type="jump", xpos=-100, power=0, times=1, fadetime=0.1, block=true)]
+[delay(time=0.1)]
+[PlaySound(key="$d_avg_metallicclick", volume=0.9)]
+[CameraShake(duration=0.5, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.2, block=false)]
+[characteraction(name="left", type="jump", xpos=-80, power=15, times=2, fadetime=1,block=false)]
+[PlaySound(key="$bodyfalldown2",volume=1,delay=0.5)]
+[Character(name="char_empty",name2="avg_222_bpipe_1#6",fadetime=0.7)]
+[Delay(time=1.5)]
+[Character(name="char_empty",name2="avg_222_bpipe_1#6",focus=2)]
+[name="Bagpipe"]…
+[Dialog]
+[Character(fadetime=0.5)]
+[Delay(time=1)]
+[Blocker(a=0.2, r=1, g=1, b=1, fadetime=2, block=true)]
+[Delay(time=1)]
+Nel breve respiro tra una parata e un affondo, si volta di nuovo d'istinto.
+Una nebbia le invade la vista, frapponendosi tra lei e Reed.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1,block=true)]
+[Character]
+[Background(image="bg_coldforest",screenadapt="coverall")]
+[Delay(time=0.5)]
+[Blocker(a=0.2,r=1, g=1, b=1, fadetime=1, block=true)]
+[Delay(time=1)]
+[Character(name="avg_4017_puzzle_1#1$1")]
+[name="Fischer"]A tutte le unità: sfruttate la copertura del fumo e penetrate nel campo di battaglia.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1,block=true)]
+[Character]
+[Background(image="34_g9_tent",screenadapt="coverall")]
+[Delay(time=0.5)]
+[Blocker(a=0.2,r=1, g=1, b=1, fadetime=1, block=true)]
+[Delay(time=1)]
+[Character(name="avg_npc_244")]
+[name="Soldato di Dublinn"]Sono Arti dell'Originium! State all'erta, serrate i ranghi!
+[multiline(name="Soldato di Dublinn")]Riconfermate le posizioni!
+[multiline(name="Soldato di Dublinn",end=true)] Ah, “Ufficiale”, è arrivato… Sì, da qui in poi il comando passa a lei…
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2,block=true)]
+[stopmusic(fadetime=1.5)]
+[Character]
+[Background(image="34_g9_tent",screenadapt="coverall")]
+[Delay(time=1)]
+[playMusic(intro="$drift_intro", key="$drift_loop", volume=0.4)]
+[Blocker(a=0.2, r=1, g=1, b=1, fadetime=1, block=true)]
+[Delay(time=1)]
+[Character(name="avg_1020_reed2_1#2$1")]
+[name="Reed"]…
+[Dialog]
+[character(fadetime=0.5)]
+Deve fuggire. Il fumo le ha dato un'occasione, e lei conosce bene la strategia per trasformare la situazione in una mischia. Le basta agitare la lancia e scatenare le fiamme.
+Ma poi?
+Lei è la “Leader” di Dublinn.
+Rappresenta il fuoco di Dublinn, che ha bruciato innumerevoli terre e preso tante vite.
+Con la propria voce ha fatto promesse illusorie, e nei suoi discorsi ha proclamato più e più volte che avrebbe portato un'era tutta dei Tarani.
+[Dialog]
+[Character(name="avg_npc_241")]
+[name="Soldato della Squadra operazioni speciali"]Prima squadra, all'assalto diretto, non abbiate paura di ferire il bersaglio!
+[name="Soldato della Squadra operazioni speciali"]I Draco hanno una resistenza fisiologica eccellente, qualche ferita non la ucciderà!
+[Dialog]
+[character(fadetime=0.5)]
+Lei è una Draco.
+I suoi genitori sono morti per quel sangue in una notte di festa sotto una grande nevicata; lei e la sorella hanno vagato di città in città, mentre politici ambiziosi, che sognavano di far rinascere l'antica dinastia, ne pianificavano la crescita.
+Le sue fiamme sono nate con lei, e ancora oggi le bruciano le viscere.
+Dove deve fuggire, per sottrarsi a un destino simile?
+Un tempo si era risvegliata in un letto d'ospedale di Rhodes Island, e leggeva appoggiata alla sponda del letto. In quelle pagine c'erano la pace raffinata di Victoria e i melodiosi canti pastorali di Tara.
+Ma i suoi compagni feriti passavano proprio davanti alla sua finestra.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1,block=true)]
+[Character]
+[Background(image="bg_black",screenadapt="coverall")]
+[Delay(time=0.3)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.2, block=true)]
+[Delay(time=1)]
+Anche a occhi chiusi, riesce a vedere le rovine di quella città. Lei è stata salvata, mentre tanti sono morti lì.
+[Dialog]
+[stopmusic(fadetime=1.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[charslot]
+[Delay(time=1)]
+[Background(image="bg_coldforest",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[Character(name="avg_npc_241")]
+[name="Soldato di guardia"]Fatelo, il capitano ha dato l'ordine.
+[name="Soldato di guardia"]Prima sistemiamo questi, poi pensiamo a quelli di Dublinn.
+[Dialog]
+[character(fadetime=0.5)]
+[Delay(time=1)]
+[Character(name="avg_npc_724_1#6$1",name2="avg_npc_241",focus=2)]
+[name="Soldato di guardia"]Non preoccuparti, Tarana. La lama è veloce.
+[Character(name="avg_npc_724_1#6$1",name2="avg_npc_241",focus=1)]
+[name="Selmon"]—
+[Dialog]
+[Character(name="avg_npc_724_1#6$1",name2="avg_npc_241")]
+[Delay(time=0.2)]
+[PlaySound(key="$d_avg_throwstone",volume=1)]
+[PlaySound(key="$d_avg_punch02",volume=0.2,delay=0.1)]
+[characteraction(name="right", type="shake", power=10, times=100, fadetime=0.3, block=true)]
+[Delay(time=1)]
+[playMusic(intro="$exciting_intro", key="$exciting_loop", volume=0.4)]
+[Dialog]
+[character(fadetime=0)]
+[Character(name="avg_npc_725_1#1$1",fadetime=0.7,block=true)]
+[Delay(time=1)]
+[name="Fionn"]Fiuu… c'è mancato poco…
+[Character(name="avg_npc_724_1#8$1")]
+[name="Selmon"]Ah, Fionn! Lo sapevo!
+[Character(name="avg_npc_241")]
+[name="Soldato di guardia"]—E tu da dove salti fuori?
+[Dialog]
+[PlaySound(key="$d_avg_bldwhoosh", volume=1)]
+[PlaySound(key="$e_skill_skulsrsword", volume=0.7,delay=0.2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[CameraShake(duration=0.5, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[delay(time=1)]
+[Character(name="avg_npc_725_1#5$1")]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Fionn"]Ugh…!
+[name="Fionn"]…Ve-venitemi ad aiutare! Aiuto!
+[Character(name="avg_npc_724_1#3$1")]
+[name="Selmon"]In piedi! Chi riesce ad alzarsi, in piedi!
+[name="Selmon"]Ci hanno legato le mani, e allora? Siamo di più! Sono solo tre soldati, e uno è pure ferito: possiamo batterli!
+[Character(name="avg_npc_242",name2="avg_npc_242",focus=2)]
+[name="Profugo tarano agitato"]Sì, sì! Addosso!
+[Character(name="avg_npc_242",name2="avg_npc_242",focus=1)]
+[name="Profugo tarano arrabbiato"]Come quel giorno! Se abbiamo steso quei soldati di Victoria che pattugliavano il villaggio, possiamo stendere anche questi!
+[Character(name="avg_npc_724_1#10$1")]
+[name="Selmon"]Ehi, Fionn, come hai fatto a liberarti?
+[Character(name="avg_npc_725_1#1$1")]
+[name="Fionn"]Io… io ero accovacciato laggiù a vedere come stava Reed, nessuno mi ha notato, e così ho segato la corda con un sasso, piano piano…
+[Character(name="avg_npc_725_1#5$1")]
+[name="Fionn"]…Sigh, solo a pensarci mi vengono i brividi. Se fossi tornato un po' più tardi, cosa sarebbe successo?!
+[Character(name="avg_npc_724_1#10$1")]
+[name="Selmon"]E allora non pensarci. Aiutami a sciogliere la corda, poi vai ad aiutare gli altri, svelto.
+[Character(name="avg_npc_724_1#6$1")]
+[name="Selmon"]Voglio dare una bella lezione a questo Victoriano da strapazzo, così arrogante.
+[Dialog]
+[character(fadetime=0)]
+[Character(name="avg_npc_724_1#6$1",name2="avg_npc_241",focus=1)]
+[name="Selmon"]Dice che veniamo solo sfruttati? Che gli facciamo pena?
+[name="Selmon"]Io so solo che le mie ferite, il sangue e le lacrime che mi sono asciugata, sono la cosa più concreta che esista.
+[Character(name="avg_npc_724_1#3$1",name2="avg_npc_241",focus=1)]
+[name="Selmon"]E tu—con che diritto vieni a dire ai Tarani cosa devono fare?
+[Dialog]
+[Character(name="avg_npc_724_1#6$1", name2="avg_npc_241")]
+[delay(time=0.2)]
+[characteraction(name="left", type="jump", xpos=100, power=0, times=1, fadetime=0.1, block=true)]
+[delay(time=0.1)]
+[PlaySound(key="$fightgeneral",volume=0.9)] 
+[CameraShake(duration=0.5, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.2, block=false)]
+[characteraction(name="left", type="jump", xpos=-40, power=5, times=2, fadetime=0.3,block=false)]
+[PlaySound(key="$d_avg_runstop")]
+[characteraction(name="right", type="jump", xpos=120, power=10, times=1, fadetime=0.5,block=true)]
+[Delay(time=1)]
+[Dialog]
+[character(fadetime=0.5)]
+[delay(time=0.7)]
+[Character(name="avg_npc_241")]
+[multiline(name="Soldato di guardia")]Rapporto, capitano! Rivolta degli ostaggi—
+[PlaySound(key="$d_avg_punch")] 
+[characteraction(name="middle", type="shake", power=10, times=40, fadetime=0.2, block=false)]
+[multiline(name="Soldato di guardia",end=true)]Ugh—
+[Dialog]
+[playsound(key="$bodyfalldown1")]
+[characteraction(name="middle", type="move", ypos=-50, fadetime=0.8,block=false)]
+[Character(fadetime=0.5)]
+[Delay(time=1.5)]
+[Character(name="avg_npc_728_1#3$1")]
+[name="Moran"]—Dovrei averlo steso, no? Scusate, non ci vedo molto bene.
+[Character(name="avg_npc_724_1#1$1")]
+[name="Selmon"]Ah, però, che forza che hai!
+[Character(name="avg_npc_724_1#3$1")]
+[name="Selmon"]Chi è ancora legato? Uso il coltello di questo Victoriano per tagliarvi le corde.
+[name="Selmon"]Svelti, ha appena fatto partire un messaggio.
+[name="Selmon"]Fergal, tieni le orecchie aperte e senti se arrivano soldati da quella parte. Fionn, vieni a darmi una mano coi feriti.
+[name="Selmon"]Via, chi riesce a camminare vada avanti!
+[Dialog]
+[PlaySound(key="$d_avg_crowdrun",volume=0.8)] 
+[PlaySound(key="$d_avg_grass",volume=0.4,delay=0.2)] 
+[character(fadetime=1)]
+[stopmusic(fadetime=1.5)]
+[Delay(time=2.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[backgroundTween(xScaleFrom=1, yScaleFrom=1, xScaleTo=1.3, yScaleTo=1.3, duration=50, block=false)]
+[Blocker(a=0.8, r=0, g=0, b=0, fadetime=10, block=false)]
+[delay(time=1)]
+I Tarani in fuga avanzano a tentoni, inciampando, verso il cuore del bosco.
+Sono fuggiti dalla loro terra, da quel suolo fangoso, ma nessuno sa quanto bisogni correre veloci per lasciarsi alle spalle la guerra e la morte.
+[playMusic(intro="$newhope02_intro", key="$newhope02_loop", volume=0.2)]
+Se riusciranno a uscire da questa notte, potranno ricostruire una casa in pace?
+[Dialog]
+[Delay(time=2)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[charslot]
+[Delay(time=1)]
+[Character(name="avg_npc_725_1#1$1",name2="avg_npc_242")]
+[Background(image="bg_coldforest",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[musicvolume(volume=0.4, fadetime=1)]
+[Character(name="avg_npc_725_1#1$1",name2="avg_npc_242",focus=2)]
+[name="Profugo tarano"]Ehi, Fionn, tu sai scrivere: poi mi scrivi una lettera da mandare a casa? Devo far sapere ai miei che sono ancora vivo.
+[Character(name="avg_npc_725_1#1$1",name2="avg_npc_242",focus=1)]
+[name="Fionn"]Sì, sì…
+[Character(name="avg_npc_725_1#1$1",name2="avg_npc_242",focus=2)]
+[name="Profugo tarano"]Avevo promesso di fare il vino di sambuco: devi procurarmi al mercato tutto l'occorrente per prepararlo.
+[Character(name="avg_npc_725_1#1$1",name2="avg_npc_242",focus=1)]
+[name="Fionn"]Sì, me lo segno. Me lo segno anche senza il libro dei conti.
+[Dialog]
+[Character(fadetime=0.3)]
+[delay(time=1)]
+Poi, senza dirsi niente, si fermano tutti insieme.
+Qualcuno comincia a fischiettare piano.
+Ci sono tante cose che i Tarani non riescono a dire: quando non trovano le parole, non resta loro che cantare.
+Cantano dei loro bicchieri senza vino, delle persone care che non sono lì.
+[Dialog]
+[Character(name="avg_npc_724_1#10$1",name2="avg_npc_725_1#6$1",focus=2)]
+[name="Fionn"]…Selmon.
+[Character(name="avg_npc_724_1#10$1",name2="avg_npc_725_1#6$1",focus=1)]
+[name="Selmon"]Lo so.
+[Character(name="avg_npc_724_1#10$1",name2="avg_npc_725_1#6$1",focus=2)]
+[name="Fionn"]…Li ho visti combattere, e sono arrivati anche quelli di Dublinn. Vogliono tutti catturare Reed.
+[Character(name="avg_npc_724_1#10$1",name2="avg_npc_725_1#1$1",focus=2)]
+[name="Fionn"]Bagpipe e Ch'en la stanno aiutando, ma sono solo in tre: non è un po' poco?
+[Character(name="avg_npc_728_1#1$1")]
+[name="Moran"]Sento odore di fumo. Con tutto quel fumo laggiù, la legna dev'essere bruciata male.
+[Character(name="avg_npc_242")]
+[name="Profugo tarano"]Magari riusciamo proprio a infilarci in mezzo, vero, Selmon?
+[Character(name="avg_npc_724_1#10$1")]
+[name="Selmon"]Andiamo. Prendete i coltelli di quelli di Victoria, e tutte le armi che troviamo per strada, le prendiamo.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1,block=true)]
+[Character]
+[Background(image="bg_black",screenadapt="coverall")]
+[Delay(time=0.5)]
+[Subtitle(text="…Dove dobbiamo andare, per sfuggire al destino dei Tarani?", x=300, y=370, alignment="center", size=24, delay=0.06, width=700)]
+[subtitle]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[musicvolume(volume=0.4, fadetime=1)]
+[delay(time=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.2, block=true)]
+[PlaySound(key="$burningloop1", volume=0.7, loop=true, channel="burn")]
+[Image(image="34_i05", xScale=1.2, yScale=1.2,y=-120, fadetime=1,block=false)]
+[CameraShake(duration=5, xstrength=10, ystrength=30, vibrato=20, randomness=90, fadeout=true, block=false)]
+[ImageTween(xScaleFrom=1.2, yScaleFrom=1.2,xScaleTo=1, yScaleTo=1,yTo=0, duration=5, block=false)]
+[PlaySound(key="$d_avg_crowdrun",volume=0.6)] 
+[Image(image="34_i05", xScale=1, yScale=1,fadetime=1,block=false)]
+[ImageTween(xScaleFrom=1, yScaleFrom=1,xScaleTo=0.85, yScaleTo=0.85,duration=12,block=false)]
+[Blocker(a=0, r=1, g=1, b=1, fadetime=2, block=true)]
+[Delay(time=1)]
+[name="Profugo tarano"]Abbiamo appena steso quei soldati, non c'è niente da temere!
+[name="Profugo tarano"]Mica dobbiamo fare la guerra, non serve farli fuori tutti: basta tirare fuori Reed e le altre!
+[name="Selmon"]Moran, ci vedi? Se quel fuoco non fa abbastanza luce, ti porto io per mano!
+[Dialog]
+[Delay(time=1)]
+Il fumo si fa sempre più denso, le ondate di calore sempre più vicine.
+Gli alberi bruciano, le vite si spengono.
+Nessuno li ha mai chiamati per nome.
+Nessuno ha mai chiesto loro quali fossero i loro sogni, se stessero correndo nella direzione opposta alla vita che sognavano.
+Corrono verso l'unico bagliore di fuoco che hanno davanti.
+[musicvolume(volume=0.2, fadetime=1)]
+[Dialog]
+[Blocker(a=1, r=0.95, g=0.9, b=0.87, fadetime=2, block=true)]
+[Character]
+[charslot]
+[image]
+[Delay(time=1)]
+[Background(image="34_g9_tent",screenadapt="coverall")]
+[Blocker(a=0.2, r=1, g=1, b=1, fadetime=2, block=true)]
+[Delay(time=1)]
+[musicvolume(volume=0.4, fadetime=1)]
+[Character(name="avg_1020_reed2_1#6$1")]
+[name="Reed"]…
+[name="Reed"]…“Reed”. Stanno chiamando me?
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=2)]
+[Character]
+[Image]

@@ -1,0 +1,426 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="34_g9_tent",screenadapt="showall")]
+[Delay(time=1)]
+[playMusic(intro="$tense_intro", key="$tense_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[PlaySound(key="$rungeneral", volume=0.6)]
+[Character(name="avg_npc_242",name2="avg_npc_243",fadetime=1,block=true)]
+[delay(time=1.5)]
+[Character(name="avg_npc_242",name2="avg_npc_243",focus=2)]
+[name="Profugo tarano"]No, scappate! Ce ne sono anche qui!
+[Character(name="avg_npc_242",name2="avg_npc_243",focus=1)]
+[name="Profugo tarano"]Maledizione, hanno circondato tutta la radura o cosa?
+[Dialog]
+[character]
+[Delay(time=0.2)]
+[Character(name="char_empty", name2="char_empty")]
+[PlaySound(key="$rungeneral", volume=1)]
+[characteraction(name="left", type="move", xpos=-500, fadetime=0, block=true)]
+[delay(time=0.15)]
+[Character(name="avg_npc_725_1#5$1", name2="char_empty",fadetime=0.5)]
+[characteraction(name="left", type="move", xpos=700, fadetime=0.8, block=false)]
+[delay(time=1)]
+[characteraction(name="left", type="jump", times=1,power=10,xpos=-200, fadetime=0.6, block=false)]
+[PlaySound(key="$d_avg_runstop")]
+[delay(time=0.7)]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Fionn"]Ehm…
+[Character(name="avg_npc_725_1#5$1", name2="avg_npc_241",fadetime=0.5)]
+[PlaySound(key="$d_avg_swordexsheath", volume=1)]
+[Delay(time=1)]
+[Character(name="avg_npc_725_1#5$1",name2="avg_npc_241",focus=2)]
+[name="Soldato della Squadra operazioni speciali"]Fermo.
+[Character(name="avg_npc_725_1#5$1",name2="avg_npc_241",focus=1)]
+[characteraction(name="middle", type="shake", power=10, times=100, fadetime=0.3, block=false)]
+[name="Fionn"]Va bene, va bene, non mi muovo… La sua lama è un tantino troppo vicina… Non è che le scappa la mano, vero?
+[name="Fionn"]…
+[name="Fionn"]Ai-aiuto, Reed, che facciamo?!
+[Character(name="avg_1020_reed2_1#7$1")]
+[name="Reed"]…Contro così tanti, è difficile aprirsi un varco con la forza.
+[Dialog]
+[Character(name="avg_npc_242")]
+[PlaySound(key="$d_avg_singleblunt",volume=1)]
+[PlaySound(key="$d_avg_bldwhoosh", volume=1,delay=0.1)]
+[PlaySound(key="$e_imp_sword_h", volume=1,delay=0.5)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.1, block=true)]
+[CameraShake(duration=0.5, xstrength=20, ystrength=20, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[delay(time=0.5)]
+[name="Profugo tarano"]Fiuu… ah… mi hanno tagliato in due il bastone?
+[Character(name="avg_1020_reed2_1#6$1")]
+[multiline(name="Reed")]…Sono molto sicuri di sé,
+[Character(name="avg_1020_reed2_1#7$1")]
+[multiline(name="Reed",end=true)]non vogliono catturarci con la violenza, vogliono solo soffocare la nostra resistenza.
+[Character(name="avg_222_bpipe_1#7")]
+[name="Bagpipe"]Mh, questi qui non sono niente male, eh…
+[name="Bagpipe"]…Non capisco. Se sono riusciti a seguirci fin qui, chi diavolo sono?
+[Character(name="avg_222_bpipe_1#2")]
+[name="Bagpipe"]—Aspetta, quello l'ho già visto.
+[name="Bagpipe"]Proprio qualche giorno fa, quando abbiamo incontrato quel gruppo di “soldati fantasma”.
+[Dialog]
+[character]
+[delay(time=0.2)]
+[Character(name="avg_npc_399_1#1$1",fadetime=0.7,block=true)]
+[delay(time=1)]
+[name="Capitano della Squadra operazioni speciali"]…
+[Character(name="avg_222_bpipe_1#6")]
+[name="Bagpipe"]Quindi non siete la guarnigione della Contea di Trent, e non avete l'autorità per arrestare questi profughi.
+[name="Bagpipe"]Se non rispettate le regole, allora dovremo fare sul serio anche noi.
+[Character(name="avg_npc_399_1#1$1")]
+[name="Capitano della Squadra operazioni speciali"]“Non rispettare le regole” vale anche per te. Visto che la tua lancia d'assedio è già senza munizioni, dovresti tenerti alla larga dal campo di battaglia, soldato.
+[Character(name="avg_222_bpipe_1#5")]
+[name="Bagpipe"]Ma questo non doveva nemmeno essere un campo di battaglia, no? Il falò non è ancora spento…
+[Character(name="avg_1020_reed2_1#7$1")]
+[CameraShake(duration=0.5, xstrength=10, ystrength=12, vibrato=20, randomness=90, fadeout=true, block=false)]
+[name="Reed"]—Attenta!
+[Dialog]
+[character(fadetime=0)]
+[stopmusic(fadetime=1)]
+[Character(name="avg_4017_puzzle_1#1$1",blackstart=0.2,blackend=0.7)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.1, block=true)]
+[PlaySound(key="$p_atk_knifethrow_n", volume=0.7)]
+[PlaySound(key="$d_avg_humanchange", volume=1,delay=0.1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.3, block=true)]
+Un pugnale nero scivola fuori senza un suono: la lama non manda il minimo riflesso, ma traccia una scia di fumo.
+[Dialog]
+[Character]
+Il pugnale punta minaccioso alla gola di Bagpipe, eppure chi lo impugna non ha mai staccato lo sguardo da Reed.
+In quegli occhi acuti Reed legge con chiarezza che il bersaglio di tutto questo è lei.
+[Dialog]
+[playMusic(intro="$escape_intro", key="$escape_loop", volume=0.4)]
+[Character(name="avg_4017_puzzle_1#8$1",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Fischer"]Sulla sua lancia non dovrebbero ardere delle fiamme?
+[Dialog]
+[character(fadetime=0)]
+[Character(name="avg_4017_puzzle_1#8$1",name2="avg_1020_reed2_1#7$1",focus=2)]
+[name="Reed"]…
+[Character(name="avg_4017_puzzle_1#8$1",name2="avg_1020_reed2_1#7$1",focus=1)]
+[name="Fischer"]Piuttosto che vederla opporre una resistenza inutile, preferirei che avesse il buon senso di posare le armi e ascoltare perché sono qui.
+[Dialog]
+[character(fadetime=0)]
+[Character(name="avg_4017_puzzle_1#1$1")]
+[name="Fischer"]Non nutro alcuna ostilità verso i Tarani, e tanto meno intendo colpire dei civili per rappresaglia. Quanto a proteggere la gente dalle sciagure, io e voi dovremmo stare dalla stessa parte.
+[Dialog]
+[PlaySound(key="$d_avg_scroll",volume=1)]
+[delay(time=1)]
+[Character(name="avg_4017_puzzle_1#1$1")]
+[name="Fischer"]Questi sono documenti ufficiali.
+[Character(name="avg_222_bpipe_1#5")]
+[name="Bagpipe"]Eh? Un mandato d'indagine del consiglio cittadino?
+[Dialog]
+[PlaySound(key="$d_avg_paper2",volume=1)]
+[delay(time=1)]
+[Character(name="avg_222_bpipe_1#4")]
+[name="Bagpipe"]…
+[Dialog]
+[Character(fadetime=0.5)]
+[PlaySound(key="$d_avg_armour",volume=1)]
+[delay(time=1.5)]
+L'ex soldato di Victoria posa l'arma.
+[Dialog]
+[Character(name="avg_4017_puzzle_1#8$1",name2="avg_1020_reed2_1#7$1",focus=1)]
+[name="Fischer"]Su decisione del consiglio cittadino della Contea di Trent, devo indagare su alcuni punti oscuri trascurati in un caso di incendio doloso.
+[Character(name="avg_4017_puzzle_1#8$1",name2="avg_1020_reed2_1#1$1",focus=2)]
+[name="Reed"]…Io… non ho altra scelta, vero? 
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2,block=true)]
+[stopmusic(fadetime=1.5)]
+[Character]
+[Background(image="bg_coldforest",screenadapt="coverall")]
+[Delay(time=1)]
+[playMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[name="Giovane profugo tarano"]Uuh, uuuh…
+[Character(name="avg_npc_241")]
+[name="Soldato di guardia"]—Che c'è? Fai silenzio.
+[Dialog]
+[Character]
+[PlaySound(key="$d_avg_catsmell",volume=1)]
+[name="Giovane profugo tarano"]…(Singhiozza)
+[Dialog]
+[Delay(time=1)]
+[Character(name="avg_npc_725_1#1$1")]
+[name="Fionn"]…
+[Character(name="avg_npc_725_1#2$1")]
+[name="Fionn"](Sigh, che brutta situazione.)
+[Character(name="avg_npc_725_1#6$1")]
+[name="Fionn"](Ho sempre pensato che, se dovevo morire, almeno prima avrei scritto il testamento…)
+[Character(name="avg_npc_242")]
+[name="Profugo tarano"](Se vuoi saperlo, dovevi scriverlo da un pezzo.)
+[Character(name="avg_npc_725_1#6$1")]
+[name="Fionn"](L'avevo scritto, appena scappati, ma in questi due giorni ero così contento che l'ho strappato. Che rimpianto.)
+[Character(name="avg_npc_724_1#6$1")]
+[name="Selmon"](Chiudi il becco, Fionn. Non siamo ancora spacciati.)
+[Character(name="avg_npc_725_1#6$1")]
+[name="Fionn"](Ci hanno legati tutti e ci hanno tolto tutto quello con cui si poteva combattere. Che altro possiamo fare, se non aspettare di morire?)
+[Character(name="avg_npc_725_1#5$1")]
+[name="Fionn"](Sigh… Interrogatorio. Che parola spaventosa, interrogatorio. Dei Tarani interrogati di cui abbiamo sentito parlare, quanti sono tornati vivi?)
+[Character(name="avg_npc_725_1#6$1")]
+[name="Fionn"](Una persona di buon cuore come Reed… chissà cosa vogliono tirarle fuori.)
+[name="Fionn"](Noi qui ci conosciamo tutti come le nostre tasche, ma da dove venga Reed, cosa facesse prima, nessuno di noi lo sa.)
+[Character(name="avg_npc_724_1#9$1")]
+[name="Selmon"](Che c'è, hai il coraggio di sospettare di lei?)
+[Character(name="avg_npc_725_1#5$1")]
+[name="Fionn"](No, no, no, non intendevo questo… è solo che…)
+[Dialog]
+[delay(time=1)]
+[Character(name="avg_npc_725_1#1$1")]
+[name="Fionn"](Sigh, Selmon, non puoi mica proibire alla gente di aver paura di morire.)
+[name="Fionn"](Da qui si vede ancora la luce del falò. Da quanti giorni non vedevamo un fuoco acceso di notte?)
+[name="Fionn"](Credevo davvero di avercela fatta, a scappare.)
+[Character(name="avg_npc_242")]
+[name="Profugo tarano"](Eri pure venuto a chiedermi di prestarti qualcosa per metterti in affari. Non ti avevo promesso una partita di carne affumicata di bestia piumata da vendere?)
+[Character(name="avg_npc_724_1#9$1")]
+[name="Selmon"](Basta. Dobbiamo trovare il modo di capire cosa succede.)
+[Character(name="avg_npc_725_1#5$1")]
+[name="Fionn"](Eh? E come facciamo a capirlo? E poi, a che servirebbe?)
+[Character(name="avg_npc_724_1#6$1")]
+[name="Selmon"](…È che non ci sto.)
+[name="Selmon"](È che non sopporto di sentirti solo sospirare. Quando stavo accovacciata all'incrocio del quartiere tarano, o attraversavo le aie dei villaggi… sospiri, dappertutto. Mi sono stufata.)
+[Character(name="avg_npc_724_1#10$1")]
+[name="Selmon"](E ora piantala, non chiedermi cosa fare: lo sai benissimo che ogni volta trovi una soluzione da solo.)
+[name="Selmon"](Io distraggo quelle guardie. Tu cosa devi fare, pensaci da solo.)
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1,block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[Background(image="34_g10_tent_inside",screenadapt="coverall")]
+[Delay(time=1)]
+[PlaySound(key="$d_avg_woodcracle",volume=0.1)]
+[playMusic(intro="$mist_intro", key="$mist_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[Character(name="avg_4017_puzzle_1#8$1",name2="avg_1020_reed2_1#7$1",fadetime=0.7,block=true)]
+[delay(time=1)]
+[Character(name="avg_4017_puzzle_1#8$1",name2="avg_1020_reed2_1#7$1",focus=1)]
+[name="Fischer"]Può rilassarsi un po', “Reed”. Stiamo solo facendo due chiacchiere.
+[name="Fischer"]Un bel falò caldo, il verso delle bestie piumate nella notte… direi che è un ambiente molto più piacevole di una vera sala interrogatori.
+[Character(name="avg_4017_puzzle_1#8$1",name2="avg_1020_reed2_1#7$1",focus=2)]
+[name="Reed"]…
+[Character(name="avg_4017_puzzle_1#1$1",name2="avg_1020_reed2_1#7$1",focus=1)]
+[name="Fischer"]Il silenzio? Può anche scegliere di tacere, non la metterò in difficoltà.
+[name="Fischer"]Forse i modi poco rispettosi delle guarnigioni della zona l'hanno messa in allarme. Mi scuso con lei a nome loro.
+[Character(name="avg_4017_puzzle_1#1$1",name2="avg_1020_reed2_1#7$1",focus=2)]
+[name="Reed"]…Vuole indagare su Dublinn? Nessuno di loro, qui, ha a che fare con Dublinn…
+[Character(name="avg_4017_puzzle_1#1$1",name2="avg_1020_reed2_1#7$1",focus=1)]
+[name="Fischer"]Non serve che mi spieghi, naturalmente conosco già la situazione.
+[name="Fischer"]In effetti la guarnigione di una piccola località, per un singolo attacco, si è accanita oltre misura su una decina di Tarani, appioppando loro a casaccio l'accusa di essere “ribelli di Dublinn”.
+[name="Fischer"]In questo voluminoso fascicolo, i loro errori sono ben poca cosa. Certo, la sua situazione è un po' diversa da quella degli altri…
+[Character(name="avg_4017_puzzle_1#8$1",name2="avg_1020_reed2_1#7$1",focus=1)]
+[name="Fischer"]…Ma posso anche trovare il modo di aiutarla a liberarsi da questi guai.
+[name="Fischer"]Dopotutto, questa fuga non dev'essere stata facile.
+[Character(name="avg_4017_puzzle_1#8$1",name2="avg_1020_reed2_1#7$1",focus=2)]
+[name="Reed"]…Se non ci fossero quelle leggi così severe, loro non avrebbero avuto bisogno, fin dall'inizio, di fuggire.
+[Character(name="avg_4017_puzzle_1#1$1",name2="avg_1020_reed2_1#7$1",focus=1)]
+[name="Fischer"]No, visto che è una chiacchierata tra noi due, vorrei che mi parlasse di lei. Della fuga che ha cominciato molto prima di questa.
+[Character(name="avg_4017_puzzle_1#1$1",name2="avg_1020_reed2_1#8$1",focus=2)]
+[name="Reed"]…Non capisco di cosa stia parlando.
+[Character(name="avg_4017_puzzle_1#8$1",name2="avg_1020_reed2_1#8$1",focus=1)]
+[multiline(name="Fischer")]Le sto chiedendo
+[multiline(name="Fischer",delay=0.07)]chi era un tempo.
+[Character(name="avg_4017_puzzle_1#7$1",name2="avg_1020_reed2_1#8$1",focus=1)]
+[name="Fischer"]Una persona qualunque, senza alcuna traccia nei registri: visite mediche, ingressi e uscite dalle città mobili, tasse pagate… niente di niente.
+[Character(name="avg_4017_puzzle_1#7$1",name2="avg_1020_reed2_1#8$1",focus=2)]
+[name="Reed"]…I Tarani vengono cacciati di continuo. Non è strano che nei registri di Victoria non ci siamo.
+[Character(name="avg_4017_puzzle_1#10$1",name2="avg_1020_reed2_1#8$1",focus=1)]
+[name="Fischer"]Allora, l'autunno scorso, durante i disordini nella Contea di Hillock, lei era lì?
+[name="Fischer"]Lo scorso maggio, quando la Contea di Peninsula è stata attaccata, lei era lì?
+[Character(name="avg_4017_puzzle_1#1$1",name2="avg_1020_reed2_1#8$1",focus=1)]
+[name="Fischer"]Lo sto chiedendo solo a lei.
+[Character(name="avg_4017_puzzle_1#1$1",name2="avg_1020_reed2_1#11$1",focus=2)]
+[name="Reed"]…
+[Character(name="avg_4017_puzzle_1#1$1",name2="avg_1020_reed2_1#11$1",focus=1)]
+[name="Fischer"]Signora, se una persona non sa dire nemmeno il proprio vero nome, da dove viene, chi è…
+[Character(name="avg_4017_puzzle_1#8$1",name2="avg_1020_reed2_1#11$1",focus=1)]
+[name="Fischer"]…non è un po' come un'“ombra”?
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1,block=true)]
+[Character]
+[Character(name="avg_npc_662_1#1$1",name2="avg_222_bpipe_1#7")]
+[Background(image="34_g9_tent",screenadapt="coverall")]
+[Delay(time=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[Character(name="avg_npc_662_1#1$1",name2="avg_222_bpipe_1#7",focus=2)]
+[name="Bagpipe"]Chenchen, tu hai più o meno capito chi sono questi, vero?
+[Character(name="avg_npc_662_1#1$1",name2="avg_222_bpipe_1#7",focus=1)]
+[name="Ch'en"]Sì. Quelli che ci hanno affrontato non erano soldati qualunque, e anche un interrogatorio sul posto è una procedura molto insolita.
+[name="Ch'en"]In più, il loro capo sa parecchie cose: per questo è così cortese con noi… con me.
+[Character(name="avg_npc_662_1#1$1",name2="avg_222_bpipe_1#7",focus=2)]
+[name="Bagpipe"]Vero! Stavo proprio pensando che noi ci lasciano qui ad aspettare in piedi, solo con qualcuno di guardia, mentre quei Tarani devono stare con le mani legate. Non è giusto…
+[name="Bagpipe"]Ma come ha fatto a riconoscerti?
+[Character(name="avg_npc_662_1#7$1",name2="avg_222_bpipe_1#7",focus=1)]
+[name="Ch'en"]…Non pensavo che si sarebbero mossi i servizi segreti.
+[Character(name="avg_npc_662_1#7$1",name2="avg_222_bpipe_1#2",focus=2)]
+[name="Bagpipe"]I servizi segreti? E perché i servizi segreti dovrebbero cercare Reed?
+[Character(name="avg_npc_662_1#1$1",name2="avg_222_bpipe_1#2",focus=1)]
+[name="Ch'en"]Dev'essere una persona dall'identità particolare.
+[name="Ch'en"]Per questo prima insisteva tanto per muoversi da sola: non voleva coinvolgere nessuno.
+[Character(name="avg_npc_662_1#1$1",name2="avg_222_bpipe_1#4",focus=2)]
+[name="Bagpipe"]Ah, ho un brutto presentimento… Ci parleranno davvero come si deve, con una Tarana? E se la picchiano, o la minacciano per farle dire cose che non pensa?
+[Character(name="avg_npc_662_1#1$1",name2="avg_222_bpipe_1#4",focus=1)]
+[name="Ch'en"]Abbassa la voce.
+[Dialog]
+[Delay(time=0.7)]
+[Character(name="avg_npc_662_1#7$1",name2="avg_222_bpipe_1#4",focus=1)]
+[name="Ch'en"]…Mh, mi ricordo ancora com'era scritto quel tuo rapporto sulla Contea di Hillock.
+[Character(name="avg_npc_662_1#7$1",name2="avg_222_bpipe_1#5",focus=2)]
+[name="Bagpipe"]Già. Anche se quel tipo ha un mandato d'indagine del consiglio cittadino, e ha detto che si parlerà in modo pacifico, che non ha niente contro i Tarani e via dicendo, però…
+[name="Bagpipe"]…No, devo fidarmi. Esegue una decisione del consiglio, non farà pazzie.
+[Character(name="avg_npc_662_1#3$1",name2="avg_222_bpipe_1#5",focus=1)]
+[name="Ch'en"]Ma la pressione di un interrogatorio, la gente comune non la regge.
+[Character(name="avg_npc_662_1#1$1",name2="avg_222_bpipe_1#5",focus=1)]
+[name="Ch'en"]…Ti ricordi come ci muovevamo, a scuola, quando facevamo coppia?
+[Character(name="avg_npc_662_1#1$1",name2="avg_222_bpipe_1#1",focus=2)]
+[name="Bagpipe"]Ah, questo gesto…
+[name="Bagpipe"]Me lo ricordo. Avevamo usato questi segnali per comunicare quella volta che abbiamo sottratto quei manufatti di Originium ad alto rischio.
+[Character(name="avg_npc_662_1#1$1",name2="avg_222_bpipe_1#1",focus=1)]
+[name="Ch'en"]Bene.
+[name="Ch'en"]Qualunque sia l'identità particolare di Reed, se finisse nelle mani di qualcuno come pedina, temo che scatenerebbe non pochi problemi nella situazione attuale.
+[Character(name="avg_npc_662_1#1$1",name2="avg_222_bpipe_1#5",focus=2)]
+[name="Bagpipe"]Sì, e anche lei ci starebbe malissimo… In fondo sembra che abbia sempre cercato di scrollarsi di dosso qualcosa.
+[Character(name="avg_npc_662_1#1$1",name2="avg_222_bpipe_1#8",focus=2)]
+[name="Bagpipe"]Ho capito cosa intendi, Chenchen. La aiutiamo a tornare a Rhodes Island.
+[Dialog]
+[stopmusic(fadetime=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1.5,block=true)]
+[Character]
+[Background(image="34_g4_swamp_n",screenadapt="coverall")]
+[Delay(time=1)]
+[playMusic(intro="$ponder_intro", key="$ponder_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[Delay(time=1)]
+[playsound(key="$d_avg_shallowswalk", volume=0.7,loop=true, channel="walksp")]
+[Character(name="avg_npc_228_1#1",name2="avg_npc_723_1#7$1",fadetime=1,block=true)]
+[delay(time=1.5)]
+[StopSound(channel="walksp", fadetime=1)]
+[Character(name="avg_npc_228_1#1",name2="avg_npc_723_1#7$1",focus=1)]
+[name="Harmonie"]Oh, cielo… che tracce di ruote nitide.
+[Character(name="avg_npc_228_1#1",name2="avg_npc_723_1#7$1",focus=2)]
+[name="‘L’Ufficiale’"]A quanto pare il tuo avversario ti sta invitando di nuovo.
+[Character(name="avg_npc_228_1#1",name2="avg_npc_723_1#7$1",focus=1)]
+[name="Harmonie"]Non prendermi in giro così.
+[name="Harmonie"]Peccato che stavolta temo di non meritare nemmeno la parola “invito”: a lui non importa neppure che danza voglia ballare il suo ospite.
+[name="Harmonie"]Il fatto stesso di farci vedere basta a chiarire la nostra posizione.
+[Character(name="avg_npc_228_1#7",name2="avg_npc_723_1#7$1",focus=1)]
+[name="Harmonie"]Se Dublinn va a salvare la povera Loughshinny, rivelerà chi è… e alla fine dimostrerà da che parte sto io.
+[name="Harmonie"]E lui sa anche che, per evitare che l'altra Draco di Tara finisca nelle mani del duca che ha alle spalle, e che il peso della Leader in quanto Draco ne esca sminuito… non posso non andarci.
+[Character(name="avg_npc_228_1#7",name2="avg_npc_723_1#1$1",focus=2)]
+[name="‘L’Ufficiale’"]Non importa. Spazzerò via le sue ambizioni.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1,block=true)]
+[Character]
+[Background(image="34_g10_tent_inside",screenadapt="coverall")]
+[Delay(time=1)]
+[Character(name="avg_4017_puzzle_1#1$1",name2="avg_1020_reed2_1#1$1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[Character(name="avg_4017_puzzle_1#1$1",name2="avg_1020_reed2_1#1$1",focus=1)]
+[name="Fischer"]…Le bestie piumate hanno smesso di cantare. Sa cosa significa?
+[Character(name="avg_4017_puzzle_1#1$1",name2="avg_1020_reed2_1#1$1",focus=2)]
+[name="Reed"]…(Scuote la testa)
+[Character(name="avg_4017_puzzle_1#8$1",name2="avg_1020_reed2_1#1$1",focus=1)]
+[name="Fischer"]Non importa. Cominciamo dai fascicoli dei suoi casi più recenti.
+[name="Fischer"]Non ha mai ferito gravemente nessuno. Persino l'incendio alla caserma della guarnigione ha distrutto solo una parte delle scorte, senza alcun morto né ferito.
+[name="Fischer"]Di solito i crimini d'odio dei Tarani contro le guarnigioni di Victoria non sono così. Al confronto, i suoi metodi sono molto miti.
+[Character(name="avg_4017_puzzle_1#1$1",name2="avg_1020_reed2_1#1$1",focus=1)]
+[name="Fischer"]Alcuni testimoni riferiscono addirittura che ha cercato di respingere i soldati di Dublinn.
+[name="Fischer"]Ammette tutto questo?
+[Character(name="avg_4017_puzzle_1#1$1",name2="avg_1020_reed2_1#7$1",focus=2)]
+[name="Reed"]Ammetto soltanto che, davvero, non voglio fare del male a nessuno.
+[Character(name="avg_4017_puzzle_1#1$1",name2="avg_1020_reed2_1#7$1",focus=1)]
+[name="Fischer"]Bene. Posso credere che lei sia una persona con una notevole coscienza.
+[name="Fischer"]Allora, quanto a quelle bestie piumate che si sono zittite…
+[Character(name="avg_4017_puzzle_1#7$1",name2="avg_1020_reed2_1#7$1",focus=1)]
+[name="Fischer"]…sono i suoi amici di Dublinn, venuti a salvarla.
+[Character(name="avg_4017_puzzle_1#7$1",name2="avg_1020_reed2_1#11$1",focus=2)]
+[name="Reed"]…
+[Character(name="avg_4017_puzzle_1#7$1",name2="avg_1020_reed2_1#2$1",focus=2)]
+[name="Reed"]No… no.
+[name="Reed"]Non posso tornare indietro…
+[Character(name="avg_4017_puzzle_1#10$1",name2="avg_1020_reed2_1#2$1",focus=1)]
+[name="Fischer"]Tornare indietro? Ah, intende tornare alla vita da ombra?
+[name="Fischer"]Tornare a una vita circondata da cadaveri in fiamme, a spargere le ceneri dei morti per le strade delle città?
+[Character(name="avg_4017_puzzle_1#1$1",name2="avg_1020_reed2_1#2$1",focus=1)]
+[name="Fischer"]Per una persona di coscienza, una vita simile dev'essere una sofferenza enorme.
+[name="Fischer"]Ora ha proprio l'occasione di fare una scelta tutta sua.
+[name="Fischer"]Accetti la nostra protezione, e i crimini che ha commesso in passato non verranno perseguiti.
+[stopmusic(fadetime=1.5)]
+[Character(name="avg_4017_puzzle_1#1$1",name2="avg_1020_reed2_1#7$1",focus=2)]
+[name="Reed"]…
+[Character(name="avg_4017_puzzle_1#1$1",name2="avg_1020_reed2_1#7$1",focus=2)]
+[multiline(name="Reed")]Io…
+[PlayMusic(intro="$suspenseful_intro", key="$suspenseful_loop", volume=0.4)]
+[Character(name="avg_4017_puzzle_1#1$1",name2="avg_1020_reed2_1#4$1",focus=2)]
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[multiline(name="Reed",end=true)]Mai!
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character]
+[Background(image="bg_black",screenadapt="coverall")]
+[delay(time=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Delay(time=0.5)]
+[Subtitle(text="Scappare. Scappare dagli sguardi di tutti.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Ma dove bisogna arrivare, per riuscire davvero a scappare?", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[subtitle]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[delay(time=1)]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Character]
+[Background(image="34_g9_tent",screenadapt="coverall")]
+[delay(time=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=0.5)]
+[Character(name="avg_npc_662_1#4$1")]
+[name="Ch'en"]Adesso!
+[Character(name="avg_222_bpipe_1#6")]
+[name="Bagpipe"]Vai!
+[name="Bagpipe"]Mi spiace, ma dovrete assaggiare di nuovo la forza della mia lancia d'assedio!
+[Dialog]
+[PlaySound(key="$d_avg_singleblunt",volume=1)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[CameraShake(duration=0.5, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[PlaySound(key="$gunlance",volume=1,delay=0.3)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.3, block=true)]
+[Delay(time=1)]
+[Character(name="avg_npc_662_1#5$1")]
+[name="Ch'en"]—
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character]
+[Background(image="bg_black",screenadapt="coverall")]
+[delay(time=0.5)]
+[PlaySound(key="$b_char_fireharm", volume=0.6)]
+[playsound(key="$fireburst", loop=false, channel="a",volume=0.3,delay=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Delay(time=0.5)]
+Bagpipe, brandendo la lancia d'assedio, non guarda verso la tenda; ma Ch'en, alle sue spalle, in quell'istante sgrana gli occhi.
+La tenda che nasconde l'interrogatorio si riduce in cenere senza un suono.
+Una fiamma divampa nella notte buia e subito svanisce senza lasciare traccia.
+[Dialog]
+[stopmusic(fadetime=2)]
+[StopSound(channel="a", fadetime=1)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Image]

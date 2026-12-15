@@ -1,0 +1,592 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[character]
+[Background(image="bg_courtyard",screenadapt="coverall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[playMusic(intro="$drift_intro", key="$drift_loop", volume=0.6)]
+[delay(time=1)]
+A Młynar Nearl,
+da tempo non ho tue notizie: forse la vita nel Territorio dei Gran Cavalieri è troppo frenetica perché tu possa badare alle lettere di un vecchio amico. Rispetto la tua scelta, e ti auguro che tutto vada per il meglio.
+Nell'ordine succedono molte cose curiose, e se avremo occasione di rivederci sarò lieto di raccontartele di persona. Quello che faccio è ancora lontano dal mio ideale, ma non me ne pento.
+Non voglio sprecare troppo inchiostro in convenevoli. Ti dirò francamente perché ti scrivo:
+Celina è stata arrestata e portata al Territorio dei Gran Cavalieri.
+È il cavaliere più leale e nobile che abbia mai conosciuto, la mia compagna d'armi e il mio amore. Non serve aggiungere altro.
+Te la ricorderai di sicuro: i suoi capelli rossi, i suoi razzi di segnalazione rossi, e quella risata che in qualunque momento riusciva a distendere le fronti di tutti.
+Tante volte ci ha trovato una via d'uscita là dove c'era solo la morte; non posso accettare che sia lei la prima ad andarsene.
+Giuro sul mio onore di cavaliere che Celina è innocente. È la sua rettitudine ad aver punto sul vivo quei politici e quei mercanti dal cuore ottenebrato.
+Un cavaliere come lei non deve diventare la vittima dei giochi della politica e degli affari.
+Se si trattasse di nemici stranieri, che fossero le guardie scudate di Ursus o i cavalieri delle Arti di Leithanien, non esiterei un istante a lanciarmi alla carica contro le loro file. Combatterei finché la mia armatura non fosse in pezzi e la mia lancia spezzata.
+Ma davanti al Consiglio Nazionale, davanti alla Camera di Commercio Generale, sono impotente.
+Młynar, mi dispiace turbare la tua vita tranquilla. Ma ho già tentato ogni altra strada, e ora posso solo chiedere aiuto a te.
+Queste prove, che non posso presentare di persona, ti supplico di consegnarle al posto mio, per dimostrare la sua innocenza.
+Perché sei mio amico, e perché sei un “Nearl”.
+Młynar, non ti chiedo aiuto per un sentimento personale.
+Chiedo soltanto a un nobile cavaliere di andare a salvare un altro nobile cavaliere.
+—Il tuo vecchio amico Czcibor
+La lettera era stata aperta, e poi rimessa nella busta così com'era.
+Mescolata a tante altre carte, era finita in un armadio in disordine.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[character]
+[Background(image="bg_23_G07",screenadapt="coverall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=1)]
+[name="Trasmissione TV"]  Interrompiamo i programmi per una notizia di cronaca.
+[name="Trasmissione TV"]  Zeno Shelvin, principale organizzatore della recente rivolta degli infetti nel nuovo quartiere e delle aggressioni e degli scontri con le guardie provocati da infetti vicino all'ingresso della città mobile, si è costituito oggi.
+[name="Trasmissione TV"]  L'indagato è un operaio assunto nell'ambito del “Programma di sostegno agli infetti” della Gale Industries. Sostiene di aver organizzato la rivolta dei giorni scorsi a causa di una lunga insoddisfazione per la propria vita…
+[name="Trasmissione TV"]  La Gale Industries, responsabile dei principali lavori di costruzione del nuovo quartiere, ha dichiarato che completerà al più presto la ricostruzione degli edifici danneggiati e l'assistenza ai residenti.
+[name="Trasmissione TV"]  Rafforzerà inoltre i controlli di sicurezza, per evitare che episodi simili si ripetano.
+[name="Trasmissione TV"]  Ricordiamo inoltre a tutti i cittadini di adottare le dovute misure di sicurezza, qualora debbano uscire dalla città.
+[name="Trasmissione TV"]  Invitiamo tutti a mantenere la calma…
+[dialog]
+[delay(time=0.51)]
+[name="Passanti curiosi"]  Lavoro agli infetti, dicevano, e alla fine a rimetterci è la gente normale.
+[name="Passanti curiosi"]  Se la Gale Industries non gli avesse dato un lavoro, quelli sarebbero già finiti in pasto alle chele cupe fuori città, no? E hanno pure il coraggio di dirsi insoddisfatti?!
+[name="Passanti curiosi"]  Per me non dovevano proprio farli entrare in città. Di infetti non ce n'è uno buono.
+[name="Passanti curiosi"]  Adesso che sono dentro, vorranno far entrare anche i loro compari. Guardate cos'è successo ultimamente: non rispettano più nemmeno le guardie!
+[Character(name="avg_npc_122#2")]
+[name="Flametail"]  Il notiziario dice che si è costituito…
+[Character(name="avg_npc_123#1")]
+[name="Ashlock"]  …Non può essere stato lui.
+[Character(name="avg_npc_122#7")]
+[name="Flametail"]  Non voglio crederci nemmeno io, ma allora perché…
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[character]
+[Background(image="bg_23_G10",screenadapt="coverall")]
+[Delay(time=1)]
+[playMusic(intro="$nervous_intro", key="$nervous_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=1)]
+Due giorni prima
+27 novembre, 2:00 P.M.
+Dzwonek, nuovo quartiere, zona di cantiere
+[dialog]
+[PlaySound(key="$rungeneral", volume=0.9)]
+[delay(time=1)]
+[Character(name="avg_npc_122#8")]
+[name="Flametail"]  Qui davanti è un vicolo cieco!
+[dialog]
+[character]
+[PlaySound(key="$d_gen_doorclose", volume=1)]
+[delay(time=2)]
+[Character(name="avg_npc_123#1")]
+[name="Ashlock"]  Questa porta… può tenerli fuori ancora un po'…
+[Character(name="avg_npc_123#6")]
+[name="Ashlock"]  Sono tanti, non riesco a reggere a lungo…
+[Character(name="avg_npc_122#7")]
+[name="Flametail"]  Continuo a non capire: perché ci attaccano? Ho detto qualcosa di sbagliato?
+[Character(name="avg_npc_123#1")]
+[name="Ashlock"]  No… non hai nemmeno fatto in tempo a parlare. Sembra più un'aggressione indiscriminata…
+[Character(name="avg_npc_122#2")]
+[name="Flametail"]  Se ricordo bene, la nostra missione era “prendere contatto con le organizzazioni di infetti che si stanno formando nelle città di confine di Kazimierz”, non “sedare le rivolte degli infetti locali”, giusto?
+[Character(name="avg_npc_123#2")]
+[name="Ashlock"]  Sarà colpa del ritardo con cui arrivano le informazioni.
+[Character(name="avg_npc_122#8")]
+[name="Flametail"]  È la nostra prima missione ufficiale da quando siamo arrivate a Rhodes Island, vero? I problemi che Rhodes Island affronta di solito sono tutti così difficili?
+[Character(name="avg_npc_123#3")]
+[name="Ashlock"]  Rispetto a battere un singolo avversario in arena, di sicuro è un po' più complicato…
+[Character(name="avg_npc_122#7")]
+[name="Flametail"]  E adesso che facciamo… Se non c'è altro modo, ci apriamo la strada a forza?
+[Character(name="avg_npc_123#3")]
+[name="Ashlock"]  Il regolamento del personale di Rhodes Island dice che, se durante una missione esterna si verifica uno scontro improvviso con degli infetti, per prima cosa bisogna mantenere un minimo di autocontrollo…
+[Character(name="avg_npc_122#8")]
+[name="Flametail"]  Non mi sembra il momento di recitare il manuale!
+[character]
+[dialog]
+[name="？？？"]  Voi due! Seguitemi, di qua!
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[character]
+[Background(image="bg_indoor_n",screenadapt="coverall")]
+[Delay(time=1)]
+[PlaySound(key="$rungeneral", volume=0.9)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[playMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.6)]
+[delay(time=1)]
+[Character(name="avg_npc_626_1#1$1")]
+[name="Infetto entusiasta"]  …Fin qui dovremmo essere a posto. Quasi nessuno sa di questo passaggio, non l'hanno ancora finito.
+[Character(name="avg_npc_122#3")]
+[name="Flametail"]  Fiuu… g-grazie.
+[Character(name="avg_npc_123#5")]
+[name="Ashlock"]  Scusi, ma perché lei…
+[Character(name="avg_npc_626_1#1$1")]
+[name="Infetto entusiasta"]  Voi siete il Cavaliere Ashlock e il Cavaliere Flametail, vero?
+[Character(name="avg_npc_122#6")]
+[name="Flametail"]  Eh?
+[Character(name="avg_npc_123#5")]
+[name="Ashlock"]  Ah?
+[Character(name="avg_npc_626_1#1$1")]
+[name="Infetto entusiasta"]  Cavaliere Ashlock! Sono un suo fan sfegatato! Ho visto tutti i suoi incontri!
+[Character(name="avg_npc_626_1#1$1")]
+[name="Infetto entusiasta"]  Ah, quello che ha in mano è il cannone con cui ha battuto il Cavaliere del Rame Arrugginito!
+[Character(name="avg_npc_626_1#1$1")]
+[name="Infetto entusiasta"]  Me lo ricordo ancora, quell'incontro: alla fine ha risparmiato la vita a Ingra “Rame Arrugginito”, e poi ha sparato un colpo verso il cielo, vero?
+[Character(name="avg_npc_626_1#1$1")]
+[name="Infetto entusiasta"]  Che figata pazzesca! È identico a come si vede in TV, anzi no, dal vivo sembra ancora più grosso. P-posso toccarlo?
+[Character(name="avg_npc_122#1")]
+[name="Flametail"]  Wow, Ashley, anche così lontano dal Territorio dei Gran Cavalieri si incontrano i tuoi fan!
+[Character(name="avg_npc_626_1#1$1")]
+[name="Infetto entusiasta"]  Ah, giusto! Anche lei, Cavaliere Flametail, mi piace un sacco!
+[Character(name="avg_npc_122#1")]
+[name="Flametail"]  Ah ah ah… Non c'è bisogno di aggiungermi apposta, eh, non sono gelosa.
+[Character(name="avg_npc_123#1")]
+[name="Ashlock"]  Scusa, ma tu chi sei…?
+[Character(name="avg_npc_626_1#1$1")]
+[name="Infetto entusiasta"]  Scusate, scusate, mi sono emozionato troppo e non mi sono nemmeno presentato.
+[Character(name="avg_npc_626_1#1$1")]
+[name="Infetto entusiasta"]  Mi chiamo Zeno. Sono un infetto anch'io, venuto a lavorare a Dzwonek. Anzi, a essere precisi, sarei una specie di caposquadra…
+[Character(name="avg_npc_122#1")]
+[name="Flametail"]  Abbiamo sentito che a Dzwonek alcuni infetti stanno fondando un'associazione di mutuo soccorso: anche lei ne fa parte?
+[Character(name="avg_npc_626_1#1$1")]
+[name="Zeno"]  Non so bene come dire… In realtà, prima gli infetti di qui potevano vivere solo fuori città.
+[Character(name="avg_npc_626_1#1$1")]
+[name="Zeno"]  Qualche tempo fa la Gale Industries ha cominciato a costruire un nuovo quartiere qui, e le serviva un sacco di manodopera, così ha assunto anche alcuni infetti e li ha fatti entrare in città a lavorare.
+[Character(name="avg_npc_626_1#1$1")]
+[name="Zeno"]  All'inizio tutti pensavano di essersi accaparrati un'occasione di lavoro più unica che rara.
+[name="Zeno"]  Ma piano piano le lamentele si sono fatte sempre più forti: in tanti pensavano che tra noi e la gente normale che lavorava al nostro fianco ci fosse troppa differenza di trattamento.
+[Character(name="avg_npc_626_1#1$1")]
+[name="Zeno"]  Certo, tanto non potremo mai essere trattati come la gente normale, ma come il Cavaliere del Sangue ha aperto una strada ai cavalieri infetti, certe cose vale la pena tentarle.
+[Character(name="avg_npc_626_1#1$1")]
+[name="Zeno"]  Per questo, all'epoca, ero tutto a favore che ci organizzassimo per protestare contro la Gale Industries.
+[name="Zeno"]  Ma poi… le cose sono andate come avete visto.
+[Character(name="avg_npc_122#6")]
+[name="Flametail"]  Quindi quelli che fanno le rivolte e le aggressioni sono tutti infetti assunti dalla Gale Industries?
+[Character(name="avg_npc_626_1#1$1")]
+[name="Zeno"]  No, ormai non solo loro. Non so nemmeno io chi ci sia là in mezzo…
+[Character(name="avg_npc_626_1#1$1")]
+[name="Zeno"]  Non so nemmeno… come gli vengano in mente tanti modi di usare la violenza.
+[Character(name="avg_npc_123#2")]
+[name="Ashlock"]  …Così non si risolve niente. La situazione degli infetti non farà che peggiorare.
+[Character(name="avg_npc_122#8")]
+[name="Flametail"]  Ashley, non ti sembra che qualcuno li stia sobillando apposta…?
+[Character(name="avg_npc_123#3")]
+[name="Ashlock"]  …
+[Character(name="avg_npc_626_1#1$1")]
+[name="Zeno"]  Ehi, ma tanto ormai è quasi finita. Voi due, state attente in questi giorni e basta.
+[Character(name="avg_npc_122#5")]
+[name="Flametail"]  (…“Quasi finita”?)
+[Character(name="avg_npc_626_1#1$1")]
+[name="Zeno"]  A proposito, come mai siete venute a Dzwonek? In vacanza? O c'è qualche incontro d'esibizione?
+[Character(name="avg_npc_123#1")]
+[name="Ashlock"]  In realtà, non siamo più cavalieri da torneo…
+[Character(name="avg_npc_122#1")]
+[name="Flametail"]  Adesso collaboriamo con un'azienda farmaceutica che si impegna a curare l'oripatia. Abbiamo cambiato lavoro, ma il nostro ideale di aiutare sempre più infetti non cambierà!
+[Character(name="avg_npc_122#1")]
+[name="Flametail"]  E siamo venute proprio per capire come vivono gli infetti di qui.
+[Character(name="avg_npc_122#3")]
+[name="Flametail"]  Anche se la situazione va un po' oltre quello che ci immaginavamo, ecco…
+[Character(name="avg_npc_123#1")]
+[name="Ashlock"]  Se sei un appassionato di tornei cavallereschi, temo che quello che dobbiamo fare ti deluderà.
+[Character(name="avg_npc_626_1#1$1")]
+[name="Zeno"]  Ma che dice? A chi piace guardare le mosse da parata di quei signori cavalieri che sanno solo comprarsi l'equipaggiamento a peso d'oro?
+[Character(name="avg_npc_626_1#1$1")]
+[name="Zeno"]  A me piace l'ordine Pinus Sylvestris proprio perché fate a pezzi quei nobili arroganti e vendicate gli infetti!
+[Character(name="avg_npc_626_1#1$1")]
+[name="Zeno"]  Ora che gli avete fatto vedere di che pasta sono fatti gli infetti, non c'è bisogno di restare per sempre in arena a menare le mani.
+[Character(name="avg_npc_626_1#1$1")]
+[name="Zeno"]  Se adesso potete aiutare gli infetti anche in altri modi, sono solo felice per voi.
+[Character(name="avg_npc_626_1#1$1")]
+[name="Zeno"]  Se esiste davvero un'organizzazione medica che si impegna per curare gli infetti, allora davvero… davvero… ah! Non oso nemmeno immaginarlo.
+[Character(name="avg_npc_626_1#1$1")]
+[name="Zeno"]  Comunque… mi vergogno un po', ma un'occasione così capita una volta sola… Cavaliere Ashlock, potrebbe farmi un autografo?!
+[Character(name="avg_npc_123#5")]
+[name="Ashlock"]  C… certo! Un a-attimo solo. Ehm… scusa, mi sa che non ho dietro né carta né penna.
+[Character(name="avg_npc_123#1")]
+[name="Ashlock"]  Ah, però ho con me un autografo del Cavaliere Radioso: perché non te lo regalo? Ti piacerà di più.
+[Character(name="avg_npc_123#1")]
+[name="Ashlock"]  Non preoccuparti, avrò altre occasioni di salutare il Cavaliere Radioso—
+[Character(name="avg_npc_626_1#1$1")]
+[name="Zeno"]  Grazie per la gentilezza, ma, se possibile, preferirei comunque l'autografo del Cavaliere Ashlock.
+[Character(name="avg_npc_123#5")]
+[name="Ashlock"]  P… perché?
+[Character(name="avg_npc_626_1#1$1")]
+[name="Zeno"]  Il Cavaliere Radioso è davvero un grande cavaliere: forte, retto…
+[Character(name="avg_npc_626_1#1$1")]
+[name="Zeno"]  Ma vedere un cavaliere come lei in arena, per noi infetti qualunque, è un incoraggiamento ancora più grande.
+[Character(name="avg_npc_123#2")]
+[name="Ashlock"]  Sona, prestami un attimo la tua spada.
+[Character(name="avg_npc_122#6")]
+[name="Flametail"]  Tieni. Che vuoi fare—
+[name="Flametail"]  —Incidere il tuo nome sull'elmo con la spada? S-sei proprio unica!
+[Character(name="avg_npc_123#3")]
+[name="Ashlock"]  Non è proprio un bell'autografo, ma si legge, no?… Se non ti dispiace, prendilo.
+[Character(name="avg_npc_626_1#1$1")]
+[name="Zeno"]  Questo—!
+[name="Zeno"]  (Espressione afflitta)
+[Character(name="avg_npc_626_1#1$1")]
+[name="Zeno"]  La ringrazio infinitamente… ma questo regalo è davvero troppo prezioso. Non posso accettarlo…
+[Character(name="avg_npc_626_1#1$1")]
+[name="Zeno"]  Non importa! Oggi ho avuto l'occasione di conoscere di persona il Cavaliere Ashlock e il Cavaliere Flametail, e sono già felicissimo.
+[Character(name="avg_npc_626_1#1$1")]
+[name="Zeno"]  Scusate, adesso devo andare a fare un lavoro… Ho solo una richiesta: se possibile, non dite a nessuno di avermi visto.
+[Character(name="avg_npc_122#6")]
+[name="Flametail"]  Aspetti—
+[Character(name="avg_npc_626_1#1$1")]
+[name="Zeno"]  Devo andare. Spero che avremo occasione di rivederci! 
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[character]
+[Background(image="bg_23_G07",screenadapt="coverall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[Character(name="avg_npc_123#1")]
+[name="Ashlock"]  Quando è scoppiata la rivolta era con noi: non può essere stato lui. Però…
+[Character(name="avg_npc_122#2")]
+[name="Flametail"]  In realtà un po' di paura ce l'hai anche tu, eh? Che sia stato davvero Zeno a organizzare la rivolta?
+[Character(name="avg_npc_123#1")]
+[name="Ashlock"]  Le grandi aziende hanno sempre in mano l'informazione, e soffocare la voce di una persona per loro non è nemmeno uno sforzo… Ci sono troppe cose sospette.
+[Character(name="avg_npc_123#2")]
+[name="Ashlock"]  Però, dopo tutto quello che gli infetti hanno passato, qualunque mezzo estremo usino, non mi sento di dire che sia “incredibile”…
+[Character(name="avg_npc_123#2")]
+[name="Ashlock"]  Solo che… non vorrei che lui fosse una persona così…
+[Character(name="avg_npc_122#1")]
+[name="Flametail"]  Mh… anche il mio istinto mi dice così: Zeno non farebbe mai una cosa del genere.
+[Character(name="avg_npc_122#1")]
+[name="Flametail"]  Visto che ci teniamo tanto, per ora dimentichiamo il regolamento di Rhodes Island e andiamo fino in fondo alla maniera dei Pinus Sylvestris!
+[Character(name="avg_npc_122#1")]
+[name="Flametail"]  Basta muoversi in fretta e nessuno se ne accorgerà. Il Dottore capirà di sicuro!
+[Character(name="avg_npc_123#1")]
+[name="Ashlock"]  …E come indaghiamo, secondo te?
+[Character(name="avg_npc_122#2")]
+[name="Flametail"]  Se Zeno fosse davvero la mente di queste aggressioni, cosa gli farebbero adesso?
+[Character(name="avg_npc_123#1")]
+[name="Ashlock"]  Per un fatto di questa portata, dovrebbero averlo già mandato al Territorio dei Gran Cavalieri, nelle mani del Consiglio Nazionale.
+[Character(name="avg_npc_122#1")]
+[name="Flametail"]  E allora, se Zeno non fosse stato mandato al Territorio dei Gran Cavalieri, ma tenuto nascosto da qualche altra parte, non vorrebbe dire che dietro tutta questa faccenda c'è qualcos'altro?
+[Character(name="avg_npc_123#1")]
+[name="Ashlock"]  Dzwonek non è certo grande quanto il Territorio dei Gran Cavalieri, ma trovare una persona che tengono nascosta non sarà facile…
+[Character(name="avg_npc_122#1")]
+[name="Flametail"]  Non è così difficile. Facciamo come facevamo una volta: prima tastiamo il terreno… Se quello che diceva Toland vale ancora, forse possiamo trovare qualche cacciatore di taglie a cui chiedere informazioni.
+[Character(name="avg_npc_122#6")]
+[name="Flametail"]  E poi—
+[Character(name="avg_npc_123#5")]
+[name="Ashlock"]  Sona?
+[Character(name="avg_npc_122#1")]
+[name="Flametail"]  …No, forse ho solo visto male. Mi è sembrato di vedere una faccia conosciuta.
+[Character(name="avg_npc_122#1")]
+[name="Flametail"]  —Muoviamoci!
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[character]
+[Background(image="bg_23_G07",screenadapt="coverall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=1)]
+[name="Trasmissione TV"]  Sta per essere ultimata la “Voce dei Cavalieri”, l'opera che simboleggia l'amicizia e le relazioni diplomatiche tra Kazimierz e Leithanien; il taglio del nastro è previsto per il primo dicembre.
+[name="Trasmissione TV"]  Il conte Dierolf, rappresentante della delegazione in visita da Leithanien, sarà presente di persona e terrà un discorso.
+[name="Trasmissione TV"]  La stella dei tornei venuta da Leithanien, Viviana, il “Cavaliere della Candela”, si è detta dispiaciuta di non poter essere presente il giorno del taglio del nastro.
+[name="Trasmissione TV"]  Tuttavia, in collegamento a distanza, porterà i suoi auguri per l'amicizia tra i due paesi…
+[Character(name="avg_4064_mlynar_1#1$1")]
+[name="Młynar"]  …
+[Character(name="avg_npc_493_1#1$1")]
+[name="Nobile vestito sfarzosamente"]  Questa scultura sembra piacerle molto.
+[Character(name="avg_4064_mlynar_1#4$1")]
+[name="Młynar"]  Lei è…?
+[Character(name="avg_npc_493_1#1$1")]
+[name="Nobile vestito sfarzosamente"]  Mi perdoni se le rivolgo la parola così all'improvviso, sono solo un turista in viaggio. Vedendola fermo da tanto davanti a questa scultura, non ho resistito alla tentazione di scambiare due parole.
+[Character(name="avg_npc_493_1#1$1")]
+[name="Nobile vestito sfarzosamente"]  Personalmente, apprezzo molto quest'opera. L'autore è un eminente scultore di Leithanien.
+[Character(name="avg_npc_493_1#1$1")]
+[name="Nobile vestito sfarzosamente"]  Lo scudo che si trasforma in uno spartito, le lance, le spade e i bastoni che compongono le note: un bel significato reso da un'idea geniale. Lei che ne pensa?
+[Character(name="avg_4064_mlynar_1#1$1")]
+[name="Młynar"]  Le armi e le armature dei cavalieri, oltre a finire in vetrina come ornamenti, possono anche servire da strumenti per battere il tempo e cantare una pace effimera. Davvero comodo.
+[Character(name="avg_npc_493_1#1$1")]
+[name="Nobile vestito sfarzosamente"]  Mi pare che lei ritenga che spade e scudi dei cavalieri non dovrebbero suonare movimenti così pacati ed eleganti.
+[Character(name="avg_4064_mlynar_1#1$1")]
+[name="Młynar"]  Non hanno nemmeno una voce, figuriamoci cantare.
+[Character(name="avg_npc_493_1#1$1")]
+[name="Nobile vestito sfarzosamente"]  Eppure la pace e il dialogo sono sempre meglio della guerra e dello scontro, non crede?
+[Character(name="avg_4064_mlynar_1#3$1")]
+[name="Młynar"]  Spero che la gente sappia riconoscere il prezzo e il valore della pace di oggi.
+[Character(name="avg_npc_493_1#1$1")]
+[name="Nobile vestito sfarzosamente"]  Mi perdoni ancora l'audacia. Posso chiederle se in passato è stato un militare? No, come dicono a Kazimierz… un cavaliere da guerra?
+[Character(name="avg_4064_mlynar_1#4$1")]
+[name="Młynar"]  …Perché me lo chiede?
+[Character(name="avg_npc_493_1#1$1")]
+[name="Nobile vestito sfarzosamente"]  …Per chi viene da Leithanien, questa città ha un significato particolare.
+[name="Nobile vestito sfarzosamente"]  Dzwonek, “il capolinea delle campane delle carovane”, la fortezza sulla frontiera meridionale di Kazimierz.
+[Character(name="avg_npc_493_1#1$1")]
+[name="Nobile vestito sfarzosamente"]  Anche dopo tanti anni di pace, negli angoli di questa città si nascondono ancora le ossa di vecchi avamposti e torrette.
+[Character(name="avg_npc_493_1#1$1")]
+[name="Nobile vestito sfarzosamente"]  E all'epoca… persino quando Leithanien era al culmine dell'arroganza e delle ambizioni di guerra, il suo esercito non tentò mai di superare frontalmente questa piazzaforte.
+[Character(name="avg_npc_493_1#1$1")]
+[name="Nobile vestito sfarzosamente"]  Le forze scelte degli incantatori delle guglie furono costrette a infiltrarsi facendo un lungo giro, e della spedizione non tornò nemmeno uno su dieci.
+[Character(name="avg_npc_493_1#1$1")]
+[name="Nobile vestito sfarzosamente"]  —Tutto questo è successo più di trent'anni fa, o anche prima. La maggior parte della gente queste cicatrici non può nemmeno sfiorarle.
+[Character(name="avg_4064_mlynar_1#1$1")]
+[name="Młynar"]  …
+[Character(name="avg_npc_493_1#1$1")]
+[name="Nobile vestito sfarzosamente"]  —Sono molto curioso di sentire cosa ne pensa lei.
+[Character(name="avg_4064_mlynar_1#1$1")]
+[name="Młynar"]  Io?
+[Character(name="avg_4064_mlynar_1#1$1")]
+[name="Młynar"]  …Se tutti i turisti che vengono qui fossero scrupolosi come lei, temo che il comune di Dzwonek dovrebbe impegnarsi molto di più per salvare le apparenze.
+[Character(name="avg_4064_mlynar_1#1$1")]
+[name="Młynar"]  Ma si sbaglia.
+[Character(name="avg_4064_mlynar_1#1$1")]
+[name="Młynar"]  Anch'io, come lei, sono solo un turista di passaggio.
+[Character(name="avg_4064_mlynar_1#9$1")]
+[name="Młynar"]  Quanto a cosa ne penso… Questa scultura, qui a Kazimierz, è ridicola, ma nemmeno abbastanza da spiccare.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[character]
+[Background(image="bg_indoor_2",screenadapt="coverall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=1)]
+[Character(name="avg_npc_626_1#1$1")]
+[name="Zeno"]  Cavaliere Flametail? Cavaliere Ashlock? Come mai siete qui?
+[Character(name="avg_npc_122#1")]
+[name="Flametail"]  Allora ci avevamo visto giusto!
+[Character(name="avg_npc_122#1")]
+[name="Flametail"]  In un quartiere costruito dalla Gale Industries, un gruppo di scagnozzi in borghese che fa la guardia proprio a un palazzo ancora senza tetto: non è un modo un po' troppo vistoso di nascondere qualcosa?
+[Character(name="avg_npc_122#1")]
+[name="Flametail"]  Ma se sono solo quei pochi, non possono certo fermarci!
+[Character(name="avg_npc_626_1#1$1")]
+[name="Zeno"]  Qui è pericoloso… Quelli che avete visto venendo qui sono solo una piccola parte delle guardie.
+[Character(name="avg_npc_626_1#1$1")]
+[name="Zeno"]  Il grosso può arrivare da un momento all'altro, andatevene subito!
+[Character(name="avg_npc_122#1")]
+[name="Flametail"]  Siamo venute a portarla via con noi!
+[Character(name="avg_npc_122#1")]
+[name="Flametail"]  Non sappiamo ancora cosa stia tramando la Gale Industries, ma se vogliono davvero prendere il responsabile della rivolta, che seguano le procedure di legge, per favore.
+[name="Flametail"]  Non possiamo restare a guardare mentre si fanno giustizia da soli.
+[Character(name="avg_npc_123#1")]
+[name="Ashlock"]  Quella rivolta non l'hai istigata tu, vero?
+[Character(name="avg_npc_626_1#1$1")]
+[name="Zeno"]  …
+[Character(name="avg_npc_626_1#1$1")]
+[name="Zeno"]  Cavaliere Ashlock, Cavaliere Flametail. Vi ringrazio tantissimo per esservi spinte fino a questo punto per uno che avete visto una volta sola…
+[Character(name="avg_npc_626_1#1$1")]
+[name="Zeno"]  Ma non posso andarmene.
+[Character(name="avg_npc_123#5")]
+[name="Ashlock"]  Perché?!
+[character]
+[dialog]
+[stopmusic(fadetime=1)]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[delay(time=2)]
+[Character(name="avg_npc_122#8")]
+[name="Flametail"]  Shh… Ashley, passi.
+[Character(name="avg_npc_123#2")]
+[name="Ashlock"]  …Comunque sia, per prima cosa dobbiamo sottrarti al controllo di questa gente. Zeno, vieni con noi.
+[Character(name="avg_npc_123#2")]
+[name="Ashlock"]  Sappiamo benissimo come le città fanno sparire gli infetti. Non puoi restare nelle loro mani.
+[Character(name="avg_npc_123#2")]
+[name="Ashlock"]  Questo potrebbe essere solo l'inizio…
+[Character(name="avg_npc_626_1#1$1")]
+[name="Zeno"]  Cavaliere Flametail, Cavaliere Ashlock, vi ammiro davvero tanto, e vi sono grato per tutto quello che fate per gli infetti.
+[Character(name="avg_npc_626_1#1$1")]
+[name="Zeno"]  Mi dispiace, io non potrò mai diventare un cavaliere come voi, e combattere per gli infetti sotto gli occhi di tutti…
+[Character(name="avg_npc_626_1#1$1")]
+[name="Zeno"]  Il valore più grande della mia vita è far vivere un po' meglio la mia famiglia…
+[Character(name="avg_npc_123#1")]
+[name="Ashlock"]  Ma che stai dicendo—
+[Character(name="avg_npc_122#8")]
+[name="Flametail"]  Ashley, non c'è più tempo!
+[Character(name="avg_npc_123#1")]
+[name="Ashlock"]  …Ci rivedremo, puoi starne certo.
+[stopmusic(fadetime=3)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[character]
+[Background(image="bg_23_G05",screenadapt="coverall")]
+[Delay(time=1)]
+[playMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[Character(name="avg_npc_122#3")]
+[name="Flametail"]  Fiuu, c'è ancora qualcuno che ci insegue?… Per ora dovremmo essere al sicuro.
+[Character(name="avg_npc_123#3")]
+[name="Ashlock"]  Scusa, prima sono stata un po' impulsiva.
+[Character(name="avg_npc_122#1")]
+[name="Flametail"]  Non ti sto rimproverando… Solo, calmiamoci un attimo: come minimo dobbiamo rimettere in fila la situazione dall'inizio.
+[character]
+[dialog]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[delay(time=1)]
+[Character(name="avg_npc_122#8")]
+[name="Flametail"]  —Chi va là?!
+[dialog]
+[character]
+[Blocker(a=0, r=255,g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255,g=255, b=255, fadetime=0.03, block=true)]
+[CameraShake(duration=0.5, xstrength=40, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$e_skill_skulsrsword",volume=1)]
+[Blocker(a=0, r=255,g=255, b=255, fadetime=0.5, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+La spada di Flametail è rapidissima. Nell'istante in cui sente i passi, lo stocco saetta all'indietro come una stella cadente, ma non arriva molto lontano.
+La lama è stretta saldamente in una mano protetta da un guanto d'arme, e Flametail non riesce nemmeno a ritrarla.
+Finché la figura nell'ombra non la lascia andare.
+[dialog]
+[Character(name="avg_4064_mlynar_1#7$1",fadetime=1)]
+[delay(time=1)]
+[name="Młynar"]  …È questo il “cavaliere” che allevano le farse dell'arena?
+[Character(name="avg_4064_mlynar_1#7$1")]
+[name="Młynar"]  Sfoderare la spada alla cieca, senza alcun giudizio, equivale a farsi ammazzare.
+[Character(name="avg_npc_122#3")]
+[name="Flametail"]  Ah ah ah… Allora prima, vicino alla piazza, non avevo visto male.
+[Character(name="avg_npc_122#1")]
+[name="Flametail"]  La riconosco: lei è il capofamiglia dei Nearl, lo zio del Cavaliere Radioso, vero?
+[Character(name="avg_npc_122#1")]
+[name="Flametail"]  Al Territorio dei Gran Cavalieri non abbiamo avuto occasione di parlarle, ma poi abbiamo saputo dagli operatori di Rhodes Island che anche lei, allora, era intervenuto per proteggere gli infetti. Grazie davvero!
+[Character(name="avg_4064_mlynar_1#1$1")]
+[name="Młynar"]  …Non ho fatto niente.
+[Character(name="avg_npc_122#1")]
+[name="Flametail"]  Il Cavaliere Radioso ci ha anche detto che con la spada lei non ha niente da invidiarle, ma che la sfodera solo quando è davvero arrabbiato, quindi forse non avremo occasione di chiederle qualche lezione…
+[Character(name="avg_4064_mlynar_1#4$1")]
+[name="Młynar"]  …“Pinus Sylvestris”.
+[Character(name="avg_npc_122#1")]
+[name="Flametail"]  Sì… eh?
+[Character(name="avg_4064_mlynar_1#4$1")]
+[name="Młynar"]  Perché vi trovate in un nuovo quartiere ancora da costruire?
+[Character(name="avg_npc_122#1")]
+[name="Flametail"]  Ah, siamo qui su incarico di Rhodes Island, per aiutare gli infetti del posto.
+[Character(name="avg_npc_122#1")]
+[name="Flametail"]  Del resto, è più o meno lo stesso motivo per cui abbiamo fondato l'ordine Pinus Sylvestris.
+[name="Flametail"]  All'inizio pensavamo che sarebbe stato un gioco da ragazzi.
+[Character(name="avg_npc_122#2")]
+[name="Flametail"]  …Solo che, una volta arrivate qui, abbiamo scoperto che le cose sono un po' più complicate di quanto pensassimo…
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[character(fadetime=0)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(name="avg_npc_122#2")]
+[name="Flametail"]  …Ecco come stanno le cose.
+[Character(name="avg_4064_mlynar_1#4$1")]
+[name="Młynar"]  …La Gale Industries?
+[Character(name="avg_npc_122#5")]
+[name="Flametail"]  La conosce anche lei?
+[Character(name="avg_4064_mlynar_1#1$1")]
+[name="Młynar"]  Ci ho avuto a che fare qualche volta. Niente di speciale.
+[Character(name="avg_npc_122#1")]
+[name="Flametail"]  Ah ah, se parliamo di vessare gli infetti, in effetti non hanno niente di speciale…
+[Character(name="avg_npc_122#1")]
+[name="Flametail"]  A proposito, e lei come mai è venuto qui?
+[Character(name="avg_4064_mlynar_1#9$1")]
+[name="Młynar"]  …Solo per vedere cosa stia succedendo davvero in questa città.
+[Character(name="avg_npc_122#6")]
+[name="Flametail"]  Oh, non mi dica che anche lei è qui per la rivolta degli infetti? Allora possiamo chiederle una mano?
+[Character(name="avg_4064_mlynar_1#6$1")]
+[name="Młynar"]  Non ho detto…
+[Character(name="avg_npc_122#1")]
+[name="Flametail"]  Ma certo, il nostro piano non è uno scontro frontale con tutta la squadra di sicurezza assoldata dalla Gale Industries.
+[Character(name="avg_npc_122#1")]
+[name="Flametail"]  Il nostro obiettivo è salvare il signor Zeno, ma a questo punto il motivo nascosto per cui non vuole scappare potrebbe essere proprio la chiave per risolvere la rivolta degli infetti di qui.
+[Character(name="avg_npc_122#1")]
+[name="Flametail"]  …O almeno lo spero! In fondo, da queste parti, è l'infetto più disposto a parlare con noi.
+[Character(name="avg_4064_mlynar_1#3$1")]
+[name="Młynar"]  …Non ho mai detto di stare dalla parte degli infetti.
+[Character(name="avg_npc_123#1")]
+[name="Ashlock"]  Ma che riguardi gli infetti o no, questa è una montatura sfacciata.
+[Character(name="avg_npc_123#6")]
+[name="Ashlock"]  Nessun altro deve diventare la vittima dei giochi della politica e degli affari!
+[Character(name="avg_4064_mlynar_1#9$1")]
+[name="Młynar"]  …
+[character]
+[PlaySound(key="$d_avg_clothmovement",volume=0.5)]
+Młynar si volta di colpo a guardarsi alle spalle.
+Le cavaliere dei Pinus Sylvestris seguono il suo sguardo, ma in fondo al vicolo non c'è nessuno. Soltanto, in lontananza, la cupola decorativa di un grattacielo, con le luci al neon che nella notte brillano di un romantico rosso vino.
+Chissà cosa è venuto a fare qui questo Nearl, pensa Flametail. Non si è portato dietro nemmeno un'arma… Be', se gli servisse, lei potrebbe sempre prestargli la sua spada.
+[Character(name="avg_4064_mlynar_1#9$1")]
+[name="Młynar"]  Le “vittime” continueranno sempre a esserci… Forse lo siamo già, tu e io.
+[Character(name="avg_4064_mlynar_1#10$1")]
+[name="Młynar"]  …Vado a verificare alcune cose. Poi, “Pinus Sylvestris”, avrò qualche domanda da farvi.
+[stopmusic(fadetime=2)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[character]
+[Background(image="bg_23_G10",screenadapt="coverall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[playMusic(intro="$drift_intro", key="$drift_loop", volume=0.6)]
+[Character(name="avg_npc_626_1#1$1")]
+[name="Zeno"]  Siete voi…
+[Character(name="avg_npc_123#1")]
+[name="Ashlock"]  Te l'avevo detto che ci saremmo rivisti.
+[Character(name="avg_npc_626_1#1$1")]
+[name="Zeno"]  Scusate… no, grazie…
+[Character(name="avg_npc_122#1")]
+[name="Flametail"]  Stavolta non deve ringraziare noi: se proprio, ringrazi il signor Młynar qui. È stato lui a convincere la Gale Industries a ritirare le accuse contro di lei.
+[Character(name="avg_npc_626_1#1$1")]
+[name="Zeno"]  Grazie… Lei, lei è un grande imprenditore? O un signore nobile?
+[Character(name="avg_4064_mlynar_1#1$1")]
+[name="Młynar"]  …No, sono solo un comune impiegato.
+[Character(name="avg_4064_mlynar_1#1$1")]
+[name="Młynar"]  Mi è solo capitato di incontrare di recente qualcuno della Gale Industries, e ho sentito qualcosa sui loro piani di sviluppo.
+[Character(name="avg_npc_122#3")]
+[name="Flametail"]  (I Nearl… hanno anche gente con questo genere di talento?)
+[Character(name="avg_npc_626_1#1$1")]
+[name="Zeno"]  Ma davvero non capisco: un infetto qualunque come me, perché merita che facciate tanto per lui…
+[Character(name="avg_npc_122#1")]
+[name="Flametail"]  Davanti alla giustizia non si tratta di meritare o non meritare.
+[Character(name="avg_npc_122#1")]
+[name="Flametail"]  Finché è nelle nostre possibilità, contro ogni ingiustizia ci faremo avanti! È il motto dell'ordine Pinus Sylvestris!
+[Character(name="avg_npc_123#5")]
+[name="Ashlock"]  Da quando abbiamo questo motto?
+[Character(name="avg_npc_122#1")]
+[name="Flametail"]  Da adesso!
+[Character(name="avg_npc_123#1")]
+[name="Ashlock"]  …Va bene. Non hai torto.
+[name="Ashlock"]  Zeno, cosa intendevi con “sacrificarmi per dare una vita migliore alla mia famiglia”? E prima, perché volevi che facessimo finta di non averti visto?
+[Character(name="avg_npc_123#1")]
+[name="Ashlock"]  È stata la Gale Industries a minacciarti, per farti prendere la colpa di aver organizzato la rivolta?
+[Character(name="avg_npc_626_1#1$1")]
+[name="Zeno"]  Non dovrei dirvelo…
+[Character(name="avg_npc_122#1")]
+[name="Flametail"]  Il signor Młynar ha già trattato le condizioni con la Gale Industries, quindi non hanno più intenzione di darle fastidio. Non deve preoccuparsi.
+[Character(name="avg_npc_626_1#1$1")]
+[name="Zeno"]  …A-allora ve lo dico.
+[name="Zeno"]  …È come pensate voi: per la recente rivolta degli infetti, la Gale Industries era sotto pressione da tutte le parti e doveva dare una spiegazione… E alla mia famiglia servivano tanto i soldi che offrivano.
+[Character(name="avg_npc_626_1#1$1")]
+[name="Zeno"]  Perché poi non volessero indagare seriamente tra gli operai, questo non lo so…
+[Character(name="avg_npc_122#1")]
+[name="Flametail"]  …Mi pare che la Gale Industries abbia una controllata che si occupa di protezioni contro l'oripatia, eh.
+[Character(name="avg_npc_122#1")]
+[name="Flametail"]  Anche se, da quando siamo entrate a Rhodes Island, a rivedere le loro pubblicità viene quasi da ridere.
+[Character(name="avg_npc_123#2")]
+[name="Ashlock"]  Chi è venuto a proporti questa cosa? Riusciresti a riconoscerlo?
+[Character(name="avg_npc_626_1#1$1")]
+[name="Zeno"]  …
+[Character(name="avg_npc_626_1#1$1")]
+[name="Zeno"]  In realtà, quello che mi ha cercato era un cavaliere da guerra…
+[Character(name="avg_4064_mlynar_1#4$1")]
+[name="Młynar"]  Cos'hai detto?
+[Character(name="avg_npc_626_1#1$1")]
+[name="Zeno"]  Io…
+[Character(name="avg_4064_mlynar_1#6$1")]
+[name="Młynar"]  Tu, vieni con me.
+[Character(name="avg_npc_626_1#1$1")]
+[name="Zeno"]  S-sì… Dove mi porta…
+[Character(name="avg_4064_mlynar_1#9$1")]
+[name="Młynar"]  In un posto dove potrai stare al sicuro.
+[Dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[character]
+[Background(image="bg_23_G10",screenadapt="coverall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[PlaySound(key="$d_gen_transmissionget",volume=0.6)]
+[name="Cittadino di Kazimierz?"]…Sì, la nostra richiesta di inviare una squadra a Dzwonek per collaborare al mantenimento dell'ordine pubblico è stata approvata.
+[name="Cittadino di Kazimierz?"]Inoltre, dovrebbe essersi già accorto che qualcuno sorveglia i suoi spostamenti.
+[name="Cittadino di Kazimierz?"]Dopo che è intervenuto lui a trattare, la Gale Industries, a propria discrezione, ha rilasciato l'infetto Zeno Shelvin.
+[name="Cittadino di Kazimierz?"]Ho già verificato con la Gale Industries: sono in grado di reggere l'attuale pressione dell'opinione pubblica, e come prossimo passo sposteranno l'attenzione della gente sugli infetti entrati clandestinamente in città.
+[dialog]
+[delay(time=0.51)]
+[name="Voce al telefono"]Non importa. Di queste faccende possono occuparsi come vogliono, il nostro obiettivo è sempre stato altrove.
+[name="Voce al telefono"]Quanto a quel Nearl…
+[name="Voce al telefono"]…Visto che adesso credi ancora nella giustizia, e sei disposto a farti avanti per difenderla… allora, quella volta?
+[Dialog]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=2)]
+[Character]
+[Image]

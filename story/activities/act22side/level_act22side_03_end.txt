@@ -1,0 +1,382 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[stopmusic]
+[Dialog]
+[Background(image="bg_snowconutryinside",screenadapt="coverall")]
+[Delay(time=1)]
+[PlayMusic(intro="$path_intro", key="$path_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=1)]
+[Character(name="avg_npc_662_1#8$1",name2="avg_npc_725_1#8$1",fadetime=0.7,block=true)]
+[delay(time=1)]
+[Character(name="avg_npc_662_1#8$1",name2="avg_npc_725_1#8$1",focus=2)]
+[name="Fionn"]Sigh, chi l'avrebbe mai detto che, dopo tanti giorni di fuga, ci saremmo potuti sedere tranquilli in una casa a mangiare un pasto caldo.
+[name="Fionn"]Quella ragazza, Bagpipe, è proprio adorabile. Poco fa le stavamo dicendo tutti quant'era buono il suo stufato.
+[Character(name="avg_npc_662_1#8$1",name2="avg_npc_725_1#8$1",focus=1)]
+[name="Ch'en"]Sì, in queste cose se la cava proprio bene.
+[name="Ch'en"]E per sistemarvi qui? Vi siete messi d'accordo?
+[Character(name="avg_npc_662_1#8$1",name2="avg_npc_725_1#8$1",focus=2)]
+[name="Fionn"]È tutto deciso: chi non ce la fa a proseguire il viaggio può restare. Per un paio di giorni ci prestano due magazzini dove nascondersi.
+[name="Fionn"]Dei profughi che si azzuffano con una carovana senza riuscire a rubare niente… cose del genere succedono di continuo, chi indaga non ci farà caso.
+[name="Fionn"]Fra qualche giorno, quando alla radio non ne parleranno più, non avranno più bisogno di nascondersi e potranno mettersi a costruire le loro case.
+[Character(name="avg_npc_662_1#8$1",name2="avg_npc_725_1#1$1",focus=2)]
+[name="Fionn"]Ehm, però quelli che hanno l'oripatia dovranno stare un po' più lontano dal villaggio.
+[Character(name="avg_npc_662_1#8$1",name2="avg_npc_725_1#1$1",focus=1)]
+[name="Ch'en"]La gente qui è molto gentile.
+[Character(name="avg_npc_662_1#8$1",name2="avg_npc_725_1#1$1",focus=2)]
+[name="Fionn"]Sigh, già. Se quando siamo scappati qualcuno ci avesse accolti lungo la strada, non saremmo finiti così.
+[name="Fionn"]Ma non è colpa di nessuno. Una volta per un villaggio non era un problema accogliere un gruppo o due di gente in fuga, è solo che adesso se la passano tutti sempre peggio.
+[name="Fionn"]Guarda quella ragazzina, Selmon: se ci fosse stato un posto disposto ad accogliere lei e suo fratello, non andrebbe di continuo da un villaggio all'altro a combinare guai.
+[Character(name="avg_npc_662_1#8$1",name2="avg_npc_725_1#6$1",focus=2)]
+[name="Fionn"]Stanotte, per esempio, potrebbe dormire al villaggio come noi, ma si ostina a restare nascosta fuori: è perché una volta qui ha rubato una bestia da pascolo, e adesso si vergogna di farsi vedere da quel vecchio…
+[name="Fionn"]…Sigh, dimentica quello che ho detto. Se le arriva all'orecchio, mi dirà di nuovo che non la rispetto.
+[Dialog]
+[Character]
+[playsound(key="$doorknockquite")]
+[delay(time=1)]
+[PlaySound(key="$dooropenquite", volume=1)]
+[Delay(time=1)]
+[PlaySound(key="$d_gen_walk_n",volume=0.6)]
+[Character(name="avg_npc_728_1#1$1",fadetime=1,block=true)]
+[Delay(time=1.5)]
+[name="Moran"]Buonasera…
+[Character(name="avg_npc_725_1#4$1")]
+[name="Fionn"]Ah, Moran? È già buio, come hai fatto ad arrivare fin qui? Finché ci sono ancora le luci accese, ti riaccompagno io…
+[Character(name="avg_npc_728_1#6$1")]
+[name="Moran"]Grazie, ma ormai sono abituata a camminare al buio…
+[Character(name="avg_npc_728_1#1$1")]
+[name="Moran"]…Scusate, Reed è qui?
+[Character(name="avg_npc_662_1#1$1")]
+[name="Ch'en"]La cerchi? È uscita da sola.
+[Character(name="avg_npc_725_1#6$1")]
+[name="Fionn"]Forse Reed ha qualche pensiero che la tormenta… Da quando siamo arrivati qui, Selmon non vuole più rivolgerle la parola.
+[Character(name="avg_npc_662_1#8$1")]
+[name="Ch'en"]Non preoccuparti, Bagpipe è andata a cercarla.
+[name="Ch'en"]Mmh… o, per dirla in un altro modo, dovremmo piuttosto preoccuparci che Reed la trovi troppo chiassosa.
+[Dialog]
+[stopmusic(fadetime=1.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Background(image="34_g4_swamp_n",screenadapt="coverall")]
+[Delay(time=1)]
+[PlayMusic(key="$normal_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[Character(name="avg_222_bpipe_1#2",name2="avg_1020_reed2_1#11$1",focus=-1)]
+[Delay(time=0.2)] 
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[characteraction(name="left", type="move", xpos=50, fadetime=0.6,isblock=true)]
+[delay(time=0.2)]
+[characteraction(name="left", type="move", xpos=50, fadetime=0.3,block=false)]
+[characteraction(name="right", type="move", xpos=-20, fadetime=0.4,block=false)]
+[Delay(time=0.6)]
+[PlaySound(key="$bodyfalldown3", volume=1)]
+[CameraShake(duration=0.5, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[characteraction(name="left", type="jump", xpos=-100, power=10, times=1, fadetime=0.5,block=false)]
+[characteraction(name="right", type="jump", xpos=20, power=5, times=0, fadetime=0.6,block=true)]
+[Delay(time=0.8)]
+[Character(name="avg_222_bpipe_1#2",name2="avg_1020_reed2_1#11$1",focus=1)]
+[name="Bagpipe"]Uah, scusa!
+[Character(name="avg_222_bpipe_1#2",name2="avg_1020_reed2_1#11$1",focus=2)]
+[name="Reed"]…Non fa niente.
+[Character(name="avg_222_bpipe_1#3",name2="avg_1020_reed2_1#11$1",focus=1)]
+[name="Bagpipe"]Eh, non pensavo che ci fosse qualcuno, non guardavo bene. Ogni volta che suona la campana, tutto intorno diventa buio pesto e agli occhi serve un po' per abituarsi.
+[name="Bagpipe"]Meno male che ho urtato te: chiunque altro l'avrei buttato per terra.
+[Character(name="avg_222_bpipe_1#1",name2="avg_1020_reed2_1#11$1",focus=1)]
+[name="Bagpipe"]Però mi pareva che avessimo deciso che stanotte non serviva fare la guardia, no?
+[Character(name="avg_222_bpipe_1#1",name2="avg_1020_reed2_1#1$1",focus=2)]
+[name="Reed"]Volevo solo… stare un po' seduta qui fuori.
+[Character(name="avg_222_bpipe_1#8",name2="avg_1020_reed2_1#1$1",focus=1)]
+[name="Bagpipe"]Ah, l'odore del fieno è buonissimo, vero?
+[Character(name="avg_222_bpipe_1#8",name2="avg_1020_reed2_1#1$1",focus=2)]
+[name="Reed"]…Il fieno?
+[Character(name="avg_222_bpipe_1#8",name2="avg_1020_reed2_1#1$1",focus=1)]
+[name="Bagpipe"]Sì, i covoni di fieno laggiù. Era da tanto che non sentivo questo profumo, così sono venuta fuori ad annusarlo per bene.
+[name="Bagpipe"]Quando mi preparavo all'esame per l'accademia militare e mi veniva il mal di testa a furia di studiare la teoria, bastava che mi stendessi un po' su un covone e mi passava tutto.
+[name="Bagpipe"]La mamma diceva sempre che era una scusa per battere la fiacca, che non si smette di pensare a un problema solo perché pensarci è faticoso… però, quando hai troppe cose in testa, è proprio stancante, eh.
+[Character(name="avg_222_bpipe_1#8",name2="avg_1020_reed2_1#9$1",focus=2)]
+[name="Reed"]…Mm.
+[Character(name="avg_222_bpipe_1#8",name2="avg_1020_reed2_1#9$1",focus=1)]
+[name="Bagpipe"]Quindi, mi dai la mano un attimo?
+[Character(name="avg_222_bpipe_1#8",name2="avg_1020_reed2_1#5$1",focus=2)]
+[name="Reed"]Ehm…
+[Character(name="avg_222_bpipe_1#9",name2="avg_1020_reed2_1#5$1",focus=1)]
+[name="Bagpipe"]Dai, dai, stendiamoci insieme! Solo per un po'!
+[name="Bagpipe"]Io non sono brava a pensare, quindi forse non posso aiutarti granché, ma il covone di fieno di sicuro ci riesce!
+[Dialog]
+[character(fadetime=0.5)]
+[Delay(time=1)]
+[PlaySound(key="$d_avg_clothmovement", volume=0.6)]
+[playsound(key="$d_avg_hidehaystack", volume=0.9, delay=0.2)]
+[Image(image="34_i02",screenadapt="coverall",fadetime=2.5,block=true)]
+[Delay(time=1)] 
+[name="Bagpipe"]Hop—!
+[Dialog]
+[character]
+[Delay(time=0.5)]
+Bagpipe si stende rilassata sul covone, canticchiando a bassa voce una canzone popolare che ha appena imparato dai contadini.
+Soffia una brezza notturna tiepida e umida. Reed segue il suo consiglio e fa un respiro profondo.
+Ma quello che sente non è il profumo del fieno: è l'odore di terra bagnata e di cenere.
+[name="Bagpipe"]Quando penso che sono più di tre anni che non torno a casa, mi sembra così strano.
+[name="Bagpipe"]Pensaci: la terra aspetta che io la vanghi, il grano aspetta che io lo mieta… Se non torni a casa per un anno, ti perdi tutte le cose importanti, dalla prima all'ultima.
+[name="Bagpipe"]Perfino le lettere da casa le ricevo solo quando ripasso da Rhodes Island.
+[name="Reed"]Ti… manca molto casa?
+[name="Bagpipe"]Certo che sì. E tu? Sei della Contea di Hillock?
+[name="Reed"]…No.
+[name="Reed"]Ma anch'io vivevo in una città molto simile alla Contea di Hillock… muri di mattoni rosso scuro, marciapiedi grigi, case di due o tre piani, con i rampicanti fioriti che crescevano fin fuori dalle finestre.
+[Dialog]
+[Delay(time=0.7)]
+[name="Reed"]Io… ho tanta nostalgia di quei giorni tranquilli.
+[name="Reed"]A quei tempi, a casa c'erano tanti libri vecchi, alcuni addirittura scritti a mano. Mi nascondevo sempre nello studio e chiudevo la porta a chiave, così non dovevo sentire parlare nessuno.
+[name="Bagpipe"]Ah, eravate in tanti in famiglia e c'era troppa confusione? O venivano spesso degli ospiti?
+[name="Reed"]…No, non proprio. È solo che nascondermi mi evitava un sacco di problemi.
+[name="Reed"]Dalla finestra dello studio vedevo la strada, e i miei genitori che tornavano a casa dopo una giornata di lavoro.
+[name="Reed"]Se potessi, mi piacerebbe tanto tornare là.
+[name="Bagpipe"]Ah, vuoi dire che quel posto ormai…
+[name="Reed"]Sì.
+[name="Bagpipe"]Scusa… ti ho fatta stare ancora più male?
+[name="Reed"]Non importa, è successo tanto tempo fa.
+[name="Reed"]Forse non sono molto diversa dalla gente comune della Contea di Hillock a cui hanno distrutto la vita, o da questi profughi costretti a lasciare la loro terra.
+[name="Reed"]Possono sistemarsi qui, ricostruirsi una casa… ma la loro terra, dov'è?
+[name="Reed"]E quelli che sono costretti ad andare ancora più lontano… dove scapperanno?
+[name="Bagpipe"]Mmh… sono domande a cui da soli non si riesce a trovare una risposta, no?
+[name="Reed"]Mm…
+[name="Bagpipe"]Ma non sto dicendo che sia inutile pensarci, eh!
+[name="Bagpipe"]Se da soli non si trova la risposta, possiamo pensarci insieme. Una volta, quando c'era un esercizio che non riuscivo a fare, andavo sempre a tormentare Chenchen.
+[name="Bagpipe"]Poi ho cominciato a stare sempre appiccicata alle mie caposquadra… a parole dicevano che ero una seccatura, ma ogni volta si mettevano a chiacchierare con me e mi aiutavano a risolvere i problemi.
+[name="Bagpipe"]E tu? Hai qualcuno con cui confidarti? Tipo una sorella, una compagna di scuola, un commilitone…
+[name="Reed"]…
+[Dialog]
+[Delay(time=1)]
+[name="Reed"]Ho… una sorella maggiore.
+[name="Reed"]Però…
+[name="Bagpipe"]Non andate molto d'accordo?
+[name="Reed"]…No, non dovrei dire così. Non dovrei…
+[name="Bagpipe"]Sai, su una cosa Selmon ha ragione: dici sempre “no”, per abitudine.
+[name="Bagpipe"]Però su un'altra cosa si sbaglia: tu dici “no” soprattutto quando parli di te stessa, come se… mmh, non so spiegarlo, come se cercassi a fatica di liberarti da qualcosa.
+[name="Reed"]…Qualcuno mi ha detto una cosa simile.
+[name="Bagpipe"]Eh, eh? Davvero?
+[name="Reed"]Lei… mi ha salvata, e mi ha detto che non avevo bisogno di cercare la morte per sfuggire al destino che mi era stato assegnato.
+[name="Bagpipe"]Outcast, eh? Sì, è proprio il genere di cosa che direbbe lei.
+[name="Reed"]Mi pento… mi pento di non essermi sforzata di parlarle un po' di più.
+[name="Reed"]Vorrei tanto chiederle: perché mi ha salvata?
+[name="Reed"]Che cosa… ha visto in me?
+[name="Bagpipe"]Sigh, non so bene nemmeno io cosa ti risponderebbe.
+[name="Bagpipe"]Però, Reed, prima di chiederlo a lei, l'hai chiesto a te stessa? Che cosa vedi tu, in te?
+[name="Reed"]Io… in me?
+[Dialog]
+[Character(name="avg_222_bpipe_1#1",name2="avg_1020_reed2_1#1$1")]
+[Delay(time=0.5)]
+[playsound(key="$d_avg_hidehaystack", volume=0.9)]
+[PlaySound(key="$d_avg_clothmovement", volume=0.6, delay=2)]
+[Delay(time=2)]
+[Image(fadetime=1.5, block=true)]
+[Delay(time=1)]
+[Character(name="avg_222_bpipe_1#1",name2="avg_1020_reed2_1#1$1",focus=1)]
+[name="Bagpipe"]Ah, laggiù è uscito qualcuno.
+[Character(name="avg_222_bpipe_1#1",name2="avg_1020_reed2_1#1$1",focus=2)]
+[name="Reed"]Da come avanza a tentoni, dev'essere Moran… di notte non ci vede.
+[Character(name="avg_222_bpipe_1#2",name2="avg_1020_reed2_1#1$1",focus=1)]
+[name="Bagpipe"]Uh, e allora perché è uscita da sola?
+[Character(name="avg_222_bpipe_1#1",name2="avg_1020_reed2_1#1$1",focus=1)]
+[name="Bagpipe"]Signorina Moran! Possiamo darti una mano?
+[name="Bagpipe"]Ah, aspetta lì un attimo, arriviamo!
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character]
+[Background(image="34_g4_swamp_n",screenadapt="coverall")]
+[Delay(time=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[Character(name="avg_npc_728_1#6$1")]
+[name="Moran"]…Grazie.
+[Character(name="avg_npc_728_1#1$1")]
+[name="Moran"]Scusate, dov'è Reed? Mi hanno detto che è uscita.
+[Dialog]
+[character(fadetime=0)]
+[Character(name="avg_1020_reed2_1#9$1",fadetime=0.7,block=true)]
+[Delay(time=1)]
+[name="Reed"]Sono qui.
+[Character(name="avg_npc_728_1#1$1")]
+[name="Moran"]…Scusa. Posso venire con voi?
+[name="Moran"]Dovunque andiate. Ho ancora un po' di forze, posso lavorare… e anche combattere.
+[Character(name="avg_1020_reed2_1#6$1")]
+[name="Reed"]…
+[name="Reed"]Vuoi… combattere?
+[Character(name="avg_npc_728_1#6$1")]
+[name="Moran"]Sì. Dicono tutti che mi resta poco da vivere, che posso solo morire in silenzio in qualche angolo.
+[name="Moran"]Ma io non voglio.
+[Character(name="avg_npc_728_1#1$1")]
+[name="Moran"]“Se sei tarano e vuoi sopravvivere, cambia reparto e accetta una paga più bassa”, “Se hai l'oripatia e vuoi sopravvivere, vattene da qui e trasferisciti nel quartiere degli infetti”…
+[name="Moran"]Non voglio più sentire queste cose.
+[Character(name="avg_npc_728_1#6$1")]
+[name="Moran"]Reed, prima non la pensavo così, ma poi ho incontrato te.
+[name="Moran"]Mi hanno detto che anche tu sei un'infetta. Sei stata tu a convincere Selmon e gli altri a portarci fin qui.
+[Character(name="avg_1020_reed2_1#11$1")]
+[name="Reed"]Anche tu… come Fionn, ti fidi di me?
+[Character(name="avg_npc_728_1#6$1")]
+[name="Moran"]Non sentirti obbligata, io… io non voglio essere un peso per te, né per nessun altro.
+[name="Moran"]Voglio solo fare qualcosa, qualsiasi cosa. La gente come me non ha più niente da perdere.
+[name="Moran"]Se posso dare qualcosa agli altri Tarani, voglio farlo. Finché le mie gambe riusciranno ad andare avanti, voglio venire con voi.
+[Character(name="avg_1020_reed2_1#11$1")]
+[name="Reed"]…
+[Character(name="avg_222_bpipe_1#8")]
+[name="Bagpipe"]Per me va bene, eh. Reed, intanto andiamo avanti insieme, che ne dici?
+[Dialog]
+[Character]
+Per la Vouivre dai capelli rossi, forse non è nemmeno una domanda a cui Reed debba rispondere: prima ancora di avere una risposta, ha già cominciato a trascinarla avanti.
+Reed si volta a guardare l'altra ragazza. Sa che Moran soffre di cecità notturna e che, quando fa buio, ha bisogno di qualcuno che le faccia strada.
+Senza il tempo di esitare, Reed tende la mano a Moran.
+[Dialog]
+[Character(name="avg_1020_reed2_1#9$1")]
+[name="Reed"]…Andiamo insieme.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=1.5)]
+[Character]
+[Background(image="34_g5_noblehall",screenadapt="coverall")]
+[Delay(time=1)]
+[PlayMusic(intro="$path_intro", key="$path_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[Character(name="avg_npc_176")]
+[name="Mercante entusiasta"]Signorina Harmonie, finalmente è arrivata. Temevo che oggi non avrei avuto occasione di vederla.
+[Character(name="avg_npc_228_1#1")]
+[name="Harmonie"]Un ricevimento offerto dal signor visconte? Come potrei mai mancare?
+[Character(name="avg_npc_176")]
+[name="Mercante entusiasta"]Certo, certo. Lei è un'amica del marchese di Trent e un'ospite di riguardo del signor visconte.
+[name="Mercante entusiasta"]È grazie alla sua presentazione che ho potuto concludere quell'affare. È da tempo che cerco l'occasione per ringraziarla.
+[Character(name="avg_npc_228_1#1")]
+[name="Harmonie"]Non c'è bisogno di tanti complimenti, signor Hall.
+[name="Harmonie"]Non ho titoli nobiliari né proprietà a mio nome. Al massimo sono una messaggera che corre di qua e di là per conto dei pezzi grossi.
+[Dialog]
+[character(fadetime=0.5)]
+[Delay(time=1)]
+[charslot(slot="m",name="avg_4017_puzzle_1#1$1",duration=1,isblock=true)]
+[name="Fischer"](Alza il bicchiere)
+[charslot(slot="m",name="avg_4017_puzzle_1#8$1",afrom=1,ato=1,duration=1,isblock=true)]
+[Dialog]
+[character(fadetime=0.5)]
+[Delay(time=1)]
+[Character(name="avg_npc_228_1#7")]
+[name="Harmonie"]Quello è…
+[Character(name="avg_npc_176")]
+[name="Mercante entusiasta"]Il pupillo dell'amministrazione cittadina, il signor Fischer.
+[Character(name="avg_npc_228_1#1")]
+[name="Harmonie"]Oh? Prima d'ora non ne avevo quasi mai sentito parlare.
+[Character(name="avg_npc_176")]
+[name="Mercante entusiasta"]Il signor Fischer è stato trasferito in questa contea da poco. I giovani come lui, se vogliono fare carriera in fretta, devono sempre impegnarsi un po' più degli altri.
+[Character(name="avg_npc_228_1#1")]
+[name="Harmonie"]Eh eh, e chi non deve?
+[Character(name="avg_npc_176")]
+[name="Mercante entusiasta"]Lei è troppo modesta.
+[name="Mercante entusiasta"]A proposito, ho sentito da alcuni amici che ultimamente gli eserciti dei granduchi si spostano di continuo, e che tutte le città principali dei loro ducati sono sotto legge marziale.
+[name="Mercante entusiasta"]Lei è sempre informatissima… potrebbe dirmi qualcosa? La guerra è davvero alle porte?
+[Character(name="avg_npc_228_1#1")]
+[name="Harmonie"]I giornali dicono tutti così, no? Del resto, le flotte dei duchi sono arrivate sotto le mura di Londinium già da un pezzo.
+[Character(name="avg_npc_176")]
+[name="Mercante entusiasta"]Dei Sarkaz mi importa poco, io intendevo tra i granduchi… ehm, ho sentito dire, eh, solo sentito dire.
+[name="Mercante entusiasta"]Di recente parecchio combustibile di Originium sta affluendo nella Contea di Trent. Il signor marchese è sempre stato in ottimi rapporti con la duchessa di Caster, ma la Contea di Trent confina con il territorio del Duca di Ferro…
+[Character(name="avg_npc_228_1#1")]
+[name="Harmonie"]Ah, signor Hall, il commercio di combustibile tra città deve passare per forza attraverso le autorizzazioni. Immagino che lei abbia degli ottimi amici all'amministrazione cittadina, vero?
+[Character(name="avg_npc_176")]
+[name="Mercante entusiasta"]Ah… ah ah, è tutto per gli affari, nient'altro.
+[name="Mercante entusiasta"]Signorina Harmonie, so che la guerra non la interessa granché, però… lei è venuta da un'altra città, giusto?
+[name="Mercante entusiasta"]Per fortuna all'andata non ha avuto problemi, ma al ritorno stia attenta, mi raccomando.
+[name="Mercante entusiasta"]Ho sentito che nei villaggi fuori dalle città mobili c'è un gran caos: ogni tanto si fanno vedere dei ribelli, e qualche giorno fa qualcuno ha perfino appiccato un incendio.
+[Character(name="avg_npc_228_1#7")]
+[name="Harmonie"]Che genere di ribelli merita la sua attenzione?
+[stopmusic(fadetime=2)]
+[Character(name="avg_npc_176")]
+[name="Mercante entusiasta"]Attenzione è una parola grossa: di episodi simili, dalle parti dove vivono quei bifolchi, ce ne sono a bizzeffe.
+[name="Mercante entusiasta"]La cosa strana è quel fuoco… ah ah, magari non è nemmeno vero, lo prenda come una storiella di campagna.
+[name="Mercante entusiasta"]Secondo i testimoni, quel fuoco non era come gli altri: aveva la potenza di un'esplosione, eppure sul posto non si è trovata traccia di esplosivi di Originium, ed è stato difficilissimo spegnerlo…
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=200, g=200, b=200, fadetime=2, block=true)]
+[PlayMusic(intro="$plot_intro", key="$plot_loop", volume=0.4)]
+[Background]
+[Character]
+[Delay(time=1)]
+[Image(image="34_i03_1",screenadapt="coverall")]
+[ImageTween(xFrom=-30, yFrom=10,xTo=0,yTo=0,xScaleFrom=1.05, yScaleFrom=1.05, xScaleTo=1, yScaleTo=1, duration=6,block=false)]
+[Blocker(a=0, r=200, g=200, b=200, fadetime=3, block=true)]
+[Delay(time=1)]
+[name="Harmonie"]…
+[Dialog]
+[Delay(time=1)]
+Un fuoco particolare.
+Potrebbe benissimo essere una coincidenza, ma una descrizione del genere le è familiare.
+Che sia… Loughshinny?
+Harmonie è stupita.
+L'avvertimento dell'“Ufficiale” ha davvero risvegliato in lei qualche preoccupazione. Da quando la nave chiamata Rhodes Island è entrata in Victoria, per un po' non ha più avuto notizie di Loughshinny.
+Senza alcun dubbio, qualcuno sta aiutando Rhodes Island a nascondere i propri movimenti: quell'azienda farmaceutica è evidentemente meno semplice di quanto avesse immaginato all'inizio.
+E questo vuol dire anche che, finché resta su Rhodes Island, Loughshinny non può essere trovata facilmente dalle altre forze di Victoria.
+E allora perché… perché Loughshinny avrebbe lasciato quella nave?
+Perché comparire in un posto così vicino a Eblana?
+[Image(image="34_i03_2",screenadapt="coverall",fadetime=1.5,block=true)]
+Alle spalle di Harmonie, uno sguardo si posa su di lei.
+Da quando Harmonie è entrata nel salone, ogni sua mossa è stata naturalmente osservata.
+Ma solo in questo momento quello sguardo si concentra davvero su di lei.
+[dialog]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[image]
+[Character]
+[Background(image="34_g5_noblehall",screenadapt="coverall")]
+[Delay(time=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[Character(name="avg_npc_176")]
+[name="Mercante entusiasta"]Signorina Harmonie?
+[Character(name="avg_npc_228_1#7")]
+[name="Harmonie"]…Mh?
+[Character(name="avg_npc_228_1#1")]
+[name="Harmonie"]Mi scusi… stavo pensando al ballo di stasera. Secondo lei, di che colore dovrei mettere gli orecchini?
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=1.5)]
+[Character]
+[Background(image="bg_ltroom",screenadapt="coverall")]
+[Delay(time=1)]
+[PlayMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[Character(name="avg_4017_puzzle_1#1$1")]
+[name="Fischer"]…Signore, immagino che abbia visto il fascicolo in questione e tutti i miei rapporti.
+[name="Fischer"]Propongo di entrare subito in azione…
+[Character(name="avg_4017_puzzle_1#1$1",focus=-1)]
+[name="Voce di donna dietro il paravento"]Ottimo lavoro, giovanotto. Hai assaggiato i cioccolatini al whisky sul tavolo lungo?
+[Character(name="avg_4017_puzzle_1#1$1")]
+[name="Fischer"]—!
+[name="Fischer"]…I miei omaggi, Vostra Grazia, duchessa di Caster. Non mi aspettavo che onorasse questo ricevimento con la sua presenza, né che mi stesse aspettando qui.
+[Dialog]
+[character(fadetime=0)]
+[PlaySound(key="$d_gen_walk_n", volume=0.6)]
+[Character(name="avg_npc_726_1#1$1",fadetime=1,block=true)]
+[Delay(time=1.5)]
+[name="Duchessa di Caster"]Chi potrebbe perdersi un ricevimento così sontuoso? Anche solo ascoltare l'orchestra da camera da dietro un paravento è una delizia per lo spirito.
+[name="Duchessa di Caster"]Spero davvero che anche tu te lo stia godendo.
+[Character(name="avg_4017_puzzle_1#6$1")]
+[name="Fischer"]Io… sono ancora in servizio. Non posso abbassare la guardia.
+[Character(name="avg_npc_726_1#7$1")]
+[name="Duchessa di Caster"]Tutti i nostri sforzi, in fondo, servono perché la gente possa godersi una vita tranquilla.
+[name="Duchessa di Caster"]Gli agenti di intelligence sono sentinelle, costretti a tenere i nervi tesi anche in tempo di pace, ma prima o poi arriverà anche per loro il giorno della quiete.
+[Character(name="avg_npc_726_1#1$1")]
+[name="Duchessa di Caster"]A proposito, come va la salute?
+[Character(name="avg_4017_puzzle_1#1$1")]
+[name="Fischer"]…La ringrazio per l'interessamento, Vostra Grazia. Non pensavo che si occupasse dello stato d'infezione di un semplice agente di intelligence come me.
+[name="Fischer"]Io—
+[Character(name="avg_npc_726_1#1$1")]
+[name="Duchessa di Caster"]Non agitarti, non hai nascosto niente. Come ho detto, hai fatto un ottimo lavoro.
+[name="Duchessa di Caster"]Quando questa missione sarà finita, come ricompensa, preferisci una promozione o il congedo?
+[Dialog]
+[stopmusic(fadetime=3)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=3, block=true)]
+[Character]
+[Image]

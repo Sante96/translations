@@ -1,0 +1,426 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[Background(image="33_g2_srcalley",screenadapt="coverall")]
+[playsound(key="$d_avg_rainlight_loop", loop=true, channel="a")]
+[playMusic(intro="$darkness01_intro",key="$darkness01_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=2)]
+[playsound(key="$d_avg_shallowswalk", loop=true, channel="bgs")]
+[Character(name="char_1502_crowns",fadetime=1)]
+[Delay(time=1)]
+[StopSound(channel="bgs", fadetime=1)]
+[name="Lyudmila"]Uff, mi si è bagnata la coda.
+[name="Lyudmila"]Non è cambiato proprio niente. Né queste strade luride, né questa pioggia che dà sui nervi.
+[name="Lyudmila"]Chissà perché, la neve di Ursus può ammazzarti, eppure è questa pioggia a darmi più fastidio.
+[name="Lyudmila"]Spero che la maestra abbia un phon…
+[Dialog]
+[Character(fadetime=0.5)]
+[Delay(time=0.5)]
+La casa della maestra è in fondo a questo vicolo. Anni fa, Crownslayer se n'era andata da qui piena di rabbia, per dimostrare di essere abbastanza forte da vendicarsi della nube oscura che incombeva su di lei.
+Ora Lyudmila è tornata. Se i suoi sforzi siano riusciti ad aprire anche solo uno spiraglio in quel cielo plumbeo, non lo sa con certezza nemmeno lei.
+Forse, in realtà, non è cambiato nulla; forse è soltanto diventata complice di una catastrofe ancora più grande.
+Per fortuna, Lyudmila può ancora tornare qui. La maestra, pensa, saprà di certo dirle cosa fare adesso.
+All'improvviso, la percorre un brivido gelido.
+All'inizio Lyudmila pensa che sia solo il nervosismo di ritrovarsi davanti alla maestra.
+[StopMusic(fadetime=3)]
+Ma subito si rende conto di sbagliarsi.
+Sta tremando, e non riesce a smettere.
+[Dialog]
+[CameraShake(duration=3, xstrength=20, ystrength=15, vibrato=20, randomness=90, fadeout=true, block=false)]
+[playsound(key="$d_avg_shallowsrun")]
+[Delay(time=1)]
+[StopMusic(fadetime=2)]
+[dialog]
+[StopSound(channel="a", fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[playsound(key="$dooropenquite")]
+[character(fadetime=0)]
+[Background(image="33_g8_srcroom",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[playMusic(intro="$kjerag_n_intro",key="$kjerag_n_loop", volume=0.5)]
+[Character(name="char_1502_crowns")]
+[Delay(time=1)]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Lyudmila"]Maestra!!
+[Dialog]
+[Image(image="33_i16", xScale=1.6, yScale=1.6,y=300, x=350,fadetime=1)]
+[ImageTween(duration=10,xTo=250, block=false)]
+[Background]
+[Character]
+[Delay(time=2)]
+[Image(image="33_i16", xScale=1.7, yScale=1.7,y=300,x=-100, fadetime=1)]
+[ImageTween(duration=10,xTo=0, block=false)]
+[Delay(time=2)]
+[Image(image="33_i16", xScale=1.2, yScale=1.2,y=150, fadetime=1)]
+[ImageTween(xScaleTo=0.88, yScaleTo=0.88, duration=30,yTo=-20, block=false)]
+[Delay(time=1)]
+Un odore di sangue denso, soffocante.
+La maestra giace supina a terra, e il sangue continua a sgorgare e ad allargarsi.
+Lì accanto, a terra, c'è un coltellino.
+Lyudmila vorrebbe avvicinarsi e premere sulla ferita della sua maestra, che sanguina ancora, ma si accorge di non riuscire a muovere un passo: non riesce nemmeno a distogliere lo sguardo.
+Dall'ombra affiora una presenza che conosce bene, e che la terrorizza.
+Una lupa dai capelli grigi, con una felpa rossa col cappuccio.
+[name="？？？"]Il vero lupo è morto. Red ha dato retta alla nonna.
+[name="Lyudmila"]…Sei tu.
+[Background(image="33_g8_srcroom",screenadapt="coverall")]
+[Dialog]
+[Image(fadetime=1.5)]
+[Delay(time=2)]
+[Character(name="char_1502_crowns",name2="char_144_red_7#1",blackstart=0.15,blackend=0.4,fadetime=1)]
+[characteraction(name="left", type="move", xpos=-100, fadetime=0, block=false)]
+[Delay(time=1)]
+[Character(name="char_1502_crowns",name2="char_144_red_7#1",focus=1)]
+[name="Lyudmila"]Tu… cos'hai fatto…
+[Character(name="char_1502_crowns",name2="char_144_red_7#1",focus=2)]
+[name="Projekt Red"]Red è una cacciatrice di lupi. Red dà retta alla nonna.
+[name="Projekt Red"]Il vero lupo è morto. Il vero lupo non ha opposto resistenza.
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Character(name="char_1502_crowns",name2="char_144_red_7#1",focus=1)]
+[name="Lyudmila"]Tu!!
+[Dialog]
+[CameraShake(duration=0.5, xstrength=15, ystrength=10, vibrato=30, randomness=90, fadeout=false, block=false)]
+[characteraction(name="left", type="move", xpos=300, fadetime=0.5, block=false)]
+[Effect(name="$e_slash_02_s",rox=30,roy=-200,roz=-90,x=100,y=-60,layer = 1)]
+[PlaySound(key="$knifegore")]
+[Delay(time=0.2)]
+[PlaySound(key="$d_avg_ftrub")]
+[Character(name="char_1502_crowns",name2="char_empty",fadetime=0.2)]
+[Delay(time=1)]
+[CameraShake(duration=0.5, xstrength=20, ystrength=10, vibrato=40, randomness=90, fadeout=false, block=false)]
+[name="Lyudmila"]Ti ammazzo!
+[Character(name="char_144_red_7#1")]
+[name="Projekt Red"]Mh… Red ha promesso a Kal'tsit di uccidere solo i lupi. Tu non sei un lupo.
+[Character(name="char_144_red_7#3")]
+[name="Projekt Red"]Ah, ecco. Lei era la tua Kal'tsit? Per questo hai addosso odore di lupo.
+[Character(name="char_1502_crowns",blackstart=0.15,blackend=0.4)]
+[name="Lyudmila"]Ah… ah… La maestra non poteva più combattere, perché allora l'hai…?!
+[Character(name="char_144_red_7#1")]
+[name="Projekt Red"]Perché la nonna ha detto a Red che sono le regole del gioco.
+[name="Projekt Red"]Adesso lei è fuori dal gioco.
+[name="Projekt Red"]Red deve andare. Red deve cercare gli altri lupi. Sono qui vicino.
+[Character(name="char_144_red_7#2")]
+[name="Projekt Red"](Sniff sniff)
+[Character(name="char_144_red_7#7")]
+[name="Projekt Red"]Però sembra che anche un altro lupo sia uscito dal gioco. Qualcuno è stato più svelto di Red?
+[Character(name="char_1502_crowns",blackstart=0.15,blackend=0.4)]
+[name="Lyudmila"]Fermati!
+[Dialog]
+[Character]
+La lupa con la felpa rossa non risponde alle grida di Lyudmila; canticchiando una nenia spezzata, le sfila accanto con passo leggero.
+La mano tesa di Lyudmila resta sospesa a mezz'aria.
+All'improvviso, le torna in mente ciò che la maestra le aveva detto una volta:
+[Dialog]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Subtitle(text="“Lyudmila, sai cosa significa diventare mia allieva?”", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="“Ormai sono una storpia e non servo a molto, eppure tu accetti di diventare la mia allieva, il mio strumento?”", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="“Ce ne pentiremo tutte e due, ragazza mia.”", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[subtitle]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="char_1502_crowns",fadetime=0.5,blackstart=0.15,blackend=0.4)]
+[Delay(time=1)]
+[characteraction(name="middle", type="move", ypos=-50, fadetime=0.3,block=false)]
+[CameraShake(duration=0.5, xstrength=20, ystrength=15, vibrato=30, randomness=90, fadeout=true, block=false)]
+[playsound(key="$bodyfalldown2")]
+Lyudmila crolla in ginocchio.
+[name="Lyudmila"]“Ingoia il dolore dei caduti”…
+[StopMusic(fadetime=3)]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=3, block=true)]
+[character(fadetime=0)]
+[playMusic(intro="$warm_intro",key="$warm_loop", volume=0.6)]
+[Background(image="33_g4_srctheater",screenadapt="coverall")]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[playsound(key="$d_avg_spotlightc")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Delay(time=0.5)]
+[playsound(key="$d_avg_applause")]
+[Delay(time=2)]
+[name="Spettatore esaltato"]Non per niente è l'opera che la signora Caterina ha preparato così a lungo.
+[name="Spettatore esaltato"]Nel dramma Cellinia è il ritratto della siracusana perfetta, e solo alla fine si scopre che è un'illusione costruita da tutti i siracusani.
+[name="Spettatore esaltato"]Ma proprio perché nelle chiacchiere della gente era un modello di perfezione noto a tutti, spiegarla come un'immaginazione collettiva ha perfettamente senso.
+[name="Spettatore esaltato"]La scena finale, quella che rivela che non esiste, mi ha davvero sconvolto.
+[name="Spettatore esaltato"]Un finale davvero ricco di significato.
+[name="Spettatore esaltato"]Con la storia della trasmissione di qualche tempo fa, e il caos di mezza giornata che è venuto dopo, avevo quasi creduto che per Volsinii fosse finita.
+[name="Spettatore esaltato"]E invece eccoci ancora qui a goderci un'opera così bella. Ah, vale ancora la pena di vivere.
+[name="Spettatore entusiasta"]Puoi dirlo forte.
+[name="Spettatore entusiasta"]Ah, lì per lì ho pensato che stesse per crollare il cielo.
+[name="Spettatore entusiasta"]Chi l'avrebbe mai detto che sarebbe finita così.
+[name="Spettatore entusiasta"]Ehi, hai intenzione di trasferirti nella nuova città?
+[name="Spettatore esaltato"]Vedremo. Ma se anche nella nuova città ci saranno le opere della signora Caterina, credo proprio che ci andrò.
+[name="Spettatore esaltato"]Del resto… una città dove le Famiglie non mettono piede, in tutta la mia vita non avevo mai osato nemmeno immaginarla.
+[name="Spettatore entusiasta"]A proposito… lo sai?
+[name="Spettatore entusiasta"]Pare che la signora Caterina stia preparando una nuova opera.
+[name="Spettatore esaltato"]Una nuova opera?
+[name="Spettatore entusiasta"]Sì, e già il titolo basta a incuriosire.
+[name="Spettatore entusiasta"]Si intitola… “Il Siracusano”.
+[StopMusic(fadetime=2)]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[character(fadetime=0)]
+[playMusic(intro="$distressed_intro",key="$distressed_loop", volume=0.6)]
+[playsound(key="$d_avg_rainheavy_loop", loop=true, channel="a")]
+[Background(image="33_g5_srcpark",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[playsound(key="$d_avg_shovel",volume=0.7)]
+Una palata, e poi un'altra.
+Nel cimitero, Leontuzzo scava una fossa con tutte le sue forze.
+Accanto a lui c'è una bara, e dentro giace suo padre: Bernardo.
+Oggi si celebra il funerale di Bernardo, l'ex capo della Famiglia Bellone.
+Al funerale del capo di una delle Dodici Famiglie, il cimitero sarebbe dovuto essere gremito.
+Ma nessuno andrà al funerale di un uomo che ha tradito la sua Famiglia, la sua città e il suo tempo.
+Leontuzzo ha chiesto anche a Lavinia e agli altri di non venire.
+Questo è il suo ultimo addio al padre.
+[Dialog]
+[Character(name="avg_427_vigil_1#7$1",fadetime=0.5)]
+[Delay(time=1)]
+[name="Leontuzzo"]Padre, secondo te, come ti giudicheranno i posteri?
+[Character(name="avg_427_vigil_1#7$1")]
+[name="Leontuzzo"]Come l'uomo che ha aperto una nuova era, o come quello che ha tradito la vecchia?
+[Character(name="avg_427_vigil_1#3$1")]
+[name="Leontuzzo"]Forse dipenderà da quello che riuscirò a fare io, ahah.
+[Character(name="avg_427_vigil_1#2$1")]
+[name="Leontuzzo"]Mi hai proprio lasciato una bella gatta da pelare.
+[Character(name="avg_427_vigil_1#8$1")]
+[name="Leontuzzo"]Però si vede che sono degno di essere tuo figlio: me la sono caricata sulle spalle, e non so nemmeno io come.
+[Dialog]
+[Character]
+[playsound(key="$d_avg_shovel",volume=0.7)]
+Mentre scava, Leontuzzo parla con leggerezza, come se il padre fosse ancora vivo.
+A parte questo, non sa cos'altro dire.
+[Character(name="avg_427_vigil_1#1$1")]
+[name="Leontuzzo"]Ah, a proposito, la Signora Sicilia ha accolto la mia richiesta.
+[Character(name="avg_427_vigil_1#1$1")]
+[name="Leontuzzo"]Nella nuova città mobile non si insedierà nessuna Famiglia.
+[Character(name="avg_427_vigil_1#1$1")]
+[name="Leontuzzo"]Un pezzo del tuo sogno, in fondo, si è avverato.
+[Character(name="avg_427_vigil_1#1$1")]
+[name="Leontuzzo"]Dopo aver parlato con la Signora Sicilia, ho finalmente capito una cosa.
+[Character(name="avg_427_vigil_1#1$1")]
+[name="Leontuzzo"]A lei non importa minimamente di trascinarsi Siracusa nella tomba, quando morirà.
+[Character(name="avg_427_vigil_1#1$1")]
+[name="Leontuzzo"]Che Siracusa possa restare in pace solo finché lei è viva non le pesa affatto: Siracusa non ha bisogno di un futuro.
+[Character(name="avg_427_vigil_1#7$1")]
+[name="Leontuzzo"]Come dire… più che una sovrana, la Signora Sicilia sembra la custode di un'epoca passata.
+[Character(name="avg_427_vigil_1#7$1")]
+[name="Leontuzzo"]Se ha accettato di darmi una possibilità, è solo perché la mia risposta le ha fatto pensare che forse valeva la pena provare. Tutto qui.
+[Character(name="avg_427_vigil_1#7$1")]
+[name="Leontuzzo"]Che essere spaventoso.
+[Dialog]
+[Delay(time=1)]
+[Character(name="avg_427_vigil_1#1$1")]
+[name="Leontuzzo"]…Oh, pensavo che ci avrei messo mezza giornata a scavare, e invece è stato più facile del previsto.
+[Dialog]
+[Character]
+La fossa ormai è abbastanza grande; non resta che calarvi la bara.
+Leontuzzo si avvicina alla bara, esita un istante, ma alla fine allunga le mani.
+La bara è pesante, e spingerla gli costa una gran fatica.
+E proprio quando sta per cedere, sente che all'improvviso qualcuno al suo fianco lo aiuta a spingere.
+Si volta a guardare: è Demetri.
+[Dialog]
+[playsound(key="$d_avg_dragsofa", loop=true, channel="b")]
+[Delay(time=1)]
+[StopSound(channel="b", fadetime=1)]
+[Delay(time=1)]
+[CameraShake(duration=0.5, xstrength=20, ystrength=15, vibrato=15, randomness=90, fadeout=true, block=false)]
+[playsound(key="$bodyfalldown3")]
+[Delay(time=1.5)]
+[Character(name="avg_427_vigil_1#7$1")]
+[name="Leontuzzo"]Demetri, tu…
+[Dialog]
+[Image(image="33_i07", xScale=1.05, yScale=1.05,x=-200, fadetime=1)]
+[ImageTween(duration=60,xTo=-150, block=false)]
+[Delay(time=2)]
+[Character]
+Demetri non dice nulla; si limita a tirare fuori dalla tasca del cappotto qualcosa che manda un tenue luccichio argentato, e lo getta nella fossa.
+È un orologio da tasca.
+[Dialog]
+[Subtitle(text="Questo è del capo… È l'orologio che mi aveva regalato.", x=500, y=250, alignment="right", size=24, delay=0.04, width=700)]
+[subtitle]
+[Subtitle(text="Adesso, diciamo, torna al suo proprietario.", x=400, y=250, alignment="right", size=24, delay=0.04, width=700)]
+[subtitle]
+[Subtitle(text="……",x=250, y=350, alignment="left", size=24, delay=0.04, width=700)]
+[subtitle]
+[Subtitle(text="Mi hai già chiesto scusa, Leontuzzo.", x=500, y=250, alignment="right", size=24, delay=0.04, width=700)]
+[subtitle]
+[Subtitle(text="Solo che, anche se io posso perdonarti, i fratelli morti in questi disordini non ti perdoneranno.", x=700, y=250, alignment="right", size=24, delay=0.04, width=400)]
+[subtitle]
+[Subtitle(text="Anche se la Famiglia Bellone non esiste più, io non li dimenticherò.", x=500, y=250, alignment="right", size=24, delay=0.04, width=700)]
+[subtitle]
+[Subtitle(text="Ho sentito che vuoi mettere in piedi una nuova Famiglia.",x=250, y=350, alignment="left", size=24, delay=0.04, width=700)]
+[subtitle]
+[Subtitle(text="Quasi tutti i sopravvissuti se ne sono andati, ma c'è ancora chi è rimasto, e ha bisogno di un posto dove stare.", x=700, y=250, alignment="right", size=24, delay=0.04, width=450)]
+[subtitle]
+[Subtitle(text="Anche se per te è solo una Famiglia arretrata.", x=450, y=250, alignment="right", size=24, delay=0.04, width=700)]
+[subtitle]
+[Subtitle(text="…Va bene così.", x=250, y=350, alignment="left", size=24, delay=0.04, width=700)]
+[subtitle]
+[Subtitle(text="La tua è una strada piena di spine.", x=400, y=250, alignment="right", size=24, delay=0.04, width=700)]
+[subtitle]
+[Subtitle(text="Lo so.",x=250, y=350, alignment="left", size=24, delay=0.04, width=700)]
+[subtitle]
+[Subtitle(text="Quando sarà il momento, mi troverai ancora sulla tua strada.", x=450, y=250, alignment="right", size=24, delay=0.04, width=700)]
+[subtitle]
+[Subtitle(text="Lo so.",x=250, y=350, alignment="left", size=24, delay=0.04, width=700)]
+[subtitle]
+[Subtitle(text="Non andare a morire per niente.", x=300, y=250, alignment="right", size=24, delay=0.04, width=700)]
+[subtitle]
+[Dialog]
+[ImageTween(duration=5,xTo=0, block=false)]
+[Delay(time=0.3)]
+[playsound(key="$d_avg_shallowswalk")]
+[Image(image="33_i07", xScale=1.1, yScale=1.1,x=150, fadetime=1.5)]
+[ImageTween(duration=30,xTo=200, block=false)]
+[Delay(time=2)]
+Il rumore della pioggia è assordante, ma Leontuzzo sente comunque la fine di quell'ultima frase: un lieve “Leon”.
+[Dialog]
+[Delay(time=1)]
+[Image(fadetime=1.5)]
+[Delay(time=2)]
+[Character(name="avg_427_vigil_1#7$1",fadetime=0.5)]
+[Delay(time=0.5)]
+[name="Leontuzzo"]Anche tu, Demetri.
+[Character]
+Alza la testa e lascia che la pioggia gli batta sul viso.
+[Dialog]
+[stopsound(channel="a", fadetime=3)]
+[Delay(time=2)]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[character(fadetime=0)]
+[Background(image="33_g11_mansionhall",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[Character(name="avg_427_vigil_1#7$1",name2="avg_4065_judge_1#6$1",fadetime=1)]
+[Delay(time=1)]
+[Character(name="avg_427_vigil_1#7$1",name2="avg_4065_judge_1#6$1",focus=2)]
+[name="Lavinia"]…
+[name="Lavinia"]La maggior parte di questi mobili non servirà più, immagino.
+[Character(name="avg_427_vigil_1#7$1",name2="avg_4065_judge_1#6$1",focus=1)]
+[name="Leontuzzo"]Del resto, la Famiglia Bellone non esiste più.
+[name="Leontuzzo"]Quasi tutti gli ex uomini della Famiglia se ne sono andati. Chiunque… farebbe fatica ad accettare il tradimento del proprio capo.
+[Character(name="avg_427_vigil_1#7$1",name2="avg_4065_judge_1#5$1",focus=2)]
+[name="Lavinia"]Bernardo, un uomo arrivato quasi in cima al potere delle Famiglie, ha rinnegato l'esistenza stessa delle Famiglie.
+[Character(name="avg_427_vigil_1#1$1",name2="avg_4065_judge_1#5$1",focus=1)]
+[name="Leontuzzo"]E ha rinnegato anche molte cose che per noi erano preziose.
+[name="Leontuzzo"]L'onore, la fiducia, la lealtà, la dedizione alla Famiglia…
+[name="Leontuzzo"]Mio padre ha insegnato a ogni uomo della Famiglia a rispettare queste regole, e alla fine lui stesso non ci ha mai creduto?
+[Character(name="avg_427_vigil_1#1$1",name2="avg_4065_judge_1#8$1",focus=2)]
+[name="Lavinia"]…Non lo so.
+[name="Lavinia"]In questi giorni ci penso spesso. Ho mai sfiorato il vero Bernardo Bellone?
+[name="Lavinia"]Il direttore artistico della Compagnia dell'Alba era una maschera, il capo astuto e calcolatore della Famiglia Bellone era una maschera…
+[name="Lavinia"]E allora, non potrebbe essere una maschera anche il Bernardo che mi parlava del suo ideale sorridendo, con gli occhi che brillavano?
+[Character(name="avg_427_vigil_1#1$1",name2="avg_4065_judge_1#2$1",focus=2)]
+[name="Lavinia"]Non importa. Ormai non importa più così tanto.
+[Character(name="avg_427_vigil_1#1$1",name2="avg_4065_judge_1#1$1",focus=2)]
+[name="Lavinia"]Leon, tu e lui, insieme, avete dato a quella nuova città una vera possibilità di nascere.
+[Character(name="avg_427_vigil_1#7$1",name2="avg_4065_judge_1#1$1",focus=1)]
+[name="Leontuzzo"]Forse.
+[Character(name="avg_427_vigil_1#7$1",name2="avg_4065_judge_1#1$1",focus=2)]
+[name="Lavinia"]…
+[Character(name="avg_427_vigil_1#7$1",name2="avg_4065_judge_1#1$1",focus=1)]
+[name="Leontuzzo"]Il camion del trasloco arriverà presto.
+[Character(name="avg_427_vigil_1#7$1",name2="avg_4065_judge_1#1$1",focus=2)]
+[name="Lavinia"]…D'accordo.
+[name="Lavinia"]Non è stato tutto inutile, Leon.
+[Character(name="avg_427_vigil_1#1$1",name2="avg_4065_judge_1#1$1",focus=1)]
+[name="Leontuzzo"]Lo so.
+[name="Leontuzzo"]Nel nuovo distretto… no, ormai è una nuova città… costruiremo qualcosa di nuovo.
+[Character(name="avg_427_vigil_1#7$1",name2="avg_4065_judge_1#1$1",focus=1)]
+[name="Leontuzzo"]Qualcosa che Siracusa non ha mai visto, di completamente nuovo—
+[name="Leontuzzo"]un ordine che appartenga a tutti.
+Leontuzzo guarda Lavinia, con gli occhi che brillano di risolutezza.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Subtitle(text="Civiltà.", x=300, y=370, alignment="center", size=24, delay=0.5, width=700)]
+[subtitle]
+[StopMusic(fadetime=2)]
+[dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[character(fadetime=0)]
+[Background(image="27_g26_dusk_wild",screenadapt="coverall")]
+[playMusic(intro="$drift_intro",key="$drift_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+Fin dal momento della nascita, ogni lupo sa che la propria esistenza è il simbolo delle terre selvagge.
+Dopo un tempo lunghissimo e innumerevoli lotte, alla fine hanno scelto di designare il capobranco attraverso il gioco così com'è oggi.
+Per Zaaro, la disfatta di questa partita è senza dubbio un'onta.
+Ma loro non si estinguono mai.
+Basterà aspettare l'inizio della prossima partita, e potrà subito tornare alla carica.
+Per questo, ha già cominciato a cercare un candidato.
+E ha subito scovato Lappland, che dopo aver lasciato Volsinii vaga per le terre selvagge.
+Ma—
+[Dialog]
+[Character(name="avg_npc_683_1#6$1",fadetime=0.5)]
+[Delay(time=0.5)]
+[name="Lappland"]Ah… ah…
+[Character(name="avg_npc_683_1#10$1")]
+[name="Lappland"]Ti sei riposato abbastanza, Zaaro?
+[Dialog]
+[Character]
+[Character(name="avg_npc_688_1#1$1",fadetime=1)]
+[Delay(time=1)]
+[Character(name="avg_npc_688_1#1$1")]
+[name="Zaaro"]…
+[Character]
+Zaaro e Lappland si sono battuti nelle terre selvagge per tre mesi.
+In tutto quel tempo, Zaaro ha avuto infinite occasioni di squarciare la gola a quella pazza.
+Lei non avrebbe mai potuto sconfiggerlo davvero.
+Eppure, a poco a poco, lui ha capito che era lui a non poterla sconfiggere in nessun modo.
+La sua carne e il suo sangue non possono nutrire alcun pensiero, la sua testa non può celebrare alcuna vittoria, la sua morte non ha alcun significato.
+È un guscio vuoto che è stato riempito.
+Anche lei è terra selvaggia?
+No: lei è la desolazione.
+In un istante capisce: se il tradimento di Bernardo era qualcosa di inatteso eppure logico, l'essere che ha davanti va oltre la sua comprensione.
+No, ha già visto altri umani come lei: non è affatto unica.
+Ma è l'unica ad essergli comparsa davanti in questo momento unico.
+Un presagio.
+Un richiamo.
+E così, per la prima volta in migliaia di anni, e forse per l'ultima, l'incarnazione delle terre selvagge si china davanti a un essere umano.
+Sceglie di deporre la propria dignità davanti all'ignoto.
+[Character(name="avg_npc_683_1#1$1")]
+[name="Lappland"]Non combatti più?
+[Character(name="avg_npc_688_1#1$1")]
+[name="Zaaro"]La nostra lotta durerà per migliaia e migliaia di anni.
+[Character(name="avg_npc_688_1#1$1")]
+[name="Zaaro"]Finché non ci sarà un vincitore, camminerò al tuo fianco.
+[Character(name="avg_npc_683_1#8$1")]
+[name="Lappland"]Ah, fa' come ti pare.
+[Character(fadetime=0.5)]
+Lappland lascia cadere le armi senza più forze; il suo corpo ha perso ogni sensibilità da tempo.
+Prima che crolli, Zaaro le si avvicina e la sorregge col proprio corpo, come fosse la cosa più naturale del mondo.
+[Dialog]
+[CameraShake(duration=0.5, xstrength=15, ystrength=10, vibrato=20, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$bodyfalldown2",volume=0.6)]
+[Delay(time=1.5)]
+[name="Lappland"]Texas, abbiamo scelto strade diverse per distruggere Siracusa.
+[name="Lappland"]Non vedo l'ora che ci rivediamo.
+[Dialog]
+[bgeffect(name="$eb_dim_closeeye",layer=1)]
+[Delay(time=1)]
+[Dialog]
+[Background(image="bg_black",screenadapt="coverall",fadetime=2)]
+[Delay(time=1)]
+Chiude gli occhi e sprofonda in un sonno pesante.
+Nella sterminata distesa non c'è nient'altro; per un momento, è come se tra cielo e terra restassero soltanto una persona e un lupo.
+[Dialog]
+[Delay(time=0.5)]
+[PlaySound(key="$d_avg_wolflordroar_1",volume=0.7)]
+[Delay(time=1)]
+[Subtitle(text="Barbarie.", x=300, y=370, alignment="center", size=24, delay=0.5, width=700)]
+[subtitle]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[Image]
+[stopmusic(fadetime=2)]
+[Character]
+[Image]

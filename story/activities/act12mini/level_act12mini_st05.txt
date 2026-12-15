@@ -1,0 +1,478 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[CameraEffect(effect="Grayscale", amount=0.8, keep=true)]
+[Background(image="31_g3_mini12_farmland",screenadapt="showall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]  
+Una lettera di mio padre. Sempre la solita storia: vuole che mi dedichi a qualcosa di serio. Volete davvero che ve la legga?
+“…Proteggere i poveri e gli sventurati è senz'altro la via che un cavaliere deve seguire, ma nello scegliere i compagni di viaggio occorre maggiore prudenza.”
+“Non costringere coloro che devi proteggere a patire con te le stesse sofferenze, e non ostinarti troppo a lungo a redimere i malvagi e a radunare i deboli.”
+—Ecco, ti sei sentito rimproverare: contento?
+Non pensa che quello che facciamo sia sbagliato: solo che, ai suoi occhi, non porterà a nulla.
+“Se vuoi salvare quei raccolti, devi prima rivoltare con tutte le tue forze la terra arida in cui affondano le radici.”
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=1)]
+[CameraEffect(effect="Grayscale", fadetime=0, amount=0, block=true)]
+[Background(image="31_g5_mini12_village_n",screenadapt="showall")]
+[Delay(time=1)]
+[playMusic(intro="$path_intro", key="$path_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]	
+30 novembre, 11:20 P.M.
+Villaggio fuori Dzwonek
+[Dialog]
+[Character(name="avg_4064_mlynar_1#1$1",name2="avg_npc_625_1#1$1",fadetime=1)]
+[Delay(time=1.5)]
+[Character(name="avg_4064_mlynar_1#1$1",name2="avg_npc_625_1#1$1",focus=2)]
+[name="Toland"]…Questo nostro villaggio senza niente di speciale, in questi giorni, è proprio animato: non solo ci arriva in ronda perfino il capo di un ordine cavalleresco, ma anche i signori nobili vengono a farci visita di persona.
+[Character(name="avg_4064_mlynar_1#1$1",name2="avg_npc_625_1#2$1",focus=2)]
+[name="Toland"]Non è così, Eccellenza Młynar?
+[Character(name="avg_4064_mlynar_1#1$1",name2="avg_npc_625_1#2$1",focus=1)]
+[name="Młynar"]…Prima trova un posto dove stare per questo infetto. Adesso è accusato di essere la mente delle rivolte degli infetti.
+[Character(name="avg_npc_626_1#1$1")]
+[name="Zeno"]Si-signore, è questo il posto sicuro di cui parlava…? Mi ha consegnato ai cacciatori di taglie?
+[Character(name="avg_npc_626_1#1$1",name2="avg_npc_625_1#1$1",focus=2)]
+[name="Toland"]Tranquillo, tanto non hai un soldo: non abbiamo nessun motivo di derubarti.
+[Character(name="avg_npc_626_1#1$1",name2="avg_npc_625_1#1$1",focus=1)]
+[name="Zeno"](Si tocca il collo, a disagio)
+[Character(name="avg_npc_626_1#1$1",name2="avg_npc_625_1#2$1",focus=2)]
+[name="Toland"]Visto che il nostro signor cavaliere ti ha portato qui, dovresti sapere parecchie cose.
+[name="Toland"]Hai famiglia? Ti serve un corriere che porti loro un messaggio, per dirgli di scappare?
+[Character(name="avg_npc_626_1#1$1",name2="avg_npc_625_1#2$1",focus=1)]
+[name="Zeno"]Io, ehm…
+[Dialog]
+[Character(name="avg_npc_626_1#1$1",name2="avg_npc_625_1#2$1")]
+[characteraction(name="right",type="move",xpos=-200,fadetime=1.5,block=true)]
+[Character(name="avg_npc_626_1#1$1",name2="avg_npc_625_1#2$1",focus=2)]
+[Delay(time=0.51)]
+[name="Toland"]Tieni, carta e penna.
+[Dialog]
+[PlaySound(key="$d_avg_paper1", volume=1)]
+[Delay(time=0.7)]
+[character(name="char_empty",name2="avg_npc_625_1#2$1",fadetime=1)]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[stopmusic(fadetime=1)]
+[Delay(time=1.5)]
+[character(name="avg_npc_625_1#1$1")]
+[name="Toland"]E tu, Młynar, fatti un po' guardare… oh, allora la spada te la porti dietro solo per far venire il nervoso a quelli del Territorio dei Gran Cavalieri, eh?
+[character(name="avg_npc_625_1#2$1")]
+[name="Toland"]Appena esci da quella città, puoi fare a meno perfino delle armi.
+[Character(name="avg_4064_mlynar_1#1$1")]
+[name="Młynar"]…
+[character(name="avg_npc_625_1#1$1")]
+[name="Toland"]La gente che vorrebbe ammazzarti, solo qui da me, potrebbe fare una fila lunghissima. Sei diventato così arrogante da pensare di poterli liquidare tutti con un ramo qualsiasi?
+[Character(name="avg_4064_mlynar_1#6$1")]
+[name="Młynar"]Sono qui davanti a te, adesso. Perché non si fanno avanti?
+[Character(name="avg_4064_mlynar_1#1$1")]
+[name="Młynar"]…La spada l'ho data ai cavalieri da guerra perché la mettessero a punto. Sono venuto per parlare di cose serie, Toland.
+[Character(name="avg_4064_mlynar_1#1$1",name2="avg_npc_625_1#1$1",focus=2)]
+[name="Toland"]Eh, scherzavo. Lo so che vi siete accordati per riprenderla domani.
+[Character(name="avg_4064_mlynar_1#1$1",name2="avg_npc_625_1#2$1",focus=2)]
+[name="Toland"]Se a quest'ora non ti fossi ancora ricordato di noi, ci saremmo rimasti tutti molto male.
+[Character(name="avg_4064_mlynar_1#1$1",name2="avg_npc_625_1#5$1",focus=2)]
+[name="Toland"]Del resto… se vai da lui così come sei, potresti lasciarci la pelle.
+[Character(name="avg_4064_mlynar_1#6$1",name2="avg_npc_625_1#5$1",focus=1)]
+[name="Młynar"]…
+[Character(name="avg_4064_mlynar_1#6$1",name2="avg_npc_625_1#5$1",focus=2)]
+[name="Toland"]Non guardarmi con quella fronte aggrottata. Se arrivi all'improvviso a quest'ora per parlare di cose serie, non sarà certo perché non ti sei accorto di niente.
+[Character(name="avg_4064_mlynar_1#6$1",name2="avg_npc_625_1#5$1",focus=1)]
+[name="Młynar"]…Cosa sai?
+[Character(name="avg_4064_mlynar_1#6$1",name2="avg_npc_625_1#5$1",focus=2)]
+[name="Toland"]Solo qualche congettura, ma credo che tutti e due stiamo pensando più o meno la stessa cosa.
+[Character(name="avg_4064_mlynar_1#6$1",name2="avg_npc_625_1#1$1",focus=2)]
+[name="Toland"]Vieni, allontaniamoci un po', e lasciamo che quel pover'uomo scriva alla sua famiglia in santa pace.
+[Character(name="avg_4064_mlynar_1#6$1",name2="avg_npc_625_1#2$1",focus=2)]
+[name="Toland"]È notte fonda, ma le fabbriche illuminate a giorno laggiù, nella valle del fiume, si vedono comunque… Lì sorgeva la tenuta della famiglia Paleniskos: un posto che vale la pena di ricordare, no?
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="char_empty", name2="avg_npc_627_1#10$1")]
+[Background(image="bg_coldforest",screenadapt="showall")]
+[Delay(time=1)]
+[playMusic(intro="$drift_intro", key="$drift_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]	
+[Dialog]
+[Character(name="char_empty", name2="avg_npc_627_1#10$1")]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[characteraction(name="left", type="move", xpos=-200, fadetime=0.3, block=true)]
+[delay(time=0.51)]
+[characteraction(name="left", type="move", xpos=200, fadetime=1, block=false)]
+[Character(name="avg_npc_624_1#1$1",name2="avg_npc_627_1#10$1",fadetime=0.7)]
+[delay(time=1)]
+[Character(name="avg_npc_624_1#1$1",name2="avg_npc_627_1#10$1",focus=1)]
+[name="Cavaliere da guerra"]…Mi scusi, ho visto del fumo nero da questa parte e sono venuto a controllare se ci fosse un incendio. La disturbo?
+[Character(name="avg_npc_624_1#1$1",name2="avg_npc_627_1#2$1",focus=2)]
+[name="Czcibor"]Nessun problema, ho solo buttato nel fuoco qualche quaderno. Le copertine di pelle, bruciando, in effetti non hanno un bell'odore.
+[Character(name="avg_npc_624_1#1$1",name2="avg_npc_627_1#2$1",focus=1)]
+[name="Cavaliere da guerra"]Allora va bene, mi sono preoccupato per niente.
+[name="Cavaliere da guerra"]E poi, poco fa è venuto qualcuno del corpo degli artigiani a chiedere di quella spada.
+[Character(name="avg_npc_624_1#1$1",name2="avg_npc_627_1#10$1",focus=2)]
+[name="Czcibor"]…Lasciala lì, per ora. È un peccato, ma il proprietario di quella spada per un po' non verrà a riprenderla.
+[Character(name="avg_npc_624_1#1$1",name2="avg_npc_627_1#10$1",focus=1)]
+[name="Cavaliere da guerra"]Sissignore. I preparativi, allora, sono tutti completati: aspettiamo solo che domani cominci la cerimonia del taglio del nastro.
+[Character(name="avg_npc_624_1#1$1",name2="avg_npc_627_1#1$1",focus=2)]
+[name="Czcibor"]Visto che sei qui, siediti un po'. Vorrei proprio sentire cosa pensi di questa operazione.
+[Character(name="avg_npc_624_1#1$1",name2="avg_npc_627_1#1$1",focus=1)]
+[name="Cavaliere da guerra"]Agli ordini.
+[name="Cavaliere da guerra"]…Ma io sono solo un giovane cavaliere qualunque, con poca esperienza: forse non ho opinioni che meritino la sua considerazione…
+[Character(name="avg_npc_624_1#1$1",name2="avg_npc_627_1#2$1",focus=2)]
+[name="Czcibor"]Non importa. Anch'io ero solo un giovane cavaliere qualunque quando il precedente capo dell'ordine mi chiese di infiltrarmi in Leithanien.
+[Character(name="avg_npc_624_1#1$1",name2="avg_npc_627_1#3$1",focus=2)]
+[name="Czcibor"]In questa operazione sei tu ad aver eseguito di persona più compiti di tutti, e ad aver visto più di tutti: di chi altri potrebbe valere di più l'opinione?
+[Character(name="avg_npc_624_1#1$1",name2="avg_npc_627_1#2$1",focus=2)]
+[name="Czcibor"]E poi, ormai sei il cavaliere capofamiglia dei Marek: non dovresti sminuirti definendoti un cavaliere qualunque, no?
+[Character(name="avg_npc_624_1#1$1",name2="avg_npc_627_1#2$1",focus=1)]
+[name="Cavaliere da guerra"]…La ringrazio per la fiducia.
+[name="Cavaliere da guerra"]La famiglia Marek si è sempre vantata di formare veri guerrieri. Negli anni passati tra i cavalieri da guerra non ho ancora avuto occasione di portare gloria allo stemma di famiglia, e me ne vergogno.
+[name="Cavaliere da guerra"]…Mi perdoni l'ardire, ma lei? In tutti questi anni non gliene abbiamo mai sentito parlare.
+[Character(name="avg_npc_624_1#1$1",name2="avg_npc_627_1#1$1",focus=2)]
+[name="Czcibor"]Io? Mm, è vero, tra cavalieri si dovrebbe parlare di queste cose. Però il nome di quella famiglia è scomparso da parecchi anni, ormai.
+[Character(name="avg_npc_624_1#1$1",name2="avg_npc_627_1#1$1",focus=1)]
+[name="Cavaliere da guerra"]Mi scusi, ho parlato a sproposito, non avrei dovuto chiedere…
+[Character(name="avg_npc_624_1#1$1",name2="avg_npc_627_1#2$1",focus=2)]
+[name="Czcibor"]Non importa, stiamo solo facendo due chiacchiere.
+[name="Czcibor"]Un tempo anch'io vivevo da queste parti.
+[name="Czcibor"]…Quando ero bambino, Dzwonek si aggirava ancora vicino al confine, scrutando guardinga le città di Leithanien.
+[Character(name="avg_npc_624_1#1$1",name2="avg_npc_627_1#3$1",focus=2)]
+[name="Czcibor"]Nelle giornate di sole, ombre enormi scivolavano sulla campagna. I bambini che sarebbero diventati cavalieri giocavano a fare i grandi condottieri delle battaglie, e litigavano senza fine su chi avesse toccato per primo l'altro con la lancia di legno.
+[name="Czcibor"]Forse è questa la mia nostalgia di casa.
+[Character(name="avg_npc_624_1#1$1",name2="avg_npc_627_1#3$1",focus=1)]
+[name="Cavaliere da guerra"]E poi… i cavalieri della famiglia dei suoi signori caddero in battaglia?
+[Character(name="avg_npc_624_1#1$1",name2="avg_npc_627_1#1$1",focus=2)]
+[name="Czcibor"]Nemmeno. Quei cavalieri si macchiarono di tradimento.
+[Character(name="avg_npc_624_1#1$1",name2="avg_npc_627_1#1$1",focus=1)]
+[name="Cavaliere da guerra"]Ah…
+[Character(name="avg_npc_624_1#1$1",name2="avg_npc_627_1#1$1",focus=2)]
+[name="Czcibor"]All'epoca ero solo il figlio di un vassallo, ancora piccolo, senza alcun rango né posizione di cui parlare. Quando venne alla luce che la famiglia complottava in segreto con Leithanien, gli Adeptus Sprawiedliwi le revocarono il titolo nobiliare.
+[Character(name="avg_npc_624_1#1$1",name2="avg_npc_627_1#1$1",focus=1)]
+[name="Cavaliere da guerra"]Ah, sta parlando… della leggenda del Cavaliere Senza Luce? La famiglia Paleniskos, mente dei traditori, radunò più di dieci cavalieri da guerra d'alto rango, ma nella notte della congiura furono tutti uccisi…
+[name="Cavaliere da guerra"]Però dev'esserci un po' di esagerazione, no? Chi mai potrebbe affrontare da solo così tanti cavalieri, per di più con degli incantatori di Leithanien presenti?
+[Character(name="avg_npc_624_1#1$1",name2="avg_npc_627_1#3$1",focus=2)]
+[name="Czcibor"]Il “Cavaliere” Senza Luce, eh… eheh.
+[Character(name="avg_npc_624_1#1$1",name2="avg_npc_627_1#1$1",focus=2)]
+[name="Czcibor"]Supplicai il giovane spadaccino errante che irruppe nel banchetto di avere pietà, ma lui davvero non risparmiò nessuno di quelli che avevano preso parte alla congiura.
+[name="Czcibor"]Ormai su quello scandalo è stata messa la parola fine: non dovrebbe esserci più niente di cui non si possa parlare.
+[Character(name="avg_npc_624_1#1$1",name2="avg_npc_627_1#1$1",focus=2)]
+[name="Czcibor"]…Quando mi proponeste come nuovo capo dell'ordine, il vecchio capo all'inizio non era d'accordo, vero?
+[Character(name="avg_npc_624_1#1$1",name2="avg_npc_627_1#15$1",focus=2)]
+[name="Czcibor"]Perché sapeva che allora non avevo scelto di difendere a costo della vita la congiura della mia famiglia, ma di chiedere aiuto a qualcuno per cercare di fermare tutto.
+[Character(name="avg_npc_624_1#1$1",name2="avg_npc_627_1#1$1",focus=2)]
+[name="Czcibor"]Come diceva lui, mettere la giustizia al di sopra della lealtà… per un cavaliere da guerra è in realtà un difetto piuttosto fatale.
+[name="Czcibor"]Tu… cosa ne pensi?
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="avg_4064_mlynar_1#6$1",name2="avg_npc_625_1#5$1")]
+[Background(image="31_g5_mini12_village_n",screenadapt="showall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]	
+[Character(name="avg_4064_mlynar_1#6$1",name2="avg_npc_625_1#1$1",focus=2)]
+[name="Toland"]Di quello che successe allora, anch'io so solo quello che mi avete raccontato voi.
+[name="Toland"]Quando quel ragazzo si presentò qui con i suoi amici, i ragazzi mormoravano tra loro che, chi l'avrebbe detto, un rampollo di nobile famiglia come te ci sapeva fare davvero.
+[Character(name="avg_4064_mlynar_1#6$1",name2="avg_npc_625_1#1$1",focus=2)]
+[name="Toland"]Abbiamo perfino fatto una scommessa.
+[Character(name="avg_4064_mlynar_1#6$1",name2="avg_npc_625_1#10$1",focus=2)]
+[name="Toland"]Visto che era vero che avevi sventato il complotto di Leithanien, chissà se era vera anche la storia del “secondogenito dei Nearl cacciato di casa dall'eroe di guerra Kirill per aver accumulato enormi debiti di gioco”.
+[Character(name="avg_4064_mlynar_1#6$1",name2="avg_npc_625_1#10$1",focus=2)]
+[name="Toland"]Ah, non farci caso: scommettevamo anche su quando Czcibor sarebbe riuscito a finire la sua ghirlanda di fiori da regalare alla sua Kuranta dai capelli rossi.
+[Character(name="avg_4064_mlynar_1#6$1",name2="avg_npc_625_1#5$1",focus=2)]
+[name="Toland"]…O su quando avreste perso il vizio di pensare troppo bene della gente.
+[Character(name="avg_4064_mlynar_1#3$1",name2="avg_npc_625_1#5$1",focus=1)]
+[name="Młynar"]…Che persona fosse un tempo non ha importanza.
+[name="Młynar"]I piani che sta tramando adesso costano già la vita a molti innocenti… se il contratto che hai in mano è autentico.
+[Character(name="avg_4064_mlynar_1#3$1",name2="avg_npc_625_1#5$1",focus=2)]
+[name="Toland"]È materiale fornito di persona da quella piccola avvocata venuta dal Territorio dei Gran Cavalieri: dubito che possa essere falso.
+[Character(name="avg_4064_mlynar_1#3$1",name2="avg_npc_625_1#5$1",focus=1)]
+[name="Młynar"]…
+[Character(name="avg_4064_mlynar_1#3$1",name2="avg_npc_625_1#13$1",focus=2)]
+[name="Toland"]A dire il vero, nemmeno noi ci aspettavamo una fortuna simile: ci ha consegnato i documenti di sua spontanea volontà.
+[name="Toland"]All'inizio avevamo intenzione di spaventarla un pochino per avere quelle prove… e tu ci hai quasi mandato all'aria il piano, ricordi?
+[name="Toland"]Quanto ai documenti in sé, temo che nessuno ne avesse intuito l'importanza.
+[Character(name="avg_4064_mlynar_1#3$1",name2="avg_npc_625_1#5$1",focus=2)]
+[name="Toland"]Stando a chi ce li ha passati, lei forse voleva solo fare un piccolo scherzo con la legge, proprio come noi volevamo solo dare una mano di passaggio, dopo che gli abitanti del villaggio di Twierdza ci avevano chiesto aiuto.
+[name="Toland"]Solo a Czcibor la faccenda stava parecchio a cuore: pur di impedirmi di interrogarla, è arrivato a trattenere dei cacciatori di taglie con la scusa dell'indagine…
+[name="Toland"]Il che può solo voler dire che questi contratti, firmati dal giovane Marek, con la sua famiglia non c'entrano niente. Dietro di lui c'è l'ordine.
+[Character(name="avg_4064_mlynar_1#1$1",name2="avg_npc_625_1#5$1",focus=1)]
+[name="Młynar"]…Mentre la Gale Industries, come richiesto, ha reclutato gli infetti, ha oliato la stampa e ha gonfiato al massimo il clamore degli attacchi.
+[name="Młynar"]E così ha creato con le proprie mani l'attuale situazione delle rivolte degli infetti.
+[Character(name="avg_4064_mlynar_1#1$1",name2="avg_npc_625_1#7$1",focus=2)]
+[name="Toland"]Pensavo che quello che c'è tra me e quel ragazzo valesse almeno una domanda diretta per sentire la mia opinione. Del resto, i miei ragazzi hanno la mano molto più ferma di quegli infetti che ha trovato lui.
+[Character(name="avg_4064_mlynar_1#1$1",name2="avg_npc_625_1#5$1",focus=2)]
+[name="Toland"]Chissà se quei mercanti, mentre facevano pubblicità alle loro controllate, si sono chiesti che vantaggio ne possano mai ricavare i cavalieri da guerra?
+[Character(name="avg_4064_mlynar_1#1$1",name2="avg_npc_625_1#5$1",focus=1)]
+[name="Młynar"]…Arrivare fino a questo punto non può servire solo a scatenare il panico, imitando quello che hanno fatto di recente i “Pegasi dalla Lancia d'Argento” entrando nel Territorio dei Gran Cavalieri.
+[Character(name="avg_4064_mlynar_1#3$1",name2="avg_npc_625_1#5$1",focus=1)]
+[name="Młynar"]Una semplice ostentazione di forza non ha alcun valore.
+[Character(name="avg_4064_mlynar_1#1$1",name2="avg_npc_625_1#5$1",focus=1)]
+[name="Młynar"]Date le tradizioni di Dzwonek, ai cavalieri da guerra non servirebbe tutta questa fatica per trovare una scusa per entrare in città.
+[Character(name="avg_4064_mlynar_1#1$1",name2="avg_npc_625_1#13$1",focus=2)]
+[name="Toland"]Già: se fosse per questo, non avrebbe avuto bisogno di portarti via la spada.
+[Character(name="avg_4064_mlynar_1#1$1",name2="avg_npc_625_1#5$1",focus=2)]
+[name="Toland"]…Tra l'altro, con me ha accennato al fatto che vuole vendicare Celina.
+[Character(name="avg_4064_mlynar_1#3$1",name2="avg_npc_625_1#5$1",focus=1)]
+[name="Młynar"]…Su questo non ho bisogno di dargli spiegazioni.
+[Character(name="avg_4064_mlynar_1#3$1",name2="avg_npc_625_1#1$1",focus=2)]
+[name="Toland"]Ah, certo, non ce l'ha solo con te; ma scommetto che se ha fissato con te un orario per restituirti la spada, un motivo c'è.
+[Character(name="avg_4064_mlynar_1#1$1",name2="avg_npc_625_1#1$1",focus=1)]
+[name="Młynar"]…
+[name="Młynar"]Domani c'è una cerimonia di taglio del nastro.
+[Character(name="avg_4064_mlynar_1#1$1",name2="avg_npc_625_1#2$1",focus=2)]
+[name="Toland"]Che coincidenza, ci stavo pensando anch'io.
+[Character(name="avg_4064_mlynar_1#1$1",name2="avg_npc_625_1#13$1",focus=2)]
+[name="Toland"]O per quell'ora avrà già sbrigato tutto, così non potrai metterci le mani; oppure a quell'ora comincerà qualcosa, e lui vuole che tu intervenga.
+[Character(name="avg_4064_mlynar_1#1$1",name2="avg_npc_625_1#5$1",focus=2)]
+[name="Toland"]Nel caso peggiore, tutte e due le cose. Per esempio… farti vedere quel leithaniano morire davanti al monumento che simboleggia l'amicizia tra i due paesi.
+[Character(name="avg_4064_mlynar_1#6$1",name2="avg_npc_625_1#5$1",focus=1)]
+[name="Młynar"]Basta… non dovrebbe fare così.
+[Dialog]
+[characteraction(name="left",type="move",xpos=-50,fadetime=0.5,block=true)]
+[Character(name="avg_4064_mlynar_1#6$1",name2="avg_npc_625_1#9$1",focus=2)]
+[name="Toland"]Aspetta, dove vai?
+[Character(name="avg_4064_mlynar_1#6$1",name2="avg_npc_625_1#9$1",focus=1)]
+[name="Młynar"]Non dovrebbe lasciarsi accecare da niente, e ancor meno scegliere metodi così meschini.
+[name="Młynar"]Vado a parlargli.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="avg_npc_624_1#1$1",name2="avg_npc_627_1#1$1")]
+[Background(image="bg_coldforest",screenadapt="showall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]	
+[Character(name="avg_npc_624_1#1$1",name2="avg_npc_627_1#1$1",focus=2)]
+[name="Czcibor"]…Ah, scusami, mi sa che ti ho fatto una domanda imbarazzante.
+[Character(name="avg_npc_624_1#1$1",name2="avg_npc_627_1#3$1",focus=2)]
+[name="Czcibor"]Stavo solo pensando: se stanotte il bersaglio dell'operazione è comparso per caso nei bassifondi davvero per quelle ragioni che hai sentito, così ingenue e sognanti…
+[name="Czcibor"]Chi riesce ancora a coltivare ideali del genere, secondo me, non merita di morire, anche se in quest'epoca sono proprio loro i primi a essere divorati.
+[Character(name="avg_npc_624_1#1$1",name2="avg_npc_627_1#2$1",focus=2)]
+[name="Czcibor"]Eheh… E tu perché approvi questa operazione?
+[Character(name="avg_npc_624_1#1$1",name2="avg_npc_627_1#2$1",focus=1)]
+[name="Cavaliere da guerra"]In questa operazione, l'ordine è unito come un solo uomo.
+[name="Cavaliere da guerra"]Pensiamo tutti che quelle persone che sognano beate, avvolte nel bozzolo delle città, debbano ormai affrontare la realtà della lotta e una minaccia imminente.
+[name="Cavaliere da guerra"]Le ambizioni smisurate di Leithanien cominciano già a mostrarsi, e i loro preparativi di guerra non si sono mai fermati un istante. Visto che si preparano a strappare il velo della pace, non dobbiamo continuare a subire.
+[name="Cavaliere da guerra"]E anche ammettendo che questa vicenda non accenda il conflitto tra Kazimierz e Leithanien, la gente si ricorderà di questi giorni di angoscia.
+[name="Cavaliere da guerra"]Capirà dove sono quelli davvero in grado di proteggerla.
+[Character(name="avg_npc_624_1#1$1",name2="avg_npc_627_1#4$1",focus=2)]
+[name="Czcibor"]Ah, è quello che dicevo nel mio discorso per motivare le truppe, no?
+[Character(name="avg_npc_624_1#1$1",name2="avg_npc_627_1#4$1",focus=1)]
+[name="Cavaliere da guerra"]Ehm, mi scusi… però è davvero quello che pensano tutti.
+[name="Cavaliere da guerra"]…E se dovessi aggiungere qualcos'altro… il campo di battaglia è anche il posto dove un cavaliere può davvero compiere grandi imprese.
+[name="Cavaliere da guerra"]Siamo solo un ordine qualunque di stanza in una regione remota: niente imprese gloriose, niente lunga storia alle spalle, e anche come dimensioni siamo nella media.
+[name="Cavaliere da guerra"]Certo, la maggior parte di noi discende da vassalli o servitori di famiglie di cavalieri, senza il nobile sangue dei Pegasi né natali illustri: sarebbe stato comunque difficile entrare nei pochi ordini principali.
+[name="Cavaliere da guerra"]Ma se davvero avremo l'occasione di scendere sul campo di battaglia, dimostreremo di cosa siamo capaci. Non lasceremo che i mercanti rivendano le nostre vittorie, e non arretreremo davanti al fuoco nemico.
+[name="Cavaliere da guerra"]…Se solo tutta la gente di Kazimierz avesse ancora questa convinzione.
+[Character(name="avg_npc_624_1#1$1",name2="avg_npc_627_1#1$1",focus=2)]
+[name="Czcibor"]No, non dire così… la guerra è da sempre il dovere di noi cavalieri.
+[name="Czcibor"]Loro possono essere deboli, possono avere paura: noi combattiamo al posto loro, e facciamo sì che si fidino di noi.
+[Character(name="avg_npc_624_1#1$1",name2="avg_npc_627_1#11$1",focus=2)]
+[name="Czcibor"]Coff…
+[Character(name="avg_npc_624_1#1$1",name2="avg_npc_627_1#11$1",focus=1)]
+[name="Cavaliere da guerra"]Ehm, il vento è cambiato: vuole sedersi da questa parte? Così il fumo non le va negli occhi.
+[Character(name="avg_npc_624_1#1$1",name2="avg_npc_627_1#1$1",focus=2)]
+[name="Czcibor"]Non serve.
+[Character(name="avg_npc_624_1#1$1",name2="avg_npc_627_1#1$1",focus=1)]
+[name="Cavaliere da guerra"]…Quello che sta bruciando… sono gli appunti della capitano Celina?
+[Character(name="avg_npc_624_1#1$1",name2="avg_npc_627_1#1$1",focus=2)]
+[name="Czcibor"]Sì. Non preoccuparti: li ho letti tante di quelle volte che ormai ne ricordo più o meno tutto.
+[name="Czcibor"]È solo che negli ultimi anni al confine sono cambiate parecchie cose, e molte annotazioni non valgono più. Ho pensato di liberarmene presto, perché non diventino delle catene in futuro.
+[Character(name="avg_npc_624_1#1$1",name2="avg_npc_627_1#1$1",focus=1)]
+[name="Cavaliere da guerra"]…Ha ragione. Ci manca ancora tanto.
+[name="Cavaliere da guerra"]Lo saprà anche lei: uno dei motivi per cui gli Adeptus Sprawiedliwi ci hanno deluso è stata proprio quella lotta tra nobili.
+[name="Cavaliere da guerra"]Una disputa sulla proprietà dei terreni di un villaggio così piccolo, e la capitano ne è finita vittima.
+[Character(name="avg_npc_624_1#1$1",name2="avg_npc_627_1#1$1",focus=2)]
+[name="Czcibor"]No, in realtà la verità non ha niente a che vedere con chissà quale complicata lotta politica.
+[Character(name="avg_npc_624_1#1$1",name2="avg_npc_627_1#10$1",focus=2)]
+[name="Czcibor"]…Certo, quelli che alla fine l'hanno uccisa non li dimenticherò, proprio come voi.
+[Character(name="avg_npc_624_1#1$1",name2="avg_npc_627_1#6$1",focus=2)]
+[name="Czcibor"]Quella gente ha solo aspettato tanti anni, finché non è arrivata l'occasione di vendicarsi di noi.
+[name="Czcibor"]Prima di entrare tra i cavalieri da guerra, ci eravamo inimicati parecchi pezzi grossi. Per avvertirmi di non fare passi avventati… gliel'hanno fatta pagare con la vita.
+[Character(name="avg_npc_624_1#1$1",name2="avg_npc_627_1#6$1",focus=1)]
+[name="Cavaliere da guerra"]Mi scusi, non volevo impicciarmi…
+[Character(name="avg_npc_624_1#1$1",name2="avg_npc_627_1#10$1",focus=2)]
+[name="Czcibor"]È una cosa di cui si dovrebbe parlare apertamente, a testa alta.
+[Character(name="avg_npc_624_1#1$1",name2="avg_npc_627_1#1$1",focus=2)]
+[name="Czcibor"]Volevamo solo aiutare chi non aveva da mangiare sotto il peso delle tasse, chi si era visto spianare la casa dalle colonne di mezzi edili della Camera di Commercio Generale…
+[Character(name="avg_npc_624_1#1$1",name2="avg_npc_627_1#1$1",focus=2)]
+[name="Czcibor"]Rattristarsi per la sorte di quelle persone è solo umano.
+[Character(name="avg_npc_624_1#1$1",name2="avg_npc_627_1#10$1",focus=2)]
+[name="Czcibor"]Non abbiamo fatto nulla di disonorevole. Sono stati i grandi nobili e i mercanti a costringere la stampa al silenzio insieme a loro, per cercare di coprire una montagna di crimini.
+[name="Czcibor"]Io credo che, almeno tra cavalieri, un silenzio del genere non dovrebbe esistere…
+[Character(name="avg_npc_624_1#1$1",name2="avg_npc_627_1#1$1",focus=2)]
+[name="Czcibor"]Un cavaliere non deve piegare la testa davanti ai potenti, ma davanti alla sofferenza altrui vale la pena di inginocchiarsi.
+[Character(name="avg_npc_624_1#1$1",name2="avg_npc_627_1#1$1",focus=1)]
+[name="Cavaliere da guerra"]…Se in futuro ne avrò l'occasione, cercherò di metterlo in pratica.
+[Character(name="avg_npc_624_1#1$1",name2="avg_npc_627_1#1$1",focus=2)]
+[name="Czcibor"]Nella Kazimierz di oggi, per ora, è ancora molto difficile.
+[Character(name="avg_npc_624_1#1$1",name2="avg_npc_627_1#10$1",focus=2)]
+[name="Czcibor"]La maggior parte di chi cerca qui i propri ideali finisce per scoprire di non avere davanti una strada piana e spianata, ma di reggersi a malapena, tremando, sull'orlo di un precipizio.
+[Character(name="avg_npc_624_1#1$1",name2="avg_npc_627_1#1$1",focus=2)]
+[name="Czcibor"]E di chi si getta nell'abisso pronto a morire, non senti nemmeno l'eco.
+[name="Czcibor"]…Per questo cerco di scuotere la terra con il tuono della guerra, nella speranza di aprire una strada in mezzo alla disperazione.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="avg_4064_mlynar_1#6$1",name2="avg_npc_625_1#9$1")]
+[Background(image="31_g5_mini12_village_n",screenadapt="showall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="avg_4064_mlynar_1#6$1",name2="avg_npc_625_1#9$1",focus=2)]
+[name="Toland"]Andare da lui? E dove pensi di trovarlo? All'accampamento dei cavalieri da guerra?
+[Character(name="avg_4064_mlynar_1#1$1",name2="avg_npc_625_1#9$1",focus=1)]
+[name="Młynar"]E dove, se no?
+[Character(name="avg_4064_mlynar_1#1$1",name2="avg_npc_625_1#5$1",focus=2)]
+[name="Toland"]Gli ho già scritto: se c'era qualcosa da dirgli, gliel'ho detto. Solo che, a questo punto, se riusciremo ancora a convincerlo a tornare indietro, proprio non lo so.
+[Character(name="avg_4064_mlynar_1#3$1",name2="avg_npc_625_1#5$1",focus=1)]
+[name="Młynar"]…Qui non c'è spazio per stare a guardare come va a finire, Toland.
+[Character(name="avg_4064_mlynar_1#3$1",name2="avg_npc_625_1#5$1",focus=1)]
+[name="Młynar"]Non posso stare a guardare mentre punta tutte le sue speranze sulla guerra. Che differenza ci sarebbe con l'ammettere la propria sconfitta?
+[Character(name="avg_4064_mlynar_1#3$1",name2="avg_npc_625_1#5$1",focus=2)]
+[name="Toland"]…Già. È proprio quando si è delusi fino in fondo che si pensa alla via d'uscita più estrema. Ed è perché lo capiamo che siamo così arrabbiati.
+[name="Toland"]Non con lui… con questa Kazimierz che ci ha messi tutti con le spalle al muro.
+[name="Toland"]Ma anche se volessi davvero metterti contro un ordine intero, e ne avessi pure le capacità… è proprio per un caso del genere che ti ha preso la spada.
+[Character(name="avg_4064_mlynar_1#4$1",name2="avg_npc_625_1#5$1",focus=1)]
+[name="Młynar"]E io dovrei rinunciare a fermarlo?
+[Character(name="avg_4064_mlynar_1#4$1",name2="avg_npc_625_1#5$1",focus=2)]
+[name="Toland"]—Perché un tempo i cacciatori erano disposti a seguirti?
+[Character(name="avg_4064_mlynar_1#1$1",name2="avg_npc_625_1#5$1",focus=1)]
+[name="Młynar"]…
+[Character(name="avg_4064_mlynar_1#3$1",name2="avg_npc_625_1#5$1",focus=1)]
+[name="Młynar"]Non c'è bisogno che tu ti metta contro i cavalieri da guerra.
+[Character(name="avg_4064_mlynar_1#3$1",name2="avg_npc_625_1#1$1",focus=2)]
+[name="Toland"]E non c'è bisogno che tu agisca così d'impulso.
+[Character(name="avg_4064_mlynar_1#3$1",name2="avg_npc_625_1#1$1",focus=2)]
+[name="Toland"]Certo, lo so cosa ti preoccupa.
+[name="Toland"]Alcuni dei nostri cacciatori sono ancora nelle mani dei cavalieri, e certe cose sono più difficili da fare. E in uno scontro frontale con i cavalieri da guerra non avremmo molte possibilità.
+[Character(name="avg_4064_mlynar_1#3$1",name2="avg_npc_625_1#13$1",focus=2)]
+[name="Toland"]Ma che Czcibor abbia fatto di testa sua è già abbastanza triste. Posso almeno sperare che voi signori cavalieri non siate tutti della stessa risma?
+[Character(name="avg_4064_mlynar_1#3$1",name2="avg_npc_625_1#13$1",focus=1)]
+[name="Młynar"]…
+[Dialog]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Character]
+[Delay(time=0.51)]
+[Background(image="31_g3_mini12_farmland",screenadapt="showall")]
+[CameraEffect(effect="Grayscale", amount=0.8, keep=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+Non mi piace il modo di pensare di mio padre. Chi ha deciso di essere lui il contadino, e gli altri i raccolti da coltivare?
+Chi ha deciso di poter rivoltare i raccolti nella terra, perché quel suolo diventi più fertile?
+…No, non lo scriverò nella risposta. Un cavaliere non dovrebbe continuare a dubitare senza trovare una risposta in cui credere fermamente.
+Ma la voce di questi dubbi la ricorderò sempre.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Delay(time=0.51)]
+[CameraEffect(effect="Grayscale", fadetime=0, amount=0, block=true)]
+[Background(image="31_g5_mini12_village_n",screenadapt="showall")]
+[Character(name="avg_4064_mlynar_1#3$1",name2="avg_npc_625_1#13$1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Delay(time=0.51)]
+[Character(name="avg_4064_mlynar_1#3$1",name2="avg_npc_625_1#1$1",focus=2)]
+[name="Toland"]…Tranquillo: se adesso vuoi ancora andare a fare due chiacchiere con quel tizio, non ti fermerò più; al massimo sospirerò su quanto ci siamo allontanati.
+[Character(name="avg_4064_mlynar_1#3$1",name2="avg_npc_625_1#5$1",focus=2)]
+[name="Toland"]Solo, pensaci bene.
+[Character(name="avg_npc_008")]
+[name="Cacciatore di taglie"]Capo.
+[Character(name="avg_npc_625_1#5$1")]
+[name="Toland"]Novità urgenti?
+[Character(name="avg_npc_008",name2="avg_npc_625_1#5$1",focus=1)]
+[name="Cacciatore di taglie"]Sì. Quel nobile di Leithanien è partito di nascosto con la sua guardia del corpo.
+[Character(name="avg_npc_008",name2="avg_npc_625_1#9$1",focus=2)]
+[name="Toland"]Adesso?
+[Character(name="avg_4064_mlynar_1#1$1")]
+[name="Młynar"]Vogliono scappare da Kazimierz proprio adesso?… Illusi.
+[name="Młynar"]I cavalieri da guerra non si lasceranno sfuggire i loro spostamenti.
+[Character(name="avg_npc_625_1#7$1")]
+[name="Toland"]Eh, a quanto pare non abbiamo molto tempo per discuterne.
+[name="Toland"]In realtà ero venuto qui anche per incontrare dei nuovi soci con cui ho appena preso contatto, quindi prima che succeda qualcosa devo almeno avvisarli. Lasciarli morire in questo casino non mi conviene proprio.
+[Character(name="avg_4064_mlynar_1#3$1",name2="avg_npc_625_1#7$1",focus=1)]
+[name="Młynar"]…
+[Character(name="avg_4064_mlynar_1#1$1",name2="avg_npc_625_1#7$1",focus=1)]
+[name="Młynar"]Toland, ho un lavoro per te.
+[Character(name="avg_4064_mlynar_1#1$1",name2="avg_npc_625_1#7$1",focus=1)]
+[name="Młynar"]Proteggi quel leithaniano…
+[Character(name="avg_4064_mlynar_1#1$1",name2="avg_npc_625_1#1$1",focus=2)]
+[name="Toland"]…Ci sto.
+[Character(name="avg_4064_mlynar_1#1$1",name2="avg_npc_625_1#2$1",focus=2)]
+[name="Toland"]Con qualunque metodo, basta impedire ai cavalieri da guerra di agire subito, giusto?
+[name="Toland"]Allora come al solito: faccio le cose a modo mio.
+[Character(name="avg_4064_mlynar_1#1$1",name2="avg_npc_625_1#1$1",focus=2)]
+[name="Toland"]E tu?
+[Character(name="avg_4064_mlynar_1#1$1",name2="avg_npc_625_1#1$1",focus=1)]
+[name="Młynar"]Io andrò comunque da Czcibor.
+[Character(name="avg_4064_mlynar_1#1$1",name2="avg_npc_625_1#2$1",focus=2)]
+[name="Toland"]Ah.
+[name="Toland"]Ogni volta che hai creduto giusta una cosa, non ti sei mai voltato indietro, e tanto meno ti sei chiesto se ne valesse la pena.
+[Character(name="avg_4064_mlynar_1#1$1",name2="avg_npc_625_1#5$1",focus=2)]
+[name="Toland"]Allora… un'ultima domanda.
+[name="Toland"]—Non avrai davvero intenzione di andare solo a parlargli, vero?
+[Character(name="avg_4064_mlynar_1#3$1",name2="avg_npc_625_1#5$1",focus=1)]
+[name="Młynar"]…
+[Dialog]
+[Delay(time=0.51)]
+[Character(name="avg_4064_mlynar_1#1$1",name2="avg_npc_625_1#5$1",focus=1)]
+[Delay(time=1)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Character]
+[Image(image="31_mini12_i5",xScale=1.2,yScale=1.2, fadetime=0)]
+[ImageTween(xFrom=-30, xTo=30,duration=50,xScaleFrom=1.2, yScaleFrom=1.2, xScaleTo=0.85, yScaleTo=0.85, block=false)]
+[Blocker(a=0, fadetime=1, block=true)]
+[Delay(time=1)]
+Il freddo portato dal vento notturno fa rabbrividire; nel buio pesto si sente solo il rumore del fiume che scorre impetuoso.
+Dall'altra parte della valle, le fabbriche si ergono silenziose, e le luci ne rischiarano gli enormi corpi d'acciaio.
+Dai tempi in cui la gente credeva ancora di poter riacciuffare il sole al tramonto, i tempi in cui il sangue e il fuoco scaldavano entrambi, sotto i loro piedi si era snodata una lunga strada.
+Ma ora non resta loro nemmeno un istante per voltarsi a ricordare.
+Davanti a un passato ormai irriconoscibile, la nostalgia e la rabbia non fanno nemmeno in tempo ad affiorare.
+Młynar gli tende la mano.
+“—Dammi una spada.”
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=1)]
+[Image]
+[Character(name="avg_npc_624_1#1$1",name2="avg_npc_627_1#1$1")]
+[Background(image="bg_coldforest",screenadapt="showall")]
+[Delay(time=1)]
+[playMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]	
+[Character(name="avg_npc_624_1#1$1",name2="avg_npc_627_1#1$1",focus=1)]
+[name="Cavaliere da guerra"]Sì, il bersaglio si trova sulla superstrada diretta all'uscita della città mobile.
+[Character(name="avg_npc_624_1#1$1",name2="avg_npc_627_1#1$1",focus=2)]
+[name="Czcibor"]È così codardo da fregarsene perfino della cerimonia di domani… Già questo basterà a gettare un'ombra sui rapporti diplomatici tra le due parti.
+[Character(name="avg_npc_624_1#1$1",name2="avg_npc_627_1#1$1",focus=1)]
+[name="Cavaliere da guerra"]Dobbiamo prendere il controllo degli accessi alla città e impedire al bersaglio di andarsene?
+[Character(name="avg_npc_624_1#1$1",name2="avg_npc_627_1#1$1",focus=2)]
+[name="Czcibor"]…
+[Character(name="avg_npc_624_1#1$1",name2="avg_npc_627_1#15$1",focus=2)]
+[name="Czcibor"]C'è qualcun altro che sorveglia il bersaglio?
+[Character(name="avg_npc_624_1#1$1",name2="avg_npc_627_1#15$1",focus=1)]
+[name="Cavaliere da guerra"]…Qui intorno ci sono solo due vagabondi che dormono sulle panchine della strada. 
+[Character(name="avg_npc_624_1#1$1",name2="avg_npc_627_1#1$1",focus=2)]
+[name="Czcibor"]Per prima cosa, con la scusa di un controllo di sicurezza, prendete il controllo dell'uscita per i visitatori.
+[Character(name="avg_npc_624_1#1$1",name2="avg_npc_627_1#1$1",focus=1)]
+[name="Cavaliere da guerra"]Agli ordini.
+[Dialog]
+[delay(time=0.51)]
+[PlaySound(key="$d_gen_transmissionget", volume=1)]
+[stopmusic(fadetime=1)]
+[delay(time=1)]
+[name="Cavaliere da guerra"]…Mi scusi, attenda un momento.
+[name="Cavaliere da guerra"]Una staffetta ha portato un ordine urgente.
+[Character(name="avg_npc_624_1#1$1",name2="avg_npc_627_1#1$1",focus=2)]
+[name="Czcibor"]…
+[Character(name="avg_npc_624_1#1$1",name2="avg_npc_627_1#1$1",focus=1)]
+[name="Cavaliere da guerra"]È… un ordine di trasferimento firmato di persona dalla Gran Cavaliere.
+[name="Cavaliere da guerra"]Chiede che l'intero ordine lasci immediatamente Dzwonek e si presenti al Territorio dei Gran Cavalieri.
+[Dialog]
+[stopmusic(fadetime=3)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=3, block=true)]
+[Character]
+[Image]

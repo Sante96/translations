@@ -1,0 +1,465 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_sportsbar",screenadapt="showall")]
+[Delay(time=1)]
+[playMusic(intro="$path_intro", key="$path_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[Character(name="avg_npc_107", name2="avg_npc_101", fadetime=1)]
+[Delay(time=1.2)]
+[Character(name="avg_npc_107", name2="avg_npc_101#4",focus=2)]
+[name="Vecchio artigiano"]Ehi, Marcin, com'è che ultimamente qui da te c'è un tale mortorio?
+[Character(name="avg_npc_107", name2="avg_npc_101#4",focus=1)]
+[name="Marcin"]Dici? Forse è perché Maria non c'è, e vi manca qualcuno con cui fare due chiacchiere.
+[Character(name="avg_npc_107", name2="avg_npc_101#4",focus=2)]
+[name="Vecchio artigiano"]A pensarci bene, sarà proprio così.
+[name="Vecchio artigiano"]Del resto ha l'età giusta per andare a vedere il mondo. Solo che chissà quando le tornerà in mente di rifarsi viva a Kazimierz.
+[Character(name="avg_npc_120#4")]
+[name="Vecchio cavaliere"]E tu, vecchio rudere, vedi di prepararti per bene: quando torna, la bottega dovrai passarla a lei.
+[Dialog]
+[character]
+[PlaySound(key="$dooropenquite", volume=1)]
+[Delay(time=0.7)]
+[Character(name="avg_npc_107")]
+[name="Marcin"]—Oh, ma guarda, una cliente che non si vedeva da un pezzo.
+[Dialog]
+[Character]
+[playsound(key="$d_gen_walk_n")]
+[character(name="avg_1014_nearl2_1#6$1",fadetime=1.5)]
+[delay(time=2)]
+[character(name="avg_1014_nearl2_1#6$1")]
+[name="Margaret"]Buon pomeriggio a tutti.
+[Character(name="avg_npc_101",name2="avg_1014_nearl2_1#6$1",focus=1)]
+[name="Vecchio artigiano"]A quanto pare il nostro Cavaliere Radioso può finalmente tirare un po' il fiato?
+[Character(name="avg_npc_101",name2="avg_1014_nearl2_1#6$1",focus=2)]
+[name="Margaret"]Le cose stanno pian piano andando per il verso giusto, e anche con le scartoffie comincio a cavarmela un po' meglio.
+[Character(name="avg_npc_120#3",name2="avg_1014_nearl2_1#6$1",focus=1)]
+[name="Vecchio cavaliere"]Te l'ho sempre detto, di non caricarti tutto sulle spalle. Senza Zofia e Maria, come pensi di farcela?
+[Character(name="avg_npc_120#3",name2="avg_1014_nearl2_1#6$1",focus=2)]
+[name="Margaret"]Sì, grazie del pensiero… È vero che ci sono ancora tante cose a cui non riesco a stare dietro. Posso solo fare del mio meglio.
+[Character(name="avg_npc_120#3",name2="avg_1014_nearl2_1#1$1",focus=2)]
+[name="Margaret"]Forse perché sono stata lontana da Kazimierz troppo a lungo, o forse perché le regole di questa città le ho sempre guardate dall'alto in basso…
+[name="Margaret"]Solo adesso che devo conviverci a lungo mi accorgo di quanto poco le conosca.
+[Character(name="avg_npc_120#3",name2="avg_1014_nearl2_1#2$1",focus=2)]
+[name="Margaret"]…A volte ho persino l'impressione che i miei ricordi di Kazimierz, prima dell'esilio, siano soltanto il paesaggio che vedevo mentre il nonno mi teneva per mano lungo una strada sicura.
+[Character(name="avg_npc_120#3",name2="avg_1014_nearl2_1#1$1",focus=2)]
+[name="Margaret"]Vorrei chiedervi di nuovo cos'è successo negli anni in cui sono stata via.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=1)]
+[Character(name="char_empty", name2="avg_npc_625_1#1$1")]
+[Background(image="31_g4_mini12_village",screenadapt="showall")]
+[Delay(time=1)]
+[playMusic(intro="$drift_intro", key="$drift_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]	
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[characteraction(name="left", type="move", xpos=-100, fadetime=0.3, block=true)]
+[delay(time=0.51)]
+[characteraction(name="left", type="move", xpos=100, fadetime=1.5, block=false)]
+[Character(name="avg_4064_mlynar_1#3$2", name2="avg_npc_625_1#1$1",fadetime=1)]
+[delay(time=1.5)]
+[Character(name="avg_4064_mlynar_1#3$2", name2="avg_npc_625_1#13$1",focus=2)]
+[name="Toland"]Ehi, che coincidenza: ci si incontra di nuovo per caso, Eccellenza Młynar.
+[Character(name="avg_4064_mlynar_1#3$2", name2="avg_npc_625_1#1$1",focus=2)]
+[name="Toland"]Affidare un incarico ai cacciatori di taglie e poi sparire nel nulla… così si finisce dritti sulla lista nera dei clienti, sai.
+[Character(name="avg_4064_mlynar_1#1$2", name2="avg_npc_625_1#1$1",focus=1)]
+[name="Młynar"]…Che cosa vuoi?
+[Character(name="avg_4064_mlynar_1#1$2", name2="avg_npc_625_1#1$1",focus=2)]
+[name="Toland"]Io? Sono solo venuto a dare un'occhiata al villaggio. In fondo, sono stati proprio i suoi abitanti a scriverci per chiedere aiuto.
+[name="Toland"]Oggi doveva essere il giorno in cui l'impresa edile arrivava ad aprire il cantiere, ma pare che la Gale Industries sia finita sotto inchiesta, e la vendita dei terreni è saltata.
+[Character(name="avg_4064_mlynar_1#3$2", name2="avg_npc_625_1#1$1",focus=1)]
+[name="Młynar"]…Ho letto i giornali.
+[Character(name="avg_4064_mlynar_1#3$2", name2="avg_npc_625_1#1$1",focus=2)]
+[name="Toland"]Oh, allora avrai letto anche che… l'inchiesta si è trascinata dietro parecchie aziende e vecchie famiglie nobili, e che il Consiglio Nazionale ha persino riaperto un altro caso di qualche anno fa, giusto?
+[Character(name="avg_4064_mlynar_1#3$2", name2="avg_npc_625_1#2$1",focus=2)]
+[name="Toland"]Certo, i condannati di allora non si trovano più, e tra il pubblico non sono rimasti in molti a ricordare com'era andata.
+[name="Toland"]Ma tu te lo ricordi di sicuro.
+[Character(name="avg_4064_mlynar_1#1$2", name2="avg_npc_625_1#2$1",focus=1)]
+[name="Młynar"]Visto che quelle persone non ci sono più, dovrei forse rallegrarmene?
+[Character(name="avg_4064_mlynar_1#1$2", name2="avg_npc_625_1#13$1",focus=2)]
+[name="Toland"]Già. Il nostro nobile signor cavaliere non riterrà certo quei tizi degni della parola “vendetta”.
+[Character(name="avg_4064_mlynar_1#1$2", name2="avg_npc_625_1#13$1",focus=2)]
+[name="Toland"]Quanto a noi, umili cacciatori di taglie, abbiamo solo aiutato certe prove raccolte da qualcuno a finire nelle mani di qualcun altro: niente che meriti l'attenzione di Vossignoria.
+[Character(name="avg_4064_mlynar_1#1$2", name2="avg_npc_625_1#5$1",focus=2)]
+[name="Toland"]Solo che ormai è andato tutto in porto, e le acque si sono calmate… In nome della nostra vecchia amicizia, qualche domanda potrò pur fartela, no?
+[Character(name="avg_4064_mlynar_1#5$2", name2="avg_npc_625_1#5$1",focus=1)]
+[name="Młynar"]Se si tratta di Czcibor, non ho niente da dire.
+[Character(name="avg_4064_mlynar_1#5$2", name2="avg_npc_625_1#5$1",focus=2)]
+[name="Toland"]Mh… Lo so che a tutti e due serve un po' di tempo per stare in pace. Se tu non avessi ancora deciso niente, non sarei venuto a cercarti.
+[name="Toland"]Ma come ho fatto a trovarti, dovresti immaginarlo.
+[Character(name="avg_4064_mlynar_1#5$2", name2="avg_npc_625_1#5$1",focus=1)]
+[name="Młynar"]…Ho solo detto che non c'è niente da dire.
+[Character(name="avg_4064_mlynar_1#1$2", name2="avg_npc_625_1#5$1",focus=1)]
+[name="Młynar"]Se sei davvero così curioso… un uomo ostinato nel suo errore, che blaterava di un ideale cavalleresco irrealizzabile: ecco l'ultima cosa che ha fatto.
+[Character(name="avg_4064_mlynar_1#5$2", name2="avg_npc_625_1#5$1",focus=1)]
+[name="Młynar"]Se vuoi piangerlo, fa' pure.
+[Character(name="avg_4064_mlynar_1#5$2", name2="avg_npc_625_1#13$1",focus=2)]
+[name="Toland"]Ah, detto così… sembra che quell'ultima conversazione sia stata piuttosto crudele.
+[Character(name="avg_4064_mlynar_1#5$2", name2="avg_npc_625_1#1$1",focus=2)]
+[name="Toland"]Però, visto che l'hai tirato in ballo, parlarne un po' non è una cattiva idea.
+[Character(name="avg_4064_mlynar_1#5$2", name2="avg_npc_625_1#1$1",focus=2)]
+[name="Toland"]Mi ricordo una volta in cui mi sono imbattuto nel nostro medico autodidatta proprio mentre raccoglieva un'arma per dare il colpo di grazia a un fratello d'armi gravemente ferito, steso sul campo di battaglia.
+[name="Toland"]Non so cosa si fossero detti. Ho visto solo che il medico era tutto schizzato di sangue e aveva un'aria impacciata, e ho pensato che fosse sconvolto dal dolore.
+[Character(name="avg_4064_mlynar_1#5$2", name2="avg_npc_625_1#13$1",focus=2)]
+[name="Toland"]E invece sai cosa mi ha risposto?
+[Character(name="avg_4064_mlynar_1#1$2", name2="avg_npc_625_1#13$1",focus=1)]
+[name="Młynar"]…
+[Character(name="avg_4064_mlynar_1#1$2", name2="avg_npc_625_1#5$1",focus=2)]
+[name="Toland"]Ha detto che il sangue era troppo caldo.
+[Character(name="avg_4064_mlynar_1#1$2", name2="avg_npc_625_1#11$1",focus=2)]
+[name="Toland"]Morire quando credi che tutto sia pieno di speranza, quando i tuoi ideali stanno per realizzarsi… chissà, forse è una fortuna.
+[Character(name="avg_4064_mlynar_1#1$2", name2="avg_npc_625_1#7$1",focus=2)]
+[name="Toland"]Peccato che, arrivati a questo punto, parlare di ideali non aiuti granché a morire in pace. Semmai, può far sentire scottato chi ti sta intorno.
+[Character(name="avg_4064_mlynar_1#5$2", name2="avg_npc_625_1#7$1",focus=1)]
+[name="Młynar"]Scottato? …Con l'ideale distorto che ha scelto tra l'amarezza e la rabbia, una fine misera non merita compassione.
+[name="Młynar"]I suoi dubbi non erano più di quelli che mi sono posto io in tutti questi anni.
+[Character(name="avg_4064_mlynar_1#1$2", name2="avg_npc_625_1#7$1",focus=1)]
+[name="Młynar"]Se speri di scoprire… che avesse qualche ragione segreta, o qualche grande ambizione, per arrivare a mezzi così estremi, temo che resterai deluso.
+[Character(name="avg_4064_mlynar_1#1$2", name2="avg_npc_625_1#12$1",focus=2)]
+[name="Toland"]Davvero? …Che peccato.
+[Character(name="avg_4064_mlynar_1#1$2", name2="avg_npc_625_1#12$1",focus=1)]
+[name="Młynar"]Ne hai forse visti pochi, di uomini che sbagliano strada?
+[Character(name="avg_4064_mlynar_1#1$2", name2="avg_npc_625_1#13$1",focus=2)]
+[name="Toland"]Qualche anno fa, da queste parti, abbiamo avuto una scaramuccia con un'altra banda di cacciatori, e lui ci ha dato una mano. Anche se, a essere precisi, ha messo in fuga tutte e due le parti.
+[Character(name="avg_4064_mlynar_1#1$2", name2="avg_npc_625_1#2$1",focus=2)]
+[name="Toland"]Un cavaliere da guerra che ogni tanto se ne va di pattuglia di sua iniziativa… curioso, no? Di certo meglio di certi signorini nobili che fanno gli impiegati nel Territorio dei Gran Cavalieri.
+[Character(name="avg_4064_mlynar_1#3$2", name2="avg_npc_625_1#2$1",focus=1)]
+[name="Młynar"]Non è il momento per i tuoi scherzi, Toland.
+[Character(name="avg_4064_mlynar_1#3$2", name2="avg_npc_625_1#1$1",focus=2)]
+[name="Toland"]Ah, non ti arrabbiare…
+[name="Toland"]Ho anche sentito che, quando tutto il complotto è andato in fumo, alcuni operai infetti sono stati protetti in segreto, perché non diventassero vittime degli strascichi della lotta politica.
+[Character(name="avg_4064_mlynar_1#3$2", name2="avg_npc_625_1#13$1",focus=2)]
+[name="Toland"]—E così, seguendo le loro tracce, sono arrivato fin qui.
+[Character(name="avg_4064_mlynar_1#3$2", name2="avg_npc_625_1#5$1",focus=2)]
+[name="Toland"]Młynar, adesso tu cosa ne pensi?
+[name="Toland"]Sono passati tanti anni.
+[Dialog]
+[Character(name="avg_4064_mlynar_1#3$2", name2="avg_npc_625_1#5$1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.3, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Subtitle(text="Un cavaliere non dovrebbe limitarsi a dubitare. Dovrebbe avere una risposta in cui crede fermamente.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[subtitle]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[delay(time=0.51)]
+[Character(name="avg_4064_mlynar_1#1$2", name2="avg_npc_625_1#5$1",focus=1)]
+[name="Młynar"]…Una risposta non l'ho mai avuta.
+[Character(name="avg_4064_mlynar_1#5$2", name2="avg_npc_625_1#5$1",focus=1)]
+[name="Młynar"]E Kazimierz non ha bisogno che gliela dia io.
+[Character(name="avg_4064_mlynar_1#5$2", name2="avg_npc_625_1#5$1",focus=2)]
+[name="Toland"]…
+[Character(name="avg_4064_mlynar_1#1$2", name2="avg_npc_625_1#5$1",focus=1)]
+[name="Młynar"]Sono solo un uomo qualunque. Perché insistere a chiederlo a me?
+[Character(name="avg_4064_mlynar_1#1$2", name2="avg_npc_625_1#8$1",focus=2)]
+[name="Toland"]Allora dovresti pur avere qualche idea… a parte tornare a chiuderti nel Territorio dei Gran Cavalieri.
+[name="Toland"]Non puoi fare tutto questo perché ti dai tutta la colpa della morte di quel tizio, e tanto meno per espiarla.
+[character]
+[name="Barista premuroso"]—Scusate, siete turisti?
+[name="Barista premuroso"]La nostra birra è famosa, sapete? Ne volete due boccali? Potete berla anche qui fuori, se volete.
+[Character(name="avg_4064_mlynar_1#1$2", name2="avg_npc_625_1#3$1",focus=2)]
+[name="Toland"]No, grazie, fa troppo freddo.
+[Dialog]
+[character]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[Delay(time=2)]	
+[Character(name="avg_4064_mlynar_1#1$2", name2="avg_npc_625_1#2$1",focus=2)]
+[name="Toland"]…Eh, peccato. È che bere da soli è una noia mortale, altrimenti mi sarebbe proprio piaciuto tirarmi un po' su.
+[name="Toland"]Se quel Czcibor fosse rimasto buono ancora qualche giorno, la nostra rimpatriata tra vecchie conoscenze sarebbe stata un po' più allegra.
+[Character(name="avg_4064_mlynar_1#1$2", name2="avg_npc_625_1#11$1",focus=2)]
+[name="Toland"]E così tu saresti potuto restare lucido, a guardare con le mani in mano, e nessuno te ne avrebbe fatto una colpa.
+[Character(name="avg_4064_mlynar_1#1$2", name2="avg_npc_625_1#11$1",focus=1)]
+[name="Młynar"]…Non ho mai detto che sarei rimasto a guardare, Toland.
+[Character(name="avg_4064_mlynar_1#5$2", name2="avg_npc_625_1#11$1",focus=1)]
+[name="Młynar"]Solo che sono stato io a negare l'ideale di quel cavaliere. L'ho ascoltato fino alla fine…
+[name="Młynar"]…e l'ho ucciso.
+[Character(name="avg_4064_mlynar_1#5$2", name2="avg_npc_625_1#12$1",focus=2)]
+[name="Toland"]…
+[Character(name="avg_4064_mlynar_1#5$2", name2="avg_npc_625_1#12$1",focus=1)]
+[name="Młynar"]Ma io… rispetto anche la sua vita. Anche solo per la sua ultima domanda, devo dare una risposta.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=1)]
+[Character(name="avg_npc_120",name2="avg_1014_nearl2_1#1$1")]
+[Background(image="bg_sportsbar",screenadapt="showall")]
+[Delay(time=1)]
+[playMusic(intro="$path_intro", key="$path_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="avg_npc_120",name2="avg_1014_nearl2_1#1$1",focus=2)]
+[name="Margaret"]A dire il vero, stamattina sono andata alla tomba del nonno.
+[Character(name="avg_npc_120",name2="avg_1014_nearl2_1#2$1",focus=2)]
+[name="Margaret"]Lì davanti ho pensato a tante cose… ai rimpianti del passato, e a certe faccende del presente.
+[name="Margaret"]Vorrei tanto poter parlare ancora con lui, raccontargli tutto questo, chiedergli consiglio, ma tutto ciò che ho potuto fare è stato dirgli addio, con tanto, tanto ritardo.
+[Character(name="avg_npc_120",name2="avg_1014_nearl2_1#1$1",focus=2)]
+[name="Margaret"]…Solo ieri notte, quando ho finito di lavorare e ho posato la penna con cautela, ho sentito all'improvviso, con chiarezza, che se n'era andato: non c'era più bisogno di abbassare la voce per non disturbarlo.
+[Character(name="avg_npc_120#3",name2="avg_1014_nearl2_1#1$1",focus=1)]
+[name="Vecchio cavaliere"]Ehi, non fartene una colpa, Margaret.
+[name="Vecchio cavaliere"]Lo sappiamo tutti che allora non potevi tornare, e che non dovevi.
+[Character(name="avg_npc_120#3",name2="avg_1014_nearl2_1#2$1",focus=2)]
+[name="Margaret"]Eppure mi sento ancora in colpa per non essere rimasta più vicina al nonno. E mi dispiace di non aver potuto ascoltare le sue ultime volontà.
+[Character(name="avg_npc_120#3",name2="avg_1014_nearl2_1#1$1",focus=2)]
+[name="Margaret"]…Maria mi ha detto che, quando il nonno era in fin di vita, ha mandato un messaggero a cercarmi. È vero?
+[Character(name="avg_npc_101#4",name2="avg_1014_nearl2_1#1$1",focus=1)]
+[name="Vecchio artigiano"]Eh, sì, è andata così.
+[Character(name="avg_npc_101",name2="avg_1014_nearl2_1#1$1",focus=1)]
+[name="Vecchio artigiano"]Però Kirill, quando ha saputo che il messaggero non era riuscito a trovarti, ne è stato perfino sollevato. Del resto, se non ti trova nemmeno un messaggero, figurarsi quei sicari.
+[name="Vecchio artigiano"]Ce l'ha detto lui stesso… piuttosto che vederli tornare nella Kazimierz di oggi, preferiva che i ragazzi Nearl crescessero altrove.
+[name="Vecchio artigiano"]Se potesse vederti adesso, di sicuro sarebbe soddisfatto.
+[Character(name="avg_npc_101",name2="avg_1014_nearl2_1#2$1",focus=2)]
+[name="Margaret"]Grazie…
+[Character(name="avg_npc_101",name2="avg_1014_nearl2_1#1$1",focus=2)]
+[name="Margaret"]E… dopo la morte del nonno, in famiglia come andavano le cose?
+[Character(name="avg_npc_107#2",name2="avg_npc_120",focus=1)]
+[name="Marcin"]Che qualcuno tenesse d'occhio i Nearl, questo è vero… Basti dire che la messaggera mandata a cercarti è tornata con una ferita di freccia. È rimasta nascosta qui per un po', prima di ripartire.
+[Character(name="avg_npc_107#2",name2="avg_npc_120",focus=2)]
+[name="Vecchio cavaliere"]Puah, quelli hanno il fegato solo di colpire un messaggero di nascosto… Se qualcuno osasse davvero attaccare i Nearl alla luce del sole, credi che staremmo a guardare con le mani in mano?
+[Character(name="avg_1014_nearl2_1#1$1")]
+[name="Margaret"]…Capisco.
+[Character(name="avg_1014_nearl2_1#2$1")]
+[name="Margaret"]Avrei dovuto rendermi conto prima che cose del genere succedono di continuo. Solo che, un tempo, era la fama del nonno a proteggere la famiglia dagli attacchi, aperti o nascosti.
+[Character(name="avg_1014_nearl2_1#2$1")]
+[name="Margaret"]A dire il vero, di recente ho ricevuto anch'io delle minacce.
+[Character(name="avg_npc_120#2")]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Vecchio cavaliere"]Chi ha osato prendersela con te?!
+[Character(name="avg_1014_nearl2_1#1$1")]
+[name="Margaret"]No, l'ho saputo anch'io solo dopo. Non hanno ferito me, ma una persona con cui ho stretto amicizia da poco a un'iniziativa di beneficenza: insegna in una scuola media, una persona qualunque.
+[Character(name="avg_1014_nearl2_1#2$1")]
+[name="Margaret"]I miei discorsi hanno irritato alcuni membri della Camera di Commercio Generale, che mi hanno spedito una lettera anonima per avvertirmi di badare a come parlo.
+[Character(name="avg_1014_nearl2_1#1$1")]
+[name="Margaret"]Ma in realtà lo so: non è questione di un discorso o di una frase. Molto più probabilmente, cercavano solo un pretesto.
+[name="Margaret"]Forse attacchi del genere si ripeteranno ancora e ancora, finché non mi farò piccola e smetterò di essere una spina nel loro fianco.
+[name="Margaret"]Naturalmente continuerò a combattere contro tutto questo, e farò il possibile per proteggere gli altri. Solo che mi sembrava giusto dirvelo.
+[Character(name="avg_1014_nearl2_1#6$1")]
+[name="Margaret"]Proprio come per tutto il Major: se ne sono uscita sana e salva, è grazie all'aiuto degli amici.
+[Character(name="avg_npc_107",name2="avg_npc_101",focus=2)]
+[name="Vecchio artigiano"]Ma via, che bisogno c'è di dirlo? Figurati se non diamo una mano ai Nearl! E poi, di quelli che sono venuti a cercare guai, non ce n'era uno che sapesse combattere.
+[Character(name="avg_npc_107",name2="avg_npc_101",focus=1)]
+[name="Marcin"]Non è che, col tanto lavoro, ti dimentichi di chiederci aiuto, eh.
+[Character(name="avg_1014_nearl2_1#6$1")]
+[name="Margaret"]Grazie a tutti, vi prendete sempre cura di me…
+[Character(name="avg_npc_101",name2="avg_1014_nearl2_1#6$1",focus=1)]
+[name="Vecchio artigiano"]Eh, la nostra Margaret somiglia sempre di più a una vera cavaliera capofamiglia dei Nearl.
+[Character(name="avg_npc_101",name2="avg_1014_nearl2_1#4$1",focus=2)]
+[name="Margaret"]No, sono appena tornata a Kazimierz. Ci sono tante responsabilità che dovrei assumermi e che ancora non conosco…
+[Character(name="avg_npc_107",name2="avg_1014_nearl2_1#4$1",focus=1)]
+[name="Marcin"]A proposito, Margaret, tu ti occupi dei rapporti tra Rhodes Island e Kazimierz. Loro si prendono cura di parecchi infetti, giusto?
+[name="Marcin"]Quegli infetti, e il personale medico, risentono di queste faccende di cui parli?
+[Character(name="avg_npc_107",name2="avg_1014_nearl2_1#1$1",focus=2)]
+[name="Margaret"]Su questo stia tranquillo: Rhodes Island cerca di portare soccorso anche in zone dove i conflitti attorno agli infetti sono molto più aspri. Sanno affrontare le crisi che arrivano da ogni parte della società molto meglio di me.
+[Character(name="avg_npc_107",name2="avg_1014_nearl2_1#2$1",focus=2)]
+[name="Margaret"]…Però, a proposito di infetti, il problema più grande è che molti di loro non vogliono collaborare alle cure.
+[Character(name="avg_npc_107#2",name2="avg_1014_nearl2_1#2$1",focus=1)]
+[name="Marcin"]Mh… per via dei soldi?
+[Character(name="avg_npc_107#2",name2="avg_1014_nearl2_1#1$1",focus=2)]
+[name="Margaret"]Sì. Il soccorso d'emergenza di Rhodes Island, dopotutto, è solo temporaneo: per tenere a freno l'oripatia nel tempo, bisogna continuare a comprare medicine sul mercato.
+[name="Margaret"]La Kazimierz di oggi non offre agli infetti nessuna via d'uscita oltre a diventare cavalieri, e alcuni non potranno mai permettersi le cure successive.
+[Character(name="avg_npc_107#2",name2="avg_1014_nearl2_1#2$1",focus=2)]
+[name="Margaret"]…E molti pensano che Rhodes Island voglia solo spillare loro dei soldi: dopotutto è una malattia incurabile.
+[Character(name="avg_npc_107#2",name2="avg_1014_nearl2_1#4$1",focus=2)]
+[name="Margaret"]—Scusate, quando si parla di infetti finisco sempre per dilungarmi senza accorgermene.
+[Character(name="avg_npc_101",name2="avg_1014_nearl2_1#4$1",focus=1)]
+[name="Vecchio artigiano"]Be', a casa tua non c'è nessuno, no? Se hai qualcosa in testa, perché non venire a parlarne con noi?
+[name="Vecchio artigiano"]E poi, a sentirti parlare di queste preoccupazioni, Margaret, sembri proprio una donna fatta.
+[Character(name="avg_npc_101",name2="avg_1014_nearl2_1#6$1",focus=2)]
+[name="Margaret"]Haha… Mastro Kowal, si ricorda i ritratti dei miei genitori da giovani, nel corridoio di casa Nearl?
+[name="Margaret"]Ieri mi sono accorta all'improvviso che ormai sembriamo quasi coetanei.
+[Character(name="avg_npc_101",name2="avg_1014_nearl2_1#6$1",focus=1)]
+[name="Vecchio artigiano"]Eh? A dirla così, il tempo vola davvero.
+[Character(name="avg_npc_101",name2="avg_1014_nearl2_1#6$1",focus=2)]
+[name="Margaret"]Già, è venuto in mente anche a me. È uno dei motivi per cui volevo passare a sedermi qui per un po'.
+[Character(name="avg_npc_101",name2="avg_1014_nearl2_1#2$1",focus=2)]
+[name="Margaret"]Ricordo che, quando i miei genitori se ne andarono, avevo appena imparato a leggere un romanzo intero.
+[Character(name="avg_npc_101",name2="avg_1014_nearl2_1#6$1",focus=2)]
+[name="Margaret"]A quel tempo mi sembrava che le protagoniste illustrate in ogni romanzo cavalleresco fossero disegnate prendendo a modello mia madre.
+[Character(name="avg_npc_101",name2="avg_1014_nearl2_1#1$1",focus=2)]
+[name="Margaret"]…Ma che cavalieri erano, davvero? Quando se ne andarono, non avevo nemmeno l'età perché mio padre, al campo d'addestramento, mi tirasse un colpo sul serio.
+[Character(name="avg_npc_101",name2="avg_1014_nearl2_1#2$1",focus=2)]
+[name="Margaret"]Una volta, durante un duello, lo zio Liam mi disse che somigliavo molto a mio padre…
+[Character(name="avg_npc_120#3",name2="avg_1014_nearl2_1#2$1",focus=1)]
+[name="Vecchio cavaliere"]Quel ragazzaccio di Schnitz…
+[Character(name="avg_npc_120#4",name2="avg_1014_nearl2_1#2$1",focus=1)]
+[name="Vecchio cavaliere"]Quando ero ancora un cavaliere da guerra, non ho mai visto un giovane a cui la parola “talento” calzasse meglio.
+[name="Vecchio cavaliere"]Era il primogenito di Kirill, e per giunta aveva un carattere impetuoso: le leggende su di lui cominciarono a girare già quando era apprendista…
+[Dialog]
+[Character(name="avg_npc_120",name2="avg_1014_nearl2_1#1$1")]
+[playsound(key="$phone")]
+[Delay(time=2)]	
+[Character(name="avg_1014_nearl2_1#4$1")]
+[name="Margaret"]Scusate, è il telefono…
+[Dialog]
+[delay(time=0.51)]
+[Character(name="avg_1014_nearl2_1#1$1")]
+[delay(time=1)]
+[name="Margaret"]…Si tratta di discutere in quali ambiti applicare la tecnologia diagnostica per gli infetti? D'accordo, riferirò e comincerò a preparare tutto.
+[Character(name="avg_npc_107")]
+[name="Marcin"]Pare che il nostro Cavaliere Radioso sia ancora sommerso dagli impegni.
+[Character(name="avg_1014_nearl2_1#2$1")]
+[name="Margaret"]Mi dispiace davvero, avrei voluto trattenermi ancora un po'…
+[Character(name="avg_npc_120#4")]
+[name="Vecchio cavaliere"]Va', va'. Tanto noi vecchi siamo sempre qui.
+[Dialog]
+[Dialog(time=0.51)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.8, block=true)]
+[Character]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.8, block=true)]
+[Delay(time=0.51)]	
+[Character(name="avg_npc_120#3",name2="avg_npc_101",focus=1)]
+[name="Vecchio cavaliere"]…Eh, sto ancora pensando ai Nearl. Era tanto che non sentivo nominare Schnitz.
+[Character(name="avg_npc_120#3",name2="avg_npc_101#4",focus=2)]
+[name="Vecchio artigiano"]Peccato. Doveva diventare un eroe scolpito nella storia di Kazimierz, come Kirill.
+[Character(name="avg_npc_120#3",name2="avg_npc_101#4",focus=1)]
+[name="Vecchio cavaliere"]Già. Chi l'avrebbe detto che una luce irresistibile come la sua avrebbe brillato sul campo di battaglia solo per un istante.
+[name="Vecchio cavaliere"]…Ti ricordi? Quella volta che contrattaccavamo la fortezza più a est del fronte, e i primi rinforzi di Ursus furono bloccati per strada da una squadra spuntata da chissà dove.
+[Character(name="avg_npc_120#3",name2="avg_npc_101#2",focus=2)]
+[name="Vecchio artigiano"]Ah, come potrei scordarlo? Allora credevo davvero che nel giro di pochi anni quei due fratelli avrebbero combattuto fianco a fianco, alla guida dei cavalieri da guerra.
+[Character(name="avg_npc_120#3",name2="avg_npc_101#2",focus=1)]
+[name="Vecchio cavaliere"]Ai tempi mi ero ripromesso di non ritirarmi prima di aver visto tutti e due i giovani Nearl coprirsi di gloria…
+[Character(name="avg_npc_120#3",name2="avg_npc_101#2",focus=1)]
+[name="Vecchio cavaliere"]Chi poteva immaginare che, prima ancora che noi lasciassimo il campo di battaglia, tra le file dei cavalieri da guerra il nome Nearl sarebbe già sparito.
+[Character(name="avg_npc_120#3",name2="avg_npc_101#4",focus=2)]
+[name="Vecchio artigiano"]Sigh… e quel ragazzaccio di Młynar se n'è andato di sua volontà.
+[Character(name="avg_npc_120#3",name2="avg_npc_101#4",focus=1)]
+[name="Vecchio cavaliere"]…Del resto, quello che guidava non era un vero ordine.
+[name="Vecchio cavaliere"]Schnitz voleva inserirli nei piani di battaglia, ma quelli degli altri ordini si opposero, e Młynar stesso non voleva che i suoi amici subissero umiliazioni.
+[name="Vecchio cavaliere"]…“Solo un branco di profughi che vogliono superare la fortezza per tornare a casa: come si può metterli sullo stesso piano dei cavalieri?”
+[name="Vecchio cavaliere"]Eh, a proposito, dov'è finito quel ragazzo? Avrei dovuto chiederlo a Margaret, prima.
+[Character(name="avg_npc_107",name2="avg_npc_101#4",focus=1)]
+[name="Marcin"]Se Margaret non ne ha parlato, probabilmente non ha ancora scritto a casa.
+[Character(name="avg_npc_107",name2="avg_npc_101#2",focus=2)]
+[name="Vecchio artigiano"]Già prima spariva da casa per mesi, a volte un anno intero, no? Lascia stare. Ai Nearl ci pensa Margaret, vedrai che pian piano le cose andranno meglio.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=1)]
+[Character(name="avg_4064_mlynar_1#5$2", name2="avg_npc_625_1#13$1")]
+[Background(image="31_g4_mini12_village",screenadapt="showall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="avg_4064_mlynar_1#5$2", name2="avg_npc_625_1#13$1",focus=2)]
+[name="Toland"]…Non ti chiederò cosa vi siete detti alla fine.
+[name="Toland"]Quella è stata una tua decisione.
+[Character(name="avg_4064_mlynar_1#5$2", name2="avg_npc_625_1#1$1",focus=2)]
+[name="Toland"]Però, se mi dicessi che Kazimierz non ha più bisogno di cavalieri, io non avrei niente da obiettare.
+[Character(name="avg_4064_mlynar_1#5$2", name2="avg_npc_625_1#1$1",focus=2)]
+[name="Toland"]Alla maggior parte della gente, gli attori delle arene, che per un po' le fanno dimenticare le sofferenze, piacciono molto più dei cavalieri che le sofferenze le mandano in frantumi.
+[name="Toland"]Non è che ci tengano tanto, a veder andare in frantumi la propria vita. Che fatica, e poi a lottare fino in fondo non si ottiene niente di buono.
+[Character(name="avg_4064_mlynar_1#5$2", name2="avg_npc_625_1#1$1",focus=1)]
+[name="Młynar"]…Doveva saperlo.
+[Character(name="avg_4064_mlynar_1#5$2", name2="avg_npc_625_1#8$1",focus=2)]
+[name="Toland"]Già, doveva saperlo: lo sapevamo tutti da un pezzo. Ha solo scelto… di schiantarsi a testa bassa contro il passato.
+[Character(name="avg_4064_mlynar_1#5$2", name2="avg_npc_625_1#12$1",focus=2)]
+[name="Toland"]Bella roba. Avevamo detto di prenderci un po' di tempo per stare in pace…
+[Character(name="avg_4064_mlynar_1#5$2", name2="avg_npc_625_1#11$1",focus=2)]
+[name="Toland"]Ma la pace, ormai, non l'avrà più nessuno dei due.
+[Dialog]
+[Character(name="avg_4064_mlynar_1#5$2", name2="avg_npc_625_1#11$1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Subtitle(text="Arriva il richiamo di una bestia piumata: un verso che si sente solo quando l'inverno è alle porte.", x=300, y=370, alignment="center", size=24, delay=0.04, width=730)]
+[Subtitle(text="Fa tornare in mente la neve fresca che scricchiolava sotto i passi, tanti anni fa, e la brina posata sulle armi.", x=300, y=370, alignment="center", size=24, delay=0.04, width=800)]
+[Subtitle(text="Un fiocco di neve cade in silenzio in una gola profonda, eppure loro sentono a lungo l'eco del vento del nord che ulula per tutto l'inverno.", x=300, y=370, alignment="center", size=24, delay=0.04, width=800)]
+[subtitle]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[playMusic(intro="$newhope01_intro", key="$newhope01_loop", volume=0.6)]
+[Character(name="avg_4064_mlynar_1#5$2", name2="avg_npc_625_1#1$1",focus=2)]
+[name="Toland"]…Però a volte penso anche: ehi, persino un buono a nulla come me può fare qualche buona azione, salvare qualcuno.
+[Character(name="avg_4064_mlynar_1#5$2", name2="avg_npc_625_1#1$1",focus=2)]
+[name="Toland"]E allora chi sarebbe, questa “maggior parte della gente” a cui diamo la colpa?
+[Character(name="avg_4064_mlynar_1#1$2", name2="avg_npc_625_1#1$1",focus=1)]
+[name="Młynar"]…
+[Character(name="avg_4064_mlynar_1#1$2", name2="avg_npc_625_1#13$1",focus=2)]
+[name="Toland"]A guardarla così, essere una persona qualunque forse non è poi così vergognoso.
+[Character(name="avg_4064_mlynar_1#1$2", name2="avg_npc_625_1#1$1",focus=2)]
+[name="Toland"]E poi la spada te l'ha restituita.
+[Character(name="avg_4064_mlynar_1#1$2", name2="avg_npc_625_1#1$1",focus=1)]
+[name="Młynar"]…Nella Kazimierz di oggi, non c'è posto dove serva un'arma affilata a tal punto.
+[name="Młynar"]Non doveva darsi tanto disturbo.
+[Dialog]
+[Character(name="avg_4064_mlynar_1#1$2", name2="avg_npc_625_1#1$1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Subtitle(text="Gli operai infetti rimandati a casa tornano in silenzio alle loro casupole in un angolo del villaggio, passando accanto a due vicini che discutono di come fare scorte insieme per l'inverno.", x=300, y=370, alignment="center", size=24, delay=0.04, width=730)]
+[Subtitle(text="Il fiato bianco delle chiacchiere si disperde piano insieme al fumo dei camini.", x=300, y=370, alignment="center", size=24, delay=0.04, width=730)]
+[Subtitle(text="Non si chiederanno più dove passare l'inverno, se arriva l'impresa edile.", x=300, y=370, alignment="center", size=24, delay=0.04, width=730)]
+[subtitle]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Character(name="avg_4064_mlynar_1#1$2", name2="avg_npc_625_1#1$1",focus=2)]
+[name="Toland"]…A proposito, l'ordine Pinus Sylvestris mi ha chiesto di consegnarti una lettera d'invito.
+[Dialog]
+[PlaySound(key="$d_avg_paper2", volume=1)]
+[Delay(time=0.51)]
+[Character(name="avg_4064_mlynar_1#4$2", name2="avg_npc_625_1#1$1",focus=1)]
+[name="Młynar"]…Una lettera di Rhodes Island?
+[Character(name="avg_4064_mlynar_1#4$2", name2="avg_npc_625_1#2$1",focus=2)]
+[name="Toland"]Sarà pure un'azienda straniera, ma con loro ormai sei di casa, no?
+[Character(name="avg_4064_mlynar_1#4$2", name2="avg_npc_625_1#1$1",focus=2)]
+[name="Toland"]Lo so che gli affari di questa Rhodes Island non ti interessano granché… ma intanto la lettera tienila.
+[name="Toland"]Quando abbiamo strappato quella gente ai cavalieri da guerra, ci hanno dato una mano anche loro.
+[Character(name="avg_4064_mlynar_1#4$2", name2="avg_npc_625_1#13$1",focus=2)]
+[name="Toland"]Lasciando stare quanto ci hanno aiutato in combattimento i ragazzi che stavano nell'ordine Pinus Sylvestris, già solo il permesso di transito di Rhodes Island che mi hanno prestato come copertura vale un favore bello grosso.
+[name="Toland"]Sai, io avrei voluto prima di tutto tirare dentro te, ma peccato, non mi sembri uno che ha cambiato idea. Tanto vale cogliere l'occasione per ripagare il favore.
+[Character(name="avg_4064_mlynar_1#4$2", name2="avg_npc_625_1#1$1",focus=2)]
+[name="Toland"]E poi immagino che quel loro “Dottore” ti abbia anche detto qualcosa… su tuo fratello e sua moglie.
+[name="Toland"]Un messaggio da parte della Gran Cavaliere? Forse Russell voleva farlo capire a Margaret, e invece chi conduceva le trattative ha scelto di riferirlo a te?
+[Character(name="avg_4064_mlynar_1#10$2", name2="avg_npc_625_1#1$1",focus=1)]
+[name="Młynar"]Anche con le congetture, dovresti sapere quando fermarti.
+[Character(name="avg_4064_mlynar_1#10$2", name2="avg_npc_625_1#2$1",focus=2)]
+[name="Toland"]Ah, scherzavo.
+[Character(name="avg_4064_mlynar_1#10$2", name2="avg_npc_625_1#5$1",focus=2)]
+[name="Toland"]Hai intenzione di continuare a cercarli, visto che finora non se ne sa niente?
+[Character(name="avg_4064_mlynar_1#1$2", name2="avg_npc_625_1#2$1",focus=1)]
+[name="Młynar"]…Non ho motivo di rinunciare alla speranza.
+[Character(name="avg_4064_mlynar_1#1$2", name2="avg_npc_625_1#8$1",focus=2)]
+[name="Toland"]Anche se è una speranza senza fondamento?
+[Character(name="avg_4064_mlynar_1#3$2", name2="avg_npc_625_1#8$1",focus=1)]
+[name="Młynar"]Basta e avanza.
+[Character(name="avg_4064_mlynar_1#1$2", name2="avg_npc_625_1#8$1",focus=1)]
+[name="Młynar"]…In dieci anni nel Territorio dei Gran Cavalieri, tutta la speranza che avevo non era più di questa.
+[name="Młynar"]Semmai, chi nutre ancora grandi aspettative per la vita, per quest'epoca… per sé stesso, pecca d'ingenuità.
+[Character(name="avg_4064_mlynar_1#1$2", name2="avg_npc_625_1#7$1",focus=2)]
+[name="Toland"]Eh, su questo hai ragione.
+[Character(name="avg_4064_mlynar_1#1$2", name2="avg_npc_625_1#1$1",focus=2)]
+[name="Toland"]A proposito, scommetto che in tutto questo tempo non hai nemmeno scritto due righe a Margaret.
+[Character(name="avg_4064_mlynar_1#1$2", name2="avg_npc_625_1#1$1",focus=1)]
+[name="Młynar"]Che bisogno c'è? I guai se li è cercati da sola: non è forse in grado di assumersene la responsabilità?
+[Character(name="avg_4064_mlynar_1#1$2", name2="avg_npc_625_1#13$1",focus=2)]
+[name="Toland"]E se le capitasse qualcosa che hai già passato tu, non pensi di fare il tuo dovere di zio?
+[Character(name="avg_4064_mlynar_1#3$2", name2="avg_npc_625_1#13$1",focus=1)]
+[name="Młynar"]Deve trovare la sua strada.
+[Character(name="avg_4064_mlynar_1#3$2", name2="avg_npc_625_1#13$1",focus=2)]
+[name="Toland"]E adesso, dove andrai?
+[dialog]
+[Character]
+[name="Giovane al volante"]Scusate, voi due—
+[name="Giovane al volante"]Sapete dov'è arrivata Dzwonek, adesso? È da questa parte?
+[name="Giovane al volante"]Ah, non lo sapete? Va be', allora proseguo e vedo.
+[name="Voce di bambina"]Non voglio più stare in macchinaaa—
+[name="Giovane al volante"]Ci siamo quasi, ci siamo quasi. Se stai seduta buona fino all'arrivo, papà ti compra un ottavino, va bene?
+[name="Giovane al volante"]Gli strumenti fatti a mano di Leithanien non si trovano in nessun'altra città, sai?
+[Dialog]
+[playsound(key="$sportscarstart")]
+[Delay(time=2)]
+[Character(name="avg_4064_mlynar_1#1$2")]
+[name="Młynar"]…
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Subtitle(text="Ricorda quasi tutte le strade, ma non c'è segnale stradale che sappia inseguire una città in cammino.", x=300, y=370, alignment="center", size=24, delay=0.04, width=715)]
+[Subtitle(text="E tutte le strade hanno già svelato la loro meta: ciò che cerca sta al di là di esse.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[subtitle]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Character(name="avg_4064_mlynar_1#2$2")]
+[name="Młynar"]…Se è solo un viandante che non conosce la strada, che importanza ha dove va?
+[Dialog]
+[stopmusic(fadetime=3)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=3, block=true)]
+[Character]
+[Image]

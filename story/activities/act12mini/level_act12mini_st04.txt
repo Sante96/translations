@@ -1,0 +1,874 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_23_G09",screenadapt="showall")]
+[Delay(time=1)]
+[playMusic(intro="$path_intro", key="$path_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]  
+30 novembre, 8:00 P.M.
+Dzwonek, zona urbana
+[name="Telegiornale"]…Al termine della visita di oggi, la delegazione di Leithanien ha elogiato con entusiasmo la prosperità della nostra città, e le due parti hanno rapidamente raggiunto un'intesa di collaborazione.
+[name="Telegiornale"]In base all'accordo, la nostra città avvierà stabili relazioni commerciali con la città leithaniana di Graufield, a reciproco vantaggio.
+[name="Telegiornale"]Sulla nuova piattaforma sono già partiti i lavori di una via commerciale dedicata alle specialità di Leithanien: la prima fase del progetto avrà come tema l'arte musicale leithaniana.
+[name="Telegiornale"]Il responsabile della ditta appaltatrice, la Gale Industries, ha dichiarato ai giornalisti che, sotto la supervisione di progettisti di fama internazionale, la via commerciale, una volta completata, diventerà un'attrazione unica in tutta Kazimierz.
+[name="Telegiornale"]Si prevede che il progetto darà un forte impulso agli introiti turistici della città…
+[Dialog]
+[Character(name="avg_npc_103nc_1#2",fadetime=1)]
+[Delay(time=1.5)]
+[Character(name="avg_npc_103nc_1#3")]
+[name="Szewczyk"](Mm, questo taglio è venuto un po' troppo leggero…)
+[Character(name="avg_npc_103nc_1#3",focus=-1)]
+[name="Voce di donna"]Caro?
+[name="Voce di donna"]…Metti un attimo da parte i tuoi lavoretti: è ora di andare a prendere nostro figlio a scuola.
+[Character(name="avg_npc_103nc_1#1")]
+[name="Szewczyk"]Non può tornare da solo?
+[Character(name="avg_npc_103nc_1#1",focus=-1)]
+[name="Voce di donna"]Ma dai, è solo a parole che si lamenta che ti impicci troppo, no?
+[Character(name="avg_npc_103nc_1#1")]
+[name="Szewczyk"]Che mi impiccio? Hmpf, un nobile cavaliere del mio rango va a prenderlo di persona… e lui intanto se la spassa a giocare con i figli di quei popolani.
+[Character(name="avg_npc_103nc_1#1",focus=-1)]
+[name="Voce di donna"]Abbi pazienza, è solo per questo periodo. Non l'hai detto tu stesso? Presto tutti si dimenticheranno di Szewczyk “Plastica”, e nessuno cercherà più di farci del male.
+[Character]
+[name="Telegiornale"]…Passiamo alla cronaca. Nel quartiere vecchio si è verificata una nuova rivolta di infetti, e il Consiglio Nazionale ha avviato un'indagine.
+[name="Telegiornale"]La polizia ha ammesso che Zeno Shelvin, l'infetto ritenuto la mente delle rivolte, che in precedenza si era costituito, è evaso; i responsabili sono stati chiamati a risponderne.
+[name="Telegiornale"]I cittadini che fossero in possesso di informazioni…
+[Character(name="avg_npc_103nc_1#1",focus=-1)]
+[name="Voce di donna"]Hai sentito la notizia? Vai, svelto… sigh.
+[name="Voce di donna"]Chi l'avrebbe mai detto: ci siamo trasferiti in una città sperduta come Dzwonek, ci siamo mescolati alla gente comune per far calmare le acque, e invece niente, non si trova pace lo stesso.
+[name="Voce di donna"]Prima avevo paura che ti succedesse qualcosa nell'arena, adesso ho paura che succeda qualcosa a nostro figlio per strada…
+[Character(name="avg_npc_103nc_1#2")]
+[name="Szewczyk"]Non c'è niente da temere. Quei telegiornali fanno solo allarmismo.
+[Character(name="avg_npc_103nc_1#1")]
+[name="Szewczyk"]Da quando le forze davvero pericolose finiscono in un'indagine pubblica del Consiglio Nazionale?
+[name="Szewczyk"]Il punto è solo che gli infetti non hanno mai avuto un codice identificativo stabile, e quegli incapaci della polizia non sanno da che parte cominciare a cercarli. Cosa vuoi che possano mai—
+[Character(name="avg_npc_103nc_1#2")]
+[name="Szewczyk"]…
+[Character(name="avg_npc_103nc_1#1")]
+[name="Szewczyk"]…Dopo un Major come quello, gli infetti sono ovviamente un ottimo pretesto per convincere la gente a comprare equipaggiamenti protettivi e assicurazioni sulla persona. Alla fine sono tutte manovre dei mercanti.
+[Character(name="avg_npc_103nc_1#1",focus=-1)]
+[name="Voce di donna"]Eheh… E se è tutto allarmismo, perché esci armato di tutto punto?
+[Character(name="avg_npc_103nc_1#1")]
+[name="Szewczyk"]…
+[Character(name="avg_npc_103nc_1#1",focus=-1)]
+[name="Voce di donna"]Va bene, va bene, non mi preoccupo. Mi fido di te, “cavaliere”.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Background(image="bg_kxstreet",screenadapt="showall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]	
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[Character(name="avg_npc_223",name2="avg_npc_493_1#1$1",fadetime=1)]
+[Delay(time=1.5)]
+[Character(name="avg_npc_223",name2="avg_npc_493_1#1$1",focus=1)]
+[name="Rappresentante della Dzwonek"]…Ai piedi di questa statua commemorativa finisce il centro città.
+[name="Rappresentante della Dzwonek"]Le piattaforme periferiche sono per forza di cose un po' vecchiotte: temo non ci sia nessun panorama che valga la pena di mostrarle.
+[Character(name="avg_npc_223",name2="avg_npc_493_1#1$1",focus=2)]
+[name="Nobile di Leithanien"]Mi conceda una curiosità: quelle laggiù sono cataste di container?
+[Character(name="avg_npc_223",name2="avg_npc_493_1#1$1",focus=1)]
+[name="Rappresentante della Dzwonek"]Ehm, in effetti non ha torto… È solo un quartiere abbandonato.
+[name="Rappresentante della Dzwonek"]Un tempo c'era un passaggio per i trasporti che scendeva ai livelli sotterranei; poi l'hanno chiuso e, non si sa bene come, i vecchi container scaricati dai mezzi di trasporto dismessi hanno cominciato ad accumularsi lì.
+[name="Rappresentante della Dzwonek"]—M-ma certo, Dzwonek sta rinnovando il volto della città a tutto spiano: quartieri abbandonati come questo verranno presto ricostruiti da imprese edili di prim'ordine, e la prossima volta non vedrà più uno spettacolo simile.
+[Character(name="avg_npc_223",name2="avg_npc_493_1#1$1",focus=2)]
+[name="Nobile di Leithanien"]A dire il vero, trovo che anche una città fatta di vecchi container variopinti sia molto bella.
+[Character(name="avg_npc_223",name2="avg_npc_493_1#1$1",focus=1)]
+[name="Rappresentante della Dzwonek"]Ah, davvero? Ahah… La gente di Leithanien ha proprio un occhio speciale per l'arte.
+[Character(name="avg_npc_223",name2="avg_npc_493_1#1$1",focus=2)]
+[name="Nobile di Leithanien"]Eheh, lei è troppo gentile.
+[name="Nobile di Leithanien"]Ma si è fatto tardi: se vi costringessi ad accompagnarmi ancora in giro, mi sentirei un po' in colpa.
+[Character(name="avg_npc_223",name2="avg_npc_493_1#1$1",focus=1)]
+[name="Rappresentante della Dzwonek"]Ma si figuri! Mostrarle la città di notte è un onore per me.
+[name="Rappresentante della Dzwonek"]Però domani deve presenziare al taglio del nastro, è giusto che vada a riposare presto.
+[name="Rappresentante della Dzwonek"]A proposito, immagino che anche lei ami la musica. Ho qui proprio alcuni dei dischi più venduti in città: forse le farebbe piacere portarli in albergo e ascoltarli in camera?
+[Character(name="avg_npc_223",name2="avg_npc_493_1#1$1",focus=2)]
+[name="Nobile di Leithanien"]La ringrazio della cortesia, ma per stasera ho già scelto la colonna sonora che più mi sta a cuore. Spero non se ne abbia a male…?
+[Character(name="avg_npc_223",name2="avg_npc_493_1#1$1",focus=1)]
+[name="Rappresentante della Dzwonek"]Ehm, no, no, ci mancherebbe…
+[name="Rappresentante della Dzwonek"]Allora tolgo il disturbo. Riposi bene. Domani passeremo a prenderla.
+[Dialog]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[character(name="char_empty",name2="avg_npc_493_1#1$1",fadetime=0.5)]
+[delay(time=1.5)]
+[stopmusic(fadetime=1)]
+[character(name="avg_npc_491_1#1$1",name2="avg_npc_493_1#1$1",fadetime=1)]
+[delay(time=1.5)]
+[character(name="avg_npc_491_1#1$1",name2="avg_npc_493_1#1$1",focus=1)]
+[name="Guardia del corpo"]Signore, ho chiesto in giro alla gente del posto.
+[name="Guardia del corpo"]Ma ormai è così tardi: vuole andarci lo stesso?
+[character(name="avg_npc_491_1#1$1",name2="avg_npc_493_1#1$1",focus=2)]
+[name="Nobile di Leithanien"]C'è ancora qualcuno che ci tiene d'occhio?
+[character(name="avg_npc_491_1#1$1",name2="avg_npc_493_1#1$1",focus=1)]
+[name="Guardia del corpo"]Per quanto posso giudicare, al momento no.
+[character(name="avg_npc_491_1#1$1",name2="avg_npc_493_1#1$1",focus=2)]
+[name="Nobile di Leithanien"]Allora andiamo. Mi piacerebbe comunque che questo viaggio si concludesse in modo un po' più soddisfacente.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Background(image="bg_23_G10",screenadapt="showall")]
+[Delay(time=1)]
+[playMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]	
+[character(name="avg_npc_006",name2="avg_npc_220",fadetime=0.7)]
+[delay(time=1)]
+[character(name="avg_npc_006",name2="avg_npc_220",focus=1)]
+[name="Clandestino rozzo"]Come ti senti?
+[character(name="avg_npc_006",name2="avg_npc_220",focus=2)]
+[name="Cavaliere infetto ferito"]Come vuoi che mi senta? Ti sembra che la gamba stia migliorando?
+[character(name="avg_npc_006",name2="avg_npc_220",focus=1)]
+[name="Clandestino rozzo"]Questa medicina l'abbiamo comprata mettendo insieme i soldi di tutti e due, e l'abbiamo presa dallo scaffale di una farmacia regolare. Davvero non fa niente?
+[character(name="avg_npc_006",name2="avg_npc_220",focus=2)]
+[name="Cavaliere infetto ferito"]Sigh, non è la prima volta che la roba comprata per vie regolari non serve a niente…
+[character(name="avg_npc_006",name2="avg_npc_220",focus=1)]
+[name="Clandestino rozzo"]Ma, ma se non riesci ancora a camminare, come facciamo col piano?
+[character(name="avg_npc_006",name2="avg_npc_220",focus=2)]
+[name="Cavaliere infetto ferito"]Sst…
+[name="Cavaliere infetto ferito"]Arriva qualcuno.
+[Dialog]
+[character]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[character(name="avg_4064_mlynar_1#1$1",name2="avg_npc_626_1#1$1",fadetime=1)]
+[delay(time=1.5)]
+[character(name="avg_4064_mlynar_1#1$1",name2="avg_npc_626_1#1$1",focus=1)]
+[name="Młynar"]…
+[character(name="avg_npc_006")]
+[name="Clandestino rozzo"]Ehm, mio signore, cosa la porta da queste parti?
+[name="Clandestino rozzo"]Qui siamo tutta gente onesta: con gli attacchi in strada non c'entriamo niente, e l'uomo che si porta dietro non lo conosciamo.
+[name="Clandestino rozzo"]La polizia è già venuta a controllare diverse volte: qui sono tutti puliti.
+[character(name="avg_4064_mlynar_1#1$1")]
+[name="Młynar"]…Cerco il “Tessitore”.
+[character(name="avg_npc_006")]
+[name="Clandestino rozzo"]Oh, lei è amico di quelli? Ahah, non si direbbe proprio.
+[name="Clandestino rozzo"]Laggiù, dietro quel container rosso scuro: il muro sul retro della sartoria abbandonata è cavo, e sotto c'è un vicolo lunghissimo. Quando arriva davanti al loro magazzino, chieda pure a qualcuno.
+[name="Clandestino rozzo"]…Ehi, se ne va senza nemmeno dire grazie?
+[character(name="avg_npc_220")]
+[name="Cavaliere infetto ferito"]Sigh, figurati se i signori nobili si scomodano a essere gentili con gente come noi.
+[name="Cavaliere infetto ferito"]Torniamo al piano. Ti ha appena contattato il capo?
+[character(name="avg_npc_006")]
+[name="Clandestino rozzo"]Sì, dice che è una missione urgente, da eseguire stanotte stessa. Hai paura?
+[character(name="avg_npc_220")]
+[name="Cavaliere infetto ferito"]Un po', ma è come sfidare una chela cupa: anche se hai paura, non puoi più tirarti indietro.
+[name="Cavaliere infetto ferito"]…Se riuscissimo davvero a mettere paura a quelli che se ne stanno lassù in alto, questa sfida varrebbe proprio la pena.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=0.5)]
+[Character]
+[Background(image="bg_kxstreet",screenadapt="showall")]
+[Delay(time=0.51)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Delay(time=0.9)]	
+[character(name="avg_npc_222",name2="avg_npc_223",fadetime=0.5)]
+[delay(time=1)]
+[character(name="avg_npc_222",name2="avg_npc_223",focus=1)]
+[name="Dipendente d'azienda serio"]Ho sentito che finalmente ripuliranno tutta quella ferraglia dall'altra parte della strada, e che questa via commerciale si allungherà ancora verso est.
+[character(name="avg_npc_222",name2="avg_npc_223",focus=2)]
+[name="Dipendente d'azienda stanco"]Beh, buona notizia.
+[character(name="avg_npc_222",name2="avg_npc_223",focus=1)]
+[name="Dipendente d'azienda serio"]Vero? Era ora di farla saltare in aria. Adesso i bambini delle scuole qui vicino ci giocano a nascondino tutti i giorni: non hanno paura che succeda qualcosa?
+[name="Dipendente d'azienda serio"]E ho sentito dire che in quelle baracche e in quei container si nasconde ogni genere di feccia: vagabondi, infetti…
+[name="Dipendente d'azienda serio"]Sigh, proprio non capisco: quella gente non vive nemmeno come degli esseri umani, perché non se ne va in qualche villaggio nelle terre selvagge a farsi una vita comoda?
+[name="Dipendente d'azienda serio"]È verde, andiamo—
+[Dialog]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.3, block=true)]
+[character]
+[CameraShake(duration=1, ystrength=60, vibrato=50, randomness=100, fadeout=true, block=false)]
+[PlaySound(key="$d_gen_explo_n")]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=1, block=true)]
+[delay(time=1.2)]
+Con un boato fragoroso, il grigio quartiere abbandonato esplode all'improvviso in una vampata di luce.
+[character(name="avg_npc_222")]
+[name="Dipendente d'azienda serio"]—È, è esploso? È esploso davvero?
+[name="Dipendente d'azienda serio"]…Scappiamo!
+[Dialog]
+[character(fadetime=1)]
+[PlaySound(key="$rungeneral")]
+[Delay(time=1.7)]
+[Dialog]
+[Character(name="char_empty", name2="char_empty")]
+[PlaySound(key="$rungeneral")]
+[characteraction(name="left", type="move", xpos=-200, fadetime=0.3, block=true)]
+[characteraction(name="left", type="move", xpos=-200, fadetime=0.3, block=true)]
+[delay(time=0.51)]
+[characteraction(name="left", type="move", xpos=200, fadetime=1, block=false)]
+[Character(name="avg_npc_222", name2="avg_npc_103nc_1#5",fadetime=0.7)]
+[delay(time=1.5)]
+[Character(name="avg_npc_222", name2="avg_npc_103nc_1#5",focus=1)]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Dipendente d'azienda serio"]Che fai lì impalato? Levati di mezzo!
+[Character(name="avg_npc_222", name2="avg_npc_103nc_1#5",focus=2)]
+[name="Szewczyk"]—Hai appena detto che i bambini delle scuole qui vicino vanno a giocare nel quartiere abbandonato?
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=0.5)]
+[Character]
+[Background(image="bg_windows",screenadapt="showall")]
+[Delay(time=0.51)]
+[playMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Delay(time=0.8)]	
+[CameraShake(duration=1, ystrength=60, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$a_bat_buildingshaking_1")]
+[Delay(time=0.8)]	
+[character(name="avg_npc_493_1#1$1",fadetime=1.5)]
+[PlaySound(key="$d_avg_clothmovement")]
+[Delay(time=2)]
+[name="Nobile di Leithanien"]Coff, coff coff… Aloisia!
+[character]
+[name="Guardia del corpo"]Signore! Sta bene?
+[name="Guardia del corpo"]Le chiedo mille volte perdono, è stata una mia mancanza, non me ne sono accorta…
+[character(name="avg_npc_493_1#1$1")]
+[name="Nobile di Leithanien"]Non rimproverarti. Non sono ferito e, del resto, sono stato io a insistere per venire a vedere il quartiere dove vivono i poveri.
+[name="Nobile di Leithanien"]…Però a quanto pare un muro crollato ci ha separati.
+[character]
+[name="Guardia del corpo"]Sì. Attenda un momento, vado subito a cercare un passaggio.
+[name="Guardia del corpo"]…Inoltre, signore, l'esplosione di poco fa è avvenuta molto vicino a noi.
+[name="Guardia del corpo"]Non sono in grado di stabilire se si tratti di un attacco mirato. Stia attento.
+[character(name="avg_npc_493_1#1$1")]
+[name="Nobile di Leithanien"]…Sì, aspetterò qui.
+[name="Nobile di Leithanien"]…
+[name="Nobile di Leithanien"]Sento delle voci qui vicino…
+[Dialog]
+[character]
+[Delay(time=0.51)]
+[name="Bambino in lacrime"]Fa male— uuh…
+[name="Bambino in ansia"]Allora?! Ce la fai o no a togliere questa lamiera? Sta sanguinando!
+[name="Bambino nervoso"]Ci, ci sto provando… ma è così buio che non vedo niente…
+[name="Bambino nervoso"]E se poi tiro forte… e gli allargo la ferita…?
+[character(name="avg_npc_493_1#1$1")]
+[name="Nobile di Leithanien"](Anche se qualcuno mi stesse osservando… se usassi le Arti dell'Originium solo per aiutare i bambini a spostare un po' di pietre e di metallo, non dovrei attirare l'attenzione.)
+[name="Nobile di Leithanien"](…Anzi: il bersaglio di questo attacco ero davvero io? La visita al quartiere abbandonato non era nemmeno prevista.)
+[name="Nobile di Leithanien"](Se qualcuno mi avesse davvero seguito per tutto il tragitto, come avrebbe fatto Aloisia a non accorgersene?)
+[character]
+[name="Bambino in lacrime"]È così buio… voglio tornare a casa.
+[name="Bambino in lacrime"]Voi… non mi lascerete qui, vero?
+[name="Bambino nervoso"]…
+[name="Bambino in ansia"]Aspetta, prendiamo prima un sasso… sta arrivando qualcuno!
+[character(name="avg_npc_493_1#1$1")]
+[name="Nobile di Leithanien"](…Chi arriva? Un mercante? Un funzionario?)
+[name="Nobile di Leithanien"](…No, è l'uomo che ho incontrato ieri sotto la statua, e con lui c'è… un infetto.)
+[name="Nobile di Leithanien"](Ha forti pregiudizi verso Leithanien, e l'infetto che lo accompagna ha ancora meno l'aria di una brava persona. Per sicurezza, devo restare nascosto qui.)
+[Dialog]
+[character(fadetime=0.7)]
+[PlaySound(key="$d_avg_clothmovement")]
+[Delay(time=1.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[character(name="avg_4064_mlynar_1#1$1",name2="avg_npc_626_1#1$1",fadetime=1.5)]
+[delay(time=2)]
+[character(name="avg_4064_mlynar_1#1$1",name2="avg_npc_626_1#1$1",focus=1)]
+[name="Młynar"]…Avete visto da queste parti un infetto con una cicatrice bianca sul braccio?
+[Dialog]
+[character(name="avg_4064_mlynar_1#1$1",name2="avg_npc_626_1#1$1",focus=-1)]
+[name="Bambino nervoso"](Scuote la testa con forza)
+[name="Bambino in ansia"]Non m'importa chi sei, noi non abbiamo paura di te…
+[character(name="avg_4064_mlynar_1#10$1")]
+[name="Młynar"]…Che vi è successo?
+[character(name="avg_4064_mlynar_1#10$1",focus=-1)]
+[name="Bambino nervoso"]…Ehm, riesci a tirare fuori il nostro amico? La gamba non è schiacciata, è solo incastrata nel bordo tagliente della lamiera… appena si muove, sanguina.
+[character(name="avg_4064_mlynar_1#1$1")]
+[name="Młynar"]…
+[Dialog]
+[Delay(time=0.51)]
+[character(name="avg_4064_mlynar_1#7$1")]
+[Delay(time=0.7)]
+[character]
+[name="Nobile di Leithanien"](Ha… lanciato un'occhiata dalla mia parte?)
+[Dialog]
+[Delay(time=0.51)]
+[character(name="avg_npc_626_1#1$1")]
+[name="Zeno"]Ehm, se solo avessi qui i miei attrezzi… In una situazione così, se capitasse a uno dei nostri operai, probabilmente lo tireremmo fuori di forza…
+[character(name="avg_4064_mlynar_1#1$1")]
+[name="Młynar"]…Non ho un'idea migliore.
+[Dialog]
+[characteraction(name="middle",type="move",ypos=-30,fadetime=0.8)]
+[Delay(time=1)]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[PlaySound(key="$d_avg_doorbreak", volume=1)]
+[Delay(time=1)]
+[character(name="avg_4064_mlynar_1#1$1",focus=-1)]
+[name="Bambino in lacrime"]Aaaaaaaaah!
+[name="Bambino nervoso"]Sangue… sta sanguinando… la ferita fa paura…
+[name="Bambino in ansia"]…Che piangete a fare, smettetela tutti e due. Intanto te la stringo con un pezzo di vestito.
+[name="Bambino in ansia"]Non aver paura: il mio papà si faceva male spesso, e diceva che bastano due giorni di riposo e passa tutto.
+[Dialog]
+[character(name="avg_4064_mlynar_1#1$1",focus=1)]
+[characteraction(name="middle",type="move",ypos=30,fadetime=0.8)]
+[Delay(time=1)]
+[character(name="avg_4064_mlynar_1#10$1")]
+[name="Młynar"]…È solo una ferita da niente.
+[character(name="avg_4064_mlynar_1#1$1")]
+[name="Młynar"]Fatela medicare in ospedale al più presto.
+[character(name="avg_4064_mlynar_1#1$1",focus=-1)]
+[name="Bambino nervoso"]Va bene… andiamo, ti sorreggo io.
+[Dialog]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[Delay(time=1.5)]
+[character(name="avg_4064_mlynar_1#1$1")]
+[name="Młynar"]…
+[character(name="avg_4064_mlynar_1#10$1")]
+[name="Młynar"]Quanto a te, leithaniano.
+[name="Młynar"]Quanto pensi di restare ancora nascosto lì a guardare?
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Background(image="bg_23_G10",screenadapt="showall")]
+[Delay(time=0.51)]
+[playMusic(intro="$nervous_intro", key="$nervous_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1.5)]	
+[PlaySound(key="$rungeneral", volume=1)]
+[Character(name="avg_npc_103nc_1#5",fadetime=1.2)]
+[Delay(time=1.5)]
+[Character(name="avg_npc_103nc_1#5")]
+[name="Szewczyk"]Questo cosiddetto quartiere abbandonato è un caos peggio del quartiere degli infetti del Territorio dei Gran Cavalieri… Quando acchiappo quel ragazzino, gli faccio capire per bene dove deve andare il figlio di un nobile.
+[name="Szewczyk"]…Maledizione, dove si è cacciato?!
+[name="Szewczyk"]Tu! Hai visto i bambini che giocavano qui intorno poco fa?
+[Character(name="avg_npc_103nc_1#5",focus=-1)]
+[name="Profugo in preda al panico"]I figli di chi? Questo quartiere è enorme: anche se avessi visto qualche bambino, mica me lo ricorderei…
+[Character(name="avg_npc_103nc_1#5")]
+[name="Szewczyk"]Allora taci.
+[Character(name="avg_npc_103nc_1#1")]
+[name="Szewczyk"]…Inutile che corri a scappare. Tanto, quelli come voi, in città non hanno comunque nessun posto dove andare.
+[name="Szewczyk"]Ti do dei soldi: tu torna indietro e tira fuori tutti i bambini che vedi.
+[name="Szewczyk"]Se per strada incontri altra gente, puoi dirlo anche a loro. Portatemi i bambini e vi pagherò un tanto a testa.
+[Character(name="avg_npc_103nc_1#1",focus=-1)]
+[name="Profugo in preda al panico"]Ma, ma tu chi sei?… Non provare a fregarmi!
+[Character(name="avg_npc_103nc_1#1")]
+[name="Szewczyk"]I soldi sono qui. Decidi tu se vuoi guadagnarteli o no.
+[Character(name="avg_npc_103nc_1#1",focus=-1)]
+[name="Profugo in preda al panico"]Que-questa cifra… Sissignore, vado subito!
+[Dialog]
+[PlaySound(key="$rungeneral", volume=1)]
+[Delay(time=1.5)]
+[character]
+[name="？？？"]Mandare la gente in mezzo al fuoco, eh? Che bello avere i soldi…
+[Dialog]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[Character(name="avg_npc_002",fadetime=1)]
+[Delay(time=1.5)]
+[name="Profugo cupo"]—Signor Szewczyk “Plastica”.
+[Character(name="avg_npc_103nc_1#5")]
+[name="Szewczyk"]…Non so di cosa parli.
+[Character(name="avg_npc_002")]
+[name="Profugo cupo"]Non farci caso: io so un sacco di cose, e tu non sei certo tra le più importanti.
+[Character(name="avg_npc_103nc_1#5")]
+[name="Szewczyk"]Se non sei qui per dare una mano, non farmi perdere tempo.
+[Character(name="avg_npc_002")]
+[name="Profugo cupo"]…Diciamo piuttosto che una merce fuori produzione come te non conta proprio niente. Per far divampare questo incendio ci vuole un bersaglio più grosso.
+[Character(name="avg_npc_103nc_1#5")]
+[name="Szewczyk"]…Che vuoi dire? Sai chi ha causato l'esplosione?
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Szewczyk"]—Chi ha osato fare del male a mio figlio?
+[Character(name="avg_npc_002")]
+[name="Profugo cupo"]Puoi urlare quanto vuoi, con me non attacca.
+[name="Profugo cupo"]Vedere un riccone come te costretto a scappare di qua e di là, a perdere le cose più care proprio come noi, mi mette di ottimo umore.
+[Character(name="avg_npc_103nc_1#5")]
+[name="Szewczyk"]…Tempo perso. Non credere che le tue frecciatine facciano effetto su qualcuno.
+[Character(name="avg_npc_002")]
+[name="Profugo cupo"]—Però, guarda: quel cartellone pubblicitario laggiù sta per cadere.
+[name="Profugo cupo"]Così grosso, chissà quanti di quelli che scappano ammazzerà, e chissà se tra loro c'è tuo figlio… Facciamo una scommessa?
+[Dialog]
+[PlaySound(key="$d_avg_arrowshot", volume=1)]
+[CameraShake(duration=0.2, xstrength=10, ystrength=10, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.4, block=true)]
+Non ha ancora finito di parlare che una freccia gli sfreccia davanti agli occhi.
+[Character(name="avg_npc_103nc_1#5")]
+[name="Szewczyk"]Tsk.
+[name="Szewczyk"]Scommetto di no.
+[character]
+A due piani d'altezza da terra, il cartellone che stava cadendo resta inchiodato al muro da una freccia.
+[Character(name="avg_npc_002")]
+[name="Profugo cupo"]…
+[Character(name="avg_npc_103nc_1#5")]
+[name="Szewczyk"]—E adesso facciamo un accordo.
+[name="Szewczyk"]Visto che conosci bene questa zona, mi farai da guida.
+[Character(name="avg_npc_002")]
+[name="Profugo cupo"]Vuoi entrarci di persona?
+[Character(name="avg_npc_103nc_1#5")]
+[name="Szewczyk"]Voglio trovare mio figlio e portarlo fuori di qui. Altrimenti il prossimo a finire inchiodato al muro sarai tu.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[character(name="avg_4064_mlynar_1#1$1",name2="avg_npc_493_1#1$1")]
+[Background(image="bg_windows",screenadapt="showall")]
+[Delay(time=0.51)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[character(name="avg_4064_mlynar_1#1$1",name2="avg_npc_493_1#1$1",focus=2)]
+[name="Nobile di Leithanien"]Devo avvertirla che la minaccia che lei rappresenta per la mia vita porterà Leithanien a condannare Kazimierz sul piano diplomatico.
+[character(name="avg_4064_mlynar_1#7$1",name2="avg_npc_493_1#1$1",focus=1)]
+[name="Młynar"]Una condanna diplomatica?… Temo che prima dovrai spiegare perché ti trovi qui. Da quando i bassifondi sono diventati un'attrazione turistica di Kazimierz?
+[character(name="avg_4064_mlynar_1#10$1",name2="avg_npc_493_1#1$1",focus=1)]
+[name="Młynar"]E non mi pare di averti minacciato. Ti ho solo detto di venire con noi.
+[character(name="avg_4064_mlynar_1#10$1",name2="avg_npc_493_1#1$1",focus=2)]
+[name="Nobile di Leithanien"]Lei nutre un'ostilità non da poco nei miei confronti… nei confronti di Leithanien.
+[character(name="avg_4064_mlynar_1#6$1",name2="avg_npc_493_1#1$1",focus=1)]
+[name="Młynar"]Se credi che le tue parole melliflue e i tuoi sotterfugi rappresentino il carattere di Leithanien.
+[character(name="avg_4064_mlynar_1#6$1",name2="avg_npc_493_1#1$1",focus=2)]
+[name="Nobile di Leithanien"]…
+[name="Nobile di Leithanien"]Forse ci siamo fraintesi a vicenda, e a causare l'esplosione è stato qualcun altro.
+[name="Nobile di Leithanien"]Ma non posso in alcun modo abbassare la guardia con lei. Terrò sempre la mano sul mio bastone.
+[character(name="avg_4064_mlynar_1#6$1",name2="avg_npc_493_1#1$1",focus=1)]
+[name="Młynar"]Fa' pure.
+[character(name="avg_npc_626_1#1$1")]
+[name="Zeno"]Si-signore… laggiù qualcuno chiede aiuto, lo sente anche lei…?
+[name="Zeno"]Andiamo ad aiutarlo o… ehm, in realtà volevo chiederglielo da un pezzo: lei se ne va in giro così insieme a me, non ha paura di essere arrestato?
+[character(name="avg_4064_mlynar_1#3$1")]
+[name="Młynar"]Non hanno motivo di farlo.
+[character(name="avg_4064_mlynar_1#3$1",name2="avg_npc_626_1#1$1",focus=2)]
+[name="Zeno"]E non ha paura di essere contagiato…?
+[character(name="avg_4064_mlynar_1#3$1",name2="avg_npc_626_1#1$1",focus=1)]
+[name="Młynar"]…Andiamo.
+[character(name="avg_npc_493_1#1$1")]
+[name="Nobile di Leithanien"]…Se intendete tendere una mano a qualcuno, allora sono disposto a dimostrare la mia sincera buona volontà.
+[character(name="avg_4064_mlynar_1#1$1")]
+[name="Młynar"]La buona volontà di chi sta a guardare con le mani in mano?
+[character(name="avg_npc_493_1#1$1")]
+[name="Nobile di Leithanien"]…Poco fa, preoccupato per la mia incolumità, non ho usato le Arti dell'Originium per aiutare quel bambino innocente, e per questo lui si è procurato qualche ferita in più: è una cosa di cui provo un profondo rimorso…
+[character(name="avg_4064_mlynar_1#10$1")]
+[name="Młynar"]…Ospite di Leithanien… perché mai sei venuto in un posto come questo?
+[character(name="avg_4064_mlynar_1#10$1",name2="avg_npc_493_1#1$1",focus=2)]
+[name="Nobile di Leithanien"]…La prego di non dubitare delle mie buone intenzioni nei vostri confronti, signore.
+[name="Nobile di Leithanien"]A essere sincero, sono venuto qui perché… voi di Kazimierz, con le vostre città, mi fate invidia.
+[character(name="avg_4064_mlynar_1#4$1",name2="avg_npc_493_1#1$1",focus=1)]
+[name="Młynar"]…La Kazimierz di oggi?
+[character(name="avg_4064_mlynar_1#4$1",name2="avg_npc_493_1#1$1",focus=2)]
+[name="Nobile di Leithanien"]Sì. Nobili, imprenditori e gente comune camminano lungo la stessa via affollata, e nessuno cede il passo a nessuno.
+[name="Nobile di Leithanien"]Una profusione di merci pensate allo stesso modo per chiunque, che non escludono chi non sa usare le Arti dell'Originium e non deridono chi fatica a capire la musica.
+[name="Nobile di Leithanien"]Basta avere ricchezza, e chiunque può inseguire la vita che desidera; e nella vita, le occasioni per arricchirsi si nascondono ovunque.
+[name="Nobile di Leithanien"]Vorrei che anche i sudditi delle mie terre avessero la stessa vitalità, e che più persone potessero vivere bene…
+[character(name="avg_4064_mlynar_1#3$1",name2="avg_npc_493_1#1$1",focus=1)]
+[name="Młynar"]Occasioni? Vivere bene? Heh. Con la tua posizione e la tua esperienza, non dovresti farti accecare da queste apparenze.
+[character(name="avg_4064_mlynar_1#3$1",name2="avg_npc_493_1#1$1",focus=2)]
+[name="Nobile di Leithanien"]No, so bene che ciò che si può visitare è solo il lato più splendente. In questi giorni ho ammirato oro e gemme a sufficienza.
+[name="Nobile di Leithanien"]Per questo volevo venire nei quartieri dove vivono i poveri: volevo vedere con i miei occhi chi viene lasciato fuori dalle vostre regole di sopravvivenza.
+[name="Nobile di Leithanien"]E poi volevo impararle, e migliorarle.
+[character(name="avg_4064_mlynar_1#1$1",name2="avg_npc_493_1#1$1",focus=1)]
+[name="Młynar"]…
+[Dialog]
+[Character]
+[name="Flebile richiesta d'aiuto"]No! Non voglio morire!… La gamba non è ancora guarita, non riesco a camminare… ti prego…
+[Dialog]
+[CameraShake(duration=1, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[stopmusic(fadetime=1)]
+[PlaySound(key="$d_gen_explo_n")]
+[delay(time=1.5)]
+[character(name="avg_npc_493_1#1$1")]
+[name="Nobile di Leithanien"]Un'esplosione secondaria…
+[name="Nobile di Leithanien"]Dev'essere stata causata dalle alte temperature.
+[character(name="avg_npc_626_1#1$1")]
+[name="Zeno"]Signore, qui intorno è pericoloso… dobbiamo davvero andare a cercare così, ehm, la persona di cui parlava? E se fosse già scappata?
+[name="Zeno"]Non deve farsi male per aiutare me…
+[character(name="avg_4064_mlynar_1#3$1")]
+[name="Młynar"]…Ho una faccenda mia da sbrigare.
+[character(name="avg_4064_mlynar_1#1$1")]
+[name="Młynar"]Leithaniano, se hai davvero quella che chiami “sincera buona volontà”, aiutaci ad aprire questo passaggio.
+[name="Młynar"]Se arriviamo subito, c'è ancora una possibilità di salvarlo.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Background(image="bg_windows",screenadapt="showall")]
+[Delay(time=0.51)]
+[playMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]	
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[character(name="avg_4064_mlynar_1#1$1",name2="avg_npc_493_1#1$1",fadetime=1)]
+[Delay(time=1.5)]	
+[character(name="avg_4064_mlynar_1#1$1",name2="avg_npc_493_1#1$1",focus=2)]
+[name="Nobile di Leithanien"]La voce sembra venire dalla stanza dietro questo muro… la sento appena.
+[name="Nobile di Leithanien"]La porta… è deformata. Proverò con le Arti dell'Originium a ritagliarci un varco.
+[name="Nobile di Leithanien"]…Ma ci vorrà un po' di tempo.
+[character(name="avg_4064_mlynar_1#3$1",name2="avg_npc_493_1#1$1",focus=1)]
+[name="Młynar"]…Prego. Se avessi voluto farti del male, non avrei aspettato fino ad ora.
+[character(name="avg_npc_493_1#1$1")]
+[name="Nobile di Leithanien"]Bene…
+[name="Nobile di Leithanien"]Coff coff… il fuoco si sta avvicinando.
+[Dialog]
+[Delay(time=0.51)]
+[PlaySound(key="$e_imp_elec", volume=0.8)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=1, g=1, b=1, fadetime=0.04, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.04, block=true)]
+[Delay(time=0.51)]
+[name="Nobile di Leithanien"]A proposito, molti anni fa anch'io ho vissuto un incendio.
+[name="Nobile di Leithanien"]Il giorno in cui lo splendore del Re Stregone svanì dalle terre di Leithanien, qualcuno cercò di dare fuoco alla guglia del conte.
+[name="Nobile di Leithanien"]Chi appiccò il fuoco non fu mai scoperto. Forse furono le tante persone rese schiave dalla paura che, nell'istante in cui poterono tornare a respirare, gettarono ognuna la propria fascina nelle fiamme.
+[name="Nobile di Leithanien"]In realtà quell'incendio non causò grossi danni. Per i migliori incantatori al servizio di mio padre, domare un incendio era un gioco da ragazzi.
+[name="Nobile di Leithanien"]I tesori più rari andati in fumo? Bastava mandare qualcuno a raccoglierne altri. Servitori feriti o morti? Bastava trovarne di nuovi.
+[name="Nobile di Leithanien"]…Da quel giorno mi chiedo se la mia vita, rimasta intatta e tranquilla, non sia proprio il motivo per cui la gente appiccò il fuoco.
+[name="Nobile di Leithanien"]E lei? Perché lei… riesce a stare in mezzo a un incendio senza un'ombra di paura sul volto? Anche se lo nega, ha davvero l'aria di chi è già passato in mezzo alle fiamme della guerra…
+[character(name="avg_4064_mlynar_1#1$1")]
+[name="Młynar"]…
+[Dialog]
+[character]
+[Delay(time=0.51)]
+[PlaySound(key="$e_imp_elec", volume=0.8)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=1, g=1, b=1, fadetime=0.04, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.04, block=true)]
+[Delay(time=0.51)]
+[character(name="avg_npc_493_1#1$1")]
+[name="Nobile di Leithanien"]—Fatto.
+[Dialog]
+[character]
+[PlaySound(key="$a_bat_buildingshaking_2", volume=0.8)]
+[CameraShake(duration=1,xstrength=70, ystrength=70, vibrato=50, randomness=90, fadeout=true, block=false)]
+[stopmusic(fadetime=0.5)]
+[Delay(time=1.5)]
+In una nube di polvere, la voce che non smetteva di parlare si fa all'improvviso nitida.
+Il tenue bagliore delle Arti dell'Originium filtra dalla porta spalancata nella stanzetta buia. Dentro regna il caos, tavoli e sedie rovesciati; la persona sepolta tra le macerie non respira più.
+Solo un apparecchio radio continua a emettere un suono debole.
+[name="Ricetrasmittente"]…Segue lo schieramento delle squadre intorno a Dzwonek per l'esercitazione di collaudo del nuovo equipaggiamento.
+[name="Ricetrasmittente"]Secondo le informazioni confessate dalla spia di Leithanien catturata, Leithanien ha sviluppato diverse unità Arti progettate per perforare le armature dei cavalieri di Kazimierz.
+[name="Ricetrasmittente"]In preparazione alla prossima guerra con Leithanien—
+[Dialog]
+[CameraShake(duration=0.5,xstrength=30, ystrength=30, vibrato=50, randomness=90, fadeout=true, block=true)]
+Una mano afferra la radio e la scaraventa a terra, mandandola in pezzi.
+Nel crepitio elettrico, il nobile di Leithanien impallidisce, rendendosi conto di ciò che ha appena sentito.
+Dzwonek, importante roccaforte militare: “negli angoli di questa città si nascondono ancora gli scheletri di vecchi avamposti e torrette”.
+È così che lui stesso, il giorno prima, l'aveva descritta al cavaliere di Kazimierz che ora ha davanti.
+Quel gigantesco occhio d'acciaio è ancora puntato su Leithanien. Puntato su di lui.
+[character(name="avg_npc_493_1#1$1")]
+[name="Nobile di Leithanien"]Io… io non ho… non volevo ascoltare…
+[name="Nobile di Leithanien"]Non me lo ricordo…
+[Dialog]
+[Character]
+Il suo sguardo vaga, e si posa sull'incantatrice che si avvicina a passo svelto alle spalle dell'altro.
+[character(name="avg_npc_493_1#1$1")]
+[CameraShake(duration=0.8, xstrength=50, ystrength=50, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Nobile di Leithanien"]…Aloisia! Uccidilo!
+[character(name="avg_npc_491_1#1$1")]
+[name="Guardia del corpo"]Agli ordini, signore.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character]
+[Background(image="bg_23_G10",screenadapt="showall")]
+[Delay(time=0.51)]
+[playMusic(intro="$nervous_intro", key="$nervous_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]	
+[Character(name="avg_npc_103nc_1#1",name2="avg_npc_002",fadetime=1)]
+[delay(time=1.5)]
+[Character(name="avg_npc_103nc_1#1",name2="avg_npc_002",focus=2)]
+[name="Profugo cupo"]Se non torni indietro adesso, resteremo intrappolati dal fuoco.
+[name="Profugo cupo"]Lungo la strada hai salvato chi potevi salvare; a quanto pare qui non c'è più nessuno di vivo.
+[name="Profugo cupo"]Certo, nessuno dei due ha trovato quello che cercava… ma un'informazione in meno, per me, non è poi una gran perdita.
+[name="Profugo cupo"]Quanto a te, non preoccuparti: magari in strada ci sono decine di figli che aspettano solo che tu li reclami.
+[Dialog]
+[Character(name="avg_npc_103nc_1#1",name2="avg_npc_002",focus=-1)]
+[PlaySound(key="$fightgeneral",volume=0.6)] 
+[CameraShake(duration=0.4, xstrength=10, ystrength=10, vibrato=30, randomness=90, fadeout=true, block=true)]
+[PlaySound(key="$d_avg_punch02",volume=0.6)] 
+[CameraShake(duration=0.4, xstrength=10, ystrength=10, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Character(name="avg_npc_103nc_1#3",name2="avg_npc_002",focus=1)]
+[name="Szewczyk"]Qualcuno sta combattendo… proprio adesso?
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Character]
+[Delay(time=0.51)]
+[Background(image="bg_windows",screenadapt="showall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Delay(time=0.7)]	
+[PlaySound(key="$fightgeneral",volume=0.6)] 
+[CameraShake(duration=0.4, xstrength=10, ystrength=10, vibrato=30, randomness=90, fadeout=true, block=true)]
+[PlaySound(key="$d_avg_punch02",volume=0.6)] 
+[CameraShake(duration=0.4, xstrength=10, ystrength=10, vibrato=30, randomness=90, fadeout=true, block=true)]
+[PlaySound(key="$d_avg_punch",volume=0.6)] 
+[CameraShake(duration=0.4, xstrength=10, ystrength=10, vibrato=30, randomness=90, fadeout=true, block=true)]
+[character(name="avg_npc_493_1#1$1")]
+[name="Nobile di Leithanien"]Tu… infetto! Togliti di mezzo! Lascia il mio bastone!
+[character(name="avg_npc_626_1#1$1")]
+[name="Zeno"]No.
+[name="Zeno"]Se osate fare del male a chi mi ha salvato la vita, prima dovrete sporcarvi del sangue di questo infetto.
+[character(name="avg_4064_mlynar_1#6$1")]
+[name="Młynar"]…Spostati, Zeno.
+[character(name="avg_npc_626_1#1$1")]
+[name="Zeno"]Eh…?
+[Dialog]
+[characteraction(name="middle",type="move",xpos=-100,ypos=-50,fadetime=0.4)]
+[PlaySound(key="$d_avg_arrowshot", volume=1)]
+[CameraShake(duration=0.3, xstrength=10, ystrength=10, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[character]
+Nell'istante in cui il giovane infetto viene spinto via con forza, una freccia gli sfiora la guancia.
+[Character(name="avg_npc_103nc_1#5")]
+[name="Szewczyk"]Tu, maledetto infetto, me la ricordo la tua faccia! Il colpevole delle rivolte!
+[dialog]
+[character]
+[PlaySound(key="$d_avg_arrowshot", volume=1)]
+[CameraShake(duration=0.3, xstrength=10, ystrength=10, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Character(name="char_empty")]
+[characteraction(name="middle", type="move", xpos=200, fadetime=0.3, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.2, block=true)]
+[characteraction(name="middle", type="move", xpos=-200, fadetime=0.3, block=false)]
+[Character(name="avg_4064_mlynar_1#6$1",fadetime=0.5)]
+[PlaySound(key="$swordtsing4", volume=1)]
+[Blocker(a=1, r=1, g=1, b=1, fadetime=0.05, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.05, block=true)]
+[CameraShake(duration=0.2, xstrength=20, ystrength=20, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[character]
+[Character(name="avg_npc_103nc_1#5")]
+[name="Szewczyk"]—E tu, Młynar Nearl. Lo sapevo che dietro questi infetti doveva esserci qualcuno a sostenerli.
+[name="Szewczyk"]Che cosa stai tramando? Che ci fai in un posto del genere? A voi Nearl piace così tanto proteggere gli infetti?
+[Character(name="avg_4064_mlynar_1#6$1")]
+[name="Młynar"]Non sta a te giudicare i Nearl—
+[Dialog]
+[characteraction(name="middle",type="move",xpos=-100,fadetime=0.3)]
+[PlaySound(key="$d_avg_arrowshot", volume=1)]
+[CameraShake(duration=0.3, xstrength=10, ystrength=10, vibrato=30, randomness=90, fadeout=true, block=true)]
+[character]
+[Character(name="avg_npc_103nc_1#5")]
+[name="Szewczyk"]Siamo così lontani dal Territorio dei Gran Cavalieri: con che diritto ci trascini nei tuoi guai?
+[Dialog]
+[character]
+[Character(name="avg_4064_mlynar_1#6$1")]
+[name="Młynar"]…
+[Dialog]
+[character(name="avg_npc_491_1#1$1",name2="avg_npc_493_1#1$1",focus=2)]
+[name="Nobile di Leithanien"]…Aloisia! Andiamo via!
+[Dialog]
+[character(name="avg_npc_491_1#1$1",name2="avg_npc_493_1#1$1")]
+[character(fadetime=1)]
+[PlaySound(key="$rungeneral", volume=1)]
+[Delay(time=1.5)]
+[Character(name="avg_4064_mlynar_1#6$1")]
+[name="Młynar"]…Hai lasciato scappare quei due di Leithanien.
+[Dialog]
+[Character(name="avg_npc_103nc_1#5")]
+[PlaySound(key="$e_atk_arrowload_n", volume=1)]
+[Delay(time=1)]
+[name="Szewczyk"]Rispondimi: che cosa state tramando? Dov'è mio figlio?
+[Character(name="avg_4064_mlynar_1#6$1")]
+[name="Młynar"]Basta. Credi ai risultati delle indagini che danno i telegiornali? Non dirmi che sei ancora stupido come la prima volta che hai perso in quel ridicolo torneo e ti sei ubriacato per questo.
+[Character(name="avg_npc_103nc_1#5")]
+[name="Szewczyk"]Tu—
+[Character(name="avg_4064_mlynar_1#1$1")]
+[name="Młynar"]…Un ragazzino con i capelli viola l'ho visto.
+[Character(name="avg_4064_mlynar_1#3$1")]
+[name="Młynar"]Se ha un minimo di senso di responsabilità, ora starà accompagnando il suo amico in ospedale.
+[Character(name="avg_npc_103nc_1#5")]
+[name="Szewczyk"]…
+[Character(name="avg_npc_103nc_1#1")]
+[name="Szewczyk"]…Va bene, per ora ti credo.
+[Character(name="avg_npc_103nc_1#5")]
+[name="Szewczyk"]Ma se non è in ospedale, me la paghi.
+[Character(name="avg_4064_mlynar_1#1$1")]
+[name="Młynar"]…E tu laggiù, “Tessitore”.
+[Character(name="avg_npc_002")]
+[name="Profugo cupo"]Oh, tu sei quello…
+[name="Profugo cupo"]Hai bisogno di loro per un lavoro?
+[Character(name="avg_4064_mlynar_1#10$1")]
+[name="Młynar"]Io e questo infetto dobbiamo vedere i cacciatori di taglie. Adesso.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[Background(image="bg_kxstreet",screenadapt="showall")]
+[Delay(time=1)]
+[playMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]	
+[PlaySound(key="$rungeneral", volume=1)]
+[character(name="avg_npc_491_1#1$1",name2="avg_npc_493_1#1$1",fadetime=1.5)]
+[Delay(time=1.5)]
+[character(name="avg_npc_491_1#1$1",name2="avg_npc_493_1#1$1",focus=2)]
+[name="Nobile di Leithanien"]Siamo usciti… fiuu. Quell'uomo non ci ha inseguiti: devono averlo trattenuto.
+[name="Nobile di Leithanien"]…Aloisia, come va la tua ferita?
+[character(name="avg_npc_491_1#1$1",name2="avg_npc_493_1#1$1",focus=1)]
+[name="Guardia del corpo"]Solo qualche graffio quando mi ha respinta…
+[character(name="avg_npc_491_1#1$1",name2="avg_npc_493_1#1$1",focus=2)]
+[name="Nobile di Leithanien"]Non preoccuparti: una volta tornati in Leithanien non dovrai più svolgere un compito così pericoloso, e potrai curarti in pace.
+[character(name="avg_npc_491_1#1$1",name2="avg_npc_493_1#1$1",focus=1)]
+[name="Guardia del corpo"]…Sì. Le chiedo mille volte perdono.
+[character(name="avg_npc_491_1#1$1",name2="avg_npc_493_1#1$1",focus=2)]
+[name="Nobile di Leithanien"]Qualcuno qui intorno ci ha notati?
+[character(name="avg_npc_491_1#1$1",name2="avg_npc_493_1#1$1",focus=1)]
+[name="Guardia del corpo"]No.
+[name="Guardia del corpo"]All'uscita del quartiere i giornalisti sembrano intenti a intervistare qualcuno: non avranno tempo per noi.
+[character(name="avg_npc_491_1#1$1",name2="avg_npc_493_1#1$1",focus=2)]
+[name="Nobile di Leithanien"]Allora andiamocene.
+[name="Nobile di Leithanien"]…Partiamo subito, lasciamo Kazimierz.
+[character(name="avg_npc_491_1#1$1",name2="avg_npc_493_1#1$1",focus=1)]
+[name="Guardia del corpo"]E la cerimonia del taglio del nastro di domani?
+[character(name="avg_npc_491_1#1$1",name2="avg_npc_493_1#1$1",focus=2)]
+[name="Nobile di Leithanien"]…Mi dispiace molto.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[Background(image="bg_23_G07",screenadapt="showall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=0.51)]	
+[Character(name="avg_npc_103nc_1#5",fadetime=0.7)]
+[PlaySound(key="$d_avg_crwddiscuss_outside",loop=true,channel="bgs",volume=1)]
+[Delay(time=1)]	
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.3, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=1, g=1, b=1, fadetime=0.05, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.05, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Blocker(a=1, r=1, g=1, b=1, fadetime=0.05, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.05, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Character(name="avg_npc_103nc_1#5",focus=-1)]
+[name="Giornalista entusiasta"]In questo incidente lei ha salvato ventidue bambini! Può dirci il suo nome? Che lavoro fa? Avrà di sicuro una grande esperienza nei soccorsi sul luogo degli incidenti, vero?
+[name="Giornalista entusiasta"]Quanti di questi bambini conosce? Con che stato d'animo ha teso la mano a degli sconosciuti?
+[name="Giornalista sentimentale"]Dove ha trovato questi bambini? Abbiamo appena visto portare in ospedale un bambino ferito piuttosto gravemente: cosa ha provato quando lo ha tirato fuori?
+[Character(name="avg_npc_103nc_1#5")]
+[name="Szewczyk"]Fate largo, fate largo.
+[name="Szewczyk"]Devo andare a prendere mio figlio.
+[Character(name="avg_npc_103nc_1#5",focus=-1)]
+[name="Giornalista curioso"]Il suo abbigliamento ricorda moltissimo quello del “Cavaliere di Plastica”, scomparso tempo fa! È un suo fan sfegatato? È stato lui a ispirarla a diventare l'eroe di questo incidente?
+[Character(name="avg_npc_103nc_1#4")]
+[name="Szewczyk"]…
+[Dialog]
+[StopSound(channel="bgs", fadetime=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Character]
+[Delay(time=0.51)]
+[Background(image="bg_arena_1",screenadapt="showall")]
+[CameraEffect(effect="Grayscale", amount=0.8, keep=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[name="Cavaliere indipendente Szewczyk"]Non preoccuparti, un'armatura di plastica basta e avanza. Sono un arciere, io: non do agli avversari la possibilità di avvicinarsi.
+[name="Cavaliere indipendente Szewczyk"]Lo so che finora erano solo sfide per gioco tra amici, ma è un fatto che non ho ancora trovato un avversario alla mia altezza.
+[name="Cavaliere indipendente Szewczyk"]E poi pensa al lato positivo: su quest'armatura non ci sarà mai stampata la pubblicità di nessuna azienda.
+[name="Cavaliere indipendente Szewczyk"]Quando vincerò con questa addosso e mi intervisteranno, lo annuncerò a tutta la città: questa me la sono fatta da solo.
+[name="Cavaliere indipendente Szewczyk"]Così darò uno schiaffo in faccia a quelle grandi aziende. Con che diritto ci rubano il lavoro di artigiani con i loro prodotti scadenti?
+[name="Cavaliere indipendente Szewczyk"]Su, non piangere, non mi succederà niente, e non mi farò male. Se vedo che non posso vincere mi arrendo, e tornerò a casa da te sano e salvo, va bene?
+…
+[Dialog]
+[Blocker(a=1, r=1, g=1, b=1, fadetime=1, block=true)]
+[Delay(time=0.51)]
+[CameraEffect(effect="Grayscale", fadetime=0, amount=0, block=true)]
+[Background(image="bg_23_G07",screenadapt="showall")]
+[Character(name="avg_npc_103nc_1#2")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[Character(name="avg_npc_103nc_1#1")]
+[name="Szewczyk"]…La vostra intervista arriva troppo tardi.
+[name="Szewczyk"]Lo ripeto: devo andare a prendere mio figlio e riportarlo a casa.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[Background(image="bg_coldforest",screenadapt="showall")]
+[Delay(time=1)]
+[playMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]	
+[Character(name="avg_npc_624_1$1",name2="avg_npc_627_1#1$1",focus=1)]
+[name="Cavaliere da guerra"]…Come da piano, un informatore ci ha rimesso la vita nell'incidente; a parte lui, tra i nostri non ci sono vittime.
+[name="Cavaliere da guerra"]Il bersaglio è rientrato in albergo, accompagnato dalla sua guardia del corpo.
+[Character(name="avg_npc_624_1$1",name2="avg_npc_627_1#10$1",focus=2)]
+[name="Czcibor"]Peccato. Se fosse rimasto coinvolto nell'incidente nel quartiere abbandonato, avremmo avuto in mano la prova che aveva agito di testa sua, e saremmo stati in vantaggio nelle trattative diplomatiche.
+[name="Czcibor"]Ma un piano improvvisato difficilmente fila liscio.
+[Character(name="avg_npc_624_1$1",name2="avg_npc_627_1#1$1",focus=2)]
+[name="Czcibor"]E Nearl?
+[Character(name="avg_npc_624_1$1",name2="avg_npc_627_1#1$1",focus=1)]
+[name="Cavaliere da guerra"]Sparito.
+[Character(name="avg_npc_624_1$1",name2="avg_npc_627_1#10$1",focus=2)]
+[name="Czcibor"]…Sarà andato via con qualcuno che conosce i passaggi segreti.
+[Character(name="avg_npc_624_1$1",name2="avg_npc_627_1#10$1",focus=1)]
+[name="Cavaliere da guerra"]Inoltre, è appena arrivata una lettera.
+[Character(name="avg_npc_624_1$1",name2="avg_npc_627_1#1$1",focus=2)]
+[name="Czcibor"]Ah, a quest'ora c'è ancora qualcuno che manda lettere?
+[Character(name="avg_npc_624_1$1",name2="avg_npc_627_1#1$1",focus=1)]
+[name="Cavaliere da guerra"]Sì. Il corriere ha precisato che è una lettera privata per lei.
+[Dialog]
+[Character(name="avg_npc_624_1$1",name2="avg_npc_627_1#1$1")]
+[characteraction(name="left",type="move",xpos=50,fadetime=0.7,block=true)]
+[PlaySound(key="$d_avg_paper2", volume=1)]
+[Delay(time=0.51)]
+[characteraction(name="left",type="move",xpos=-50,fadetime=0.7,block=true)]
+[Delay(time=0.51)]
+[Character(name="avg_npc_624_1#1$1",name2="avg_npc_627_1#1$1",focus=2)]
+[name="Czcibor"]Una lettera dei cacciatori di taglie… mm, torna pure al tuo posto di guardia.
+[Dialog]
+[Character(name="char_empty",name2="avg_npc_627_1#1$1",fadetime=1)]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[Delay(time=1.5)]
+[Character(name="char_empty",name2="avg_npc_627_1#2$1",fadetime=2)]
+[name="Czcibor"]Sigh, Toland, lo sai che io non vengo mai meno ai patti…
+[dialog]
+[character]
+[PlaySound(key="$d_avg_paper1", volume=1)]
+[Delay(time=0.7)]
+Un certo qualcuno sostiene di “averci sognati di recente”? Ma figurati: di questi tempi sarai così in pensiero da non chiudere occhio.
+Ho già capito cosa hai in mente, Czcibor. Ti consiglio di fermarti.
+Non dovresti essere tu, tra tutti noi, quello che sa meglio come agire con calma e lucidità?
+E per la cronaca: non ho usato la forza né ho combinato guai. Semplicemente, qualcuno mi ha spedito i documenti della collaborazione tra la Gale Industries e il vostro ordine.
+[Character(name="avg_npc_627_1#12$1")]
+[name="Czcibor"]…
+[Character(name="avg_npc_627_1#9$1")]
+[name="Czcibor"]…Heh. Arrivati a questo punto, esiste forse un'altra strada?
+[Dialog]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[Background(image="bg_23_G09",screenadapt="showall")]
+[Delay(time=1)]
+[playMusic(intro="$path_intro", key="$path_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]	
+[name="Telegiornale"]…Nell'incendio spontaneo di materiali edili nel quartiere abbandonato, un uomo che ha preferito restare anonimo è riuscito a mettere in salvo più di venti bambini.
+[name="Telegiornale"]Sebbene il diretto interessato non abbia voluto raccontare il salvataggio e abbia evitato tutte le telecamere, secondo i nostri inviati il suo mantello era coperto di polvere in più punti…
+[name="Ragazzino chiassoso"]Papà, secondo me sei proprio un cavaliere figo.
+[Character(name="avg_npc_103nc_1#6")]
+[name="Szewczyk"]Hmpf, te ne accorgi solo adesso?
+[Character(name="avg_npc_103nc_1#6",focus=-1)]
+[name="Ragazzino chiassoso"]Anch'io voglio diventare cavaliere.
+[Character(name="avg_npc_103nc_1#1")]
+[name="Szewczyk"]No.
+[Character(name="avg_npc_103nc_1#1",focus=-1)]
+[name="Ragazzino chiassoso"]Perché quello che puoi fare tu io non posso farlo?
+[name="Ragazzino chiassoso"]Anch'io voglio essere capace di salvare la gente, voglio salvare tanti compagni di scuola come hai fatto tu.
+[Character(name="avg_npc_103nc_1#2")]
+[name="Szewczyk"]No, non sono stato io a farlo…
+[Character(name="avg_npc_103nc_1#2",focus=-1)]
+[name="Ragazzino chiassoso"]Tanto tu stai a casa tutto il giorno a far niente con questi lavoretti: perché non fai un'armatura di plastica anche per me?
+[name="Ragazzino chiassoso"]La mamma mi ha detto che prima non eravamo così ricchi, che nessuna azienda ti sponsorizzava con un equipaggiamento forte, e così te l'eri fatto da solo. È vero?
+[Character(name="avg_npc_103nc_1#3")]
+[name="Szewczyk"]Ma perché ti racconta tutto?
+[Character(name="avg_npc_103nc_1#1")]
+[name="Szewczyk"]…Basta, smettila di fare lo sciocco. Da domani non andrai più a scuola, e per un po' non uscirai di casa.
+[Character(name="avg_npc_103nc_1#1",focus=-1)]
+[name="Ragazzino chiassoso"]Eh? Ma devo andare in ospedale a trovare il mio compagno…
+[Character(name="avg_npc_103nc_1#1")]
+[name="Szewczyk"]Niente da fare. L'incidente di oggi non ti ha insegnato niente? Vuoi finire in ospedale anche tu?
+[Character(name="avg_npc_103nc_1#1",focus=-1)]
+[name="Ragazzino chiassoso"]Non ho paura! I cavalieri non hanno paura di queste sciocchezze!
+[Character(name="avg_npc_103nc_1#1")]
+[name="Szewczyk"]…Te l'ho detto: smettila di sognare di diventare cavaliere… e ancor meno di immaginare che un cavaliere possa proteggere qualcuno.
+[Character(name="avg_npc_103nc_1#2")]
+[name="Szewczyk"]Più bello è il sogno, più grande sarà la delusione.
+[Character(name="avg_npc_103nc_1#1")]
+[name="Szewczyk"]Su, adesso fila in camera a dormire.
+[Dialog]
+[stopmusic(fadetime=3)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=3, block=true)]
+[Character]
+[Image]

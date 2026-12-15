@@ -1,0 +1,439 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[stopmusic]
+[Dialog]
+[Background(screenadapt="showall", image="34_g1_victoriavillage",x=-80, y=0, xScale=1.3, yScale=1.3)]
+[Delay(time=1)]
+[PlayMusic(intro="$warchaos_intro", key="$warchaos_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=2)]
+[PlaySound(key="$d_avg_battlefield_environment", volume=0.4, loop=true, channel="steam")]
+[charslot(slot="m",name="avg_npc_175",focus="m",duration=0.5,isblock=true)]
+[name="Capo della carovana"]Maledetti Tarani! Che sfiga!
+[name="Capo della carovana"]Colpite! Colpite forte! Dategli una lezione! Fategli capire che non devono più allungare le mani sulla roba degli altri!
+[charslot]
+[charslot(slot="l",name="avg_npc_007")]
+[charslot(slot="r",name="avg_npc_008")]
+[name="Guardia della carovana"]Ben detto, diamo una lezione ai Tarani!
+[name="Guardia della carovana"]Avete sentito, feccia?
+[charslot(duration=0.15,isblock=true)]
+[dialog]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[CameraShake(duration=1, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.03, block=true)]
+[PlaySound(key="$e_skill_skulsrsword", volume=1)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.5, block=true)]
+[backgroundTween(xFrom=-80, yFrom=0, xTo=80, yTo=0, xScaleFrom=1.3, yScaleFrom=1.3, xScaleTo=1.3, yScaleTo=1.3, duration=0.2, block=false)]
+[delay(time=0.3)]
+[charslot(slot="m",name="avg_npc_242")]
+[name="Profugo tarano"]Ugh… il braccio…
+[name="Profugo tarano"]…Hai il coraggio di dirlo, che noi Tarani… dovremmo crepare?
+[name="Profugo tarano"]Ah… ah… forza, ammazziamo questi bottegai! Vediamo chi è che deve crepare!
+[dialog]
+[PlaySound(key="$d_avg_punch02",volume=1)]
+[CameraShake(duration=0.5, ystrength=20, vibrato=30, randomness=90, fadeout=true, block=true)]
+[name="Profugo tarano"]Ghh—
+[dialog]
+[charslot(duration=0.15,isblock=true)]
+[delay(time=0.5)]
+[backgroundTween(xFrom=80, yFrom=0, xTo=-80, yTo=0, xScaleFrom=1.3, yScaleFrom=1.3, xScaleTo=1.3, yScaleTo=1.3, duration=0.2, block=false)]
+[delay(time=0.3)]
+[charslot(slot="m",name="avg_npc_662_1#4$1",focus="m")]
+[name="Ch'en"]Indietro!
+[charslot(slot="m",name="avg_npc_175",focus="m")]
+[name="Capo della carovana"]M-ma perché li colpisce col fodero? Vi ho pagati, sa! Faccia sul serio!
+[charslot(slot="m",name="avg_npc_662_1#3$1",focus="m")]
+[name="Ch'en"]Basta un fodero. Se attaccate ancora, fermerò anche voi.
+[charslot(slot="m",name="avg_npc_662_1#1$1",focus="m")]
+[name="Ch'en"]E poi, io e Bagpipe stiamo solo viaggiando con voi. Non siamo le sue guardie del corpo a pagamento: non si confonda.
+[Dialog]
+[Character]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[playsound(key="$fightgeneral", volume=0.3)]
+[playsound(key="$d_avg_doorbreak", volume=0.5,delay=0.3)]
+[Delay(time=0.6)]
+[Character(name="avg_npc_724_1#6$1", name2="avg_npc_662_1#1$1")]
+[delay(time=0.1)]
+[characteraction(name="left", type="jump", xpos=100, power=0, times=0.4, fadetime=0.1, block=true)]
+[CameraShake(duration=0.5, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[PlaySound(key="$d_avg_stickimp",volume=0.5)] 
+[PlaySound(key="$swordtsing2", volume=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.05, block=true)]
+[characteraction(name="left", type="jump", xpos=-100, power=5, times=0.4, fadetime=0.4,block=true)]
+[dialog]
+[delay(time=1)]
+[Character(name="avg_npc_724_1#6$1",name2="avg_npc_662_1#1$1")]
+[characteraction(name="left", type="jump", xpos=200, power=0, times=1, fadetime=0.1, block=true)]
+[CameraShake(duration=0.5, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[PlaySound(key="$swordtsing1", volume=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.05, block=true)]
+[characteraction(name="left", type="jump", xpos=-200, power=5, times=1, fadetime=1,block=true)]
+[characteraction(name="left", type="jump", xpos=200, power=0, times=1, fadetime=0.1, block=true)]
+[CameraShake(duration=0.5, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[PlaySound(key="$d_avg_stickimp", volume=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.05, block=true)]
+[characteraction(name="left", type="jump", xpos=-200, power=5, times=1, fadetime=1,block=true)]
+[characteraction(name="left", type="jump", xpos=-100, power=0, times=1, fadetime=0.1, block=true)]
+[CameraShake(duration=0.5, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[PlaySound(key="$d_avg_axehitscrape", volume=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.05, block=true)]
+[dialog]
+[Delay(time=1)]
+[Character(name="avg_npc_724_1#6$1", name2="avg_npc_662_1#1$1", focus=1)]
+[name="Selmon"]Tsk, sei un mostro anche tu, come quella con la lancia laggiù…
+[name="Selmon"]A quanto pare, quello che avevamo sentito era vero: le carovane normali non hanno il coraggio di passare da queste parti.
+[Character(name="avg_npc_724_1#6$1", name2="avg_npc_662_1#1$1", focus=2)]
+[name="Ch'en"]Sei tu quella che li guida… Quei vestiti danno parecchio nell'occhio.
+[dialog]
+[character]
+[Delay(time=0.1)]
+[character(name="char_empty")]
+[charslot(slot="m",name="avg_npc_175",focus="m",duration=0.5,isblock=true)]
+[name="Capo della carovana"]…Presto, signorina Ch'en, dobbiamo andarcene!
+[charslot]
+[charslot(slot="l",name="avg_npc_724_1#6$1",focus="l")]
+[charslot(slot="r",name="avg_npc_662_1#1$1",focus="l")]
+[name="Selmon"]Ah, cos'è, all'improvviso hai paura? Ti ho sentito, con quella boccaccia: un attimo fa volevi dare una lezione ai Tarani.
+[charslot]
+[charslot(slot="m",name="avg_npc_175",focus="m")]
+[name="Capo della carovana"]Dublinn… il reparto fantasma, pazzi che non siete altro! Lo sapevo, dove ci sono tanti Tarani si finisce per incappare in questi fantasmi!
+[charslot]
+[charslot(slot="m",name="avg_npc_724_1#2$1",focus="m")]
+[name="Selmon"]Esatto. E non serve neanche farci arrabbiare: basta vederci in faccia per essere ammazzati, così non resta nessun testimone.
+[charslot(slot="m",name="avg_npc_662_1#1$1",focus="m")]
+[name="Ch'en"]Davvero?
+[charslot(slot="m",name="avg_npc_662_1#1$1",focus="m")]
+[name="Ch'en"]Io e la mia amica gli diamo la caccia da parecchio tempo. Ho un'idea piuttosto chiara di come dovrebbe essere quel reparto fantasma.
+[charslot(slot="m",name="avg_npc_724_1#10$1",focus="m")]
+[name="Selmon"]Tsk.
+[charslot(slot="m",name="avg_npc_662_1#1$1",focus="m")]
+[name="Ch'en"]Signora, porti via la carovana il prima possibile, per favore. Ai banditi qui ci pensiamo io e Bagpipe.
+[charslot(slot="m",name="avg_npc_662_1#1$1",focus="m")]
+[name="Ch'en"]Da qui in poi daremo la caccia alle truppe di Dublinn per conto nostro. Non dovrete più disturbarvi.
+[charslot]
+[charslot(slot="m",name="avg_npc_175",focus="m")]
+[name="Capo della carovana"]Va bene, va bene… sigh, che sfiga!
+[dialog]
+[PlaySound(key="$rungeneral", volume=0.9)]
+[charslot(slot="m",posfrom="0,0",posto="300,0",afrom=1,ato=0,duration=1,isblock=true)]
+[charslot]
+[charslot(slot="l",name="avg_npc_724_1#6$1")]
+[charslot(slot="r",name="avg_npc_662_1#1$1")]
+[charslot(slot="l",posfrom="0,0",posto="200,0",duration=0.5,isblock=true)]
+[delay(time=0.5)]
+[charslot(slot="r",posfrom="0,0",posto="125,0",duration=0.2,isblock=true)]
+[delay(time=0.2)]
+[charslot(slot="l",posfrom="200,0",posto="125,0",duration=0.2,isblock=true)]
+[charslot(slot="r",name="avg_npc_662_1#1$1",focus="r")]
+[name="Ch'en"]Vuoi ancora inseguirli?
+[dialog]
+[charslot]
+[backgroundTween(xFrom=-80, yFrom=0, xTo=80, yTo=0, xScaleFrom=1.3, yScaleFrom=1.3, xScaleTo=1.3, yScaleTo=1.3, duration=0.2, block=false)]
+[delay(time=0.3)]
+[charslot(slot="m",name="avg_npc_242")]
+[charslot(slot = "m", action="shake",random=true, power=5, times=60,isblock=true,duration=0.2)]
+[name="Profugo tarano"]Ugh—! Coff coff…
+[name="Profugo tarano"]…Ehi, Selmon, inventati qualcosa! Dobbiamo raggiungerli e farli fuori!
+[name="Profugo tarano"]Non è solo per la roba… quando se la saranno svignata, lo andranno a raccontare di sicuro alla polizia e a quelli dell'esercito.
+[charslot]
+[dialog]
+[backgroundTween(xFrom=80, yFrom=0, xTo=-80, yTo=0, xScaleFrom=1.3, yScaleFrom=1.3, xScaleTo=1.3, yScaleTo=1.3, duration=0.2, block=false)]
+[delay(time=0.3)]
+[charslot(slot="r",name="avg_npc_662_1#1$1",focus="l")]
+[charslot(slot="l",name="avg_npc_724_1#3$1",focus="l")]
+[name="Selmon"]Ti sembra che abbia bisogno che me lo dica tu?
+[charslot(slot="r",name="avg_npc_662_1#1$1",focus="r")]
+[name="Ch'en"]Lo sai benissimo: con la forza che avete, non riuscirete a superare la mia spada. Per questo, poco fa, hai provato a bluffare per farci scappare.
+[charslot(slot="l",name="avg_npc_724_1#6$1",focus="l")]
+[charslot(slot="r",name="avg_npc_662_1#1$1",focus="l")]
+[name="Selmon"]…Tsk.
+[charslot]
+[charslot(slot="m",name="avg_npc_242",focus="m")]
+[name="Profugo tarano"]E adesso che facciamo? Un'idea ce l'avrai, no?
+[charslot]
+[charslot(slot="l",name="avg_npc_724_1#6$1",focus="r")]
+[charslot(slot="r",name="avg_npc_662_1#7$1",focus="r")]
+[name="Ch'en"]…Ecco perché ti vesti così, anche se quei vestiti ti mettono in pericolo.
+[charslot(slot="r",name="avg_npc_662_1#1$1",focus="r")]
+[name="Ch'en"]Vuoi essere la “leader” di questo gruppo.
+[stopsound(fadetime=1,channel="steam")]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[charslot]
+[Background(image="34_g1_victoriavillage",screenadapt="coverall")]
+[Delay(time=1)]
+[playMusic(intro="$frontline_intro", key="$frontline_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[Dialog]
+[charslot(slot = "left", name = "avg_npc_242")]
+[PlaySound(key="$rungeneral", volume=0.9,channel="run")]
+[charslot(slot = "right", name = "avg_222_bpipe_1#1",posfrom = "0,0", posto = "400,0",duration = 0,isblock=true)]
+[charslot(slot = "right",afrom=1,ato=1,posfrom = "400,0", posto = "-200,0",duration = 0.4,isblock=true)]
+[Blocker(a=0, r=255,g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255,g=255, b=255, fadetime=0.03, block=true)]
+[CameraShake(duration=0.5, xstrength=40, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$fightgeneral", volume=1)]
+[stopsound(channel="run")]
+[Blocker(a=0, r=255,g=255, b=255, fadetime=0.5, block=true)]
+[charslot(slot="l",name="avg_npc_242",focus="l")]
+[charslot(slot = "left", action="shake",random=true, power=8, times=100,isblock=true)]
+[name="Profugo tarano"]Ugh…!
+[dialog]
+[PlaySound(key="$bodyfalldown2", volume=1)]
+[charslot(slot="l",posfrom="0,0",posto="0,-50",afrom=1,ato=0,duration=0.5,focus="l")]
+[charslot(slot="r",name="avg_222_bpipe_1#1",focus="r")]
+[name="Bagpipe"]È solo un colpetto, al massimo ti girerà un po' la testa. L'ho provato un sacco di volte mentre salvavo gli ostaggi, non sbaglio mai.
+[charslot(slot="r",name="avg_222_bpipe_1#2",focus="r")]
+[name="Bagpipe"]…Ah, è svenuto. Ho esagerato con la forza? Oppure… non mangiate come si deve da giorni…
+[charslot(slot="r",name="avg_222_bpipe_1#4",focus="r")]
+[name="Bagpipe"]Scusa… però anche rapinare la gente non va bene, eh.
+[charslot(slot="r",name="avg_222_bpipe_1#6",focus="r")]
+[name="Bagpipe"]—Niente attacchi alle spalle!
+[charslot]
+[dialog]
+[Character(name="avg_222_bpipe_1#6",fadetime=0.6)]
+[characteraction(name="middle", type="jump", xpos=-350, times=1, fadetime=0.5, block=false)]
+[Character(name="avg_222_bpipe_1#6",name2="avg_1020_reed2_1#1$1")]
+[PlaySound(key="$d_avg_spear", volume=1)]
+[PlaySound(key="$d_avg_metallicclick", volume=1,delay=0.2)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.1, block=true)]
+[CameraShake(duration=0.5, xstrength=20, ystrength=0, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[delay(time=1)]
+Nell'istante in cui la lancia arriva da dietro, Bagpipe para d'istinto.
+[Character(name="avg_222_bpipe_1#2",name2="avg_1020_reed2_1#6$1")]
+[PlaySound(key="$d_avg_runstop", volume=1)]
+[characteraction(name="left", type="jump", xpos=-100, power=10, times=1, fadetime=0.1, block=true)]
+[characteraction(name="right", type="jump", xpos=100, power=10, times=1, fadetime=0.1, block=true)]
+Entrambe fanno un passo indietro. Quando vede chi ha davanti, Bagpipe sgrana gli occhi.
+[characteraction(name="left", type="move", xpos=100, fadetime=1)]
+[characteraction(name="right", type="move", xpos=-100, fadetime=1)]
+[character]
+[charslot(slot="r",name="avg_1020_reed2_1#6$1",focus="l")]
+[charslot(slot="l",name="avg_222_bpipe_1#5",focus="l")]
+[name="Bagpipe"]—Reed?
+[charslot(slot="r",name="avg_1020_reed2_1#6$1",focus="r")]
+[name="Reed"]…
+[charslot(slot="l",name="avg_222_bpipe_1#5",focus="l")]
+[name="Bagpipe"]…Le tue ferite sono guarite? Stai bene? Come mai sei qui…
+[charslot(slot="l",name="avg_222_bpipe_1#2",focus="l")]
+[name="Bagpipe"]Ah, no, aspetta, sei venuta anche tu a rapinare la carovana? Allora non posso lasciarti passare.
+[charslot(slot="r",name="avg_1020_reed2_1#1$1",focus="r")]
+[name="Reed"]…No. Non sono arrivata in tempo per fermarli.
+[charslot(slot="r",name="avg_1020_reed2_1#12$1",focus="r")]
+[name="Reed"]Però, in ogni caso, non voglio che si facciano male… E non voglio nemmeno che vengano arrestati.
+[charslot(slot="l",name="avg_222_bpipe_1#8",focus="l")]
+[name="Bagpipe"]Eh, allora siamo qui più o meno per la stessa cosa. Non c'è bisogno di guardarmi così sulla difensiva.
+[charslot(slot="l",name="avg_222_bpipe_1#9",focus="l")]
+[name="Bagpipe"]Che sia da soldato di Victoria o da operatrice di Rhodes Island, non potremmo mai fare del male ai civili. Io e Chenchen eravamo qui per fermare la rissa.
+[charslot(slot="l",name="avg_222_bpipe_1#4",focus="l")]
+[name="Bagpipe"]…Ehm, però, scusa, forse la mia forza è un po' troppa per la gente normale…
+[charslot(slot="l",name="avg_222_bpipe_1#1",focus="l")]
+[name="Bagpipe"]Che ne dici se ti aiuto a portare queste persone svenute all'ombra, così si riposano? Abitano in questo villaggio?
+[charslot(slot="r",name="avg_1020_reed2_1#2$1",focus="r")]
+[name="Reed"]…Ti prego, vattene.
+[charslot(slot="r",name="avg_1020_reed2_1#1$1",focus="r")]
+[name="Reed"]Lo scontro è finito.
+[charslot(slot="l",name="avg_222_bpipe_1#1",focus="l")]
+[name="Bagpipe"]Sarà anche così, ma io voglio comunque darti una mano. Sembra che ci sia qualcosa che ti preoccupa, eh?
+[charslot(slot="r",name="avg_1020_reed2_1#1$1",focus="r")]
+[name="Reed"]…
+[charslot(slot="l",name="avg_222_bpipe_1#4",focus="l")]
+[name="Bagpipe"]Sigh, va bene, vedo che non hai ancora voglia di parlare.
+[charslot(slot="l",name="avg_222_bpipe_1#4",focus="l")]
+[name="Bagpipe"]Quand'eravamo a Rhodes Island non mi lasciavano venire a trovarti, e non volevano nemmeno dirmi perché. Potevo solo immaginare che non volessi ripensare ai fatti della Contea di Hillock.
+[charslot(slot="l",name="avg_222_bpipe_1#5",focus="l")]
+[name="Bagpipe"]…Ma come mai sei finita qui?
+[charslot(slot="l",name="avg_222_bpipe_1#7",focus="l")]
+[name="Bagpipe"]E poi sembri una che si è persa nelle terre selvagge da un sacco di giorni. Qual è la tua missione? Vuoi che io e Chenchen ti accompagniamo?
+[charslot(slot="l",name="avg_222_bpipe_1#5",focus="l")]
+[name="Bagpipe"]Uff, ho talmente tante cose da chiederti che mi si confonde la testa.
+[charslot(slot="r",name="avg_1020_reed2_1#8$1",focus="r")]
+[name="Reed"]…No, non importa. È solo che, per caso, queste persone mi hanno chiesto… di scortarle.
+[charslot(slot="r",name="avg_1020_reed2_1#1$1",focus="r")]
+[name="Reed"]Prima ho passato molto tempo ad agire da sola, all'aperto. I pericoli delle terre selvagge non sono niente, per me.
+[charslot(slot="r",name="avg_1020_reed2_1#1$1",focus="r")]
+[name="Reed"]E poi, non sono qui in missione per Rhodes Island.
+[charslot(slot="r",name="avg_1020_reed2_1#7$1",focus="r")]
+[name="Reed"]…Sto seguendo le tracce di alcune cose legate a Dublinn.
+[charslot(slot="l",name="avg_222_bpipe_1#7",focus="l")]
+[name="Bagpipe"]Ecco perché… Anche noi, io e Chenchen: è per questo che ci siamo incontrate qui.
+[charslot(slot="l",name="avg_222_bpipe_1#7",focus="l")]
+[name="Bagpipe"]Nella Contea di Hillock ti eri ferita così gravemente… di sicuro anche a te Dublinn sta molto a cuore…
+[charslot(slot="r",name="avg_1020_reed2_1#2$1",focus="r")]
+[name="Reed"]Dentro Dublinn c'è una persona che ha cambiato il mio destino, e io vorrei… provare a vedere se posso ancora recuperare qualcosa, da lì.
+[charslot(slot="r",name="avg_1020_reed2_1#2$1",focus="r")]
+[name="Reed"]Che sia alleviare il dolore che portano, o trovare un po' di pace per me.
+[charslot(slot="l",name="avg_222_bpipe_1#8",focus="l")]
+[name="Bagpipe"]…Che bello.
+[charslot(slot="l",name="avg_222_bpipe_1#1",focus="l")]
+[name="Bagpipe"]Abbiamo seguito la carovana fin qui proprio per trovare un reparto di Dublinn che si è fatto vedere da queste parti di recente. Non so perché, ma quando ti ho vista mi sono presa un bello spavento.
+[charslot(slot="l",name="avg_222_bpipe_1#9",focus="l")]
+[name="Bagpipe"]Meno male che voi con Dublinn non c'entrate niente.
+[charslot(slot="r",name="avg_1020_reed2_1#2$1",focus="r")]
+[name="Reed"]…
+[charslot(slot="l",name="avg_222_bpipe_1#1",focus="l")]
+[name="Bagpipe"]Facciamo così: vado a parlarne con Chenchen e rimandiamo la missione di qualche giorno. Di sicuro anche lei sarà contentissima di aiutare queste persone.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[charslot]
+[Background(image="34_g6_noblelivingroom",screenadapt="coverall")]
+[Delay(time=1)]
+[playMusic(intro="$plot_intro", key="$plot_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]
+[charslot(slot="l",name="avg_npc_228_1#1",duration=0.7)]
+[charslot(slot="r",name="avg_npc_723_1#1$1",duration=0.7)]
+[delay(time=1)]
+[charslot(slot="l",name="avg_npc_228_1#1",focus="l")]
+[name="Harmonie"]Indovina: da quanti uomini ero pedinata mentre entravo in questo salotto?
+[charslot(slot="r",name="avg_npc_723_1#1$1",focus="r")]
+[name="‘L’Ufficiale’"]Non mi interessa come reciti la tua parte tra i Tarani e la gente di Victoria.
+[charslot(slot="l",name="avg_npc_228_1#1",focus="l")]
+[name="Harmonie"]Allora dovrei proprio ringraziarti per esserti preso il disturbo di venire fino alla Contea di Trent ad attirare l'attenzione. Pensavo che saresti rimasto nascosto nell'esercito ancora a lungo.
+[charslot(slot="r",name="avg_npc_723_1#1$1",focus="r")]
+[name="‘L’Ufficiale’"]Con i piani della Leader arrivati a questo punto, che io sia un membro della guardia del duca di Wellington o un ufficiale di Dublinn, ormai non fa più molta differenza.
+[charslot(slot="r",name="avg_npc_723_1#1$1",focus="r")]
+[name="‘L’Ufficiale’"]Visto che a sorvegliarti sono gli uomini di Caster, questa informazione dovrebbero averla già da un pezzo.
+[charslot(slot="l",name="avg_npc_228_1#1",focus="l")]
+[name="Harmonie"]Piccoli gruppi di Dublinn che continuano a spuntare fuori dalle città, voci su un grosso esercito di Dublinn di passaggio… è tutto uno spettacolo messo in scena per loro.
+[charslot(slot="l",name="avg_npc_228_1#1",focus="l")]
+[name="Harmonie"]Aggiungi qualche ordine commerciale avvolto nel mistero, e ormai temo che perfino i mercanti più pettegoli sappiano che il Duca di Ferro ha qualche mira su questa città.
+[charslot(slot="l",name="avg_npc_228_1#1",focus="l")]
+[name="Harmonie"]Tutti vanno in giro a fare domande, a scervellarsi su cosa voglia fare il duca usando la Contea di Trent come palcoscenico.
+[charslot(slot="r",name="avg_npc_723_1#1$1",focus="r")]
+[name="‘L’Ufficiale’"]Proprio come si aspettava la Leader.
+[charslot(slot="l",name="avg_npc_228_1#1",focus="l")]
+[name="Harmonie"]Già. Se la nostra vera destinazione venisse scoperta troppo presto e i duchi venissero a sapere in anticipo della determinazione della Leader, temo che anche fuori dalla Contea di Oak Grove ci sarebbe la stessa allegra baraonda di Londinium.
+[charslot(slot="l",name="avg_npc_228_1#1",focus="l")]
+[name="Harmonie"]Dimmi un po', secondo te hanno più paura dei Sarkaz o dei Tarani?
+[charslot(slot="r",name="avg_npc_723_1#1$1",focus="r")]
+[name="‘L’Ufficiale’"]Mettere i Tarani sullo stesso piano di quei demoni? Non hai il diritto di fare battute del genere, Feline di Victoria.
+[charslot(slot="r",name="avg_npc_723_1#1$1",focus="r")]
+[name="‘L’Ufficiale’"]…Ho sentito che la “Spia” è morta.
+[charslot(slot="l",name="avg_npc_228_1#2",focus="l")]
+[name="Harmonie"]Già, e da allora le informazioni che riusciamo ad avere da dentro Londinium si sono ridotte parecchio. Un vero peccato.
+[name="Harmonie"]Lì dentro non ci sono solo i Sarkaz: se ne stanno acquattate anche certe… forze piuttosto interessanti.
+[charslot(slot="r",name="avg_npc_723_1#1$1",focus="r")]
+[name="‘L’Ufficiale’"]Te l'ho sempre detto: il tuo lasciarti guidare dai sentimenti finirà per mandare all'aria i tuoi piani.
+[charslot(slot="l",name="avg_npc_228_1#7",focus="l")]
+[name="Harmonie"]Lasciarmi guidare dai sentimenti? Non sono rimasti in molti a pensarla così su di me.
+[charslot(slot="r",name="avg_npc_723_1#1$1",focus="r")]
+[name="‘L’Ufficiale’"]Non avresti dovuto cercare una via di scampo per Mandragora.
+[charslot(slot="r",name="avg_npc_723_1#1$1",focus="r")]
+[name="‘L’Ufficiale’"]Si è lasciata usare dall'“Oratore” per cercare di spaccare Dublinn. Sarebbe dovuta morire nella Contea di Hillock insieme a quei sei traditori.
+[charslot(slot="l",name="avg_npc_228_1#1",focus="l")]
+[name="Harmonie"]Mandragora era la persona di cui la “Spia” si fidava di più. Giustiziarla prima di sapere se la “Spia” ci avrebbe traditi non sarebbe stata una scelta molto saggia.
+[charslot(slot="r",name="avg_npc_723_1#1$1",focus="r")]
+[name="‘L’Ufficiale’"]Scuse.
+[charslot(slot="r",name="avg_npc_723_1#1$1",focus="r")]
+[name="‘L’Ufficiale’"]Anche se la missione per salvare la “Spia” non meritava che ce ne occupassimo noi due di persona, bisognava mandarci qualcuno più affidabile.
+[charslot(slot="l",name="avg_npc_228_1#6",focus="l")]
+[name="Harmonie"]Oh? A sentirti, il fatto che io e te non andiamo d'accordo e che non abbia avuto occasione di farti fuori non sarebbe una buona notizia, per te?
+[charslot(slot="r",name="avg_npc_723_1#1$1",focus="r")]
+[name="‘L’Ufficiale’"]Chiacchiere senza senso.
+[charslot(slot="l",name="avg_npc_228_1#1",focus="l")]
+[name="Harmonie"]Prima che il signor duca e la Leader prendano la decisione finale, non devi assolutamente fare mosse avventate.
+[name="Harmonie"]Se tu riesci a capire quanto contano le informazioni su Londinium, come potrei non capirlo io? Ma se alla fine marceremo su Londinium o no, per ora è ancora un'incognita. 
+[charslot(slot="r",name="avg_npc_723_1#1$1",focus="r")]
+[name="‘L’Ufficiale’"]Dipende da come procede la collaborazione tra i duchi?
+[charslot(slot="l",name="avg_npc_228_1#1",focus="l")]
+[name="Harmonie"]Certo, sennò per cosa credi che stia correndo di qua e di là?
+[charslot(slot="r",name="avg_npc_723_1#1$1",focus="r")]
+[name="‘L’Ufficiale’"]…Heh. Mi ricordo ancora la battaglia dell'enclave, quattro anni fa, e quanto abbiamo penato ad aspettare l'esito della collaborazione con i grandi nobili.
+[charslot(slot="r",name="avg_npc_723_1#1$1",focus="r")]
+[name="‘L’Ufficiale’"]E intanto gli emissari, ognuno coi suoi secondi fini, facevano la spola per migliaia di chilometri, portando avanti per settimane un paziente tira e molla solo per scambiare una parola con il duca.
+[charslot(slot="r",name="avg_npc_723_1#1$1",focus="r")]
+[name="‘L’Ufficiale’"]Harmonie, ti conviene stare dalla parte della Leader.
+[charslot(slot="l",name="avg_npc_228_1#1",focus="l")]
+[name="Harmonie"]E se no?
+[charslot(slot="r",name="avg_npc_723_1#1$1",focus="r")]
+[name="‘L’Ufficiale’"]Mandragora è morta, quindi posso lasciar perdere i tuoi piccoli maneggi per aiutarla.
+[charslot(slot="r",name="avg_npc_723_1#1$1",focus="r")]
+[name="‘L’Ufficiale’"]Ma quell'altra è ancora viva.
+[charslot(slot="l",name="avg_npc_228_1#6",focus="l")]
+[name="Harmonie"]Oh, parli della cara, povera Loughshinny.
+[charslot(slot="r",name="avg_npc_723_1#1$1",focus="r")]
+[name="‘L’Ufficiale’"]La congiura dell'“Oratore” nella Contea di Hillock non deve ripetersi. Finché lei resta viva, Dublinn e la Leader saranno sempre in pericolo.
+[charslot(slot="r",name="avg_npc_723_1#1$1",focus="r")]
+[name="‘L’Ufficiale’"]La Leader ha affidato a te il compito di tenere sotto controllo i suoi spostamenti. Non lasciarti più condizionare dai sentimenti personali, Harmonie. Non puoi permetterti di fallire ancora molte volte.
+[charslot(slot="l",name="avg_npc_228_1#2",focus="l")]
+[name="Harmonie"]Sigh, ti fai davvero troppe fantasie sulla vita sentimentale di una spia di professione.
+[charslot(slot="r",name="avg_npc_723_1#1$1",focus="r")]
+[name="‘L’Ufficiale’"]…
+[charslot(slot="l",name="avg_npc_228_1#1",focus="l")]
+[name="Harmonie"]Su, su, smettila di fissarmi con quegli occhiacci, illustre “Ufficiale”, a meno che tu non voglia aiutarmi col trucco. Ho ancora un ricevimento a cui andare.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[charslot]
+[Background(image="34_g4_swamp_n",screenadapt="coverall")]
+[Delay(time=1)]
+[playMusic(intro="$darkness02_intro", key="$darkness02_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]
+[charslot(slot="m",name="avg_npc_724_1#1$1",duration=0.5,isblock=true)]
+[name="Selmon"]Mica male, Fionn, proprio come quella volta. Ti ho sempre creduto un buono a nulla, e invece ogni volta riesci a combinare qualcosa.
+[charslot(slot="m",name="avg_npc_725_1#2$1")]
+[name="Fionn"]Sigh, che ce ne facciamo di questo po' di viveri presi in prestito?
+[charslot(slot="m",name="avg_npc_724_1#1$1")]
+[name="Selmon"]Quelle due sono di Victoria, giusto? Hanno detto che possono andare in città a barattare la roba che non ci serve, e procurarvi dei bastoni per difendervi.
+[charslot(slot="m",name="avg_npc_724_1#8$1")]
+[name="Selmon"]Non sei contento di avere delle armi come si deve?
+[charslot(slot="m",name="avg_npc_724_1#1$1")]
+[name="Selmon"]Dai, accendi la tua radiolina e senti se al notiziario parlano di una carovana rapinata. Magari quei vigliacchi hanno paura della vendetta di Dublinn e non hanno nemmeno avuto il coraggio di denunciarlo…
+[charslot(slot="m",name="avg_npc_724_1#9$1")]
+[name="Selmon"]…Ehi, Fionn?
+[name="Selmon"]Che cos'hai da guardare là dietro?
+[charslot(slot="m",name="avg_npc_725_1#4$1")]
+[name="Fionn"]…Quegli infetti continuano a seguirci da lontano da quando siamo usciti dal villaggio.
+[charslot(slot="m",name="avg_npc_724_1#7$1")]
+[name="Selmon"]Ci stanno ancora dietro? Andiamo così veloci, e loro, malati come sono e con dei bambini, riescono comunque a tenere il passo.
+[charslot(slot="m",name="avg_npc_725_1#1$1")]
+[name="Fionn"]Già, chissà che fatica fanno a starci dietro.
+[charslot(slot="m",name="avg_npc_725_1#6$1")]
+[name="Fionn"]Io… io sono preoccupato per Moran.
+[name="Fionn"]Qualche anno fa, durante quella carestia, le si sono rovinati gli occhi: di notte non vede la strada. E ora che è suonata la campana del coprifuoco, non è rimasta accesa neanche una lampada.
+[charslot(slot="m",name="avg_npc_724_1#10$1")]
+[name="Selmon"]Oh, detta così fa quasi pena. E allora, di grazia, perché ci seguono? Ti sembriamo forse una squadra di soccorso?
+[charslot(slot="m",name="avg_npc_725_1#1$1")]
+[name="Fionn"]Non lo so, ehm… forse per i vestiti che porti?
+[charslot(slot="m",name="avg_npc_725_1#1$1")]
+[name="Fionn"]Vedi, a parte me, tutti ti trattano come una di Dublinn vera.
+[name="Fionn"]Lo sanno tutti che Dublinn tratta bene i Tarani, è semplice.
+[charslot(slot="m",name="avg_1020_reed2_1#2$1")]
+[name="Reed"]…Io, vado a cercarli.
+[charslot(slot="m",name="avg_npc_725_1#4$1")]
+[charslot(slot = "m", action="shake",random=true, power=8, times=100,isblock=true,duration=0.2)]
+[name="Fionn"]Ah, mi hai fatto prendere un colpo… perché ti trema la voce? Tutto bene?
+[charslot(slot="m",name="avg_1020_reed2_1#13$1")]
+[name="Reed"]…
+[charslot(slot="m",name="avg_1020_reed2_1#7$1")]
+[name="Reed"]…Avere più persone per fare i turni di guardia… non è un male… Ci sarà più facile evitare le pattuglie.
+[charslot(slot="m",name="avg_1020_reed2_1#7$1")]
+[name="Reed"]Io… li porto con noi.
+[Dialog]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=2)]
+[Character]
+[charslot]
+[Image]
