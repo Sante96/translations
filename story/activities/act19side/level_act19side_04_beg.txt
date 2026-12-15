@@ -1,0 +1,779 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[stopmusic]
+[Dialog]
+[Background(image="bg_bar_1",screenadapt="showall")]
+[Delay(time=1)]
+[playMusic(intro="$nervous_intro", key="$nervous_loop", volume=0.7)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=2)]
+[character(name="avg_npc_532_1#8$1")]
+[name="Saria"]…
+[name="Saria"]Non ti conosciamo.
+[dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Character]
+[Image(image="29_i01",xScale=1.55,yScale=1.55, fadetime=0)]
+[ImageTween(xFrom=-30, xTo=0,yFrom=30, yTo=0,duration=40,xScaleFrom=1.1, yScaleFrom=1.1, xScaleTo=0.8, yScaleTo=0.8,block=false)]
+[Blocker(a=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[name="Ho'olheyak"]Davvero?
+[name="Ho'olheyak"]Così mi fai rimanere male.
+[name="Ho'olheyak"]Per favore, mi porti un “Tè freddo di Siesta”.
+[name="Ho'olheyak"]—Per questo signore.
+[name="Ubriaco"]Ugh…
+[name="Saria"]Che ti succede?
+[name="Ho'olheyak"]Dev'essere che l'aria condizionata del bar è troppo forte, se questo signore non smette di tremare.
+[name="Ho'olheyak"]Perché allora non beve un altro bicchiere per scaldarsi?
+[name="Ubriaco"]No…
+[name="Ho'olheyak"]Oh, quasi dimenticavo: hai cambiato gusti.
+[name="Ho'olheyak"]Quando eri ancora chirurgo, il tuo preferito era il “Tè freddo di Siesta”, perché era abbastanza forte da farti dimenticare, appena lo mandavi giù, le critiche e gli insulti di Loken Williams.
+[name="Ho'olheyak"]Adesso a lui restano centoventidue anni di pena da scontare, mentre tu… tu sei libero.
+[name="Ubriaco"]Libero… vieni a parlare a me di libertà?!
+[name="Ubriaco"]Ho fatto come mi avete detto, ogni settimana carico i miei dati fisici…
+[name="Ho'olheyak"]Sst.
+[name="Ho'olheyak"]Non parliamo di lavoro.
+[name="Ho'olheyak"]Al bar ci si viene per rilassarsi un po', no?
+[name="Ho'olheyak"]Oppure preferisci chiacchierare con loro… una persona di cui non si vede l'espressione e una che un'espressione non ce l'ha, piuttosto che bere un bicchiere con una vecchia amica?
+[name="Ubriaco"]Vecchia amica? Ah… ma stai scherzando!
+[name="Ubriaco"]Se sono ridotto così, è tutto per colpa di…
+[name="Ho'olheyak"]Forza: alla libertà.
+[dialog]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Character]
+[Image]
+[delay(time=0.6)]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=2, block=true)]
+[character(name="avg_npc_523_1#1$1")]
+[name="Ubriaco"]…
+[name="Ubriaco"]Saria, non mi hanno lasciato scelta.
+[character(name="avg_npc_532_1#5$1")]
+[name="Saria"]—!
+[character(name="avg_npc_523_1#1$1")]
+[name="Ubriaco"]Puoi contare solo su te stessa.
+[dialog]
+[character]
+L'uomo prende il bicchiere che ha davanti e, sotto gli occhi di tutti, ne butta giù più di metà.
+Spalanca gli occhi con forza, senza guardare nessuno; difficile dire se sul suo volto ci sia rabbia o disperazione.
+[dialog]
+[PlaySound(key="$bodyfalldown1")]
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true)]
+[delay(time=0.51)]
+Poco dopo crolla a terra, rigido come un palo.
+Le gambe gli sussultano come per una scossa elettrica, mentre con la mano sinistra si stringe disperatamente il braccio destro.
+Le sue dita quasi gli affondano nella carne, come se volesse strapparsi dal corpo quei componenti elettronici che lo tormentano, insieme ai peccati del passato.
+[character(name="avg_npc_524_1$1")]
+[name="Cliente del bar"]Oddio, che succede a quest'uomo?
+[name="Cliente del bar"]Presto, chiamate un'ambulanza!
+[character(name="avg_npc_532_1#5$1")]
+[name="Saria"]—
+[dialog]
+[delay(time=0.51)]
+[character(name="avg_npc_532_1#8$1")]
+[delay(time=0.51)]
+[characteraction(name="middle",type="move",ypos=-50,fadetime=0.7)]
+[delay(time=2.5)]
+[characteraction(name="middle",type="move",ypos=50,fadetime=0.7)]
+[delay(time=1)]
+[Character(name="avg_npc_532_1#8$1",focus=-1)]
+[Decision(options="Un malore?;C'era qualcosa nel drink?", values="1;2")]
+[Predicate(references="1;2")]
+[Character(name="avg_npc_532_1#1$1")]
+[name="Saria"]…Epilessia.
+[name="Saria"]Composizione del sangue anomala, crisi indotta da farmaci.
+[name="Saria"]Gli ho iniettato un farmaco d'emergenza, se la caverà.
+[Character(name="avg_npc_532_1#8$1")]
+[name="Saria"]Quel drink…
+[Character(name="avg_npc_536_1#11$1")]
+[name="Ho'olheyak"]Ne è rimasto mezzo bicchiere… Non mi piace sprecare.
+[name="Ho'olheyak"]—
+[dialog]
+[delay(time=0.51)]
+[Character(name="avg_npc_532_1#8$1")]
+[name="Saria"]Hai bevuto quello che restava?
+[Character(name="avg_npc_536_1#3$1")]
+[name="Ho'olheyak"]Come vedi.
+[Character(name="avg_npc_532_1#8$1")]
+[name="Saria"]…
+[Character(name="avg_npc_536_1#3$1")]
+[name="Ho'olheyak"]Se non ci arrivi, puoi controllare i denti del tuo amico.
+[name="Ho'olheyak"]—Il secondo premolare a sinistra.
+[dialog]
+[Character(name="avg_npc_532_1#8$1")]
+[delay(time=1)]
+[Character(name="avg_npc_532_1#5$1")]
+[name="Saria"]…
+[name="Saria"]Un dente finto, cavo.
+[Character(name="avg_npc_536_1#3$1")]
+[name="Ho'olheyak"]Prima di lasciare la Loken Watertank ha fatto un'ultima operazione, e il paziente era lui stesso.
+[Character(name="avg_npc_532_1#8$1")]
+[name="Saria"]Lo sapevi già da tempo.
+[Character(name="avg_npc_536_1#1$1")]
+[name="Ho'olheyak"]Avrei dovuto eliminare questa variabile con le mie mani. Dopotutto, togliergli un dente non avrebbe compromesso il suo lavoro.
+[name="Ho'olheyak"]Ma non l'ho fatto.
+[name="Ho'olheyak"]Sono sempre stata convinta che in Columbia la gente debba avere almeno la libertà di abbracciare la morte.
+[Character(name="avg_npc_532_1#8$1")]
+[name="Saria"]Dottore—
+[name="Saria"]Per favore, sorreggi questo paziente e allontanati un po'.
+[dialog]
+[Character(name="avg_npc_532_1#8$1",focus=-1)]
+[Decision(options="D'accordo.;Hai intenzione di…", values="1;2")]
+[Predicate(references="1;2")]
+[Character(name="avg_npc_532_1#1$1")]
+[name="Saria"]Abbiamo davanti un problema che va risolto per forza.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[Background(image="29_g9_headquarter",screenadapt="showall")]
+[Delay(time=1)]
+[playMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.7)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]	
+[playsound(key="$rungeneral")]
+[character(name="avg_npc_530_1#1$1",fadetime=1.5)]
+[delay(time=2)]
+[name="Tecnico della Rhine Lab"]Signore, sono arrivati i nuovi dati dei test!
+[character(name="avg_npc_522_1#6$1")]
+[name="Ferdinand"]Spero che il risultato valga tutto questo gridare davanti a me.
+[dialog]
+[delay(time=1)]
+[character(name="avg_npc_522_1#5$1")]
+[name="Ferdinand"]…
+[name="Ferdinand"]Sessantasette per cento?
+[character(name="avg_npc_530_1#1$1")]
+[name="Tecnico della Rhine Lab"]Signore, ab-abbiamo fatto del nostro meglio…
+[character(name="avg_npc_522_1#6$1")]
+[name="Ferdinand"]E i risultati degli esperimenti ripetuti?
+[character(name="avg_npc_530_1#1$1")]
+[name="Tecnico della Rhine Lab"]So-sono qui anche quelli.
+[character(name="avg_npc_522_1#6$1")]
+[name="Ferdinand"]Portami tutti i parametri.
+[character(name="avg_npc_530_1#1$1")]
+[name="Tecnico della Rhine Lab"]Su… subito.
+[dialog]
+[character(name="avg_npc_522_1#6$1")]
+[delay(time=1)]
+[name="Ferdinand"]…
+[character(name="avg_npc_530_1#1$1")]
+[name="Tecnico della Rhine Lab"]Signore…
+[character(name="avg_npc_522_1#6$1")]
+[name="Ferdinand"]Il vecchio caprone non ha fatto scherzi, allora.
+[name="Ferdinand"]Il resto dipende da Ho'olheyak… Sarà meglio per lei che mi tenga lontana Saria.
+[dialog]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[Character(name="avg_npc_532_1#8$1",name2="avg_npc_536_1#2$1")]
+[Background(image="bg_bar_1",screenadapt="showall")]
+[Delay(time=1)]
+[playMusic(intro="$epic_intro", key="$epic_loop", volume=0.7)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]	
+[Character(name="avg_npc_532_1#8$1",name2="avg_npc_536_1#2$1",focus=2)]
+[name="Ho'olheyak"]Essere chiamata “un problema che va risolto per forza” dall'ex direttrice della Sezione difesa della Rhine: che onore.
+[Character(name="avg_npc_532_1#8$1",name2="avg_npc_536_1#2$1",focus=1)]
+[name="Saria"]Chi sei, in realtà?
+[Character(name="avg_npc_532_1#8$1",name2="avg_npc_536_1#3$1",focus=2)]
+[name="Ho'olheyak"]Non mi hai mai vista, direttrice Saria.
+[name="Ho'olheyak"]Ma io ho sentito parlare molto delle tue imprese.
+[name="Ho'olheyak"]Tra i fondatori della Rhine Lab, laureata anche lei al politecnico di Trimounts: dopo il dottorato in ingegneria biomedica è quasi scomparsa dal mondo accademico, per mettersi invece a capo della Sezione difesa—
+[name="Ho'olheyak"]Quando si parla della Rhine Lab, tutti conoscono Kristen Wright, ma di te hanno sentito parlare in pochi.
+[name="Ho'olheyak"]In tutti questi anni, non ti è mai bruciato?
+[Character(name="avg_npc_532_1#3$1",name2="avg_npc_536_1#3$1",focus=1)]
+[name="Saria"]Non ce n'è motivo.
+[Character(name="avg_npc_532_1#8$1",name2="avg_npc_536_1#3$1",focus=1)]
+[name="Saria"]È stata una mia scelta, ed è il mio dovere.
+[Character(name="avg_npc_532_1#8$1",name2="avg_npc_536_1#1$1",focus=2)]
+[name="Ho'olheyak"]Lo so che non ti è bruciato.
+[name="Ho'olheyak"]Ti consideri un vigile del fuoco, ma quello che ti piace davvero è la sensazione di gettarti tra le fiamme, non è così?
+[name="Ho'olheyak"]Ti piace combattere.
+[name="Ho'olheyak"]Questo non fa di te una guerriera, Saria. Tu non hai la smania di sfidare e di distruggere senza sosta.
+[name="Ho'olheyak"]Ed è per questo che nel mondo scientifico sei un pesce fuor d'acqua.
+[Character(name="avg_npc_532_1#8$1",name2="avg_npc_536_1#3$1",focus=2)]
+[name="Ho'olheyak"]Cinque anni fa Muelsyse ti ha regalato una pianta innestata. Era graziosa, vero? Con uno dei suoi trucchetti preferiti aveva insegnato ai rampicanti a ballare.
+[name="Ho'olheyak"]Tu hai accettato il regalo, ma da allora, ogni mattina alle sette, nel tuo ufficio, potavi i germogli cresciuti con troppa esuberanza.
+[Character(name="avg_npc_532_1#8$1",name2="avg_npc_536_1#3$1",focus=1)]
+[name="Saria"]Hai tenuto sotto sorveglianza la Rhine Lab per tutto questo tempo?
+[Character(name="avg_npc_532_1#8$1",name2="avg_npc_536_1#3$1",focus=2)]
+[name="Ho'olheyak"]Forse ho solo sentito qualche pettegolezzo d'ufficio.
+[Character(name="avg_npc_532_1#8$1",name2="avg_npc_536_1#3$1",focus=1)]
+[name="Saria"]Allora di sicuro non hai sentito che, quell'estate, Muelsyse trasformò gli uffici di tre direttori in una foresta pluviale di Sargon.
+[name="Saria"]Alla Sezione difesa diede parecchio filo da torcere.
+[Character(name="avg_npc_532_1#8$1",name2="avg_npc_536_1#3$1",focus=2)]
+[name="Ho'olheyak"]E allora…
+[Character(name="avg_npc_532_1#8$1",name2="avg_npc_536_1#2$1",focus=2)]
+[name="Ho'olheyak"]E a te, quanto filo da torcere ha dato il Diαbolic?
+[Character(name="avg_npc_532_1#8$1",name2="avg_npc_536_1#2$1",focus=1)]
+[name="Saria"]…
+[name="Saria"]In mezzo a tutte queste chiacchiere inutili, almeno una cosa giusta l'hai detta.
+[Character(name="avg_npc_532_1#8$1",name2="avg_npc_536_1#2$1",focus=2)]
+[name="Ho'olheyak"]Mh?
+[Character(name="avg_npc_532_1#8$1",name2="avg_npc_536_1#2$1",focus=1)]
+[name="Saria"]Combattere, in effetti, non mi dispiace.
+[dialog]
+[Character(name="avg_npc_532_1#8$1",name2="avg_npc_536_1#2$1")]
+[PlaySound(key="$swordtsing6", volume=0.6)]
+[characteraction(name="left", type="jump", xpos=140, power=0, times=1, fadetime=0.4, block=true)]
+[characteraction(name="right", type="move", xpos=40,ypos=0,power=60,times=1, fadetime=0.4,block=true)]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Delay(time=0.6)]
+[PlaySound(key="$swordtsing1", volume=0.6)]
+[characteraction(name="left", type="jump", xpos=40, power=0, times=1, fadetime=0.4, block=true)]
+[characteraction(name="right", type="move", xpos=40,ypos=0,power=60,times=1, fadetime=0.2,block=true)]
+[CameraShake(duration=0.5, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Delay(time=1.2)]
+[PlaySound(key="$swordtsing4")] 
+[characteraction(name="left", type="jump", xpos=50, power=0, times=1, fadetime=0.4, block=true)]
+[characteraction(name="right", type="move", xpos=50,ypos=0,power=60,times=1, fadetime=0.2,block=true)]
+[CameraShake(duration=0.5, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[delay(time=0.51)]
+[PlaySound(key="$swordtsing2")] 
+[characteraction(name="left", type="move", xpos=-80, power=0, times=1, fadetime=0.4, block=true)]
+[characteraction(name="right", type="move", xpos=-120,ypos=0,power=60,times=1, fadetime=0.2,block=true)]
+[CameraShake(duration=0.5, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[delay(time=0.51)]
+[PlaySound(key="$e_atk_bigaxe_n", volume=0.6)]
+[characteraction(name="left", type="move", xpos=-170, power=60, times=1, fadetime=0.4, block=true)]
+[characteraction(name="right", type="move", xpos=-40,ypos=0,power=60,times=1, fadetime=0.4,block=true)]
+[CameraShake(duration=0.5, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[delay(time=0.51)]
+[PlaySound(key="$swordtsing2")] 
+[characteraction(name="left", type="move", xpos=90, power=60, times=1, fadetime=0.4, block=true)]
+[characteraction(name="right", type="move", xpos=-90,ypos=0,power=60,times=1, fadetime=0.4,block=true)]
+[CameraShake(duration=0.5, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[delay(time=0.51)]
+[PlaySound(key="$swordtsing4")] 
+[characteraction(name="left", type="move", xpos=-260, power=60, times=1, fadetime=1, block=true)]
+[characteraction(name="right", type="move", xpos=260,ypos=0,power=60,times=1, fadetime=1,block=true)]
+[CameraShake(duration=0.5, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[delay(time=1.1)]
+[Character(name="avg_npc_532_1#8$1",name2="avg_npc_536_1#2$1",focus=2)]
+[name="Ho'olheyak"]Che belle Arti dell'Originium.
+[name="Ho'olheyak"]È la stessa tecnica che hai usato, a suo tempo, quando hai alzato le mani sulla vostra Direttrice generale?
+[Character(name="avg_npc_532_1#8$1",name2="avg_npc_536_1#2$1",focus=1)]
+[name="Saria"]Per essere una mercenaria, sei un po' troppo curiosa.
+[Dialog]
+[Character(name="avg_npc_532_1#8$1",name2="avg_npc_536_1#2$1")]
+[characteraction(name="left",type="move",xpos=210,fadetime=0.4)]
+[characteraction(name="right",type="move",xpos=-210,fadetime=0.4)]
+[character(fadetime=0.6)]
+[delay(time=0.71)]
+[CameraShake(duration=1, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$swordtsing4")] 
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[PlaySound(key="$swordtsing2")] 
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[PlaySound(key="$swordtsing6")] 
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[CameraShake(duration=1, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[PlaySound(key="$swordtsing4")] 
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[PlaySound(key="$swordtsing2")] 
+[CameraShake(duration=1, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[PlaySound(key="$swordtsing4")] 
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=1, block=true)]
+[delay(time=1.1)]
+[character(name="avg_npc_524_1$1")]
+[name="Cliente del bar"]Si stanno… si stanno picchiando—
+[name="Cliente del bar"]Sono ubriache e fanno casino? Perché non c'è un buttafuori a fermarle?
+[Character(name="avg_npc_521_1#1$1")]
+[name="Mechanist"]…
+[character(name="avg_npc_524_1$1")]
+[name="Cliente del bar"]Sei tu il buttafuori? Sbattile fuori, presto!
+[Character(name="avg_npc_521_1#1$1")]
+[name="Mechanist"]Mi spiace, sono solo un meccanico.
+[name="Mechanist"]Se tenete alla pelle, siete voi che dovete andarvene.
+[dialog]
+[character]
+[PlaySound(key="$a_bat_buildingshaking_1")] 
+[CameraShake(duration=1, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[delay(time=1.5)]
+[character(name="avg_npc_524_1$1")]
+[name="Cliente del bar"]Oddio! Il soffitto sta per crollare, via, via!
+[dialog]
+[playsound(key="$rungeneral")]
+[character(fadetime=1.5)]
+[delay(time=2)] 
+[Character(name="avg_npc_521_1#1$1")]
+[name="Mechanist"]Dottore! Tutto bene?
+[dialog]
+[Character(name="avg_npc_521_1#1$1",focus=-1)]
+[Decision(options="Sto bene.;È il signor informatore a passarsela peggio.", values="1;2")]
+[Predicate(references="1;2")]
+[Decision(options="Mechanist, vai ad aiutare Saria.", values="1")]
+[dialog]
+[character]
+[Predicate(references="1")]
+[PlaySound(key="$swordtsing4", volume=1)]
+[CameraShake(duration=0.5, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Delay(time=0.51)]
+[Dialog]
+[Character(name="char_empty", name2="char_empty")]
+[characteraction(name="right", type="move", xpos=50, fadetime=0.3, block=true)]
+[delay(time=0.51)]
+[PlaySound(key="$fightgeneral", volume=1)]
+[CameraShake(duration=0.5, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[characteraction(name="right", type="move", xpos=100, fadetime=0.5, block=false)]
+[Character(name="char_empty", name2="avg_npc_536_1#2$1",fadetime=0.5)]
+[delay(time=0.51)]
+[Dialog]
+[Character(name="char_empty", name2="avg_npc_536_1#2$1")]
+[characteraction(name="left", type="move", xpos=-200, fadetime=0.3, block=true)]
+[delay(time=0.51)]
+[characteraction(name="left", type="move", xpos=200, fadetime=0.5, block=false)]
+[Character(name="avg_npc_532_1#8$1", name2="avg_npc_536_1#2$1",fadetime=0.5)]
+[delay(time=0.51)]
+[Character(name="avg_npc_532_1#8$1", name2="avg_npc_536_1#2$1",focus=2)]
+[name="Ho'olheyak"]Hai tanta fretta di chiudere il combattimento…
+[name="Ho'olheyak"]Non vuoi che ti tenga compagnia ancora un po'?
+[name="Ho'olheyak"]In Columbia non sono in molti a reggere un tuo colpo, vero?
+[Character(name="avg_npc_532_1#8$1", name2="avg_npc_536_1#2$1",focus=1)]
+[name="Saria"]Con le tue capacità, non sono in molti a potersi permettere il tuo compenso.
+[name="Saria"]Questa faccenda ha poco a che vedere con la Volvort Kochinski, e il tuo modo di combattere non viene da un addestramento militare.
+[name="Saria"]Hai fretta di far perdere le tracce del reagente argenteo.
+[name="Saria"]Quindi il tuo committente è Ferdinand, oppure…
+[Character(name="avg_npc_532_1#8$1", name2="avg_npc_536_1#2$1",focus=2)]
+[name="Ho'olheyak"]…la Direttrice generale?
+[name="Ho'olheyak"]Saria, anche a questo punto, non è lei la prima persona di cui sospetti?
+[Dialog]
+[Character(name="avg_npc_532_1#8$1", name2="avg_npc_536_1#2$1")]
+[PlaySound(key="$swordtsing6", volume=0.6)]
+[characteraction(name="left", type="jump", xpos=100, power=0, times=1, fadetime=0.4, block=true)]
+[characteraction(name="right", type="move", xpos=-150,ypos=0,power=60,times=1, fadetime=0.4,block=true)]
+[CameraShake(duration=1, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Delay(time=0.51)]
+[PlaySound(key="$swordtsing4")] 
+[characteraction(name="left", type="move", xpos=-160, power=60, times=1, fadetime=0.4, block=true)]
+[characteraction(name="right", type="move", xpos=100,ypos=0,power=60,times=1, fadetime=0.4,block=true)]
+[CameraShake(duration=0.5, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[delay(time=1.1)]
+[Character(name="avg_npc_532_1#8$1", name2="avg_npc_536_1#2$1",focus=1)]
+[name="Saria"]Hai troppe cose da spiegare. Non posso lasciarti andare.
+[Character(name="avg_npc_521_1#1$1")]
+[name="Mechanist"]Saria!
+[dialog]
+[character]
+Saria vede chiaramente la posizione del suo compagno. La via di fuga del nemico è bloccata.
+Non serve altro: senza un attimo di esitazione, scatena le sue Arti dell'Originium.
+In un istante si alza una solida parete di smalto, e il taglio della sua mano punta dritto ai punti vitali di Ho'olheyak.
+[dialog]
+[PlaySound(key="$e_atk_circleatk_h")] 
+[CameraShake(duration=0.5, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[delay(time=2.5)]
+[Character(name="avg_npc_536_1#3$1")]
+[name="Ho'olheyak"]A quanto pare la conversazione è finita.
+[Character(name="avg_npc_532_1#8$1")]
+[name="Saria"]Non ti scansi?
+[Character(name="avg_npc_536_1#3$1")]
+[name="Ho'olheyak"]Non serve. Non faccio mai cose con così poche probabilità di riuscita.
+[dialog]
+[Character]
+Le dita di Saria avrebbero dovuto raggiungere il ventre dell'avversaria.
+Ma, stranamente, quella che sentono non è carne umana.
+Sul volto di Ho'olheyak non c'è la minima traccia di dolore.
+Anzi, si avvicina ancora di più, le labbra che quasi sfiorano l'orecchio di Saria.
+[Character(name="avg_npc_536_1#3$1")]
+[name="Ho'olheyak"]Saria, che tu ci creda o no, volevo davvero solo fare due chiacchiere con te.
+[name="Ho'olheyak"]Sono curiosa di te… sono curiosa della Rhine Lab.
+[Character(name="avg_npc_532_1#8$1")]
+[name="Saria"]Arrivando hai ferito un mio compagno. Di solito questo non si chiama attaccare bottone.
+[Character(name="avg_npc_536_1#2$1")]
+[name="Ho'olheyak"]Ehehe… che ci vuoi fare, anch'io ho un lavoro da portare a termine.
+[name="Ho'olheyak"]Lascia che ti dica un'ultima cosa.
+[Character(name="avg_npc_536_1#3$1")]
+[name="Ho'olheyak"]Non avere fretta di diventare mia nemica…
+[name="Ho'olheyak"]Non avere fretta di diventare nemica di nessuno.
+[dialog]
+[stopmusic(fadetime=1)]
+[characteraction(name="middle", type="jump", xpos=400, power=50, times=1, fadetime=1.5)]
+[character(fadetime=1.5)]
+[delay(time=2)] 
+[character(name="avg_npc_532_1#8$1")]
+[name="Saria"]…
+[Character(name="avg_npc_521_1#1$1")]
+[name="Mechanist"]È scappata con un salto? E questo buco nel muro… da dove viene?
+[character(name="avg_npc_532_1#3$1")]
+[name="Saria"]L'ho fatto io.
+[Character(name="avg_npc_521_1#1$1")]
+[name="Mechanist"]Le sue Arti dell'Originium ti hanno ingannata?
+[character(name="avg_npc_532_1#1$1")]
+[name="Saria"]Non erano Arti dell'Originium, ma una qualche tecnologia.
+[name="Saria"]Ha alterato la composizione dell'aria in una certa area intorno a sé, disturbando il collegamento tra me e i costrutti delle mie Arti, e il mio ultimo colpo è andato fuori bersaglio.
+[name="Saria"]Questa tecnologia… non l'avevo mai vista prima.
+[dialog]
+[Character(name="avg_npc_532_1#1$1",focus=-1)]
+[Decision(options="Muelsyse…;Che possa anche interrompere il legame tra chi lancia un'Arte e le molecole d'acqua?", values="1;2")]
+[Predicate(references="1")]
+[Character(name="avg_npc_521_1#1$1")]
+[name="Mechanist"]È molto probabile che la scomparsa di Muelsyse abbia a che fare con lei.
+[Predicate(references="2")]
+[Character(name="avg_npc_521_1#1$1")]
+[name="Mechanist"]Può darsi.
+[name="Mechanist"]Ci ho pensato anch'io: riscaldare l'aria in una direzione precisa non è una tecnologia così avanzata, non basterebbe a mettere fuori gioco Muelsyse.
+[Predicate(references="1;2")]
+[character(name="avg_npc_532_1#1$1")]
+[name="Saria"]Dottore, propongo di inseguirla subito.
+[name="Saria"]Sia per le informazioni che ha in mano, sia per la strana tecnologia che usa—
+[name="Saria"]Questa signora Liberi è estremamente pericolosa.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[Background(image="29_g2_edgeofbase",screenadapt="showall")]
+[Delay(time=1)]
+[PlayMusic(intro="$nervous_intro", key="$nervous_loop", volume=0.7)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]	
+[character(name="avg_npc_528_1#1$1")]
+[name="Membro della Sezione difesa"]Sceriffo, dove sta andando?
+[character(name="avg_npc_527_1#1$1")]
+[name="Mary"]Non sapevo di doverti fare rapporto.
+[character(name="avg_npc_528_1#1$1")]
+[name="Membro della Sezione difesa"]Dai registri risulta che ha preso le chiavi di un veicolo…
+[character(name="avg_npc_527_1#1$1")]
+[name="Mary"]Oh, prendo in prestito un bene della vostra Rhine.
+[name="Mary"]Se ci tieni, fai pure rapporto per me a quello stronzo del vostro direttore, come diavolo si chiama.
+[character(name="avg_npc_528_1#1$1")]
+[name="Membro della Sezione difesa"]…Sceriffo.
+[character(name="avg_npc_527_1#1$1")]
+[name="Mary"]Hai qualcos'altro da dire? Sbrigati, per favore, vado di fretta.
+[character(name="avg_npc_528_1#1$1")]
+[name="Membro della Sezione difesa"]Signora Mary Banner, lei è cresciuta fin da piccola a Steelham, a nord di Trimounts. Sonny Romano era suo vicino di casa e suo caro compagno di scuola alle medie.
+[character(name="avg_npc_527_1#1$1")]
+[name="Mary"]Hai indagato su di me?
+[character(name="avg_npc_528_1#1$1")]
+[name="Membro della Sezione difesa"]Quattro anni fa Romano è stato registrato come infetto, ha concluso il tirocinio presso uno studio legale ed è tornato a Steelham. Sei mesi dopo ha smesso di pagare i contributi dell'assicurazione sanitaria.
+[name="Membro della Sezione difesa"]Eppure il suo nome è comparso nell'elenco di questa squadra di pionieri solo tre mesi e diciassette giorni dopo.
+[name="Membro della Sezione difesa"]In tutto quel periodo, dove si è nascosto?
+[character(name="avg_npc_527_1#1$1")]
+[name="Mary"]E io che ne so?
+[character(name="avg_npc_528_1#1$1")]
+[name="Membro della Sezione difesa"]Prevenire i problemi fa parte del lavoro di noi della Sezione difesa.
+[character(name="avg_npc_527_1#1$1")]
+[name="Mary"]…Ragazzino, non pensare di spaventarmi recitando a memoria un paio di schede.
+[character(name="avg_npc_527_1#5$1")]
+[name="Mary"]Ci ho messo cinque anni ad arrivare dove sono, credi che non sappia come trattare con voi vermi allevati dalle grandi aziende?
+[character(name="avg_npc_528_1#1$1")]
+[name="Membro della Sezione difesa"]Ehm ehm— Signora, non ho mai messo in dubbio le sue capacità.
+[character(name="avg_npc_527_1#1$1")]
+[name="Mary"]Allora non costringermi a mollarti nelle lande in pasto alle bestie zannute.
+[character(name="avg_npc_528_1#1$1")]
+[name="Membro della Sezione difesa"]…Sceriffo, forse non mi crede, ma volevo solo metterla in guardia.
+[name="Membro della Sezione difesa"]Lei… ogni tanto mi ricorda la mia ex superiore. La rispettavo molto, ma si è lasciata condizionare dai sentimenti personali e si è rovinata la carriera con le sue mani.
+[name="Membro della Sezione difesa"]Non vorrei vederla prendere la stessa strada.
+[character(name="avg_npc_527_1#1$1")]
+[name="Mary"]Ah… sentimenti personali?
+[name="Mary"]Anche se questa roba potesse salvare delle persone…
+[name="Mary"]…non salverebbe chi va a cercarsi la morte.
+[character(name="avg_npc_528_1#1$1")]
+[name="Membro della Sezione difesa"]…
+[Dialog]
+[character(name="avg_npc_527_1#1$1")]
+[playsound(key="$motorbikestart")]
+[character(fadetime=1.5)]
+[delay(time=3.5)] 
+[character(name="avg_npc_528_1#1$1")]
+[name="Membro della Sezione difesa"]Comunicazione d'emergenza—
+[name="Membro della Sezione difesa"]Mettetemi in contatto con il direttore Ferdinand.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[Background(image="29_g4_corridor",screenadapt="showall")]
+[Delay(time=1)]
+[playMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.7)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]	
+[character(name="avg_135_halo_1#8$1")]
+[name="Elena"]…Registrazione numero diciassette, coordinate: corridoio della zona 9.
+[name="Elena"]La posizione del bersaglio non è cambiata rispetto alla registrazione precedente…
+[name="Elena"]Mh… La struttura delle particelle di base è stabile.
+[dialog]
+[Delay(time=1.5)]
+[character(name="avg_135_halo_1#3$1")]
+[name="Elena"]—
+[name="Elena"]Ancora niente segnale, non riesco a mandare fuori nessun messaggio.
+[character(name="avg_135_halo_1#9$1")]
+[name="Elena"](Non posso rimanere indietro col lavoro, devo modificare il piano al più presto…)
+[name="Elena"](Appena tornano le comunicazioni, devo far arrivare questi rapporti al capo.)
+[dialog]
+[playsound(key="$d_gen_walk_n")]
+[character(name="avg_108_silent_1#1$1",fadetime=1.5)]
+[delay(time=2.5)]
+[name="Silence"]…Elena?
+[characteraction(name="middle", type="jump" , power=5, times=2, fadetime=0.51,block=true)]
+[character(name="avg_135_halo_1#7$1")]
+[name="Elena"]Coff… coff coff.
+[character(name="avg_108_silent_1#10$1")]
+[name="Silence"]Che ci fai qui?
+[character(name="avg_135_halo_1#3$1")]
+[name="Elena"]Io… sono venuta a fare due passi per prendere un po' d'aria.
+[character(name="avg_108_silent_1#6$1")]
+[name="Silence"]Capisco che tu abbia del risentimento verso i pionieri… ma è meglio restare insieme.
+[name="Silence"]L'ultimo attacco è stato dieci minuti fa, e qui vicino.
+[name="Silence"]Se quelle cose ricompaiono, da sola corri un grosso pericolo.
+[character(name="avg_135_halo_1#10$1")]
+[name="Elena"]Va bene, torno subito.
+[character(name="avg_108_silent_1#6$1")]
+[name="Silence"]Aspetta.
+[character(name="avg_108_silent_1#10$1")]
+[name="Silence"]Prima di tornare… sei sicura di non avere niente da dirmi?
+[character(name="avg_135_halo_1#8$1")]
+[name="Elena"]Non capisco di cosa parli.
+[character(name="avg_108_silent_1#6$1")]
+[name="Silence"]I pionieri sono emotivamente instabili. Se li facciamo arrabbiare di nuovo, Joyce correrà dei rischi.
+[name="Silence"]Per questo capisco che tu non voglia dire la verità davanti a loro.
+[name="Silence"]Ma qui ci siamo solo io e te.
+[character(name="avg_135_halo_1#8$1")]
+[name="Elena"]Vuoi chiedermi degli esperimenti?
+[name="Elena"]Non fai parte del progetto, a meno che tu non presenti una richiesta all'azienda…
+[character(name="avg_108_silent_1#10$1")]
+[name="Silence"]Smettila di rifilarmi queste scuse.
+[character(name="avg_135_halo_1#8$1")]
+[name="Elena"]…
+[character(name="avg_108_silent_1#6$1")]
+[name="Silence"]So che mi stai nascondendo molte cose.
+[name="Silence"]Non sono arrabbiata. Siamo amiche, e anche colleghe. Le regole di riservatezza della Rhine Lab sono sempre state severe, e anche al di là delle regole ognuno è abituato a tenere per sé quello che pensa davvero.
+[character(name="avg_135_halo_1#3$1")]
+[name="Elena"]Olivia, non è che io…
+[character(name="avg_108_silent_1#6$1")]
+[name="Silence"]Non lo fai apposta.
+[name="Silence"]Lo so. Come potrei non saperlo?
+[name="Silence"]In azienda gli infetti non sono molti. Quando eri appena arrivata, durante la pausa pranzo mi hai salutata tu per prima… e un collega della Sezione energia ti ha presa da parte per dirti di nascosto che ero un'infetta.
+[name="Silence"]Ma tu sei venuta da me lo stesso.
+[character(name="avg_135_halo_1#6$1")]
+[name="Elena"]Non me ne frega niente delle pietre che hai addosso, chi è che non ha qualche difetto? Quelli che sparlano di te sono forse perfetti?
+[name="Elena"]Anche dopo… nemmeno delle pietre che ho addosso io mi è mai importato!
+[character(name="avg_108_silent_1#2$1")]
+[name="Silence"]Già, questa è l'Elena Urbica che conosco.
+[character(name="avg_135_halo_1#3$1")]
+[name="Elena"]Io…
+[character(name="avg_108_silent_1#7$1")]
+[name="Silence"]Sai benissimo che gli esperimenti qui hanno avuto dei problemi.
+[name="Silence"]Fin dall'inizio sapevi cosa sono quelle cose argentee.
+[character(name="avg_108_silent_1#4$1")]
+[name="Silence"]Stanno minacciando le nostre vite… e quelle di tutti gli innocenti là fuori.
+[character(name="avg_108_silent_1#7$1")]
+[name="Silence"]L'Elena che conosco non resterebbe mai a guardare mentre succede una cosa così terribile.
+[character(name="avg_108_silent_1#4$1")]
+[name="Silence"]Che cosa ti ha spinto a tacere?
+[name="Silence"]È stato Ferdinand…
+[character(name="avg_135_halo_1#8$1")]
+[name="Elena"]…Olivia, questo è il mio lavoro.
+[name="Elena"]Come Helen, come tantissimi altri ricercatori che lavorano per la Rhine Lab… il mio sogno è qui.
+[character(name="avg_135_halo_1#3$1")]
+[name="Elena"]Mi hai detto che un tempo anche tu eri grata al direttore Parvis e alla Rhine Lab. E io…
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character]
+[musicvolume(volume=0.2, fadetime=1)]
+[Delay(time=2)]
+[Background(image="bg_hotel",screenadapt="showall")]
+[CameraEffect(effect="Grayscale", amount=0.8, keep=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[Blocker(a=0.5, r=0, g=0, b=0, fadetime=1, block=true)]
+[Subtitle(text="Recita a memoria quella mappa stellare.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Non farmi vedere i voti della verifica di fisica. Il massimo dei voti? Vale quanto uno zero: niente.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Sei una figlia della famiglia Urbica. Studiare queste inutili nozioni terrene non fa che disonorare il tuo nome.", x=300, y=370, alignment="center", size=24, delay=0.04, width=800)]
+[Subtitle(text="Astgenne, mi hai profondamente deluso.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[subtitle]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=2)]
+[Background(image="29_g9_headquarter",screenadapt="showall")]
+[CameraEffect(effect="Grayscale", amount=0.8, keep=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[Blocker(a=0.5, r=0, g=0, b=0, fadetime=1, block=true)]
+[Subtitle(text="…È questo il risultato di oltre un mese di lavoro?", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="……", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Non nego che tu abbia talento, ma nel mondo della ricerca di Columbia il talento ce l'hanno tutti, ed è la cosa che vale meno.", x=300, y=370, alignment="left", size=24, delay=0.04, width=800)]
+[Subtitle(text="Hai determinazione, ma una determinazione mai messa alla prova può essere molto fragile.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Sei diligente, ma la diligenza senza una direzione equivale all'avventatezza.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Quest'epoca aspetta proprio te per essere cambiata: ogni occasione che sprechi è una perdita potenzialmente enorme, per te e per l'epoca in cui vivi.", x=300, y=370, alignment="left", size=24, delay=0.04, width=800)]
+[Subtitle(text="Elena, ti ho scelta tra migliaia di studenti. Sarà meglio che non si riveli un errore.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[subtitle]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]
+[CameraEffect(effect="Grayscale", fadetime=0, amount=0, block=true)]
+[Background(image="29_g4_corridor",screenadapt="showall")]
+[character(name="avg_135_halo_1#3$1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[musicvolume(volume=0.7, fadetime=1)]
+[Delay(time=1)]
+[character(name="avg_135_halo_1#9$1")]
+[name="Elena"]…Ferdinand è l'obiettivo a cui aspiro.
+[character(name="avg_108_silent_1#10$1")]
+[name="Silence"]Che cosa ti ha promesso? Che se aiuti la direttrice Franks a finire questo esperimento ti farà guidare un progetto tutto tuo? Oppure…
+[character(name="avg_135_halo_1#9$1")]
+[name="Elena"]Olivia, anche tu, come mia sorella, mi consideri ancora una bambina che aspetta trepidante una caramella?
+[character(name="avg_135_halo_1#6$1")]
+[name="Elena"]So che hai molti pregiudizi su Ferdinand… sul direttore, e che le indagini che hai condotto su di lui in questi anni gli hanno già creato non pochi problemi…
+[character(name="avg_135_halo_1#9$1")]
+[name="Elena"]Lasciamo stare, non devo certo difenderlo io.
+[name="Elena"]Però avrebbe potuto rifiutare il tuo intervento e quello di Rhodes Island.
+[name="Elena"]Anche lui vuole cambiare la Rhine Lab, cambiare Columbia… e sono convinta che, se ne avrà l'occasione, ci riuscirà davvero.
+[character(name="avg_108_silent_1#5$1")]
+[name="Silence"]Tu… ti fidi così tanto di Ferdinand?
+[character(name="avg_108_silent_1#10$1")]
+[name="Silence"]Lo sai che la Rhine…
+[dialog]
+[stopmusic]
+[PlaySound(key="$bodyfalldown1")]
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true)]
+[delay(time=1.3)]
+[character(name="avg_108_silent_1#4$1")]
+[name="Silence"]Chi c'è…?
+[character(name="avg_135_halo_1#6$1")]
+[name="Elena"]Ci hanno raggiunte di nuovo quelle cose?!
+[Dialog]
+[character]
+[playsound(key="$d_gen_walk_n")]
+[character(name="avg_npc_534_1#1$1",fadetime=1.5)]
+[delay(time=2.5)]
+[PlayMusic(intro="$nervous_intro", key="$nervous_loop", volume=0.7)]
+[character(name="avg_108_silent_1#5$1")]
+[name="Silence"]Sono quelli della squadra di pionieri!
+[character(name="avg_npc_534_1#1$1")]
+[name="Pioniere"]Non avvicinatevi!
+[name="Pioniere"]Allora… allora il capo aveva ragione su tutto, voi, voi ci considerate davvero bestie da laboratorio…
+[character(name="avg_135_halo_1#3$1")]
+[name="Silence"]Forse ha frainteso…
+[character(name="avg_npc_534_1#1$1")]
+[name="Pioniere"]Vuoi ancora prenderci in giro?
+[name="Pioniere"]Io… non ci casco più! Tutto il bene che ci avete fatto era una finzione!
+[character(name="avg_108_silent_1#6$1")]
+[name="Silence"]Si calmi, per favore… Lei si chiama Myers, giusto?
+[name="Silence"]Signor Myers, se non si fida di noi, Sonny è qui vicino: lasci che sia lui a spiegarle.
+[character(name="avg_npc_534_1#1$1")]
+[name="Pioniere"]Non voglio… non voglio morire qui…
+[name="Pioniere"]Questo maledetto… maledetto corridoio! Non finisce mai… mi toglie il respiro, come le mura alte delle zone di ricovero per infetti.
+[name="Pioniere"]Lasciami andare, lasciateci uscire… ti prego, ti supplico!
+[name="Pioniere"]Se non accetti, io… io la ammazzo!
+[character(name="avg_128_plosis_1#8$1")]
+[name="Ptilopsis"]…
+[character(name="avg_108_silent_1#5$1")]
+[name="Silence"]Joyce!
+[character(name="avg_135_halo_1#7$1")]
+[name="Elena"]Come… come è potuto succedere?
+[character(name="avg_135_halo_1#6$1")]
+[name="Elena"]No, lascia andare Joyce… non farle del male!
+[dialog]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[Background(image="29_g7_mainstreet_n",screenadapt="showall")]
+[Delay(time=1)]
+[playMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.7)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]	
+[playsound(key="$d_gen_walk_n")]
+[character(name="avg_npc_532_1#1$1",name2="avg_npc_521_1#1$1",fadetime=1.5)]
+[delay(time=2.5)]
+[character(name="avg_npc_532_1#1$1",name2="avg_npc_521_1#1$1",focus=2)]
+[name="Mechanist"]Dalle tracce sul terreno, è appena passata di qui.
+[character(name="avg_npc_532_1#1$1",name2="avg_npc_521_1#1$1",focus=1)]
+[name="Saria"]Riesci a capire in che direzione è andata?
+[character(name="avg_npc_532_1#1$1",name2="avg_npc_521_1#1$1",focus=2)]
+[name="Mechanist"]Il vicolo laggiù.
+[character(name="avg_npc_532_1#1$1",name2="avg_npc_521_1#1$1",focus=1)]
+[name="Saria"]Continuiamo a inseguirla.
+[dialog]
+[character(name="avg_npc_532_1#1$1",name2="avg_npc_521_1#1$1",focus=-1)]
+[Decision(options="Un momento.;Ci sono ancora un paio di punti da chiarire.", values="1;2")]
+[Predicate(references="1;2")]
+[character(name="avg_npc_532_1#1$1",name2="avg_npc_521_1#1$1",focus=1)]
+[name="Saria"]Dottore, hai notato qualcosa di nuovo?
+[dialog]
+[character(name="avg_npc_532_1#1$1",name2="avg_npc_521_1#1$1",focus=-1)]
+[Decision(options="Lo scontro di prima… l'abbiamo vinto?", values="1")]
+[Predicate(references="1")]
+[character(name="avg_npc_532_1#1$1",name2="avg_npc_521_1#1$1",focus=1)]
+[name="Saria"]Non mi interessa vincere o perdere un singolo scontro.
+[character(name="avg_npc_532_1#1$1",name2="avg_npc_521_1#1$1",focus=2)]
+[name="Mechanist"]…Ho capito cosa intende il Dottore.
+[name="Mechanist"]Quella Liberi non poteva batterci, ma non doveva nemmeno perdere così in fretta.
+[name="Mechanist"]Avrebbe potuto resistere almeno altri tre minuti.
+[dialog]
+[character(name="avg_npc_532_1#1$1",name2="avg_npc_521_1#1$1",focus=-1)]
+[Decision(options="Oppure avrebbe potuto ritirarsi prima che arrivasse Mechanist.", values="1")]
+[Predicate(references="1")]
+[Decision(options="Sembrava che aspettasse apposta l'arrivo mio e di Mechanist.;Sembrava che volesse lasciarci apposta un messaggio.", values="1;2")]
+[Predicate(references="1;2")]
+[character(name="avg_npc_532_1#8$1",name2="avg_npc_521_1#1$1",focus=1)]
+[name="Saria"]Vuole attirarci in questo vicolo.
+[character(name="avg_npc_532_1#8$1",name2="avg_npc_521_1#1$1",focus=2)]
+[name="Mechanist"]E allora ci entriamo lo stesso?
+[dialog]
+[character(name="avg_npc_532_1#8$1",name2="avg_npc_521_1#1$1",focus=-1)]
+[Decision(options="Sì, entriamo.", values="1")]
+[dialog]
+[Predicate(references="1")]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[Background(image="29_g8_alley_n",screenadapt="showall")]
+[Delay(time=1)]
+[PlayMusic(intro="$mist_intro", key="$mist_loop", volume=0.7)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]	
+[Character(name="avg_npc_399_1#1$1")]
+[name="Mercenario columbiano"]Signora, siamo pronti.
+[Character(name="avg_npc_536_1#1$1")]
+[name="Ho'olheyak"]Bene.
+[Character(name="avg_npc_399_1#1$1")]
+[name="Mercenario columbiano"]Ci raggiungeranno presto, vero?
+[Character(name="avg_npc_536_1#3$1")]
+[name="Ho'olheyak"]Conoscendo Saria, anche se ha capito che voglio attirarla qui, verrà di sicuro.
+[Character(name="avg_npc_399_1#1$1")]
+[name="Mercenario columbiano"]Sono ancora un po' preoccupato… ecco, l'armatura potenziata…
+[name="Mercenario columbiano"]Non serve davvero il permesso del signor Ferdinand?
+[Character(name="avg_npc_536_1#10$1")]
+[name="Ho'olheyak"]Allora vuoi riconsiderare la mia proposta di prima?
+[Character(name="avg_npc_399_1#1$1")]
+[name="Mercenario columbiano"]Intende mettere me… No, no, non ho detto niente.
+[Character(name="avg_npc_536_1#3$1")]
+[name="Ho'olheyak"]Questo è un test.
+[name="Ho'olheyak"]Il nostro committente sarà felice di vederne i risultati.
+[Character(name="avg_npc_399_1#1$1")]
+[name="Mercenario columbiano"]Signora, sento dei passi!
+[Character(name="avg_npc_536_1#1$1")]
+[name="Ho'olheyak"]Avvisa la squadra di ricognizione: si comincia.
+[Character(name="avg_npc_399_1#1$1")]
+[name="Mercenario columbiano"]E noi?
+[Character(name="avg_npc_536_1#1$1")]
+[name="Ho'olheyak"]Ritirata.
+[Dialog]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[Image]

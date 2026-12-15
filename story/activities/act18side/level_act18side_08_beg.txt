@@ -1,0 +1,1293 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[stopmusic]
+[Dialog]
+[Background(image="28_g7_concerthall_outside",screenadapt="coverall")]
+[Delay(time=1)]
+[PlayMusic(intro="$path_intro", key="$path_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=2)]
+[Character(name="avg_npc_497_1#1$1")]
+[name="Spettatore impaziente"]Forza, io farò il tifo per te dalla platea!
+[Character(name="avg_npc_496_1#1$1")]
+[name="Musicista in ansia"]Però… anche se mi sono esercitato fino a oggi, non mi sento ancora molto sicuro…
+[name="Musicista in ansia"]E poi c'è quella profezia… parlava di un duetto, e se si riferisse proprio a me…
+[Character(name="avg_npc_497_1#1$1")]
+[name="Spettatore impaziente"]Ma dai, niente paura, niente paura! Le persone colpite ieri sera sono state tutte curate, oggi andrà sicuramente tutto bene!
+[Character(name="avg_npc_493_1#1$1")]
+[name="Critico pignolo"]È la prima volta che mi ritrovo in un posto con così tanti infetti. Spero che questo concerto ne valga la pena.
+[name="Critico pignolo"]Il signor Czerny è arrivato?
+[Character(name="avg_npc_492_1#1$1")]
+[name="Nobile che si dà arie da intenditore"]A sentire l'organizzatore, anche lui è stato coinvolto nel trambusto delle lumache di Originium di ieri sera, ma non ha annullato la sua esibizione di oggi.
+[Character(name="avg_npc_493_1#1$1")]
+[name="Critico pignolo"]Hmph… meglio così.
+[Character(name="avg_npc_496_1#1$1")]
+[name="Infetto educato"]Prego, signori, accomodatevi pure. Il signor Czerny arriverà a breve.
+[Character(name="avg_npc_493_1#1$1")]
+[name="Critico pignolo"]Non ci stai prendendo in giro, vero? Non è che, appena saremo entrati nella sala, chiuderete le porte e annuncerete che il signor Czerny non può venire—
+[Character(name="avg_npc_496_1#1$1")]
+[name="Infetto educato"]Stia tranquillo, non succederà affatto. Il signor Czerny ha soltanto preso un raffreddore, e arriverà presto alla Sala Afterglow…
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[Background(image="bg_ltroom",screenadapt="coverall")]
+[Delay(time=1)]
+[playMusic(intro="$darkalley_intro", key="$darkalley_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]
+[Character(name="avg_npc_486_1#7$1")]
+[name="Biegler"]Quel vecchiaccio… Lo sapevo che quei documenti non potevano essere spariti nel nulla.
+[name="Biegler"]Di lui mi occuperò più tardi. I documenti non sono importanti: quello che conta sono le ricerche sulla Voce Terrena in sé.
+[Character(name="avg_npc_486_1#4$1")]
+[name="Biegler"]—Sta andando alla sala da concerto?
+[name="Biegler"]Lascia stare… Che vada pure.
+[Dialog]
+[PlaySound(key="$d_avg_telephone", volume=1)]
+[delay(time=1)]
+[Dialog]
+[Character(name="avg_npc_486_1#4$1", name2="char_empty")]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[characteraction(name="right", type="move", xpos=200, fadetime=0.3, block=true)]
+[delay(time=0.51)]
+[characteraction(name="right", type="move", xpos=-200, fadetime=1, block=false)]
+[Character(name="avg_npc_486_1#4$1", name2="avg_npc_484_1#1$1",fadetime=0.7)]
+[delay(time=1.5)]
+[character(name="avg_npc_486_1#4$1",name2="avg_npc_484_1#7$1",focus=2)]
+[name="Gertrude"]A quanto pare, nemmeno il lavoro dell'agente segreto è una passeggiata.
+[character(name="avg_npc_486_1#1$1",name2="avg_npc_484_1#7$1",focus=1)]
+[name="Biegler"]Hmph, invece di preoccuparsi per me, farebbe meglio a pensare a sé stessa, contessa Strollo.
+[name="Biegler"]Proteggere i lealisti del Re Stregone nel proprio feudo e sostenere in segreto le ricerche sulla Voce Terrena: sono crimini gravissimi.
+[character(name="avg_npc_486_1#1$1",name2="avg_npc_484_1#7$1",focus=2)]
+[name="Gertrude"]A proposito, signor agente segreto, sono curiosa: secondo i vostri registri, come sono morti mio padre e mio fratello?
+[character(name="avg_npc_486_1#7$1",name2="avg_npc_484_1#7$1",focus=1)]
+[name="Biegler"]Non cambi argomento.
+[character(name="avg_npc_486_1#7$1",name2="avg_npc_484_1#6$1",focus=2)]
+[name="Gertrude"]C'entrano eccome con l'argomento.
+[character(name="avg_npc_486_1#1$1",name2="avg_npc_484_1#6$1",focus=1)]
+[name="Biegler"]…
+[character(name="avg_npc_486_1#2$1",name2="avg_npc_484_1#6$1",focus=1)]
+[name="Biegler"]Suo padre, quindici anni fa, dava protezione alle ricerche sulla Voce Terrena. Quando lo scoprimmo, voleva fare i nomi di chi c'era dietro, ma venne messo a tacere prima di poterlo fare.
+[name="Biegler"]Se lei ne era al corrente, i sospetti su di lei si aggravano ancora, contessa Strollo.
+[character(name="avg_npc_486_1#2$1",name2="avg_npc_484_1#6$1",focus=2)]
+[name="Gertrude"]Crede forse che stia cercando di insabbiare la faccenda?
+[character(name="avg_npc_486_1#1$1",name2="avg_npc_484_1#6$1",focus=1)]
+[name="Biegler"]…
+[character(name="avg_npc_486_1#1$1",name2="avg_npc_484_1#12$1",focus=2)]
+[name="Gertrude"]Anche l'idea che avevo di mio padre è cambiata col tempo.
+[name="Gertrude"]Da bambina pensavo che mio padre fosse la persona più spaventosa del mondo: la sua volontà era assoluta, e nessuno poteva fargli cambiare una decisione.
+[name="Gertrude"]Se correvo e saltavo dappertutto, mio padre mi chiudeva in castigo; se chiacchieravo a tavola, mi toglieva la cena e mi costringeva a parlare al muro per un'ora intera…
+[name="Gertrude"]Poi, crescendo, il timore reverenziale per mio padre non fece che aumentare. Vidi con i miei occhi come i nobili minori adulavano il conte Strollo, e con quale sufficienza il signor conte li trattava.
+[name="Gertrude"]Persino gli emissari del Re Stregone, quando venivano nella guglia degli Strollo, dovevano parlare a bassa voce, senza l'arroganza che sfoggiavano laggiù a terra…
+[name="Gertrude"]Questa era la famiglia Strollo: la famiglia su cui un tempo il nostro signore, quell'Elettore, faceva più affidamento.
+[character(name="avg_npc_486_1#1$1",name2="avg_npc_484_1#8$1",focus=2)]
+[name="Gertrude"]Ma tutto questo cambiò con la caduta del Re Stregone.
+[musicvolume(volume=0.2, fadetime=1)]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Delay(time=1)]
+[Background(image="28_g5_czernyhome",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[musicvolume(volume=0.4, fadetime=1)]
+[character(name="avg_4047_pianst_1#4$1",name2="avg_1024_hbisc2_1#5$1",focus=2)]
+[name="Hibiscus"]Lo dico subito: lei adesso è in pessime condizioni.
+[name="Hibiscus"]Come medico, dovrei impedirle di andare a suonare alla sala da concerto.
+[character(name="avg_4047_pianst_1#4$1",name2="avg_1024_hbisc2_1#5$1",focus=1)]
+[name="Czerny"]Eppure non mi sembri intenzionata a fermarmi.
+[character(name="avg_4047_pianst_1#4$1",name2="avg_1024_hbisc2_1#2$1",focus=2)]
+[name="Hibiscus"]…Non voglio che il brano per cui ha bruciato la sua vita finisca a prendere polvere.
+[character(name="avg_4047_pianst_1#8$1",name2="avg_1024_hbisc2_1#2$1",focus=1)]
+[name="Czerny"]Vedo che hai imparato anche tu a essere un po' più flessibile.
+[character(name="avg_4047_pianst_1#8$1",name2="avg_1024_hbisc2_1#7$1",focus=2)]
+[name="Hibiscus"]Ho solo capito che, a volte, anche tra gli obiettivi bisogna stabilire delle priorità.
+[musicvolume(volume=0.2, fadetime=1)]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Delay(time=1)]
+[Background(image="bg_ltroom",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[musicvolume(volume=0.4, fadetime=1)]
+[character(name="avg_npc_486_1#1$1",name2="avg_npc_484_1#6$1",focus=2)]
+[name="Gertrude"]Ho sempre trovato ridicolo che mio padre fosse così stupido da sostenere sinceramente il dominio del Re Stregone.
+[name="Gertrude"]Era talmente stupido da rifiutarsi persino di nascondere quello che pensava.
+[name="Gertrude"]Sotto la sua guida, la famiglia Strollo perse in fretta l'appoggio degli Elettori.
+[name="Gertrude"]La nostra famiglia perse anche i feudi di due città mobili e fu costretta a ripiegare qui, a Vyseheim, una città senza alcuna attrattiva, vicina a Urtica, la terra natale del Re Stregone.
+[character(name="avg_npc_486_1#1$1",name2="avg_npc_484_1#7$1",focus=2)]
+[name="Gertrude"]Un conte Strollo a governare Vyseheim: non le pare un abbinamento ridicolo?
+[character(name="avg_npc_486_1#4$1",name2="avg_npc_484_1#7$1",focus=1)]
+[name="Biegler"]Quindi, insoddisfatto, suo padre cominciò a prendere contatti con i lealisti del Re Stregone.
+[character(name="avg_npc_486_1#4$1",name2="avg_npc_484_1#7$1",focus=2)]
+[name="Gertrude"]Ah, è quello che pensavo allora, ma lei evidentemente non è ingenuo come lo ero io, signor agente segreto.
+[name="Gertrude"]Voi agenti segreti dovreste saperlo meglio di me: il vecchio Strollo era in contatto con i lealisti del Re Stregone fin dall'inizio, non è così?
+[character(name="avg_npc_486_1#4$1",name2="avg_npc_484_1#4$1",focus=2)]
+[name="Gertrude"]A proposito, signor agente segreto, prima non mi ha risposto: secondo voi, com'è morto mio fratello?
+[character(name="avg_npc_486_1#1$1",name2="avg_npc_484_1#4$1",focus=1)]
+[name="Biegler"]Suo fratello è morto per un'intossicazione alimentare: questa è la versione ufficiale, ed è anche la nostra conclusione definitiva.
+[character(name="avg_npc_486_1#1$1",name2="avg_npc_484_1#7$1",focus=2)]
+[name="Gertrude"]Un'intossicazione alimentare. Ah ah.
+[character(name="avg_npc_486_1#1$1",name2="avg_npc_484_1#12$1",focus=2)]
+[name="Gertrude"]Facciamo così: mi dica, signor agente segreto, fin dove arrivano le vostre informazioni su mio padre.
+[name="Gertrude"]In cambio, io le dirò come è morto davvero mio fratello.
+[character(name="avg_npc_486_1#5$1",name2="avg_npc_484_1#12$1",focus=1)]
+[name="Biegler"]I “lealisti del Re Stregone”: in realtà noi non usiamo questa espressione, è troppo generica.
+[name="Biegler"]Tra quei bastardi che vogliono evocare lo spirito del Re Stregone, c'è chi venera la sua potenza e chi rimpiange i vantaggi politici che aveva ottenuto quando lui era al potere.
+[name="Biegler"]Suo padre apparteneva senza dubbio ai secondi.
+[name="Biegler"]E dietro i secondi c'è un'enorme rete, di cui suo padre era solo un piccolo filo.
+[character(name="avg_npc_486_1#7$1",name2="avg_npc_484_1#12$1",focus=1)]
+[name="Biegler"]E poi, contessa Strollo, non dimentichi che qui sono io a interrogare lei, non a trattare con lei.
+[name="Biegler"]L'unico motivo per cui le rispondo è che la causa della morte di suo fratello non siamo davvero riusciti a scoprirla.
+[character(name="avg_npc_486_1#7$1",name2="avg_npc_484_1#4$1",focus=2)]
+[name="Gertrude"]…Hm?
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[Background(image="28_g7_concerthall_outside",screenadapt="coverall")]
+[Delay(time=1)]
+[PlayMusic(intro="$newhope01_intro", key="$newhope01_loop", volume=0.2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]
+[PlaySound(key="$d_avg_crwddiscuss_outside", channel="slide",loop=true,volume=0.8)]
+[delay(time=1.2)]
+[character(name="avg_npc_497_1#1$1",name2="avg_npc_499_1#1$1",focus=1)]
+[name="Abitante di Afterglow commosso"]Guardate, c'è il signor Czerny con quella dottoressa!
+[stopsound(channel="slide", fadetime=3)]
+[character(name="avg_npc_497_1#1$1",name2="avg_npc_499_1#1$1",focus=2)]
+[name="Abitante di Afterglow entusiasta"]Signor Czerny, sta bene?
+[Character(name="avg_4047_pianst_1#8$1")]
+[name="Czerny"]Coff, sto bene.
+[character(name="avg_npc_497_1#1$1",name2="avg_npc_499_1#1$1",focus=2)]
+[name="Abitante di Afterglow entusiasta"]Abbiamo sentito tutti che oggi suonerà un brano nuovo, è vero?!
+[Character(name="avg_4047_pianst_1#8$1")]
+[name="Czerny"]Sì.
+[name="Czerny"]La sala da concerto ha pochi posti, e non tutti voi potrete sentirlo subito, ma più avanti verrò a suonarlo per voi.
+[character(name="avg_npc_497_1#1$1",name2="avg_npc_499_1#1$1",focus=1)]
+[name="Abitante di Afterglow commosso"]Che bello!
+[Character(name="avg_4047_pianst_1#5$1")]
+[name="Czerny"]Coff…
+[Character(name="avg_1024_hbisc2_1#4$1")]
+[name="Hibiscus"]Non si sforzi troppo, signor Czerny.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[character]
+[delay(time=0.51)]
+[Image(image="28_i08",screenadapt="coverall", fadetime=0)]
+[musicvolume(volume=0.4, fadetime=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=2)]
+La strada dalla casa di Czerny alla Sala Afterglow non è lunga, ma Czerny cammina molto lentamente.
+In realtà Hibiscus non sa se Czerny riuscirà ancora a suonare al concerto.
+L'oripatia è una malattia concreta, non qualcosa di inconsistente che si possa sconfiggere con la forza di volontà.
+Ma, in questo momento, lei sceglie di avere fiducia nella volontà del musicista.
+Hibiscus sente che Czerny mette tutto sé stesso nello sforzo di non cadere.
+Lei può soltanto sorreggerlo, perché lo sforzo non gli faccia perdere l'equilibrio.
+Questa è la sua battaglia.
+[dialog]
+[delay(time=1.5)]
+[name="Czerny"]…Ah, ecco.
+[name="Hibiscus"]Hm?
+[name="Czerny"]Mi è venuto in mente il titolo del nuovo brano.
+[name="Czerny"]Lo chiamerò—
+[name="Hibiscus"]Aspetti.
+[name="Czerny"]Che c'è?
+[name="Hibiscus"]Non dovrebbero essere loro due i primi a saperlo?
+[name="Czerny"]Heh, hai ragione anche tu.
+[Dialog]
+[delay(time=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=2)]
+[character]
+[image]
+[delay(time=2)]
+[Background(image="bg_ltroom",screenadapt="coverall")]
+[playMusic(intro="$darkalley_intro", key="$darkalley_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=2)]
+[character(name="avg_npc_486_1#1$1",name2="avg_npc_484_1#10$1",focus=2)]
+[name="Gertrude"]Signor agente segreto, venga a vedere il grande eroe di Afterglow, il nostro grande musicista, il signor Czerny.
+[name="Gertrude"]Non so da quanto tempo lei si nasconda a Vyseheim, ma immagino che il signor Czerny lo conosca piuttosto bene.
+[character(name="avg_npc_486_1#1$1",name2="avg_npc_484_1#10$1",focus=1)]
+[name="Biegler"]Che una città simile, una città governata da una famiglia simile, abbia dato i natali a un musicista eccelso come lui, è davvero sorprendente.
+[character(name="avg_npc_486_1#1$1",name2="avg_npc_484_1#7$1",focus=2)]
+[name="Gertrude"]A quanto pare ha un'ottima opinione di Czerny. Del resto, a chi non piace un musicista puro?
+[name="Gertrude"]Persino a me è sempre piaciuto molto.
+[name="Gertrude"]Oh, non mi fraintenda, non in quel senso. E comunque, anche se fosse, non avrei nessuna possibilità.
+[name="Gertrude"]Avrà sicuramente sentito la storia di lui e della sua amica del cuore.
+[character(name="avg_npc_486_1#9$1",name2="avg_npc_484_1#7$1",focus=1)]
+[name="Biegler"]Sono ben contento che in quella storia non ci sia nessuna donna di nome Gertrude.
+[character(name="avg_npc_486_1#9$1",name2="avg_npc_484_1#12$1",focus=2)]
+[name="Gertrude"]Heh, ma per favore.
+[name="Gertrude"]Non lo sa? Sono stata io a far conoscere i suoi brani e la sua storia a tutto il paese.
+[name="Gertrude"]Se non fosse stato per me, sarebbe morto in mezzo a una strada da un pezzo.
+[character(name="avg_npc_486_1#7$1",name2="avg_npc_484_1#12$1",focus=1)]
+[name="Biegler"]E così ha sfruttato lo slogan del “grande musicista infetto nato nel quartiere degli infetti”, costringendolo a esibirsi come un pagliaccio, a intervalli regolari, per i nobili che venivano attratti dalla sua fama?!
+[character(name="avg_npc_486_1#7$1",name2="avg_npc_484_1#10$1",focus=2)]
+[name="Gertrude"]A quanto pare il suo affetto per questa città è ancora più profondo di quanto immaginassi, signor agente segreto.
+[name="Gertrude"]A dire il vero, il mio piano originale non era affatto così gentile. Per risollevare la nostra famiglia Strollo, cosa vuole che conti la dignità di un musicista?
+[name="Gertrude"]Solo che—
+[character(name="avg_npc_486_1#7$1",name2="avg_npc_484_1#1$1",focus=2)]
+[name="Gertrude"]Come ogni nobile di Leithanien, da bambina ho dovuto studiare musica.
+[name="Gertrude"]E devo ammetterlo: anche io mi inchino davanti alla sua musica.
+[character(name="avg_npc_486_1#7$1",name2="avg_npc_484_1#2$1",focus=2)]
+[name="Gertrude"]Senta, nella sala da concerto hanno già cominciato a suonare.
+[character(name="avg_npc_486_1#7$1",name2="avg_npc_484_1#6$1",focus=2)]
+[name="Gertrude"]Paragonate alle sue esecuzioni, queste sono come il giorno e la notte.
+[character(name="avg_npc_486_1#1$1",name2="avg_npc_484_1#6$1",focus=1)]
+[name="Biegler"]…
+[name="Biegler"]È da prima che continua a cambiare argomento.
+[name="Biegler"]Che cosa vuole, insomma?
+[character(name="avg_npc_486_1#1$1",name2="avg_npc_484_1#11$1",focus=2)]
+[name="Gertrude"]Oh, mi scusi: quando parlo di Czerny non la finisco più.
+[character(name="avg_npc_486_1#1$1",name2="avg_npc_484_1#10$1",focus=2)]
+[name="Gertrude"]Le persone che mi stanno intorno credono che io lo detesti, e quelle che stanno intorno a lui sanno che lui detesta me: per colpa di questo triste malinteso, non ho mai avuto nessuno con cui parlare di lui.
+[name="Gertrude"]Dov'ero rimasta… ah, sì, il mio caro fratello.
+[name="Gertrude"]Sigh, questo argomento è davvero meno interessante di Czerny.
+[dialog]
+[delay(time=1)]
+[character(name="avg_npc_486_1#1$1",name2="avg_npc_484_1#10$1",focus=2)]
+[multiline(name="Gertrude")]Comunque, è del tutto normale che non siate riusciti a scoprire come è morto.
+[character(name="avg_npc_486_1#1$1",name2="avg_npc_484_1#7$1",focus=2)]
+[multiline(name="Gertrude",end=true)]Dopotutto, l'ho ucciso io.
+[stopmusic(fadetime=0.5)]
+[character(name="avg_npc_486_1#4$1",name2="avg_npc_484_1#7$1",focus=1)]
+[name="Biegler"]…?!
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[Background(image="28_g11_lounge",screenadapt="coverall")]
+[Delay(time=1)]
+[PlayMusic(intro="$warm_intro", key="$warm_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]
+[character(name="avg_npc_482_1#10$2",name2="avg_4046_ebnhlz_1#11$2",fadetime=0.7)]
+[delay(time=1)]
+[character(name="avg_npc_482_1#10$2",name2="avg_4046_ebnhlz_1#11$2",focus=2)]
+[name="Ebenholz"]Fiuu… Come ti senti?
+[character(name="avg_npc_482_1#10$2",name2="avg_4046_ebnhlz_1#11$2",focus=1)]
+[name="Kreide"]…Direi che la nostra intesa è ormai perfetta.
+[name="Kreide"]Anche se questo brano è stato scritto per noi due, porta fortissima l'impronta del signor Czerny. Secondo me non ha niente da invidiare a “Morgen und Abend”.
+[character(name="avg_npc_482_1#10$2",name2="avg_4046_ebnhlz_1#11$2",focus=1)]
+[name="Kreide"]E gli è bastata una notte sola… È davvero straordinario.
+[character(name="avg_npc_482_1#10$2",name2="avg_4046_ebnhlz_1#11$2",focus=2)]
+[name="Ebenholz"]Comporre è l'esplosione di un lungo accumulo. Credo che abbia semplicemente trovato l'occasione giusta.
+[character(name="avg_npc_482_1#11$2",name2="avg_4046_ebnhlz_1#11$2",focus=1)]
+[name="Kreide"]…
+[character(name="avg_npc_482_1#11$2",name2="avg_4046_ebnhlz_1#3$2",focus=2)]
+[name="Ebenholz"]Che c'è?
+[character(name="avg_npc_482_1#11$2",name2="avg_4046_ebnhlz_1#3$2",focus=1)]
+[name="Kreide"]Che rarità: anche tu sai fare i complimenti.
+[character(name="avg_npc_482_1#11$2",name2="avg_4046_ebnhlz_1#1$2",focus=2)]
+[name="Ebenholz"]Non ho mai sottovalutato il suo talento musicale.
+[character(name="avg_npc_482_1#11$2",name2="avg_4046_ebnhlz_1#1$2",focus=1)]
+[name="Kreide"]Ah ah.
+[character(name="avg_npc_482_1#11$2",name2="avg_4046_ebnhlz_1#13$2",focus=2)]
+[name="Ebenholz"]Ma adesso spero solo che arrivi in tempo per il concerto.
+[character(name="avg_npc_482_1#10$2",name2="avg_4046_ebnhlz_1#13$2",focus=1)]
+[name="Kreide"]Verrà.
+[name="Kreide"]Scrivere un brano è solo il primo passo: un brano è davvero compiuto solo quando lo spartito diventa musica vera.
+[name="Kreide"]La notizia del cambio del brano finale è già stata data. Sono sicuro che non si arrenderà.
+[character(name="avg_npc_482_1#10$2",name2="avg_4046_ebnhlz_1#11$2",focus=2)]
+[name="Ebenholz"]Speriamo.
+[character(name="avg_npc_482_1#12$2",name2="avg_4046_ebnhlz_1#11$2",focus=1)]
+[name="Kreide"]Ah, Ebenholz, secondo te quest'abito da sera mi sta bene? Non ho mai indossato vestiti così costosi, non so se ho sbagliato qualcosa.
+[character(name="avg_npc_482_1#12$2",name2="avg_4046_ebnhlz_1#11$2",focus=2)]
+[name="Ebenholz"]…Ti sta benissimo.
+[character(name="avg_npc_482_1#11$2",name2="avg_4046_ebnhlz_1#11$2",focus=1)]
+[name="Kreide"]Meno male.
+[character(name="avg_npc_482_1#12$2",name2="avg_4046_ebnhlz_1#11$2",focus=1)]
+[name="Kreide"]Ah, Ebenholz, c'è un'altra cosa.
+[character(name="avg_npc_482_1#12$2",name2="avg_4046_ebnhlz_1#7$2",focus=2)]
+[name="Ebenholz"]Come mai oggi sei così chiacchierone…
+[character(name="avg_npc_482_1#5$2",name2="avg_4046_ebnhlz_1#7$2",focus=1)]
+[name="Kreide"]Vuoi dire che di solito sono chiacchierone?
+[character(name="avg_npc_482_1#5$2",name2="avg_4046_ebnhlz_1#7$2",focus=2)]
+[name="Ebenholz"]…Un po'.
+[character(name="avg_npc_482_1#5$2",name2="avg_4046_ebnhlz_1#7$2",focus=1)]
+[name="Kreide"]Porta pazienza, magari è l'ultima volta che suoniamo insieme.
+[character(name="avg_npc_482_1#5$2",name2="avg_4046_ebnhlz_1#3$2",focus=2)]
+[name="Ebenholz"]Ma che dici?
+[character(name="avg_npc_482_1#3$2",name2="avg_4046_ebnhlz_1#3$2",focus=1)]
+[name="Kreide"]E perché no?
+[character(name="avg_npc_482_1#7$2",name2="avg_4046_ebnhlz_1#3$2",focus=1)]
+[name="Kreide"]Quando sarà tutto finito, tu tornerai a fare il conte di Urtica, e io… immagino che continuerò a vagabondare.
+[character(name="avg_npc_482_1#10$2",name2="avg_4046_ebnhlz_1#3$2",focus=1)]
+[name="Kreide"]Il nostro incontro, anche se c'entrano i calcoli di quella contessa, all'inizio è stato solo una coincidenza, no?
+[character(name="avg_npc_482_1#10$2",name2="avg_4046_ebnhlz_1#9$2",focus=2)]
+[name="Ebenholz"]Ma—
+[character(name="avg_npc_482_1#1$2",name2="avg_4046_ebnhlz_1#9$2",focus=1)]
+[name="Kreide"]Ma ormai siamo amici: immagino che volessi dire questo.
+[character(name="avg_npc_482_1#1$2",name2="avg_4046_ebnhlz_1#9$2",focus=2)]
+[name="Ebenholz"]…Sì.
+[character(name="avg_npc_482_1#10$2",name2="avg_4046_ebnhlz_1#9$2",focus=1)]
+[name="Kreide"]Anche tra amici, prima o poi, arriva il momento di separarsi.
+[name="Kreide"]Forse questa separazione durerà tanto, tanto tempo.
+[character(name="avg_npc_482_1#11$2",name2="avg_4046_ebnhlz_1#9$2",focus=1)]
+[name="Kreide"]Ma ti ricordi cosa ti avevo detto? Possiamo scambiarci dei regali, per ricordo.
+[character(name="avg_npc_482_1#11$2",name2="avg_4046_ebnhlz_1#6$2",focus=2)]
+[name="Ebenholz"]…Ti regalo uno dei miei dadi.
+[character(name="avg_npc_482_1#3$2",name2="avg_4046_ebnhlz_1#6$2",focus=1)]
+[name="Kreide"]Ma non sono la tua arma? Funzionano ancora se ne manca uno?
+[character(name="avg_npc_482_1#3$2",name2="avg_4046_ebnhlz_1#6$2",focus=2)]
+[name="Ebenholz"]A dire il vero, non lo so nemmeno io.
+[character(name="avg_npc_482_1#5$2",name2="avg_4046_ebnhlz_1#6$2",focus=1)]
+[name="Kreide"]Allora lascia perdere. Come ti avevo detto, una moneta con un buco in mezzo mi sembra perfetta.
+[character(name="avg_npc_482_1#5$2",name2="avg_4046_ebnhlz_1#6$2",focus=2)]
+[name="Ebenholz"]…E tu? Tu cosa pensi di regalarmi?
+[character(name="avg_npc_482_1#10$2",name2="avg_4046_ebnhlz_1#6$2",focus=1)]
+[name="Kreide"]Ci sto ancora pensando.
+[character(name="avg_npc_482_1#10$2",name2="avg_4046_ebnhlz_1#11$2",focus=2)]
+[name="Ebenholz"]Pensaci con calma. Se oggi va tutto bene, di tempo ne abbiamo.
+[character(name="avg_npc_482_1#10$2",name2="avg_4046_ebnhlz_1#11$2",focus=1)]
+[name="Kreide"]…Già, di tempo ne abbiamo.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[Background(image="bg_ltroom",screenadapt="coverall")]
+[Delay(time=1)]
+[playMusic(intro="$plot_intro", key="$plot_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]
+[character(name="avg_npc_486_1#7$1",name2="avg_npc_484_1#10$1",focus=1)]
+[name="Biegler"]Non scherziamo, Gertrude Strollo!
+[name="Biegler"]Si rende conto di quello che ha appena detto?!
+[character(name="avg_npc_486_1#7$1",name2="avg_npc_484_1#10$1",focus=2)]
+[name="Gertrude"]Ho detto che sono stata io a uccidere mio fratello.
+[character(name="avg_npc_486_1#7$1",name2="avg_npc_484_1#10$1",focus=1)]
+[name="Biegler"]Lei è pazza.
+[character(name="avg_npc_486_1#7$1",name2="avg_npc_484_1#4$1",focus=2)]
+[name="Gertrude"]Pazza? No, ci pensi bene, signor agente segreto.
+[character(name="avg_npc_486_1#7$1",name2="avg_npc_484_1#12$1",focus=2)]
+[name="Gertrude"]Suo padre, un tempo potentissimo, finanzia in segreto delle ricerche inconfessabili; quando la faccenda non si può più nascondere, prova a fare il doppio gioco e finisce ammazzato.
+[name="Gertrude"]Dopo di che, suo fratello viene messo al posto del padre da quella gente, e per paura esegue ogni loro ordine.
+[name="Gertrude"]Ma è un incapace, non sa fare niente come si deve, e per qualche svista rischia persino di tradire chi gli sta dietro.
+[name="Gertrude"]Invece di lasciarlo morire per mano di chi era già scontento di lui da tempo, non è meglio farne il trampolino per prendere lei il suo posto? Non le pare?
+[character(name="avg_npc_486_1#4$1",name2="avg_npc_484_1#12$1",focus=1)]
+[name="Biegler"]…Chi c'è dietro di voi, si può sapere?
+[character(name="avg_npc_486_1#4$1",name2="avg_npc_484_1#6$1",focus=2)]
+[name="Gertrude"]Santo cielo, signor agente segreto, sa una cosa? Vorrei saperlo più di lei.
+[name="Gertrude"]Mi basterebbe quello per sedermi qui a trattare con lei.
+[name="Gertrude"]Anzi, sarei scesa in strada molto prima a gridare che ho in mano informazioni sui lealisti del Re Stregone.
+[name="Gertrude"]Collaboratore di giustizia: non è un'espressione che va molto di moda in Columbia, ultimamente?
+[character(name="avg_npc_486_1#1$1",name2="avg_npc_484_1#6$1",focus=1)]
+[name="Biegler"]Ho conosciuto parecchi idioti convinti di poter trattare con noi, contessa Strollo.
+[name="Biegler"]Non hanno fatto una bella fine.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[stopmusic(fadetime=1)]
+[character]
+[delay(time=1)]
+[PlayMusic(intro="$wallemdtown_intro", key="$wallemdtown_loop", volume=0.4)]
+[Background(image="28_g11_lounge",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[musicvolume(volume=0.4, fadetime=2)]
+[delay(time=1)]
+[character(name="avg_npc_482_1#9$2",name2="avg_4046_ebnhlz_1#11$2",focus=1)]
+[name="Kreide"]Signor Czerny, si è ripreso?
+[Character(name="avg_4047_pianst_1#1$1")]
+[name="Czerny"]Vorrei tanto dire di sì, ma sarebbe una bugia.
+[character(name="avg_npc_482_1#9$2",name2="avg_4046_ebnhlz_1#13$2",focus=2)]
+[name="Ebenholz"]Se proprio non ce la fai—
+[Character(name="avg_4047_pianst_1#1$1")]
+[name="Czerny"]Ebenholz, non dimenticare chi è stato il primo a insistere per farlo.
+[character(name="avg_npc_482_1#9$2",name2="avg_4046_ebnhlz_1#6$2",focus=2)]
+[name="Ebenholz"]…
+[name="Ebenholz"]Visto che la metti così, non mi farò scrupoli.
+[name="Ebenholz"]Noi due il brano che hai scritto lo conosciamo ormai alla perfezione. Se tu, che l'hai composto, non rendi al meglio per colpa della salute, la responsabilità è solo tua.
+[Character(name="avg_4047_pianst_1#8$1")]
+[name="Czerny"]Te lo sogni. Questo brano ce l'ho inciso nella testa: voi dovete solo starmi dietro.
+[character(name="avg_npc_482_1#9$2",name2="avg_4046_ebnhlz_1#12$2",focus=2)]
+[name="Ebenholz"]Che spaccone.
+[character(name="avg_npc_482_1#10$2",name2="avg_4046_ebnhlz_1#12$2",focus=1)]
+[name="Kreide"]Bene, ora che è arrivato anche il signor Czerny, prepariamoci in fretta a salire sul palco!
+[name="Kreide"]Che sia per noi stessi o per il pubblico, oggi dobbiamo dare il meglio.
+[character(name="avg_npc_482_1#10$2",name2="avg_4046_ebnhlz_1#3$2",focus=2)]
+[name="Ebenholz"]Kreide, continuo ad avere l'impressione che oggi tu sia… particolarmente eccitato.
+[character(name="avg_npc_482_1#11$2",name2="avg_4046_ebnhlz_1#3$2",focus=1)]
+[name="Kreide"]Dici?
+[name="Kreide"]Forse perché, per la prima volta, sento…
+[name="Kreide"]quello che chiamano “il valore di essere vivi”.
+[character(name="avg_npc_482_1#11$2",name2="avg_4046_ebnhlz_1#11$2",focus=2)]
+[name="Ebenholz"]…Non ti capisco.
+[Dialog]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[Character(name="avg_npc_496_1#1$1",fadetime=1)]
+[delay(time=1)]
+[name="Infetto educato"]Signor Czerny, tocca a voi.
+[Dialog]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[Character(fadetime=1)]
+[delay(time=2)]
+[character(name="avg_npc_482_1#11$2",name2="avg_4046_ebnhlz_1#13$2",focus=2)]
+[name="Ebenholz"]Ah, c'è un'altra cosa, signor Czerny.
+[name="Ebenholz"]Come si chiama questo brano? Non hai ancora fatto in tempo a dargli un titolo.
+[Character(name="avg_4047_pianst_1#8$1")]
+[name="Czerny"]Ci ho pensato mentre venivo qui.
+[Character(name="avg_4047_pianst_1#8$1")]
+[multiline(name="Czerny")]Il suo titolo è—
+[character(name="avg_4047_pianst_1#9$1")]
+[multiline(name="Czerny",end=true)]“Licht und Schatten”.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[Character(name="avg_npc_496_1#1$1")]
+[Delay(time=2)]
+[playsound(key="$d_avg_applause")]
+[Background(image="28_g10_stage",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]
+[name="Infetto educato"]E ora Czerny, Ebenholz e Kreide vi presenteranno il brano conclusivo della serata.
+[name="Infetto educato"]Come certamente saprete, si tratta della composizione più recente del signor Czerny, eseguita oggi per la prima volta.
+[name="Infetto educato"]Il titolo è… Trio per flauto, violoncello e pianoforte in si bemolle minore, “Licht und Schatten”.
+[Dialog]
+[PlaySound(key="$d_avg_walk_stage", volume=1)]
+[Character(name="avg_4047_pianst_1#8$1",fadetime=0.5,block=true)]
+[delay(time=0.51)]
+[Character(name="avg_4046_ebnhlz_1#11$2",fadetime=0.5,block=true)]
+[delay(time=0.51)]
+[Character(name="avg_npc_482_1#10$2",fadetime=0.5,block=true)]
+[delay(time=0.51)]
+[character(fadetime=0.5)]
+[delay(time=2)]
+[PlaySound(key="$d_avg_applause", volume=1)]
+I tre si inchinano davanti al pubblico, e dalla platea gli spettatori rispondono con un caloroso applauso.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[character]
+[delay(time=1)]
+[Image(image="28_i09",screenadapt="coverall", fadetime=0)]
+[PlaySound(key="$d_avg_spotlight",delay=0.2,channel="W",volume=0.4,block=true)]
+[PlaySound(key="$d_avg_spotlight",delay=0.6,channel="E",volume=0.6,block=true)]
+[PlaySound(key="$d_avg_spotlight",delay=1,channel="I",volume=0.8,block=true)]
+[delay(time=1.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[delay(time=3)]
+[PlayMusic(intro="$leithanien_intro", key="$leithanien_loop", volume=0.4)]
+La musica comincia.
+Dopo poche battute, dalla platea ai palchi, ogni spettatore si è raddrizzato sulla poltrona, che un attimo prima avesse in volto attesa o diffidenza.
+Nessun bisbiglio, nessun colpo di tosse, nemmeno il fruscio dei vestiti.
+Nessuno vuole turbare quella bellezza breve e pura.
+[Dialog]
+[delay(time=1.5)]
+Sulla fronte di Czerny compare un velo di sudore.
+Non significa che nel trio, al di là della musica, qualcosa sia andato storto. È solo che la forza che lui deve guidare e controllare richiede una precisione estrema.
+[Dialog]
+[musicvolume(volume=0.2, fadetime=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[character]
+[Image]
+[delay(time=1)]
+[Background(image="bg_ltroom",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=1)]
+[Character(name="avg_npc_484_1#10$1")]
+[name="Gertrude"]Hanno cominciato a suonare.
+[name="Gertrude"]Czerny, lo sapevo che non mi avresti delusa: troverai il modo di aiutare quei due.
+[name="Gertrude"]Ascolta, questo nuovo brano… Come potrebbero capire, quegli spettatori, che l'attacco viene dal Re Stregone?
+[name="Gertrude"]Certo che non possono capirlo, perché ormai questo brano appartiene a te.
+[Character(name="avg_npc_484_1#3$1")]
+[name="Gertrude"]…?
+[name="Gertrude"]Ah, questa melodia… Ho capito.
+[name="Gertrude"]Vuoi strappare fuori tutti e due i frammenti della Voce Terrena. Che coraggio.
+[Character(name="avg_npc_484_1#7$1")]
+[name="Gertrude"]Ma una volta strappati, cosa pensi di fare? Vuoi diventare tu il contenitore?
+[Dialog]
+[Character(name="avg_npc_484_1#7$1",focus=-1)]
+[delay(time=0.51)]
+Agli occhi di Biegler, ormai Gertrude sembra in preda alla follia.
+Mormora tra sé, rivolta verso la sala da concerto, come se si confidasse con un amico fidato.
+[Character(name="avg_npc_484_1#6$1")]
+[name="Gertrude"]Signor agente segreto, vuole sentirmi suonare?
+[Dialog]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[character(fadetime=1)]
+[delay(time=2)]
+Gertrude sembra rivolgersi a Biegler, ma insieme pare parlare da sola. Mentre parla, si avvicina all'arpa sistemata in un angolo della stanza.
+[Character(name="avg_npc_486_1#7$1")]
+[name="Biegler"]Sto per perdere la pazienza, contessa Strollo.
+[Character(name="avg_npc_484_1#12$1")]
+[name="Gertrude"]Questa casa l'ho comprata apposta.
+[Character(name="avg_npc_484_1#10$1")]
+[name="Gertrude"]È fuori dal distretto di Afterglow, ma da qui si sente benissimo la musica che arriva dalla sala da concerto. Un bel posto, vero?
+[name="Gertrude"]Mi piace ascoltare i concerti da qui.
+[name="Gertrude"]Così lui non deve vedere me, e io non devo vedere lui.
+[Dialog]
+[delay(time=1)]
+[Character(name="avg_npc_484_1#2$1",focus=-1)]
+Mentre parla, comincia anche lei a suonare.
+[Character(name="avg_npc_486_1#7$1")]
+[name="Biegler"]Contessa Strollo, le unità Arti installate in questa stanza sono già state smontate.
+[name="Biegler"]E anche se non lo fossero, non si illuda di influenzarmi con le sue Arti. Chi si fa condizionare tanto facilmente dalla musica non può fare l'agente segreto.
+[Character(name="avg_npc_484_1#10$1")]
+[name="Gertrude"]Voglio solo suonare l'arpa, signor agente segreto.
+[name="Gertrude"]Czerny mi odia. Mi odia perché non sono pura nella musica, perché la uso come uno strumento.
+[Character(name="avg_npc_484_1#9$1")]
+[name="Gertrude"]All'inizio volevo spiegarmi, giustificarmi, ma poi ho capito che forse sono davvero la persona che dice lui.
+[Character(name="avg_npc_484_1#5$1")]
+[name="Gertrude"]Anche se mi strappassi il cuore dal petto, non riuscirei a essere pura nella musica.
+[Character(name="avg_npc_484_1#11$1")]
+[name="Gertrude"]Mi dica, signor agente segreto: come può essere pura una che ha ucciso il proprio sangue, una che non desidera altro che vendicarsi della feccia che l'ha manovrata per più di dieci anni?
+[Dialog]
+[Character(name="avg_npc_484_1#11$1",focus=-1)]
+Per quanto gli costi, Biegler deve ammettere che Gertrude suona in modo eccellente, tanto da creare una sorta di dialogo con la musica che arriva da fuori della finestra.
+È senza dubbio il livello che ci si aspetta da un nobile di Leithanien di valore.
+Ma le parole che escono dalla bocca di Gertrude gli fanno gelare il sangue.
+[Character(name="avg_npc_486_1#4$1")]
+[name="Biegler"]Aspetti, vendicarsi?!
+[Character(name="avg_npc_484_1#7$1")]
+[name="Gertrude"]Lei non è uno sciocco, signor agente segreto: avrà intuito che la mia disfatta di ieri sera non è stata soltanto il frutto di un'avventatezza.
+[name="Gertrude"]Ma non sa che cosa sto nascondendo. Pensa che io abbia qualche altro scopo, ed è per questo che è qui seduto a chiacchierare con me.
+[name="Gertrude"]In realtà, è vero, voglio prendere tempo; ma è anche vero che certe cose me le tenevo dentro da troppo, ed è per questo che ho blaterato così a lungo.
+[Character(name="avg_npc_484_1#2$1")]
+[name="Gertrude"]Perdoni la mia scortesia.
+[Character(name="avg_npc_484_1#10$1")]
+[name="Gertrude"]E mi dispiace molto, ma morirà qui insieme a me.
+[Character(name="avg_npc_486_1#3$1")]
+[name="Biegler"]Ma che cosa sta dicendo?!
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[character]
+[delay(time=1)]
+[Background(image="28_g10_stage",screenadapt="coverall")]
+[musicvolume(volume=0.4, fadetime=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=1)]
+È senza dubbio un brano che lascia a bocca aperta; almeno all'inizio, lo è davvero.
+Come promette il titolo, la musica crea fin dall'inizio un'illusione di rovina, fa sprofondare il cuore come sotto un cielo coperto di nuvole nere, dove il sole non si vede.
+Ma subito la melodia cambia: sulla base corposa del violoncello, il flauto limpido, insieme al pianoforte, squarcia uno strato dopo l'altro di foschia, ed esprime la gioia del sole che torna a splendere tra le nuvole.
+Luce!
+È il pensiero che attraversa la mente di tutti.
+In un istante comprendono la luce di “Licht und Schatten”.
+E cominciano ad attendere l'ombra.
+Ma, a poco a poco, qualcuno avverte che c'è qualcosa di strano.
+Perché vedono il dolore affiorare sul volto dei tre musicisti.
+Come se qualcosa li stesse rodendo da dentro.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[character]
+[delay(time=1)]
+[Background(image="28_g9_auditorium",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=1)]
+[Character(name="avg_npc_490_1#2$1",fadetime=0.5,block=true)]
+[delay(time=0.51)]
+[name="？？？"]Che meraviglia.
+[name="？？？"]Un musicista eccelso che lotta con tutta la sua vita contro il potere lasciato dal Re Stregone.
+[name="？？？"]Stava quasi per strappare il pareggio in uno scontro già perso in partenza; eppure, alla fine, non ha perso contro il Re Stregone, né contro sé stesso, ma contro l'ossessione di una vecchia conoscenza.
+[Character(name="avg_npc_492_1#1$1")]
+[name="Nobile che si dà arie da intenditore"]Ehi, ma di che diavolo parli?
+[Character(name="avg_npc_490_1#1$1")]
+[name="？？？"]Lo senti, il suono dell'arpa?
+[Character(name="avg_npc_492_1#1$1")]
+[name="Nobile che si dà arie da intenditore"]Eh? Il suono dell'arpa? Quale arpa? Non è un trio, questo?
+[Character(name="avg_npc_490_1#10$1")]
+[name="？？？"]Che rozzezza.
+[name="？？？"]Dovreste ascoltare la musica che arriva da quella casetta laggiù.
+[Character(name="avg_npc_490_1#2$1")]
+[name="？？？"]Le risate stridule che salgono dal fondo della disperazione sono altrettanto commoventi.
+[Character(name="avg_npc_490_1#5$1")]
+[name="？？？"]Quanto a te, mio vecchio allievo…
+[name="？？？"]Mentre ti insegnavo a parlare con il violino, sentii il tema del tuo destino… Che melodia crudele.
+[name="？？？"]Eppure non avrei mai immaginato che tu riuscissi a svilupparlo in un passaggio così splendido.
+[Character(name="avg_npc_490_1#8$1")]
+[name="？？？"]Rendo omaggio a tutti voi, che io vi conosca o no.
+[name="？？？"]Ascoltare: è l'unico modo che ho per rendervi omaggio.
+[Dialog]
+[musicvolume(volume=0.2, fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[character]
+[delay(time=1)]
+[Background(image="bg_ltroom",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=1)]
+[Character(name="avg_npc_484_1#6$1")]
+[name="Gertrude"]In realtà, il progetto della Voce Terrena l'ho rimesso in moto io, signor agente segreto.
+[Character(name="avg_npc_486_1#4$1")]
+[name="Biegler"]…Lei, da sola?
+[Character(name="avg_npc_484_1#12$1")]
+[name="Gertrude"]Prima di tutto, la Voce Terrena è troppo rara, e dopo quel progetto era inevitabile che finisse sotto il vostro controllo.
+[name="Gertrude"]In secondo luogo, le ricerche passate avevano dimostrato che, senza legami di sangue con il Re Stregone, nessuno può reggere esperimenti del genere.
+[name="Gertrude"]Perciò, dopo che voi lo avevate mandato all'aria, quel progetto non era stato abbandonato del tutto, ma si era comunque arenato.
+[Character(name="avg_npc_484_1#1$1")]
+[name="Gertrude"]In fondo, il progetto della Voce Terrena nasce dalla venerazione per il Re Stregone in persona; ma quanti possono venerare dal profondo del cuore la paura stessa?
+[name="Gertrude"]Volevano soltanto un'arma per rovesciare le Imperatrici Gemelle, così come le Imperatrici Gemelle hanno rovesciato il Re Stregone.
+[Character(name="avg_npc_484_1#2$1")]
+[name="Gertrude"]E io, quando capii che l'incapacità di mio fratello avrebbe attirato una vera rovina su tutta la famiglia, fui costretta ad agire.
+[name="Gertrude"]Ma, anche così, non riuscivo a trovare un modo per dimostrare a quella gente quanto valevo.
+[Character(name="avg_npc_484_1#6$1")]
+[name="Gertrude"]La musica, le Arti, il denaro, il potere, persino il mio corpo… niente funzionava.
+[Character(name="avg_npc_484_1#2$1")]
+[name="Gertrude"]Alla fine, tra le vecchie carte di mio padre, ho trovato quel progetto sepolto sotto la polvere.
+[name="Gertrude"]Rimetterlo in moto mi ha dato un po' di respiro: hanno cominciato a pensare che forse ero capace di combinare qualcosa.
+[Character(name="avg_npc_484_1#8$1")]
+[name="Gertrude"]Ma quello che non sapevano è che anch'io ne avevo abbastanza.
+[name="Gertrude"]Non volevo più essere manovrata da loro.
+[name="Gertrude"]Così ho deciso di mettere in atto questo piano; peccato che il suo obiettivo non sia rovesciare il governo di qualcuno.
+[Character(name="avg_npc_484_1#9$1")]
+[name="Gertrude"]Voglio solo che anche loro assaggino il sapore della sofferenza.
+[Character(name="avg_npc_484_1#10$1")]
+[name="Gertrude"]Con la piaggeria più sfacciata li ho invitati a venire ad ammirare i risultati delle mie ricerche.
+[Character(name="avg_npc_484_1#7$1")]
+[name="Gertrude"]Se adesso andasse a fare un giro nella sala da concerto, potrebbe forse trovare qualcuno di cui sospetta da tempo.
+[Character(name="avg_npc_486_1#4$1")]
+[name="Biegler"]…Dal laboratorio di sperimentazione umana nelle fogne fino al progetto della Voce Terrena, li ha fatti trovare apposta a me e a Ebenholz?
+[Character(name="avg_npc_484_1#9$1")]
+[name="Gertrude"]In realtà erano pensati solo per voi agenti segreti. Che il conte di Urtica venisse a cercare proprio lei, a dire il vero, non me l'aspettavo.
+[Character(name="avg_npc_486_1#7$1")]
+[name="Biegler"]E si è fatta vedere apposta perché nessuno si accorgesse di quello che aveva davvero fatto alla sala da concerto.
+[Character(name="avg_npc_484_1#10$1")]
+[name="Gertrude"]Certo. Gli amplificatori erano solo un piccolo specchietto per le allodole.
+[name="Gertrude"]Con gli amplificatori, è vero, tutto il distretto di Afterglow ne avrebbe fatto le spese.
+[name="Gertrude"]Smontati gli amplificatori, il distretto di Afterglow è salvo, certo; ma nessuno ha detto che chi è dentro la sala da concerto se la caverà.
+[name="Gertrude"]Le modifiche alla sala da concerto sono cominciate quando le mie ricerche sulla Voce Terrena hanno fatto un passo avanti.
+[name="Gertrude"]Quello che sta facendo Czerny è cercare di tirare fuori la Voce Terrena da quei due con un brano composto da lui—
+[Character(name="avg_npc_484_1#1$1")]
+[name="Gertrude"]Quello che voglio fare io, invece, è molto più semplice: nell'istante in cui proveranno a tirarla fuori, capiranno che ormai niente è più sotto il loro controllo.
+[name="Gertrude"]Ho alterato la melodia e la risonanza della Voce Terrena: chiunque voglia offrire sé stesso come suo contenitore dovrà affrontare un caos e un disordine centinaia di volte più grandi del normale.
+[name="Gertrude"]Senza un contenitore, la Voce Terrena diventerà, in questa sala da concerto costruita dal Re Stregone, un buco che divora ogni cosa, e inghiottirà tutti quelli che ci sono dentro.
+[name="Gertrude"]Naturalmente, anch'io faccio parte dell'esecuzione, e non posso sfuggirle.
+[Character(name="avg_npc_484_1#2$1")]
+[name="Gertrude"]Quanto a lei, mio sfortunato agente segreto, se non ne approfitta per scappare adesso, non le resterà che maledire la sua sfortuna.
+[Character(name="avg_npc_484_1#7$1")]
+[name="Gertrude"]Oh, signor agente segreto, ha uno sguardo feroce. So che cosa vuole fare.
+[name="Gertrude"]Mi dispiace, ma ormai non posso più tirarmi fuori da questo brano.
+[name="Gertrude"]Se mi uccidesse, sarebbe come uccidere uno dei tre sul palco: anticiperebbe soltanto la morte di tutti.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[character]
+[delay(time=2)]
+[Background(image="28_g10_stage",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=3)]
+[delay(time=2)]
+Czerny vorrebbe disperatamente smettere di suonare.
+Ma non può.
+Nell'istante in cui ha cominciato a tirare fuori la Voce Terrena, ha avvertito qualcosa di strano; ma ormai era troppo tardi.
+[PlayMusic(intro="$jealous_intro", key="$jealous_loop", volume=0.2)]
+La sala da concerto, come un'enorme unità Arti, comincia ad assorbire e a riflettere la loro esecuzione.
+Risonanza. Una vera risonanza.
+Capisce subito che le modifiche di Gertrude non si limitano affatto agli amplificatori.
+La sala da concerto stessa è diventata un'arma.
+[musicvolume(volume=0.4, fadetime=1)]
+[Character(name="avg_4047_pianst_1#1$1")]
+[name="Czerny"]Gertrude, perché arrivare a tanto…
+[Character(name="avg_npc_482_1#7$2")]
+[name="Kreide"]Signor Czerny, se andiamo avanti così…
+[Character(name="avg_4047_pianst_1#3$1")]
+[name="Czerny"]Non fermatevi!
+[name="Czerny"]Con le interferenze della sala da concerto, la Voce Terrena è già andata fuori controllo.
+[name="Czerny"]Se ci fermiamo adesso, non morirete solo voi due: anche chi è in sala ne farà le spese, quando la Voce Terrena, rimasta senza contenitore, si scatenerà!
+[Character(name="avg_4046_ebnhlz_1#4$2")]
+[name="Ebenholz"](Ma—)
+[Dialog]
+[character]
+[delay(time=0.51)]
+Lo sanno tutti: questo brano comincia con la Voce Terrena di Ebenholz e finisce con quella di Kreide.
+Anche se ora non si fermano, alla fine del brano la Voce Terrena di Kreide sarà strappata via del tutto, e succederà comunque l'irreparabile.
+È un vicolo cieco.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[character]
+[delay(time=1)]
+[Background(image="28_g9_auditorium",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=1)]
+[Character(name="avg_npc_496_1#1$1")]
+[name="Infetto educato"]Questa sensazione di inquietudine, queste Arti dell'Originium così opprimenti… che cosa sta succedendo…
+[character(name="avg_1024_hbisc2_1#5$1")]
+[name="Hibiscus"]Ehi!
+[Character(name="avg_npc_496_1#1$1")]
+[name="Infetto educato"]Tu sei quella di Rhodes Island…
+[character(name="avg_1024_hbisc2_1#5$1")]
+[name="Hibiscus"]Cominciate subito a evacuare la sala da concerto!
+[Character(name="avg_npc_496_1#1$1")]
+[name="Infetto educato"]Eh?
+[character(name="avg_1024_hbisc2_1#6$1")]
+[name="Hibiscus"]Sta per succedere qualcosa!
+[name="Hibiscus"]Se non vi sbrigate, sarà una catastrofe!
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[character]
+[delay(time=1)]
+[Background(image="28_g9_auditorium",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=1)]
+[Character(name="avg_npc_493_1#1$1")]
+[name="Nobile composto"]Ecco dunque il frutto delle ricerche di Gertrude. Davvero interessante.
+[Character(name="avg_npc_491_1#1$1")]
+[name="Incantatore delle guglie"]Lei che ne pensa?
+[Character(name="avg_npc_493_1#1$1")]
+[name="Nobile composto"]Per essere una contessina di poco conto, non se l'è cavata male.
+[name="Nobile composto"]Più tardi falla venire da me.
+[Character(name="avg_npc_491_1#1$1")]
+[name="Incantatore delle guglie"]Sì.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[stopmusic(fadetime=1)]
+[character]
+[delay(time=1)]
+[PlayMusic(intro="$calamity_intro", key="$calamity_loop", volume=0.4)]
+[Background(image="bg_ltroom",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=1)]
+[Character(name="avg_npc_486_1#7$1")]
+[name="Biegler"]Come poteva essere sicura che oggi avrebbero usato la sala da concerto?
+[Character(name="avg_npc_484_1#1$1")]
+[name="Gertrude"]Signor agente segreto, su una cosa si sbaglia.
+[name="Gertrude"]Di tutto quello che sta per succedere, io non sono sicura di niente.
+[name="Gertrude"]L'unica cosa di cui sono sicura è che, finché vorranno salvare Kreide in quella sala da concerto, avrò vinto io.
+[name="Gertrude"]La malattia di Kreide è la mia ultima carta. Se riusciranno a risolvere anche quella, avrò perso.
+[Character(name="avg_npc_484_1#10$1")]
+[name="Gertrude"]Tutto qui.
+[Character(name="avg_npc_486_1#3$1")]
+[name="Biegler"]Ma… com'è possibile? Questo piano… non si può nemmeno chiamare piano!
+[Character(name="avg_npc_484_1#8$1")]
+[name="Gertrude"]Perché il mio piano è fallito fin dall'inizio!
+[Character(name="avg_npc_484_1#13$1")]
+[name="Gertrude"]Lei crede che io sia seduta qui a chiacchierare perché ho la vittoria in tasca, ma come potrebbe essere?
+[name="Gertrude"]Se Czerny non si fosse rifiutato di obbedirmi, se perfino un insignificante conte di Urtica non avesse voluto ribellarsi al suo misero destino, perché mai avrei dovuto giocarmi tutto in questo modo?
+[Character(name="avg_npc_484_1#8$1")]
+[name="Gertrude"]Czerny non saprà mai quanto è fortunato: ha un talento che gli altri sono costretti a riconoscere, e un palcoscenico che gli ho offerto io.
+[name="Gertrude"]Gli bastava piegarsi un pochino al mio volere, e avrei portato la sua musica più in alto, persino al cospetto di Sue Maestà le Imperatrici.
+[Character(name="avg_npc_484_1#13$1")]
+[name="Gertrude"]Ma lui non ha voluto!
+[Character(name="avg_npc_484_1#8$1")]
+[name="Gertrude"]E il conte di Urtica crede che starsene seduto a Urtica come un soprammobile, a subire un po' di scherno e di insulti, sia la più grande delle umiliazioni.
+[Character(name="avg_npc_484_1#13$1")]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Gertrude"]E io, invece? In questa città ho sopportato le manovre di quella gente per quindici anni, quindici anni interi!
+[Character(name="avg_npc_484_1#4$1")]
+[name="Gertrude"]Se non porto risultati, mi aspetta di essere messa a tacere. Perché loro possono vivere e io no?
+[name="Gertrude"]Non m'importa del Re Stregone, non m'importa delle Imperatrici Gemelle: voglio solo vivere!
+[Character(name="avg_npc_484_1#6$1")]
+[name="Gertrude"]All'inizio… volevo solo vivere…
+[Dialog]
+[musicvolume(volume=0.2, fadetime=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[character]
+[delay(time=1)]
+[Background(image="28_g10_stage",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=2)]
+[Character(name="avg_4046_ebnhlz_1#2$2")]
+[name="Ebenholz"]…
+[Blocker(a=0.5, r=0, g=0, b=0, fadetime=1, block=true)]
+Da quando era arrivato a Vyseheim, Ebenholz aveva trovato, a poco a poco, alcune cose che voleva fare.
+Voleva girare di più per il distretto di Afterglow, vedere quel quartiere così pieno di vita.
+Voleva suonare più strumenti: per la prima volta aveva provato davvero il fascino della musica.
+Voleva chiedere scusa a Czerny, dirgli quanta forza gli aveva dato la sua musica. E, se Czerny avesse accettato, voleva prenderlo come vero maestro di musica.
+Voleva passare ancora un po' di tempo con Kreide.
+Non sapeva cosa avrebbero fatto in quel tempo: chiacchierare, litigare, magari persino azzuffarsi? Non lo sapeva, ma gli bastava averne ancora un po'.
+Eppure, se non fosse venuto in questa città, se non avesse accettato l'invito di Gertrude, non sarebbe successo niente di tutto questo.
+È stata la sua leggerezza a portare le cose a questo punto.
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=1)]
+[Character(name="avg_4046_ebnhlz_1#8$2")]
+[name="Ebenholz"]…
+[dialog]
+[delay(time=1)]
+[Blocker(a=0.5, r=0, g=0, b=0, fadetime=1, block=true)]
+Lui sa come uscire da questo vicolo cieco, e ha intenzione di farlo.
+A dire il vero, se Czerny non avesse proposto la sua nuova soluzione, avrebbe persino voluto eseguire il piano di Gertrude così com'era.
+Ma se prima avrebbe voluto farlo per alleggerire il senso di colpa che aveva nel cuore,
+adesso direbbe che non lo fa per espiare.
+Lancia un'occhiata a Czerny e a Kreide.
+Un musicista illustre, e il suo nuovo, caro amico.
+Pensa che loro meritino di vivere più di lui.
+Ma non si accorge che, da quando ha aperto del tutto il suo cuore alla musica, i suoi sentimenti non si possono più nascondere.
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[musicvolume(volume=0.4, fadetime=1)]
+[delay(time=1)]
+[Character(name="avg_4047_pianst_1#3$1")]
+[name="Czerny"]Ebenholz, non fare sciocchezze!
+[Dialog]
+[musicvolume(volume=0.2, fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[character]
+[delay(time=1)]
+[Background(image="bg_ltroom",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=1)]
+[Character(name="avg_npc_484_1#7$1")]
+[name="Gertrude"]Ah, conte di Urtica, mio caro conte di Urtica, Lei è l'inizio di questo brano.
+[name="Gertrude"]Anche se rovesci a forza il brano e te lo porti nella testa, come pensi di gestirne gli attriti e le dissonanze?
+[Character(name="avg_npc_484_1#8$1")]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Gertrude"]Sono solo gli ultimi colpi di coda!
+[Character(name="avg_npc_484_1#8$1")]
+[name="Gertrude"]Tutti vogliono scappare, uno dopo l'altro, scappare dal proprio destino… Ma come? Con quale diritto?
+[Character(name="avg_npc_484_1#13$1")]
+[name="Gertrude"]Ho vissuto per quindici anni all'ombra di quella gente, ma alla fine, alla fine di tutto, ho vinto io!
+[name="Gertrude"]Ho vinto io! Il destino è dalla mia parte!
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Gertrude"]Nessuno scapperà, nessuno!
+[Dialog]
+[musicvolume(volume=0.4, fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[character]
+[delay(time=1)]
+[Background(image="28_g9_auditorium",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=1)]
+[Character(name="avg_npc_493_1#1$1")]
+[name="Nobile composto"]Che spettacolo indecoroso: i musicisti pretendono di combattere contro la musica che suonano.
+[name="Nobile composto"]Anche questo l'ha preparato Gertrude?
+[Character(name="avg_npc_491_1#1$1")]
+[name="Incantatore delle guglie"]Questo… non saprei dirlo.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[character]
+[delay(time=1)]
+[Background(image="28_g9_auditorium",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=1)]
+[Character(name="avg_npc_496_1#1$1")]
+[name="Infetto educato"]Si è verificato un imprevisto durante l'esibizione: vi preghiamo di lasciare la sala per il momento.
+[name="Infetto educato"]Vi preghiamo di lasciare la sala per il momento!
+[Dialog]
+[PlaySound(key="$d_avg_crwddiscuss_inside", channel="slide",loop=true,volume=0.8)]
+[delay(time=1.2)]
+[stopsound(channel="slide", fadetime=3)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[character]
+[delay(time=1)]
+[Background(image="28_g9_auditorium",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=1)]
+[Character(name="avg_npc_491_1#1$1")]
+[name="Incantatore delle guglie"]Ah, il presentatore laggiù sta invitando il pubblico a uscire. Che ne dice—
+[Character(name="avg_npc_493_1#1$1")]
+[name="Nobile composto"]Fallo tacere.
+[Character(name="avg_npc_491_1#1$1")]
+[name="Incantatore delle guglie"]Sì.
+[Dialog]
+[PlaySound(key="$d_avg_magic_5")]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=1, block=true)]
+[Delay(time=1)]
+[CameraShake(duration=1, xstrength=20, ystrength=20, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Character(name="avg_npc_496_1#1$1")]
+[name="Infetto educato"]Urgh…
+[Dialog]
+[PlaySound(key="$bodyfalldown2", volume=1)]
+[characteraction(name="middle", type="move", ypos=-50, fadetime=2,block=true)]
+[character(fadetime=0.5)]
+[delay(time=2)]
+[character(name="avg_1024_hbisc2_1#6$1")]
+[name="Hibiscus"]Che cosa gli hai fatto?!
+[Character(name="avg_npc_491_1#1$1")]
+[name="Incantatore delle guglie"]Ho solo fatto tacere un infetto qualunque.
+[character(name="avg_1024_hbisc2_1#6$1")]
+[name="Hibiscus"]Ti rendi conto di cosa sta succedendo?
+[Character(name="avg_npc_491_1#1$1")]
+[name="Incantatore delle guglie"]Mi rendo conto soltanto che, se non stai zitta anche tu, farai la sua stessa fine.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[stopmusic(fadetime=1)]
+[character]
+[delay(time=1)]
+[Background(image="28_g10_stage",screenadapt="coverall")]
+[PlayMusic(intro="$dignified_intro", key="$dignified_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=2)]
+[Character(name="avg_4047_pianst_1#3$1")]
+[name="Czerny"]Non farlo!
+[Character(name="avg_4046_ebnhlz_1#10$2")]
+[name="Ebenholz"](Anche solo per farvi guadagnare un po' di tempo…)
+[Character(name="avg_npc_482_1#7$2")]
+[name="Kreide"]…
+[Character(name="avg_npc_482_1#7$2")]
+[dialog]
+[delay(time=1)]
+[Blocker(a=0.5, r=0, g=0, b=0, fadetime=1, block=true)]
+Se si chiedesse a Kreide se vuole liberarsi della vita che ha vissuto finora,
+risponderebbe di sicuro: “Sì”.
+Il nonno gli aveva detto che il suo corpo era molto particolare, e anche lui, a poco a poco, se n'era accorto.
+Le persone che gli stavano accanto finivano per soffrire, e quelle a cui offriva la sua gentilezza finivano sempre per andarsene; più tardi, era lui stesso a tenersi a distanza.
+Ma non odia quella vita.
+La prima cosa che aveva imparato nei suoi lunghi anni da vagabondo era che maledire il destino non rende la vita migliore.
+Può solo trovare il senso della propria esistenza nelle cose che è in grado di fare, qui e ora.
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[musicvolume(volume=0.4, fadetime=1)]
+[delay(time=1)]
+[Dialog]
+[Character(name="avg_npc_482_1#11$2")]
+[name="Kreide"]…
+[Dialog]
+[delay(time=1)]
+[Blocker(a=0.5, r=0, g=0, b=0, fadetime=1, block=true)]
+E adesso pensa che sia arrivato il momento.
+Nessuno merita di vivere più di un altro; ma lui ha trovato degli amici, ha conosciuto l'amicizia, ed è appagato.
+Oggi c'è un bel sole. È una bella giornata per morire.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[musicvolume(volume=0.4, fadetime=1)]
+[delay(time=2)]
+[stopmusic(fadetime=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[character]
+[delay(time=1)]
+[PlayMusic(intro="$leithanien_intro", key="$leithanien_loop", volume=0)]
+[delay(time=1)]
+[Background(image="bg_ltroom",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[musicvolume(volume=0.2, fadetime=2)]
+[delay(time=2)]
+[Character(name="avg_npc_486_1#4$1")]
+[name="Biegler"]Hm?
+[Character(name="avg_npc_484_1#8$1")]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Gertrude"]—?!
+[Character(name="avg_npc_484_1#8$1")]
+[name="Gertrude"]Il violoncello… È Kreide! Vuole farlo anche lui?!
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[character]
+[delay(time=1)]
+[Background(image="28_g10_stage",screenadapt="coverall")]
+[musicvolume(volume=0.4, fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[Character(name="avg_4047_pianst_1#4$1")]
+[name="Czerny"]Kreide, anche tu…!
+[Character(name="avg_npc_482_1#11$2")]
+[name="Kreide"]Come si può lasciar calpestare così il brano che il signor Czerny ha scritto bruciando la sua stessa vita?
+[name="Kreide"]E poi, io sono la conclusione di questo brano: è giusto che sia io a farlo, no?
+[Character(name="avg_4047_pianst_1#4$1")]
+[name="Czerny"]Ti rendi conto di quello che stai facendo?!
+[Character(name="avg_4046_ebnhlz_1#3$2")]
+[name="Ebenholz"]…!
+[Character(name="avg_npc_482_1#10$2")]
+[name="Kreide"]Ebenholz, non fermarti. E poi segui il mio ritmo, nient'altro.
+[Character(name="avg_4046_ebnhlz_1#3$2")]
+[name="Ebenholz"](Ma così tu—)
+[Character(name="avg_npc_482_1#1$2")]
+[name="Kreide"]Facciamo in modo che il nostro ultimo duetto finisca come si deve, va bene?
+[Character(name="avg_4046_ebnhlz_1#6$2")]
+[name="Ebenholz"](Ma…!)
+[Character(name="avg_npc_482_1#1$2")]
+[name="Kreide"]Fidatevi di me, Ebenholz, signor Czerny. Ci penso io.
+[Character(name="avg_4046_ebnhlz_1#9$2")]
+[name="Ebenholz"]Io…
+[Character(name="avg_4046_ebnhlz_1#6$2")]
+[name="Ebenholz"](Mi fido di te.)
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[character]
+[delay(time=0.51)]
+[Background(image="28_g9_auditorium",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=0.51)]
+[character(name="avg_1024_hbisc2_1#3$1")]
+[name="Hibiscus"]Il brano… è tornato normale?
+[character(name="avg_1024_hbisc2_1#4$1")]
+[name="Hibiscus"]N-no, non è così! È Kreide che…
+[Dialog]
+[playsound(key="$rungeneral")]
+[characteraction(name="middle", type="move", xpos=-100, fadetime=2,block=false)]
+[character(name="char_empty",fadetime=0.5)]
+[character(fadetime=1)]
+[delay(time=2)]
+[Character(name="avg_npc_491_1#1$1")]
+[name="Incantatore delle guglie"]Mio signore, questa donna infetta non sembra una qualunque. Guardi…
+[Character(name="avg_npc_493_1#1$1")]
+[name="Nobile composto"]Non importa, è solo una popolana. Godersi la musica è più importante.
+[name="Nobile composto"]Ascolta: arrivati qui, è tornato tutto normale.
+[name="Nobile composto"]A quanto pare, poco fa era solo una piccola sorpresa.
+[Character(name="avg_npc_491_1#1$1")]
+[name="Incantatore delle guglie"]Probabilmente voleva mostrare quanto sia difficile controllare la Voce Terrena, per far salire il proprio prezzo.
+[Character(name="avg_npc_493_1#1$1")]
+[name="Nobile composto"]Heh, comincio a pensare che non sia poi così male.
+[name="Nobile composto"]Non solo ci ha preparato una tecnica interessante, ma ci ha anche offerto un brano così raffinato.
+[Dialog]
+[stopmusic(fadetime=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[character]
+[delay(time=0.51)]
+[Background(image="28_g10_stage",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=0.51)]
+L'alternarsi di luce e ombra trova la sua espressione più piena nel trio di flauto, violoncello e pianoforte.
+Infine, con il duetto di violoncello e pianoforte, il brano arriva alla coda.
+Gli ascoltatori si aspettano di sentire il sussurro di una notte gelida, l'abbraccio dell'oscurità, un richiamo dagli abissi.
+Ma sentono soltanto un lungo sospiro che sale dal vuoto.
+[Dialog]
+[delay(time=0.51)]
+[PlaySound(key="$d_avg_applause", volume=1)]
+[delay(time=4)]
+Dopo un lungo silenzio, dalla platea si leva a poco a poco un applauso, sempre più caloroso.
+Ma prima che possa travolgere l'intera sala, l'applauso viene interrotto da urla di terrore.
+[Character(name="avg_4046_ebnhlz_1#11$2")]
+[name="Ebenholz"]È finita… Kreide, ce l'hai fatta!
+[Dialog]
+[character]
+[delay(time=0.51)]
+[name="Kreide"]No, c'è ancora… una cosa da fare…
+[Character(name="avg_4046_ebnhlz_1#4$2")]
+[name="Ebenholz"]Kreide, che ti succede… il tuo corpo?!
+[Dialog]
+[PlayMusic(intro="$sacrifice_intro", key="$sacrifice_loop", volume=0.4)]
+[Character(name="avg_npc_483_1#3$1",fadetime=1)]
+[delay(time=1.5)]
+[name="Kreide"]Ebenholz, andiamo fuori.
+[name="Kreide"]Signor Czerny, vada con la signorina Hibiscus a far evacuare la gente, per favore. Che scappino il più lontano possibile.
+[Character(name="avg_4047_pianst_1#4$1")]
+[name="Czerny"]Tu—
+[character(name="avg_1024_hbisc2_1#3$1")]
+[name="Hibiscus"]Kreide, il tuo corpo…
+[character(name="avg_npc_483_1#3$1")]
+[name="Kreide"]Mi dispiace, signor Czerny, signorina Hibiscus.
+[name="Kreide"]Avrei tante cose da dirvi, ma a quanto pare non è il momento.
+[name="Kreide"]Portami fuori, Ebenholz, finché riesco ancora a trattenermi.
+[character(name="avg_npc_483_1#1$1")]
+[name="Kreide"]La melodia nella mia testa… è sempre più forte…
+[character(name="avg_npc_483_1#4$1")]
+[name="Kreide"]Due melodie si stanno… contendendo la mia testa…
+[name="Kreide"]Presto, Ebenholz, portami fuori.
+[name="Kreide"]La sala da concerto sta amplificando tutte e due le melodie, non resisterò ancora a lungo…
+[Character(name="avg_4046_ebnhlz_1#6$2")]
+[name="Ebenholz"]Ho capito!
+[Character(name="avg_4047_pianst_1#5$1")]
+[name="Czerny"]Ebenholz, tu…
+[Character(name="avg_4046_ebnhlz_1#1$2")]
+[name="Ebenholz"]A Kreide penso io.
+[character(name="avg_1024_hbisc2_1#4$1")]
+[name="Hibiscus"]Ma—
+[Character(name="avg_4046_ebnhlz_1#13$2")]
+[name="Ebenholz"]Ho detto che a Kreide penso io!
+[name="Ebenholz"]Hibiscus, tu e il signor Czerny andate subito a far evacuare la gente!
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[character]
+[delay(time=1)]
+[Image(image="28_i10",screenadapt="coverall", fadetime=0)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[delay(time=1)]
+Vedendo la trasformazione in atto sul palco, il pubblico comincia a fuggire dalla sala.
+Le grida di panico si rincorrono, e tra loro si sentono anche quelle di Hibiscus e di Czerny; ma per Ebenholz, in quel momento, sono solo rumore: i suoi occhi vedono soltanto la piazza fuori dalla sala da concerto.
+[name="Ebenholz"]Avevi in mente di farlo fin dall'inizio?
+[name="Kreide"]Ma no…
+[name="Kreide"]Avevo solo… un presentimento.
+[name="Ebenholz"]Un presentimento?! E io che mi chiedevo perché oggi fossi così allegro: era per via di un presentimento del genere?!
+[name="Kreide"]No, no… Suonare con te e con il signor Czerny mi ha reso davvero felice.
+[name="Kreide"]Non ero mai stato così felice in vita mia.
+[name="Ebenholz"]E allora non fare una cosa del genere!
+[name="Ebenholz"]Ci sono ancora tante cose belle—
+[name="Kreide"]Ma se non l'avessi fatto io, l'avresti fatto tu, o il signor Czerny, no?
+[name="Ebenholz"]E quindi doveva toccare a te?!
+[name="Ebenholz"]Tu non hai mai avuto un giorno felice, mentre io ne ho avuto abbastanza da un pezzo: doveva essere il tuo turno, adesso!
+[name="Kreide"]Scusami, Ebenholz.
+[name="Ebenholz"]Ma che scuse… Di cosa ti scusi?!
+[name="Kreide"]Adesso devo essere proprio orribile da vedere.
+[name="Kreide"]Avrò sicuramente rovinato il vestito che mi hai fatto fare su misura, un vestito così costoso…
+[name="Ebenholz"]Smettila! Se ti piace, te ne compro quanti ne vuoi!
+[name="Kreide"]Scusami—
+[name="Ebenholz"]Sei un…
+[name="Ebenholz"]un… bugiardo.
+[name="Ebenholz"]Sono arrabbiato, Kreide.
+[name="Ebenholz"]Sono arrabbiatissimo!
+Kreide è troppo debole per alzare la testa, ma sente il pianto nella voce di Ebenholz.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[character]
+[image]
+[delay(time=1)]
+[Background(image="28_g8_concerthall_outside_n",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=2)]
+[character(name="avg_npc_496_1#1$1",name2="avg_npc_497_1#1$1",focus=1)]
+[name="Infetto spaventato"]Ma che succede? Cos'è successo?
+[character(name="avg_npc_496_1#1$1",name2="avg_npc_497_1#1$1",focus=2)]
+[name="Infetta tenace"]Non lo so… Però il signor Czerny ha detto che il concerto è sospeso, e quella ragazzina, Hibiscus, ci ha messo una fretta tremenda per farci andare via…
+[name="Infetta tenace"]Andrà tutto bene, non ci succederà niente.
+[character(name="avg_npc_496_1#1$1",name2="avg_npc_497_1#1$1",focus=1)]
+[name="Infetto spaventato"]Ma il cielo si è oscurato all'improvviso… E se stesse per succedere davvero qualche disgrazia…
+[name="Infetto spaventato"]Pensaci, quella profezia parlava di un duetto…
+[character(name="avg_npc_496_1#1$1",name2="avg_npc_497_1#1$1",focus=2)]
+[name="Infetta tenace"]Andrà tutto bene, tutto bene. Quella profezia diceva pure che Hibiscus è un demone.
+[dialog]
+[character(name="avg_npc_496_1#1$1",name2="avg_npc_497_1#1$1",focus=-1)]
+[delay(time=0.51)]
+[PlaySound(key="$d_avg_lightrain_loop", volume=0, loop=true, channel="bse")]
+[SoundVolume(channel="bse", volume=0.8, fadetime=1)]
+[delay(time=1)]
+[character(name="avg_npc_496_1#1$1",name2="avg_npc_497_1#1$1",focus=1)]
+[name="Infetto spaventato"]Sta piovendo?
+[character(name="avg_npc_496_1#1$1",name2="avg_npc_497_1#1$1",focus=2)]
+[name="Infetta tenace"]Visto? Non c'è niente di cui preoccuparsi, è solo un po' di pioggia.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[character]
+[delay(time=0.51)]
+[Background(image="28_g8_concerthall_outside_n",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=0.51)]
+[character(name="avg_4046_ebnhlz_1#6$2",name2="avg_npc_483_1#1$1",focus=1)]
+[name="Ebenholz"]…Siamo arrivati.
+[character(name="avg_4046_ebnhlz_1#6$2",name2="avg_npc_483_1#1$1",focus=2)]
+[name="Kreide"]…
+[character(name="avg_4046_ebnhlz_1#6$2",name2="avg_npc_483_1#1$1",focus=1)]
+[name="Ebenholz"]Va un po' meglio?
+[character(name="avg_4046_ebnhlz_1#6$2",name2="avg_npc_483_1#1$1",focus=2)]
+[name="Kreide"]No…
+[name="Kreide"]Ho solo… soffocato a forza quella sensazione.
+[character(name="avg_4046_ebnhlz_1#6$2",name2="avg_npc_483_1#1$1",focus=1)]
+[name="Ebenholz"]Dimmi cosa devo fare, qualsiasi cosa—
+[character(name="avg_4046_ebnhlz_1#6$2",name2="avg_npc_483_1#3$1",focus=2)]
+[name="Kreide"]Vorrei… farti qualche domanda.
+[character(name="avg_4046_ebnhlz_1#13$2",name2="avg_npc_483_1#3$1",focus=1)]
+[name="Ebenholz"]Chiedi! Chiedimi tutto quello che vuoi!
+[character(name="avg_4046_ebnhlz_1#13$2",name2="avg_npc_483_1#3$1",focus=2)]
+[name="Kreide"]Ebenholz, secondo te, il tuo destino è stato tragico?
+[character(name="avg_4046_ebnhlz_1#9$2",name2="avg_npc_483_1#3$1",focus=1)]
+[name="Ebenholz"]Il mio destino… tragico?
+[character(name="avg_4046_ebnhlz_1#1$2",name2="avg_npc_483_1#3$1",focus=1)]
+[name="Ebenholz"]Una volta lo pensavo.
+[name="Ebenholz"]Ma dopo averti incontrato ho capito che, fino ad allora, mi ero solo pianto addosso.
+[character(name="avg_4046_ebnhlz_1#1$2",name2="avg_npc_483_1#2$1",focus=2)]
+[name="Kreide"]Non è colpa tua.
+[name="Kreide"]Ti hanno tolto la libertà, ti hanno bendato gli occhi, ti hanno tappato le orecchie… Non è colpa tua.
+[character(name="avg_4046_ebnhlz_1#1$2",name2="avg_npc_483_1#3$1",focus=2)]
+[name="Kreide"]E il mio destino? Secondo te è stato tragico?
+[character(name="avg_4046_ebnhlz_1#13$2",name2="avg_npc_483_1#3$1",focus=1)]
+[name="Ebenholz"]La prima volta che ho scoperto com'era la tua vita, mi sono spaventato davvero.
+[name="Ebenholz"]Ma a poco a poco ho capito che la tua vita non è tragica: anzi, è… piena.
+[character(name="avg_4046_ebnhlz_1#13$2",name2="avg_npc_483_1#3$1",focus=2)]
+[name="Kreide"]Ah, allora meno male.
+[character(name="avg_4046_ebnhlz_1#13$2",name2="avg_npc_483_1#4$1",focus=2)]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Kreide"]Coff, ugh…
+[character(name="avg_4046_ebnhlz_1#4$2",name2="avg_npc_483_1#4$1",focus=1)]
+[name="Ebenholz"]Kreide, tu…
+[character(name="avg_4046_ebnhlz_1#4$2",name2="avg_npc_483_1#4$1",focus=2)]
+[name="Kreide"]Ormai non riesco quasi più a trattenerla, ma lasciami finire, Ebenholz.
+[name="Kreide"]Il brano intessuto dalla Voce Terrena mi gira in testa, il potere residuo del Re Stregone ruggisce dentro di me, pensieri crudeli mi ribollono nel petto: tutti mi costringono a piegare la testa davanti al destino.
+[name="Kreide"]Vogliono costringermi a dire che quello che abbiamo passato è stato doloroso, che ritrovarci è stata una sventura, che il nostro destino è tragico.
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Kreide"]Ma!
+[name="Kreide"]Ma, Ebenholz!
+[name="Kreide"]Io voglio smentirli!
+[name="Kreide"]Capisci, Ebenholz?
+[name="Kreide"]Non nego che la Voce Terrena ci abbia portato sofferenze infinite.
+[name="Kreide"]Non nego che la tua vita da conte, tra umiliazioni e disprezzo, sia stata una sventura.
+[name="Kreide"]Non nego che la mia vita da vagabondo, senza mai sapere se avrei visto il giorno dopo, si possa davvero definire tragica.
+[name="Kreide"]Ma non accetto… non accetterò mai… che siano queste parole a definire la mia vita.
+[name="Kreide"]Il nonno si è portato dietro un peso come me per più di dieci anni, e in tutti quegli anni sono stato poverissimo: non ho mai potuto stringere un legame profondo con nessuno, a parte il nonno.
+[character(name="avg_4046_ebnhlz_1#4$2",name2="avg_npc_483_1#3$1",focus=2)]
+[name="Kreide"]Eppure, ogni volta che ho offerto gentilezza, ho sentito anche la gentilezza degli altri.
+[name="Kreide"]Ho persino incontrato un maestro disposto a insegnarmi il violoncello.
+[name="Kreide"]E soprattutto… dopo più di dieci anni, ho ritrovato te.
+[character(name="avg_4046_ebnhlz_1#4$2",name2="avg_npc_483_1#2$1",focus=2)]
+[name="Kreide"]Ebenholz, non dimenticarlo: siamo i sopravvissuti di quell'esperimento disumano. Siamo vivi.
+[name="Kreide"]Quando ci viene voglia di maledire il nostro destino, non dobbiamo dimenticarlo!
+[name="Kreide"]Ci siamo ritrovati, siamo tornati amici, e sul palco abbiamo suonato insieme in modo perfetto!
+[name="Kreide"]Non siamo forse fortunati?
+[name="Kreide"]Siamo stati fin troppo fortunati… Esiste qualcuno più fortunato di noi? No, nessuno, proprio nessuno!
+[character(name="avg_4046_ebnhlz_1#6$2",name2="avg_npc_483_1#2$1",focus=1)]
+[name="Ebenholz"]…Ho capito, ho capito.
+[character(name="avg_4046_ebnhlz_1#6$2",name2="avg_npc_483_1#3$1",focus=2)]
+[name="Kreide"]No, non hai ancora capito!
+[dialog]
+[stopmusic(fadetime=2)]
+[delay(time=2)]
+[character(name="avg_4046_ebnhlz_1#6$2",name2="avg_npc_483_1#3$1",focus=-1)]
+La voce di Kreide è già diventata un ruggito, il ruggito di un mostro.
+Eppure, alle orecchie di Ebenholz, quelle parole suonano così affettuose, come le raccomandazioni di un fratello maggiore al fratello minore prima di un lungo viaggio.
+[character(name="avg_4046_ebnhlz_1#6$2",name2="avg_npc_483_1#2$1",focus=2)]
+[name="Kreide"]Se hai capito davvero, allora non essere triste per questo, Ebenholz, mio carissimo fratello.
+[PlaySound(key="$white_trans", volume=0.4, loop=false, channel="tears")]
+[name="Kreide"]Saremmo dovuti morire qui insieme, e trascinare nella tomba tutti quelli che erano nella sala da concerto.
+[character(name="avg_4046_ebnhlz_1#6$2",name2="avg_npc_483_1#1$1",focus=2)]
+[name="Kreide"]Ma abbiamo lottato!
+[character(name="avg_4046_ebnhlz_1#6$2",name2="avg_npc_483_1#3$1",focus=2)]
+[name="Kreide"]Per gli altri sarà una lotta insignificante, ma per noi è stata l'occasione di dare tutto l'uno per l'altro.
+[name="Kreide"]Eravamo tutti e due pronti a farlo per l'altro: solo che alla fine è toccato a me, tutto qui!
+[name="Kreide"]Che bella occasione: non per qualcos'altro, ma per poter dare tutto l'uno per l'altro!
+[name="Kreide"]Stiamo percorrendo la strada di chi si ribella al destino, proprio come il brano che il signor Czerny ha composto per noi dando tutto sé stesso—
+[character(name="avg_4046_ebnhlz_1#6$2",name2="avg_npc_483_1#1$1",focus=2)]
+[name="Kreide"]Perciò, petto in fuori, Ebenholz.
+[name="Kreide"]Ti resta un'ultima cosa da fare, ed è—
+[character(name="avg_4046_ebnhlz_1#6$2",name2="avg_npc_483_1#2$1",focus=2)]
+[name="Kreide"]usare tutti i mezzi che hai per sconfiggermi, e non lasciarmi distruggere tutto quello che c'è qui. Hai capito?
+[character(name="avg_4046_ebnhlz_1#13$2",name2="avg_npc_483_1#2$1",focus=1)]
+[name="Ebenholz"]…Ho capito.
+[character(name="avg_4046_ebnhlz_1#13$2",name2="avg_npc_483_1#3$1",focus=2)]
+[name="Kreide"]Lo sguardo che hai adesso… mi piace davvero.
+[Dialog]
+[character(fadetime=1.5)]
+[delay(time=3)]
+Kreide avanza barcollando verso il centro della piazza.
+A ogni passo, cristalli di Originium gli erompono dal corpo, e la sua carne comincia a ribollire senza sosta.
+Una strana melodia comincia ad aleggiare sulla piazza.
+[playsound(key="$d_avg_crystal_shatter", volume=0.4)]
+I cristalli ricoprono in fretta tutto il corpo di Kreide, diventano un'armatura, si trasformano in strumenti.
+In un istante, ciò che si poteva chiamare Kreide è scomparso; al suo posto c'è un mostro.
+[StopSound(channel="bse", fadetime=4)]
+[StopSound(channel="tears", fadetime=4)]
+E chiunque lo veda può pensare a un solo nome—
+[delay(time=0.6)]
+il Re Stregone.
+[dialog]
+[Image(image="28_i11", fadetime=0.7, xScale=1.3, yScale=1.3, x=0, y=0)]
+[ImageTween(image="28_i11", fadetime=0.5, xScaleFrom=1.3, yScaleFrom=1.3, xScaleTo=1.3, yScaleTo=1.3, xTo=0, yTo=-150,duration=8)]
+[PlayMusic(intro="$white_02_intro", key="$white_02_loop", volume=0.4)]
+[Blocker(a=0, fadetime=4, block=true)]
+[Delay(time=6)]
+[character(name="avg_npc_483_1#3$1")]
+[name="Kreide"]Il momento cruciale sta per arrivare, illustri signori nobili, e voi, cari fratelli e sorelle infetti.
+[name="Kreide"]E anche tu, Ebenholz!
+[ImageTween(image="28_i11", fadetime=0.5, xScaleFrom=1.3, yScaleFrom=1.3, xScaleTo=1, yScaleTo=1, xTo=0, yTo=0,duration=15)]
+[name="Kreide"]Ascoltate il mio ultimo brano!
+[name="Kreide"]Siate tristi per me, sospirate per me, piangete per me, cantate un lamento per me.
+[name="Kreide"]Perché oggi io morirò, e tu—
+[name="Kreide"]rinascerai!
+[Dialog]
+[stopmusic(fadetime=6)]
+[Delay(time=2)]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=4, block=true)]
+[Delay(time=4)]
+[Character]
+[Image]

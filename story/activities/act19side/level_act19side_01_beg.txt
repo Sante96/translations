@@ -1,0 +1,569 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[stopmusic]
+[Dialog]
+[Background(image="29_g6_mainstreet",screenadapt="showall")]
+[Delay(time=1)]
+[playMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=2)]
+3:56 P.M. Meteo/Coperto
+Centro di Trimounts
+[Character(name="avg_npc_521_1$1")]
+[name="Mechanist"]È la terza volta che scorri il diario personale di Ptilopsis, Dottore.
+[name="Mechanist"]Hai scoperto qualcosa di nuovo?
+[Dialog]
+[Character(name="avg_npc_521_1#1$1",focus=-1)]
+[Decision(options="Il diario di Ptilopsis è ricchissimo di dettagli.;Il caposquadra dei pionieri ha avuto una buona istruzione.;Il caffè di Elena dev'essere buono.", values="1;2;3")]
+[Predicate(references="1")]
+[Character(name="avg_npc_521_1#1$1")]
+[name="Mechanist"]Nel cervello di Ptilopsis è impiantato un chip speciale.
+[name="Mechanist"]“Dispositivo 9”: così lo chiama Mayer. Dev'essere il nome in codice che la Rhine Lab usa internamente per questa tecnologia.
+[name="Mechanist"]È collegato direttamente ai nervi del cervello di Ptilopsis, funziona normalmente come una parte del cervello stesso e intanto registra i dati dell'attività neurale di ogni sua area.
+[name="Mechanist"]In altre parole, quello che hai appena visto viene dal processore visivo di Ptilopsis: è tutto ciò che hanno registrato i suoi occhi.
+[Dialog]
+[Predicate(references="2")]
+[Character(name="avg_npc_521_1#1$1")]
+[name="Mechanist"]I membri delle squadre di pionieri di Columbia vengono dagli ambienti più diversi.
+[name="Mechanist"]Giovani insoddisfatti della propria vita, coppie di mezza età che per i debiti non riescono più a tirare avanti, ladruncoli beccati sul fatto che non vogliono finire in galera—
+[name="Mechanist"]E naturalmente infetti che non possono permettersi i costi altissimi dell'assicurazione, ma non si rassegnano a farsi rinchiudere nelle zone di ricovero.
+[Dialog]
+[Predicate(references="3")]
+[Character(name="avg_npc_521_1#1$1")]
+[name="Mechanist"]A me interessano di più gli stimolanti che usa Franks.
+[name="Mechanist"]Un goccio d'alcol dopo il lavoro è una meraviglia, ma ingurgitare tutti quei liquidi mentre si lavora spezza fin troppo facilmente il filo dei pensieri.
+[Dialog]
+[Predicate(references="1;2;3")]
+[Character(name="avg_npc_521_1#1$1")]
+[name="Mechanist"]Dai diari che Ptilopsis sincronizza con noi risulta che, oltre a lei, anche Elena, come lei collaboratrice esterna di Rhodes Island e in servizio alla Sezione energia della Rhine Lab…
+[name="Mechanist"]…è stata rapita dai pionieri insieme a Dorothy Franks, direttrice della Sezione applicazioni delle Arti dell'Originium della Rhine Lab.
+[name="Mechanist"]E quasi nello stesso momento Saria ci ha informato che Muelsyse, direttrice della Sezione ecologia della Rhine Lab, è scomparsa dopo aver lanciato una richiesta d'aiuto urgente, e al momento non si sa se sia viva o morta.
+[Dialog]
+[Character(name="avg_npc_521_1#1$1",focus=-1)]
+[Decision(options="Sta succedendo qualcosa alla Rhine Lab?;……;Anche fare ricerca è un lavoro ad alto rischio?", values="1;2;3")]
+[Predicate(references="1")]
+[Character(name="avg_npc_521_1#1$1")]
+[name="Mechanist"]Per ora, a quanto pare, sì.
+[Dialog]
+[Predicate(references="2")]
+[Character(name="avg_npc_521_1#1$1")]
+[name="Mechanist"]…
+[Dialog]
+[Predicate(references="3")]
+[Character(name="avg_npc_521_1#1$1")]
+[name="Mechanist"]Ti presento Columbia.
+[Dialog]
+[Predicate(references="1;2;3")]
+[Character(name="avg_npc_521_1#1$1")]
+[name="Mechanist"]Se Saria è arrivata a chiedere aiuto a Rhodes Island, con ogni probabilità la Rhine Lab è già in piena crisi.
+[name="Mechanist"]Per fortuna la nave madre è qui vicino, altrimenti ci sarebbe stato difficile reagire così in fretta.
+[name="Mechanist"]Il rapimento è avvenuto in una nuova base a più di cento chilometri da Trimounts, ma Kal'tsit teme che abbia a che fare con quegli esperimenti che sono stati sospesi tempo fa.
+[Dialog]
+[Character(name="avg_npc_521_1#1$1",focus=-1)]
+[Decision(options="Di che cosa si occupa quella base?;Esperimenti di mutazione dell'Originium…;Parlami ancora un po' di Trimounts.", values="1;2;3")]
+[Predicate(references="1")]
+[Character(name="avg_npc_521_1#1$1")]
+[name="Mechanist"]Secondo i documenti pubblici, è un normale sito sperimentale in costruzione.
+[Dialog]
+[Predicate(references="2")]
+[Character(name="avg_npc_521_1#1$1")]
+[name="Mechanist"]Prima di entrare a Trimounts, Kal'tsit ci ha dato accesso a tutti i fascicoli in materia.
+[Dialog]
+[Predicate(references="3")]
+[Character(name="avg_npc_521_1#1$1")]
+[name="Mechanist"]Questa città è il centro scientifico e tecnologico di Columbia. Centinaia di aziende tecnologiche hanno sede a Trimounts.
+[Dialog]
+[Predicate(references="1;2;3")]
+[Character(name="avg_npc_521_1#1$1")]
+[name="Mechanist"]La “Crisi Diαbolic”, la “Loken Watertank”, la “Segheria”.
+[name="Mechanist"]Ognuno di questi nomi corrisponde a uno dei nostri operatori di Rhodes Island, e dietro ognuno si nascondono centinaia di esperimenti simili.
+[name="Mechanist"]Per lo più riguardano gli effetti mutageni dell'Originium sulle cellule degli organismi viventi, e ognuno è estremamente pericoloso.
+[name="Mechanist"]In Columbia, le grandi aziende tecnologiche come la Rhine Lab di solito non partecipano direttamente a esperimenti così rischiosi.
+[name="Mechanist"]Li affidano a enti più piccoli, che ingaggiano squadre di pionieri e costruiscono apposite basi nelle lande ai margini della città per portare a termine gli esperimenti.
+[name="Mechanist"]In questo caso, la Base 359, dove si trova Ptilopsis, è una di quelle.
+[Dialog]
+[Character(name="avg_npc_521_1#1$1",focus=-1)]
+[Decision(options="Mi ricordo delle tue esperienze di lavoro passate…;Anche tu hai lavorato in una base del genere?", values="1;2")]
+[Predicate(references="1;2")]
+[Character(name="avg_npc_521_1#1$1")]
+[name="Mechanist"]Lavoro? Non chiamerei “lavoro” quell'esperienza.
+[name="Mechanist"]Quelle grandi aziende hanno “plagiato” le mie creazioni, e le hanno usate dove non dovevano.
+[name="Mechanist"]Vedi quel cartellone pubblicitario a cinquanta metri? “Macchina per popcorn automatica per la casa Volvort Kochinski: più veloce, più dolce, più affidabile.”
+[name="Mechanist"]Lo schizzo del prototipo del suo nucleo energetico è ancora sul mio terminale.
+[name="Mechanist"]All'inizio doveva servire per le macchine automatiche di pulizia delle strade nelle lande, ma il mio responsabile decise che quel prodotto non avrebbe mai venduto.
+[name="Mechanist"]Diceva: quale agenzia per il lavoro vorrebbe spendere per dare attrezzature migliori ai pionieri?
+[name="Mechanist"]Poi ho portato le mie idee a Rhodes Island: la nostra squadra di ingegneri per lo sgombero della rotta usa proprio l'ultimo modello.
+[name="Mechanist"]L'ho sempre saputo: che si tratti della Volvort Kochinski o della Rhine Lab, queste cosiddette aziende tecnologiche finiranno distrutte dalle loro stesse creazioni—
+[name="Mechanist"]Perché non hanno mai rispettato l'atto stesso del creare.
+[Dialog]
+[Character(name="avg_npc_521_1#1$1",focus=-1)]
+[Decision(options="E se Muelsyse fosse braccata dai suoi stessi esperimenti?;Non sarà che Ptilopsis è stata rapita da un orribile soggetto sperimentale?!", values="1;2")]
+[Predicate(references="1;2")]
+[Character(name="avg_npc_521_1#1$1")]
+[name="Mechanist"]…
+[name="Mechanist"]Dovrei ridere, Dottore?
+[name="Mechanist"]Perché quello che hai detto potrebbe non essere un racconto di fantascienza o una barzelletta assurda.
+[name="Mechanist"]Potrebbe benissimo essere la notizia di domani.
+[Dialog]
+[Character(name="avg_npc_521_1#1$1",focus=-1)]
+[Decision(options="Ecco perché Closure ti ammira e ti teme allo stesso tempo…;……;Tu e Logos fate proprio una bella squadra.", values="1;2;3")]
+[Predicate(references="1")]
+[Character(name="avg_npc_521_1#1$1")]
+[name="Mechanist"]Ti riferisci al fatto che ogni tanto le tocca fare da bersaglio per le mie nuove armi?
+[name="Mechanist"]Basta che non venga a disturbarmi al lavoro con idee campate per aria, e non avrà motivo di avere paura.
+[Dialog]
+[Predicate(references="2")]
+[Character(name="avg_npc_521_1#1$1")]
+[name="Mechanist"]…
+[Dialog]
+[Predicate(references="3")]
+[Character(name="avg_npc_521_1#1$1")]
+[name="Mechanist"]Come compagno di lavoro, Logos non è male.
+[name="Mechanist"]Però, Dottore, potresti fargli presente una cosa?
+[name="Mechanist"]Se rinunciasse a un po' di figure retoriche, le missioni durerebbero almeno il trenta per cento in meno, e io potrei dedicare più tempo al vero lavoro.
+[Dialog]
+[Predicate(references="1;2;3")]
+[Character(name="avg_npc_521_1#1$1")]
+[name="Mechanist"]Ho finito di riordinare le informazioni, Dottore.
+[name="Mechanist"]Per ora le informazioni utili sono solo queste. Ho alzato la priorità di consultazione dei documenti più importanti: puoi leggerli quando vuoi tramite PRTS.
+[Dialog]
+[Character(name="avg_npc_521_1#1$1",focus=-1)]
+[Decision(options="Ci sono altre novità?", values="1")]
+[Predicate(references="1")]
+[Character(name="avg_npc_521_1#1$1")]
+[name="Mechanist"]Dopo questo punto, il diario di Ptilopsis non è più stato aggiornato.
+[name="Mechanist"]Da quando Mayer l'ha messo a punto, la trasmissione dati del Dispositivo 9 è stabile.
+[name="Mechanist"]A meno che a Ptilopsis non sia successo qualcosa di fisico…
+[Dialog]
+[Character(name="avg_npc_521_1#1$1",focus=-1)]
+[Decision(options="Sono un po' in pensiero per Ptilopsis.;Speriamo che Silence e Greyy riescano a raggiungere presto Ptilopsis.", values="1;2")]
+[Predicate(references="1;2")]
+[Character(name="avg_npc_521_1#1$1")]
+[name="Mechanist"]Silence ci terrà aggiornati sugli sviluppi alla base.
+[name="Mechanist"]Saria ha ricevuto il messaggio: ci raggiungerà fra un'ora.
+[name="Mechanist"]Dottore, nel frattempo hai qualche piano?
+[Dialog]
+[Character(name="avg_npc_521_1#1$1",focus=-1)]
+[Decision(options="Andiamo a vedere il posto dove è successo qualcosa a Muelsyse.", values="1")]
+[Predicate(references="1")]
+[Character(name="avg_npc_521_1#1$1")]
+[name="Mechanist"]Sono un meccanico, non l'assistente di un detective…
+[Dialog]
+[Character(name="avg_npc_521_1#1$1",focus=-1)]
+[Decision(options="Ma per ora è l'unica cosa che possiamo fare.;E io mi occupo solo di ricerca sull'Originium.", values="1;2")]
+[Predicate(references="1;2")]
+[Decision(options="Posso contare solo su di te, Mechanist.", values="1")]
+[Predicate(references="1")]
+[Character(name="avg_npc_521_1#1$1")]
+[name="Mechanist"]D'accordo, Dottore, allora andiamo subito.
+[name="Mechanist"]Spero di tornare sulla nave madre già domani, dal mio adorato banco di lavoro.
+[Dialog]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[Background(image="29_g2_edgeofbase",screenadapt="showall")]
+[Delay(time=1)]
+[PlayMusic(intro="$mist_intro", key="$mist_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]	
+6:47 P.M. Meteo/Coperto
+Fuori Trimounts, stazione di monitoraggio della Base sperimentale 359
+[Character(name="avg_npc_527_1#1$1",name2="avg_npc_528_1#1$1",focus=1)]
+[name="Mary"]Quelli dentro la base hanno mandato nuovi messaggi?
+[Character(name="avg_npc_527_1#1$1",name2="avg_npc_528_1#1$1",focus=2)]
+[name="Membro della Sezione difesa"]No, sceriffo.
+[Character(name="avg_npc_527_1#1$1",name2="avg_npc_528_1#1$1",focus=1)]
+[name="Mary"]Hai contattato quel vostro direttore Ferdinand o come si chiama, alla Rhine? Quando diavolo arriva?
+[Character(name="avg_npc_527_1#1$1",name2="avg_npc_528_1#1$1",focus=2)]
+[name="Membro della Sezione difesa"]Il direttore Ferdinand è… in riunione.
+[Character(name="avg_npc_527_1#5$1",name2="avg_npc_528_1#1$1",focus=1)]
+[name="Mary"]In riunione? Mi stai dicendo che è ancora in riunione? Quale riunione è più importante della vita dei suoi dipendenti?
+[name="Mary"]Maledizione!
+[name="Mary"]Dammi il binocolo.
+[Character(name="avg_npc_527_1#5$1",name2="avg_npc_528_1#1$1",focus=2)]
+[name="Membro della Sezione difesa"]Ah… sì.
+[Character(name="avg_npc_527_1#1$1",name2="avg_npc_528_1#1$1",focus=1)]
+[name="Mary"]Tu non credi che quei pionieri passeranno davvero ai fatti, vero?
+[name="Mary"]Te lo dico io: lo faranno.
+[name="Mary"]Se li metti con le spalle al muro, sono capaci di tutto.
+[Dialog]
+[character]
+[playsound(key="$d_gen_walk_n")]
+[character(name="avg_1027_greyy2_1#1$2",name2="avg_108_silent_1#1$1",fadetime=1.5)]
+[delay(time=2)]
+[character(name="avg_1027_greyy2_1#1$2",name2="avg_108_silent_1#1$1",focus=2)]
+[name="Silence"]Vuole dire che i nostri colleghi nella base sono in pericolo di vita?
+[Character(name="avg_npc_527_1#1$1")]
+[name="Mary"]…E tu chi sei?
+[Character(name="avg_1027_greyy2_1#1$2",name2="avg_108_silent_1#1$1",focus=2)]
+[name="Silence"]Olivia Silence, ricercatrice della Rhine Lab e collaboratrice esterna di Rhodes Island Pharmaceuticals come operatrice medica.
+[name="Silence"]Lui è un mio collega di Rhodes Island, il signor Greyy, del reparto ingegneria.
+[Character(name="avg_1027_greyy2_1#4$2",name2="avg_108_silent_1#1$1",focus=1)]
+[characteraction(name="left", type="jump" , power=5, times=2, fadetime=0.51,block=true)]
+[name="Greyy"]B-buonasera! Sono un ingegnere elettrico di Rhodes Island… ma sono ancora in tirocinio!
+[Character(name="avg_npc_527_1#1$1")]
+[name="Mary"]Rhodes Island? E che razza di azienda sarebbe?
+[Character(name="avg_1027_greyy2_1#5$2",name2="avg_108_silent_1#1$1",focus=1)]
+[name="Greyy"]Ehm…
+[Character(name="avg_npc_527_1#1$1")]
+[name="Mary"]Lascia perdere, non serve che me lo spieghi. A Trimounts in un giorno solo spuntano decine di aziende nuove, ognuna col suo bel nome.
+[name="Mary"]Anche tu sei della Rhine Lab, giusto? Nella tua azienda conti qualcosa?
+[Character(name="avg_1027_greyy2_1#5$2",name2="avg_108_silent_1#1$1",focus=2)]
+[name="Silence"]Contare qualcosa? Signora, non capisco bene che cosa intende…
+[Character(name="avg_npc_527_1#1$1")]
+[name="Mary"]Va bene, ho capito: non sei una che comanda.
+[name="Mary"]Si vede subito che sei una di quelle… studiose col naso sempre sui libri, proprio come quegli ostaggi là dentro.
+[name="Mary"]Voi non avete la minima idea di come si tratta con quella gente.
+[Character(name="avg_1027_greyy2_1#5$2",name2="avg_108_silent_1#1$1",focus=2)]
+[name="Silence"]Ho sentito che sono membri della squadra di pionieri che lavora alla base…
+[Character(name="avg_npc_527_1#1$1")]
+[name="Mary"]…Pionieri.
+[name="Mary"]Un nome così bello va bene solo per i cartelloni pubblicitari.
+[name="Mary"]E io so meglio di chiunque che gente sono. Criminali, giocatori d'azzardo, infetti senza i soldi per curarsi… Quando si sono avventurati nelle terre selvagge, non avevano già più niente.
+[Character(name="avg_1027_greyy2_1#1$2",name2="avg_108_silent_1#1$1",focus=1)]
+[name="Greyy"]Mi scusi… potremmo parlare con loro?
+[Character(name="avg_1027_greyy2_1#6$2",name2="avg_108_silent_1#1$1",focus=1)]
+[name="Greyy"]Forse l'avrà notato: io e la dottoressa Silence siamo entrambi infetti. Possiamo capire la loro situazione.
+[Character(name="avg_npc_527_1#1$1")]
+[name="Mary"]La Rhine Lab, e pure quella Rhodes Island o come si chiama, fanno un sacco di soldi, vero?
+[name="Mary"]Alle vostre spalle c'è un'azienda con un minimo di “coscienza” che vi paga i premi dell'assicurazione: è questo il punto.
+[name="Mary"]Quindi piantatela con queste sciocchezze sul capirvi a vicenda.
+[Character(name="avg_1027_greyy2_1#5$2",name2="avg_108_silent_1#1$1",focus=1)]
+[name="Greyy"]I premi dell'assicurazione? In che senso…
+[Character(name="avg_1027_greyy2_1#5$2",name2="avg_108_silent_1#1$1",focus=2)]
+[name="Silence"]…È una politica speciale di Columbia nei confronti degli infetti.
+[name="Silence"]Signora, ci creda: Rhodes Island è un'azienda farmaceutica che si dedica a risolvere i problemi degli infetti.
+[Character(name="avg_npc_527_1#1$1")]
+[name="Mary"]Risolvere i problemi? Se ti dessi una balestra, riusciresti a sistemare i rapitori da qui?
+[Character(name="avg_1027_greyy2_1#5$2",name2="avg_108_silent_1#1$1",focus=2)]
+[name="Silence"]…No.
+[name="Silence"]Sono un medico.
+[Character(name="avg_npc_527_1#1$1")]
+[name="Mary"]E lui?
+[Character(name="avg_1027_greyy2_1#4$2",name2="avg_108_silent_1#1$1",focus=1)]
+[name="Greyy"]Io? No, no, non credo che siamo già arrivati al punto di dover combattere…
+[Character(name="avg_npc_527_1#1$1")]
+[name="Mary"]Allora non mi pare che possiate essere di grande aiuto.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Background(image="29_g3_cottage",screenadapt="showall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]	
+[Character(name="avg_npc_534_1#1$1",name2="avg_npc_535_1#11$1",focus=2)]
+[name="Sonny"]…
+[Character(name="avg_npc_534_1#1$1",name2="avg_npc_535_1#11$1",focus=1)]
+[name="Pioniere"]…Capo, non si è ancora fatto vivo nessuno.
+[Character(name="avg_npc_534_1#1$1",name2="avg_npc_535_1#11$1",focus=2)]
+[name="Sonny"]Sanno mantenere i nervi saldi.
+[Character(name="avg_npc_534_1#1$1",name2="avg_npc_535_1#11$1",focus=1)]
+[name="Pioniere"]Dici che… alle grandi aziende non importa niente della vita dei loro dipendenti?
+[name="Pioniere"]Soprattutto perché sono infette tutte e due.
+[Character(name="avg_npc_534_1#1$1",name2="avg_npc_535_1#11$1",focus=2)]
+[name="Sonny"]Non parlare così.
+[name="Sonny"]Gli infetti non valgono meno degli altri. Almeno noi non dovremmo vederci così.
+[Character(name="avg_npc_534_1#1$1",name2="avg_npc_535_1#11$1",focus=1)]
+[name="Pioniere"]Va bene… lo diceva anche l'annuncio di reclutamento dei pionieri.
+[Character(name="avg_npc_534_1#1$1",name2="avg_npc_535_1#1$1",focus=2)]
+[name="Sonny"]Allora rallegriamoci che negli annunci non sia tutto una bugia.
+[name="Sonny"]La prego di posare quel comunicatore, dottoressa Urbica.
+[Character(name="avg_135_halo_1#9$1")]
+[name="Elena"]…
+[Character(name="avg_npc_534_1#1$1",name2="avg_npc_535_1#1$1",focus=1)]
+[CameraShake(duration=0.8, xstrength=50, ystrength=50, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Pioniere"]Il capo ha detto di posarlo! Non ti muovere!
+[Character(name="avg_135_halo_1#9$1")]
+[name="Elena"]…Va bene.
+[Dialog]
+[characteraction(name="middle", type="move", ypos=-40,fadetime=1.5)]
+[Delay(time=1.5)]
+[characteraction(name="middle", type="move", ypos=40,fadetime=1.5)]
+[Delay(time=1.6)]
+[Character(name="avg_135_halo_1#3$1")]
+[name="Elena"]Io… io l'ho posato. Per favore, non fateci del male.
+[Dialog]
+[characteraction(name="middle", type="move", xpos=-200,fadetime=2.5)]
+[Delay(time=2.7)]
+[Character]
+[Character(name="avg_npc_534_1#1$1")]
+[name="Pioniere"]Capo, stava mandando un messaggio fuori!
+[Character(name="avg_npc_535_1#11$1")]
+[name="Sonny"]Sam, portami il comunicatore.
+[Dialog]
+[Character(name="avg_135_halo_1#3$1", name2="char_empty")]
+[characteraction(name="right", type="move", xpos=200, fadetime=0.3, block=true)]
+[delay(time=0.51)]
+[characteraction(name="right", type="move", xpos=-200, fadetime=1, block=false)]
+[Character(name="avg_135_halo_1#3$1", name2="avg_npc_534_1#1$1",fadetime=0.7)]
+[delay(time=2)]
+[characteraction(name="left", type="move", xpos=-100,fadetime=1)]
+[characteraction(name="right", type="move", xpos=-100,fadetime=2.5)]
+[delay(time=2)]
+[characteraction(name="right", type="move", ypos=-50,fadetime=0.7)]
+[delay(time=1)]
+[characteraction(name="right", type="move", ypos=50,fadetime=0.7)]
+[delay(time=1)]
+[characteraction(name="right", type="move", xpos=100,fadetime=1)]
+[delay(time=1.2)]
+[characteraction(name="right", type="move", xpos=300, fadetime=2,block=false)]
+[character(name="avg_135_halo_1#3$1",name2="char_empty",fadetime=0.5)]
+[delay(time=2)]
+[character]
+[delay(time=0.51)]
+[Character(name="char_empty", name2="avg_npc_535_1#11$1")]
+[characteraction(name="left", type="move", xpos=-200, fadetime=0.3, block=true)]
+[delay(time=0.51)]
+[characteraction(name="left", type="move", xpos=200, fadetime=1, block=false)]
+[Character(name="avg_npc_534_1#1$1", name2="avg_npc_535_1#11$1",fadetime=0.7)]
+[delay(time=1.5)]
+[characteraction(name="left", type="move", xpos=100, fadetime=1, block=false)]
+[delay(time=1.5)]
+[characteraction(name="left", type="move", xpos=-100, fadetime=1, block=false)]
+[Character(name="avg_npc_534_1#1$1", name2="avg_npc_535_1#11$1",focus=2)]
+[name="Sonny"]Mh, è scritto a metà, non ha fatto in tempo a mandarlo.
+[Character(name="avg_135_halo_1#3$1")]
+[name="Elena"]…
+[Character(name="avg_npc_535_1#11$1")]
+[name="Sonny"]Queste sono le coordinate esatte della nostra posizione. Voleva che mandassero dentro dei droni?
+[name="Sonny"]Le suggerisco di cambiare approccio. Scriva un messaggio d'aiuto accorato e lo mandi al suo professore, al suo responsabile… a chi vuole.
+[name="Sonny"]Dica loro che sto aspettando. E che la mia pazienza ha un limite.
+[Character(name="avg_135_halo_1#9$1")]
+[name="Elena"]…Che cosa vuole, insomma?
+[Character(name="avg_npc_535_1#11$1")]
+[name="Sonny"]Quello che voglio è semplicissimo, dottoressa.
+[name="Sonny"]Io e i miei compagni vogliamo solo uscire vivi da qui. Tutto qui.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[Background(image="29_g7_mainstreet_n",screenadapt="showall")]
+[Delay(time=1)]
+[PlayMusic(intro="$m_dia_street_intro", key="$m_dia_street_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]	
+[Character(name="char_empty", name2="avg_npc_530_1#1$1")]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[characteraction(name="left", type="move", xpos=-200, fadetime=0.3, block=true)]
+[delay(time=0.51)]
+[characteraction(name="left", type="move", xpos=200, fadetime=1, block=false)]
+[Character(name="avg_npc_522_1#1$1", name2="avg_npc_530_1#1$1",fadetime=0.7)]
+[delay(time=1.5)]
+[Character(name="avg_npc_522_1#1$1", name2="avg_npc_530_1#1$1",focus=2)]
+[name="Tecnico della Rhine Lab"]Direttore, finalmente è tornato! Posso rubarle un minuto?
+[Character(name="avg_npc_522_1#7$1", name2="avg_npc_530_1#1$1",focus=1)]
+[name="？？？"]Tu sei… Ben, Ben della Sezione strutture.
+[Character(name="avg_npc_522_1#7$1", name2="avg_npc_530_1#1$1",focus=2)]
+[name="Tecnico della Rhine Lab"]Lei… lei si ricorda il mio nome?
+[Character(name="avg_npc_522_1#1$1", name2="avg_npc_530_1#1$1",focus=1)]
+[name="？？？"]Chiamami Ferdinand. Alla Rhine Lab di direttori ce ne sono nove.
+[Character(name="avg_npc_522_1#1$1", name2="avg_npc_530_1#1$1",focus=2)]
+[name="Tecnico della Rhine Lab"]Signor… Ferdinand.
+[Character(name="avg_npc_522_1#1$1", name2="avg_npc_530_1#1$1",focus=1)]
+[name="Ferdinand"]La prossima riunione comincia fra dieci minuti.
+[name="Ferdinand"]Posso concederti sette minuti.
+[Character(name="avg_npc_522_1#1$1", name2="avg_npc_530_1#1$1",focus=2)]
+[name="Tecnico della Rhine Lab"]Ah… sì, grazie.
+[name="Tecnico della Rhine Lab"]Signore, sa dov'è la Direttrice generale in questo momento?
+[name="Tecnico della Rhine Lab"]Questa è la richiesta di acquisto di apparecchiature della Sezione strutture. La Direttrice generale avrebbe dovuto risponderci tre giorni fa… ma non si è più fatta sentire.
+[name="Tecnico della Rhine Lab"]Al momento la Sezione strutture ha già dovuto sospendere diversi esperimenti…
+[Character(name="avg_npc_522_1#1$1", name2="avg_npc_530_1#1$1",focus=1)]
+[name="Ferdinand"]Dammi la richiesta.
+[dialog]
+[Character(name="avg_npc_522_1#1$1", name2="avg_npc_530_1#1$1")]
+[Delay(time=0.51)]
+[characteraction(name="right", type="move", xpos=-100,fadetime=1)]
+[Delay(time=1.5)]
+[Character(name="avg_npc_522_1#1$1", name2="avg_npc_530_1#1$1",focus=1)]
+[name="Ferdinand"]—
+[name="Ferdinand"]Fatto, ora vai agli acquisti.
+[dialog]
+[characteraction(name="right", type="move", xpos=100,fadetime=1)]
+[Delay(time=1.5)]
+[Character(name="avg_npc_522_1#1$1", name2="avg_npc_530_1#1$1",focus=2)]
+[name="Tecnico della Rhine Lab"]Lei… lei l'ha firmata così? Ma il manuale dice che l'acquisto di grandi apparecchiature per importi così alti deve passare dalla Direttrice generale…
+[Character(name="avg_npc_522_1#1$1", name2="avg_npc_530_1#1$1",focus=1)]
+[name="Ferdinand"]Da quanto tempo sei alla Rhine Lab? Solo qualche mese?
+[Character(name="avg_npc_522_1#1$1", name2="avg_npc_530_1#1$1",focus=2)]
+[name="Tecnico della Rhine Lab"]Sì, signore… ho preso servizio un mese fa.
+[Character(name="avg_npc_522_1#1$1", name2="avg_npc_530_1#1$1",focus=1)]
+[name="Ferdinand"]Vedi questo complesso davanti a te?
+[Character(name="avg_npc_522_1#1$1", name2="avg_npc_530_1#1$1",focus=2)]
+[name="Tecnico della Rhine Lab"]Eh?
+[Character(name="avg_npc_522_1#1$1", name2="avg_npc_530_1#1$1",focus=1)]
+[name="Ferdinand"]Non è grandioso?
+[Character(name="avg_npc_522_1#2$1", name2="avg_npc_530_1#1$1",focus=1)]
+[name="Ferdinand"]Quindici anni fa qui c'erano solo lande desolate, nemmeno una piattaforma mobile.
+[name="Ferdinand"]A quei tempi nessuno avrebbe trovato la Rhine Lab sulle mappe di Trimounts.
+[Character(name="avg_npc_522_1#2$1", name2="avg_npc_530_1#1$1",focus=2)]
+[name="Tecnico della Rhine Lab"]Io…
+[Character(name="avg_npc_522_1#1$1", name2="avg_npc_530_1#1$1",focus=1)]
+[name="Ferdinand"]Quando hai tempo, va' a prendere un tè con Parvis.
+[name="Ferdinand"]Hai ancora molto da imparare, Ben. E non lo troverai scritto nel tuo manuale.
+[Character(name="avg_npc_522_1#1$1", name2="avg_npc_530_1#1$1",focus=2)]
+[name="Tecnico della Rhine Lab"]S-sì… me lo ricorderò, signore.
+[Dialog]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[characteraction(name="right", type="move", xpos=300, fadetime=2,block=false)]
+[character(name="avg_npc_522_1#1$1",name2="char_empty",fadetime=0.5)]
+[delay(time=2)]
+[stopmusic(fadetime=0.51)]
+[character(name="avg_npc_522_1#6$1",name2="char_empty",focus=1)]
+[name="Ferdinand"]…
+[name="Ferdinand"]Bene, mi restano ancora quattro minuti.
+[Dialog]
+[PlaySound(key="$transmission", volume=0.9)]
+[delay(time=1.5)]
+[playMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.6)]
+[Character(name="avg_npc_522_1#6$1",name2="char_empty",focus=1)]
+[delay(time=1)]
+[CharacterCutin(widgetID="1", name="avg_npc_536_1#1$1", style="cutin", fadestyle= "horiz_expand_center", fadetime=0.5, offsetx=300, width=200, block=true)]
+[character(name="avg_npc_522_1#6$1",name2="char_empty",focus=-1)]
+[name="？？？"]È raro che tu mi chiami prima che faccia buio, Ferdinand.
+[character(name="avg_npc_522_1#6$1",name2="char_empty",focus=1)]
+[name="Ferdinand"]…Ho'olheyak.
+[name="Ferdinand"]Hai sistemato tutto quello che ti avevo chiesto?
+[character(name="avg_npc_522_1#6$1",name2="char_empty",focus=-1)]
+[name="Ho'olheyak"]Mmh… alla riunione delle dieci sezioni della Rhine Lab, oggi, c'erano almeno tre posti vuoti, no?
+[character(name="avg_npc_522_1#6$1",name2="char_empty",focus=1)]
+[name="Ferdinand"]No, non basta.
+[character(name="avg_npc_522_1#6$1",name2="char_empty",focus=-1)]
+[name="Ho'olheyak"]Oh? E il prossimo direttore di quale sezione è?
+[name="Ho'olheyak"]Ti sei finalmente stancato del vecchio caprone che segue gli esperimenti sugli organismi chimerici, o vuoi che nemmeno quella sognatrice alla base torni più?
+[character(name="avg_npc_522_1#6$1",name2="char_empty",focus=1)]
+[name="Ferdinand"]…Ho sentito che quelli di Rhodes Island sono andati alla base.
+[name="Ferdinand"]L'esperimento è quasi completato. Fino ad allora non voglio che nessuno ci ostacoli, chiaro?
+[character(name="avg_npc_522_1#6$1",name2="char_empty",focus=-1)]
+[name="Ho'olheyak"]Vuoi che vada alla base?
+[character(name="avg_npc_522_1#6$1",name2="char_empty",focus=1)]
+[name="Ferdinand"]No, non serve.
+[character(name="avg_npc_522_1#6$1",name2="char_empty",focus=-1)]
+[name="Ho'olheyak"]Che cuore di pietra. Tra gli ostaggi c'è anche la tua assistente, no? Quella ragazza, Elena, l'ho vista una volta: tanto carina quanto diligente.
+[name="Ho'olheyak"]Credevo che ti piacesse parecchio.
+[character(name="avg_npc_522_1#6$1",name2="char_empty",focus=1)]
+[name="Ferdinand"]Lavora alla Sezione energia: saprà cavarsela con i pionieri.
+[name="Ferdinand"]Tu continua a tenere d'occhio la situazione in città.
+[name="Ferdinand"]Rhodes Island non manderà solo due operatori alla base. Non dimenticare che sono sempre stati in contatto con Saria.
+[character(name="avg_npc_522_1#6$1",name2="char_empty",focus=-1)]
+[name="Ho'olheyak"]Oh? Di nuovo la vostra direttrice della Sezione difesa?
+[character(name="avg_npc_522_1#6$1",name2="char_empty",focus=1)]
+[name="Ferdinand"]Per colpa di Saria i nostri esperimenti hanno già subito fin troppi ritardi… io e il colonnello stiamo perdendo la pazienza.
+[name="Ferdinand"]Ricorda: stavolta non devono trovare niente.
+[Dialog]
+[PlaySound(key="$transmission", volume=0.9)]
+[CharacterCutin(widgetID="1", fadetime=0.5, block=true)]
+[Delay(time=0.8)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Character(name="avg_npc_521_1$1")]
+[Background(image="29_g8_alley_n",screenadapt="showall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]	
+[Character(name="avg_npc_521_1$1")]
+[name="Mechanist"]Siamo arrivati, Dottore.
+[name="Mechanist"]L'ultimo messaggio ricevuto da Saria è partito da questo vicolo.
+[Dialog]
+[Character(name="avg_npc_521_1#1$1",focus=-1)]
+[Decision(options="Sembra un posto qualunque.;Non è molto vicino al quartier generale della Rhine Lab.;È proprio accanto al quartiere commerciale.", values="1;2;3")]
+[Predicate(references="1")]
+[Character(name="avg_npc_521_1#1$1")]
+[name="Mechanist"]A Trimounts ci sono centinaia di vicoli come questo.
+[Dialog]
+[Predicate(references="2")]
+[Character(name="avg_npc_521_1#1$1")]
+[name="Mechanist"]Da qui al quartier generale della Rhine Lab ci vogliono almeno trenta minuti di macchina.
+[Dialog]
+[Predicate(references="3")]
+[Character(name="avg_npc_521_1#1$1")]
+[name="Mechanist"]In quel momento Saria era nel quartiere commerciale.
+[name="Mechanist"]Stava aspettando Muelsyse: avevano appuntamento.
+[Dialog]
+[Predicate(references="1;2;3")]
+[Character(name="avg_npc_521_1#1$1",focus=-1)]
+[Decision(options="Quindi Muelsyse è stata inseguita fin qui.", values="1")]
+[Predicate(references="1")]
+[Character(name="avg_npc_521_1#1$1")]
+[name="Mechanist"]Se nessuno la stesse inseguendo, di sicuro non avrebbe scelto di infilarsi in questo vicolo.
+[name="Mechanist"]Chiunque fosse, agire in mezzo alla strada sarebbe stato molto più rischioso.
+[Dialog]
+[Character(name="avg_npc_521_1#1$1",focus=-1)]
+[Decision(options="Silence mi ha parlato delle capacità di Muelsyse.;Saria ha presentato un rapporto su Muelsyse.", values="1;2")]
+[Predicate(references="1;2")]
+[Character(name="avg_npc_521_1#1$1")]
+[name="Mechanist"]Mmh… ricerca completata.
+[name="Mechanist"]“Capacità di manipolare le molecole d'acqua”: Arti dell'Originium di conversione energetica o di ricostruzione della materia? Qualunque sia il principio, sembrano parecchio potenti.
+[name="Mechanist"]“Cloni d'acqua”: impossibili da distinguere a occhio nudo?
+[name="Mechanist"]Questo è ancora più interessante. Chi fa ricerca sperimentale, proprio come noi meccanici, di solito ha un grande spirito di osservazione.
+[name="Mechanist"]Se ci sono cascati persino Silence e Mayer, non è una semplice illusione delle Arti.
+[Dialog]
+[Character(name="avg_npc_521_1#1$1",focus=-1)]
+[Decision(options="Muelsyse in combattimento non è affatto debole.;Muelsyse sa difendersi molto bene.;Muelsyse sa sia combattere sia scappare, insomma.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Character(name="avg_npc_521_1#1$1")]
+[name="Mechanist"]Per terra ci sono alcuni segni di bruciature.
+[name="Mechanist"]Non su un'area molto estesa… Molto probabilmente chi ha agito ha usato un qualche dispositivo tecnologico per riscaldare in modo mirato l'aria attorno a Muelsyse.
+[name="Mechanist"]Visto che le sue Arti dipendono moltissimo dalle molecole d'acqua, significa che il suo avversario la conosceva bene.
+[Dialog]
+[Character(name="avg_npc_521_1#1$1",focus=-1)]
+[Decision(options="Proprio come la conosciamo noi.", values="1")]
+[Predicate(references="1")]
+[Character(name="avg_npc_521_1#1$1")]
+[name="Mechanist"]Vuoi dire che…
+[name="Mechanist"]Anche il nemico potrebbe essere qualcuno della Rhine?
+[Dialog]
+[playsound(key="$e_atk_cadkgt_s_lp", volume=0.9)]
+[stopmusic]
+[delay(time=0.51)]
+[name="Mechanist"]Dottore, attenzione!
+[dialog]
+[characteraction(name="middle", type="move", xpos=-200,fadetime=0.51)]
+[CameraShake(duration=1, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_gen_explo_n")]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=1, block=true)]
+[delay(time=2.5)]
+[characteraction(name="middle", type="move", xpos=200,fadetime=1)]
+[delay(time=1)]
+[PlayMusic(intro="$nervous_intro", key="$nervous_loop", volume=0.6)]
+[Character(name="avg_npc_521_1#1$1",focus=-1)]
+[Decision(options="C'è mancato poco…;Stavo per finire arrosto.", values="1;2")]
+[Predicate(references="1;2")]
+[Character(name="avg_npc_521_1#1$1")]
+[name="Mechanist"]È un'arma a energia.
+[name="Mechanist"]Ha sparato dal fondo del vicolo. Il nemico è a una trentina di metri da noi.
+[name="Mechanist"]…E continua ad avvicinarsi.
+[name="Mechanist"]Dottore, mettiti dietro di me.
+[name="Mechanist"]Sistema di difesa personale attivato.
+[Dialog]
+[Character(name="avg_npc_521_1#1$1",focus=-1)]
+[Decision(options="È un'imboscata?;Riusciremo a resistere?", values="1;2")]
+[Predicate(references="1;2")]
+[dialog]
+[character]
+[playsound(key="$d_avg_mechawalk")]
+[character(name="avg_npc_526_1#1$1",fadetime=1.5)]
+[delay(time=3.5)]
+[name="？？？"]—
+[playsound(key="$d_avg_mechalock")]
+[delay(time=2.5)]
+[Character(name="avg_npc_521_1#1$1",focus=1)]
+[name="Mechanist"]…
+[name="Mechanist"]Dr. {@nickname}, è un'armatura potenziata di un modello nuovo, mai visto prima.
+[name="Mechanist"]Senza averla testata, non posso sapere quanto siano distruttive le armi di cui è dotata.
+[name="Mechanist"]Il che significa che dobbiamo cambiare piano.
+[name="Mechanist"]Sistema di fuga attivato: salimi sulla schiena!
+[Dialog]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[Image]

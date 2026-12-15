@@ -1,0 +1,445 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[stopmusic]
+[Dialog]
+[Background(image="30_g1_durinstreet",screenadapt="coverall")]
+[Delay(time=1)]
+[playMusic(intro="$relax_intro", key="$relax_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=2)]
+[Dialog]
+[Character(name="char_empty", name2="avg_npc_075")]
+[name="Inam"]Non fare la timida, Tomimi, ti sta benissimo.
+[Character(name="char_empty", name2="avg_npc_075",focus=1)]
+[dialog]
+[characteraction(name="left", type="move", xpos=-500, fadetime=0.3, block=true)]
+[delay(time=0.51)]
+[Character(name="avg_npc_572_1#1$1", name2="avg_npc_075",fadetime=0.7,focus=1)]
+[characteraction(name="left", type="move", xpos=50, fadetime=0.5, block=false)]
+[delay(time=0.7)]
+[name="Tomimi"]D-davvero?
+[dialog]
+[characteraction(name="left", type="move", xpos=450, fadetime=2, block=false)]
+[delay(time=2)]
+[Character(name="avg_npc_572_1#4$1", name2="avg_npc_075", focus=1)]
+[name="Tomimi"]Ehehe, questo costume mi ha colpita al primo sguardo, è proprio il mio stile!
+[Character(name="avg_npc_572_1#4$1", name2="avg_npc_075", focus=2)]
+[name="Inam"]I sarti di questo negozio sono davvero bravi: hanno adattato il modello alla tua corporatura in un batter d'occhio.
+[Character(name="avg_npc_572_1#8$1", name2="avg_npc_075", focus=1)]
+[name="Tomimi"]C-cos'ha che non va la mia corporatura? Ultimamente mi sto allenando di più!
+[Character(name="avg_npc_572_1#8$1", name2="avg_npc_075", focus=2)]
+[name="Inam"]Tranquilla, sei carinissima.
+[Character(name="avg_npc_572_1#7$1", name2="avg_npc_075", focus=1)]
+[name="Tomimi"]Fiuu, meno male, non voglio che mi prendano di nuovo in giro perché la coda si è ingrossata… Inam, tu non vai a scegliere un costume?
+[Character(name="avg_npc_572_1#7$1", name2="avg_npc_075", focus=2)]
+[name="Inam"]Io passo. Mi interessa di più quella testa di latta che prima dava una mano al sarto.
+[Dialog]
+[character]
+[Character(name="char_empty", name2="char_empty")]
+[characteraction(name="left", type="move", xpos=-200, fadetime=0.3, block=true)]
+[delay(time=0.51)]
+[characteraction(name="left", type="move", xpos=200, fadetime=1, block=false)]
+[playsound(key="$d_avg_robotwalk", volume=1)]
+[Character(name="avg_npc_576_1$1", name2="char_empty",fadetime=0.7)]
+[delay(time=1)]
+[characteraction(name="left", type="jump", power=5, times=2, fadetime=0.51,block=true)]
+[delay(time=0.51)]
+[dialog]
+[characteraction(name="left", type="move", xpos=600, fadetime=1, block=false)]
+[character(fadetime=1)]
+[Delay(time=2)]
+[Character(name="avg_npc_572_1#1$1", name2="avg_npc_075", focus=2)]
+[name="Inam"]La tecnologia dei Durin, eh…
+[Dialog]
+[character]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Elysium"]Davvero eccezionale!
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Character(name="avg_npc_573_1$1", name2="char_401_elysm_na_1#3", focus=2)]
+[delay(time=0.51)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[delay(time=0.51)]
+[name="Elysium"]Non ho mai bevuto un liquore così pregiato!
+[Character(name="avg_npc_573_1$1", name2="char_401_elysm_na_1#3", focus=1)]
+[name="Durin brillo"]Su, fratello, alla tua salute!
+[Character(name="avg_npc_573_1$1", name2="char_401_elysm_na_1#3", focus=2)]
+[name="Elysium"]Alla nostra salute, cin cin! Viva l'Idromele del Vecchio Karl!
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Character(name="avg_npc_572_1#1$1", name2="avg_npc_075", focus=2)]
+[delay(time=0.51)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[delay(time=0.51)]
+[name="Inam"]Ehi, Tomimi, questo Elysium… ci si può davvero contare?
+[Character(name="avg_npc_572_1#1$1", name2="avg_npc_075", focus=1)]
+[multiline(name="Tomimi")]Ehm, nei momenti decisivi il signor Elysium è molto in gamba,
+[Character(name="avg_npc_572_1#6$1", name2="avg_npc_075", focus=1)]
+[multiline(name="Tomimi",end=true)]credo!
+[Character(name="avg_npc_572_1#7$1", name2="avg_npc_075", focus=1)]
+[name="Tomimi"]A proposito, anche a Rhodes Island ci sono operatori Durin, ma non parlano mai delle loro città.
+[Character(name="avg_npc_572_1#7$1", name2="avg_npc_075", focus=2)]
+[name="Inam"]Che i Durin nascondano qualche segreto?
+[Character(name="avg_npc_572_1#1$1", name2="avg_npc_075", focus=1)]
+[name="Tomimi"]No, secondo me non gliene importa granché: sono più interessati a cosa c'è a pranzo in mensa.
+[Character(name="avg_npc_572_1#1$1", name2="avg_npc_075", focus=2)]
+[name="Inam"]Chi l'avrebbe mai detto che avremmo avuto l'occasione di visitare una città Durin costruita sottoterra.
+[Character(name="avg_npc_572_1#4$1", name2="avg_npc_075", focus=1)]
+[name="Tomimi"]Mh, forse è l'occasione giusta per far conoscere il nome di Gavial anche ai Durin…
+[Character(name="avg_npc_572_1#4$1", name2="avg_npc_075", focus=2)]
+[name="Inam"]Per queste ferie non ti sei trascinata dietro Gavial, Zumama e Kemar?
+[Character(name="avg_npc_572_1#1$1", name2="avg_npc_075", focus=1)]
+[name="Tomimi"]Kemar ha detto che voleva allenarsi a boxe con la signorina Blaze. Gavial e Zumama sono in missione e non sono ancora tornate.
+[Character(name="avg_npc_572_1#3$1", name2="avg_npc_075", focus=1)]
+[multiline(name="Tomimi")]Ultimamente Gavial è stanchissima, mi fa stare in pensiero!
+[Character(name="avg_npc_572_1#6$1", name2="avg_npc_075", focus=1)]
+[multiline(name="Tomimi",end=true)]Vorrei tanto che non si sforzasse così…
+[Character(name="avg_npc_572_1#1$1", name2="avg_npc_075", focus=1)]
+[name="Tomimi"]Prima di partire ho lasciato loro una lettera, e ci ho scritto di come avete trovato il signor Stitch e di quello che ha detto.
+[Character(name="avg_npc_572_1#1$1", name2="avg_npc_075", focus=1)]
+[name="Tomimi"]Magari approfittassero di questa occasione per tornare ad Acahualla a riposarsi un po'…
+[Character(name="avg_npc_572_1#1$1", name2="avg_npc_075", focus=2)]
+[name="Inam"]Quelle due, e anche tu, mi avete fatto Gran Capo senza pensarci due volte: sarebbe ora che tornaste a vedere i risultati di tutto il tempo che mi sono sobbarcata questo incarico.
+[Character(name="avg_npc_572_1#1$1", name2="avg_npc_075", focus=2)]
+[name="Inam"]Detto tra noi, quando siete a Rhodes Island non vi sembra che questo Elysium sia un po' irritante?
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Character(name="char_401_elysm_na_1#1", name2="avg_npc_574_1$1", focus=1)]
+[delay(time=0.51)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[delay(time=0.51)]
+[name="Elysium"]Uuuh, tutto un altro sapore!
+[Character(name="char_401_elysm_na_1#1", name2="avg_npc_574_1$1", focus=2)]
+[name="Durin ubriaco fradicio"]Spilungone, ti ho visto prima con quella banda di fissati dell'idromele: dammi retta, quella è roba da bambini!
+[Character(name="char_401_elysm_na_1#1", name2="avg_npc_574_1$1", focus=2)]
+[name="Durin ubriaco fradicio"]La roba buona vera è la nostra Acquavite n. 7: tieni, cin cin.
+[Character(name="char_401_elysm_na_1#3", name2="avg_npc_574_1$1", focus=1)]
+[name="Elysium"]Cin cin!
+[Character(name="char_401_elysm_na_1#3", name2="avg_npc_574_1$1", focus=1)]
+[name="Elysium"]Questo profumo… è la foresta pluviale dopo un acquazzone, l'odore del muschio nelle grotte sotterranee…!
+[Character(name="char_401_elysm_na_1#3", name2="avg_npc_574_1$1", focus=2)]
+[name="Durin ubriaco fradicio"]Ah, scusa, è il bicchiere di legno che ha preso un po' di muffa.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Character(name="avg_npc_572_1#1$1", name2="avg_npc_075", focus=2)]
+[delay(time=0.51)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[delay(time=0.51)]
+[name="Inam"]A quanto pare, almeno lui si diverte.
+[Character(name="avg_npc_572_1#1$1", name2="avg_npc_075", focus=1)]
+[name="Tomimi"]Però, Inam, non mi hai ancora detto dove hai incontrato il signor Stitch.
+[Character(name="avg_npc_572_1#1$1", name2="avg_npc_075", focus=2)]
+[name="Inam"]Mh… è una lunga storia.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character]
+[stopmusic(fadetime=1)]
+[Delay(time=2)]
+[PlayMusic(intro="$m_dia_street_intro", key="$m_dia_street_loop", volume=0.2)]
+[Background(image="bg_jungle_1",screenadapt="coverall")]
+[CameraEffect(effect="Grayscale", amount=0.6, keep=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="avg_npc_071")]
+[name="Archosauria eccitato"] Gran Capo, quei macchinoni che hai portato l'ultima volta sono una bomba! Ci ho passato davanti parecchie nottate in bianco!
+[Character(name="avg_npc_071")]
+[name="Archosauria eccitato"] In questi giorni mia moglie non fa che lamentarsi: dice che quegli affari mi hanno rubato l'anima!
+[Character(name="avg_npc_075")]
+[name="Inam"] Sono solo un paio di torni rottamati di Columbia, non esagerare.
+[Character(name="avg_npc_071")]
+[name="Archosauria eccitato"] Altro che esagerare! La leggendaria macchina che costruisce le macchine! Hai mai provato cosa si sente quando quell'affare si mette in moto davanti a te? Neanche quando mi sono fidanzato con mia moglie il cuore mi batteva così forte!
+[Character(name="avg_npc_075")]
+[name="Inam"] Mh, un giorno di questi mando qualcuno a montare un ammortizzatore al tuo tornio.
+[Character(name="avg_npc_075")]
+[name="Inam"] Tra qualche giorno torna Tomimi: bisogna prepararsi per tempo e andarla a prendere.
+[Character(name="avg_npc_071", name2="avg_npc_070", focus=1)]
+[name="Archosauria non più eccitato"] Andare a prendere Tomimi? Già me lo immagino, che faticaccia sarà.
+[Character(name="avg_npc_071", name2="avg_npc_070", focus=2)]
+[name="Archosauria sconsolato"]Più o meno come farsi pestare da un tornio.
+[Character(name="avg_npc_071", name2="avg_npc_070", focus=1)]
+[name="Archosauria non più eccitato"] Chissà quanta altra roba da collezione si porterà dietro! L'ultima volta che ha spedito un pacco, in quanti siamo andati a portarlo?
+[Character(name="avg_npc_071", name2="avg_npc_070", focus=1)]
+[name="Archosauria non più eccitato"] All'inizio pensavo che fosse un'intera carovana!
+[Character(name="avg_npc_071", name2="avg_npc_070", focus=2)]
+[name="Archosauria sconsolato"]Tomimi è così fin da piccola, sempre a collezionare roba di ogni genere…
+[Character(name="avg_npc_071", name2="avg_npc_070", focus=2)]
+[name="Archosauria sconsolato"]Però, in questi anni a Rhodes Island, non è che è peggiorata?
+[Character(name="avg_npc_071", name2="avg_npc_070", focus=1)]
+[name="Archosauria non più eccitato"] Io non capisco perché abbia spedito qui la lastra d'acciaio che Gavial ha sfondato.
+[Character(name="avg_npc_071", name2="avg_npc_070", focus=2)]
+[name="Archosauria sconsolato"]Ho sentito che nel suo dormitorio a Rhodes Island non c'era più posto.
+[Character(name="avg_npc_075")]
+[name="Inam"] Aspettate, c'è qualcuno là davanti?
+[musicvolume(volume=0.2, fadetime=1)]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Delay(time=1)]
+[Background(image="bg_jungleentrance",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[musicvolume(volume=0.4, fadetime=1)]
+[Character(name="avg_4054_malist_1#6$1")]
+[name="？？？"]Dovevo essere impazzito per venire quassù a cercarmi guai. Prima quel labirinto di grotte, e poi questo posto da incubo!
+[Character(name="avg_4054_malist_1#6$1")]
+[name="？？？"]Ma quel vecchio di Eartheart è davvero insopportabile, ogni giorno piantato davanti alla porta a brontolare… Tsk, questi rampicanti odiosi! Questo sole maledetto!
+[Character(name="avg_4054_malist_1#6$1")]
+[name="？？？"]La luce artificiale è molto meglio di questa roba, c'è poco da fare!
+[Character(name="avg_4054_malist_1#5$1")]
+[name="？？？"]…
+[Character(name="avg_4054_malist_1#7$1")]
+[name="？？？"]Che sete, che sonno.
+[Character(name="avg_4054_malist_1#7$1")]
+[name="？？？"]Non riesco proprio a capire perché il maestro abbia lasciato Zeruertza: andava a cercarsi grane?
+[Dialog]
+[Character(name="avg_4054_malist_1#7$1", name2="char_empty")]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[characteraction(name="right", type="move", xpos=200, fadetime=0.3, block=true)]
+[delay(time=0.51)]
+[characteraction(name="right", type="move", xpos=-200, fadetime=1, block=false)]
+[Character(name="avg_4054_malist_1#7$1", name2="avg_npc_075",fadetime=0.7)]
+[delay(time=2)]
+[Character(name="avg_4054_malist_1#7$1", name2="avg_npc_075", focus=2)]
+[name="Inam"] Un bambino?
+[Character(name="avg_4054_malist_1#3$1", name2="avg_npc_075", focus=1)]
+[name="Un bambino?"]Il bambino sei tu!
+[Character(name="avg_4054_malist_1#3$1", name2="avg_npc_075", focus=2)]
+[name="Inam"] Mh, che accento strano, chi te l'ha insegnato?
+[Character(name="avg_4054_malist_1#6$1", name2="avg_npc_075", focus=1)]
+[name="Un bambino?"]Ho imparato da solo, qualche problema?
+[Character(name="avg_4054_malist_1#6$1", name2="avg_npc_075", focus=2)]
+[name="Inam"] I bambini devono essere educati: non si risponde alla gente con tanta impazienza.
+[Character(name="avg_npc_070")]
+[name="Archosauria"] Che tipo strano, ad Acahualla c'è gente così? È un bambino che si è perso?
+[Character(name="avg_npc_070")]
+[name="Archosauria"] Non ha la coda grossa, ma neanche sottile…
+[Character(name="avg_4054_malist_1#1$1", name2="avg_npc_075", focus=2)]
+[name="Inam"] E non è neanche un Liberi o un Phidia, no, aspetta, non sarai mica…
+[Character(name="avg_4054_malist_1#1$1", name2="avg_npc_075", focus=2)]
+[name="Inam"] Sei un Durin, vero?
+[Character(name="avg_npc_070")]
+[name="Archosauria"] Durin? Chi sono i Durin?
+[Character(name="avg_4054_malist_1#1$1", name2="avg_npc_075", focus=2)]
+[name="Inam"] Li ho visti solo sulle riviste: pare che siano un popolo strano che vive sottoterra.
+[Character(name="avg_npc_070")]
+[name="Archosauria"] Ma non sono i granchi di roccia?
+[Character(name="avg_4054_malist_1#3$1", name2="avg_npc_075", focus=1)]
+[name="Forse un granchio di roccia?"]Il granchio di roccia sarai tu! Vuoi prenderle?!
+[Character(name="avg_npc_070")]
+[name="Archosauria"] Oh! Mi ricordo! Qualche anno fa su “Strane teorie” c'era scritto che i Durin sono bravissimi a fare liquori: in questo sono diversi dai granchi di roccia.
+[Character(name="avg_npc_070")]
+[name="Archosauria"] I granchi di roccia al massimo si ubriacano mangiando frutta fermentata.
+[Character(name="avg_4054_malist_1#3$1", name2="avg_npc_075", focus=2)]
+[name="Inam"] E poi i granchi di roccia non vivono sottoterra: si coprono di terra, tutto qui.
+[Character(name="avg_4054_malist_1#6$1", name2="avg_npc_075", focus=1)]
+[name="Non un granchio di roccia"]Non è questo il punto!
+[Character(name="avg_4054_malist_1#1$1", name2="avg_npc_075", focus=1)]
+[name="Non un granchio di roccia"]Ah, lo sapevo, voi gente di superficie siete solo una banda di presuntuosi dalle vedute ristrette, che non capiscono niente ma pontificano su tutto.
+[Character(name="avg_4054_malist_1#2$1", name2="avg_npc_075", focus=1)]
+[name="Non un granchio di roccia"]Siete più stupidi perfino dei Durin.
+[Character(name="avg_4054_malist_1#7$1", name2="avg_npc_075", focus=1)]
+[name="Non un granchio di roccia"]Tsk, e soprattutto avete un gusto estetico pessimo.
+[Character(name="avg_4054_malist_1#7$1", name2="avg_npc_075", focus=2)]
+[name="Inam"] Ehi, piccolo Durin, quello che indosso è il modello più alla moda di Sargon.
+[Character(name="avg_4054_malist_1#2$1", name2="avg_npc_075", focus=1)]
+[name="Piccolo Durin"]Scegliere il cosiddetto “modello alla moda” basta a dimostrare quanto sia pessimo il tuo gusto. Che valore ha un gusto modellato da altri? Patetico conformismo.
+[Character(name="avg_npc_070")]
+[name="Archosauria"] Gran Capo, a questo moccioso non servirebbe una raddrizzata?
+[Character(name="avg_4054_malist_1#2$1", name2="avg_npc_075", focus=2)]
+[name="Inam"] È ancora piccolo, lascia stare, lascia stare.
+[Character(name="avg_4054_malist_1#3$1", name2="avg_npc_075", focus=1)]
+[name="Piccolo Durin"]Sono maggiorenne da un pezzo!
+[Character(name="avg_4054_malist_1#5$1", name2="avg_npc_075", focus=1)]
+[name="Durin adulto"]Sigh, perché perdo tempo con questi idioti. Addio.
+[dialog]
+[playsound(key="$d_gen_walk_n")]
+[Character(name="char_empty", name2="avg_npc_075", fadetime=1.5)]
+[delay(time=2)]
+[Character(name="avg_npc_070")]
+[name="Archosauria"] Ah, il bambino se ne va.
+[Character(name="avg_npc_070")]
+[name="Archosauria"] Mh? Si è fermato di nuovo?
+[Character(name="avg_4054_malist_1#1$1")]
+[name="Durin adulto"]Dico…
+[Character(name="avg_4054_malist_1#5$1")]
+[name="Durin adulto"]…Ehm ehm, dico, se non vi dispiace troppo, voi che venite dalla superficie…
+[Character(name="avg_4054_malist_1#1$1")]
+[name="Durin adulto"]Potreste darmi un sorso d'acqua?
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]
+[CameraEffect(effect="Grayscale", fadetime=0, amount=0, block=true)]
+[Background(image="30_g1_durinstreet",screenadapt="coverall")]
+[Character(name="avg_npc_572_1#1$1", name2="avg_npc_075")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[musicvolume(volume=0.4, fadetime=1)]
+[Delay(time=1)]
+[Character(name="avg_npc_572_1#1$1", name2="avg_npc_075", focus=1)]
+[name="Tomimi"]Quindi poi è andata come mi hai scritto nella lettera: lui ha detto che la città dei Durin ha qualche problemino e ha bisogno del nostro aiuto?
+[Character(name="avg_npc_572_1#1$1", name2="avg_npc_075", focus=2)]
+[name="Inam"]Almeno così sosteneva, all'epoca, questo Stitch.
+[Character(name="char_401_elysm_na_1#1")]
+[multiline(name="Elysium")]Guardatevi intorno! Questa città stupenda, dove sarebbe…
+[Character(name="char_401_elysm_na_1#3")]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[multiline(name="Elysium",end=true)]Hic! Dove sarebbe questo problema?
+[Character(name="char_401_elysm_na_1#3")]
+[name="Elysium"]Mh, magari anche un liquore troppo buono è un problema, ti stende facilmente, però io non sono ubriaco: cin cin!
+[Character(name="char_401_elysm_na_1#1")]
+[name="Elysium"]Quel piccoletto scorbutico probabilmente voleva solo invitarci a vedere le sue belle case, è comprensibilissimo.
+[Character(name="avg_npc_572_1#1$1", name2="avg_npc_075", focus=2)]
+[name="Inam"]Non pensare che tutti siano come te, Elysium.
+[Character(name="avg_npc_572_1#1$1", name2="avg_npc_075", focus=2)]
+[name="Inam"]Stitch è rimasto da noi per un mese, e un giorno ha visto quegli Archosauria che si davano da fare per costruire un treno.
+[Character(name="avg_npc_572_1#1$1", name2="avg_npc_075", focus=2)]
+[name="Inam"]E allora ha detto, ehm: “Che professionalità! Questi rottami che avete saldato possono essermi molto utili! Volete venire a dare un'occhiata a Zeruertza?”
+[Character(name="char_401_elysm_na_1#3")]
+[multiline(name="Elysium")]E tu— fratello, me lo riempi? Questo goccio lo finisco io—
+[Character(name="char_401_elysm_na_1#6")]
+[multiline(name="Elysium",end=true)]E tu hai accettato così?
+[Character(name="avg_npc_572_1#1$1", name2="avg_npc_075", focus=2)]
+[name="Inam"]Anche se Stitch ha dipinto una crisi a tinte fosche… in realtà l'ho fatto soprattutto per soddisfare la mia curiosità, e per vedere se con i nostri vicini sotterranei si possono fare affari.
+[Character(name="avg_npc_572_1#2$1", name2="avg_npc_075", focus=1)]
+[name="Tomimi"]Che opportunista!
+[Character(name="avg_npc_572_1#2$1", name2="avg_npc_075", focus=2)]
+[name="Inam"]Se Acahualla vuole uscire dallo stato di barbarie, adesso le manca di tutto. Ho sentito che i Durin sono bravissimi nella metallurgia e nella manifattura: se li aiutiamo, magari in cambio otteniamo una cosa o due…
+[Character(name="avg_npc_572_1#2$1", name2="avg_npc_075", focus=2)]
+[name="Inam"]…e voi non dovrete più restare eccitati per mezza giornata solo perché avete messo le mani su qualche rottame.
+[Character(name="avg_npc_572_1#4$1", name2="avg_npc_075", focus=1)]
+[name="Tomimi"]Inam… stai facendo sul serio la Gran Capo come si deve! Pensavo che saresti andata in città tutti i giorni a fare acquisti, fino a spendere tutti i soldi.
+[Character(name="avg_npc_572_1#4$1", name2="avg_npc_075", focus=2)]
+[name="Inam"]Ragazzina, è questo che pensi di me?
+[Character(name="avg_npc_572_1#4$1", name2="avg_npc_075", focus=2)]
+[name="Inam"]Perché Acahualla si sviluppi, la cosa più importante sono i soldi, ovvio: monete d'oro di Sargon, certificati aurei di Columbia, sterline di Victoria, ci servono tutti.
+[Character(name="avg_npc_572_1#4$1", name2="avg_npc_075", focus=2)]
+[name="Inam"]Ma con quello che produce adesso Acahualla, qualche manufatto grezzo e un po' di minerale non raffinato, altro che guadagnare: a malapena si riesce a far vivere tutti dignitosamente.
+[Character(name="avg_npc_572_1#4$1", name2="avg_npc_075", focus=2)]
+[name="Inam"]Per fortuna, a voi non importa granché della “vita dignitosa” come la intendono in città.
+[Character(name="avg_npc_572_1#4$1", name2="avg_npc_075", focus=2)]
+[name="Inam"]Però c'è differenza tra denaro e ricchezza: accumulare soldi e basta non porta a niente, solo il denaro che circola si può chiamare “ricchezza”.
+[Character(name="avg_npc_572_1#4$1", name2="avg_npc_075", focus=2)]
+[name="Inam"]Acahualla sta migliorando, ma per migliorare ancora le serve un'occasione.
+[Character(name="avg_npc_572_1#4$1", name2="avg_npc_075", focus=2)]
+[name="Inam"]Per esempio, una collaborazione tecnologica con i Durin.
+[Character(name="avg_npc_572_1#5$1", name2="avg_npc_075", focus=1)]
+[name="Tomimi"]Mh, comincio a non capirci più niente… Comunque, per me, quando c'è un problema si usano le Arti! E se le Arti non bastano, si picchia col bastone!
+[Character(name="avg_npc_572_1#4$1", name2="avg_npc_075", focus=1)]
+[name="Tomimi"]È questo lo stile di vita della nostra “Volontà di Gavial”!
+[Character(name="avg_npc_572_1#4$1", name2="avg_npc_075", focus=2)]
+[name="Inam"]Ahahahah, dopo tutto questo tempo a Rhodes Island sei ancora così?
+[Character(name="avg_npc_572_1#4$1", name2="avg_npc_075", focus=2)]
+[name="Inam"]Però, sigh, io riesco a occuparmi solo di queste piccolezze: perché Acahualla cresca, serve ancora un… “leader”.
+[Character(name="avg_npc_572_1#2$1", name2="avg_npc_075", focus=1)]
+[name="Tomimi"]Ma, Inam, la Gran Capo non sei tu?
+[Character(name="avg_npc_572_1#2$1", name2="avg_npc_075", focus=2)]
+[name="Inam"]Il leader è qualcuno che riesca davvero a tenere uniti voi Tiacauh. Io? Troppa seccatura.
+[Character(name="avg_npc_572_1#2$1", name2="avg_npc_075", focus=2)]
+[name="Inam"]Preferisco andare a fare shopping in città.
+[Character(name="char_401_elysm_na_1#2")]
+[name="Elysium"]Ottima idea! Anche a me piace fare shopping, ma preferisco la vita all'aria aperta, hic!
+[Character(name="char_401_elysm_na_1#1")]
+[name="Elysium"]A proposito, non c'era un piccoletto chiassoso che è sparito da un pezzo? Si è nascosto da qualche parte a giocare?
+[Character(name="avg_npc_572_1#2$1", name2="avg_npc_075", focus=1)]
+[name="Tomimi"]Pare di sì…
+[Character(name="avg_npc_572_1#2$1", name2="avg_npc_075", focus=2)]
+[name="Inam"]Sarà andato a preparare qualcosa?
+[Character(name="avg_npc_572_1#2$1", name2="avg_npc_075", focus=2)]
+[name="Inam"]Mh, però, visto che abbiamo il grande scivolo proprio davanti… rilassarci un po' prima non dovrebbe essere un problema, no?
+[Character(name="avg_npc_572_1#1$1", name2="avg_npc_075", focus=1)]
+[name="Tomimi"]I-io ho sentito un modo di dire dagli operatori di Yan a Rhodes Island! Fa… com'era… “l'ospite fa come vuole il padrone”?
+[Character(name="avg_npc_572_1#4$1", name2="avg_npc_075", focus=1)]
+[name="Tomimi"]Più o meno vuol dire che, se il padrone non c'è, l'ospite fa come vuole.
+[Character(name="char_401_elysm_na_1#3")]
+[name="Elysium"]Hic! Ben detto! Per questa frase devo bere un altro bicchiere!
+[Character(name="char_401_elysm_na_1#5")]
+[name="Elysium"]Amici, vediamo chi arriva prima ai piedi del grande scivolo!
+[Character(name="avg_npc_572_1#2$1", name2="avg_npc_075", focus=1)]
+[name="Tomimi"]…Il signor Elysium si è adattato davvero in fretta alla vita dei Durin…
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[Background(image="30_g10_lakegarden",screenadapt="coverall")]
+[Delay(time=1)]
+[playMusic(intro="$path_intro", key="$path_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]
+[Character(name="avg_4054_malist_1#10$1")]
+[name="Stitch Canvas"]Uff, uff, finalmente mi sono liberato di quella banda di ubriaconi.
+[Character(name="avg_4054_malist_1#6$1")]
+[name="Stitch Canvas"]Ecco perché detesto questi Durin spensierati! Guarda per cosa sprecano la loro vita preziosa!
+[Character(name="avg_4054_malist_1#6$1")]
+[name="Stitch Canvas"]Sono stato via solo un mese, e Zeruertza è diventata ancora più brutta. Sigh! Non dovevo tornare!
+[Character(name="avg_4054_malist_1#7$1")]
+[name="Stitch Canvas"]E quei sempliciotti di superficie dove sono? Tsk, basta che riescano a costruire un ponte ferroviario che non crolli, e posso anche abbassare un po' i miei standard…
+[Dialog]
+[Character(name="char_empty", name2="avg_4054_malist_1#7$1")]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[characteraction(name="left", type="move", xpos=-200, fadetime=0.3, block=true)]
+[delay(time=0.51)]
+[characteraction(name="left", type="move", xpos=200, fadetime=1, block=false)]
+[Character(name="avg_npc_564_1#1$1", name2="avg_4054_malist_1#7$1",fadetime=0.7)]
+[delay(time=1.5)]
+[Character(name="avg_npc_564_1#5$1", name2="avg_4054_malist_1#7$1",focus=1)]
+[name="Durin assennato"]Stitch? Sei tornato davvero! Ho sentito che un Durin astemio gironzolava per Zeruertza e ho capito subito che eri tu!
+[Character(name="avg_npc_564_1#5$1", name2="avg_4054_malist_1#7$1",focus=2)]
+[name="Stitch Canvas"]Edge Eartheart… non mi molli proprio mai, eh.
+[Character(name="avg_npc_564_1#8$1", name2="avg_4054_malist_1#7$1",focus=1)]
+[name="Edge Eartheart"]Ma dove ti eri cacciato in tutto questo tempo? Ti ho cercato dappertutto, stavo per rischiare la pelle andando a guardare nella grotta franata!
+[Character(name="avg_npc_564_1#8$1", name2="avg_4054_malist_1#1$1",focus=2)]
+[name="Stitch Canvas"]Tu la pelle ce l'hai durissima; io, piuttosto, per poco non ci restavo.
+[Character(name="avg_npc_564_1#5$1", name2="avg_4054_malist_1#1$1",focus=1)]
+[name="Edge Eartheart"]Non dirmi che… sei andato in superficie?!
+[Character(name="avg_npc_564_1#5$1", name2="avg_4054_malist_1#1$1",focus=2)]
+[name="Stitch Canvas"]Perché, non si può?
+[Character(name="avg_npc_564_1#5$1", name2="avg_4054_malist_1#1$1",focus=1)]
+[name="Edge Eartheart"]Stitch, non me lo sarei mai aspettato.
+[Character(name="avg_npc_564_1#4$1", name2="avg_4054_malist_1#1$1",focus=1)]
+[name="Edge Eartheart"]Tu… hai un bel coraggio, sei addirittura…
+[Character(name="avg_npc_564_1#3$1", name2="avg_4054_malist_1#1$1",focus=1)]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Edge Eartheart"]…diventato qualcuno! Su, fammi vedere che stranezze ti sei portato dietro!
+[Character(name="avg_npc_564_1#3$1", name2="avg_4054_malist_1#1$1",focus=1)]
+[name="Edge Eartheart"]Quelle grotte sopra l'ascensore sono troppo difficili da attraversare, e la mappa chissà dov'è finita: sono anni che nessuno ha voglia di salire a farsi un giro!
+[Character(name="avg_npc_564_1#3$1", name2="avg_4054_malist_1#1$1",focus=1)]
+[name="Edge Eartheart"]Un regalino me l'hai portato, no? Campioni di minerali di terre lontane? Piante della superficie da cui fare liquori? Non sarà mica l'ultimo numero di “Strane teorie”?! Quelli della biblioteca sono vecchi da un pezzo.
+[Character(name="avg_npc_564_1#3$1", name2="avg_4054_malist_1#5$1",focus=2)]
+[name="Stitch Canvas"]No, ehm, come dire…
+[Character(name="avg_npc_564_1#3$1", name2="avg_4054_malist_1#7$1",focus=2)]
+[name="Stitch Canvas"]Ho portato qui qualcuno.
+[Character(name="avg_npc_564_1#5$1", name2="avg_4054_malist_1#7$1",focus=1)]
+[name="Edge Eartheart"]Eh?
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[Background(image="bg_caveentrance",screenadapt="coverall")]
+[Delay(time=1)]
+[playMusic(intro="$ponder_intro", key="$ponder_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]
+[Character(name="avg_4055_bgsnow_1#1$1")]
+[name="Lupo pensieroso"]“E così, lei scelse…”
+[Character(name="avg_4055_bgsnow_1#1$1")]
+[name="Lupo pensieroso"]“Scelse l'Idromele del Vecchio Karl!”
+[Character(name="avg_4055_bgsnow_1#9$1")]
+[name="Lupo pensieroso"]Mh, non va: il prodotto arriva troppo tardi? Devo ritoccarla un po'…
+[Character(name="avg_4055_bgsnow_1#5$1")]
+[name="Lupo pensieroso"]“Più conveniente del conveniente, più folle della follia!”
+[name="Lupo pensieroso"]“Se cerchi una terra dove goderti la vita, un tempo da spendere in puro divertimento e, naturalmente, un sorso di idromele che consola l'anima—”
+[Character(name="avg_4055_bgsnow_1#5$1")]
+[name="Lupo pensieroso"]“Scegli l'Idromele del Vecchio Karl di Zeruertza!”
+[Character(name="avg_4055_bgsnow_1#1$1")]
+[name="Lupo pensieroso"]Mh, semplice e brillante, diretto e generoso: al committente dovrebbe piacere, spero.
+[Dialog]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=2)]
+[Character]
+[Image]

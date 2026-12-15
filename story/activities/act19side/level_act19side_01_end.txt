@@ -1,0 +1,670 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[stopmusic]
+[Dialog]
+[Background(image="29_g8_alley_n",screenadapt="showall")]
+[Delay(time=1)]
+[PlayMusic(intro="$escape_intro", key="$escape_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=2)]
+[playsound(key="$mapboom", volume=0.9)]
+[Delay(time=1)]
+[Blocker(a=0.5, r=1, g=1, b=1, fadetime=0.02, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=false)]
+[PlaySound(key="$d_gen_explo_n")]
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[delay(time=1.5)]
+[playsound(key="$d_avg_mechawalk")]
+[character(name="avg_npc_526_1#1$1",fadetime=2.5)]
+[delay(time=3.5)]
+[playsound(key="$d_avg_overheat")]
+[CameraShake(duration=1.5, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[delay(time=3.5)]
+[name="Strana armatura potenziata"]—
+[Character(name="avg_npc_521_1#1$1")]
+[name="Mechanist"]…Incredibile.
+[name="Mechanist"]Avevo attivato il disturbo del segnale: nemmeno l'ultima generazione di droni sviluppata da Closure avrebbe dovuto individuare la nostra posizione.
+[name="Mechanist"]Che tecnologia di rilevamento usa quest'armatura potenziata?
+[Dialog]
+[Character(name="avg_npc_521_1#1$1",focus=-1)]
+[Decision(options="Riesci a metterla fuori uso?", values="1")]
+[Predicate(references="1")]
+[Character(name="avg_npc_521_1#1$1",focus=1)]
+[name="Mechanist"]Non volevo dare nell'occhio…
+[name="Mechanist"]Dottore, tieniti forte.
+[name="Mechanist"]Potenza al dieci per cento, puntamento—
+[Dialog]
+[delay(time=0.51)]
+[characteraction(name="middle", type="move", xpos=30,fadetime=0.51)]
+[playsound(key="$e_atk_faust_h", volume=0.9)]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[delay(time=1.5)]
+[character]
+[character(name="avg_npc_526_1#1$1",name2="char_empty")]
+[characteraction(name="lfte", type="move", xpos=-10,fadetime=0.51)]
+[PlaySound(key="$d_gen_explo_n")]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[delay(time=2.5)]
+[character]
+[Character(name="avg_npc_521_1#1$1",focus=1)]
+[name="Mechanist"]Centro.
+[playsound(key="$d_avg_mechalock")]
+[delay(time=1.5)]
+[character(name="avg_npc_526_1#1$1",name2="char_empty")]
+[name="Strana armatura potenziata"]—
+[Dialog]
+[delay(time=0.51)]
+[characteraction(name="lfte", type="move", xpos=20,fadetime=0.51)]
+[delay(time=0.51)]
+[characteraction(name="lfte", type="move", xpos=20,fadetime=0.51)]
+[delay(time=0.51)]
+[characteraction(name="lfte", type="move", xpos=20,fadetime=0.51)]
+[delay(time=1.5)]
+[Character(name="avg_npc_521_1#1$1",focus=1)]
+[name="Mechanist"]…
+[name="Mechanist"]Rilevato danno evidente alla protezione del braccio destro.
+[name="Mechanist"]Non rallenta. Anche nel momento in cui è stata colpita, non ha dato il minimo segno di fermarsi.
+[name="Mechanist"]Chi c'è dentro l'armatura? Non sente dolore?
+[Dialog]
+[Delay(time=0.7)]
+[playsound(key="$e_atk_faust_h", volume=0.9)]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[delay(time=2)]
+[playsound(key="$e_atk_faust_h", volume=0.9)]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[delay(time=1)]
+[character(name="avg_npc_526_1#1$1")]
+[name="Strana armatura potenziata"]—
+[Dialog]
+[characteraction(name="middle", type="move", xpos=-10,fadetime=0.51)]
+[PlaySound(key="$d_gen_explo_n")]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[delay(time=0.51)]
+[Blocker(a=0.5, r=1, g=1, b=1, fadetime=0.02, block=true)]
+[characteraction(name="middle", type="move", xpos=-10,fadetime=0.51)]
+[PlaySound(key="$d_gen_explo_n")]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=1, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[delay(time=1.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=2.1)]
+[name="Strana armatura potenziata"]—
+[Dialog]
+[delay(time=1.5)]
+[character]
+[Character(name="avg_npc_521_1#1$1",focus=1)]
+[name="Mechanist"]Danno alla parte superiore del braccio sinistro.
+[name="Mechanist"]Danno alla gamba destra.
+[name="Mechanist"]Dottore, non reagisce in alcun modo ai danni.
+[name="Mechanist"]Per fermarla, dovrei mettere fuori uso il nucleo energetico con un colpo solo—
+[name="Mechanist"]Ma non ha nessun senso.
+[name="Mechanist"]Neanche il soldato più addestrato potrebbe avere una resistenza del genere.
+[Character(name="avg_npc_532_1#9$1",blackstart=0.4,blackend=0.7)]
+[name="？？？"]Hai ragione.
+[name="？？？"]Nessun essere vivente è in grado di controllare del tutto le proprie reazioni nervose più elementari.
+[Dialog]
+[delay(time=0.7)]
+[PlaySound(key="$rungeneral", volume=1)]
+[characteraction(name="middle", type="move", xpos=-300, fadetime=2,block=false)]
+[Character(fadetime=0.5)]
+[delay(time=2)]
+[Character(name="avg_npc_526_1#1$1", name2="char_empty")]
+[PlaySound(key="$rungeneral", volume=1)]
+[characteraction(name="right", type="move", xpos=200, fadetime=0.3, block=true)]
+[delay(time=0.51)]
+[characteraction(name="right", type="move", xpos=-200, fadetime=1, block=false)]
+[character(name="avg_npc_526_1#1$1",name2="avg_npc_532_1#9$1",blackstart2=0.4,blackend2=0.7,fadetime=0.7)]
+[delay(time=2)]
+[characteraction(name="right", type="move", xpos=50,fadetime=0.51)]
+[delay(time=0.52)]
+[characteraction(name="right", type="move", xpos=-100,fadetime=0.2)]
+[CameraShake(duration=0.5, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$fightgeneral",volume=1)] 
+[delay(time=0.8)]
+[PlaySound(key="$d_gen_explo_n")]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.05, block=true)]
+[delay(time=0.52)]
+[characteraction(name="right", type="move", xpos=100,fadetime=0.51)]
+[delay(time=0.52)]
+[characteraction(name="left", type="move", xpos=-50,fadetime=0.6)]
+[delay(time=0.62)]
+[characteraction(name="left", type="move", xpos=-50,fadetime=0.6)]
+[delay(time=0.62)]
+[name="Strana armatura potenziata"]—
+[Dialog]
+[delay(time=1)]
+[characteraction(name="left", type="move", ypos=-200,fadetime=1.5)]
+[delay(time=2)]
+[characteraction(name="left", type="move", ypos=-800,fadetime=2.5)]
+[PlaySound(key="$d_avg_mechadown")]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[delay(time=2.5)]
+Una mano frantuma il centro dell'armatura potenziata. Innumerevoli frammenti meccanici schizzano fuori insieme alle scintille, come il sangue di un'altra forma di vita.
+La mano si ritrae subito.
+I frammenti dell'armatura strappati via dalla sua forza si riducono in polvere insieme al guscio bianchissimo che le ricopre le dita, e ricadono a terra posandosi in un sottile strato di cristalli di calcio.
+L'armatura potenziata giace a terra: il fuoco della sua energia si è spento, e al centro del tronco è rimasto un foro dai bordi netti.
+[Character(name="avg_npc_521_1#1$1",focus=1)]
+[stopmusic]
+[name="Mechanist"]…Hai sfondato il nucleo dell'armatura a mani nude?
+[name="Mechanist"]Che potenza. E di sicuro fa molto meno rumore del mio cannone difensivo.
+[name="Mechanist"]Dottore, a quanto pare non rischiamo un'accusa di attentato dinamitardo e una visita di quell'ente per i prodotti di Originium, o come si chiama.
+[Dialog]
+[Character(name="avg_npc_521_1#1$1",focus=-1)]
+[Decision(options="Non voglio che Rhodes Island si ritrovi con altri precedenti penali.;Le celle di Columbia non mi mancano per niente.", values="1;2")]
+[Dialog]
+[Predicate(references="1;2")]
+[Decision(options="Grazie, Saria.", values="1")]
+[playMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.4)]
+[Predicate(references="1")]
+[Character(name="avg_npc_532_1#9$1",blackstart=0.4,blackend=0.7)]
+[delay(time=0.71)]
+[character(fadetime=0.7)]
+[delay(time=0.71)]
+[Character(name="avg_npc_532_1#1$1",fadetime=0.7)]
+[delay(time=0.7)]
+[name="Saria"]Non c'è bisogno di ringraziarmi, Dottore. E nemmeno lei, signor Mechanist.
+[Character(name="avg_npc_532_1#3$1")]
+[name="Saria"]Sono io che ho trascinato Rhodes Island negli affari interni della Rhine—
+[Character(name="avg_npc_532_1#1$1")]
+[name="Saria"]Ho il dovere di assicurarmi che non vi succeda niente.
+[Dialog]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[Background(image="29_g7_mainstreet_n",screenadapt="showall")]
+[Delay(time=1)]
+[playMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]	
+[Character(name="avg_npc_536_1#1$1")]
+[name="Ho'olheyak"]…Ferdinand aveva visto giusto.
+[name="Ho'olheyak"]Quelli di Rhodes Island hanno già incontrato Saria.
+[Character(name="avg_npc_399_1#1$1")]
+[name="Mercenario columbiano"]Continuiamo l'inseguimento, signora?
+[Character(name="avg_npc_536_1#6$1")]
+[name="Ho'olheyak"]Se ti infilassi in quell'armatura di prima, pensi che ne usciresti vivo?
+[Character(name="avg_npc_399_1#1$1")]
+[name="Mercenario columbiano"]…
+[Character(name="avg_npc_536_1#3$1")]
+[name="Ho'olheyak"]Non c'è bisogno di agitarsi.
+[name="Ho'olheyak"]È solo un'ipotesi.
+[Character(name="avg_npc_399_1#1$1")]
+[name="Mercenario columbiano"]Signora, per quanto quella Saria sia forte, loro sono solo in tre.
+[name="Mercenario columbiano"]Noi siamo in tanti, e abbiamo l'arma segreta…
+[Character(name="avg_npc_536_1#1$1")]
+[name="Ho'olheyak"]Mai sottovalutare nessuno.
+[name="Ho'olheyak"]Dopo tutto questo tempo a trattare con la Rhine Lab non l'hai ancora imparato? Più uno scienziato sembra gracile, più è probabile che picchi duro.
+[Character(name="avg_npc_399_1#1$1")]
+[name="Mercenario columbiano"]L-lei parla di quel meccanico, e di chi ha il volto coperto e l'aria da intellettuale? Sono più forti della direttrice della Sezione difesa della Rhine?
+[Character(name="avg_npc_536_1#3$1")]
+[name="Ho'olheyak"]Rhodes Island… ha talenti da vendere.
+[Character(name="avg_npc_536_1#2$1")]
+[name="Ho'olheyak"]Andiamo. L'ipotesi di prima mi piace molto, e ho qualche idea nuova che vorrei provare.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Character(name="avg_npc_522_1#6$1")]
+[Background(image="29_g9_headquarter",screenadapt="showall")]
+[Delay(time=1)]
+[playMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]	
+[PlaySound(key="$d_gen_transmissionget",volume=0.6)]
+[delay(time=1.5)]
+[name="Ferdinand"]…
+[name="Ferdinand"]Buonasera, signor colonnello.
+[Character(name="avg_npc_522_1#6$1",focus=-1)]
+[name="Voce del colonnello"]…Clooney.
+[name="Voce del colonnello"]Spiegami cos'è successo alla base.
+[Character(name="avg_npc_522_1#6$1")]
+[name="Ferdinand"]Solo qualche piccolo trambusto… Lei sa benissimo che, per quanto vantaggiose siano le condizioni che offriamo, i pionieri non sono mai contenti.
+[name="Ferdinand"]L'intraprendenza è il loro pregio, è la base su cui Columbia continua a crescere, ma ogni tanto crea qualche… fastidio.
+[Character(name="avg_npc_522_1#6$1",focus=-1)]
+[name="Voce del colonnello"]Se è un fastidio, allora eliminalo.
+[name="Voce del colonnello"]Voglio vedere i risultati che mi hai promesso, non un articolo di cronaca che parla della Rhine Lab.
+[name="Voce del colonnello"]Ricorda che in Columbia non ci siete solo voi, tra le aziende tecnologiche.
+[Character(name="avg_npc_522_1#6$1",focus=1)]
+[name="Ferdinand"]…Capito.
+[name="Ferdinand"]Stia tranquillo, colonnello.
+[name="Ferdinand"]I prodotti della Rhine Lab non la deluderanno di certo.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[Character(name="avg_npc_535_1#1$1",name2="avg_npc_534_1#1$1")]
+[Background(image="29_g3_cottage",screenadapt="showall")]
+[Delay(time=1)]
+[PlayMusic(intro="$mist_intro", key="$mist_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]	
+[Character(name="avg_npc_535_1#1$1",name2="avg_npc_534_1#1$1",focus=2)]
+[name="Pioniere"]Capo, parecchi non vogliono più andare avanti.
+[name="Pioniere"]Dicono che il tuo piano non serve a niente, che nessuno ci darà retta. La nostra voce non arriva mai da nessuna parte, e qualunque cosa proviamo è fiato sprecato.
+[Character(name="avg_npc_535_1#11$1",name2="avg_npc_534_1#1$1",focus=1)]
+[name="Sonny"]…
+[Character(name="avg_npc_535_1#11$1",name2="avg_npc_534_1#1$1",focus=2)]
+[name="Pioniere"]Dicono anche di lasciar perdere quello che vuole fare la Rhine Lab.
+[name="Pioniere"]Che dovremmo sbrigarci a finire questo lavoro, prendere i soldi e andare a lavorare da un'altra parte.
+[name="Pioniere"]Quelli… quelli che sono spariti hanno solo avuto sfortuna. Tanto, nelle squadre di pionieri che si spingono nel cuore delle terre selvagge ogni anno muore molta più gente che qui.
+[Character(name="avg_npc_535_1#5$1",name2="avg_npc_534_1#1$1",focus=1)]
+[name="Sonny"]…Basta così.
+[Character(name="avg_npc_535_1#11$1",name2="avg_npc_534_1#1$1",focus=1)]
+[name="Sonny"]Di' agli altri di aspettare ancora un po'. Riporterò indietro i nostri compagni.
+[Character(name="avg_npc_535_1#11$1",name2="avg_npc_534_1#1$1",focus=2)]
+[name="Pioniere"]E che cosa hai in mente?
+[Character(name="avg_npc_535_1#11$1",name2="avg_npc_534_1#1$1",focus=1)]
+[name="Sonny"]Esco un momento.
+[Character(name="avg_npc_535_1#11$1",name2="avg_npc_534_1#1$1",focus=2)]
+[name="Pioniere"]Esci? Ma… ma non è pericolosissimo? 
+[name="Pioniere"]Se la polizia ha mandato dei cecchini, magari stanno solo aspettando che tu esca…
+[Character(name="avg_npc_535_1#11$1",name2="avg_npc_534_1#1$1",focus=1)]
+[name="Sonny"]…Tanto meglio.
+[Character(name="avg_npc_535_1#11$1",name2="avg_npc_534_1#1$1",focus=2)]
+[name="Pioniere"]T-tanto meglio? Non è che sei così nervoso da essere andato fuori di testa?
+[Character(name="avg_npc_535_1#11$1",name2="avg_npc_534_1#1$1",focus=1)]
+[name="Sonny"]La polizia, giusto? Magari c'è una mia vecchia conoscenza. Con la balestra ha una mira infallibile: se proprio deve finire così, probabilmente non soffrirò troppo.
+[Character(name="avg_npc_535_1#11$1",name2="avg_npc_534_1#1$1",focus=2)]
+[name="Pioniere"]Sonny…
+[Dialog]
+[character]
+[Character(name="avg_npc_535_1#11$1")]
+[name="Sonny"]Dottoressa Urbica, dottoressa Moore—
+[name="Sonny"]Ho bisogno che veniate fuori con me.
+[Character(name="avg_128_plosis_1#8$1",name2="avg_135_halo_1#9$1",focus=1)]
+[name="Ptilopsis"]…
+[Character(name="avg_128_plosis_1#8$1",name2="avg_135_halo_1#9$1",focus=2)]
+[name="Elena"]Si risparmi questa finta cortesia. Abbiamo forse il diritto di dire di no?
+[Character(name="avg_npc_535_1#11$1")]
+[name="Sonny"]Mi dispiace, pazientate ancora un po'.
+[name="Sonny"]Quando vedranno con i loro occhi in che situazione vi trovate, quelli là fuori forse cambieranno idea e prenderanno più sul serio le nostre richieste.
+[Dialog]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Character(name="avg_npc_527_1#1$1",name2="avg_npc_528_1#1$1")]
+[Background(image="29_g2_edgeofbase",screenadapt="showall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]	
+[Character(name="avg_npc_527_1#1$1",name2="avg_npc_528_1#1$1",focus=2)]
+[name="Membro della Sezione difesa"]Sceriffo, sta uscendo qualcuno!
+[name="Membro della Sezione difesa"]Droni, pronti a fare fuoco—
+[Character(name="avg_npc_527_1#1$1",name2="avg_npc_528_1#1$1",focus=1)]
+[name="Mary"]No, fermi.
+[Character(name="avg_npc_527_1#1$1",name2="avg_npc_528_1#1$1",focus=2)]
+[name="Membro della Sezione difesa"]…Sceriffo?
+[Character(name="avg_npc_527_1#6$1",name2="avg_npc_528_1#1$1",focus=1)]
+[name="Mary"]…
+[Character(name="avg_npc_527_1#1$1",name2="avg_npc_528_1#1$1",focus=1)]
+[name="Mary"]Non possiamo colpire gli ostaggi.
+[name="Mary"]Ehm… dottoressa Silence, vieni un attimo.
+[Character(name="avg_npc_527_1#1$1",name2="avg_108_silent_1#1$1",focus=2)]
+[name="Silence"]Signora, ci sono novità?
+[Character(name="avg_npc_527_1#1$1",name2="avg_108_silent_1#1$1",focus=1)]
+[name="Mary"]Guarda col binocolo: quelle dietro Son… dietro il pioniere sono le tue due colleghe?
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Character(name="avg_npc_535_1#1$1",name2="avg_npc_534_1#1$1")]
+[Background(image="29_g1_outdoorbase",screenadapt="showall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]	
+[Character(name="avg_npc_535_1#1$1",name2="avg_npc_534_1#1$1",focus=2)]
+[name="Pioniere"]Capo, il c-comunicatore si è acceso!
+[Character(name="avg_npc_535_1#11$1",name2="avg_npc_534_1#1$1",focus=1)]
+[name="Sonny"]…Dammelo.
+[Dialog]
+[characteraction(name="right", type="move", xpos=-150,fadetime=0.7)]
+[Delay(time=1)]
+[characteraction(name="right", type="move", xpos=150,fadetime=0.7)]
+[Delay(time=1)]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[characteraction(name="right", type="move", xpos=300, fadetime=2,block=false)]
+[character(name="avg_npc_535_1#11$1",name2="char_empty",fadetime=0.5)]
+[delay(time=2)]
+[PlaySound(key="$d_gen_transmissionget",volume=0.6)]
+[delay(time=1)]
+[CharacterCutin(widgetID="1", name="avg_npc_527_1#1$1", style="cutin", fadestyle= "horiz_expand_center", fadetime=0.5, offsetx=300, width=200, block=true)]
+[Character(name="avg_npc_535_1#11$1",name2="char_empty",focus=-1)]
+[name="Mary"]…
+[Character(name="avg_npc_535_1#1$1",name2="char_empty",focus=1)]
+[name="Sonny"]Lo sapevo che eri tu.
+[Character(name="avg_npc_535_1#1$1",name2="char_empty",focus=-1)]
+[name="Mary"]Dovrei dirlo io.
+[Character(name="avg_npc_535_1#1$1",name2="char_empty",focus=1)]
+[name="Sonny"]Adesso sei… sceriffo, vero? Non ho ancora avuto occasione di farti le congratulazioni.
+[Character(name="avg_npc_535_1#2$1",name2="char_empty",focus=1)]
+[name="Sonny"]Non pensavo che saresti rimasta così a lungo in questo distretto per scelta… nelle zone di frontiera i guai non mancano mai.
+[Character(name="avg_npc_535_1#2$1",name2="char_empty",focus=-1)]
+[name="Mary"]Neanch'io pensavo… che saresti caduto così in basso.
+[name="Mary"]Te le ricordi le lezioni che hai seguito? Quei corsi di legge?
+[name="Mary"]Ti ricordi… che cosa mi hai detto il giorno in cui sono entrata in polizia?
+[Character(name="avg_npc_535_1#8$1",name2="char_empty",focus=1)]
+[name="Sonny"]…
+[Character(name="avg_npc_535_1#8$1",name2="char_empty",focus=-1)]
+[name="Mary"]“Fantastico, siamo di nuovo partner, come nei giochi che facevamo da piccoli! Insieme difenderemo l'ordine di Columbia e assicureremo alla giustizia ogni criminale—”
+[name="Mary"]Ah… che ironia: adesso il criminale che più di tutti andrebbe assicurato alla giustizia sei proprio tu.
+[Character(name="avg_npc_535_1#8$1",name2="char_empty",focus=1)]
+[name="Sonny"]Mary…
+[Character(name="avg_npc_535_1#8$1",name2="char_empty",focus=-1)]
+[name="Mary"]Che cos'hanno in mano i tuoi uomini? Armi fatte in casa?
+[name="Mary"]Mettete giù quelle cose ridicole.
+[name="Mary"]Ti sei ridotto in questo stato, ma hai ancora una scelta. L'ultima.
+[name="Mary"]Lascia andare quelle due donne innocenti che hai accanto.
+[Character(name="avg_npc_535_1#11$1",name2="char_empty",focus=1)]
+[name="Sonny"]…No, per ora non posso.
+[Character(name="avg_npc_535_1#11$1",name2="char_empty",focus=-1)]
+[name="Mary"]Maledizione, ti stai avvicinando passo dopo passo al precipizio.
+[name="Mary"]In Columbia, un criminale che non vuole finire in prigione può entrare in una squadra di pionieri.
+[name="Mary"]Ma se… nelle zone di frontiera infrange di nuovo la legge, di che cosa verrà accusato?
+[Character(name="avg_npc_535_1#8$1",name2="char_empty",focus=1)]
+[name="Sonny"]…
+[Character(name="avg_npc_535_1#8$1",name2="char_empty",focus=-1)]
+[name="Mary"]Rispondimi, signor avvocato!
+[Character(name="avg_npc_535_1#8$1",name2="char_empty",focus=1)]
+[name="Sonny"]Non chiamarmi così, ti prego, Mary…
+[Character(name="avg_npc_535_1#8$1",name2="char_empty",focus=-1)]
+[name="Mary"]Mi stai facendo pentire.
+[name="Mary"]Sì, comincio a pentirmi… di averti perdonato il giorno in cui hai fatto irruzione in casa mia, invece di trascinarti subito in centrale.
+[Character(name="avg_npc_535_1#4$1",name2="char_empty",focus=1)]
+[name="Sonny"]È acqua passata, all'epoca io avevo appena…
+[name="Sonny"]…Mi dispiace, mi è sempre dispiaciuto.
+[Character(name="avg_npc_535_1#8$1",name2="char_empty",focus=1)]
+[name="Sonny"]Ma stavolta faccio tutto questo per un motivo, ti prego, devi ascoltarmi…
+[Dialog]
+[CharacterCutin(widgetID="1",block=true)]
+[playsound(key="$transmission", volume=0.4)]
+[delay(time=1)]
+[Dialog]
+[Character(name="avg_npc_535_1#8$1", name2="char_empty")]
+[PlaySound(key="$rungeneral", volume=1)]
+[characteraction(name="right", type="move", xpos=0, fadetime=0.3, block=true)]
+[delay(time=0.51)]
+[characteraction(name="right", type="move", xpos=-200, fadetime=1, block=false)]
+[Character(name="avg_npc_535_1#8$1", name2="avg_npc_534_1#1$1",fadetime=0.7)]
+[delay(time=2)]
+[Character(name="avg_npc_535_1#8$1",name2="avg_npc_534_1#1$1",focus=2)]
+[name="Pioniere"]…Capo!
+[Character(name="avg_npc_535_1#7$1",name2="avg_npc_534_1#1$1",focus=1)]
+[name="Sonny"]Che succede?
+[Character(name="avg_npc_535_1#7$1",name2="avg_npc_534_1#1$1",focus=2)]
+[name="Pioniere"]La dottoressa, la dottoressa…
+[Character(name="avg_npc_535_1#7$1",name2="avg_npc_534_1#1$1",focus=1)]
+[name="Sonny"]…La dottoressa Moore?
+[Dialog]
+[Character(name="avg_128_plosis_1#2$1")]
+[name="Ptilopsis"]…
+[characteraction(name="middle", type="jump" , power=5, times=2, fadetime=0.51,block=true)]
+[name="Ptilopsis"]Errore… di configurazione… modifica… della modalità di alimentazione…
+[Character(name="avg_135_halo_1#3$1")]
+[name="Elena"]Accidenti, Joyce…
+[Character(name="avg_npc_535_1#11$1")]
+[name="Sonny"]Dottoressa Urbica, che cos'ha?
+[Character(name="avg_135_halo_1#3$1")]
+[name="Elena"]…Diciamo che ha avuto una crisi.
+[Character(name="avg_npc_534_1#1$1")]
+[characteraction(name="middle", type="jump" , power=5, times=2, fadetime=0.51,block=true)]
+[name="Pioniere"]Cosa?! L'o-oripatia?
+[Dialog]
+[delay(time=0.7)]
+[characteraction(name="middle", type="move", xpos=-300, fadetime=2,block=false)]
+[Character(fadetime=0.5)]
+[delay(time=1)]
+[Character(name="avg_128_plosis_1#2$1", name2="char_empty")]
+[characteraction(name="right", type="move", xpos=200, fadetime=0.3, block=true)]
+[delay(time=0.51)]
+[characteraction(name="right", type="move", xpos=-200, fadetime=1, block=false)]
+[Character(name="avg_128_plosis_1#2$1", name2="avg_npc_534_1#1$1",fadetime=0.7)]
+[delay(time=1.5)]
+[characteraction(name="right", type="move", xpos=-200)]
+[Character(name="avg_128_plosis_1#2$1", name2="avg_npc_534_1#1$1",focus=2)]
+[name="Pioniere"]Presto, la tengo io! Ha delle medicine con sé? Io… io non so fare le iniezioni…
+[Character(name="avg_128_plosis_1#2$1", name2="avg_npc_534_1#1$1",focus=1)]
+[name="Ptilopsis"]Mmh…
+[Character(name="avg_128_plosis_1#2$1", name2="avg_npc_534_1#1$1",focus=2)]
+[name="Pioniere"]Sembra che stia malissimo!
+[name="Pioniere"]Io… io ho il bracciale medico d'emergenza che ci ha dato la Rhine Lab, non dicevate che serve contro le crisi di oripatia?
+[name="Pioniere"]Glielo metto subito…
+[Character(name="avg_135_halo_1#7$1")]
+[name="Elena"]…
+[Character(name="avg_135_halo_1#3$1")]
+[name="Elena"]Sei disposto a cedere a Joyce il tuo dispositivo medico d'emergenza? 
+[name="Elena"]Se le dai il bracciale, nel caso avessi una crisi anche tu, le tue probabilità di sopravvivenza crollerebbero.
+[Character(name="avg_npc_534_1#1$1")]
+[name="Pioniere"]La dottoressa è sempre stata gentile con noi!
+[name="Pioniere"]Non voglio che le succeda niente…
+[Character(name="avg_135_halo_1#3$1")]
+[name="Elena"]Eppure siete stati proprio voi a rapire me e Joyce.
+[Character(name="avg_npc_535_1#1$1")]
+[name="Sonny"]Non vogliamo essere ingrati.
+[Character(name="avg_npc_535_1#8$1")]
+[name="Sonny"]Mi dispiace… siamo solo un branco di gente comune ed egoista.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Character(name="avg_npc_527_1#6$1",name2="avg_108_silent_1#1$1")]
+[Background(image="29_g2_edgeofbase",screenadapt="showall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]	
+[Character(name="avg_npc_527_1#6$1",name2="avg_108_silent_1#1$1",focus=2)]
+[name="Silence"]…La comunicazione è ancora aperta?
+[Character(name="avg_npc_527_1#6$1",name2="avg_108_silent_1#4$1",focus=2)]
+[name="Silence"]Signora, vorrei il suo permesso per parlare con i pionieri.
+[Character(name="avg_npc_527_1#6$1",name2="avg_108_silent_1#4$1",focus=1)]
+[name="Mary"]…
+[Character(name="avg_npc_527_1#6$1",name2="avg_108_silent_1#4$1",focus=2)]
+[name="Silence"]La Liberi che ha avuto la crisi è una mia collega, e una cara amica.
+[name="Silence"]E, cosa ancora più importante, sono il suo medico.
+[name="Silence"]Vorrei sapere dai pionieri come sta. A giudicare dalle loro reazioni, non sono affatto indifferenti alla sua sorte.
+[Character(name="avg_npc_527_1#1$1",name2="avg_108_silent_1#4$1",focus=1)]
+[name="Mary"]…Fa' come vuoi.
+[name="Mary"]Ma non hai molto tempo.
+[name="Mary"]Ho appena ricevuto ordini dall'alto: se i pionieri continueranno a non collaborare, fra dieci minuti taglieremo tutte le comunicazioni della base sperimentale… e la corrente nella zona dove vivono i pionieri.
+[Character(name="avg_npc_527_1#1$1",name2="avg_1027_greyy2_1#4$2",focus=2)]
+[name="Greyy"]T-tagliare la corrente?
+[name="Greyy"]Nelle lande l'escursione termica tra giorno e notte è enorme… a mezzanotte moriranno di freddo!
+[Character(name="avg_npc_527_1#1$1",name2="avg_1027_greyy2_1#5$2",focus=2)]
+[name="Greyy"]E poi, tra i pionieri ci sono parecchi malati di oripatia in fase terminale…
+[Character(name="avg_npc_527_1#1$1",name2="avg_1027_greyy2_1#6$2",focus=2)]
+[name="Greyy"]Hanno bisogno delle apparecchiature mediche per restare in vita!
+[Character(name="avg_npc_527_1#1$1",name2="avg_1027_greyy2_1#6$2",focus=1)]
+[name="Mary"]…Lo so.
+[Character(name="avg_npc_527_1#1$1",name2="avg_1027_greyy2_1#6$2",focus=1)]
+[name="Mary"]È proprio per questo che è un avvertimento.
+[name="Mary"]Devono vedere quanto fanno sul serio la Rhine Lab e la polizia.
+[name="Mary"]Ogni protesta e ogni richiesta deve restare nei limiti della legge… Una volta presa la strada del crimine, nessuno ascolterà più le loro ragioni.
+[Character(name="avg_npc_527_1#1$1",name2="avg_1027_greyy2_1#6$2",focus=2)]
+[name="Greyy"]Ma… lei e il caposquadra dei pionieri non siete amici?
+[Character(name="avg_npc_527_1#1$1",name2="avg_1027_greyy2_1#6$2",focus=1)]
+[name="Mary"]…Amici?
+[name="Mary"]Dal momento in cui ha scelto di lasciarsi andare, non abbiamo più niente da dirci.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[Character(name="avg_128_plosis_1#8$1")]
+[Background(image="29_g1_outdoorbase",screenadapt="showall")]
+[Delay(time=1)]
+[PlayMusic(intro="$mist_intro", key="$mist_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]	
+[Character(name="avg_128_plosis_1#8$1")]
+[name="Ptilopsis"]…
+[Character(name="avg_npc_535_1#1$1", name2="avg_135_halo_1#3$1",focus=1)]
+[name="Sonny"]Come sta?
+[Character(name="avg_npc_535_1#1$1", name2="avg_135_halo_1#3$1",focus=2)]
+[name="Elena"]La densità dei cristalli nel sangue in tempo reale è scesa, ma l'indice dei movimenti oculari è ancora molto anomalo.
+[Character(name="avg_npc_535_1#7$1", name2="avg_135_halo_1#3$1",focus=1)]
+[name="Sonny"]Indice dei movimenti oculari?
+[Character(name="avg_npc_535_1#7$1", name2="avg_135_halo_1#3$1",focus=-1)]
+[PlaySound(key="$d_gen_transmissionget",volume=0.6)]
+[name="？？？"]Perché il focolaio della sua oripatia si trova nel cervello.
+[name="？？？"]Qualsiasi oscillazione delle sue condizioni si ripercuote sul sistema nervoso, la fa sprofondare in un sonno profondo e può persino scatenare crisi epilettiche.
+[Character(name="avg_npc_535_1#1$1", name2="avg_135_halo_1#3$1",focus=1)]
+[name="Sonny"]Eh? Chi è che parla?
+[Character(name="avg_npc_535_1#1$1", name2="avg_135_halo_1#3$1",focus=2)]
+[name="Elena"]…Il comunicatore è ancora acceso.
+[Dialog]
+[Character(name="avg_npc_535_1#1$1", name2="char_empty",fadetime=0.5)]
+[delay(time=0.9)]
+[MusicVolume(volume=0.2, fadetime=0.2)]
+[CharacterCutin(widgetID="1", name="avg_108_silent_1#1$1", style="cutin", fadestyle= "horiz_expand_center", fadetime=0.5, offsetx=300, width=200, block=true)]
+[Character(name="avg_npc_535_1#1$1", name2="char_empty",focus=-1)]
+[name="Silence"]Salve, signor caposquadra.
+[name="Silence"]Sono il medico di Joyce Moore. Mi chiamo Silence.
+[Character(name="avg_npc_535_1#1$1", name2="char_empty",focus=1)]
+[name="Sonny"]…Dottoressa Silence.
+[Character(name="avg_npc_535_1#1$1", name2="char_empty",focus=-1)]
+[name="Silence"]Prima di tutto, vorrei ringraziarla.
+[name="Silence"]Se Joyce si è stabilizzata così in fretta è grazie a lei e agli altri pionieri.
+[Character(name="avg_npc_535_1#1$1", name2="char_empty",focus=1)]
+[name="Sonny"]Lei ringrazia dei rapitori…
+[Character(name="avg_npc_535_1#1$1", name2="char_empty",focus=-1)]
+[name="Silence"]In cambio, la prego di credermi: vogliamo davvero aiutarvi.
+[name="Silence"]Tra cinque minuti le comunicazioni e la corrente nella vostra zona verranno tagliate contemporaneamente—
+[name="Pioniere"]Capo, è s-saltata la corrente!
+[Character(name="avg_npc_535_1#11$1", name2="char_empty",focus=1)]
+[name="Sonny"]…
+[Character(name="avg_npc_535_1#11$1", name2="char_empty",focus=-1)]
+[name="Silence"]A quanto pare hanno agito in anticipo.
+[Character(name="avg_npc_535_1#11$1", name2="char_empty",focus=1)]
+[name="Sonny"]Non importa. Devo comunque ringraziarla per averci avvertiti.
+[Character(name="avg_npc_535_1#11$1", name2="char_empty",focus=-1)]
+[name="Silence"]Ho saputo dalla signora Mary che volete parlare con i vertici della Rhine Lab.
+[name="Silence"]Posso chiederle il motivo?
+[Character(name="avg_npc_535_1#11$1", name2="char_empty",focus=1)]
+[name="Sonny"]…
+[name="Sonny"]Voglio chiedere loro di fermare l'esperimento che si sta svolgendo in questa base.
+[Character(name="avg_npc_535_1#11$1", name2="char_empty",focus=-1)]
+[name="Silence"]…Fermare l'esperimento?
+[Character(name="avg_npc_535_1#11$1", name2="char_empty",focus=1)]
+[name="Sonny"]Lei è una brava dottoressa, come la dottoressa Moore. Ma fermare un progetto così grande temo che non dipenda da lei.
+[name="Sonny"]Potrebbe riferire ai capi della Rhine Lab che questo esperimento è davvero pericoloso?
+[Character(name="avg_npc_535_1#11$1", name2="char_empty",focus=-1)]
+[name="Silence"]Signor Sonny, ha delle prove?
+[Character(name="avg_npc_535_1#11$1", name2="char_empty",focus=1)]
+[name="Sonny"]Anche se le avessi, sarebbe disposta a credermi… a credere a un pioniere senza via d'uscita?
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[CharacterCutin(widgetID="1",block=true)]
+[Character(name="avg_npc_527_1#1$1",name2="avg_npc_528_1#1$1")]
+[Background(image="29_g2_edgeofbase",screenadapt="showall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]	
+[MusicVolume(volume=0.4, fadetime=0.2)]
+[Character(name="avg_npc_527_1#1$1",name2="avg_npc_528_1#1$1",focus=2)]
+[name="Membro della Sezione difesa"]Sceriffo, siamo pronti: possiamo tagliare le comunicazioni della base in qualsiasi momento.
+[Character(name="avg_npc_527_1#1$1",name2="avg_npc_528_1#1$1",focus=1)]
+[name="Mary"]…Aspettate che la dottoressa Silence finisca di dire quello che deve dire.
+[Character(name="avg_npc_527_1#1$1",name2="avg_npc_528_1#1$1",focus=2)]
+[name="Membro della Sezione difesa"]Ma il direttore ha chiesto che le comunicazioni vengano tagliate immediatamente…
+[Character(name="avg_npc_527_1#1$1",name2="avg_npc_528_1#1$1",focus=1)]
+[name="Mary"]Lo sceriffo sono io o il vostro direttore della Rhine Lab?
+[Character(name="avg_npc_527_1#5$1",name2="avg_npc_528_1#1$1",focus=1)]
+[name="Mary"]Di' a quel Ferdinand che come salvare le persone lo decido io, e che lui non ha nessun diritto di mettere bocca!
+[Character(name="avg_npc_527_1#5$1",name2="avg_npc_528_1#1$1",focus=2)]
+[name="Membro della Sezione difesa"]Il direttore ha già preso accordi con il suo superiore, sceriffo. È un piano che hanno messo a punto insieme.
+[Character(name="avg_npc_527_1#1$1",name2="avg_npc_528_1#1$1",focus=1)]
+[name="Mary"]…
+[Character(name="avg_108_silent_1#7$1")]
+[name="Silence"]Il direttore… Ferdinand?
+[name="Silence"]Non immaginavo che ora anche la Sezione difesa fosse alle dipendenze della Sezione energia.
+[Character(name="avg_npc_528_1#1$1")]
+[name="Membro della Sezione difesa"]Ehm…
+[Character(name="avg_108_silent_1#4$1")]
+[name="Silence"]Se Ferdinand pensa di poter comandare anche la Sezione strutture, non ho problemi a dimettermi dalla Rhine Lab all'istante.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[Character(name="avg_128_plosis_1#8$1")]
+[Background(image="29_g3_cottage",screenadapt="showall")]
+[Delay(time=1)]
+[playMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.4)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]	
+[Character(name="avg_128_plosis_1#8$1")]
+[name="Ptilopsis"]…
+[Dialog]
+[character(time=1.5)]
+[PlaySound(key="$bodyfalldown1")]
+[delay(time=2.3)]
+[Character(name="avg_135_halo_1#7$1")]
+[characteraction(name="middle", type="jump" , power=5, times=2, fadetime=0.51,block=true)]
+[name="Elena"]Joyce… Joyce!
+[Character(name="avg_npc_535_1#7$1")]
+[name="Sonny"]Si è… addormentata?
+[Character(name="avg_135_halo_1#3$1")]
+[name="Elena"]Ha perso completamente conoscenza.
+[name="Elena"]Se non riceve subito delle cure, lei… andrà presto incontro alla morte cerebrale.
+[Character(name="avg_npc_535_1#4$1")]
+[name="Sonny"]…
+[Dialog]
+[character]
+[PlaySound(key="$d_gen_transmissionget",volume=0.6)]
+[CharacterCutin(widgetID="1", name="avg_108_silent_1#4$1", style="cutin", fadestyle= "horiz_expand_center", fadetime=0.5, offsetx=0, width=200, block=true)]
+[name="Silence"]Signor Sonny, sto per entrare nella base.
+[name="Silence"]Capisco le sue preoccupazioni, quindi stia tranquillo: non porterò nessuna arma.
+[Dialog]
+[CharacterCutin(widgetID="1",block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[CharacterCutin(widgetID="1",block=true)]
+[Character(name="avg_npc_527_1#1$1",name2="avg_108_silent_1#7$1")]
+[Background(image="29_g2_edgeofbase",screenadapt="showall")]
+[Delay(time=1)]
+[PlayMusic(intro="$mist_intro", key="$mist_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]	
+[Character(name="avg_npc_527_1#5$1",name2="avg_108_silent_1#7$1",focus=1)]
+[name="Mary"]Dottoressa, non fare sciocchezze!
+[Character(name="avg_npc_527_1#5$1",name2="avg_108_silent_1#7$1",focus=2)]
+[name="Silence"]No, sono perfettamente lucida.
+[name="Silence"]Signor Sonny, non permetterò nemmeno a nessun poliziotto… né a nessuno della Sezione difesa di seguirmi.
+[Character(name="avg_npc_528_1#1$1")]
+[name="Membro della Sezione difesa"]Ricercatrice Silence, riferirò la sua condotta al direttore… al direttore Parvis.
+[Character(name="avg_108_silent_1#7$1")]
+[name="Silence"]Entrerò nella Base 359 in qualità di operatrice di Rhodes Island—
+[Character(name="avg_1027_greyy2_1#7$2")]
+[name="Greyy"]Vengo anch'io…
+[Character(name="avg_108_silent_1#2$1")]
+[name="Silence"]—e il mio collega ingegnere elettrico verrà con me.
+[Character(name="avg_108_silent_1#4$1")]
+[name="Silence"]Forniremo assistenza medica gratuita ai malati di oripatia della base.
+[name="Silence"]Non solo per la mia amica, ma anche per voi.
+[Character(name="avg_108_silent_1#7$1")]
+[name="Silence"]Non m'importa che cosa sceglierà di fare la Rhine Lab.
+[Character(name="avg_108_silent_1#4$1")]
+[name="Silence"]So soltanto che curare gli infetti è da sempre il principio a cui si attiene Rhodes Island.
+[Dialog]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[Image]

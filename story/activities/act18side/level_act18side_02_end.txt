@@ -1,0 +1,453 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[stopmusic]
+[Dialog]
+[Background(image="28_g2_slumstreets",screenadapt="coverall")]
+[Delay(time=1)]
+[playMusic(intro="$frontline_intro", key="$frontline_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=2)]
+Andante fa di tutto per trattenere la folla che preme su Hibiscus, ma da sola può davvero ben poco.
+[dialog]
+[Character(name="avg_1024_hbisc2_1#5$1",fadetime=0.3)]
+[PlaySound(key="$d_avg_crowdrun", volume=1)]
+[delay(time=0.6)]
+La folla supera presto Andante e circonda Hibiscus da ogni lato.
+[Character(name="avg_npc_498_1#1$1")]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Infetto ubriaco"] Non me lo far ripetere: sparisci!
+[dialog]
+[character]
+[name="Andante"]Ma cosa state facendo?! È venuta per aiutarvi, perché vi comportate così?!
+[Character(name="avg_npc_488_1#1$1")]
+[name="Infetto sospetto"] Andante, tu non c'entri! Se vuoi proteggere questa Sarkaz, falle lasciare Afterglow e alla svelta!
+[dialog]
+[character]
+[multiline(name="Kreide")] Ma—
+[multiline(name="Kreide")] Che succede?
+[name="Andante"]Kreide? Hibiscus è là in mezzo… La stanno aggredendo!
+[dialog]
+[character]
+[name="Kreide"]Spostatevi, spostatevi! Fatemi passare!!
+[dialog]
+[PlaySound(key="$rungeneral", volume=0.9)]
+[CameraShake(duration=2, xstrength=0, ystrength=15, vibrato=20, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[PlaySound(key="$fightgeneral",volume=0.3)]
+[PlaySound(key="$fightgeneral",channel="F",delay=0.2,volume=0.3)]
+[backgroundTween(xFrom=0, yFrom=0, xTo=0, yTo=0, xScaleFrom=1, yScaleFrom=1, xScaleTo=1.1, yScaleTo=1.1, duration=2.5, block=false)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=1.2)]
+[PlaySound(key="$d_avg_clothmovement", volume=1)]
+[Blocker(a=0, r=1,g=1, b=1, fadetime=0, block=true)]
+[Blocker(a=1, r=1,g=1, b=1, fadetime=0.5, block=true)]
+[background]
+[delay(time=0.51)]
+[Image(image="28_i02", fadetime=0.7,xScale=1.5, yScale=1.5, x=300, y=280)]
+[Blocker(a=0, r=1,g=1, b=1, fadetime=0.5, block=true)]
+[delay(time=0.7)]
+[ImageTween(xScaleTo=1, yScaleTo=1, duration=3, xTo=0, yTo=0, ease="InOutQuint", block=false)]
+[delay(time=1.5)]
+[name="Infetto ubriaco"]E tu da dove salti fuori?
+[name="Infetto ubriaco"]Ah, mi ricordo: sei il ragazzino vagabondo che è arrivato ad Afterglow tempo fa, giusto? Torna buono buono ad accudire tuo nonno e non ficcare il naso!
+[CameraShake(duration=0.3, xstrength=20, ystrength=20, vibrato=90, randomness=90, fadeout=true, block=false)]
+[name="Kreide"]Hibiscus è venuta qui solo per aiutarvi: perché la trattate così?
+[name="Infetto ubriaco"]Quelli come te non possono capire: noi stiamo difendendo la nostra casa dai Sarkaz! Sparisci!
+[name="Kreide"]Hibiscus non è così!
+[name="Kreide"]Io so soltanto che Hibiscus è qui per curare l'oripatia, e che ci si dedica anima e corpo: non lo vedete anche voi?
+[name="Infetto sospetto"] Curare l'oripatia? E a chi l'avrebbe curata, l'oripatia?
+[name="Hibiscus"]Kreide, non immischiarti in questo pasticcio: siamo pur sempre a Vyseheim, non oseranno—
+[name="Infetto ubriaco"]Chi dice che non oso?!
+[Dialog]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[CameraShake(duration=1, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.03, block=true)]
+[image]
+[PlaySound(key="$b_char_tokendead", volume=0.6)]
+[PlaySound(key="$e_atk_magic_m", volume=1)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.5, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.3, block=true)]
+[PlaySound(key="$d_avg_doorbreak", volume=0.8)]
+[Character(name="avg_npc_482_1#3$1")]
+[Background(image="28_g2_slumstreets",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[delay(time=0.51)]
+[name="Kreide"]Il violoncello?!
+[Character(name="avg_1024_hbisc2_1#6$1")]
+[name="Hibiscus"]Ma è impazzito?!
+[Character(name="avg_1024_hbisc2_1#6$1")]
+[name="Hibiscus"]Se ce l'ha con qualcuno, se la prenda con me! Perché lanciare le sue Arti contro di lui? Che c'entra lui in tutto questo?!
+[Character(name="avg_npc_498_1#1$1")]
+[name="Infetto ubriaco"]Io… io non volevo colpire nessuno—
+[Character(name="avg_npc_488_1#1$1")]
+[name="Infetto sospetto"] Non c'è niente da spiegare! Se non ve ne andate, finirete anche voi con un buco in corpo, come questo violoncello!
+[dialog]
+[character]
+[stopmusic(fadetime=1)]
+[delay(time=1)]
+[PlaySound(key="$d_avg_flute_attack", volume=0.8)]
+[Character(name="avg_npc_488_1#1$1")]
+[name="Infetto sospetto"] Un flauto?
+[Character(name="avg_npc_488_1#1$1")]
+[name="Infetto sospetto"] E adesso chi è quest'altro rompiscatole? Fatti vedere!
+[playMusic(intro="$ponder_intro", key="$ponder_loop", volume=0.4)]
+[delay(time=1)]
+[Character(name="avg_npc_496_1#1$1")]
+[name="Infetto ficcanaso"]…
+[Character(name="avg_npc_496_1#1$1")]
+[name="Infetto ficcanaso"]Mi… mi batte forte il cuore…
+[Character(name="avg_npc_488_1#1$1")]
+[name="Infetto sospetto"] *Parolaccia di Leithanien*, che ci fa lui qui…
+[Dialog]
+[PlaySound(key="$rungeneral", volume=0.9)]
+[characteraction(name="middle", type="move", xpos=-300, fadetime=2,block=false)]
+[Character(fadetime=0.5)]
+[delay(time=2)]
+[Character(name="avg_npc_498_1#1$1")]
+[name="Infetto ubriaco"]Gente, gente, non andatevene, perché…
+[Character(name="avg_npc_496_1#1$1")]
+[name="Infetto ficcanaso"]Non l'hai ancora sentito? Quel suono…
+[Dialog]
+[PlaySound(key="$rungeneral", volume=0.9)]
+[characteraction(name="middle", type="move", xpos=-300, fadetime=2,block=false)]
+[Character(fadetime=0.5)]
+[delay(time=2)]
+[Character(name="avg_npc_498_1#1$1")]
+[name="Infetto ubriaco"]…Non sarà… non sarà quella… non sarà mica…
+[Character(name="avg_npc_498_1#1$1")]
+[name="Infetto ubriaco"]Pietà, vi prego, siate clemente, io… ho solo bevuto un goccio di troppo, non volevo assolutamente mancarvi di rispetto…
+[Character(name="avg_npc_498_1#1$1")]
+[name="Infetto ubriaco"]…Ma che diavolo sto facendo!
+[Dialog]
+[PlaySound(key="$rungeneral", volume=0.9)]
+[characteraction(name="middle", type="move", xpos=-300, fadetime=2,block=false)]
+[Character(fadetime=0.5)]
+[delay(time=2)]
+[Character(name="avg_1024_hbisc2_1#9$1")]
+[multiline(name="Hibiscus")] La folla…
+[Character(name="avg_1024_hbisc2_1#3$1")]
+[multiline(name="Hibiscus")]Si è già dispersa?
+[Character(name="avg_1024_hbisc2_1#9$1")]
+[name="Hibiscus"]Kreide, come stai? Non ti sei fatto male, vero?
+[Character(name="avg_npc_482_1#7$1")]
+[name="Kreide"]Io sto bene, ma il violoncello…
+[Character(name="avg_1024_hbisc2_1#4$1")]
+[name="Hibiscus"]Ah, il violoncello… La tavola armonica è distrutta: si potrà riparare?
+[Character(name="avg_npc_482_1#7$1")]
+[name="Kreide"]Non lo so…
+[Dialog]
+[stopmusic(fadetime=3)]
+[delay(time=2)]
+[Character(name="char_empty", name2="avg_1024_hbisc2_1#1$1")]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[Character(name="avg_4046_ebnhlz_1#1$2", name2="avg_1024_hbisc2_1#1$1",fadetime=0.7)]
+[delay(time=1.5)]
+[PlayMusic(intro="$m_dia_street_intro", key="$m_dia_street_loop", volume=0.4)]
+[Character(name="avg_4046_ebnhlz_1#1$2", name2="avg_1024_hbisc2_1#1$1",focus=2)]
+[name="Hibiscus"]Grazie per essere intervenuto.
+[Character(name="avg_4046_ebnhlz_1#1$2", name2="avg_1024_hbisc2_1#1$1",focus=1)]
+[name="Ebenholz"]Di nulla.
+[Character(name="avg_4046_ebnhlz_1#1$2", name2="avg_1024_hbisc2_1#1$1",focus=1)]
+[name="Ebenholz"]Piacere di conoscerti… Anzi, non dovrebbe essere la prima volta che ci vediamo. Però finora non abbiamo mai avuto occasione di salutarci come si deve.
+[Character(name="avg_4046_ebnhlz_1#1$2", name2="avg_1024_hbisc2_1#1$1",focus=1)]
+[name="Ebenholz"]A dire il vero, prima è stata una situazione piuttosto pericolosa. Afterglow fa pur sempre parte di Vyseheim, ma le guardie qui non ci vengono volentieri.
+[Character(name="avg_4046_ebnhlz_1#1$2", name2="avg_1024_hbisc2_1#1$1",focus=1)]
+[name="Ebenholz"]Se fossero passati alle mani, non è detto che qualcuno sarebbe venuto ad aiutarti in fretta.
+[Character(name="avg_4046_ebnhlz_1#1$2", name2="avg_1024_hbisc2_1#1$1",focus=2)]
+[name="Hibiscus"]Grazie ancora. Come ti chiami?
+[Character(name="avg_4046_ebnhlz_1#1$2", name2="avg_1024_hbisc2_1#1$1",focus=1)]
+[name="Ebenholz"]Chiamami pure Ebenholz.
+[Character(name="avg_4046_ebnhlz_1#1$2", name2="avg_1024_hbisc2_1#5$1",focus=2)]
+[name="Hibiscus"]Allora, Ebenholz, hai mai sentito parlare della profezia di cui parlavano?
+[Character(name="avg_4046_ebnhlz_1#1$2", name2="avg_1024_hbisc2_1#5$1",focus=1)]
+[name="Ebenholz"]Mai. Anch'io ho sentito questa parola per la prima volta poco fa, dalla folla.
+[Character(name="avg_4046_ebnhlz_1#1$2", name2="avg_1024_hbisc2_1#7$1",focus=2)]
+[name="Hibiscus"]Quindi la profezia non è arrivata affatto fino al distretto di Cliffy Patio…
+[Character(name="avg_4046_ebnhlz_1#3$2", name2="avg_1024_hbisc2_1#7$1",focus=1)]
+[name="Ebenholz"]Cliffy Patio?
+[Character(name="avg_4046_ebnhlz_1#3$2", name2="avg_1024_hbisc2_1#8$1",focus=2)]
+[name="Hibiscus"]I nobili di Vyseheim abitano tutti a Cliffy Patio, no?
+[Character(name="avg_4046_ebnhlz_1#8$2", name2="avg_1024_hbisc2_1#8$1",focus=1)]
+[name="Ebenholz"]Non mettermi sullo stesso piano di quella gente.
+[Character(name="avg_4046_ebnhlz_1#8$2", name2="avg_1024_hbisc2_1#3$1",focus=2)]
+[name="Hibiscus"]Eh? Ma tu non sei un nobile di Vyseheim…
+[Character(name="avg_4046_ebnhlz_1#2$2", name2="avg_1024_hbisc2_1#3$1",focus=1)]
+[name="Ebenholz"]In effetti non sono di Vyseheim.
+[Character(name="avg_4046_ebnhlz_1#1$2", name2="avg_1024_hbisc2_1#3$1",focus=1)]
+[name="Ebenholz"]E poi, fare supposizioni sull'identità di un nobile non è un gesto molto educato.
+[Character(name="avg_4046_ebnhlz_1#1$2", name2="avg_1024_hbisc2_1#7$1",focus=2)]
+[name="Hibiscus"]…
+[Character(name="avg_4046_ebnhlz_1#1$2", name2="avg_1024_hbisc2_1#1$1",focus=2)]
+[name="Hibiscus"]Allora sei venuto apposta ad Afterglow per partecipare al concerto del signor Czerny? Anche tu sei infetto?
+[Character(name="avg_4046_ebnhlz_1#1$2", name2="avg_1024_hbisc2_1#1$1",focus=1)]
+[name="Ebenholz"]Mi dispiace, io non ho contratto l'oripatia.
+[Character(name="avg_4046_ebnhlz_1#1$2", name2="avg_1024_hbisc2_1#9$1",focus=2)]
+[name="Hibiscus"]Ma ho sentito dire che chi partecipa al concerto è infetto—
+[Character(name="avg_4046_ebnhlz_1#2$2", name2="avg_1024_hbisc2_1#9$1",focus=1)]
+[name="Ebenholz"]Direi che possiamo chiudere qui la conversazione.
+[Character(name="avg_4046_ebnhlz_1#2$2", name2="avg_1024_hbisc2_1#1$1",focus=2)]
+[name="Hibiscus"]Hai fretta?
+[Character(name="avg_4046_ebnhlz_1#8$2", name2="avg_1024_hbisc2_1#1$1",focus=1)]
+[name="Ebenholz"]Certo che ho fretta.
+[Character(name="avg_4046_ebnhlz_1#8$2", name2="avg_1024_hbisc2_1#1$1",focus=1)]
+[name="Ebenholz"]Io e Kreide stavamo andando a casa del signor Czerny per fargli sentire i progressi di oggi, e invece ci siamo trovati in mezzo a questa faccenda.
+[Character(name="avg_4046_ebnhlz_1#8$2", name2="avg_1024_hbisc2_1#4$1",focus=2)]
+[name="Hibiscus"]Scusa, ti ho fatto perdere tempo.
+[Character(name="avg_4046_ebnhlz_1#8$2", name2="avg_1024_hbisc2_1#4$1",focus=2)]
+[name="Hibiscus"]Io torno all'ufficio.
+[dialog]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[characteraction(name="right", type="move", xpos=300, fadetime=2,block=false)]
+[character(name="avg_4046_ebnhlz_1#1$2",name2="char_empty",fadetime=0.5)]
+[delay(time=2)]
+[Character(name="avg_npc_482_1#7$1")]
+[name="Kreide"]…
+[Character(name="avg_4046_ebnhlz_1#11$2", name2="avg_npc_482_1#7$1",focus=1)]
+[name="Ebenholz"]Dai, non abbatterti: intanto andiamo da Czerny. Gli piaci così tanto che ti sceglierà un altro violoncello.
+[Character(name="avg_4046_ebnhlz_1#11$2", name2="avg_npc_482_1#3$1",focus=2)]
+[name="Kreide"]Tu…
+[Character(name="avg_4046_ebnhlz_1#9$2", name2="avg_npc_482_1#3$1",focus=1)]
+[name="Ebenholz"]Ehm, non intendevo dire…
+[Character(name="avg_4046_ebnhlz_1#9$2", name2="avg_npc_482_1#1$1",focus=2)]
+[name="Kreide"]…Non fa niente.
+[Character(name="avg_4046_ebnhlz_1#1$2", name2="avg_npc_482_1#1$1",focus=1)]
+[name="Ebenholz"]Però è davvero strano: non ho mai sentito parlare di nessuna “profezia di Sua Maestà”.
+[Character(name="avg_4046_ebnhlz_1#9$2", name2="avg_npc_482_1#1$1",focus=1)]
+[name="Ebenholz"](Che sia stata Gertrude?)
+[Character(name="avg_4046_ebnhlz_1#9$2", name2="avg_npc_482_1#6$1",focus=2)]
+[name="Kreide"]Io qualcosa avevo sentito, vagamente… ma era una voce molto confusa, e non parlava di Sarkaz…
+[Character(name="avg_4046_ebnhlz_1#1$2", name2="avg_npc_482_1#6$1",focus=1)]
+[name="Ebenholz"]Sigh, lasciamo perdere, adesso conta il concerto.
+[Character(name="avg_4046_ebnhlz_1#1$2", name2="avg_npc_482_1#6$1",focus=1)]
+[name="Ebenholz"]Che gente, però: se ci tengono tanto, dovrebbero andare davanti alla Voce delle Imperatrici a ripetere “quella Maestà” di qua, “quella Maestà” di là. Quello sì che sarebbe divertente.
+[Character(name="avg_4046_ebnhlz_1#1$2", name2="avg_npc_482_1#6$1",focus=1)]
+[name="Ebenholz"]Basta con questi discorsi, andiamo subito da Czerny.
+[Character(name="avg_4046_ebnhlz_1#1$2", name2="avg_npc_482_1#7$1",focus=2)]
+[name="Kreide"]Però il violoncello…
+[Character(name="avg_4046_ebnhlz_1#1$2", name2="avg_npc_482_1#7$1",focus=1)]
+[name="Ebenholz"]Te l'ho già detto, Czerny te ne sceglierà un altro.
+[Character(name="avg_4046_ebnhlz_1#11$2", name2="avg_npc_482_1#7$1",focus=1)]
+[name="Ebenholz"]E poi non è colpa tua: anche se Czerny volesse fartela pagare per questo violoncello, ci sono sempre io.
+[Character(name="avg_4046_ebnhlz_1#11$2", name2="avg_npc_482_1#10$1",focus=2)]
+[name="Kreide"]Mh.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[Background(image="28_g5_czernyhome",screenadapt="coverall")]
+[Delay(time=1)]
+[playMusic(intro="$path_intro", key="$path_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]
+[Character(name="avg_4047_pianst_1#4$1")]
+[name="Czerny"]Il violoncello è rotto?
+[Character(name="avg_4047_pianst_1#6$1")]
+[name="Czerny"]Non mi direte che siete finiti in una rissa anche voi?!
+[Character(name="avg_4046_ebnhlz_1#3$2", name2="avg_npc_482_1#1$1",focus=1)]
+[name="Ebenholz"]Non è andata così—
+[Character(name="avg_4047_pianst_1#6$1")]
+[name="Czerny"]Kreide, parla tu.
+[Character(name="avg_4046_ebnhlz_1#9$2", name2="avg_npc_482_1#1$1",focus=1)]
+[name="Ebenholz"]…
+[Character(name="avg_4046_ebnhlz_1#9$2", name2="avg_npc_482_1#9$1",focus=2)]
+[name="Kreide"]Mentre venivamo qui, io ed Ebenholz abbiamo incontrato Hibiscus.
+[Character(name="avg_4047_pianst_1#1$1")]
+[name="Czerny"]Hibiscus?
+[Character(name="avg_4046_ebnhlz_1#1$2", name2="avg_npc_482_1#9$1",focus=2)]
+[name="Kreide"]Un gruppo di persone l'aveva circondata, dicevano che è una Sarkaz e che porterà la sventura ad Afterglow.
+[Character(name="avg_4047_pianst_1#6$1")]
+[name="Czerny"]Che assurdità.
+[Character(name="avg_4046_ebnhlz_1#1$2", name2="avg_npc_482_1#7$1",focus=2)]
+[name="Kreide"]Io volevo proteggerla, e così… il violoncello è stato colpito da un incantesimo.
+[Character(name="avg_4047_pianst_1#6$1")]
+[name="Czerny"]Usare le Arti in mezzo alla strada… ma che cos'hanno nel cervello quelli lì!
+[Character(name="avg_4047_pianst_1#1$1")]
+[name="Czerny"]E poi tu li hai respinti?
+[Character(name="avg_4046_ebnhlz_1#1$2", name2="avg_npc_482_1#10$1",focus=2)]
+[name="Kreide"]No, è stato Ebenholz a disperdere la folla con le sue Arti e a tirare fuori dai guai me e Hibiscus.
+[Character(name="avg_4047_pianst_1#7$1")]
+[name="Czerny"]Lui? Ti ha tirato fuori dai guai?
+[Character(name="avg_4046_ebnhlz_1#1$2", name2="avg_npc_482_1#10$1",focus=2)]
+[name="Kreide"]Sì.
+[Character(name="avg_4047_pianst_1#2$1")]
+[name="Czerny"]Va bene, ho capito.
+[Character(name="avg_4047_pianst_1#5$1")]
+[name="Czerny"]Questo violoncello rotto… Sigh, di violoncelli decenti avevo solo questo.
+[Character(name="avg_4046_ebnhlz_1#1$2", name2="avg_npc_482_1#7$1",focus=2)]
+[name="Kreide"]Mi dispiace…
+[Character(name="avg_4047_pianst_1#5$1")]
+[name="Czerny"]Non scusarti, non è colpa tua. Anzi, semmai dovrei essere io a scusarmi con te a nome di Afterglow, per quegli idioti.
+[Character(name="avg_4047_pianst_1#1$1")]
+[name="Czerny"]Comunque, intanto lascia qui il violoncello: vedo se trovo qualcos'altro che tu possa usare.
+[Dialog]
+[character]
+[delay(time=2)]
+[playsound(key="$d_gen_walk_n")]
+[Character(name="avg_4047_pianst_1#5$1",fadetime=1.5)]
+[delay(time=2)]
+[name="Czerny"]È rimasto solo questo, di serie.
+[Character(name="avg_4047_pianst_1#1$1")]
+[name="Czerny"]Per ora ti arrangi con questo. Sentiamo i frutti delle vostre prove.
+[Character(name="avg_4047_pianst_1#1$1")]
+[name="Czerny"]Cominciate!
+[musicvolume(volume=0.2, fadetime=1)]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[musicvolume(volume=0.4, fadetime=1)]
+[Character(name="avg_4047_pianst_1#2$1")]
+[name="Czerny"]…
+[Character(name="avg_4046_ebnhlz_1#1$2", name2="avg_npc_482_1#1$1",focus=1)]
+[name="Ebenholz"]Signor Czerny, lei… che ne pensa?
+[Character(name="avg_4047_pianst_1#2$1")]
+[name="Czerny"]…
+[Character(name="avg_4047_pianst_1#1$1")]
+[name="Czerny"]Qualche progresso c'è.
+[Character(name="avg_4047_pianst_1#1$1")]
+[name="Czerny"]E per voi è un brano nuovo, provato per un giorno solo: non dovrei pretendere troppo.
+[Character(name="avg_4047_pianst_1#2$1")]
+[name="Czerny"]Ma dei problemi di prima non ne avete risolto quasi nessuno.
+[Character(name="avg_4046_ebnhlz_1#8$2", name2="avg_npc_482_1#1$1",focus=1)]
+[name="Ebenholz"]Quasi nessuno? Come sarebbe—
+[dialog]
+[Character(name="avg_4046_ebnhlz_1#8$2", name2="avg_npc_482_1#1$1")]
+[characteraction(name="right", type="move", xpos=-100, fadetime=0.5,block=true)]
+[delay(time=0.51)]
+[CameraShake(duration=0.2, xstrength=5, ystrength=5, vibrato=20, randomness=70, fadeout=true, block=false)]
+[delay(time=0.51)]
+[Character(name="avg_4046_ebnhlz_1#8$2", name2="avg_npc_482_1#1$1",focus=1)]
+[name="Ebenholz"]…
+[Character(name="avg_4047_pianst_1#1$1")]
+[name="Czerny"]Ebenholz, adesso reagisci molto più in fretta, ma nei tuoi passaggi ti lasci ancora trascinare, come se dovessi metterti in mostra, e alla fine tocca sempre a Kreide venirti dietro.
+[Character(name="avg_4047_pianst_1#1$1")]
+[name="Czerny"]Non conosci nemmeno bene il brano: cosa vuoi metterti in mostra?
+[Character(name="avg_4046_ebnhlz_1#8$2", name2="avg_npc_482_1#1$1",focus=1)]
+[name="Ebenholz"]…
+[Character(name="avg_4047_pianst_1#1$1")]
+[name="Czerny"]E quegli abbellimenti: li hai fatti tutti, d'accordo, ma ti si sballa il respiro. Che senso ha?
+[Character(name="avg_4047_pianst_1#1$1")]
+[name="Czerny"]Kreide, invece, è più solido: anche per lui il problema principale è la sicurezza, ma con un altro po' di pratica dovrebbe migliorare parecchio.
+[Character(name="avg_4047_pianst_1#1$1")]
+[name="Czerny"]Ma “Morgen und Abend” resta comunque un duetto: uno dei due non può stare sempre dietro all'altro.
+[Character(name="avg_4047_pianst_1#1$1")]
+[name="Czerny"]A essere sincero, avrei proprio voglia di togliere “Morgen und Abend”.
+[Character(name="avg_4046_ebnhlz_1#1$2", name2="avg_npc_482_1#1$1",focus=2)]
+[name="Kreide"]Signor Czerny…
+[Character(name="avg_4047_pianst_1#1$1")]
+[name="Czerny"]Parla pure.
+[Character(name="avg_4046_ebnhlz_1#1$2", name2="avg_npc_482_1#1$1",focus=2)]
+[name="Kreide"]Potremmo provare così: Ebenholz riprova con il suo accompagnamento al pianoforte?
+[Character(name="avg_4047_pianst_1#7$1")]
+[name="Czerny"]Ne sei sicuro?
+[Character(name="avg_4047_pianst_1#1$1")]
+[name="Czerny"]Io non gli starò dietro come fai tu: se fa una figuraccia, non prendertela con me.
+[Character(name="avg_4046_ebnhlz_1#1$2", name2="avg_npc_482_1#1$1",focus=2)]
+[name="Kreide"]Va bene lo stesso.
+[Character(name="avg_4046_ebnhlz_1#1$2", name2="avg_npc_482_1#1$1",focus=1)]
+[name="Ebenholz"]…
+[dialog]
+[Character(name="avg_4046_ebnhlz_1#1$2", name2="avg_npc_482_1#1$1")]
+[characteraction(name="right", type="move", xpos=-100, fadetime=0.5,block=true)]
+[delay(time=0.51)]
+[CameraShake(duration=0.2, xstrength=5, ystrength=5, vibrato=20, randomness=70, fadeout=true, block=false)]
+[delay(time=0.51)]
+[Character(name="avg_4046_ebnhlz_1#1$2", name2="avg_npc_482_1#1$1",focus=2)]
+[name="Kreide"](Sottovoce) Forza, è il momento di giocarsi tutto.
+[Character(name="avg_4046_ebnhlz_1#1$2", name2="avg_npc_482_1#1$1",focus=1)]
+[name="Ebenholz"](Annuisce)
+[Character(name="avg_4047_pianst_1#1$1")]
+[name="Czerny"]Sei pronto?
+[Character(name="avg_4046_ebnhlz_1#2$2", name2="avg_npc_482_1#1$1",focus=1)]
+[name="Ebenholz"](Fa un respiro profondo)
+[Character(name="avg_4046_ebnhlz_1#1$2", name2="avg_npc_482_1#1$1",focus=1)]
+[name="Ebenholz"]Andiamo.
+[musicvolume(volume=0.2, fadetime=1)]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[musicvolume(volume=0.4, fadetime=1)]
+[Character(name="avg_4046_ebnhlz_1#8$2")]
+[name="Ebenholz"]…Allora, che ne dice?
+[Character(name="avg_npc_482_1#3$1")]
+[name="Kreide"]Signor Czerny?
+[Character(name="avg_4047_pianst_1#6$1")]
+[musicvolume(volume=0, fadetime=1)]
+[name="Czerny"]Quella smania di metterti in mostra non è cambiata per niente. Che cos'è per te il flauto? Uno strumento per esibire il tuo virtuosismo?
+[Character(name="avg_4046_ebnhlz_1#8$2")]
+[name="Ebenholz"]…
+[dialog]
+[Character(name="avg_4047_pianst_1#1$1")]
+[delay(time=1)]
+[Character(name="avg_4047_pianst_1#2$1")]
+[name="Czerny"]Però.
+[Character(name="avg_4047_pianst_1#1$1")]
+[name="Czerny"]Non avevo la minima intenzione di seguire il tuo tempo, eppure la tua parte l'hai portata a termine con una certa stabilità.
+[Character(name="avg_4047_pianst_1#1$1")]
+[name="Czerny"]Ora mi è chiaro: Kreide ti viene dietro, è vero, ma asseconda le tue abitudini, non le tue lacune.
+[Character(name="avg_4047_pianst_1#1$1")]
+[name="Czerny"]C'è ancora un mucchio di cose da migliorare, ma lo standard minimo l'hai raggiunto, per un pelo.
+[Character(name="avg_npc_482_1#3$1")]
+[name="Kreide"]Quindi…?
+[Character(name="avg_4047_pianst_1#1$1")]
+[name="Czerny"]Promossi.
+[musicvolume(volume=0.4, fadetime=1)]
+[Character(name="avg_npc_482_1#11$1")]
+[name="Kreide"]Evviva!
+[Character(name="avg_4046_ebnhlz_1#12$2")]
+[name="Ebenholz"](Tira un lungo sospiro di sollievo)
+[Character(name="avg_4047_pianst_1#6$1")]
+[name="Czerny"]Ve lo dico subito chiaro e tondo: oggi ho abbassato il mio standard al minimo.
+[Character(name="avg_4047_pianst_1#1$1")]
+[name="Czerny"]Verrò a sentire i vostri progressi quando mi pare: se prima del concerto sarete ancora a questo livello, non vi farò salire sul palco lo stesso. Chiaro?
+[Character(name="avg_npc_482_1#10$1")]
+[name="Kreide"]Stia tranquillo!
+[Character(name="avg_4047_pianst_1#1$1")]
+[name="Czerny"]E poi, Kreide, quello che usi ora è un violoncello di serie, va bene solo per le emergenze: vi consiglio comunque di cambiarlo.
+[Character(name="avg_npc_482_1#7$1")]
+[name="Kreide"]Ma quello che mi aveva regalato lei ormai…
+[Character(name="avg_4046_ebnhlz_1#11$2")]
+[name="Ebenholz"]Non importa, ci penso io.
+[Character(name="avg_4047_pianst_1#1$1")]
+[name="Czerny"]Oh?
+[Character(name="avg_4046_ebnhlz_1#11$2")]
+[name="Ebenholz"]Domani andiamo insieme a comprare un violoncello, e ti sceglierò il migliore.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[Background(image="28_g2_slumstreets",screenadapt="coverall")]
+[Delay(time=1)]
+[playMusic(intro="$darkalley_intro", key="$darkalley_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]
+[Character(name="avg_npc_497_1#1$1", name2="avg_npc_488_1#1$1",fadetime=0.7)]
+[delay(time=1.5)]
+[Character(name="avg_npc_497_1#1$1", name2="avg_npc_488_1#1$1",focus=1)]
+[name="Infetto credulone"]Cosa?
+[Character(name="avg_npc_497_1#1$1", name2="avg_npc_488_1#1$1",focus=2)]
+[name="Infetto sospetto"] Ti dico che è quella Maestà, la profezia di quella Maestà!
+[Character(name="avg_npc_497_1#1$1", name2="avg_npc_488_1#1$1",focus=1)]
+[name="Infetto credulone"]Accidenti! Parliamone camminando, raccontamela meglio…
+[Dialog]
+[playsound(key="$d_gen_walk_n")]
+[character(fadetime=1.5)]
+[delay(time=2)]
+[Dialog]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=2)]
+[Character]
+[Image]

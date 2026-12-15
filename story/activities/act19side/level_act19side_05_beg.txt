@@ -1,0 +1,479 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[character(fadetime=0)]
+[Background(image="29_g8_alley_n",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[PlayMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.8, crossfade=1, delay=0.5)]
+[delay(time=1)]
+[dialog]
+[character]
+[PlaySound(key="$d_avg_clothmovement", volume=1)]
+[character(name="avg_npc_532_1#1$1")]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Saria"]…Muelsyse.
+[character]
+[name="Muelsyse"]Ugh… mmh…
+[character(name="avg_npc_532_1#7$1")]
+[name="Saria"]Non mi aspettavo di trovarti qui.
+[name="Saria"]Scusa.
+[character]
+[name="Muelsyse"]Scu… sa?
+[character(name="avg_npc_532_1#7$1")]
+[name="Saria"]Se il Dottore non mi avesse avvertita, per poco non ti avrei uccisa con le mie mani.
+[character(name="avg_npc_521_1#1$1")]
+[name="Mechanist"]È questo che voleva vedere il nemico? Che diventassi l'assassina di una tua ex collega?
+[character(name="avg_npc_532_1#9$1")]
+[name="Saria"]Non è detto.
+[name="Saria"]Se sono riuscita a fermarmi in tempo, non è stato solo per l'avvertimento del Dottore, ma anche per quella sua frase.
+[name="Saria"]“Non avere fretta di diventare nemica di nessuno”: ci stava annunciando apposta la comparsa di Muelsyse.
+[dialog]
+[character]
+[Decision(options="Questo spiega i punti strani del suo comportamento di prima.;Voleva guidarci fino a Muelsyse.",values="1;2")]
+[Predicate(references="1;2")]
+[character(name="avg_npc_521_1#1$1")]
+[name="Mechanist"]Vuoi dire che ci ha rimandato indietro Muelsyse di proposito?
+[character(name="avg_npc_521_1#1$1")]
+[name="Mechanist"]Ma la situazione di poco fa era pericolosissima, chi poteva garantire che Muelsyse non morisse per mano nostra…
+[character(name="avg_npc_521_1#1$1")]
+[name="Mechanist"]Ho capito: non le importa se Muelsyse vive o muore.
+[dialog]
+[Decision(options="Per lei era un test.;Vuole che Saria acceleri i tempi.",values="1;2")]
+[Predicate(references="1")]
+[character(name="avg_npc_532_1#1$1")]
+[name="Saria"]…Un test sulla tecnologia delle armature potenziate, e un test sulle reazioni mie e di Rhodes Island.
+[character(name="avg_npc_532_1#3$1")]
+[name="Saria"]Ogni parola che ha detto al bar era un modo per sondarmi.
+[Predicate(references="2")]
+[character(name="avg_npc_532_1#9$1")]
+[name="Saria"]Continua a guidarci nella direzione che le fa comodo.
+[Predicate(references="1;2")]
+[character]
+[name="Muelsyse"]Ugh, ugh…!
+[character(name="avg_npc_532_1#5$1")]
+[name="Saria"]Muelsyse, ti senti meglio?
+[character(name="avg_npc_532_1#6$1")]
+[name="Saria"]Ti hanno iniettato un sedativo diverse ore fa; quando eri dentro l'armatura potenziata avevi già quasi ripreso conoscenza.
+[name="Saria"]Le vertigini e l'intorpidimento che senti adesso sono soprattutto i postumi della mancanza di ossigeno e del terrore.
+[name="Saria"]Ti ho già fatto un primo intervento d'emergenza, ma per riprenderti del tutto ci vorrà circa mezz'ora.
+[character]
+[name="Muelsyse"]Fer… fer…
+[character(name="avg_npc_532_1#6$1")]
+[name="Saria"]Fermare?
+[character(name="avg_npc_532_1#6$1")]
+[name="Saria"]Fermare… chi?
+[name="Saria"]Vuoi che fermiamo chi ti ha chiusa nell'armatura potenziata?
+[name="Saria"]È stata quella Liberi?
+[character]
+[name="Muelsyse"]No…
+Per l'agitazione, sulla fronte e sul dorso delle mani di Muelsyse spuntano minuscole gocce di sudore.
+[PlaySound(key="$d_avg_clothmovement", volume=1)]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=40, fadeout=true, block=false)]
+All'improvviso ti afferra la mano e, mentre lo fa, le gocce d'acqua si sollevano tutte insieme e si schiantano con forza sui tuoi abiti.
+L'acqua si spande rapidamente sul tessuto scuro e compone un messaggio.
+Non è il nome di quella Liberi, e nemmeno quello di Ferdinand, ma…
+[character(name="avg_npc_532_1#1$1")]
+[name="Saria"]…359.
+[character(name="avg_npc_532_1#9$1")]
+[name="Saria"]Base 359.
+[Dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[character(fadetime=0)]
+[Background(image="29_g9_headquarter",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[PlayMusic(intro="$plot_intro", key="$plot_loop", volume=0.8, crossfade=1, delay=0.5)]
+[PlaySound(key="$d_gen_walk_n", volume=0.5)]
+[delay(time=1)]
+[character(name="avg_npc_522_1#1$1")]
+[name="Ferdinand"]Vieni di rado qui.
+[character]
+[dialog]
+[character(name="avg_npc_536_1#3$1",fadetime=1)]
+[delay(time=1)]
+[name="Ho'olheyak"]Be', mi hai pur sempre dato un badge da collaboratrice temporanea.
+[character(name="avg_npc_536_1#8$1")]
+[name="Ho'olheyak"]“Consulente di filologia”: un'azienda tecnologica come la Rhine ha davvero bisogno di una consulente del genere?
+[character(name="avg_npc_536_1#3$1")]
+[name="Ho'olheyak"]Sei di ottimo umore: vuol dire che l'esperimento procede bene?
+[character(name="avg_npc_522_1#1$1")]
+[name="Ferdinand"]Non parliamo di esperimenti.
+[character(name="avg_npc_522_1#1$1")]
+[name="Ferdinand"]Dieci minuti. Uno come me, in un'intera giornata, ha solo dieci minuti tutti per sé.
+[character(name="avg_npc_522_1#1$1")]
+[name="Ferdinand"]Potrei passarli in videochiamata con i bambini, o approfittarne per cenare con Elena e gli altri.
+[character(name="avg_npc_522_1#1$1")]
+[name="Ferdinand"]Ma preferisco non fare niente, e restare qui in piedi a guardare tutto questo.
+[character(name="avg_npc_536_1#3$1")]
+[name="Ho'olheyak"]Là fuori ci sono solo strade.
+[character(name="avg_npc_522_1#2$1")]
+[name="Ferdinand"]Già, ed è tutto.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[character(fadetime=0)]
+[Background(image="29_g7_mainstreet_n",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="char_empty")]
+[characteraction(name="middle", type="move",xpos=200, fadetime=0,block=true)]
+[Character(name="avg_npc_523_1#1$1",fadetime=0.5)]
+[characteraction(name="middle", type="move",xpos=-400, fadetime=10,block=true)]
+[PlaySound(key="$d_gen_walk_n", volume=0.3)]
+[delay(time=1)]
+[character(fadetime=0.5)]
+[delay(time=1)]
+[Character(name="char_empty")]
+[characteraction(name="middle", type="move",xpos=-200, fadetime=0,block=true)]
+[delay(time=1)]
+[Character(name="avg_npc_524_1#1$1",fadetime=0.5)]
+[characteraction(name="middle", type="move",xpos=400, fadetime=10,block=true)]
+[PlaySound(key="$d_gen_walk_n", volume=0.3)]
+[delay(time=1)]
+[character(fadetime=0.5)]
+[delay(time=2)]
+[character]
+[name="Ferdinand"]Dopo una giornata intera di lavoro come questa, saranno sicuramente sfiniti. Perché allora sui loro volti non si vede lo sconforto, e il loro passo è ancora leggero?
+[name="Ferdinand"]Per via dell'“occasione”.
+[name="Ferdinand"]Credono che la loro fatica possa dare a tutta la famiglia l'occasione di una vita migliore.
+[name="Ho'olheyak"]…Proprio come i pionieri fuori città.
+[name="Ferdinand"]Certo, proprio come i pionieri.
+[name="Ferdinand"]Trimounts, la città delle tre bestie da soma.
+[name="Ferdinand"]Un tempo c'erano soltanto tre bestie da soma, con sette pionieri al seguito, a costruire su questa terra il primo, rudimentale insediamento.
+[name="Ferdinand"]E oggi? Guarda le strade sotto di noi.
+[name="Ferdinand"]Qui si riuniscono i pionieri più pieni di vita e i loro discendenti. Nessun paese ha lo spirito d'iniziativa di Columbia.
+[name="Ferdinand"]La prosperità di Columbia dà fiducia alla gente, e la gente, avanzando senza sosta giorno dopo giorno, dà a sua volta vita a Columbia.
+[name="Ferdinand"]Finché Columbia continua ad avanzare a tutta velocità, anche la vita di ogni persona di questa terra va avanti.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[character(fadetime=0)]
+[Background(image="29_g9_headquarter",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[character(name="avg_npc_522_1#2$1")]
+[name="Ferdinand"]So bene come mi considerate. Tu, Kristen, Saria… mi chiamate tutti “opportunista”.
+[character(name="avg_npc_536_1#3$1")]
+[name="Ho'olheyak"]Chi sa cogliere le occasioni è sempre una persona intelligente.
+[character(name="avg_npc_522_1#1$1")]
+[name="Ferdinand"]Grazie.
+[character(name="avg_npc_522_1#1$1")]
+[name="Ferdinand"]Non lo nego: mi piace stare qui, in questa posizione più alta, e non là sotto.
+[character(name="avg_npc_522_1#1$1")]
+[name="Ferdinand"]Ma le occasioni che ho avuto le merito.
+[character(name="avg_npc_522_1#1$1")]
+[name="Ferdinand"]I miei progetti producono ricchezza, la ricchezza spinge il progetto successivo, e così la tecnologia continua a progredire—
+[character(name="avg_npc_522_1#1$1")]
+[name="Ferdinand"]Staremo davanti a tutti gli altri paesi e guideremo l'intera Terra verso una nuova era.
+[character(name="avg_npc_522_1#1$1")]
+[name="Ferdinand"]A quel punto, i posteri erigeranno monumenti immortali, e sopra ci saranno incisi i nostri nomi.
+[character(name="avg_npc_536_1#3$1")]
+[name="Ho'olheyak"]I nostri?
+[character(name="avg_npc_522_1#1$1")]
+[name="Ferdinand"]La vittoria appartiene a ogni pioniere.
+[character(name="avg_npc_522_1#1$1")]
+[name="Ferdinand"]—
+[character(name="avg_npc_522_1#1$1")]
+[name="Ferdinand"]I dieci minuti stanno per scadere.
+[character(name="avg_npc_536_1#1$1")]
+[name="Ho'olheyak"]Non mi hai lasciato nemmeno il tempo di parlare.
+[character(name="avg_npc_522_1#1$1")]
+[name="Ferdinand"]Ho'olheyak, so cosa sei venuta a dirmi.
+[character(name="avg_npc_536_1#3$1")]
+[name="Ho'olheyak"]Mh?
+[character(name="avg_npc_522_1#1$1")]
+[name="Ferdinand"]Ti perdono.
+[character(name="avg_npc_536_1#3$1")]
+[name="Ho'olheyak"]…
+[character(name="avg_npc_522_1#1$1")]
+[name="Ferdinand"]Kristen, Muelsyse, Saria, Parvis… e tu. Non ho tempo da perdere a indovinare i vostri piccoli calcoli personali.
+[character(name="avg_npc_522_1#1$1")]
+[name="Ferdinand"]L'esperimento di Dorothy è a un passo dal successo—
+[character(name="avg_npc_522_1#1$1")]
+[name="Ferdinand"]Voglio soltanto quel risultato finale.
+[Dialog]
+[stopmusic(fadetime=3)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=3, block=true)]
+[character(fadetime=0)]
+[Background(image="29_g5_laboratory",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[PlayMusic(intro="$nervous_intro", key="$nervous_loop", volume=0.8, crossfade=1, delay=0.5)]
+[character(name="avg_135_halo_1#12$1")]
+[name="Elena"]S-Sonny…
+[name="Elena"]Dorothy l'ha detto, qui non c'è pericolo… perché avete tirato fuori tutti le balestre?
+[character(name="avg_npc_535_1#1$1")]
+[name="Sonny"]Non c'è pericolo?
+[character(name="avg_npc_535_1#11$1")]
+[name="Sonny"]Dottoressa Urbica, si sbaglia.
+[character(name="avg_npc_535_1#11$1")]
+[name="Sonny"]Il pericolo più grande ce l'abbiamo proprio davanti.
+[character(name="avg_135_halo_1#11$1")]
+[name="Elena"]Intendi… Dorothy?
+[character(name="avg_135_halo_1#11$1")]
+[name="Elena"]E io che pensavo fossi disposto ad ascoltare le nostre spiegazioni…
+[character(name="avg_npc_535_1#11$1")]
+[name="Sonny"]…Mi dispiace.
+[character(name="avg_npc_535_1#11$1")]
+[name="Sonny"]Per favore, si sposti, lei e le due dottoresse. Il nostro obiettivo non siete mai state voi.
+[character(name="avg_135_halo_1#11$1")]
+[name="Elena"]Ma…
+[character(name="avg_135_halo_1#11$1",name2="avg_108_silent_1#7$1",focus=2)]
+[name="Silence"]Elena, siamo cadute nel tranello del nostro caro capo dei pionieri.
+[name="Silence"]L'attacco contro Joyce che è stato sventato poco fa era solo una messinscena studiata.
+[name="Silence"]Ci ha mostrato, una dopo l'altra, la sua rabbia, la sua esitazione e il suo limite invalicabile, solo per nascondere una cosa—
+[name="Silence"]Dall'inizio alla fine, era pronto a commettere davvero un crimine.
+[character(name="avg_npc_535_1#11$1")]
+[name="Sonny"]…
+[character(name="avg_npc_535_1#11$1")]
+[name="Sonny"]Non avevo previsto che Myers avrebbe agito. Per conquistare la vostra fiducia… soprattutto quella della dottoressa Urbica, avevo dato a Sam la parte di quello più esaltato.
+[character(name="avg_npc_535_1#11$1")]
+[name="Sonny"]Lasciamo stare, non ha importanza.
+[character(name="avg_npc_535_1#11$1")]
+[name="Sonny"]Siamo arrivati qui come volevamo, e abbiamo trovato l'origine del problema—
+[character(name="avg_4048_doroth_1#1$1")]
+[name="Dorothy"]…Io?
+[character(name="avg_4048_doroth_1#1$1")]
+[name="Dorothy"]Sonny, hai organizzato quel rapimento e sei arrivato fin qui… per uccidermi?
+[character(name="avg_4048_doroth_1#5$1")]
+[name="Dorothy"]Posso chiederti… perché?
+È ancora quella voce, così dolce da insinuarsi nel cuore più duro.
+E quegli occhi lucidi, appena spalancati.
+Così innocenti, così stupiti, perfino con un'ombra di dolore.
+Come se a dover essere accusati fossero loro, costretti a prendere le armi per difendersi.
+[character(name="avg_npc_535_1#7$1")]
+[name="Sonny"]Perché… mi chiedi perché?
+[character(name="avg_npc_535_1#11$1")]
+[name="Sonny"]Perché ho visto tutto.
+[character(name="avg_npc_535_1#11$1")]
+[name="Sonny"]I mostri che hai creato ci hanno dato la caccia per tutta la strada, e tu nutri quei mostri con il sangue dei miei compagni…
+[character(name="avg_npc_535_1#11$1")]
+[name="Sonny"]Tu… perfida…
+[character(name="avg_135_halo_1#6$1")]
+[name="Elena"]Non esiste nessun mostro!
+[character(name="avg_135_halo_1#9$1")]
+[name="Elena"]Sono solo sottoprodotti dell'esperimento, fatti di una sostanza speciale sensibile ai segnali nervosi…
+[character(name="avg_108_silent_1#3$1")]
+[name="Silence"]…No, Elena, non sono fantasie di Sonny.
+[character(name="avg_108_silent_1#4$1")]
+[name="Silence"]Temo che voglia dire che quelle cose argentee le ha davvero già viste…
+[character(name="avg_108_silent_1#4$1")]
+[name="Silence"]E non solo.
+[character(name="avg_npc_535_1#1$1")]
+[name="Sonny"]…Sì.
+[character(name="avg_npc_535_1#1$1")]
+[name="Sonny"]Tre giorni fa mi sono intrufolato di nascosto nell'area sperimentale… volevo venire da te.
+[character(name="avg_npc_535_1#1$1")]
+[name="Sonny"]Volevo… ehm, allora volevo chiederti se potevo iscrivermi come soggetto sperimentale.
+[character(name="avg_npc_534_1#1$1")]
+[name="Pioniere"]Capo, non eri tu a dire che fare da soggetto sperimentale è troppo rischioso, e che probabilmente queste grandi aziende ci stanno fregando?
+[character(name="avg_npc_535_1#2$1")]
+[name="Sonny"]Rischioso… ah… ah ah ah!
+[character(name="avg_npc_535_1#9$1")]
+[name="Sonny"]Scusa, Sam. Sono un bastardo che predica bene e razzola male…
+[character(name="avg_npc_535_1#9$1")]
+[name="Sonny"]Ma volevo rimediare ai miei errori.
+[character(name="avg_npc_535_1#11$1")]
+[name="Sonny"]Ascoltatemi bene, tutti quanti—
+[character(name="avg_npc_535_1#11$1")]
+[name="Sonny"]Quella notte ho visto i mostri argentei prendere forma accanto a lei. Lei gli parlava come se fossero i suoi animaletti.
+[character(name="avg_npc_535_1#11$1")]
+[name="Sonny"]È Dorothy Franks la responsabile di questo disastro.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[character(fadetime=0)]
+[Background(image="29_g3_cottage",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[character(name="avg_1027_greyy2_1#1$2",fadetime=1)]
+[delay(time=1)]
+[name="Greyy"]Signora Mary, le è difficile credere a quello che le ho detto?
+[character(name="avg_npc_527_1#1$1",name2="avg_1027_greyy2_1#1$2",focus=1)]
+[name="Mary"]…Non sono il tipo a cui piacciono i film di fantascienza.
+[character(name="avg_npc_527_1#1$1",name2="avg_1027_greyy2_1#1$2",focus=2)]
+[name="Greyy"]Allora forse potrebbe dare un'occhiata a questa lettera.
+[character(name="avg_npc_527_1#1$1",name2="avg_1027_greyy2_1#1$2",focus=1)]
+[name="Mary"]Una lettera?
+[character(name="avg_npc_527_1#1$1",name2="avg_1027_greyy2_1#1$2",focus=2)]
+[name="Greyy"]Dopo il giro d'ispezione delle linee con me, il signor Sonny me l'ha consegnata: forse aveva previsto che sarebbe finito in pericolo.
+[name="Greyy"]Ha detto: “Se mi succede qualcosa, per favore, dai questa lettera a Mary Banner”.
+[name="Greyy"]Non credo che gli dispiaccia… se lei la legge un po' prima, no?
+[character(name="avg_npc_527_1#1$1",name2="avg_1027_greyy2_1#1$2",focus=1)]
+[name="Mary"]…Dammela.
+[name="Mary"]…
+[character(name="avg_1027_greyy2_1#8$2")]
+[name="Greyy"]Signora, che cosa… c'è scritto?
+[character(name="avg_npc_527_1#5$1")]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Mary"]Dove diavolo si è cacciato quel tizio?!
+[character(name="avg_1027_greyy2_1#5$2")]
+[name="Greyy"]Ehm…
+[character(name="avg_npc_527_1#1$1")]
+[name="Mary"]Greyy, tu non conosci Sonny Romano.
+[character(name="avg_npc_527_1#1$1")]
+[name="Mary"]Dentro di sé è pieno di rancore. Per via di quella maledetta assicurazione…
+[character(name="avg_1027_greyy2_1#5$2")]
+[name="Greyy"]Di nuovo l'assicurazione…
+[character(name="avg_npc_527_1#1$1",name2="avg_1027_greyy2_1#5$2",focus=1)]
+[name="Mary"]Già. In Columbia è una parola incisa nella testa di ogni infetto.
+[name="Mary"]Forse… da fuori, in tanti pensano che Columbia sia già abbastanza clemente con gli infetti.
+[name="Mary"]“Basta pagare l'assicurazione sanitaria per avere garantita una vita normale”: suona perfino giusto, no?
+[name="Mary"]Anche Sonny, quando si è ammalato, mi diceva così.
+[name="Mary"]E com'è andata a finire?
+[character(name="avg_npc_527_1#1$1",name2="avg_1027_greyy2_1#1$2",focus=2)]
+[name="Greyy"]Era una cifra… molto alta?
+[character(name="avg_npc_527_1#1$1",name2="avg_1027_greyy2_1#1$2",focus=1)]
+[name="Mary"]So solo che, anche se facessi la poliziotta per tutta la vita senza mangiare né bere, non potrei permettermela.
+[name="Mary"]Quella roba non serve affatto a garantire la vita degli infetti… I premi altissimi non hanno niente a che vedere con le medicine che ricevono.
+[name="Mary"]È una multa, una regola nascosta, per spingere con le buone o con le cattive gli infetti su una strada già tracciata.
+[name="Mary"]Sonny… quel Romano non ha mai voluto guardare in faccia la realtà.
+[character(name="avg_npc_527_1#5$1",name2="avg_1027_greyy2_1#1$2",focus=1)]
+[name="Mary"]Se nessuno lo ferma, rischia davvero di commettere un crimine imperdonabile.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=3, block=true)]
+[character(fadetime=0)]
+[Background(image="29_g5_laboratory",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[character(name="avg_4048_doroth_1#1$1")]
+[name="Dorothy"]Sonny, quelli che hai visto non sono mostri, e nemmeno animaletti miei.
+[character(name="avg_4048_doroth_1#2$1")]
+[name="Dorothy"]Ma hanno davvero a che fare con il mio esperimento.
+[character(name="avg_npc_535_1#11$1")]
+[name="Sonny"]…Lo ammetti.
+[character(name="avg_4048_doroth_1#5$1")]
+[name="Dorothy"]La verità non vi farebbe alcun bene.
+[character(name="avg_4048_doroth_1#5$1")]
+[name="Dorothy"]Più sapete, più siete in pericolo.
+[character(name="avg_npc_535_1#11$1")]
+[name="Sonny"]…Decidere al posto degli altri: è la cosa che piace di più a voi gente che sta in alto, vero?
+[character(name="avg_4048_doroth_1#4$1")]
+[name="Dorothy"]Perché intanto non mettete giù quelle armi affilate? Gli strumenti sono molto delicati.
+[character(name="avg_4048_doroth_1#4$1")]
+[name="Dorothy"]Oppure, per favore, mirate qui.
+[character(name="avg_4048_doroth_1#2$1")]
+[name="Dorothy"]Io… non mi dispiace.
+[dialog]
+[character]
+[PlaySound(key="$d_gen_walk_n", volume=0.8)]
+[delay(time=1)]
+Fa un passo verso i pionieri, e le balestre quasi la toccano.
+La mano di Sonny trema appena; si costringe a distogliere lo sguardo da quegli occhi gentili.
+Anche questo è un trucco malvagio, un incantesimo per costringerli di nuovo a piegarsi.
+[character(name="avg_4048_doroth_1#2$1",name2="avg_npc_535_1#11$1",focus=2)]
+[name="Sonny"]Non hai paura di morire?
+[character(name="avg_4048_doroth_1#2$1",name2="avg_npc_535_1#11$1",focus=1)]
+[name="Dorothy"]Sì, ho paura.
+[character(name="avg_4048_doroth_1#1$1",name2="avg_npc_535_1#11$1",focus=1)]
+[name="Dorothy"]Ma ho ancora più paura che vi facciate del male da soli.
+[name="Dorothy"]Sonny, tu non sei un assassino, e nemmeno i tuoi compagni. Siete solo gente comune che vuole una vita migliore.
+[character(name="avg_4048_doroth_1#5$1",name2="avg_npc_535_1#11$1",focus=1)]
+[name="Dorothy"]Non avevi pensato anche tu di partecipare al mio esperimento?
+[name="Dorothy"]Sei ancora in tempo. Basta che ti unisca a noi, e avrai ciò che desideri di più.
+[name="Dorothy"]Io non vi dirò mai di no.
+[dialog]
+[character]
+Tende una mano verso i pionieri, come se aspettasse che la stringano.
+Possibile che non capisca che sono venuti a ucciderla?
+Non bisogna guardarla. I suoi occhi, le sue mani: niente di lei va guardato. È tutto troppo morbido.
+Da quando sono stati costretti a vivere nelle terre selvagge, le città e la gente delle città non hanno fatto altro che rispondere con un no gelido.
+Li sta controllando. È così che ha messo sotto controllo quei compagni patetici e deboli di volontà.
+Eppure, l'“occasione”…
+Da quanto tempo non sentivamo pronunciare quella parola?
+[character(name="avg_npc_535_1#11$1")]
+[name="Sonny"]…
+[dialog]
+[stopmusic(fadetime=3)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.1, block=true)]
+[PlaySound(key="$d_avg_arrowshot", volume=1)]
+[PlaySound(key="$e_atk_arrow_h")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=false)]
+[Delay(time=1)]
+[character(name="avg_4048_doroth_1#5$1")]
+[name="Dorothy"]Mh…
+[dialog]
+[character]
+[PlaySound(key="$d_avg_liquidmetal", volume=1)]
+[character(name="avg_npc_533_1#1$1",fadetime=0.51)]
+[delay(time=0.51)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.1, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=false)]
+[PlaySound(key="$swordtsing1", volume=1)]
+[name="Oggetto dalla forma strana"]—
+[character(name="avg_135_halo_1#7$1")]
+[PlayMusic(intro="$exciting_intro", key="$exciting_loop", volume=0.8, crossfade=1, delay=0.5)]
+[name="Elena"]Sono quei costrutti argentei!
+[character(name="avg_135_halo_1#7$1")]
+[name="Elena"]Come hanno fatto a seguirci fin qui? Non li ho visti…
+[character(name="avg_108_silent_1#4$1")]
+[name="Silence"]…Sonny aveva ragione.
+[character(name="avg_108_silent_1#4$1")]
+[name="Silence"]Questo laboratorio è il luogo dove sono nati… E poi, non ti sembra strano?
+[character(name="avg_108_silent_1#4$1")]
+[name="Silence"]Sembra quasi che… stiano proteggendo Dorothy.
+[character(name="avg_4048_doroth_1#5$1")]
+[name="Dorothy"]Fermatevi, non fatevi del male a vicenda…
+[character(name="avg_npc_533_1#1$1")]
+[PlaySound(key="$d_avg_liquidmetal", volume=1)]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Oggetto dalla forma strana"]—!
+[character(name="avg_npc_534_1#1$1")]
+[name="Pioniere"]Arriva!
+[dialog]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.1, block=true)]
+[PlaySound(key="$d_avg_hammer", volume=0.8)]
+[PlaySound(key="$d_sp_ballista",volume=0.3)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=false)]
+[Delay(time=1)]
+[character]
+[character(name="avg_npc_533_1#1$1")]
+[CameraShake(duration=0.1, xstrength=0, ystrength=0, vibrato=0, randomness=0, fadeout=true, block=true)]
+[character(fadetime=1)]
+[PlaySound(key="$bottlebroken", volume=1)]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[Delay(time=1.5)]
+[character(name="avg_npc_533_1#1$1",name2="avg_npc_533_1#1$1",fadetime=1)]
+[PlaySound(key="$d_avg_liquidmetalfly", volume=1)]
+[delay(time=1.5)]
+[character(name="avg_npc_534_1#1$1")]
+[name="Pioniere"]Capo, laggiù ce ne sono altri!
+[character(name="avg_npc_535_1#11$1")]
+[name="Sonny"]Evitateli!
+[character(name="avg_npc_535_1#11$1")]
+[name="Sonny"]Prendete Dorothy Franks… no, prima di tutto attaccate questo laboratorio!
+[character(name="avg_npc_535_1#11$1")]
+[name="Sonny"]Solo distruggendo questo covo del male potremo eliminare quei mostri!
+[dialog]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.1, block=true)]
+[PlaySound(key="$d_avg_arrowshot", volume=1)]
+[PlaySound(key="$e_atk_arrow_h", volume=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=false)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.1, block=true)]
+[PlaySound(key="$d_avg_arrowshot", volume=1)]
+[PlaySound(key="$e_atk_arrow_h", volume=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=false)]
+[delay(time=1)]
+[character]
+[dialog]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.1, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=false)]
+[PlaySound(key="$bottlebroken", volume=1)]
+[PlaySound(key="$d_sp_ballista",volume=0.4)]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[Delay(time=1)]
+[character(name="avg_4048_doroth_1#4$1")]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Dorothy"]No, non potete!
+[character(name="avg_4048_doroth_1#4$1")]
+[name="Dorothy"]Sonny, questa è l'unica cosa che non posso permettere.
+[character(name="avg_4048_doroth_1#4$1")]
+[name="Dorothy"]L'esperimento deve andare avanti—
+[character(name="avg_4048_doroth_1#5$1")]
+[name="Dorothy"]È la promessa che ho fatto a voi… a loro.
+[Dialog]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=2)]
+[Character]
+[Image]
