@@ -1,0 +1,847 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] st01
+[stopmusic]
+[Dialog]
+[playMusic(intro="$drift_intro", key="$drift_loop", volume=0.6)]
+[Delay(time=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=1)]
+[Image(image="26_i07", fadetime=2,xScale=1, yScale=1,x=-150,y=-40)]
+[ImageTween(xScale=1, yScale=1, duration=60,xTo=130, block=false)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=4, block=true)]
+[delay(time=2)]
+[Blocker(a=0.3, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Subtitle(text="L'uomo entra nella stanza. La donna sulla sedia a rotelle non dice una parola.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[delay(time=2)]
+[Blocker(a=0.3, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Subtitle(text="Lui riordina gli appunti e i fogli sparsi sul tavolo.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="Sostituisce i fiori appassiti nel vaso con fiori freschi.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[delay(time=2)]
+[Blocker(a=0.3, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Subtitle(text="Lei legge un libro preso in prestito da poco, come se non vedesse nemmeno l'altra persona.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[delay(time=2)]
+[dialog]
+[Blocker(a=0.3, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Subtitle(text="Silenzio.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="Forse perché ciò che andava detto è stato detto da tempo.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="E per ciò che non va detto non è ancora il momento.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Image(image="26_i07",xScale=0.8, yScale=0.8)]
+[Blocker(a=0.3, r=0, g=0, b=0, fadetime=2, block=true)]
+[Subtitle(text="All'improvviso, l'uomo parla.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[name="Uomo emaciato"]Lei tornerà presto.
+[dialog]
+[delay(time=1)]
+[name="Donna silenziosa"]È la conferenza che i Messaggeri preparano da tanto tempo: certo che tornerà.
+[name="Donna silenziosa"]Quanto pensi di fermarti?
+[dialog]
+[delay(time=2)]
+[name="Uomo emaciato"]Finché non avrò fatto ciò che devo fare.
+[name="Uomo emaciato"]In fondo, qui posso solo traghettare le anime della gente di Laterano.
+[dialog]
+[delay(time=2)]
+[name="Uomo emaciato"]…
+[name="Uomo emaciato"]Devo andare.
+[name="Donna silenziosa"]Da domani, non venire più.
+[dialog]
+[Blocker(a=0.3, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Subtitle(text="L'uomo resta in piedi in silenzio per un momento, poi si volta ed esce dalla stanza.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle]
+[Image(fadetime=2)]
+[Delay(time=4)]
+[Subtitle(text="La donna spinge la sedia a rotelle fino alla finestra.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="La apre e guarda fuori.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="Da questa finestra ha visto innumerevoli giorni e notti della città di Laterano.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="Stanotte Laterano è chiassosa come sempre: la sua gente non sa cosa siano la quiete e la stanchezza.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="E da domani in poi?", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle]
+[Dialog]
+[stopmusic(fadetime=4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=4, block=true)]
+[Character]
+[Delay(time=2)]
+[playMusic(intro="$loneliness_intro", key="$loneliness_loop", volume=0.6)]
+[Background(image="26_g8_laterano_dwelling",screenadapt="showall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[Delay(time=2)]	
+[Character(name="avg_npc_352_1#1$1",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Cecelia"]Mamma, bevi l'acqua calda.
+[Character]
+[name="Madre gravemente malata"]Brava bambina, coff coff… la mamma sta bene.
+[Character(name="avg_npc_352_1#1$1")]
+[name="Cecelia"]Mamma… ti leggo il libro delle favole?
+[Character]
+[name="Madre gravemente malata"]…Cecelia, la mia dolce Cecelia.
+[name="Madre gravemente malata"]La mamma proprio non vorrebbe lasciarti.
+[Character(name="avg_npc_352_1#12$1")]
+[name="Cecelia"]La mamma mi lascia?
+[Character]
+[name="Madre gravemente malata"]No, coff coff… la mamma non ha mai pensato… di lasciarti…
+[name="Madre gravemente malata"]È solo che la mamma deve…
+[Character(name="avg_npc_352_1#12$1")]
+[name="Cecelia"]Dove va la mamma? Posso venire anch'io?
+[Character]
+[name="Madre gravemente malata"]Dove deve andare la mamma, Cecelia non può venire… Lì fa tanto freddo, si è tanto soli, e non c'è niente.
+[Character(name="avg_npc_352_1#10$1")]
+[name="Cecelia"]Io sto con la mamma, le faccio compagnia, così la mamma non è sola.
+[Character]
+[name="Madre gravemente malata"]…Cecelia, perdonami.
+[name="Madre gravemente malata"]Avresti dovuto avere un'infanzia più felice…
+[Character(name="avg_npc_352_1#4$1")]
+[name="Cecelia"]Io sono tanto felice, con la mamma.
+[Character]
+[name="Madre gravemente malata"]…Cecelia, Cecelia, ascolta, ascoltami bene.
+[Character(name="avg_npc_352_1#1$1")]
+[name="Cecelia"]Mamma, sono qui.
+[Character]
+[name="Madre gravemente malata"]Tra poco la mamma non potrà più prendersi cura di te… Verrà qualcuno a prenderti.
+[name="Madre gravemente malata"]Va' con lui, va' con lui da papà.
+[name="Madre gravemente malata"]Papà si prenderà cura di te al posto della mamma, va bene?
+[Character(name="avg_npc_352_1#5$1")]
+[name="Cecelia"]La mamma non viene con me da papà? Anche papà vorrà vedere la mamma, di sicuro…
+[Character]
+[name="Madre gravemente malata"]La mamma… deve fare una cosa importante… per questo non può venire con te.
+[name="Madre gravemente malata"]Quando vedrai papà, digli da parte della mamma che anche a lei manca tanto.
+[name="Madre gravemente malata"]E poi, digli da parte mia… che mi dispiace. Va bene?
+[Character(name="avg_npc_352_1#12$1")]
+[name="Cecelia"]Perché la mamma chiede scusa?
+[Character]
+[name="Madre gravemente malata"]Promettimelo, promettilo alla mamma, Cecelia!
+[Character(name="avg_npc_352_1#7$1")]
+[name="Cecelia"]Va bene, mamma… mamma, non piangere…
+[Character]
+[name="Madre gravemente malata"]Cecelia, mia povera Cecelia… Averti messa al mondo è stata la gioia più grande della mia vita. Ma se fosse la sventura di tutta la tua… bambina mia, amore mio…
+[name="Madre gravemente malata"]Chi ti benedirà? Chi potrà benedirti?
+[name="Madre gravemente malata"]Cecelia, mia Cecelia, nasconditi, non farti trovare…
+[name="Madre gravemente malata"]Scappa… lascia Laterano…
+[Dialog]
+[Character]
+[delay(time=1)]
+La madre stringe la mano della figlia, e nei suoi occhi passano innumerevoli emozioni. Alla fine, tutto scivola via da quello sguardo, senza più forza.
+Quegli occhi si chiudono lentamente.
+[Character(name="avg_npc_352_1#5$1")]
+[name="Cecelia"]Mamma…?
+[Dialog]
+[Character]
+La bambina Sankta non capisce cosa sia successo.
+Si accorge che le mani della madre sono diventate fredde, così le prende e se le stringe al petto, sperando di scaldarle un po'.
+[Dialog]
+[delay(time=2)]
+[playsound(key="$doorknockquite")]
+[stopmusic(fadetime=3)]
+Qualcuno bussa alla porta.
+[name="？？？"]Federico, esecutore dell'Ufficio Notarile di Laterano, in servizio. Aprite, per favore.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=3, block=true)]
+[Character]
+[Background(image="26_g9_laterano_street",screenadapt="showall")]
+[Delay(time=1)]
+[playMusic(intro="$m_dia_street_intro", key="$m_dia_street_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[Character(name="avg_npc_360_1#1$1")]
+[name="Messaggero allegro"]Signore, le pratiche per il suo soggiorno in albergo sono tutte sbrigate.
+[name="Messaggero allegro"]Per il resto della giornata può fare come preferisce: anche un giro per la città non sarebbe una cattiva idea. Durante il viaggio mi è sembrato molto incuriosito.
+[Character(name="avg_npc_177")]
+[name="Magnate columbiano"]Mmm—
+[name="Magnate columbiano"]Gli edifici di Laterano hanno uno stile particolare. 
+[Character(name="avg_npc_360_1#1$1",name2="avg_npc_177",focus=1)]
+[name="Messaggero allegro"]Visto? Il viaggio a Laterano è valso la pena, no?
+[Character(name="avg_npc_360_1#1$1",name2="avg_npc_177",focus=2)]
+[name="Magnate columbiano"]Diciamo di sì.
+[name="Magnate columbiano"]E il programma per i prossimi giorni?
+[Character(name="avg_npc_360_1#1$1",name2="avg_npc_177",focus=1)]
+[name="Messaggero allegro"]L'udienza con Sua Santità il Papa è già fissata. Ora io devo rientrare alla Cattedrale. Domani verrò a prenderla per accompagnarla da Sua Santità.
+[name="Messaggero allegro"]Come le avevo spiegato, durante la conferenza può godersi il soggiorno a Laterano come meglio crede, senza pensare alle spese: la città di Laterano è onorata di ospitare gli illustri ospiti di tutte le nazioni.
+[Character(name="avg_npc_360_1#1$1",name2="avg_npc_177",focus=2)]
+[name="Magnate columbiano"]Gli illustri ospiti di tutte le nazioni… Mah, io non capisco proprio di cosa possano parlare tanti stranieri riuniti qui.
+[name="Magnate columbiano"]Certo, visto che Sua Santità dimostra tanta buona volontà, sarò ben lieto di conoscere gli usi e i costumi del vostro paese.
+[Character(name="avg_npc_360_1#1$1")]
+[name="Messaggero allegro"]Allora, mi permetta di congedarmi. Faccia pure come crede.
+[Dialog]
+[playsound(key="$d_gen_walk_n")]
+[character(fadetime=1.5)]
+[delay(time=2.5)] 
+[Character(name="avg_npc_177")]
+[delay(time=1)]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[characteraction(name="middle", type="move", xpos=300, fadetime=2,block=false)]
+[Character(fadetime=0.5)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="avg_npc_177")]
+[Background(image="26_g10_laterano_roof",screenadapt="showall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Dialog]
+[delay(time=0.7)]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[characteraction(name="middle", type="move", xpos=300, fadetime=2,block=false)]
+[Character(fadetime=0.5)]
+[delay(time=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character]
+[Background(image="26_g11_laterano_alley",screenadapt="showall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="avg_npc_177")]
+[name="Magnate columbiano"]Gli edifici di Laterano sono davvero interessanti… Anche in Columbia si usano colonne di questo ordine, ma i dettagli sembrano un po' diversi…?
+[name="Magnate columbiano"]Mah, visto che ormai sono qui…
+[name="Magnate columbiano"]Mh? Cosa stanno facendo laggiù?
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[character]
+[Character(name="avg_npc_368_1#1$1")]
+[delay(time=0.51)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[name="Cittadino vivace di Laterano"]Montato tutto?
+[Character(name="avg_npc_366_1#1$1")]
+[name="Cittadino posato di Laterano"]Io ho fatto. E tu?
+[Character(name="avg_npc_368_1#1$1")]
+[name="Cittadino vivace di Laterano"]Fatto. Ezell, la zona qui attorno è stata evacuata?
+[dialog]
+[character]
+[Character(name="avg_4036_forcer_1#1$1",fadetime=1)]
+[delay(time=2)]
+[name="Ezell"]I cittadini che potrebbero subire effetti diretti sono stati evacuati, e anche quelli nell'area degli effetti secondari risultano informati.
+[Character(name="avg_npc_368_1#1$1")]
+[name="Cittadino vivace di Laterano"]Allora possiamo cominciare?
+[Character(name="avg_4036_forcer_1#1$1")]
+[name="Ezell"]Mh… Sono le 10:22 del 15 marzo 1099. La demolizione che segue sarà eseguita alla presenza dell'apprendista esecutore Ezell dell'Ufficio Notarile, in qualità di testimone.
+[Character(name="avg_npc_368_1#1$1")]
+[name="Cittadino vivace di Laterano"]Perfetto. Allora: tre—
+[Character]
+[name="Magnate columbiano"](Cosa ci fanno quei tre Sankta attorno a quella colonna?)
+[Character(name="avg_npc_368_1#1$1")]
+[name="Cittadino vivace di Laterano"]Due—
+[dialog]
+[character]
+[Character(name="char_empty",name2="avg_npc_368_1#1$1")]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[Character(name="avg_npc_177",name2="avg_npc_368_1#1$1",fadetime=1)]
+[delay(time=1)]
+[Character(name="avg_npc_177",name2="avg_npc_368_1#1$1",focus=1)]
+[name="Magnate columbiano"]Come mai qui intorno non c'è nessuno a parte voi tre?
+[Character(name="avg_npc_177",name2="avg_npc_368_1#1$1",focus=2)]
+[CameraShake(duration=0.5, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Cittadino vivace di Laterano"]Uno, fuoco!— Ehi, e questo da dove spunta?!
+[Character(name="avg_4036_forcer_1#2$1")]
+[name="Ezell"]?!
+[Dialog]
+[Character]
+[stopmusic(fadetime=2)]
+[CameraShake(duration=1, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_gen_explo_n")]
+[PlaySound(key="$d_sp_ballista")]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=1, block=true)]
+[delay(time=0.51)]
+[CameraShake(duration=2, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_avg_rockfall")]
+[Delay(time=1)]
+[Character(name="avg_npc_177")]
+[name="Magnate columbiano"]Che succede, perché è esploso?! …Cos'è che sta crollando?!
+[name="Magnate columbiano"]Aiuto, aiutoo! Iiih—!
+[Character(name="avg_4036_forcer_1#2$1")]
+[name="Ezell"]!
+[character]
+[dialog]
+[PlaySound(key="$p_skill_blacktimewand_shot", volume=0.9)]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[Blocker(a=0, fadetime=1.5, block=false)]
+[CameraShake(duration=0.5, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[delay(time=1)]
+[Character(name="avg_4036_forcer_1#3$1")]
+[name="Ezell"]Devo salvarlo… mh? La colonna sta crollando più lentamente…
+[Character(name="char_empty",name2="avg_npc_177")]
+[name="Magnate columbiano"]Aiu—
+[Character(name="char_empty",name2="avg_npc_177")]
+[characteraction(name="left", type="move", xpos=-400, power=0, times=1, fadetime=0, block=true)]
+[PlaySound(key="$rungeneral", volume=1)]
+[characteraction(name="left", type="move", xpos=400, power=0, times=1, fadetime=1, block=true)]
+[Character(name="avg_300_phenxi_1#7$1",name2="avg_npc_177",focus=1,fadetime=0.51)]
+[name="？？？"]Sta' zitto.
+[Dialog]
+[characteraction(name="left", type="jump", xpos=100, power=0, times=1, fadetime=0.1, block=true)]
+[CameraShake(duration=0.5, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[PlaySound(key="$fightgeneral",volume=1)] 
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.05, block=true)]
+[characteraction(name="left", type="jump", xpos=-100, power=5, times=1, fadetime=1,block=true)]
+[characteraction(name="right", type="move", xpos=300, power=0, times=1, fadetime=1, block=true)]
+[Character(fadetime=0.5)]
+[dialog]
+[Delay(time=1)]
+[name="Magnate columbiano"]Iiih—
+[dialog]
+[Character]
+[CameraShake(duration=2, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_avg_rockfall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.4, r=1, g=1, b=1, fadetime=1, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[Delay(time=2)]
+[Character(name="avg_300_phenxi_1#6$1",name2="avg_npc_177",focus=2)]
+[name="Magnate columbiano"]Uff… uff…
+[name="Magnate columbiano"]Che… che spavento tremendo, ma che razza di posto è Laterano?! …Grazie di avermi salvato, Liberi.
+[name="Magnate columbiano"]Come ti chiami? Vieni a trovarmi alla sede provvisoria di Columbia, saprò ricompensarti.
+[character]
+[dialog]
+[playsound(key="$d_gen_walk_n")]
+[Character(name="avg_213_mostma_1#5$2",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Mostima"]Si chiama Sentinella del Barlume.
+[Character(name="avg_300_phenxi_1#6$1")]
+[name="Sentinella del Barlume"]…
+[Character(name="avg_npc_177")]
+[name="Magnate columbiano"]Sentinella del Barlume…? Che nomi strani hanno, quelli di Laterano…
+[Character(name="avg_300_phenxi_1#7$1")]
+[name="Sentinella del Barlume"]Non mi chiamo così.
+[Character(name="avg_npc_368_1#1$1")]
+[name="Cittadino vivace di Laterano"]Salve… state bene?!
+[Character(name="avg_npc_366_1#1$1")]
+[name="Cittadino posato di Laterano"]Grazie a tutti e due, altrimenti sarebbe successo un disastro.
+[Character(name="avg_4036_forcer_1#8$1")]
+[name="Ezell"]Grazie del vostro aiuto.
+[Character(name="avg_300_phenxi_1#9$1")]
+[name="La Liberi che non si chiama più Sentinella del Barlume"]Di niente.
+[Character(name="avg_npc_177")]
+[name="Magnate columbiano"]Ma insomma, che diavolo è successo? Un'esplosione in mezzo alla strada, in pieno giorno? Non mi direte che a Laterano si sono infiltrati dei criminali?
+[Character(name="avg_npc_368_1#1$1")]
+[name="Cittadino vivace di Laterano"]Ehm…
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character]
+[Delay(time=0.51)]
+[Background(image="26_g11_laterano_alley",screenadapt="showall")]
+[CameraEffect(effect="Grayscale", amount=0.5, keep=true)]
+[Character(name="avg_npc_368_1#1$1",name2="avg_npc_366_1#1$1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[playMusic(intro="$farce_intro", key="$farce_loop", volume=0.6)]
+[Character(name="avg_npc_368_1#1$1",name2="avg_npc_366_1#1$1",focus=1)]
+[name="Cittadino vivace di Laterano"]Stavo riflettendo su una cosa.
+[Character(name="avg_npc_368_1#1$1",name2="avg_npc_366_1#1$1",focus=2)]
+[name="Cittadino posato di Laterano"]Sentiamo.
+[Character(name="avg_npc_368_1#1$1",name2="avg_npc_366_1#1$1",focus=1)]
+[name="Cittadino vivace di Laterano"]Non trovi che la posizione di questa colonna sia perfetta?
+[Character(name="avg_npc_368_1#1$1",name2="avg_npc_366_1#1$1",focus=2)]
+[name="Cittadino posato di Laterano"]Concordo: incarna alla perfezione l'estetica architettonica di Laterano. E quindi?
+[Character(name="avg_npc_368_1#1$1",name2="avg_npc_366_1#1$1",focus=1)]
+[name="Cittadino vivace di Laterano"]E quindi… non resisto alla voglia di vedere che effetto farebbe farla saltare in aria.
+[Character(name="avg_npc_368_1#1$1",name2="avg_npc_366_1#1$1",focus=2)]
+[name="Cittadino posato di Laterano"]Ah—
+[name="Cittadino posato? di Laterano"]Devo ammetterlo: è un'ottima idea.
+[Character(name="avg_npc_368_1#1$1",name2="avg_npc_366_1#1$1",focus=1)]
+[name="Cittadino vivace di Laterano"]Però quella conferenza non sta per cominciare? Dicono che arriveranno molti ospiti stranieri. Sua Santità non aveva chiesto a tutti di darsi una regolata, per un po'?
+[Character(name="avg_npc_368_1#1$1",name2="avg_npc_366_1#1$1",focus=2)]
+[name="Cittadino posato? di Laterano"]Esatto.
+[name="Cittadino posato?? di Laterano"]Però Sua Santità ha detto “darsi una regolata”, non “non fare niente”.
+[Character(name="avg_npc_368_1#1$1",name2="avg_npc_366_1#1$1",focus=1)]
+[name="Cittadino vivace di Laterano"]Capisco che Sua Santità voglia fare buona impressione sugli ospiti stranieri. Ma, mio caro amico, concorderai con questa mia modesta opinione: una “buona impressione” deve innanzitutto corrispondere alla realtà.
+[Character(name="avg_npc_368_1#1$1",name2="avg_npc_366_1#1$1",focus=2)]
+[name="Cittadino non troppo posato di Laterano"]Amico mio, credo che tu abbia perfettamente ragione.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Delay(time=1)]
+[CameraEffect(effect="Grayscale", fadetime=0, amount=0, block=true)]
+[Background(image="26_g11_laterano_alley",screenadapt="showall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[Character(name="avg_npc_368_1#1$1")]
+[name="Cittadino vivace di Laterano"]E quindi abbiamo presentato una notifica all'Ufficio Notarile, abbiamo chiesto a questo giovane esecutore di fare da testimone, abbiamo fatto evacuare la gente qui intorno…
+[Character(name="avg_npc_368_1#1$1")]
+[name="Cittadino vivace di Laterano"]…e poi abbiamo fatto saltare, come si conviene, questa bellissima colonna…
+[Character(name="avg_npc_366_1#1$1")]
+[name="Cittadino posato di Laterano"]Solo che non pensavamo che lei passasse di qui proprio in quel momento.
+[Character(name="avg_npc_368_1#1$1")]
+[name="Cittadino vivace di Laterano"]Ci scusi, egregio signore, non volevamo farle del male.
+[Character(name="avg_npc_177")]
+[name="Magnate columbiano"]Voi… fate esplodere le cose in mezzo alla strada di una città mobile? E lo notificate al governo… alla presenza di un funzionario pubblico?! Quelli di Laterano… sono davvero così… liberi da ogni freno?
+[Character(name="avg_300_phenxi_1#1$1")]
+[name="La Liberi che non si chiama più Sentinella del Barlume"]Naturalmente a Laterano si rispettano i precetti e le regole.
+[name="La Liberi che non si chiama più Sentinella del Barlume"]Ma entro i limiti dei precetti, se qualcuno a Laterano vuole fare una cosa, la fa. E la città di Laterano rispetta e tutela i diritti di ogni suo cittadino.
+[Character(name="avg_4036_forcer_1#1$1")]
+[name="Ezell"]Non si preoccupi, signore. È solo un'esplosione: qui è normalissimo.
+[Character(name="avg_npc_177")]
+[name="Magnate columbiano"]E se qualcuno si fa male…?
+[Character(name="avg_4036_forcer_1#1$1")]
+[name="Ezell"]Sappiamo dove fermarci… Naturalmente le porgo le mie scuse per questo incidente.
+[Character(name="avg_npc_366_1#1$1")]
+[name="Cittadino posato di Laterano"]Ci scusi davvero, signore.
+[Character(name="avg_npc_368_1#1$1")]
+[name="Cittadino vivace di Laterano"]Forse adesso non riesce ancora a capirlo. Ma mi creda: viva qui per un po', e si innamorerà di questa città.
+[Character(name="avg_npc_177")]
+[name="Magnate columbiano"]Ehm… credo che farò volentieri a meno di capirlo.
+[Character(name="avg_213_mostma_1#12$2")]
+[name="Mostima"]Ecco a lei la gente di Laterano.
+[Character(name="avg_213_mostma_1#5$2")]
+[name="Mostima"]Benvenuto a Laterano, signore.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[Background(image="26_g11_laterano_alley",screenadapt="showall")]
+[Delay(time=1)]
+[playMusic(intro="$ponder_intro", key="$ponder_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]	
+[character]
+[dialog]
+[PlaySound(key="$p_skill_blacktimewand_shot", volume=0.3)]
+[delay(time=1)]
+[PlaySound(key="$d_avg_rockfall",volume=0.3)]
+[Delay(time=2)]
+[Character(name="avg_npc_355_1#1$1",fadetime=1,blockl=true)]
+[delay(time=2)]
+[name="？？？"]Tsk tsk, Mostima non si smentisce mai. Il suo potere rallenta davvero lo scorrere del tempo, o fa solo credere alla gente che rallenti?
+[name="？？？"]Non importa quante volte la veda, mi sembra sempre incredibile.
+[Character(name="avg_npc_355_1#1$1",name2="avg_npc_360_1#1$1",focus=2)]
+[name="Messaggero taciturno"]Oren, che succede laggiù?
+[Character(name="avg_npc_355_1#4$1",name2="avg_npc_360_1#1$1",focus=1)]
+[name="Oren"]Niente, la solita adorabile vita quotidiana di casa mia.
+[name="Oren"]Però mi sono goduto uno spettacolo inaspettato.
+[Character(name="avg_npc_355_1#4$1",name2="avg_npc_360_1#1$1",focus=2)]
+[name="Messaggero taciturno"]Gli altri ci aspettano.
+[Character(name="avg_npc_355_1#1$1",name2="avg_npc_360_1#1$1",focus=1)]
+[name="Oren"]Lo so, andiamo.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[delay(time=0.51)]
+[playsound(key="$d_gen_walk_n")]
+[Background]
+[Image(image="26_i02", fadetime=2,xScale=1, yScale=1,x=0, y=30)]
+[ImageTween(xScaleTo=0.8, yScaleTo=0.8, duration=60,xTo=0, yTo=0,block=false)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]	
+I Messaggeri.
+Uno speciale corpo di messaggeri istituito per volontà dell'attuale Papa.
+In passato, grazie alla posizione al di sopra delle parti e alla neutralità costante di Laterano tra le nazioni del centro del continente,
+nella pratica diplomatica capitava di tanto in tanto che funzionari di Laterano venissero incaricati di trasmettere informazioni importanti su questioni delicate.
+Con l'istituzione dei Messaggeri, l'attuale Papa ha reso queste funzioni stabili e istituzionali. I Messaggeri sono diventati una forza speciale che si muove tra le nazioni.
+Lo scopo dei Messaggeri è favorire la circolazione delle informazioni importanti tra le nazioni, nel pieno rispetto dell'assoluta neutralità di Laterano.
+Nel 1098, tramite i Messaggeri, il Papa rivolge un invito a tutte le nazioni di Terra:
+una conferenza a Laterano, a cui ogni nazione è invitata a mandare i propri emissari per discutere della sicurezza collettiva.
+Nel 1099 l'istituzione dei Messaggeri compie trent'anni.
+Nel marzo dello stesso anno, i Messaggeri sparsi per tutta Terra partono per Laterano insieme agli emissari di molte nazioni.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[Image]
+[Background(image="26_g11_laterano_alley",screenadapt="showall")]
+[Delay(time=1)]
+[playMusic(intro="$m_dia_street_intro", key="$m_dia_street_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]	
+[Character(name="avg_4036_forcer_1#7$1")]
+[name="Ezell"]Quelle due di poco fa… una sembrava proprio una della Guardia, e l'altra… che fosse una Messaggera?
+[Character(name="avg_4036_forcer_1#1$1")]
+[name="Ezell"]Una strana coppia.
+[Character(name="avg_npc_368_1#1$1",name2="avg_4036_forcer_1#1$1",focus=1)]
+[name="Cittadino vivace di Laterano"]Ezell, la testimonianza è finita: resti ancora qui?
+[Character(name="avg_4036_forcer_1#1$1",name2="avg_npc_366_1#1$1",focus=2)]
+[name="Cittadino posato di Laterano"]Tranquillo, come scritto nella domanda, rimetteremo in piedi questa colonna e la riporteremo com'era.
+[Character(name="avg_4036_forcer_1#8$1")]
+[name="Ezell"]Va bene, allora vi lascio al lavoro. Ho ancora un incarico, devo andare.
+[Dialog]
+[stopmusic(fadetime=3)]
+[playsound(key="$d_gen_transmissionget")]
+[Delay(time=0.51)]
+[Character(name="avg_4036_forcer_1#3$1")]
+[name="Ezell"]Oh? La persona di cui devo verificare la registrazione del testamento… è morta?
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Background(image="26_g8_laterano_dwelling",screenadapt="showall")]
+[playMusic(intro="$drift_intro", key="$drift_loop", volume=0.4)]
+[Delay(time=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]	
+[Character(name="char_279_excu_4")]
+[name="Federico"]…
+[Dialog]
+[Character]
+Una tipica abitazione di donna sola, senza traccia di qualcun altro che ci viva.
+Nella camera da letto, il volto della donna è sereno. Nessun segno di avvelenamento, nessun segno di violenza.
+[Dialog]
+[playsound(key="$d_gen_transmissionget")]
+[Delay(time=0.51)]
+[Character(name="char_279_excu_4")]
+[name="Federico"]Sono io, Federico.
+[name="Federico"]Rinvenuto il corpo di una cittadina al numero 7-265 di Via Thervatius, Pagus Stevonus.
+[name="Federico"]Causa del decesso, in prima analisi: morte naturale. Avvisare l'Ecclesia Requietum del pagus, perché venga a prendere in carico la salma.
+[name="Federico"]La prima perquisizione non ha trovato alcun testamento. Avviare un nuovo incarico: accertare l'identità della defunta e cercare il testamento in base ai dati di preregistrazione.
+[name="Federico"]Fine del rapporto.
+[Dialog]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Character]
+[Background(image="bg_black",screenadapt="showall")]
+[Character(name="avg_npc_352_1#7$1")]
+[musicvolume(volume=0,fadetime=60)]
+[Delay(time=0.51)]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=1, block=true)]
+[name="Cecelia"]Mamma…
+[Dialog]
+[Character]
+Non uscire di casa.
+Non farti trovare da nessuno.
+Non avvicinarti mai alle persone in divisa.
+Così diceva la mamma.
+La persona in divisa se n'è andata? È ancora qui?
+Non importa, si fa come sempre: quando arriva qualcuno, Cecelia va a fare il sonnellino sul suo divanetto. Quando si sveglia, può tornare a fare compagnia alla mamma.
+Non agitarti… Cecelia. Perché hai il cuore in gola?
+Perché non riesci a dormire?
+Va tutto bene, va tutto bene… Basta aspettare che quella persona strana se ne vada.
+Poi tornerai dalla mamma, e andrà tutto bene.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=3)]
+[Character]
+[Background(image="26_g2_laterano_cathedralhall",screenadapt="showall")]
+[Delay(time=1)]
+[playsound(key="$d_avg_crwddiscuss_inside",channel="bgs",loop=true, volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[Delay(time=2)]	
+[playMusic(intro="$m_dia_street_intro", key="$m_dia_street_loop", volume=0.4)]
+[delay(time=1)]
+[Character(name="avg_npc_073",name2="avg_npc_165",fadetime=1,block=true)]
+[delay(time=3)]
+[character]
+[Character(name="avg_npc_217",name2="avg_npc_222",fadetime=1,block=true)]
+[delay(time=3)]
+[character]
+[Character(name="avg_npc_263_1#1$1",name2="avg_npc_262_1#2$1",fadetime=1,block=true)]
+[delay(time=3)]
+[StopSound(channel="bgs", fadetime=2)]
+[character]
+[playsound(key="$d_gen_walk_n")]
+[Character(name="avg_npc_355_1#1$1",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Oren"]In Sargon dev'essere andata bene, eh? Vedo che hanno mandato parecchi emissari.
+[Character(name="avg_npc_355_1#1$1",name2="avg_npc_360_1#1$1",focus=2)]
+[name="Messaggero rassegnato"]Lascia perdere. I pascià si sono dati tanto da fare, peccato che ognuno la pensi a modo suo.
+[name="Messaggero rassegnato"]Già ringrazio il cielo che i loro emissari non si siano presi a botte tra loro.
+[Character(name="avg_npc_355_1#1$1",name2="avg_npc_360_1#1$1",focus=1)]
+[name="Oren"]E Kazimierz? Si sono presentati in pompa magna.
+[Character(name="avg_npc_360_1#1$1",name2="avg_npc_355_1#1$1",focus=1)]
+[name="Messaggero pacato"]Gli Adeptus Sprawiedliwi hanno respinto la nostra proposta, ma la Camera di Commercio Generale si è mostrata molto interessata.
+[name="Messaggero pacato"]Un rappresentante è perfino venuto a cercarmi di sua iniziativa.
+[name="Messaggero pacato"]Abbiamo parlato a lungo… Quell'uomo conosce la situazione internazionale non meno di un Messaggero.
+[name="Messaggero pacato"]Se non fosse così impegnato, forse sarebbe venuto di persona.
+[Character(name="avg_npc_355_1#1$1",name2="avg_npc_360_1#1$1",focus=2)]
+[name="Messaggero rassegnato"]Non parliamo solo di noi. E tu, Oren?
+[Character(name="avg_npc_355_1#10$1")]
+[name="Oren"]Oggi la situazione in Victoria è piuttosto complicata, ne avrete sentito parlare anche voi.
+[name="Oren"]Sono in buoni rapporti con il duca di Gododdin, ma lui… più che non voler mandare nessuno, non può.
+[name="Oren"]Basta spostare un tassello perché si muova tutto il resto, più o meno.
+[Character(name="avg_npc_355_1#1$1",name2="avg_npc_360_1#1$1",focus=2)]
+[name="Messaggero rassegnato"]Neanche la Grande Yan ha mandato nessuno, però ha inviato un sacco di doni “in segno di gratitudine verso Sua Santità”… Molto da Grande Yan.
+[Character(name="avg_npc_360_1#1$1",name2="avg_npc_355_1#1$1",focus=1)]
+[name="Messaggero pacato"]Kjerag, invece, che si è fatta notare in questi due anni, ha mandato degli emissari… E sono arrivati anche quelli di tutte le altre nazioni.
+[Character(name="avg_npc_355_1#1$1",name2="avg_npc_360_1#1$1",focus=2)]
+[name="Messaggero rassegnato"]A dire il vero, non pensavo che saremmo arrivati fino a questo punto.
+[Character(name="avg_npc_355_1#1$1",name2="avg_npc_360_1#1$1",focus=1)]
+[name="Oren"]Hai paura?
+[Character(name="avg_npc_355_1#1$1",name2="avg_npc_360_1#1$1",focus=2)]
+[name="Messaggero rassegnato"]Un po'.
+[Character(name="avg_npc_355_1#1$1",name2="avg_npc_360_1#1$1",focus=1)]
+[name="Oren"]Se ricordo bene, non è da molto che fai parte dei Messaggeri.
+[Character(name="avg_npc_355_1#1$1",name2="avg_npc_360_1#1$1",focus=2)]
+[name="Messaggero rassegnato"]Neanche quattro anni, credo.
+[Character(name="avg_npc_355_1#1$1",name2="avg_npc_360_1#1$1",focus=1)]
+[name="Oren"]E i Messaggeri sono in attività da trent'anni.
+[name="Oren"]Che siamo arrivati a questi risultati, cari miei, è solo il giusto frutto dei nostri sforzi.
+[name="Oren"]E poi siamo ancora ben lontani da ciò che ci aspettiamo: quello che vogliamo non dovrebbe essere un “Vertice delle Nazioni” degno di questo nome?
+[name="Oren"]Non degli emissari: nella sala delle udienze della Cattedrale di Laterano dovrebbero presentarsi le persone davvero in grado di cambiare le cose.
+[Character(name="avg_npc_355_1#4$1",name2="avg_npc_360_1#1$1",focus=1)]
+[name="Oren"]Il nervosismo tienilo per quando arriveranno quei pezzi grossi.
+[Character(name="avg_npc_355_1#4$1",name2="avg_npc_360_1#1$1",focus=2)]
+[name="Messaggero rassegnato"]Detta così, non so più se sperare che quel giorno arrivi o no…
+[dialog]
+[Character]
+[Delay(time=0.51)]
+[playsound(key="$d_gen_walk_n")]
+[character(name="avg_npc_361_1#6$1",fadetime=1.5)]
+[delay(time=2)]
+[name="Velliv"]Oren, stai di nuovo facendo il veterano per spaventare i novellini.
+[Character(name="avg_npc_361_1#6$1",name2="avg_npc_355_1#4$1",focus=2)]
+[name="Oren"]Calunnie!
+[Character(name="avg_npc_361_1#5$1",name2="avg_npc_355_1#4$1",focus=1)]
+[name="Velliv"]Anche se quel giorno arrivasse davvero, non ci sarebbe niente di cui agitarsi.
+[name="Velliv"]Ne abbiamo tutto il diritto, no?
+[Character(name="avg_npc_361_1#5$1",name2="avg_npc_355_1#1$1",focus=2)]
+[name="Oren"]Forse.
+[Character(name="avg_npc_361_1#1$1")]
+[name="Velliv"]Allora, i Messaggeri responsabili delle varie regioni sono tutti presenti?
+[Character(name="avg_npc_360_1#1$1")]
+[name="Messaggero rassegnato"]Manca solo Mostima.
+[Character(name="avg_npc_355_1#1$1")]
+[name="Oren"]Mostima? Ah, l'ho vista poco fa.
+[Character(name="avg_npc_361_1#7$1",name2="avg_npc_355_1#1$1",focus=1)]
+[name="Velliv"]Cosa stava facendo?
+[Character(name="avg_npc_361_1#7$1",name2="avg_npc_355_1#4$1",focus=2)]
+[name="Oren"]Si stava godendo l'aria di casa.
+[Character(name="avg_npc_361_1#1$1")]
+[name="Velliv"]Lasciala perdere, tanto non contavamo che venisse.
+[name="Velliv"]Come al solito, mettete il suo rapporto a Sua Santità per ultimo, e siamo a posto.
+[dialog]
+[Character]
+[Delay(time=1)]
+[character(name="avg_npc_358_1#1$1",fadetime=1.5)]
+[Delay(time=2)]
+[stopmusic(fadetime=3)]
+[name="Cavaliere Papale"]Entra Sua Santità.
+[Dialog]
+[Character]
+In un istante, la sala piomba nel silenzio.
+Gli sguardi di tutti i Messaggeri convergono in un unico punto.
+Il maestro, la guida, il padre spirituale di tutta la gente di Laterano—
+[dialog]
+[Character]
+[playsound(key="$d_gen_walk_n")]
+[Character(name="avg_npc_356_1#10$1",fadetime=2)]
+[Delay(time=3)]
+[name="Il Papa"]Buongiorno, figlioli. Avete fatto colazione?
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=4, block=true)]
+[stopmusic(fadetime=3)]
+[Character]
+[Background(image="26_g8_laterano_dwelling",screenadapt="showall")]
+[Delay(time=1)]
+[playMusic(intro="$drift_intro", key="$drift_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[Delay(time=2)]	
+[character(name="avg_npc_369_1#1$1",name2="avg_npc_370_1#1$1",focus=1)]
+[name="Religiosa pia"]Allora?
+[character(name="avg_npc_369_1#1$1",name2="avg_npc_370_1#1$1",focus=2)]
+[name="Religiosa impassibile"]Nessun segno di violenza. Dev'essere stata la malattia di cui soffriva.
+[character(name="avg_npc_369_1#1$1",name2="avg_npc_370_1#1$1",focus=1)]
+[name="Religiosa pia"]Povera anima. Che nell'aldilà non ci siano dolori.
+[character(name="avg_npc_369_1#1$1",name2="avg_npc_370_1#1$1",focus=2)]
+[name="Religiosa impassibile"]Sankta che ti sei spenta, il tuo corpo sarà portato all'Ecclesia Requietum, e lì riposerai in pace.
+[character(name="avg_npc_369_1#1$1",name2="avg_npc_370_1#1$1",focus=1)]
+[name="Religiosa pia"]Questo era appeso alla parete della camera da letto. Prendiamolo, più tardi lo consegneremo a quelli dell'Ufficio Notarile.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=2)]
+[character(name="avg_npc_352_1#9$1",fadetime=1.5)]
+[delay(time=2)]
+[name="Cecelia"]Perché si sono portati via la mamma…?
+[character(name="avg_npc_352_1#7$1")]
+[name="Cecelia"]Io… cosa devo fare…
+[Dialog]
+[Character]
+Cecelia volge lo sguardo verso la porta.
+Non si esce, non ci si fa trovare… altrimenti Cecelia sarà in pericolo.
+Così diceva la mamma.
+…Però la mamma l'hanno portata via. E se adesso fosse in pericolo la mamma?
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=3)]
+[Character]
+[Background(image="26_g1_laterano_cathedralfront",screenadapt="showall")]
+[Delay(time=1)]
+[playMusic(intro="$path_intro", key="$path_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]	
+[Character(name="avg_300_phenxi_1#1$1",name2="avg_213_mostma_1#1$2",focus=2)]
+[name="Mostima"]Fiammetta…
+[Character(name="avg_300_phenxi_1#3$1",name2="avg_213_mostma_1#1$2",focus=1)]
+[name="Fiammetta"]Come mai all'improvviso ti degni di chiamarmi per nome?
+[Character(name="avg_300_phenxi_1#3$1",name2="avg_213_mostma_1#12$2",focus=2)]
+[name="Mostima"]Eh, non ti piace? Preferisci “Sentinella del Barlume”? O ne vuoi uno nuovo?
+[Character(name="avg_300_phenxi_1#6$1",name2="avg_213_mostma_1#12$2",focus=1)]
+[name="Fiammetta"]Chiamami Fiammetta, grazie. Allora, cosa volevi dire?
+[Character(name="avg_300_phenxi_1#6$1",name2="avg_213_mostma_1#9$2",focus=2)]
+[name="Mostima"]Dimmi un po', a quest'ora i miei cari colleghi staranno brontolando su di me nella Cattedrale, no?
+[Character(name="avg_300_phenxi_1#1$1",name2="avg_213_mostma_1#9$2",focus=1)]
+[name="Fiammetta"]Se lo sai, dovresti farti vedere.
+[Character(name="avg_300_phenxi_1#1$1",name2="avg_213_mostma_1#1$2",focus=2)]
+[name="Mostima"]Lascia stare, all'atmosfera della Cattedrale non mi abituerò mai.
+[name="Mostima"]E poi la mia presenza li metterebbe a disagio. A chi piace avere davanti un cartello di pericolo che cammina?
+[Character(name="avg_300_phenxi_1#3$1",name2="avg_213_mostma_1#1$2",focus=1)]
+[name="Fiammetta"]Da quando ti importa se gli altri sono a disagio?
+[Character(name="avg_300_phenxi_1#3$1",name2="avg_213_mostma_1#2$2",focus=2)]
+[name="Mostima"]Non mi annoio al punto di andarmele a cercare.
+[Character(name="avg_300_phenxi_1#9$1",name2="avg_213_mostma_1#2$2",focus=1)]
+[name="Fiammetta"]Non ne sarei così sicura. Però ti stai godendo il ritorno a Laterano più di quanto pensassi.
+[Character(name="avg_300_phenxi_1#9$1",name2="avg_213_mostma_1#1$2",focus=2)]
+[name="Mostima"]Dici?
+[Character(name="avg_300_phenxi_1#9$1",name2="avg_213_mostma_1#1$2",focus=1)]
+[name="Fiammetta"]“Benvenuto a Laterano.”
+[Character(name="avg_300_phenxi_1#9$1",name2="avg_213_mostma_1#5$2",focus=2)]
+[name="Mostima"]Ah, forse è il ritorno a casa dopo tanto tempo a mettermi il cuore in festa.
+[Character(name="avg_300_phenxi_1#9$1",name2="avg_213_mostma_1#5$2",focus=1)]
+[name="Fiammetta"]Ma piantala.
+[Character(name="avg_300_phenxi_1#9$1",name2="avg_213_mostma_1#7$2",focus=2)]
+[name="Mostima"]Ahah, va bene, andiamo.
+[Character(name="avg_300_phenxi_1#1$1",name2="avg_213_mostma_1#7$2",focus=1)]
+[name="Fiammetta"]Dove? 
+[Character(name="avg_300_phenxi_1#1$1",name2="avg_213_mostma_1#1$2",focus=2)]
+[name="Mostima"]Da lei, ovviamente.
+[Dialog]
+[playsound(key="$d_gen_walk_n")]
+[Character(name="avg_300_phenxi_1#1$1",name2="avg_213_mostma_1#1$2")]
+[characteraction(name="right", type="move", xpos=70, power=0, times=1, fadetime=2, block=true)]
+[Delay(time=2)]
+[Character(name="avg_213_mostma_1#9$2")]
+[name="Mostima"]…Ah, che l'abbiano trasferita in un altro ospedale?
+[Character(name="avg_300_phenxi_1#4$1",name2="avg_213_mostma_1#9$2",focus=1)]
+[name="Fiammetta"]…È passata una vita dall'ultima volta che sei tornata.
+[Character(name="avg_300_phenxi_1#9$1",name2="avg_213_mostma_1#9$2",focus=1)]
+[name="Fiammetta"]Seguimi.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Background(image="26_g11_laterano_alley",screenadapt="showall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="avg_4036_forcer_1#7$1")]
+[name="Ezell"]In questo pagus non c'ero mai venuto spesso, la periferia non dev'essere lontana… Ci sono quasi? Via Thervatius 7-265…
+[name="Ezell"]Quello fermo davanti a quella casa… è un carro funebre dell'Ecclesia Requietum?
+[Character(name="avg_4036_forcer_1#1$1")]
+[name="Ezell"]Mi scusi… sorella!
+[character(name="avg_4036_forcer_1#1$1",name2="avg_npc_370_1#1$1",focus=2)]
+[name="Religiosa impassibile"]Calma, giovane esecutore.
+[Character(name="avg_4036_forcer_1#1$1")]
+[name="Ezell"]Avete già finito il sopralluogo?
+[character(name="avg_npc_369_1#1$1",name2="avg_4036_forcer_1#1$1",focus=1)]
+[name="Religiosa pia"]Esatto. Una Sankta che ci ha lasciati per malattia.
+[Character(name="avg_4036_forcer_1#1$1")]
+[name="Ezell"]Posso verificare la salma?
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="avg_4036_forcer_1#1$1")]
+[name="Ezell"]…Verifica completata: la defunta è la titolare dell'abitazione, Feoria La Porta.
+[name="Ezell"]Sorelle, nella descrizione del mio incarico c'è scritto che vicino alla defunta non è stato trovato alcun testamento. Durante il vostro controllo avete per caso trovato qualcosa che gli somigli?
+[character(name="avg_4036_forcer_1#1$1",name2="avg_npc_370_1#1$1",focus=2)]
+[name="Religiosa impassibile"]Nulla. Però questo va consegnato a lei… l'Ufficio Notarile deve recuperarlo, giusto?
+[Character(name="avg_4036_forcer_1#1$1")]
+[name="Ezell"]Questo è… il fucile custode della signora? Capisco, lo porterò all'Ufficio Notarile. Grazie a entrambe.
+[character(name="avg_npc_369_1#1$1",name2="avg_4036_forcer_1#1$1",focus=1)]
+[name="Religiosa pia"]Se ha completato il riconoscimento e il recupero del fucile custode, ci permetta di accompagnare la signora all'Ecclesia Requietum.
+[Character(name="avg_4036_forcer_1#1$1")]
+[name="Ezell"]…Ah, certo. Grazie, sorella.
+[Dialog]
+[character(name="avg_npc_369_1#1$1",name2="avg_npc_370_1#1$1")]
+[delay(time=0.51)]
+[playsound(key="$d_gen_walk_n")]
+[character(fadetime=2,block=true)]
+[Delay(time=2)]
+[Character(name="avg_4036_forcer_1#1$1")]
+[name="Ezell"]Identità della defunta accertata. Per cercare i dati di preregistrazione del testamento nel sistema dell'Ufficio Notarile… mi pare si possa fare da remoto, col terminale…
+[name="Ezell"]…Indirizzo di residenza… titolare…
+[Character(name="avg_4036_forcer_1#3$1")]
+[name="Ezell"]…Eh? Nessuna preregistrazione del testamento?
+[name="Ezell"]Questa cartella clinica…
+[Character(name="avg_4036_forcer_1#5$1")]
+[name="Ezell"]Ah, con una malattia del genere, rinunciare al ricovero è comprensibile… Ma perché non lasciare nemmeno un testamento…
+[Dialog]
+[Character]
+[character(name="avg_4036_forcer_1#1$1",name2="char_empty")]
+[delay(time=0.51)]
+[character(name="avg_4036_forcer_1#1$1",name2="avg_npc_352_1#1$1",fadetime=1)]
+[delay(time=1.5)]
+[characteraction(name="right", type="move", xpos=75, fadetime=1,block=false)]
+[delay(time=1)]
+[characteraction(name="right", type="move", xpos=75, fadetime=1,block=false)]
+[delay(time=1)]
+[character]
+[character(name="avg_4036_forcer_1#3$1")]
+[name="Ezell"]Mh…? È la bambina di qualche vicino? Perché si nasconde da me…
+[Dialog]
+[Character]
+[character(name="avg_npc_352_1#1$1")]
+[Delay(time=0.51)]
+[playsound(key="$rungeneral",channel="run")]
+[characteraction(name="middle", type="move", xpos=250, fadetime=0.9,block=false)]
+[delay(time=1)]
+[stopsound(channel="run")]
+[CameraShake(duration=0.9, ystrength=20, vibrato=30, randomness=50, fadeout=true, block=false)]
+[playsound(key="$bodyfalldown1")]
+[character(fadetime=0.51)]
+[delay(time=1)]
+[character(name="avg_4036_forcer_1#3$1")]
+[name="Ezell"]Attenta!
+[Dialog]
+[PlaySound(key="$rungeneral", volume=1)]
+[characteraction(name="middle", type="move", xpos=300, fadetime=1,block=false)]
+[Character(fadetime=0.5)]
+[delay(time=3)] 
+[character(name="avg_4036_forcer_1#9$1")]
+[name="Ezell"]Cosa? Non è possibile, è svenuta per la caduta? Sembrava solo inciampata, come può…
+[Dialog]
+[Character]
+[Delay(time=0.51)]
+[character(name="avg_npc_365_1#1$1",name2="avg_npc_366_1#1$1",fadetime=0.7)]
+[Delay(time=2)]
+[Character]
+[character(name="avg_npc_367_1#1$1",name2="avg_npc_368_1#1$1",fadetime=0.7)]
+[Delay(time=2)]
+[Character]
+[character(name="avg_4036_forcer_1#1$1")]
+[name="Ezell"]Qualcuno conosce i genitori di questa bambina?! Abita qui vicino?
+[character(name="avg_npc_368_1#1$1")]
+[name="Cittadino preoccupato di Laterano"]Questa bambina non l'ho mai vista. È svenuta…? Non avrà battuto la testa cadendo?
+[character(name="avg_npc_366_1#1$1")]
+[name="Cittadino composto di Laterano"]Neanch'io l'ho mai vista, forse si è trasferita da poco? Si può chiedere all'ufficio di quartiere.
+[character(name="avg_npc_367_1#1$1")]
+[name="Cittadino premuroso di Laterano"]Ma quale ufficio! Se ha davvero battuto la testa, bisogna portarla subito all'ospedale!
+[name="Cittadino premuroso di Laterano"]Giovane esecutore, porta subito la piccola all'ospedale. Noi abitiamo qui vicino: se arrivano i genitori a cercarla, gli diciamo di venire direttamente da voi all'ospedale.
+[character(name="avg_4036_forcer_1#8$1")]
+[name="Ezell"]D'accordo, grazie mille!
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=3)]
+[Character]
+[Background(image="26_g10_laterano_roof",screenadapt="showall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]	
+[playsound(key="$d_gen_transmissionget")]
+[delay(time=1)]
+[character(name="avg_npc_365_1#1$1")]
+[name="Cittadino di Laterano?"]Tsk… Non pensavo che Cecelia uscisse di casa, e che finisse dritta addosso a uno dell'Ufficio Notarile…
+[playsound(key="$d_gen_transmissionget")]
+[name="Cittadino di Laterano?"]Patia, che facciamo?
+[character]
+[name="Patia"]Che vuoi fare? Seguiamoli, assicuriamoci che Cecelia stia bene… e poi portiamola via dalle mani dell'Ufficio Notarile!
+[Dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=3, block=true)]
+[Dialog]
+[Character]
+[Image]

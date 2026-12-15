@@ -1,0 +1,476 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[playMusic(intro="$loneliness_intro", key="$loneliness_loop", volume=0.6)]
+[delay(time=1)]
+[PlaySound(key="$d_avg_footstep_stonestep", volume=1)]
+[Subtitle(text="Il passaggio del campanile è strettissimo, e i gradini di pietra sotto i miei piedi sono umidi e scivolosi. Le pareti di pietra sono ruvide, fredde al tatto… proprio come gli alberi di quella foresta.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="I miei passi rimbombano nel corridoio. Cosa ci sarà più avanti?", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="Sono la figlia di una Sankta e di un Sarkaz. Dicevano che su di me riponevano…", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="Non lo so, era una parola che non avevo mai sentito.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="Ma mi ricordo l'espressione della sorellona Rosella.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="Teneva gli occhi bassi, con un lieve sorriso, e le mani giunte, come se stringesse un tesoro.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="Loro… tutti quanti, cosa volevano che facessi? Ancora adesso non l'ho capito.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="Però ho capito che la cosa più giusta da fare è quella che voglio fare io.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="Sankta o Sarkaz, non importa.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="Io sono Cecelia.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="Soltanto Cecelia.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="……", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="Addio, mamma… mi guarderai da lassù?", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle]
+[stopmusic(fadetime=2)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="26_g11_laterano_alley",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[delay(time=1)]
+[CameraShake(duration=1, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_gen_explo_n")]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=1, block=true)]
+[playMusic(intro="$exciting_intro", key="$exciting_loop", volume=0.4)]
+[delay(time=2)]
+[character(name="char_279_excu_4")]
+[name="Federico"]Ezell, avanti a sinistra.
+[character(name="avg_4036_forcer_1#2$1")]
+[name="Ezell"]Ngh!
+[dialog]
+[character]
+[CameraShake(duration=1, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_gen_explo_n")]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=3, block=false)]
+[delay(time=1)]
+[character(name="avg_4036_forcer_1#2$1",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Ezell"]C'è mancato poco!
+[character(name="avg_npc_355_1#1$1")]
+[name="Oren"]Senti, tanto non ne veniamo a capo. Perché non la chiudiamo qui?
+[dialog]
+[character]
+[PlaySound(key="$rungeneral", volume=1)]
+[Character(name="char_279_excu_4",name2="avg_npc_355_1#1$1",enter="left",fadetime=0.7,block=true)]
+[CameraShake(duration=0.4, xstrength=0, ystrength=0, vibrato=0, randomness=0, fadeout=true, block=true)]
+[characteraction(name="left", type="move", xpos=100, power=0, times=1, fadetime=0.1, block=true)]
+[CameraShake(duration=0.5, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[PlaySound(key="$e_skill_skulsrsword", volume=0.9)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.05, block=true)]
+[characteraction(name="left", type="move", xpos=-30, power=0, times=1, fadetime=1, block=false)]
+[characteraction(name="right", type="move", xpos=80, power=0, times=1, fadetime=1, block=true)]
+[CameraShake(duration=0.4, xstrength=0, ystrength=0, vibrato=0, randomness=0, fadeout=true, block=true)]
+[delay(time=1)]
+[character(name="avg_npc_355_1#5$1")]
+[name="Oren"]…Proprio non ascoltate quello che vi si dice, eh.
+[character(name="avg_npc_355_1#4$1")]
+[name="Oren"]Ezell, non eri tu quello più in pensiero per l'incolumità di Cecelia? Guarda che magari con me Cecelia sarebbe più al sicuro, sai?
+[character(name="avg_4036_forcer_1#2$1")]
+[name="Ezell"]Pensi che ci creda?
+[character(name="avg_npc_355_1#1$1")]
+[name="Oren"]Io non dico mai bugie.
+[character(name="avg_4036_forcer_1#2$1")]
+[name="Ezell"]Anche se dicessi la verità, se Cecelia non vuole, non se ne parla!
+[character(name="avg_npc_355_1#5$1")]
+[name="Oren"]…A volte penso davvero che Andoain mi abbia procurato un sacco di grane.
+[character(name="avg_4036_forcer_1#3$1")]
+[name="Ezell"]!!
+[character(name="char_279_excu_4")]
+[name="Federico"]Non distrarti, Ezell.
+[character(name="avg_4036_forcer_1#2$1")]
+[name="Ezell"]No… Federico!
+[character(name="avg_4036_forcer_1#2$1")]
+[name="Ezell"]Lo sente anche lei…
+[character(name="avg_npc_355_1#3$1")]
+[name="Oren"]Questo è…
+[stopmusic(fadetime=2)]
+[character]
+[dialog]
+[Blocker(a=0.5, r=0, g=0, b=0, fadetime=1, block=true)]
+[Subtitle(text="L'aria vibra.", x=300, y=370, alignment="middle", size=24, delay=0.04, width=700)]
+[Subtitle(text="Come se qualcosa stesse prendendo forma dal nulla.", x=300, y=370, alignment="middle", size=24, delay=0.04, width=700)]
+[Subtitle(text="È una forza potente e pura, ma non somiglia a nessuna Arte dell'Originium conosciuta.", x=300, y=370, alignment="middle", size=24, delay=0.04, width=700)]
+[Subtitle(text="Un'antica struttura si sta risvegliando.", x=300, y=370, alignment="middle", size=24, delay=0.04, width=700)]
+[Subtitle(text="Un suono dimenticato sta per risuonare.", x=300, y=370, alignment="middle", size=24, delay=0.04, width=700)]
+[Subtitle]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[character(name="char_279_excu_4")]
+[name="Federico"]Ezell, cambio di programma: vai al campanile a verificare la situazione.
+[character(name="char_279_excu_4")]
+[name="Federico"]Di questo Messaggero traditore mi occupo io.
+[dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[character]
+[Background(image="26_g4_laterano_cathedralliving",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[character(name="avg_npc_361_1#4$1")]
+[name="Velliv"]Santità, questo è…!
+[Character(name="avg_npc_356_1#1$1")]
+[name="Il Papa"]Shh—
+[Character(name="avg_npc_356_1#8$1")]
+[name="Il Papa"]Velliv, fai chiudere la navata centrale e sospendi tutte le udienze.
+[character(name="avg_npc_361_1#1$1")]
+[name="Velliv"]Che cosa sta succedendo?
+[Character(name="avg_npc_356_1#8$1")]
+[name="Il Papa"]…
+[Character(name="avg_npc_356_1#1$1")]
+[name="Il Papa"]Il mio predecessore, il Papa che mi ha preceduto, amava molto studiare la storia. L'hai mai sentito dire?
+[character(name="avg_npc_361_1#1$1")]
+[name="Velliv"]…In effetti no.
+[Character(name="avg_npc_356_1#1$1")]
+[name="Il Papa"]Non te ne faccio una colpa, era davvero un dilettante. I suoi scritti erano pieni di errori e di lacune, ben poco degni di lode.
+[name="Il Papa"]Più che studiare la storia, direi che amava usarla come materiale per dare libero sfogo alla sua immaginazione.
+[Character(name="avg_npc_356_1#1$1")]
+[name="Il Papa"]Gli piaceva scrivere metafore piuttosto… romantiche. In un saggio storico rischiavano di sembrare sdolcinate, ma lasciavano davvero il segno.
+[Character(name="avg_npc_356_1#1$1")]
+[name="Il Papa"]Diceva: “La storia è una composizione a infinite voci che un gigante invisibile scrive sulla terra.”
+[Character(name="avg_npc_356_1#1$1")]
+[name="Il Papa"]Stando alla sua metafora, il nostro gigante musicista potrebbe essere passato a una nuova battuta.
+[dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=3, block=true)]
+[character]
+[PlaySound(key="$rungeneral", volume=1)]
+…
+Spingo fuori dai polmoni tutta l'aria che posso, e poi la ricaccio dentro con un respiro profondo.
+Inciampo, mi rialzo a fatica e torno a correre avanti.
+Sento chiaramente che qualcosa sta per accadere.
+In cima al campanile, dietro quella porta, proprio dove si trova Cecelia.
+Spingo la porta—
+[dialog]
+[PlaySound(key="$d_avg_gateopen", volume=1)]
+[playMusic(intro="$dignified_intro", key="$dignified_loop", crossfade=3,volume=0.6)]
+[Blocker(a=1, r=1, g=1, b=1, fadetime=1, block=true)]
+[character]
+[Image(image="26_i12",xScaleTo=1, yScaleTo=1,x=-30,y=40)]
+[ImageTween(xScaleTo=0.8, yScaleTo=0.8,xTo=0,yTo=0,duration=40, block=false)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=4, block=false)]
+Quella ragazzina esile sta cantando.
+Un'antica canzone popolare sarkaz.
+Canta con tanta sincerità, con la sua voce acerba, mettendoci tutta sé stessa.
+Posso solo restare immobile, inebetito, trattenendo il fiato con tutte le forze, per paura che il mio respiro affannato disturbi il fluire del canto.
+A un certo punto, mi accorgo all'improvviso di non sentire più nulla.
+Solo il suono delle campane, come giunto dall'inizio dei tempi.
+[dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[character]
+[Image]
+[Background(image="26_g4_laterano_cathedralliving",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[character(name="avg_npc_361_1#4$1")]
+[name="Velliv"]…Le campane… vengono dalla Torre della Rivelazione… com'è possibile…?!
+[character(name="avg_npc_361_1#4$1")]
+[name="Velliv"]Quella campana non ha mai suonato!
+[character(name="avg_npc_361_1#7$1")]
+[name="Velliv"]…Solo, solo…
+[Character(name="avg_npc_356_1#8$1")]
+[name="Il Papa"]Migliaia di anni fa, quando i primi santi camminavano ancora sulla terra.
+[character(name="avg_npc_361_1#7$1")]
+[name="Velliv"]…
+[Character(name="avg_npc_356_1#2$1")]
+[name="Il Papa"]“Di giorno, i Sankta videro il cielo nero, e il sole non si vedeva. Di notte, le schiere del demonio li inseguirono e uccisero molti Sankta. E i Sankta persero gran parte del loro splendore.”
+[character(name="avg_npc_361_1#1$1")]
+[name="Velliv"]…“I santi dissero: seguitemi. E la torre di pietra si innalzò. I santi dissero: ascoltatemi. E la campana suonò.”
+[dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[character]
+[Background(image="26_g9_laterano_street",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[character(name="avg_npc_368_1#1$1")]
+[name="Abitante agitato"]“Il suono della campana echeggiò nelle lande, e i Sankta divennero un cuore solo.”
+[character(name="avg_npc_365_1#1$1")]
+[name="Cittadino devoto"]“Questa è la rivelazione, questo è il monito.”
+[character(name="avg_npc_368_1#1$1")]
+[name="Abitante agitato"]“E di giorno vi fu la luce, e non fu più velata.”
+[character(name="avg_npc_365_1#1$1")]
+[name="Cittadino devoto"]“I santi dissero: edificate una città, e sia il paradiso dei Sankta.”
+[dialog]
+[character]
+[dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[character]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[character(name="avg_npc_351_1#2$1")]
+[name="Andoain"]“I santi dissero: questa città si chiamerà Laterano.”
+[Character(name="avg_npc_357_1#7$1")]
+[name="Patia"]…Com'è possibile…
+[character(name="avg_npc_351_1#1$1")]
+[name="Andoain"]La Torre della Rivelazione è uno degli edifici più antichi di Laterano. Anzi, stando ai testi sacri, prima venne la Torre della Rivelazione, e poi Laterano.
+[Character(name="avg_npc_357_1#1$1")]
+[name="Patia"]E la campana sacra torna a suonare proprio ora…
+[character(name="avg_npc_351_1#7$1")]
+[name="Andoain"]Grazie alla nostra piccola Cecelia.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[character]
+[Background(image="26_g4_laterano_cathedralliving",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[character(name="avg_npc_361_1#7$1")]
+[name="Velliv"]Ma… perché…
+[Character(name="avg_npc_356_1#2$1")]
+[name="Il Papa"]Forse quel gigante musicista invisibile voleva scrivere qualche fortissimo, e nello scegliere gli strumenti ha puntato sulla vecchia campana di Laterano.
+[Character(name="avg_npc_356_1#2$1")]
+[name="Il Papa"]Cardinale Velliv, in questo momento, in questo santuario, ci siamo tu e io. Chissà se è una fortuna o una disgrazia.
+[character(name="avg_npc_361_1#1$1")]
+[name="Velliv"]…Santità, dobbiamo accertare subito perché la campana sacra abbia suonato… No, qualunque sia il motivo, a renderlo noto e a spiegarlo… dev'essere la Chiesa.
+[character(name="avg_npc_361_1#1$1")]
+[name="Velliv"]Proprio ora che gli inviati di tutte le nazioni sono riuniti a Laterano, tutti i rappresentanti presenti ne sono testimoni: potrebbe essere un'occasione.
+[Character(name="avg_npc_356_1#1$1")]
+[name="Il Papa"]Va', Velliv. Annuncia agli inviati che la campana di Laterano è tornata a suonare dopo migliaia di anni: è il presagio di un cambiamento, e dobbiamo unirci e prepararci per il futuro.
+[character(name="avg_npc_361_1#1$1")]
+[name="Velliv"]E la Torre della Rivelazione…?
+[Character(name="avg_npc_356_1#8$1")]
+[name="Il Papa"]Abbiamo aspettato abbastanza. Mettiamoci al lavoro.
+[dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[character]
+[Background(image="26_g9_laterano_street",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="avg_npc_357_1#7$1")]
+[name="Patia"]Guida, lei… lo sapeva già da tempo? Chi è davvero Cecelia… È, è di sangue misto, ma… nasconde forse qualche altro segreto?
+[character(name="avg_npc_351_1#1$1")]
+[name="Andoain"]No, figurati. È solo la Cecelia che conosciamo tu e io; forse le sue origini sono un po' particolari, ma non c'è nessun mistero arcano.
+[character(name="avg_npc_351_1#6$1")]
+[name="Andoain"]Forse è solo che Laterano stessa brama un cambiamento, e Cecelia… si è trovata lì proprio in quel momento.
+[character(name="avg_npc_351_1#6$1")]
+[name="Andoain"]Oppure è davvero colei che saprà sanare la frattura millenaria tra Sarkaz e Sankta, tanto che la rivelazione è scesa per lei e la campana sacra ha suonato per lei.
+[character(name="avg_npc_351_1#1$1")]
+[name="Andoain"]Certo, potrebbe anche essere solo un malinteso, una coincidenza, uno scherzo di umorismo nero sepolto nella storia.
+[character(name="avg_npc_351_1#2$1")]
+[name="Andoain"]Ma sappiamo entrambi che la verità non è mai la cosa più importante.
+[Character(name="avg_npc_357_1#2$1")]
+[name="Patia"]Mh… comunque sia, questo ci offre un'occasione. Se vuole il mio parere, potrebbe persino essere la prova che il cielo è dalla nostra parte.
+[Character(name="avg_npc_357_1#1$1")]
+[name="Patia"]Ora la Chiesa dovrebbe aver concentrato tutte le sue forze sul quartiere degli inviati e sulla Torre della Rivelazione…
+[Character(name="avg_npc_357_1#1$1")]
+[name="Patia"]Le spianeremo noi la strada. Lei deve solo andare avanti.
+[dialog]
+[character]
+[playsound(key="$d_gen_transmissionget")]
+[delay(time=1)]
+[name="Lemuen"]…Andoain, la campana ha suonato.
+[character(name="avg_npc_351_1#1$1")]
+[name="Andoain"]Quella campana appartiene a una bambina che sta per mettersi in cammino.
+[character]
+[name="Lemuen"]Ah, sì?
+[name="Lemuen"]Hai un tono molto sereno. Hai deciso.
+[character(name="avg_npc_351_1#1$1")]
+[name="Andoain"]La mia decisione non è mai cambiata.
+[character]
+[name="Lemuen"]Anche a costo di dare tutto?
+[character(name="avg_npc_351_1#1$1")]
+[name="Andoain"]Anche a costo di dare tutto.
+[character]
+[name="Lemuen"]…Ha un senso?
+[character(name="avg_npc_351_1#2$1")]
+[name="Andoain"]Il senso… Il senso non nasce dal nulla. Tutte le nostre scelte non fanno che immaginarlo, plasmarlo, dargli l'occasione di manifestarsi.
+[character]
+[name="Lemuen"]Ho capito.
+[name="Lemuen"]Spero che alla fine tu trovi la pace.
+[dialog]
+[playsound(key="$d_gen_transmissionget")]
+[delay(time=1)]
+[character(name="avg_npc_351_1#1$1")]
+[name="Andoain"]Patia, quello che hai detto poco fa va contro il nostro proposito originario.
+[name="Andoain"]Ognuno di noi è una pietra su cui costruire: la via piana che edifichiamo insieme, pietra su pietra, la lasciamo a chi verrà dopo.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Background(image="26_g2_laterano_cathedralhall",screenadapt="showall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[Delay(time=2)]	
+[character(name="avg_npc_358_1#1$1")]
+[name="Cavaliere Papale"]Devo vedere immediatamente Sua Santità!
+[character(name="avg_npc_369_1#1$1")]
+[name="Frate"]Sua Santità è in preghiera, cavaliere del fucile Talvadore, e per il momento non riceve nessuno.
+[character(name="avg_npc_358_1#1$1")]
+[name="Cavaliere Papale"]Ma…!
+[character(name="avg_npc_369_1#1$1")]
+[name="Frate"]La prego di comprendere.
+[dialog]
+[character]
+[CameraShake(duration=1, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_gen_explo_n",volume=0.3)]
+[delay(time=2)]
+[character(name="avg_npc_358_1#1$1")]
+[name="Cavaliere Papale"]Un'esplosione?
+[character(name="avg_npc_369_1#1$1")]
+[name="Frate"]Sarà l'ennesimo scherzo di qualche cittadino…
+[character(name="avg_npc_358_1#1$1")]
+[name="Cavaliere Papale"]No! L'esplosione viene dal quartiere degli inviati, e lì abbiamo sospeso tutte le autorizzazioni per le attività esplosive!
+[dialog]
+[character]
+[playsound(key="$d_gen_transmissionget")]
+[delay(time=1)]
+[name="Guardia di Laterano"]C… cavaliere del fucile Talvadore, il quartiere degli inviati è sotto attacco! E in città sono scoppiati incendi ed esplosioni in diversi punti!
+[character(name="avg_npc_358_1#1$1")]
+[name="Cavaliere Papale"]Gli Smarriti! A sentire la campana sacra suonare così a lungo, alla fine non sono riusciti a starsene fermi, eh!
+[character]
+[name="Guardia di Laterano"]Nel quartiere degli inviati erano già stati assegnati alcuni cavalieri del fucile, ma… da quando sono cominciati gli attacchi e le esplosioni, gli inviati si sono agitati e pretendono a gran voce altri cavalieri a protezione…
+[character(name="avg_npc_358_1#1$1")]
+[name="Cavaliere Papale"]Ho capito.
+[dialog]
+[playsound(key="$d_gen_transmissionget")]
+[delay(time=1)]
+[character(name="avg_npc_358_1#1$1")]
+[name="Cavaliere Papale"]Maledizione, proprio adesso!
+[dialog]
+[character]
+[playsound(key="$d_gen_walk_n")]
+[character(name="avg_npc_361_1#1$1",fadetime=1,block=true)]
+[delay(time=2)]
+[character(name="avg_npc_358_1#1$1")]
+[name="Cavaliere Papale"]Cardinale Velliv!
+[character(name="avg_npc_361_1#1$1")]
+[name="Velliv"]La campana sacra della Torre della Rivelazione è tornata a suonare: questo è il momento più santo per Laterano, e anche il primo “Vertice delle Nazioni” e gli inviati di tutti i paesi ne condividono la grazia. Dovremmo tutti rallegrarcene.
+[character(name="avg_npc_361_1#1$1")]
+[name="Velliv"]Eppure gli ultimi eretici ne approfittano per seminare disordine, nel tentativo di turbare la conferenza e offuscare la gloria di Laterano.
+[name="Velliv"]Per ordine di Sua Santità, cavaliere del fucile Talvadore, la prego di recarsi al quartiere degli inviati e di proteggerli insieme agli altri cavalieri del fucile, perché il Vertice delle Nazioni si apra come previsto.
+[character(name="avg_npc_361_1#1$1")]
+[name="Velliv"]Verrò con lei.
+[character(name="avg_npc_358_1#1$1")]
+[name="Cavaliere Papale"]D'accordo. Senta, Eminenza…
+[character(name="avg_npc_358_1#1$1")]
+[name="Cavaliere Papale"]L'avrà sentito anche lei, quel potere che si diffonde dalla Torre della Rivelazione…
+[character(name="avg_npc_361_1#1$1")]
+[name="Velliv"]Moderi le parole, cavaliere del fucile Talvadore.
+[character(name="avg_npc_361_1#3$1")]
+[name="Velliv"]Quella è gloria.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=3)]
+[Character]
+[Background(image="26_g7_laterano_ward",screenadapt="showall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[playMusic(intro="$ponder_intro", key="$ponder_loop", volume=0.4)]
+[PlaySound(key="$d_gen_dooropen", volume=1)]
+[Delay(time=2)]	
+[character(name="avg_300_phenxi_1#2$1")]
+[name="Fiammetta"]Lemuen, anche questa è opera sua?!
+[character(name="avg_npc_353_1#2$2")]
+[name="Lemuen"]…Forse sì.
+[character(name="avg_300_phenxi_1#6$1")]
+[name="Fiammetta"]Arrivati a questo punto, hai ancora intenzione di coprirlo?!
+[character(name="avg_npc_353_1#1$2")]
+[name="Lemuen"]Fiammetta, vieni qui.
+[character(name="avg_300_phenxi_1#7$1")]
+[name="Fiammetta"]Che vuoi.
+[character(name="avg_npc_353_1#1$2")]
+[name="Lemuen"]Vieni qui.
+[dialog]
+[playsound(key="$d_gen_walk_n")]
+[character(name="avg_npc_353_1#1$2",name2="avg_300_phenxi_1#1$1")]
+[characteraction(name="right", type="move", xpos=-80, power=0, times=1, fadetime=1, block=true)]
+[delay(time=1.5)]
+[character(name="avg_npc_353_1#1$2",name2="avg_300_phenxi_1#1$1")]
+[name="Fiammetta"]…?
+[dialog]
+[playsound(key="$bodyfalldown2",volume=0.4)]
+[characteraction(name="left", type="move", xpos=100, power=0, times=1, fadetime=0.5, block=true)]
+[CameraShake(duration=0.3, xstrength=10, ystrength=10, vibrato=10, randomness=10, fadeout=true, block=false)]
+[delay(time=1)]
+[character(name="avg_npc_353_1#1$2",name2="avg_300_phenxi_1#1$1",focus=2)]
+[name="Fiammetta"]…?!
+[character(name="avg_npc_353_1#1$2",name2="avg_300_phenxi_1#1$1",focus=1)]
+[name="Lemuen"]Ti chiedo scusa, Fiammetta.
+[name="Lemuen"]L'altro ieri non avrei dovuto dirti quelle cose.
+[character(name="avg_300_phenxi_1#6$1")]
+[name="Fiammetta"]…Prima lasciami andare.
+[character(name="avg_npc_353_1#1$2")]
+[name="Lemuen"]Non finché non mi perdoni.
+[character(name="avg_300_phenxi_1#6$1")]
+[name="Fiammetta"]Sono arrabbiata con te, è vero.
+[character(name="avg_300_phenxi_1#4$1")]
+[name="Fiammetta"]…Ma quello che mi fa arrabbiare di più è…
+[character(name="avg_300_phenxi_1#8$1")]
+[name="Fiammetta"]…Forse sono arrabbiata con me stessa.
+[dialog]
+[character]
+[playsound(key="$bodyfalldown2",volume=0.4)]
+[delay(time=2)]
+[character(name="avg_npc_353_1#1$2")]
+[name="Lemuen"]Solo su una cosa, Fiammetta, vorrei che tu mi credessi.
+[character(name="avg_npc_353_1#7$2")]
+[name="Lemuen"]Se lui volesse davvero fare del male a Laterano… non gliela farei mai passare liscia.
+[character(name="avg_300_phenxi_1#1$1")]
+[name="Fiammetta"]E allora cosa vuole fare, insomma?
+[character(name="avg_npc_353_1#1$2")]
+[name="Lemuen"]…Forse vuole fare una domanda.
+[character(name="avg_300_phenxi_1#1$1")]
+[name="Fiammetta"]A chi?
+[character(name="avg_npc_353_1#1$2")]
+[name="Lemuen"]…A Sua Santità.
+[character(name="avg_300_phenxi_1#3$1")]
+[name="Fiammetta"]…Che domanda?
+[character(name="avg_npc_353_1#2$2")]
+[name="Lemuen"]Una domanda che un Sankta non dovrebbe fare.
+[character(name="avg_300_phenxi_1#6$1")]
+[name="Fiammetta"]Puoi essere più chiara?
+[character(name="avg_npc_353_1#6$2")]
+[name="Lemuen"]…Il fatto è che nemmeno io ne sono sicura. Credo che quella domanda se la porti dentro da tanto tempo… e non ne ha mai parlato. È solo una mia ipotesi.
+[character(name="avg_npc_353_1#1$2")]
+[name="Lemuen"]Ma quello che è successo otto anni fa ha davvero a che fare con quella domanda.
+[character(name="avg_300_phenxi_1#2$1")]
+[name="Fiammetta"]…Aspetta. Quindi, Mostima, lo sapevi anche tu?
+[dialog]
+[character]
+[character(name="avg_213_mostma_1#1$1",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Mostima"]Figurati. Io non sono come Lemuen, Fiammetta.
+[character(name="avg_213_mostma_1#2$1")]
+[name="Mostima"]Lemuen, forse, lo sa perché lo capisce. Io invece… io non lo so solo perché lui non ne vale la pena.
+[character(name="avg_213_mostma_1#9$1")]
+[name="Mostima"]Se vuoi il mio parere, fa un po' pena. E io ho cose più importanti da fare. Tutto qui.
+[character(name="avg_300_phenxi_1#6$1")]
+[name="Fiammetta"]…Perché ho l'impressione che tu mi faccia arrabbiare ancora più di Lemuen?
+[character(name="avg_213_mostma_1#2$1")]
+[name="Mostima"]Noi due siamo diverse, Fiammetta. Io ho fatto tutto quello che potevo. E tu… scommetto che avresti preferito essere al mio posto, vero?
+[character(name="avg_300_phenxi_1#6$1")]
+[name="Fiammetta"]…
+[character(name="avg_300_phenxi_1#1$1")]
+[name="Fiammetta"]Lemuen, qualunque altra cosa tu sappia, dimmela.
+[character(name="avg_npc_353_1#9$2")]
+[name="Lemuen"]Pensavo che non volessi saperlo?
+[character(name="avg_300_phenxi_1#2$1")]
+[name="Fiammetta"]Come faccio a dirlo, se prima non ascolto?
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=3)]
+[Character]
+[Background(image="26_g10_laterano_roof",screenadapt="showall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[character(name="avg_npc_358_1#1$1")]
+[name="Cavaliere Papale"]…
+[character(name="avg_npc_358_1#1$1")]
+[name="Cavaliere Papale"]Cecelia La Porta, per ordine di Sua Santità sono qui per proteggerti.
+[character(name="avg_npc_352_1#5$1")]
+[name="Cecelia"]È perché la campana ha suonato…?
+[character(name="avg_npc_352_1#5$1")]
+[name="Cecelia"]La campana che suona… c'entra qualcosa con me?
+[character(name="avg_npc_358_1#1$1")]
+[name="Cavaliere Papale"]Non posso dirtelo.
+[name="Cavaliere Papale"]Ti prego di metterti subito in cammino e di seguirmi alla Cattedrale.
+[character(name="avg_4036_forcer_1#1$1")]
+[name="Ezell"]…
+[character(name="avg_npc_352_1#2$1")]
+[name="Cecelia"]Fratellone Ezell, va tutto bene.
+[character(name="avg_npc_352_1#4$1")]
+[name="Cecelia"]Andiamo.
+[Dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=3, block=true)]
+[Dialog]
+[Character]
+[Image]

@@ -1,0 +1,605 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[playsound(key="$d_avg_snowstormflp", volume=0.7, loop=true, channel="b")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="27_g18_lighthouse_square",screenadapt="coverall")]
+[playsound(key="$d_avg_sea", loop=true, channel="a")]
+[playMusic(intro="$loneliness_intro", key="$loneliness_loop",fadetime=3, volume=0.4)]
+Il mare è nero.
+Avevo quattro o cinque anni. Il vecchio Thiago, il sindaco di Gran Faro, e tanti adulti armati: stavamo partendo per la costa.
+Ricordo ancora che tempo faceva. Le nubi si accavallavano, e già nel pomeriggio faceva più freddo di una sera qualunque. Un freddo che non era di temperatura, ma di colore: un colore che aveva perso ogni calore.
+Solo più tardi seppi che era stata l'ultima volta in cui Gran Faro aveva eseguito la manutenzione dell'Occhio di Iberia. Anzi, per essere precisi, in cui aveva tentato di eseguirla.
+Il Battaglione penale portò presto delle notizie, e gli adulti avevano tutti la faccia abbattuta. Io non capivo cosa volesse dire: fissavo assorto il punto in cui il mare incontra il cielo.
+Il mare è nero.
+E si intona così bene a questa terra senza speranza.
+[Dialog]
+[StopSound(channel="a", fadetime=1)]
+[StopSound(channel="b", fadetime=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[name="Folla di curiosi"]È arrivato il sindaco Thiago!
+[Dialog]
+[Character(name="avg_npc_451_1#7$1",fadetime=1)]
+[PlaySound(key="$d_gen_walk_n",volume=0.8)]
+[Delay(time=2)]
+[Character(name="avg_npc_449_1#1$1",name2="avg_npc_451_1#7$1",focus=2)]
+[name="Thiago"]Allora il vecchio Pedri diceva la verità, Amaia.
+[Character(name="avg_npc_449_1#1$1",name2="avg_npc_451_1#1$1",focus=1)]
+[name="Amaia"]Anche se volessi negarlo, quello che ho davanti agli occhi non me lo permetterebbe.
+[Character(name="avg_npc_449_1#1$1",name2="avg_npc_451_1#9$1",focus=2)]
+[name="Thiago"]Ma chi può aver ucciso questo mostro? E per giunta averlo mollato qui così?
+[Character(name="avg_npc_449_1#10$1",name2="avg_npc_451_1#9$1",focus=1)]
+[name="Amaia"]Vorrei che lo lasciassi a me.
+[Character(name="avg_npc_449_1#10$1",name2="avg_npc_451_1#1$1",focus=2)]
+[name="Thiago"]Be'…
+[Character(name="avg_npc_449_1#1$1",name2="avg_npc_451_1#1$1",focus=1)]
+[name="Amaia"]Se non ce ne occupiamo come si deve, temo che possa essere pericoloso. E poi, guarda: non è un'occasione rara per osservare un terrore marino?
+[Character(name="avg_npc_449_1#1$1",name2="avg_npc_451_1#1$1",focus=2)]
+[name="Thiago"]…D'accordo. Ma me ne occupo insieme a te.
+[name="Thiago"]Nessuno di noi sa con certezza cosa sia questo coso, e ancora meno sappiamo se il suo sangue attirerà i suoi simili.
+[Character(name="avg_npc_449_1#1$1",name2="avg_npc_451_1#1$1",focus=1)]
+[name="Amaia"]Non ho obiezioni.
+[Character(name="avg_npc_451_1#4$1")]
+[name="Thiago"]Forza, ragazzi, fate largo, lasciatemi sollevare questo cadavere—
+[Dialog]
+[CameraShake(duration=1, xstrength=20, vibrato=3, randomness=0, fadeout=false, block=true)]
+[PlaySound(key="$d_avg_clothmovement",volume=0.5)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="char_empty",name2="avg_npc_451_1#1$1")]
+[Character(name="avg_npc_457_1#1$1",name2="avg_npc_451_1#1$1",fadetime=0.5)]
+[characteraction(name="right", type="move", xpos=-200, fadetime=0, block=true)]
+[characteraction(name="left", type="zoom" , scale=0.8, fadetime=0, block=true)]
+[characteraction(name="left", type="move", xpos=100, fadetime=0, block=true)]
+[characteraction(name="left", type="move", ypos=-150, fadetime=0, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=false)]
+[Delay(time=2)]
+[name="Thiago"]…È più leggero di quanto sembri. Bene, Amaia, dove andiamo?
+[Character]
+[Character(name="avg_npc_449_1#9$1")]
+[name="Amaia"]Seguimi.
+[Character(name="avg_npc_451_1#1$1")]
+[name="Thiago"]Voialtri non restate qui, tornate tutti a casa.
+[Character(name="avg_npc_460_1#1$1")]
+[name="Paesano agitato"]Non dobbiamo andare dall'Inquisizione…? E se ci fossero davvero altri mostri, cosa facciamo?
+[Character(name="avg_npc_451_1#4$1")]
+[name="Thiago"]Non c'è bisogno di andare dall'Inquisizione.
+[Character(name="avg_npc_460_1#1$1")]
+[name="Paesano agitato"]Ma—
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Character(name="avg_npc_451_1#5$1")]
+[name="Thiago"]Ho detto che non ce n'è bisogno!!
+[Character(name="avg_npc_460_1#1$1")]
+[name="Paesano agitato"]Ehm…
+[Character(name="avg_npc_449_1#10$1",name2="avg_npc_451_1#5$1",focus=1)]
+[name="Amaia"]Thiago.
+[Character(name="avg_npc_449_1#10$1",name2="avg_npc_451_1#2$1",focus=2)]
+[name="Thiago"]…
+[Character(name="avg_npc_449_1#10$1",name2="avg_npc_451_1#1$1",focus=2)]
+[name="Thiago"]Questo paese non ha ancora bisogno che intervenga il Battaglione penale: ce la caviamo da soli.
+[Character(name="avg_npc_449_1#10$1",name2="avg_npc_451_1#4$1",focus=2)]
+[name="Thiago"]Se l'Inquisizione mandasse davvero qualcuno e vedesse questo coso, allora sì che Gran Faro non avrebbe più pace. Non lo capite?
+[Character(name="avg_npc_460_1#1$1")]
+[name="Paesano agitato"]Ma… no… niente.
+[Character(name="avg_npc_449_1#10$1",name2="avg_npc_451_1#1$1",focus=2)]
+[name="Thiago"]Andiamo, Amaia.
+[Dialog]
+[PlaySound(key="$d_gen_walk_n",volume=1)]
+[Character(fadetime=1)]
+[Delay(time=2)]
+[Character(name="avg_npc_460_1#1$1")]
+[name="Paesano agitato"]Dobbiamo davvero dargli retta?
+[Character(name="avg_npc_460_1#1$1",name2="avg_npc_459_1#1$1",focus=2)]
+[name="Paesano smarrito"]Che il vecchio Thiago odi l'Inquisizione non è una novità, ma se succede davvero qualcosa, senza il Battaglione penale chi combatte? Io?
+[name="Paesano smarrito"]E poi ultimamente ci sono un sacco di forestieri. Thiago fa finta di non vederli: se tra quegli estranei ci fosse davvero…
+[Character(name="avg_npc_460_1#1$1",name2="avg_npc_459_1#1$1",focus=1)]
+[name="Paesano agitato"]Lo sapevo, bisogna mandare qualcuno all'Inquisizione! Quando il Battaglione penale ci scoprirà, come ci giustificheremo? Io non voglio essere preso per un eretico!
+[PlaySound(key="$d_gen_walk_n",volume=0.7)]
+[Character(fadetime=0.5)]
+[Dialog]
+[Delay(time=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="avg_npc_450_1#2$1")]
+[name="Elysium"]…La signorina Amaia… la scrittrice…?
+[Character(name="avg_npc_450_1#9$1")]
+[name="Elysium"]Prima vado a fare un saluto agli Alive Until Sunset… Ho la sensazione che non si possa lasciar correre.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(fadetime=0)]
+[Delay(time=1)]
+[Background(image="bg_ibchurch",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="npc_2004_Alty")]
+[name="Alty"]La cappella è sempre così deserta? E il vostro dio, la vostra fede?
+[Dialog]
+[Character]
+[PlaySound(key="$d_gen_walk_n",volume=1)]
+[Character(name="avg_npc_450_1#1$1",fadetime=1)]
+[Delay(time=1)]
+[name="Elysium"]Non tutti gli iberici sono fedeli della Chiesa di Laterano. Signorina Alty, questa cittadina è pericolosa: finché non arriva la dottoressa Kal'tsit, devo garantire la vostra sicurezza.
+[Character(name="avg_npc_450_1#1$1",name2="npc_2004_Alty",focus=2)]
+[name="Alty"]Allora perché non facciamo un concerto? La musica scaccia l'inquietudine di tutti.
+[Character(name="avg_npc_450_1#1$1",name2="npc_2004_Alty",focus=1)]
+[name="Elysium"]Ahah, non intendevo questo…
+[Character(name="avg_npc_450_1#1$1",name2="npc_2004_Alty",focus=2)]
+[name="Alty"]Calma, fammi indovinare cos'è successo.
+[Character(name="avg_npc_450_1#8$1",name2="npc_2004_Alty",focus=1)]
+[name="Elysium"]Ehm…
+[Character(name="avg_npc_450_1#8$1",name2="npc_2004_Alty",focus=2)]
+[name="Alty"]Mh… vedo… una creatura marina, sì, voi li chiamate terrori marini. I primi a chiamarli così sono stati gli iberici, o forse Kal'tsit, non importa.
+[name="Alty"]Un terrore marino, sotto un cielo asciutto, con le sue squame piene di spirito critico che non trovano posto. Sa benissimo che questa non è casa sua: casa sua sa trattenere la vita che gli sfugge.
+[name="Alty"]…Ci sono! Scommetto che era un terrore marino appeso in cima a quell'alta statua, e cantava il rock più alla moda, giusto?
+[Character(name="avg_npc_450_1#1$1",name2="npc_2004_Alty",focus=1)]
+[name="Elysium"]…Non era appeso lassù. E non cantava. Però ci è andata molto vicina.
+[name="Elysium"]Che sorpresa, signorina Alty. Sono le sue Arti?
+[Character(name="avg_npc_450_1#1$1",name2="npc_2004_Alty",focus=2)]
+[name="Alty"]Forse anche la morte è un modo di cantare? Me l'ha insegnato lui. E che questa estetica non possa passare da una specie all'altra è la tristezza della natura.
+[name="Alty"]Tu che dici?
+[Dialog]
+[Character]
+[stopmusic(fadetime=2)]
+[CameraShake(duration=0.5, xstrength=10, ystrength=10, vibrato=20, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$doorclosequite")]
+[PlaySound(key="$dooropenquite",delay=0.2)]
+[Delay(time=0.6)]
+[Character(name="char_003_kalts_1#1",fadetime=0.5)]
+[name="Kal'tsit"]Per fortuna, questa estetica non è una necessità per tutti gli esseri viventi.
+[playMusic(intro="$m_dia_street_intro", key="$m_dia_street_loop",fadetime=2, volume=0.4)]
+[Character(name="char_003_kalts_1#1",name2="avg_npc_450_1#5$1",focus=2)]
+[name="Elysium"]D-dottoressa Kal'tsit! Perché non si è mai fatta sentire…
+[Character(name="char_003_kalts_1#1",name2="avg_npc_450_1#5$1",focus=1)]
+[name="Kal'tsit"]In breve: per guadagnarmi la loro fiducia, sono ancora sotto la sorveglianza dell'Inquisizione di Iberia.
+[name="Kal'tsit"]Il tempo è poco e il lavoro tanto. Operatore Elysium, va' a tenere d'occhio i due abitanti che hanno portato via il cadavere del terrore marino. Devo parlare con Alty da sola.
+[Character(name="char_003_kalts_1#1",name2="avg_npc_450_1#1$1",focus=2)]
+[name="Elysium"]…Ricevuto.
+[name="Elysium"]Ecco un comunicatore. Lei conosce le mie Arti dell'Originium, dottoressa: può distribuirne anche ai, ehm, suoi collaboratori.
+[Character(name="char_003_kalts_1#1",name2="avg_npc_450_1#1$1",focus=1)]
+[name="Kal'tsit"]Va bene.
+[Character(name="char_003_kalts_1#1",name2="avg_npc_450_1#1$1",focus=2)]
+[name="Elysium"]…Anche se lei forse preferisce passaggi di consegne più asciutti, devo dirlo: vederla sana e salva è davvero un sollievo.
+[name="Elysium"]Se scopro qualcosa, la aggiorno subito. Allora, vado.
+[Character(name="char_003_kalts_1#4",name2="avg_npc_450_1#1$1",focus=1)]
+[name="Kal'tsit"]…Mh. Buon lavoro.
+[Dialog]
+[Character(name="char_003_kalts_1#4",name2="avg_npc_450_1#1$1",focus=1)]
+[Character(name="char_003_kalts_1#4",name2="char_empty",fadetime=1)]
+[Delay(time=1)]
+[PlaySound(key="$dooropenquite")]
+[Delay(time=2)]
+[Character(name="char_003_kalts_1#4",name2="npc_2004_Alty",fadetime=0.5)]
+[Delay(time=0.6)]
+[Character(name="char_003_kalts_1#4",name2="npc_2004_Alty",fadetime=0.5,focus=2)]
+[name="Alty"]Quanto tempo. Dottoressa Kal'tsit.
+[Character(name="char_003_kalts_1#4",name2="npc_2004_Alty",focus=1)]
+[name="Kal'tsit"]Signora Alty.
+[Character(name="char_003_kalts_1#1",name2="npc_2004_Alty",focus=1)]
+[name="Kal'tsit"]Scusa se vi ho fatte venire fin qui. Immagino che anche per voi comporti dei rischi.
+[Character(name="char_003_kalts_1#1",name2="npc_2004_Alty",focus=2)]
+[name="Alty"]Come mai Iberia ti tiene sotto sorveglianza? Davvero non hai modo di sbarazzarti di loro?
+[Character(name="char_003_kalts_1#2",name2="npc_2004_Alty",focus=1)]
+[name="Kal'tsit"]Il tempo stringe, e la paura e la cautela che Iberia maschera sotto un'aria religiosa mi impedirebbero di incontrare i vertici dell'Inquisizione.
+[Character(name="char_003_kalts_1#2",name2="npc_2004_Alty",focus=2)]
+[name="Alty"]Mh… Hai fretta?
+[Character(name="char_003_kalts_1#2",name2="npc_2004_Alty",focus=1)]
+[name="Kal'tsit"]Le nazioni non hanno ancora capito cosa abbiamo davvero di fronte. Non riescono a credere che una terra così vasta sia scomparsa nella quiete, e con lei un'epoca di grande potenza.
+[name="Kal'tsit"]E io… è come se l'avessi visto accadere con i miei occhi.
+[Character(name="char_003_kalts_1#2",name2="npc_2004_Alty",focus=2)]
+[name="Alty"]Già.
+[Character(name="char_003_kalts_1#1",name2="npc_2004_Alty",focus=1)]
+[name="Kal'tsit"]Le altre?
+[Character(name="char_003_kalts_1#1",name2="npc_2004_Alty",focus=2)]
+[name="Alty"]Per una volta che facciamo una gita, lasciale un po' libere. Quello che ti serve ce l'ho io.
+[Dialog]
+[PlaySound(key="$burin_n",delay=0.2,volume=0.5)]
+[ShowItem(image="item_act27_1", style="photo", fadestyle="horiz_expand_center", fadetime=1)]
+[Delay(time=0.6)]
+[hideItem(fadetime=0.5)]
+[name="Alty"]Sono venuta da te, come l'altra volta.
+[name="Alty"]Anche se per il mare di oggi non provo quasi più niente… soprattutto da quando ho avuto da te le risposte sul mare, dottoressa.
+[Character(name="char_003_kalts_1#1",name2="npc_2004_Alty",fadetime=0.5,focus=1)]
+[name="Kal'tsit"]Spero che in questo tempo abbiate preso una decisione.
+[Character(name="char_003_kalts_1#1",name2="npc_2004_Alty",fadetime=0.5,focus=2)]
+[name="Alty"]…Prima di parlare della nostra decisione, dottoressa… non sei diventata un po' più umana?
+[name="Alty"]Tipo una macchina a raggi X con il saluto vocale?
+[Character(name="char_003_kalts_1#3",name2="npc_2004_Alty",fadetime=0.5,focus=1)]
+[name="Kal'tsit"]…
+[Character(name="char_003_kalts_1#3",name2="npc_2004_Alty",fadetime=0.5,focus=2)]
+[name="Alty"]Oh, scusa, mi sa che ho fatto di nuovo una gaffe. Pazienza, ormai ci sarai abituata, no?
+[name="Alty"]Però è davvero una cosa curiosa. Pensavo che più niente potesse cambiare il tuo metodo universale per stare al mondo… o, come si dice, il tuo “carattere”.
+[Character(name="char_003_kalts_1#1",name2="npc_2004_Alty",fadetime=0.5,focus=1)]
+[name="Kal'tsit"]Qualcosa che ci riesce c'è sempre.
+[Character(name="char_003_kalts_1#1",name2="npc_2004_Alty",fadetime=0.5,focus=2)]
+[name="Alty"]Va bene, forse non dovrei ficcare il naso nelle tue faccende private, dottoressa…
+[StopMusic(fadetime=3)]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(fadetime=0)]
+[Delay(time=0.6)]
+[Background(image="27_g16_lighthouse_street",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[playMusic(intro="$loneliness_intro", key="$loneliness_loop",fadetime=3, volume=0.4)]
+[Character(name="avg_npc_453_1#1$1",fadetime=0.5)]
+[name="Adepto inquietante"]…È qui. È ancora qui, e non solo lui, ce ne sono altri… l'odore del mare. Da quando in questa cittadina ci sono così tanti Ægir?
+[Dialog]
+[Character]
+[Character(name="char_empty",name2="char_empty")]
+[PlaySound(key="$d_avg_footstep_stonestep")]
+[Character(name="avg_npc_454_1#1$1",name2="avg_npc_454_1#1$1",fadetime=1)]
+[Delay(time=1.5)]
+[Character(fadetime=0.5)]
+[Delay(time=1)]
+[Character(name="avg_npc_454_1#1$1",name2="avg_npc_454_1#1$1",fadetime=1)]
+[Delay(time=1.5)]
+[Character(fadetime=0.5)]
+[Delay(time=1)]
+[PlaySound(key="$d_gen_walk_n")]
+[Character(name="avg_npc_454_1#1$1",fadetime=1)]
+[Delay(time=0.6)]
+[name="Adepto taciturno"]Un piano dell'Inquisizione.
+[Character(name="avg_npc_453_1#1$1",name2="avg_npc_454_1#1$1",focus=1)]
+[name="Adepto inquietante"]Forse. Forse in questo preciso momento ci sono degli Inquisitori con la testa piena delle loro leggi ottuse, pronti a portare avanti quella che credono giustizia…
+[Character(name="avg_npc_453_1#1$1",name2="avg_npc_454_1#1$1",focus=2)]
+[name="Adepto taciturno"]Sei sfuggito al nemico e hai avuto pure il tempo di fasciarti la ferita?
+[Character(name="avg_npc_453_1#1$1",name2="avg_npc_454_1#1$1",focus=1)]
+[name="Adepto inquietante"]…Mi ha aiutato un Ægir.
+[Character(name="avg_npc_453_1#1$1",name2="avg_npc_454_1#1$1",focus=2)]
+[name="Adepto taciturno"]Un compagno?
+[Character(name="avg_npc_453_1#1$1",name2="avg_npc_454_1#1$1",focus=1)]
+[name="Adepto inquietante"]No, solo… un Ægir che ama il mare.
+[Character(name="avg_npc_453_1#1$1",name2="avg_npc_454_1#1$1",focus=2)]
+[name="Adepto taciturno"]E il corpo di nostro fratello, che ne facciamo?
+[Character(name="avg_npc_453_1#1$1",name2="avg_npc_454_1#1$1",focus=1)]
+[name="Adepto inquietante"]Ce l'hanno Amaia e Thiago, dobbiamo inventarci qualcosa.
+[name="Adepto inquietante"]Dovremmo preparargli un funerale.
+[Character(name="avg_npc_453_1#1$1",name2="avg_npc_454_1#1$1",focus=2)].
+[name="Adepto taciturno"]La sepoltura è un'usanza degli uomini, non nostra.
+[Character(name="avg_npc_453_1#1$1",name2="avg_npc_454_1#1$1",focus=1)]
+[name="Adepto inquietante"]Amaia ha detto che dovremmo vivere seguendo ciò che abbiamo nel cuore, desiderare con purezza, venerare con purezza, come fanno quegli ottusi Inquisitori con i loro dogmi.
+[Character(name="avg_npc_453_1#1$1",name2="avg_npc_454_1#1$1",focus=2)]
+[name="Adepto taciturno"]Allora non saremmo ottusi anche noi?
+[Character(name="avg_npc_453_1#1$1",name2="avg_npc_454_1#1$1",focus=1)]
+[name="Adepto inquietante"]L'ottusità è una parte della nostra natura che non abbiamo ancora abbandonato. Non siamo ancora diventati come loro.
+[Character(name="avg_npc_453_1#1$1",name2="avg_npc_454_1#1$1",focus=2)]
+[name="Adepto taciturno"]Sono sofismi.
+[Character(name="avg_npc_453_1#1$1",name2="avg_npc_454_1#1$1",focus=1)]
+[name="Adepto inquietante"]…Non lo nego. Ma vuoi forse stare a guardare quelle bestie di terraferma che fanno scempio del corpo di nostro fratello?
+[Character(name="avg_npc_453_1#1$1",name2="avg_npc_454_1#1$1",focus=2)]
+[name="Adepto taciturno"]…
+[Character(name="avg_npc_453_1#1$1",name2="avg_npc_454_1#1$1",focus=1)]
+[name="Adepto inquietante"]Siamo ancora sulla terraferma, e senza un Araldo a guidarci possiamo solo cercare da soli il modo di abbracciare l'oceano.
+[name="Adepto inquietante"]Prima di allora… seppelliamo nostro fratello, seppelliamolo. Dobbiamo piangere ogni morte inutile.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="avg_npc_449_1#10$1",name2="avg_npc_451_1#1$1")]
+[Background(image="bg_ibbar",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="avg_npc_449_1#10$1",name2="avg_npc_451_1#1$1",focus=1)]
+[name="Amaia"]…Chi può uccidere così facilmente una creatura del genere? Thiago?
+[Character(name="avg_npc_449_1#10$1",name2="avg_npc_451_1#9$1",focus=2)]
+[name="Thiago"]Cosa?
+[Character(name="avg_npc_449_1#10$1",name2="avg_npc_451_1#9$1",focus=1)]
+[name="Amaia"]Se fossero stati quattro o cinque soldati del Battaglione penale a braccarlo insieme, o una lanterna accesa al fuoco del giudizio, non ci sarebbe niente di strano.
+[Character(name="avg_npc_449_1#8$1",name2="avg_npc_451_1#9$1",focus=1)]
+[name="Amaia"]Ma… questo povero terrore marino ha una sola ferita sul corpo.
+[Character(name="avg_npc_449_1#4$1",name2="avg_npc_451_1#9$1",focus=1)]
+[name="Amaia"]Non ho mai visto con i miei occhi come combattono i leggendari Grandi Inquisitori, ma credo che, se in Iberia c'è qualcuno capace di tanto, possono essere solo loro.
+[Character(name="avg_npc_449_1#4$1",name2="avg_npc_451_1#4$1",focus=2)]
+[name="Thiago"]Impossibile! Nessuno ha visto Inquisitori venire a Gran Faro!
+[Character(name="avg_npc_449_1#5$1",name2="avg_npc_451_1#4$1",focus=1)]
+[name="Amaia"]Eppure questa cittadina, a cui gli estranei non si avvicinano quasi mai, sta ricevendo un visitatore dopo l'altro. Non si può dire che sia tutta colpa della negligenza dell'Inquisizione, no?
+[Character(name="avg_npc_449_1#5$1",name2="avg_npc_451_1#2$1",focus=2)]
+[name="Thiago"]Be'…
+[Character(name="avg_npc_449_1#10$1",name2="avg_npc_451_1#2$1",focus=1)]
+[name="Amaia"]Forse il rumore del Battaglione penale in marcia non sfugge alla gente comune, ma gli Inquisitori? Se si togliessero l'uniforme e nascondessero spada e lanterna, noi come faremmo ad accorgercene?
+[Character(name="avg_npc_449_1#10$1",name2="avg_npc_451_1#2$1",focus=2)]
+[name="Thiago"]…
+[Character(name="avg_npc_449_1#10$1",name2="avg_npc_451_1#7$1",focus=2)]
+[name="Thiago"]…Vuoi dire che un Inquisitore si è infiltrato qui? Proprio tra quei forestieri?
+[Character(name="avg_npc_449_1#4$1",name2="avg_npc_451_1#7$1",focus=1)]
+[name="Amaia"]Chissà.
+[Character(name="avg_npc_449_1#4$1",name2="avg_npc_451_1#1$1",focus=2)]
+[name="Thiago"]…Esco un attimo.
+[Character(name="avg_npc_449_1#5$1",name2="avg_npc_451_1#1$1",focus=1)]
+[name="Amaia"]Thiago!
+[Character(name="avg_npc_449_1#9$1",name2="avg_npc_451_1#1$1",focus=1)]
+[name="Amaia"]Credo che lo capisca anche tu: la maggior parte della gente… preferirebbe che fossero gli Inquisitori a liberarla da questi terrori marini.
+[Character(name="avg_npc_449_1#9$1",name2="avg_npc_451_1#4$1",focus=2)]
+[name="Thiago"]Lo so, certo che lo so. Ma io non porto rancore a un animale senza motivo; a quelle persone sì, a quegli… Inquisitori.
+[Dialog]
+[Character(name="avg_npc_449_1#9$1",name2="avg_npc_451_1#4$1")]
+[Character(name="avg_npc_449_1#9$1",name2="char_empty",fadetime=0.5)]
+[Delay(time=1)]
+[PlaySound(key="$doorclosequite")]
+[Delay(time=1)]
+[Character(name="avg_npc_449_1#4$1",name2="char_empty",focus=1)]
+[name="Amaia"]…Sigh.
+[Dialog]
+[Character]
+[Character(name="avg_npc_457_1#2$1",fadetime=1,focus=3)]
+[Delay(time=1)]
+Amaia accarezza piano il cadavere del terrore marino: la morte non gli ha lasciato una fine misera.
+Secondo il metro degli uomini appare così deforme, così spaventoso; ma da un'altra prospettiva? Come giudicherebbe questo animale perfetto il tribunale della natura e della vita?
+[StopMusic(fadetime=1)]
+Amaia non va avanti con quel pensiero. La taverna è deserta, o almeno sembra deserta: lei e Thiago ne sono convinti.
+[Dialog]
+[Character(fadetime=0.5)]
+[Delay(time=1)]
+[Background(image="bg_ibbar",screenadapt="coverall", xScale=1.05, yScale=1.05,fadetime=1.5,block=true)]
+[PlayMusic(intro="$nervous_intro", key="$nervous_loop", volume=0.4)]
+Ma le ombre cominciano a muoversi, e qualcosa ne esce; la luce fioca ne disegna il semplice profilo.
+[Dialog]
+[Character(name="avg_npc_445_1#1$1",blackstart=0.1,blackend=0.8,fadetime=3,focus=3,block=false)]
+Una persona. Un Ægir.
+[Character(name="avg_npc_449_1#10$1")]
+[name="Amaia"]…Sei stato tu?
+[Dialog]
+[Character]
+[Character(name="avg_npc_445_1#1$1",fadetime=1)]
+[Delay(time=1)]
+[name="Cacciatore bizzarro"](In lingua di Ægir) Non ha importanza.
+[Character(name="avg_npc_449_1#1$1",name2="avg_npc_445_1#1$1",focus=1)]
+[name="Amaia"]Non sembri uno del Battaglione penale…
+[Character(name="avg_npc_449_1#1$1",name2="avg_npc_445_1#1$1",focus=2)]
+[name="Cacciatore bizzarro"](In lingua di Ægir) Non potete ingannarmi.
+[Character(name="avg_npc_449_1#7$1",name2="avg_npc_445_1#1$1",focus=1)]
+[name="Amaia"]Aspetta, sei un Ægir? Allora è ancora meno probabile che tu sia un Inquisitore.
+[Character(name="avg_npc_449_1#7$1",name2="avg_npc_445_1#1$1",focus=2)]
+[name="Cacciatore bizzarro"](In lingua di Ægir) Il silenzio è il rumore più terrificante di questo mare. Non possiamo sopportarlo una seconda volta, nessuno di noi.
+[Character(name="avg_npc_449_1#9$1",name2="avg_npc_445_1#1$1",focus=1)]
+[name="Amaia"]Non capisco cosa stai dicendo, ma credo che dovresti andartene—
+[Character(name="avg_npc_449_1#9$1",name2="avg_npc_445_1#1$1",focus=2)]
+[name="Cacciatore bizzarro"]—(In lingua di Ægir) Il Vescovo di Sal Viento è morto.
+[Character(name="avg_npc_449_1#7$1",name2="avg_npc_445_1#1$1",focus=1)]
+[name="Amaia"]…
+[Character(name="avg_npc_449_1#7$1",name2="avg_npc_445_1#1$1",focus=2)]
+[name="Cacciatore bizzarro"](In lingua di Ægir) Non sono paziente quanto credi.
+[Character(name="avg_npc_449_1#8$1",name2="avg_npc_445_1#1$1",focus=1)]
+[name="Amaia"]Io…
+[Character(name="avg_npc_449_1#4$1",name2="avg_npc_445_1#1$1",focus=1)]
+[name="Amaia"](In lingua di Ægir) Non avrei mai pensato di vedere con i miei occhi un Cacciatore degli Abissi ancora vivo.
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(fadetime=0)]
+[Delay(time=0.6)]
+[Background(image="27_g16_lighthouse_street",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="avg_npc_451_1#2$1")]
+[name="Thiago"]Un Inquisitore… Impossibile, è impossibile che qui si presenti un Inquisitore…
+[Dialog]
+[Character]
+[PlaySound(key="$d_gen_walk_n")]
+[Character(name="avg_npc_450_1#11$1",fadetime=1)]
+[Delay(time=1)]
+[name="Elysium"]Signor Thiago! Poco fa—
+[Character(name="avg_npc_451_1#2$1")]
+[name="Thiago"]…
+[Character(name="avg_npc_450_1#11$1",name2="avg_npc_451_1#2$1",focus=1)]
+[name="Elysium"]Signor Thiago?
+[Character(name="avg_npc_450_1#11$1",name2="avg_npc_451_1#1$1",focus=2)]
+[name="Thiago"]…Vattene da questa cittadina il prima possibile. Tu, e le persone che stai aspettando.
+[name="Thiago"]Sei un bravo ragazzo, lo vedo, e lo dice anche Jordi, ma…
+[name="Thiago"]Ma in questa cittadina c'è qualcosa in agguato, niente di tutto questo è normale… No, Iberia non è più stata normale da allora.
+[Character(name="avg_npc_450_1#11$1",name2="avg_npc_451_1#1$1",focus=1)]
+[name="Elysium"]…Le darò retta, me ne andrò al più presto.
+[name="Elysium"]Però, poco fa, mi è sembrato di vedere davanti alla cappella—
+[Character(name="avg_npc_450_1#11$1",name2="avg_npc_451_1#4$1",focus=2)]
+[name="Thiago"]Dimmi, ragazzo, sei dell'Inquisizione? Ti sei avvicinato a Jordi per portarlo via?
+[Character(name="avg_npc_450_1#2$1",name2="avg_npc_451_1#4$1",focus=1)]
+[name="Elysium"]Signor Thiago?
+[Character(name="avg_npc_450_1#2$1",name2="avg_npc_451_1#4$1",focus=2)]
+[name="Thiago"]Mentirmi puoi, certo, ma io ti combatterò fino alla morte, forestiero.
+[Character(name="avg_npc_450_1#11$1",name2="avg_npc_451_1#4$1",focus=1)]
+[name="Elysium"]…No, non lo sono. Ci pensi: se fossi davvero venuto a prendere gli Ægir, perché avrei aspettato così a lungo?
+[Character(name="avg_npc_450_1#11$1",name2="avg_npc_451_1#2$1",focus=2)]
+[name="Thiago"]—
+[name="Thiago"]—È solo un terrore marino, niente di più. Siamo in riva al mare, e qualcosa di simile l'avevamo già visto più di dieci anni fa.
+[Character(name="avg_npc_450_1#11$1",name2="avg_npc_451_1#1$1",focus=2)]
+[name="Thiago"]Non agitarti tanto, forestiero, non è affar tuo.
+[Character(name="avg_npc_450_1#3$1",name2="avg_npc_451_1#1$1",focus=1)]
+[name="Elysium"]…Sindaco Thiago. Posso aiutarla a risolvere i guai della cittadina.
+[Character(name="avg_npc_450_1#3$1",name2="avg_npc_451_1#9$1",focus=2)]
+[name="Thiago"]Tu? Tu non devi fare proprio niente…
+[Character(name="avg_npc_450_1#11$1",name2="avg_npc_451_1#9$1",focus=1)]
+[name="Elysium"]Anche se Jordi finisse in pericolo?
+[Character(name="avg_npc_450_1#11$1",name2="avg_npc_451_1#7$1",focus=2)]
+[name="Thiago"]…
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(fadetime=0)]
+[Delay(time=0.6)]
+[Background(image="bg_ibbar",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="avg_npc_453_1#1$1",name2="avg_npc_454_1#1$1",fadetime=0.5)]
+[Delay(time=1)]
+[Character(name="avg_npc_453_1#1$1",name2="avg_npc_454_1#1$1",focus=1)]
+[name="Adepto inquietante"]…Nessuno? Perché Amaia e Thiago non ci sono…?
+[Dialog]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Character(name="avg_npc_453_1#1$1",name2="avg_npc_454_1#1$1",focus=1)]
+[name="Adepto inquietante"]—!
+[Character(name="avg_npc_453_1#1$1",name2="avg_npc_454_1#1$1",focus=2)]
+[name="Adepto taciturno"]Il suo odore!
+[Character(name="avg_npc_453_1#1$1",name2="avg_npc_454_1#1$1",focus=1)]
+[name="Adepto inquietante"]Maledetto Ægir, si è portato via Amaia?! Come osa—
+[name="Adepto inquietante"]—No, non è così. Amaia non sa combattere, ad Amaia non succederà niente…
+[Character(name="avg_npc_453_1#1$1",name2="avg_npc_454_1#1$1",focus=2)]
+[name="Adepto taciturno"]Almeno i resti di nostro fratello sono qui.
+[Character(name="avg_npc_457_1#2$1",focus=3)]
+[name="Terrore marino morto"]…
+[Character(name="avg_npc_453_1#1$1",name2="avg_npc_454_1#1$1",focus=2)]
+[name="Adepto taciturno"]…Cosa pensi di fare?
+[Character(name="avg_npc_453_1#1$1",name2="avg_npc_454_1#1$1",focus=1)]
+[name="Adepto inquietante"]Portiamolo via. Questa baracca di legno impregnata di marcio non è degna di fargli da bara.
+[name="Adepto inquietante"]Poi… gli troveremo un luogo di riposo adatto. Guardalo: anche la morte non è che una sua docile serva. Quell'assassino Ægir non lo capirà mai.
+[name="Adepto inquietante"]Andiamo.
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[Character(name="char_003_kalts_1#1",name2="npc_2004_Alty")]
+[Background(image="bg_ibchurch",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="char_003_kalts_1#1",name2="npc_2004_Alty",focus=2)]
+[name="Alty"]Mh… In altre parole, noi cosa saremmo? Un'assicurazione?
+[Character(name="char_003_kalts_1#1",name2="npc_2004_Alty",focus=1)]
+[name="Kal'tsit"]Capisco che non abbiate voglia di tornare in mare a combattere quegli esseri deformi.
+[name="Kal'tsit"]Siete nate in questo mare, e siete molto forti. Ma anche tornando al vostro vero aspetto, non riuscireste a liberarvi di quel pantano.
+[Character(name="char_003_kalts_1#1",name2="npc_2004_Alty",focus=2)]
+[name="Alty"]Uh. Così pericoloso?
+[Character(name="char_003_kalts_1#1",name2="npc_2004_Alty",focus=1)]
+[name="Kal'tsit"]Più pericoloso di quanto pensi.
+[Character(name="char_003_kalts_1#1",name2="npc_2004_Alty",focus=2)]
+[name="Alty"]Però, sul serio… a noi non è mai importato granché: vogliamo solo fare quello che ci piace. Credo che in questa terra la pensino così in tanti, no?
+[Character(name="char_003_kalts_1#1",name2="npc_2004_Alty",focus=1)]
+[name="Kal'tsit"]Se i Seaborn sapessero apprezzare la musica, anche se la catastrofe si abbattesse davvero su Terra, il pubblico non vi mancherebbe.
+[Character(name="char_003_kalts_1#1",name2="npc_2004_Alty",focus=2)]
+[name="Alty"]In realtà sono più perfetti degli uomini, hanno più possibilità di resistere a certe cose. Dagli qualche centinaio d'anni, e magari si adatteranno perfino all'Originium.
+[Character(name="char_003_kalts_1#1",name2="npc_2004_Alty",focus=1)]
+[name="Kal'tsit"]Lo so.
+[Character(name="char_003_kalts_1#1",name2="npc_2004_Alty",focus=2)]
+[name="Alty"]Mh… E tu, dottoressa?
+[name="Alty"]Noi, gli Ægir, i terrori marini, i Seaborn… e quei nostri miseri simili acquattati nel profondo dell'oceano…
+[name="Alty"]…per te che differenza c'è?
+[Character(name="char_003_kalts_1#1",name2="npc_2004_Alty",focus=1)]
+[name="Kal'tsit"]Siete nate molto tardi. Ci sono tante cose che non sapete.
+[Character(name="char_003_kalts_1#1",name2="npc_2004_Alty",focus=2)]
+[name="Alty"]Quando Frost si è risvegliata tra gli strati profondi della roccia, il suo primo pensiero è stato allontanarsi da quegli esseri estranei e da quei mostri.
+[name="Alty"]In mare non ci sono simili con cui parlare, e quelli sulla terraferma hanno quasi tutti nascosto il loro aspetto e si sono confusi con la terra. Per fortuna la musica riesce ad aprire una crepa nella solitudine.
+[Character(name="char_003_kalts_1#1",name2="npc_2004_Alty",focus=1)]
+[name="Kal'tsit"]Se tutto questo si concluderà bene, avrò molto tempo per parlare del passato.
+[name="Kal'tsit"]E non vorrei nemmeno che voi… prendeste davvero parte ai piani di Iberia e di Ægir.
+[Character(name="char_003_kalts_1#1",name2="npc_2004_Alty",focus=2)]
+[name="Alty"]Perché? Pensavo che non vedessi l'ora di servirti di noi.
+[Character(name="char_003_kalts_1#2",name2="npc_2004_Alty",focus=1)]
+[name="Kal'tsit"]È da troppo tempo che non ho contatti con Ægir. Le maree gemono, e le poche informazioni ostacolano le congetture.
+[name="Kal'tsit"]Non conosciamo ancora la vera origine di questa sciagura, e non possiamo ipotizzarne nessuno sviluppo.
+[name="Kal'tsit"]Nel caso peggiore, nemmeno voi potreste… Mh. Sembra che siano arrivati degli ospiti indesiderati.
+[Character(name="char_003_kalts_1#2",name2="npc_2004_Alty",focus=2)]
+[name="Alty"]…Mh?
+[name="Alty"]Hanno già il coraggio di farsi vedere apertamente in paese?
+[Dialog]
+[Character]
+[PlaySound(key="$doorknockquite")]
+[Delay(time=1)]
+Qualcuno bussa alla porta.
+Kal'tsit guarda in silenzio il portone della cappella: quelle spesse tavole di legno hanno attraversato innumerevoli disordini. Ogni graffio è un appunto del passato.
+Sa che cosa c'è fuori dalla porta, e cosa sia. Ma non si aspettava che i cultisti degli Abissi osassero già agire così sfacciatamente.
+O forse…
+[Dialog]
+[PlaySound(key="$dooropenquite")]
+[Character(name="avg_npc_453_1#1$1",name2="avg_npc_454_1#1$1",fadetime=1)]
+[Delay(time=1)]
+[Character(name="avg_npc_453_1#1$1",name2="avg_npc_454_1#1$1",focus=1)]
+[name="Adepto inquietante"]…
+[Character(name="avg_npc_453_1#1$1",name2="avg_npc_454_1#1$1",focus=2)]
+[name="Adepto taciturno"]Ci sono degli estranei. Un odore strano: sono quegli Ægir strani.
+[Character(name="avg_npc_453_1#1$1",name2="avg_npc_454_1#1$1")]
+I due cultisti entrano nella cappella. L'edificio di Laterano, un tempo avvolto nella fede, accoglie quei due individui dal volto indistinto.
+Tra le braccia stringono il loro “fratello”, un terrore marino; o, lasciando da parte il nome che altri gli hanno dato, semplicemente una vita spenta.
+[Character(name="char_003_kalts_1#1",name2="npc_2004_Alty",focus=2)]
+[name="Alty"]Quello che tengono in braccio è…
+[Character(name="char_003_kalts_1#1",name2="npc_2004_Alty",focus=1)]
+[name="Kal'tsit"]Un terrore marino. Non hanno intenzione di combattere.
+[Character(name="avg_npc_453_1#1$1")]
+[name="Adepto inquietante"]…
+Il cultista che stringe il corpo del fratello passa accanto a Kal'tsit senza voltarsi, come se ai suoi occhi quelle due seccatrici non esistessero.
+Come se, dalla soglia della cappella, stesse camminando verso un abisso di martirio.
+[Character(name="avg_npc_453_1#1$1")]
+[name="Adepto inquietante"](In una stentata lingua di Ægir) Fratello, fratello. Ascoltami.
+[name="Adepto inquietante"](In una stentata lingua di Ægir) È per la nostra incapacità che ti è capitata questa disgrazia, è per la nostra viltà che non sei potuto tornare nel mare.
+[name="Adepto inquietante"](In una stentata lingua di Ægir) Perdonami, fratello. Riesco a sentire la tua voce.
+[name="Adepto inquietante"](In una stentata lingua di Ægir) Il mondo crede che la morte sia la fine di ogni essere vivente, ma noi sappiamo che, una volta trascesa l'esistenza individuale, perfino la morte è impotente.
+[Dialog]
+[PlaySound(key="$d_avg_clothmovement",volume=0.5)]
+[Blocker(a=0,fadetime=0.2, block=true)]
+[Characteraction(name="middle", type="jump", xpos=25,power=0,times=1, fadetime=0.5, block=true)]
+[Blocker(a=0,fadetime=0.5, block=true)]
+[Characteraction(name="middle", type="jump", xpos=-25, power=0,times=1, fadetime=0.5, block=true)]
+[Blocker(a=0,fadetime=0.5, block=true)]
+Posa a terra i resti del fratello, respira, cade in ginocchio, gli occhi pieni di dolore.
+[Character(name="avg_npc_453_1#1$1")]
+[name="Adepto inquietante"](In una stentata lingua di Ægir) Finché non torneremo nel mare, sarò io la tua bara. Ti riporterò negli abissi.
+[name="Adepto inquietante"](In una stentata lingua di Ægir) Vieni, fratello, riposa in eterno. Saremo una cosa sola.
+Assumere proteine dalla bocca è un atto di nutrizione, e lui non ha intenzione di mangiare suo fratello.
+Deve unire i due in uno solo con un altro metodo, più primitivo.
+“Innesto”.
+[Dialog]
+[Delay(time=1)]
+[Character(name="avg_npc_453_1#1$1")]
+[CameraShake(duration=2, xstrength=10, ystrength=12, vibrato=30, randomness=20,fadeout=true, block=false)]
+[Blocker(a=0.3, r=0.7, g=0, b=0, fadetime=0.1, block=true)]
+[playsound(key="$yoyo_n")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[name="Adepto inquietante"]Ugh, aaah—
+[Delay(time=1)]
+[Character(name="char_003_kalts_1#1",name2="npc_2004_Alty",focus=2)]
+[name="Alty"]Che sta facendo?
+[Character(name="char_003_kalts_1#1",name2="npc_2004_Alty",focus=1)]
+[name="Kal'tsit"]—Si sta assimilando: si conficca a forza nel tronco parti del corpo del terrore marino. Il metodo più semplice.
+[Character(name="char_003_kalts_1#1",name2="npc_2004_Alty",focus=2)]
+[name="Alty"]Non dovremmo fermarlo? È un po' disgustoso, e per niente estetico.
+[Character(name="char_003_kalts_1#1",name2="npc_2004_Alty",focus=1)]
+[name="Kal'tsit"]Qualcuno lo fermerà. Ma non noi.
+[Dialog]
+[Character]
+[StopMusic(fadetime=1)]
+[PlaySound(key="$dooropenquite")]
+[Delay(time=1)]
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=20, randomness=20, block=false)]
+[Character(name="avg_npc_453_1#1$1",name2="avg_npc_454_1#1$1",focus=2)]
+[name="Adepto taciturno"]—! Juan!
+[Character(name="avg_npc_453_1#1$1",name2="avg_npc_454_1#1$1",focus=1)]
+[name="Adepto inquietante"]Haah… cosa… io… sento che è ancora vivo… Cos'hai detto?
+[Character(name="avg_npc_453_1#1$1",name2="avg_npc_454_1#1$1",focus=2)]
+[name="Adepto taciturno"]Quelli dell'Inquisizione!
+[Character(name="avg_npc_453_1#1$1",name2="avg_npc_454_1#1$1",focus=1)]
+[name="Adepto inquietante"]Tu… ugh, ugh, aaah…
+[Dialog]
+[Character]
+[playMusic(intro="$frontline_intro", key="$frontline_loop",fadetime=3, volume=0.4)]
+[PlaySound(key="$d_gen_walk_n")]
+[Character(name="avg_npc_447_1#1$1",fadetime=1)]
+[Delay(time=1)]
+[name="San Carmen"]…Che orrore.
+[name="San Carmen"]Per quanto abbandonata, questa cappella è un luogo sacro dell'Inquisizione di Iberia, e voi osate profanare apertamente le nostre leggi e i nostri dogmi.
+[Character(name="avg_npc_454_1#1$1")]
+[name="Adepto taciturno"]…Allora qualcuno dell'Inquisizione si era davvero infiltrato! Ma quell'Ægir che c'entra?!
+[name="Adepto taciturno"]Juan!
+[Character(name="avg_npc_453_1#1$1")]
+[name="Adepto inquietante"]Tu…! Iberico… ugh, aaah… maledetto!
+[name="Adepto inquietante"]Uccidetelo!
+[Dialog]
+[Character(name="avg_npc_447_1#1$1")]
+[Blocker(a=, r=0,g=0, b=0, fadetime=0.3, block=true)]
+[Character]
+[Character(name="avg_npc_453_1#1$1")]
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=20,fadeout=true, block=false)]
+[playsound(key="$p_imp_sword_n")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0,block=true)]
+[Blocker(a=0.3, r=1, g=0, b=0, fadetime=0.03,block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.02,block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5,block=true)]
+[name="Adepto inquietante"]Aaargh!
+[Dialog]
+[playsound(key="$bodyfalldown2", volume=0.5)]
+[Character(fadetime=0.5)]
+[Delay(time=1)]
+[Character(name="avg_npc_447_1#1$1")]
+[name="San Carmen"]I terrori marini del lago oscuro si susseguono come colline al crepuscolo, impregnati dell'odore della carne in putrefazione; il traditore per poco non usurpa il trono della nuova patria, e ride a squarciagola.
+[name="San Carmen"]Dopo Sal Viento, proprio una cittadina così insignificante. A quanto pare l'Inquisizione sottovaluta ancora l'influenza della Chiesa degli Abissi: vi infiltrate davvero ovunque.
+[Character(name="avg_npc_454_1#1$1")]
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=20,fadeout=true, block=false)]
+[name="Adepto taciturno"]Juan! L'Inquisitore! Tu, maledetto—!
+[Character(name="avg_npc_447_1#1$1")]
+[name="San Carmen"]Siete più deboli e incapaci di qualunque feccia degli Abissi io abbia mai visto. Perché restate in una cittadina così anonima?
+[Character(name="avg_npc_447_1#3$1")]
+[name="San Carmen"]Rispondimi.
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=3)]
+[Character]

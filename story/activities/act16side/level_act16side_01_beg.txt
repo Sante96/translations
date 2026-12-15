@@ -1,0 +1,388 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="26_g3_laterano_cathedralballroom",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[playMusic(intro="$m_dia_street_intro", key="$m_dia_street_loop", volume=0.4)]
+[character(name="avg_npc_263_1#1$1",name2="avg_npc_262_1#2$1",fadetime=1,block=true)]
+[delay(time=1)]
+[character(name="avg_npc_263_1#1$1",name2="avg_npc_262_1#2$1",focus=2)]
+[name="Sciurus"]Yucatan… non ti sembra che il cibo di Laterano abbia qualcosa che non va…?
+[character(name="avg_npc_263_1#7$1",name2="avg_npc_262_1#2$1",focus=1)]
+[name="Yucatan"]Rispetto a Kjerag, qui i sapori tendono un po' troppo al dolce, è vero.
+[character(name="avg_npc_263_1#1$1",name2="avg_npc_262_1#2$1",focus=1)]
+[name="Yucatan"]Ma, Rus, a te non piacciono i dolci?
+[character(name="avg_npc_263_1#1$1",name2="avg_npc_262_1#8$1",focus=2)]
+[name="Sciurus"]Non per questo deve essere tutto dolce!
+[character(name="avg_npc_263_1#1$1",name2="avg_npc_262_1#9$1",focus=2)]
+[name="Sciurus"]Sigh, comincio ad avere nostalgia di Kjerag.
+[name="Sciurus"]È tutta colpa di quella stronza di Ratatos, con la sua storia del cogliere ogni occasione per risollevare la posizione della famiglia… e poi lei non viene, e scarica me in un posto così lontano.
+[character(name="avg_npc_263_1#1$1",name2="avg_npc_262_1#9$1",focus=1)]
+[name="Yucatan"]Vuol dire che la signora Ratatos si fida di te. Dopo quella faccenda, quando eravamo con le spalle al muro, è stato grazie agli sforzi tuoi e della signora Ratatos che i Browntail hanno conservato la loro posizione.
+[character(name="avg_npc_263_1#1$1",name2="avg_npc_262_1#10$1",focus=2)]
+[name="Sciurus"]E di nuovo ti tiri fuori, Yucatan. Non è che in fondo ti piace stare dietro le quinte?
+[character(name="avg_npc_263_1#8$1",name2="avg_npc_262_1#10$1",focus=1)]
+[name="Yucatan"]A me basta vedere Rus brillare: non chiedo altro.
+[character(name="avg_npc_263_1#8$1",name2="avg_npc_262_1#4$1",focus=2)]
+[name="Sciurus"]…Mmh, da quando sei diventato così bravo con le parole dolci?!
+[character(name="avg_npc_263_1#8$1",name2="avg_npc_262_1#4$1",focus=1)]
+[name="Yucatan"]Però, signora, forse questa conferenza vale davvero più di quanto pensassimo.
+[name="Yucatan"]Prima di partire credevamo addirittura che ben poche nazioni avrebbero risposto all'invito. A quanto pare abbiamo sottovalutato l'influenza di Laterano.
+[character(name="avg_npc_263_1#8$1",name2="avg_npc_262_1#3$1",focus=2)]
+[name="Sciurus"]Avrai anche ragione… ma non provare a cambiare discorso!
+[dialog]
+[character(name="avg_npc_262_1#3$1",name2="avg_npc_175")]
+[delay(time=0.51)]
+[characteraction(name="right", type="move", xpos=-80, fadetime=1,block=false)]
+[delay(time=1)]
+[characteraction(name="right", type="move", xpos=-100, fadetime=0.3,block=false)]
+[PlaySound(key="$bodyfalldown1",volume=0.4)] 
+[stopmusic(fadetime=1)]
+[characteraction(name="right", type="move", xpos=50, fadetime=0.5,block=false)]
+[characteraction(name="left", type="move", xpos=-50, fadetime=0.5,block=false)]
+[CameraShake(duration=0.9, ystrength=20, vibrato=30, randomness=50, fadeout=true, block=false)]
+[PlaySound(key="$bodyfalldown2",volume=0.8)] 
+[Delay(time=1.3)]
+[Dialog]
+[Character]
+[playMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.4)]
+[character(name="avg_npc_175")]
+[name="Leithaniano sprezzante"](In lingua di Leithanien) Insomma, ma non guardi dove vai?!
+[character(name="avg_npc_262_1#4$1",name2="avg_npc_175",focus=1)]
+[name="Sciurus"](In lingua di Leithanien) Veramente sei tu che mi sei venuta addosso.
+[character(name="avg_npc_262_1#4$1",name2="avg_npc_175",focus=2)]
+[name="Leithaniano sprezzante"]Parli la nostra lingua da cani. Da che buco di provincia sbuchi?
+[character(name="avg_npc_262_1#7$1",name2="avg_npc_175",focus=1)]
+[name="Sciurus"]Vengo da Kjerag, e Kjerag non è affatto un buco di provincia.
+[character(name="avg_npc_262_1#7$1",name2="avg_npc_175",focus=2)]
+[name="Leithaniano sprezzante"]Kjerag?
+[name="Leithaniano sprezzante"]E che posto sarebbe, Kjerag?
+[character(name="avg_npc_175",name2="avg_npc_360_1#1$1",focus=2)]
+[name="Messaggero allegro"]Signora Sharon, Kjerag è il Regno delle Nevi che si trova nella zona cuscinetto tra Victoria, Columbia e Kazimierz.
+[character(name="avg_npc_175")]
+[name="Leithaniano sprezzante"]Ci sono nazioni, in quelle montagne innevate? Ah, allora è proprio un buco di provincia!
+[name="Leithaniano sprezzante"]L'emissaria di un misero staterello di periferia osa tenere testa a me, una duchessa?
+[character(name="avg_npc_262_1#7$1",name2="avg_npc_175",focus=1)]
+[name="Sciurus"]…Signora, primo: ci tengo a ribadirlo, Kjerag non è il “buco di provincia” di cui parla. Se non conosce il mio paese, forse è perché la sua cultura ha qualche lacuna.
+[name="Sciurus"]Secondo: è lei che mi è venuta addosso. Mi chieda scusa.
+[character(name="avg_npc_262_1#7$1",name2="avg_npc_175",focus=2)]
+[name="Leithaniano sprezzante"]Come osi…!
+[character(name="avg_npc_175",name2="avg_npc_360_1#1$1",focus=2)]
+[name="Messaggero allegro"]Signora Sharon, siamo nella Cattedrale…
+[dialog]
+[character]
+[playsound(key="$d_gen_walk_n")]
+[Character(name="avg_npc_355_1#9$1",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Oren"]Signora Sharon, mi permetta di ricordarle che ora si trova a Laterano, non nei suoi possedimenti di Leithanien.
+[character(name="avg_npc_355_1#9$1",name2="avg_npc_175",focus=2)]
+[name="Leithaniano sprezzante"]E tu chi saresti?
+[character(name="avg_npc_355_1#9$1",name2="avg_npc_175",focus=1)]
+[name="Oren"]Un Messaggero di Laterano.
+[character(name="avg_npc_355_1#9$1",name2="avg_npc_175",focus=2)]
+[name="Leithaniano sprezzante"]Messaggero, cosa vorresti dire? “Siamo nella Cattedrale”… e allora? Da padroni di casa, vorreste farmi capire che Laterano sta dalla parte di quella provinciale?
+[character(name="avg_npc_355_1#9$1",name2="avg_npc_175",focus=1)]
+[name="Oren"]Laterano sta dalla parte delle regole. Perciò, signora Sharon, dovrebbe chiedere scusa alla signora Sciurus.
+[character(name="avg_npc_262_1#4$1",name2="avg_npc_355_1#9$1",focus=1)]
+[name="Sciurus"]Conosce il mio nome?
+[character(name="avg_npc_355_1#1$1")]
+[name="Oren"]Conoscere i nomi degli emissari di tutte le nazioni è il minimo, non trova?
+[character(name="avg_npc_355_1#1$1",name2="avg_npc_175",focus=2)]
+[name="Leithaniano sprezzante"]Oh? Allora sai benissimo chi sono io.
+[character(name="avg_npc_355_1#9$1",name2="avg_npc_175",focus=1)]
+[name="Oren"]Certo: la duchessa Francis di Leithanien.
+[name="Oren"]Ma mi permetta di ricordarle ancora una volta che questa è Laterano, signora.
+[name="Oren"]A Laterano, la prego di rispettare i precetti e le regole. Qualunque privilegio lei abbia in Leithanien, a Laterano non esiste.
+[character(name="avg_npc_355_1#9$1",name2="avg_npc_175",focus=2)]
+[name="Leithaniano sprezzante"]È così che Laterano tratta i suoi ospiti?
+[character(name="avg_npc_355_1#9$1",name2="avg_npc_175",focus=1)]
+[name="Oren"]Se lei è disposta a essere “ospite di Laterano”, Laterano la tratterà con tutto il riguardo.
+[Dialog]
+[Character]
+[Delay(time=0.51)]
+[playsound(key="$d_gen_walk_n")]
+[character(name="avg_npc_361_1#1$1",fadetime=1.5)]
+[delay(time=2)]
+[character(name="avg_npc_361_1#3$1")]
+[name="Velliv"]—Oren, da quando parli a nome di Laterano?
+[character(name="avg_npc_355_1#3$1",name2="avg_npc_361_1#3$1",focus=1)]
+[name="Oren"]Da Messaggero di Laterano, non ne avrei il diritto?
+[character(name="avg_npc_355_1#3$1",name2="avg_npc_361_1#1$1",focus=2)]
+[name="Velliv"]Nella Cattedrale, no.
+[character(name="avg_npc_361_1#5$1")]
+[name="Velliv"]Signora Sharon, la prego, si calmi.
+[character(name="avg_npc_175")]
+[name="Leithaniano sprezzante"]Hmpf, cardinale, non le pare un po' tardi per voler mettere tutto a tacere?
+[character(name="avg_npc_361_1#5$1")]
+[name="Velliv"]Duchessa, le chiedo sinceramente di perdonarci. Il Messaggero che le ha mancato di rispetto riceverà la giusta punizione. Più tardi, nell'albergo in cui alloggia, potrà constatare di persona la buona fede della Curia.
+[name="Velliv"]Signora Sciurus, chiedo perdono anche a lei: questo piccolo malinteso è dovuto a una nostra mancanza. Se vorrà accettare con magnanimità le mie scuse, vorrei invitarla tra poco nella sala laterale per parlare un po'.
+[Dialog]
+[character(name="avg_npc_262_1#7$1",name2="avg_npc_263_1#1$1")]
+[Delay(time=0.51)]
+Sciurus guarda Yucatan, che annuisce appena.
+[Dialog]
+[Character]
+[character(name="avg_npc_175")]
+[name="Leithaniano sprezzante"]Pff, quelli di Laterano. Lasciamo perdere.
+[character(name="avg_npc_361_1#6$1")]
+[name="Velliv"]Alessoe, Mattina, abbiate cura dei nostri tre illustri ospiti al posto mio.
+[character(name="avg_npc_355_1#3$1",name2="avg_npc_361_1#1$1",focus=2)]
+[name="Velliv"]Oren, vieni con me.
+[character(name="avg_npc_355_1#10$1",name2="avg_npc_361_1#1$1",focus=1)]
+[name="Oren"]La punizione, eh? Sì, sì…
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=3, block=true)]
+[Character]
+[Background(image="26_g7_laterano_ward",screenadapt="showall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[Delay(time=2)]	
+[playsound(key="$d_gen_transmissionget")]
+[character(name="avg_4036_forcer_1#1$1")]
+[name="Ezell"]Sì, la defunta di Pagus Stevonus non ha lasciato né un testamento né dati di preregistrazione. Più tardi tornerò all'Ufficio Notarile e avvierò la procedura di seconda verifica.
+[character(name="avg_4036_forcer_1#9$1")]
+[name="Ezell"]Adesso? Sono all'ospedale centrale di Pagus Stevonus… No, no, io sto bene, ho trovato una bambina che si è fatta male cadendo e la sto accompagnando a fare gli esami…
+[name="Ezell"]No, non ho causato nessun incidente stradale…
+[character(name="avg_4036_forcer_1#1$1")]
+[name="Ezell"]Sì, i genitori non sono qui. È ancora priva di sensi, per ora non si può accertare la sua situazione familiare. Quando si sveglierà, la riporterò dai suoi tutori.
+[name="Ezell"]Ah, se non dovesse svegliarsi presto, forse avrò bisogno di usare le autorizzazioni dell'Ufficio Notarile…
+[character(name="avg_4036_forcer_1#3$1")]
+[name="Ezell"]…Eh? Posso considerarlo uno dei compiti del tirocinio? …Va bene, quando avrò finito completerò i documenti dell'incarico.
+[stopmusic(fadetime=2)]
+[playsound(key="$transmission")]
+[Dialog]
+[Character]
+[delay(time=1)]
+[playMusic(intro="$path_intro", key="$path_loop", volume=0.4)]
+[character(name="avg_4036_forcer_1#1$1",name2="avg_npc_368_1#1$1",focus=1)]
+[name="Ezell"]…Ah, scusa, ho finito la chiamata.
+[character(name="avg_4036_forcer_1#1$1",name2="avg_npc_368_1#1$1",focus=2)]
+[name="Inserviente chiacchierone"]Non c'è problema! Il medico ha finito la visita: nessuna ferita, nemmeno alla testa, quindi non dovrebbe essere svenuta per una botta.
+[name="Inserviente chiacchierone"]Però la piccola ha qualche linea di febbre, forse era già malata. Per capire il motivo esatto dello svenimento ci vorranno altri esami, ma non dovrebbe essere niente di grave.
+[name="Inserviente chiacchierone"]Il medico l'ha sistemata nella stanza 2127, puoi aspettare lì i risultati degli esami.
+[name="Inserviente chiacchierone"]È tua sorella? Sei in servizio? Perché un esecutore in servizio si porta dietro la sorellina? Qui a Pagus Stevonus non capita quasi mai di vedere un esecutore!
+[character(name="avg_4036_forcer_1#1$1",name2="avg_npc_368_1#1$1",focus=1)]
+[name="Ezell"]…Non è mia sorella.
+[character(name="avg_4036_forcer_1#1$1",name2="avg_npc_368_1#1$1",focus=2)]
+[name="Inserviente chiacchierone"]E allora perché l'hai portata all'ospedale? È il bersaglio del tuo incarico? Santo cielo, gli esecutori sono davvero così spietati? Applicare la legge contro una bambina così piccola? Che cosa ha fatto?
+[character(name="avg_4036_forcer_1#6$1",name2="avg_npc_368_1#1$1",focus=1)]
+[name="Ezell"]…L'ho solo trovata per strada. Non è il bersaglio del mio incarico, dev'essere una bambina che abita da quelle parti.
+[character(name="avg_4036_forcer_1#6$1",name2="avg_npc_368_1#1$1",focus=2)]
+[name="Inserviente chiacchierone"]Ah sì? Allora si sarà trasferita da poco.
+[name="Inserviente chiacchierone"]A Pagus Stevonus c'è solo questo ospedale, e quando i bambini della zona si ammalano vengono tutti qui… Dovresti vedere l'ambulatorio di pediatria ai cambi di stagione, che fatica!
+[name="Inserviente chiacchierone"]Per fortuna la settimana prossima passo al reparto di convalescenza, a rotazione. Lo conosci, il nostro reparto di convalescenza? È famosissimo!
+[name="Inserviente chiacchierone"]L'anno scorso, alla gara di tiro rapido in sedia a rotelle del reparto… santo cielo, non avevo mai visto un fucile così veloce! Secondo me chi ha vinto era un cavaliere del fucile… anche se un po' giovane.
+[name="Inserviente chiacchierone"]Cos'è quella faccia? Non te l'ho detto che il nostro reparto di convalescenza è famoso? Qui si stanno rimettendo in sesto parecchie persone della Cattedrale!
+[character(name="avg_4036_forcer_1#3$1",name2="avg_npc_368_1#1$1",focus=1)]
+[name="Ezell"]…Hai appena detto che la bambina che ho portato qui si è trasferita da poco a Pagus Stevonus?
+[character(name="avg_4036_forcer_1#3$1",name2="avg_npc_368_1#1$1",focus=2)]
+[name="Inserviente chiacchierone"]Perché non l'ho mai vista, ecco. Se non è tua sorella, una bambina così piccola non può mica essere arrivata qui da un altro pagus, no?
+[name="Inserviente chiacchierone"]Certo, può anche darsi che per caso non l'abbia mai vista io. Ma questa piccola si vede subito che è il tipo che si ammala un giorno sì e l'altro pure… Ne ho viste fin troppe!
+[name="Inserviente chiacchierone"]Dov'ero rimasta? All'ambulatorio di pediatria? La settimana scorsa…
+[character]
+[name="Infermiera severa"]Elisa, stai di nuovo chiacchierando con i familiari. Il medico vuole che tu vada al centro analisi a ritirare i risultati.
+[character(name="avg_npc_368_1#1$1")]
+[name="Inserviente chiacchierone"]Vado—
+[dialog]
+[playsound(key="$rungeneral")]
+[character(fadetime=1)]
+[delay(time=1.5)] 
+[character(name="avg_4036_forcer_1#4$1")]
+[name="Ezell"]…
+[Dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[character]
+[delay(time=1)]
+[playMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]
+[character(name="avg_npc_366_1#1$1")]
+[name="Medico scrupoloso"]…Sei sicura di aver preso il referto giusto?
+[character(name="avg_npc_368_1#1$1")]
+[name="Inserviente chiacchierone"]Sì, c'è qualche problema?
+[character(name="avg_npc_366_1#1$1")]
+[name="Medico scrupoloso"]Non ho mai visto un'analisi del sangue così strana.
+[name="Medico scrupoloso"]…Ecco, fotocopiato. Porta l'originale all'ufficio del direttore, insieme al biglietto che ho scritto.
+[name="Medico scrupoloso"]Io devo fare un salto al reparto di convalescenza.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Background(image="26_g10_laterano_roof",screenadapt="showall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]	
+[character(name="avg_npc_365_1#1$1")]
+[name="Cittadino di Laterano?"]…Tsk, l'inserviente sta andando verso l'ufficio del direttore. Patia, che facciamo?
+[character(name="avg_npc_357_1#1$1",blackstart=0.2,blackend=0.7)]
+[name="Patia"]…Due di voi vadano a fermare chi porta il referto. Niente chiasso: basta trattenerla un po' e guadagnare tempo.
+[name="Patia"]E il medico?
+[character(name="avg_npc_365_1#1$1")]
+[name="Cittadino di Laterano?"]Sembra che stia andando al reparto di convalescenza. Non da Cecelia, comunque.
+[character(name="avg_npc_357_1#1$1",blackstart=0.2,blackend=0.7)]
+[name="Patia"]Mh? Meglio così. In questo modo quell'esecutore, per ora, non saprà niente.
+[name="Patia"]Tutti gli altri con me: allontaniamo l'esecutore e portiamo via Cecelia prima che arrivino quelli dell'ospedale.
+[name="Patia"]Ricordate: in fretta, ma senza maltrattare Cecelia.
+[name="Patia"]È una di noi.
+[name="Patia"]Non fate in modo che ci odi.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[Background(image="bg_black",screenadapt="showall")]
+[Delay(time=1)]
+[playMusic(intro="$distressed_intro", key="$distressed_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]	
+[Subtitle(text="Mamma, perché ogni volta per andare da papà dobbiamo fare tutta questa strada? È così buio…", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="Perché… papà non può venire nella città di Laterano, non può vivere con noi.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="Perché?", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="Perché lui è diverso da noi.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="Allora non possiamo stare noi con papà?", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="…Papà non vorrebbe che Cecelia stesse con lui. Un giorno capirai…", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="Perché… papà non mi vuole bene? Non sono stata abbastanza brava?\nSe faccio la brava bambina, papà potrà stare sempre con noi?", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle(text="…Cecelia, devi credere a papà: ti vuole bene, anche se non è qui con noi.", x=300, y=370, alignment="left", size=24, delay=0.04, width=700)]
+[Subtitle]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Background]
+[Image(image="26_i01",screenadapt="showall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]	
+[name="Cecelia"]Mmh… mm…
+[name="Cecelia"]Mamma…
+[name="Ezell"]Ti sei svegliata!
+[name="Cecelia"]Chi sei… dove sono…
+[name="Ezell"]Sei in ospedale, piccola. Sei svenuta per strada, non ho trovato né il tuo papà né la tua mamma, e così ti ho portata qui.
+[name="Cecelia"]Ospedale… questo è un ospedale?
+[name="Cecelia"]No… tu… tu hai la divisa, la mamma ha detto…
+[name="Cecelia"]…
+[name="Ezell"]La tua mamma ti ha detto qualcosa?
+[name="Ezell"](A pensarci bene, la prima volta che mi ha visto, non si è nascosta da me…?)
+[name="Ezell"]Va tutto bene, piccola, posso portarti dalla tua mamma. Non sono cattivo.
+[name="Cecelia"]Puoi aiutarmi a trovare la mamma? La mamma, la mamma l'hanno portata via delle persone con la tonaca!
+[name="Ezell"](…Che sia un rapimento?! Per questo era rimasta lì da sola?)
+[name="Ezell"]Piccola, stai tranquilla. Sono un esecutore dell'Ufficio Notarile, ti aiuterò a trovare la tua mamma. Come l'hanno portata via?
+[name="Cecelia"]…Tu sei dell'Ufficio Notarile…
+[name="Ezell"]Esatto, sono dell'Ufficio Notarile, mi chiamo Ezell. Guarda, questo è il mio tesserino.
+[name="Cecelia"]…
+[name="Cecelia"]Mi aiuterai davvero a trovare la mamma?
+[name="Ezell"]Certo. Come ti chiami?
+[name="Cecelia"]…Sono Cecelia.
+[name="Cecelia"]…Mmh…
+[Dialog]
+[Blocker(a=1, r=255, g=255, b=255, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[PlaySound(key="$flashback", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.2, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[PlaySound(key="$flashback", volume=0.4)]
+[Image(image="26_i15",screenadapt="showall",fadetime=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=false)]
+[Delay(time=2)]
+[name="Ezell"]?! L'aureola… com'è possibile…
+[name="Ezell"](Che succede… Anche nei momenti di umore più nero, l'aureola di un Sankta non si affievolisce così.)
+[name="Ezell"](A meno che…)
+[name="Ezell"](…Ma una bambina così piccola probabilmente non ha ancora nemmeno ricevuto il fucile custode, come potrebbe…?)
+[name="Cecelia"]…Mmh…
+[name="Ezell"](No, prima di tutto questo…)
+[name="Ezell"]Cecelia, stai molto male? La tua aureola…?
+[name="Cecelia"]…A volte… fa così… la mamma dice che è perché sono malata… tra un po' passa…
+[name="Ezell"]…
+Ezell si rende conto di una cosa.
+In questo momento Cecelia sta soffrendo, ed è in ansia perché non trova la madre.
+Eppure lui non percepisce il dolore e l'ansia che dovrebbero arrivargli da lei.
+Cecelia… è senza dubbio una Sankta.
+Com'è possibile?
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Image]
+[Background(image="26_g7_laterano_ward",screenadapt="showall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]	
+[character(name="avg_4036_forcer_1#3$1")]
+[name="Ezell"]Cecelia, tu…
+[dialog]
+[character]
+[PlaySound(key="$doorknockquite",volume=0.8)] 
+[delay(time=1)]
+[playsound(key="$d_gen_walk_n")]
+[character(name="avg_npc_365_1#1$1",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Inserviente impacciato"]Sei un familiare della bambina?
+[character(name="avg_4036_forcer_1#1$1")]
+[name="Ezell"]Più o meno.
+[character(name="avg_npc_365_1#1$1")]
+[name="Inserviente impacciato"]Vieni con me. La situazione della bambina è un po' particolare, il medico dice che deve parlarti in privato.
+[character(name="avg_4036_forcer_1#7$1")]
+[name="Ezell"]…
+[name="Ezell"]…Prima c'è stata una forte raffica di vento. Chiudo la finestra, non vorrei che prendesse freddo.
+[character(name="avg_npc_365_1#1$1")]
+[name="Inserviente impacciato"]Mh? Fai pure.
+[character]
+[Dialog]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=1)]
+[character(name="avg_4036_forcer_1#8$1")]
+[name="Ezell"]Ecco fatto. Cecelia, riposati qui, torno subito.
+[character(name="avg_npc_367_1#1$1")]
+[name="Inserviente gentile"]Cecelia, non preoccuparti, restiamo noi con te.
+[character(name="avg_4036_forcer_1#9$1")]
+[name="Ezell"]…
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[Image]
+[Background(image="26_g10_laterano_roof",screenadapt="showall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]	
+[character(name="avg_4036_forcer_1#1$1")]
+[name="Ezell"]Questa è la terrazza.
+[name="Ezell"]Hai detto che la situazione di Cecelia è particolare. In che senso?
+[character(name="avg_npc_365_1#1$1")]
+[name="Inserviente impacciato"]Mh, di preciso… non si sa ancora, bisogna aspettare la diagnosi. Il medico arriva tra poco. Aspetta un attimo e senti cosa dice lui.
+[character(name="avg_4036_forcer_1#6$1")]
+[name="Ezell"]…Ho già fatto rapporto all'Ufficio Notarile sulla situazione di Cecelia, i miei colleghi stanno arrivando.
+[playMusic(intro="$nervous_intro", key="$nervous_loop", volume=0.4)]
+[character(name="avg_npc_365_1#1$1")]
+[CameraShake(duration=0.5, ystrength=40, vibrato=30, randomness=50, fadeout=true, block=false)]
+[name="Inserviente impacciato"]…Cosa?!
+[character(name="avg_4036_forcer_1#6$1")]
+[name="Ezell"]Chi sei?
+[character(name="avg_npc_365_1#1$1")]
+[name="Inserviente impacciato"]…Lavoro qui, che stai dicendo? Il medico arriva tra poco.
+[character(name="avg_4036_forcer_1#6$1")]
+[name="Ezell"]Un normale inserviente d'ospedale si agiterebbe sentendo nominare l'“Ufficio Notarile”?
+[character(name="avg_npc_365_1#1$1")]
+[name="Inserviente impacciato"]Mi hai fregato… Bastava che restassi qui per un po'. Se fossi in te, non mi andrei a cercare guai.
+[name="Inserviente impacciato"]Patia ha detto di andarci piano con Cecelia… ma con te non ha detto niente.
+[character(name="avg_4036_forcer_1#2$1")]
+[name="Ezell"]“Patia”, hai detto?
+[character(name="avg_npc_365_1#1$1")]
+[name="Inserviente impacciato"]…Ti consiglio di dimenticarlo.
+[name="Inserviente impacciato"]Uscite tutti: facciamo riposare un po' questo ragazzino dell'Ufficio Notarile.
+[Dialog]
+[PlaySound(key="$whistle_long",volume=0.8)] 
+[delay(time=1)]
+[stopmusic(fadetime=2)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=3, block=true)]
+[Dialog]
+[Character]
+[Image]

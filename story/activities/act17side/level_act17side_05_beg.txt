@@ -1,0 +1,665 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[stopmusic]
+[Dialog]
+[Background(image="bg_ibchurch",screenadapt="coverall")]
+[playMusic(intro="$nervous_intro", key="$nervous_loop", volume=0.4,fadetime=3)]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[Character(name="npc_2001_Aya_1")]
+[name="Aya"]Non riesci più ad aspettare?
+[Character(name="npc_2003_Frost_1")]
+[name="Frost"]…
+[Character(name="npc_2004_Alty")]
+[name="Alty"]Se quello che ha detto Kal'tsit è vero, forse nessuno di noi può più permettersi di aspettare.
+[name="Alty"]Anche se camminiamo sulla terraferma, continuiamo a esistere nel mare. Quei discendenti corrotti… stanno cambiando l'“ambiente”.
+[name="Alty"]Prima o poi toccherà anche a noi. Adesso ce ne stiamo qui ad aspettare la fine con le mani in mano.
+[Character(name="npc_2001_Aya_1")]
+[name="Aya"]Non siamo i soli ad aspettare la fine con le mani in mano, e ognuno ha i suoi motivi.
+[name="Aya"]Prendila con filosofia: magari è solo che questa terra non è più adatta a noi.
+[Character(name="npc_2003_Frost_1")]
+[name="Frost"](Assolo d'approvazione)
+[name="Frost"]La musica… non basta.
+[name="Frost"]Voglio fare qualcosa.
+[Character(name="npc_2002_Dan_1")]
+[name="Dan"]Facciamo qualcosa, per la musica!
+[Character(name="npc_2003_Frost_1")]
+[name="Frost"](Assolo d'approvazione)
+[Character(name="npc_2004_Alty")]
+[name="Alty"]E quindi?
+[Character(name="npc_2001_Aya_1")]
+[name="Aya"]Mh… tanto, a stare qui, aspettiamo comunque…
+[name="Aya"]Prendilo come un allenamento prima del concerto. Non nuotare troppo al largo, Frost.
+[Character(name="npc_2003_Frost_1")]
+[name="Frost"]…Allenamento. E voi?
+[Character(name="npc_2001_Aya_1")]
+[name="Aya"]Io passo.
+[Character(name="npc_2004_Alty")]
+[name="Alty"]Non ne ho voglia.
+[Character(name="npc_2002_Dan_1")]
+[name="Dan"]Sento che l'ispirazione è quasi pronta, manca pochissimo, un pelino.
+[Character(name="npc_2003_Frost_1")]
+[name="Frost"]…Va bene. (Assolo travolgente)
+[name="Frost"]Io vado.
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[character]
+[Background(image="27_g16_lighthouse_street",screenadapt="coverall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[playsound(key="$rungeneral", loop=true, channel="bgs")]
+[Character(name="avg_npc_454_1#1$1",name2="char_empty",fadetime=1)]
+[characteraction(name="left", type="move", xpos=600, fadetime=0, block=false)]
+[characteraction(name="left", type="move", xpos=-600, fadetime=2, block=false)]
+[Delay(time=2)]
+[StopSound(channel="bgs", fadetime=1)]
+[name="Adepto senza fiato"]Haa… haa…
+[name="Adepto senza fiato"]No, che cos'hanno fatto quell'Inquisitore e quella donna? Come hanno potuto cancellare così facilmente il dono del mare!
+[name="Adepto senza fiato"]Ægir… sono stati di sicuro gli Ægir, le cose che hanno lasciato quegli Ægir, quelle strane macchine! Bisogna distruggerle!
+[Dialog]
+[Character(name="avg_npc_454_1#1$1",name2="avg_npc_457_1#3$1",fadetime=1)]
+[Character(name="avg_npc_454_1#1$1",name2="avg_npc_457_1#3$1")]
+[characteraction(name="right", type="move", ypos=-200,xpos=-50, fadetime=0, block=false)]
+[characteraction(name="right", type="move", ypos=100,xpos=-50, fadetime=0.8, block=false)]
+[Delay(time=1)]
+[PlaySound(key="$d_avg_fish_howl",volume=0.3)]
+[characteraction(name="right", type="move", ypos=100,xpos=100, fadetime=0.8, block=false)]
+[Delay(time=1)]
+[Character(name="avg_npc_454_1#1$1",name2="avg_npc_457_1#3$1",focus=2)]
+[name="Terrore marino"](Fruscio di qualcosa che si aggrappa ai polpacci)
+[Character(name="avg_npc_454_1#1$1",name2="avg_npc_457_1#3$1",focus=1)]
+[name="Adepto senza fiato"]Sì… fratello, il Battaglione penale ci ha circondati, non siamo riusciti a sfondare… Non abbiamo più vie di fuga.
+[name="Adepto senza fiato"]Ma la nostra venerata profetessa è già tornata nel mare.
+[name="Adepto senza fiato"]A noi non resta che… spianarle la strada.
+[Dialog]
+[PlaySound(key="$d_avg_fish_howl",volume=0.5,delay=0.3)]
+[Character(name="avg_npc_454_1#1$1",name2="avg_npc_457_1#1$1",focus=2)]
+[Blocker(a=0,fadetime=0.2, block=true)]
+[Characteraction(name="right", type="jump", xpos=25,power=0,times=1, fadetime=0.2, block=true)]
+[Blocker(a=0,fadetime=0.05, block=true)]
+[Characteraction(name="right", type="jump", xpos=-25, power=0,times=1, fadetime=0.2, block=true)]
+[Blocker(a=0,fadetime=0.05, block=true)]
+[Characteraction(name="right", type="jump", xpos=25,power=0,times=1, fadetime=0.2, block=true)]
+[Blocker(a=0,fadetime=0.05, block=true)]
+[Characteraction(name="right", type="jump", xpos=-25, power=0,times=1, fadetime=0.2, block=true)]
+[Blocker(a=0,fadetime=0.05, block=true)]
+[Characteraction(name="right", type="jump", xpos=25, power=0,times=1, fadetime=0.2, block=true)]
+[Blocker(a=0,fadetime=0.05, block=true)]
+[Characteraction(name="right", type="jump", xpos=-30, power=0,times=1, fadetime=0.2, block=true)]
+[Blocker(a=0,fadetime=0.05, block=true)]
+[name="Terrore marino"](Fruscio impaziente)
+[Character(name="avg_npc_454_1#1$1",name2="avg_npc_457_1#1$1",focus=1)]
+[name="Adepto senza fiato"]Se vogliono fermare la marea, saremo noi ad annientarli. La mia vita è solo un piccolo tratto di una lunga strada.
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[character]
+[Background(image="27_g17_lighthouse_alley",screenadapt="coverall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="char_empty",name2="avg_npc_460_1#1$1")]
+[Characteraction(name="right", type="move", xpos=-200,fadetime=0,block=true)]
+[Delay(time=1)]
+[name="Paesano sgomento"]Iih!
+[Dialog]
+[Characteraction(name="right", type="jump", xpos=200, power=20, times=1, fadetime=0.4,block=false)]
+[Delay(time=1)]
+[PlaySound(key="$d_gen_walk_n",volume=1)]
+[Character(name="avg_npc_451_1#1$1",name2="avg_npc_460_1#1$1",fadetime=1)]
+[Delay(time=2)]
+[Character(name="avg_npc_451_1#1$1",name2="avg_npc_460_1#1$1",focus=1)]
+[name="Thiago"]Calma, sono io. Come mai non ti sei messo al riparo?
+[Character(name="avg_npc_451_1#1$1",name2="avg_npc_460_1#1$1",focus=2)]
+[name="Paesano sgomento"]S-sindaco Thiago… ero ubriaco, dormivo come una chela cupa, non ho sentito niente…
+[name="Paesano sgomento"]Quando mi sono svegliato, fuori c'era il caos, e per terra era pieno di queste cose schifose…
+[name="Paesano sgomento"]Cos'è successo qui? È arrivato qualcuno dell'Inquisizione? Che ne sarà di noi?
+[Character(name="avg_npc_451_1#2$1",name2="avg_npc_460_1#1$1",focus=1)]
+[name="Thiago"]…Il mare non ha commesso nessuna colpa, ma l'Inquisizione è un'altra storia: stringe in pugno la sua cosiddetta legge, e ci ha giudicati colpevoli.
+[Character(name="avg_npc_451_1#1$1",name2="avg_npc_460_1#1$1",focus=1)]
+[name="Thiago"]Basta aspettare un po' e i terrori marini torneranno in mare… Ma non posso lasciare che gli Inquisitori condannino a morte Gran Faro così.
+[Character(name="avg_npc_451_1#1$1",name2="avg_npc_460_1#1$1",focus=2)]
+[name="Paesano sgomento"]Ma che dici… sei impazzito?
+[Character(name="avg_npc_451_1#7$1",name2="avg_npc_460_1#1$1",focus=1)]
+[name="Thiago"]Non sono impazzito! Voglio solo sapere! Prima che l'Inquisizione distrugga questo paese e ci porti via tutti per interrogarci, cos'altro dovremmo fare!
+[name="Thiago"]L'Inquisitore è qui già da un pezzo, l'ho visto mentre mi nascondevo in un vicolo. Non avevo mai visto un Inquisitore così vecchio, ho un brutto presentimento…
+[Character(name="avg_npc_451_1#7$1",name2="avg_npc_460_1#1$1",focus=2)]
+[name="Paesano sgomento"]E allora che vuoi fare, Thiago? Vuoi andargli davanti e farlo ragionare?
+[Character(name="avg_npc_451_1#1$1",name2="avg_npc_460_1#1$1",focus=1)]
+[name="Thiago"]È di nuovo il momento di scegliere da che parte stare, vero?
+[Character(name="avg_npc_451_1#2$1",name2="avg_npc_460_1#1$1",focus=1)]
+[name="Thiago"]Quando hanno portato via gli Ægir, quasi tutti sono rimasti a guardare. Potevano schierarsi con gli Ægir, ma nessuno si è fatto avanti.
+[Character(name="avg_npc_451_1#2$1",name2="avg_npc_460_1#1$1",focus=2)]
+[name="Paesano sgomento"]Thiago, tu…
+[Character(name="avg_npc_451_1#7$1",name2="avg_npc_460_1#1$1",focus=1)]
+[name="Thiago"]Adesso abbiamo un'altra occasione. Guardare l'Inquisizione che porta via tutta Gran Faro per processarla, oppure…
+[Character(name="avg_npc_451_1#7$1",name2="avg_npc_460_1#1$1",focus=2)]
+[name="Paesano sgomento"]Sei impazzito?! Un Inquisitore, ti dico, un Inquisitore! Per sistemarci non dovrebbe nemmeno muovere un dito!
+[Character(name="avg_npc_451_1#4$1",name2="avg_npc_460_1#1$1",focus=1)]
+[name="Thiago"]Portami da loro.
+[Character(name="avg_npc_451_1#4$1",name2="avg_npc_460_1#1$1",focus=2)]
+[name="Paesano sgomento"]…Ma di che parli?
+[Character(name="avg_npc_451_1#4$1",name2="avg_npc_460_1#1$1",focus=1)]
+[name="Thiago"]Non fare il finto tonto. Da quanto credi che io viva in questo paese?
+[Character(name="avg_npc_451_1#4$1",name2="avg_npc_460_1#1$1",focus=2)]
+[name="Paesano sgomento"]…
+[name="Paesano sgomento"]Va bene, seguimi. Se davvero vuoi vendicarti degli Inquisitori…
+[Character(name="avg_npc_451_1#1$1",name2="avg_npc_460_1#1$1",focus=1)]
+[name="Thiago"]…
+[Dialog]
+[PlaySound(key="$d_gen_walk_n", volume=0.7)]
+[Character(fadetime=0.5)]
+[Delay(time=2)]
+[Character(name="avg_npc_450_1#2$1",fadetime=1)]
+[Delay(time=1)]
+[name="Elysium"]Sindaco Thiago, ma che cosa hai in mente…
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[character]
+[Background(image="27_g20_lighthouse_core",screenadapt="coverall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[PlaySound(key="$d_gen_explo_n",volume=0.4)]
+[CameraShake(duration=0.5,xstrength=30, ystrength=20, vibrato=10, randomness=90, fadeout=true, block=true)]
+[Delay(time=1.5)]
+[Character(name="avg_4042_lumen_1#13$1",name2="avg_4009_irene_1#7$1",focus=2)]
+[name="Inquisitrice Irene"]…
+[Character(name="avg_4042_lumen_1#13$1",name2="avg_4009_irene_1#7$1",focus=1)]
+[name="Jordi"]…Ci siamo quasi.
+[Character(name="avg_4042_lumen_1#13$1",name2="avg_4009_irene_1#7$1",focus=2)]
+[name="Inquisitrice Irene"]Ci stai già mettendo troppo.
+[Character(name="avg_4042_lumen_1#1$1",name2="avg_4009_irene_1#7$1",focus=1)]
+[name="Jordi"]M-mi scusi…
+[Character(name="avg_4042_lumen_1#1$1",name2="avg_4009_irene_1#2$1",focus=2)]
+[name="Inquisitrice Irene"]…No, sono io che ho troppa fretta.
+[Character(name="avg_4042_lumen_1#1$1",name2="avg_4009_irene_1#7$1",focus=2)]
+[name="Inquisitrice Irene"]…
+[Character(name="avg_4042_lumen_1#12$1",name2="avg_4009_irene_1#7$1",focus=1)]
+[name="Jordi"]Ehm… Eccellenza, se è in pensiero per gli altri, può andare ad aiutarli. Qui me la cavo da solo.
+[Character(name="avg_4042_lumen_1#12$1",name2="avg_4009_irene_1#7$1",focus=2)]
+[name="Inquisitrice Irene"]Il comandante mi ha ordinato di proteggerti. Quei mostri si infilano dappertutto, l'hai visto anche tu: non posso allontanarmi da te alla leggera.
+[Character(name="avg_4042_lumen_1#13$1",name2="avg_4009_irene_1#7$1",focus=1)]
+[name="Jordi"]Ma non voglio essere io il motivo per cui non può combattere, volevo solo…
+[Character(name="avg_4042_lumen_1#13$1",name2="avg_4009_irene_1#7$1",focus=2)]
+[name="Inquisitrice Irene"]Se riuscirai ad accendere questa torre, vorrà dire che il comandante aveva visto giusto. Io mi limito a seguire le sue decisioni.
+[Character(name="avg_4042_lumen_1#1$1",name2="avg_4009_irene_1#7$1",focus=1)]
+[name="Jordi"]…Ho capito.
+[Character(name="avg_4042_lumen_1#1$1",name2="avg_4009_irene_1#1$1",focus=2)]
+[name="Inquisitrice Irene"]Quello che sai di quest'Occhio di Iberia viene dai tuoi genitori?
+[Character(name="avg_4042_lumen_1#1$1",name2="avg_4009_irene_1#1$1",focus=1)]
+[name="Jordi"]Sì. Anzi, a dirla tutta, è il frutto di tutta la vita passata di Gran Faro. Erano i migliori ingegneri di fari di Iberia, o almeno così mi ha detto lo zio Thiago.
+[Character(name="avg_4042_lumen_1#1$1",name2="avg_4009_irene_1#7$1",focus=2)]
+[name="Inquisitrice Irene"]Un tempo quel posto era una postazione assegnata dall'Inquisizione, finché non fu abbandonato dopo una serie di casi legati agli Ægir e alla Chiesa degli Abissi.
+[Character(name="avg_4042_lumen_1#10$1",name2="avg_4009_irene_1#7$1",focus=1)]
+[name="Jordi"]…
+[Character(name="avg_4042_lumen_1#10$1",name2="avg_4009_irene_1#7$1",focus=2)]
+[name="Inquisitrice Irene"]Non voglio riaprire vecchie ferite, stavo solo pensando… Prima di partire ho letto il fascicolo della sentenza di allora… No, niente.
+[Character(name="avg_4042_lumen_1#10$1",name2="avg_4009_irene_1#2$1",focus=2)]
+[name="Inquisitrice Irene"]Non odi l'Inquisizione?
+[Character(name="avg_4042_lumen_1#11$1",name2="avg_4009_irene_1#2$1",focus=1)]
+[name="Jordi"]Ehm… ecco…
+[name="Jordi"]Se in quel paese c'era qualcosa che toglieva il respiro alla gente, oltre alle nubi nere che non se ne andavano mai dal cielo, era la parola “Inquisizione”…
+[name="Jordi"]Un tempo quel paese brillava, ci aveva dato la fiducia per ricostruire le nostre case. Operai e ingegneri ci mettevano tutto il cuore per combattere la calamità, ma prima ancora che la calamità arrivasse, l'Inquisizione si è presa tutto.
+[Character(name="avg_4042_lumen_1#11$1",name2="avg_4009_irene_1#1$1",focus=2)]
+[name="Inquisitrice Irene"]La pensi ancora così, oggi?
+[Character(name="avg_4042_lumen_1#1$1",name2="avg_4009_irene_1#1$1",focus=1)]
+[name="Jordi"]Sono cresciuto lì. Tutto quello che ho visto e sentito me lo dice.
+[Character(name="avg_4042_lumen_1#7$1",name2="avg_4009_irene_1#1$1",focus=1)]
+[name="Jordi"]E poi, ehm, mi scusi. Eccellenza.
+[Character(name="avg_4042_lumen_1#7$1",name2="avg_4009_irene_1#7$1",focus=2)]
+[name="Inquisitrice Irene"]Hai solo detto le cose come stanno, cittadino. Saranno le tue azioni a dimostrare che sei fedele a Iberia.
+[Character(name="avg_4042_lumen_1#7$1",name2="avg_4009_irene_1#2$1",focus=2)]
+[name="Inquisitrice Irene"]…Però mi sorprende che tu abbia il coraggio di dire certe cose davanti a un'Inquisitrice.
+[Character(name="avg_4042_lumen_1#1$1",name2="avg_4009_irene_1#2$1",focus=1)]
+[name="Jordi"]Prima di venire qui, certo che non avrei osato… ma… ho visto l'Occhio di Iberia. Per tanto tempo è esistito solo nei miei sogni, era solo una scultura in piazza.
+[name="Jordi"]Tutti gli anziani di Gran Faro se lo tramandavano a voce: quello che avremmo dovuto fare…
+[name="Jordi"]Adesso, in realtà, sono davvero commosso—
+[Dialog]
+[Blocker(a=0.05, r=0, g=0.58, b=1, fadetime=0.8, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(name="avg_4042_lumen_1#8$1",name2="avg_4009_irene_1#2$1",focus=1)]
+[name="Jordi"]—Ehm, Eccellenza, giù in fondo alla torre c'è qualcosa che brilla? Una cosa azzurra, a puntini, come stelle…
+[Character(name="avg_4042_lumen_1#8$1",name2="avg_4009_irene_1#2$1",focus=2)]
+[name="Inquisitrice Irene"]Quello è—
+[Character(name="avg_4009_irene_1#4$1")]
+[name="Inquisitrice Irene"]—il marchio abissale!
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[character]
+[Background(image="27_g19_lighthouse_front",screenadapt="coverall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="avg_1023_ghost2_1#2$1")]
+[name="Specter"]Stai davvero combattendo con me, signor cavaliere?
+[Character(name="avg_npc_448_1#1$1")]
+[name="L'ultimo cavaliere"]…
+[Character(name="avg_1023_ghost2_1#2$1")]
+[name="Specter"]Nei tuoi occhi c'è solo questo faro. Perché? Perché ci tieni tanto?
+[Character(name="avg_npc_448_1#1$1")]
+[name="L'ultimo cavaliere"]Onde… altissime…
+[name="L'ultimo cavaliere"]…Anche il grano deve tacere, ciò che è grande crollerà.
+[Dialog]
+[Character]
+[Blocker(a=0, fadetime=0.3, block=true)]
+[Character(name="avg_npc_457_1#1$1",name2="avg_npc_457_1#1$1")]
+[Delay(time=0.6)]
+[Dialog]
+[PlaySound(key="$d_avg_fish_howl",volume=0.6)]
+[Characteraction(name="left", type="jump", xpos=20, power=20, times=1, fadetime=0.3,block=true)]
+[Characteraction(name="right", type="jump", xpos=-20, power=20, times=1, fadetime=0.4,block=true)]
+[delay(time=1)]
+[Characteraction(name="right", type="jump", xpos=30, power=20, times=1, fadetime=0.3,block=true)]
+[Characteraction(name="left", type="jump", xpos=-30, power=20, times=1, fadetime=0.4,block=true)]
+[delay(time=1)]
+[name="Terrore marino"](Fruscio eccitato)
+[Character(name="avg_npc_183#1")]
+[name="Grande Inquisitore Dario"]Sa parlare, ma non comanda la sua stirpe. I terrori marini sono allo sbando.
+[name="Grande Inquisitore Dario"]Chiudiamola in fretta.
+[dialog]
+[Character(name="avg_npc_183#2")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.3, block=true)]
+[PlaySound(key="$char_emp")]
+[CameraShake(duration=1, fadeout=true, xstrength=25, ystrength=25, vibrato=30, randomness=90, block=false)]
+[PlaySound(key="$d_gen_explo_n",delay=0.3)]
+[Character(fadetime=0.3)]
+[Delay(time=2)]
+[Character(name="avg_npc_448_1#1$1")]
+[name="L'ultimo cavaliere"](Ruggito roco) —!
+[Dialog]
+[Character(fadetime=0.3)]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[PlaySound(key="$e_skill_skulsrsword", volume=0.9)]
+[Blocker(a=0, fadetime=1.5, block=false)]
+[CameraShake(duration=0.5, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Delay(time=1)]
+[Character(name="avg_1023_ghost2_1#4$1")]
+[Characteraction(name="middle", type="move", xpos=800, fadetime=0, block=true)]
+[Characteraction(name="middle", type="move", xpos=-800,ypos=-100, fadetime=0.5, block=true)]
+[Delay(time=1)]
+[Characteraction(name="middle", type="jump", xpos=-3, power=0,times=1, fadetime=0.05, block=true)]
+[Blocker(a=0,fadetime=0.05, block=true)]
+[Characteraction(name="middle", type="jump", xpos=3, power=0,times=1, fadetime=0.05, block=true)]
+[Blocker(a=0,fadetime=0.05, block=true)]
+[Characteraction(name="middle", type="jump", xpos=-2, power=0,times=1, fadetime=0.05, block=true)]
+[Blocker(a=0,fadetime=0.05, block=true)]
+[Characteraction(name="middle", type="jump", xpos=2, power=0,times=1, fadetime=0.05, block=true)]
+[Blocker(a=0,fadetime=0.05, block=true)]
+[Characteraction(name="middle", type="jump", ypos=100, power=5, times=2, fadetime=0.5, block=true)]
+[Delay(time=1)]
+[name="Specter"]—Che sorpresa, signor cavaliere: i tuoi movimenti sembrano diversi da prima.
+[Character(name="avg_npc_448_1#1$1")]
+[name="L'ultimo cavaliere"]…
+[Character(name="avg_npc_183#1")]
+[name="Grande Inquisitore Dario"]Movimenti umani. Lo scatto di carica tipico dei cavalieri Kuranta. Che cosa sei, in realtà?
+[Character(name="avg_npc_448_1#1$1")]
+[name="L'ultimo cavaliere"]…
+Il cavaliere continua a ignorarli entrambi. Rivolge lo sguardo in una terza direzione.
+[Character]
+Sotto i suoi colpi il gigantesco faro non si è smosso di un millimetro. Se nemmeno la Grande Quiete è riuscita a distruggere l'Occhio di Iberia, cosa può fare un cavaliere?
+Questo lo confonde. E gli fa venire ancora più voglia di provarci.
+[Character(name="avg_npc_448_1#1$1")]
+[name="L'ultimo cavaliere"](Mormorio roco) Nuvole, montagne, cenere… esposte su un letto di corruzione.
+[name="L'ultimo cavaliere"]Spuma… che non muore…
+[Dialog]
+[Character]
+[Character(name="char_empty",name2="char_empty")]
+[Character(name="avg_npc_457_1#1$1",name2="char_empty",fadetime=1)]
+[Delay(time=1)]
+[Character(name="avg_npc_457_1#1$1",name2="avg_npc_457_1#1$1",fadetime=1)]
+[Delay(time=1)]
+[Character(name="char_empty",name2="char_empty",fadetime=0.2)]
+[Character(name="avg_npc_457_1#1$1",name2="char_empty",fadetime=1)]
+[Delay(time=1)]
+[Character(name="avg_npc_457_1#1$1",name2="avg_npc_457_1#1$1",fadetime=1)]
+[Delay(time=1)]
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Terrore marino"](Si contorce con violenza)
+[Character(name="avg_1023_ghost2_1#4$1",name2="avg_npc_183#1",focus=2)]
+[name="Grande Inquisitore Dario"]È ferita, e i terrori marini sono attratti da lei.
+[Character(name="avg_1023_ghost2_1#4$1",name2="avg_npc_183#1",focus=1)]
+[name="Specter"]Così pare. È solo un graffio, per distrazione—
+[name="Specter"]Ngh…
+[Characteraction(name="left", type="jump", xpos=-3, power=0,times=1, fadetime=0.05, block=true)]
+[Blocker(a=0,fadetime=0.05, block=true)]
+[Characteraction(name="left", type="jump", xpos=3, power=0,times=1, fadetime=0.05, block=true)]
+[Blocker(a=0,fadetime=0.05, block=true)]
+[Characteraction(name="left", type="jump", xpos=-2, power=0,times=1, fadetime=0.05, block=true)]
+[Blocker(a=0,fadetime=0.05, block=true)]
+[Characteraction(name="left", type="jump", xpos=2, power=0,times=1, fadetime=0.05, block=true)]
+[Blocker(a=0,fadetime=0.05, block=true)]
+[Characteraction(name="left", type="jump", ypos=-30, power=5, times=2, fadetime=0.5, block=true)]
+[Delay(time=1)]
+[Character(name="avg_1023_ghost2_1#4$1",name2="avg_npc_183#1",focus=2)]
+[name="Grande Inquisitore Dario"]…Si faccia da parte. Non è in condizione di combattere.
+[Character(name="avg_1023_ghost2_1#4$1",name2="avg_npc_183#1",focus=2)]
+Dario squadra rapido la Cacciatrice degli Abissi che ha davanti. Nello scontro di poco fa, si è bloccata più volte in modo innaturale.
+Dario ha letto alcuni rapporti su di lei. È legata agli esperimenti di Sal Viento, ed è molto diversa dalla donna che lui ha visto con i propri occhi dopo quella battaglia furiosa.
+Chi era? E chi è adesso?
+[Character(name="avg_1023_ghost2_1#4$1",name2="avg_npc_183#1",focus=2)]
+[name="Grande Inquisitore Dario"]Non dovrebbe essere niente di grave, eppure non si regge nemmeno in piedi.
+[name="Grande Inquisitore Dario"]Un malanno che si porta dietro da Sal Viento?
+[Dialog]
+[Character(name="avg_1023_ghost2_1#2$1",name2="avg_npc_183#1",focus=1)]
+[Characteraction(name="left", type="move", ypos=-30, fadetime=0, block=true)]
+[Characteraction(name="left", type="move", ypos=30, fadetime=0.8, block=true)]
+[Delay(time=1)]
+[name="Specter"]…La brezza marina mi inebria un po'.
+[Character(name="avg_npc_448_1#1$1")]
+[name="L'ultimo cavaliere"]…Cavaliere… mio simile. Perché, devi masticare l'aria, devi sentire il calore, non gusti mai, i frutti della civiltà.
+[name="L'ultimo cavaliere"]Ugh…!
+[Dialog]
+[Character]
+[CameraShake(duration=3, xstrength=10, ystrength=10, vibrato=30, randomness=90, fadeout=false, block=false)]
+[playsound(key="$d_gen_surfacefrozen")]
+[playsound(key="$d_avg_rockfall",delay=0.5)]
+[Delay(time=2)]
+Il suolo trema.
+Un'energia che mancava da tempo scorre nelle condutture e riempie il corpo martoriato dell'Occhio di Iberia, dandogli la forza di aprire le palpebre.
+[Character(name="avg_1023_ghost2_1#2$1")]
+[name="Specter"]…Si è svegliato. Tutta l'isola mormora i vaneggiamenti del primo risveglio, come dopo un sonno lungo secoli: sta per scrollarsi di dosso l'inverno.
+[Character(name="avg_npc_448_1#1$1")]
+[name="L'ultimo cavaliere"]…La ruota di tutte le cose…
+[name="L'ultimo cavaliere"]Non appartiene al mare…
+Il cavaliere alza la testa e guarda in su, dall'ombra del gigantesco faro.
+È smarrito.
+[name="L'ultimo cavaliere"]…Questa non è un'onda gigantesca.
+[name="L'ultimo cavaliere"]L'onda gigantesca, dov'è?
+[Dialog]
+[Character(name="avg_1023_ghost2_1#4$1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.3, block=true)]
+[Character(fadetime=0.3)]
+[Blocker(a=0, fadetime=0.3, block=false)]
+[PlaySound(key="$e_skill_skulsrsword", volume=0.7)]
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[Blocker(a=0, fadetime=0.06, block=false)]
+[Delay(time=1)]
+[Character(name="avg_npc_448_1#1$1",fadetime=0.5)]
+[PlaySound(key="$gunlance")]
+[Characteraction(name="middle", type="move", xpos=-200, fadetime=0, block=true)]
+[Characteraction(name="middle", type="move", xpos=300, fadetime=0.3, block=true)]
+[Delay(time=1)]
+[StopMusic(fadetime=3)]
+Senza tradire la minima presenza, con la naturalezza di un'ombra che si piega seguendo la luce, Specter brandisce l'arma.
+Ma il Seaborn dalle sembianze umane che ha davanti la schiva con una forza esplosiva inconcepibile.
+[Dialog]
+[PlaySound(key="$d_avg_sea")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(fadetime=0)]
+Sospeso a mezz'aria, il cavaliere fissa lontano.
+Ascolta: nuove onde stanno arrivando. Deve andare a spezzarle.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[playMusic(intro="$church_intro", key="$church_loop", volume=0.4,fadetime=3)]
+[Character(name="avg_npc_448_1#1$1")]
+[name="L'ultimo cavaliere"]…Ishar…mla…
+[Dialog]
+[PlaySound(key="$d_gen_thunders_amb")]
+[CameraShake(duration=-1, xstrength=10, ystrength=0, vibrato=15, randomness=20,fadeout=true)]
+[Blocker(a=0.6, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.2, block=true)]
+[name="L'ultimo cavaliere"](Ruggito roco) —Roci—nante—!
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(fadetime=0)]
+[Background(image="27_g24_cloudy_sea",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="avg_npc_463_1#1$1",name2="char_empty",fadetime=3)]
+[Characteraction(name="left", type="move", ypos=-500, fadetime=0, block=true)]
+[Characteraction(name="left", type="move", ypos=500, fadetime=3, block=true)]
+[Background(image="27_g24_cloudy_sea",x=0, y=0, xScale=1.1, yScale=1.1, fadetime=1,screenadapt="coverall")]
+[CameraShake(duration=3, xstrength=10, ystrength=0, vibrato=15, randomness=20,fadeout=true)]
+[BackgroundTween(xFrom=0, yFrom=0, xTo=0, yTo=0, xScaleFrom=1.1, yScaleFrom=1.1, xScaleTo=1, yScaleTo=1, duration=4, block=true)]
+[CameraShake(duration=1.5, xstrength=30, ystrength=30, vibrato=25, randomness=50,fadeout=true)]
+[PlaySound(key="$d_avg_horse")]
+[PlaySound(key="$d_gen_thunders_amb")]
+[name="Rocinante"](Nitrito) —!!
+[Dialog]
+[Character]
+[Character(name="avg_npc_463_1#1$1",name2="avg_npc_448_1#1$1",focus=2)]
+[Characteraction(name="right", type="move", xpos=400, fadetime=0, block=true)]
+[Characteraction(name="right", type="jump", xpos=-400,times=1, power=15, fadetime=0.5, block=true)]
+[Delay(time=1)]
+[Character(name="avg_npc_463_1#1$1",name2="avg_npc_448_1#1$1",focus=2)]
+[name="L'ultimo cavaliere"](Suoni indistinti) Inseguire!
+[Dialog]
+[Character(fadetime=0.5)]
+[Delay(time=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character]
+[Background(image="27_g19_lighthouse_front",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="avg_1023_ghost2_1#4$1")]
+[name="Specter"]Dunque il signor cavaliere ha paura della luce.
+[Character(name="avg_1023_ghost2_1#4$1",name2="avg_npc_183#1",focus=2)]
+[name="Grande Inquisitore Dario"]Non lo insegua: di Seaborn così non ce n'è uno solo. Il nostro compito è difendere il faro.
+[Character(name="avg_1023_ghost2_1#4$1",name2="avg_npc_183#1",focus=1)]
+[name="Specter"]Il signor cavaliere ha solo perso interesse per il faro.
+[Character(name="avg_1023_ghost2_1#4$1",name2="avg_npc_183#1",focus=2)]
+[name="Grande Inquisitore Dario"]Nemmeno a me interessano le motivazioni dei mostri.
+[Character(name="avg_1023_ghost2_1#4$1",name2="avg_npc_183#1",focus=1)]
+[name="Specter"]Vuoi dire che anch'io sono un mostro?
+[Character(name="avg_1023_ghost2_1#4$1",name2="avg_npc_183#1",focus=2)]
+[name="Grande Inquisitore Dario"]Lei?
+[name="Grande Inquisitore Dario"]Lei sta cambiando. Non so se questo cambiamento avvenga in ogni Cacciatore degli Abissi.
+[name="Grande Inquisitore Dario"]Ma se sarà necessario, questi scogli saranno l'ultima terra su cui metterete piede.
+[Character(name="avg_1023_ghost2_1#4$1",name2="avg_npc_183#1",focus=1)]
+[name="Specter"]Siamo circondati dal mare, e tu lo chiami terra?
+[Character(name="avg_1023_ghost2_1#4$1",name2="avg_npc_183#1",focus=2)]
+[name="Grande Inquisitore Dario"]Le calamità cambiano le coste, non i confini.
+[name="Grande Inquisitore Dario"]Ogni palmo di terra inghiottito dalla Grande Quiete è ancora soggetto alla legge di Iberia.
+[Character(name="avg_1023_ghost2_1#4$1",name2="avg_npc_183#1",focus=1)]
+[name="Specter"]La legge. Una parola nobile. Ma non tutte le creature riconoscono questa nobiltà.
+[Dialog]
+[Character]
+[Character(name="char_empty",name2="char_empty")]
+[Character(name="avg_npc_457_1#1$1",name2="char_empty",fadetime=1)]
+[Delay(time=1)]
+[Character(name="avg_npc_457_1#1$1",name2="avg_npc_457_1#1$1",fadetime=1)]
+[Delay(time=1.5)]
+[Character(name="avg_npc_183#2")]
+[name="Grande Inquisitore Dario"]…Si prepari a combattere.
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[character(fadetime=0)]
+[Delay(time=1)]
+[Background(image="27_g20_lighthouse_core",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="avg_4042_lumen_1#13$1")]
+[name="Jordi"]M-manca solo un pochino!
+[Dialog]
+[character]
+[Character(name="avg_npc_457_1#1$1",fadetime=1)]
+[Delay(time=1)]
+[name="Terrore marino"](Fruscio strisciante)
+[Dialog]
+[PlaySound(key="$e_skill_skulsrsword", volume=0.9)]
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Delay(time=1)]
+[playsound(key="$bodyfalldown1",volume=0.5)]
+[Character(fadetime=0.5)]
+[delay(time=1)]
+[Character(name="avg_4009_irene_1#7$1")]
+[name="Inquisitrice Irene"]Se manca poco, sbrigati! Se andiamo avanti così, il marchio abissale inghiottirà la torre!
+[Character(name="avg_4042_lumen_1#13$1",name2="avg_4009_irene_1#7$1",focus=1)]
+[name="Jordi"]…C'è un piccolo problema!
+[Character(name="avg_4042_lumen_1#1$1",name2="avg_4009_irene_1#7$1",focus=1)]
+[name="Jordi"]Forse uno degli edifici annessi è danneggiato, m-ma anche solo per controllare ci vorrebbe troppo tempo!
+[Dialog]
+[Character]
+[Character(name="avg_npc_457_1#1$1",fadetime=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[PlaySound(key="$e_skill_skulsrsword", volume=0.9)]
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[playsound(key="$bodyfalldown1",volume=0.5)]
+[Character(fadetime=0.5)]
+[delay(time=1)]
+[Character(name="avg_4042_lumen_1#1$1",name2="avg_4009_irene_1#1$1",focus=2)]
+[name="Inquisitrice Irene"]Basta attivare l'impianto centrale. Dobbiamo recuperare la posizione della grande nave, e possibilmente ristabilire il contatto con la costa—
+[Character(name="avg_4042_lumen_1#13$1",name2="avg_4009_irene_1#1$1",focus=1)]
+[name="Jordi"]H-ho capito, ma… temo che quelle cose siano più in alto!
+[Character(name="avg_4042_lumen_1#13$1",name2="avg_4009_irene_1#7$1",focus=2)]
+[name="Inquisitrice Irene"]Allora andiamo! Presto!
+[Character(name="avg_4042_lumen_1#11$1",name2="avg_4009_irene_1#7$1",focus=1)]
+[name="Jordi"]…No.
+[name="Jordi"]Io devo restare qui… Per accendere il grande faro basta abbassare la leva più in vista, ma io devo controllare che il sistema elettrico finisca di riavviarsi…
+[Character(name="avg_4042_lumen_1#13$1",name2="avg_4009_irene_1#7$1",focus=1)]
+[name="Jordi"]Eccellenza, salga lei.
+[Character(name="avg_4042_lumen_1#13$1",name2="avg_4009_irene_1#2$1",focus=2)]
+[name="Inquisitrice Irene"]Cosa? Ma se ti attacca un terrore marino che ci è sfuggito, noi—
+[Character(name="avg_4042_lumen_1#13$1",name2="avg_4009_irene_1#2$1",focus=1)]
+[name="Jordi"]Lo so! Ma n-non voglio nemmeno mandare tutto all'aria proprio adesso!
+[Character(name="avg_4042_lumen_1#11$1",name2="avg_4009_irene_1#2$1",focus=1)]
+[name="Jordi"]Quei mostri… se attaccano gli umani, è solo perché abbiamo invaso il loro nido, giusto?
+[name="Jordi"]Se è così, non continueranno a distruggere questi impianti. Combattere sarebbe più pericoloso. Salga, la prego!
+[Character(name="avg_4042_lumen_1#11$1",name2="avg_4009_irene_1#7$1",focus=2)]
+[name="Inquisitrice Irene"]…L'interruttore principale, giusto?
+[Character(name="avg_4042_lumen_1#13$1",name2="avg_4009_irene_1#7$1",focus=1)]
+[name="Jordi"]Sì, la leva più in vista. Così almeno tornano a funzionare gli impianti principali, illuminazione compresa… Ecco, sempre che negli appunti non ci sia un errore.
+[Character(name="avg_4042_lumen_1#13$1",name2="avg_4009_irene_1#7$1",focus=2)]
+[name="Inquisitrice Irene"]D'accordo.
+[Character(name="avg_4009_irene_1#4$1")]
+[name="Inquisitrice Irene"]Torno subito, Jordi.
+[Dialog]
+[playsound(key="$rungeneral",volume=0.5)]
+[Character(fadetime=0.5)]
+[delay(time=1)]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[character]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="avg_4009_irene_1#2$1")]
+[name="Inquisitrice Irene"]La console… ah, è questa.
+[Character(name="avg_4009_irene_1#7$1")]
+[name="Inquisitrice Irene"]…
+[dialog]
+[Character]
+Dall'interno della torre non si vede cosa succede fuori.
+Quella Stultifera non è davvero affondata? Come faranno a trovare la grande nave?
+Il Battaglione penale arriverà in tempo per aiutare il comandante e i Cacciatori? I cultisti degli Abissi di Gran Faro nascondono altri segreti?
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1.5, block=true)]
+Basta abbassare la leva che ha in mano, e tutto avrà una risposta.
+Irene dovrebbe sentirsi confusa. Ha dovuto accettare troppe cose. Ha imparato tante verità sul mare, e le ha viste con i propri occhi.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[Character(name="avg_4009_irene_1#1$1")]
+[name="Inquisitrice Irene"]—È il momento.
+[Character(name="avg_4009_irene_1#7$1")]
+[name="Inquisitrice Irene"]Spero che tu sia pronta, Irene.
+[StopMusic(fadetime=3)]
+[Dialog]
+[PlaySound(key="$radar",volume=1)]
+[delay(time=2)]
+[Character(name="avg_4009_irene_1#2$1")]
+[Blocker(a=0.4, r=1, g=1, b=1, fadetime=1, block=true)]
+[Blocker(a=1, r=1, g=1, b=1, fadetime=0.8, block=true)]
+[PlaySound(key="$d_avg_tinnitus",volume=1)]
+Una luce accecante trafigge il mare, trafigge ogni cosa.
+La luce indica la via, la luce scaccia le ombre.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[name="Inquisitrice Irene"]…Ce l'abbiamo fatta…!
+[Character(name="avg_4009_irene_1#5$1")]
+[name="Inquisitrice Irene"]Ehi! Jordi! Riesci a vederla? Ce l'abbiamo—
+[dialog]
+[character]
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=20, randomness=90, fadeout=true, block=true)]
+[Character(name="avg_npc_457_1#1$1",name2="avg_npc_457_1#1$1",fadetime=1)]
+[PlaySound(key="$d_avg_fish_howl",volume=0.3)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Characteraction(name="left", type="jump", power=10, times=1,  xpos=150, fadetime=0.5, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Characteraction(name="right", type="jump", power=10, times=1,  xpos=150, fadetime=0.5, block=true)]
+[delay(time=1)]
+[name="Terrore marino"](Fruscio contro le pareti)
+[Character(name="avg_4009_irene_1#4$1")]
+[name="Inquisitrice Irene"]Maledizione—
+[Character(fadetime=0.3)]
+[Dialog]
+[PlaySound(key="$e_skill_skulsrsword", volume=0.9)]
+[Blocker(a=0, fadetime=0.1, block=false)]
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=false)]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[PlaySound(key="$e_skill_skulsrsword", volume=0.9)]
+[Blocker(a=0, fadetime=0.1, block=false)]
+[CameraShake(duration=0.2, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[character]
+[Character(name="char_003_kalts_1#1",name2="avg_npc_447_1#1$1")]
+[Background(image="27_g18_lighthouse_square",screenadapt="coverall")]
+[playMusic(intro="$mist_intro", key="$mist_loop", volume=0.4,fadetime=3)]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="char_003_kalts_1#1",name2="avg_npc_447_1#8$1",focus=2)]
+[name="San Carmen"]Vedo che hai ancora voglia di ammirare questa scultura.
+[Character(name="char_003_kalts_1#1",name2="avg_npc_447_1#8$1",focus=1)]
+[name="Kal'tsit"]L'Occhio di Iberia… il frutto dell'unione tra la tecnologia di Ægir e quella di Iberia. Sulla terraferma si comunica senza ostacoli solo all'interno della stessa città mobile; da una città all'altra, è come dover attraversare un abisso.
+[Character(name="char_003_kalts_1#1",name2="avg_npc_447_1#1$1",focus=2)]
+[name="San Carmen"]Nessun sistema di comunicazione riesce a superare le interferenze degli ambienti ricchi di Originium. L'unico modo è installare stazioni base, col rischio continuo che una Catastrofe le distrugga.
+[name="San Carmen"]Ho sentito che alcuni paesi hanno già la tecnologia delle stazioni base mobili, che viaggiano su rotte fisse tra una città e l'altra. Quegli ingegneri, in fondo, non sono diversi da chi custodisce i fari.
+[name="San Carmen"]Ancora oggi, su questa terra, gli esseri umani procedono a tentoni, al buio, senza trovare la strada. Tutti esplorano Terra nello stesso modo.
+[Character(name="char_003_kalts_1#1",name2="avg_npc_447_1#10$1",focus=2)]
+[name="San Carmen"]Ma il mare?
+[Character(name="char_003_kalts_1#1",name2="avg_npc_447_1#10$1",focus=1)]
+[name="Kal'tsit"]Nel mare non c'è Originium. La tecnologia di comunicazione di Ægir è molto più avanti di quella di qualunque paese di terraferma. L'Occhio di Iberia non è soltanto un faro.
+[Character(name="char_003_kalts_1#1",name2="avg_npc_447_1#1$1",focus=2)]
+[name="San Carmen"]Certo: è l'occhio di Iberia. E pochissimi sanno che Breogan ce l'ha lasciato come un microfono collegato a tutta Iberia.
+[dialog]
+[character]
+[PlaySound(key="$d_gen_walk_n",volume=1)]
+[Character(name="avg_npc_461_1#1$1",fadetime=1)]
+[Delay(time=2)]
+[Character(name="avg_npc_447_1#1$1",name2="avg_npc_461_1#1$1",focus=2)]
+[name="Paesano tranquillo"]Signore, mi perdoni se non mi sono fatto sentire per tanto tempo.
+[Character(name="avg_npc_447_1#8$1",name2="avg_npc_461_1#1$1",focus=1)]
+[name="San Carmen"]Se l'Inquisizione ha potuto rispondere così in fretta alla proposta della signora Kal'tsit, il merito è anche vostro.
+[name="San Carmen"]Allora, come te la passi a Gran Faro?
+[Character(name="avg_npc_447_1#8$1",name2="avg_npc_461_1#1$1",focus=2)]
+[name="Paesano tranquillo"]Rispetto alle città dove sono infiltrati altri colleghi, qui non si può parlare di pericolo.
+[Character(name="char_003_kalts_1#1")]
+[name="Kal'tsit"]…
+[Character(name="avg_npc_447_1#1$1",name2="avg_npc_461_1#1$1",focus=1)]
+[name="San Carmen"]E che cosa hai scoperto qui?
+[Character(name="avg_npc_447_1#1$1",name2="avg_npc_461_1#1$1",focus=2)]
+[name="Paesano tranquillo"]Mi spiace molto, signore. Temo di non saperne molto più di lei e di questa signora.
+[name="Paesano tranquillo"]L'ordine che mi ha dato il Grande Inquisitore era sorvegliare Gran Faro per scoprire se ci fossero altri potenziali nemici, pronti a violare la nostra legge e a profanare il nostro paese.
+[name="Paesano tranquillo"]La mia conclusione è che non ce ne sono. Almeno per ora.
+[Character(name="avg_npc_447_1#7$1",name2="avg_npc_461_1#1$1",focus=1)]
+[name="San Carmen"]Quando sono comparsi i cultisti degli Abissi, non hai avvisato in tempo la tua squadra.
+[Character(name="avg_npc_447_1#7$1",name2="avg_npc_461_1#1$1",focus=2)]
+[name="Paesano tranquillo"]Sì. Ho giudicato che quegli eretici non fossero una vera minaccia: il ritiro del Battaglione penale era l'occasione giusta per stanare chi li manovra.
+[Character(name="avg_npc_447_1#10$1",name2="avg_npc_461_1#1$1",focus=1)]
+[name="San Carmen"]Chi è il loro capo? Ci sono altri… falsi vescovi a guidare l'invasione del mare sulla terra?
+[Character(name="avg_npc_447_1#10$1",name2="avg_npc_461_1#1$1",focus=2)]
+[name="Paesano tranquillo"]Il loro capo… ho solo sospetti, nessuna prova.
+[name="Paesano tranquillo"]Il sindaco Thiago: un operaio venuto dall'entroterra di Iberia, oggi sindaco di questo paese, almeno di nome.
+[name="Paesano tranquillo"]Da quando il progetto dell'Occhio di Iberia è stato abbandonato e l'Inquisizione ha ripulito in fretta Gran Faro dai traditori, critica l'Inquisizione apertamente, senza nemmeno nasconderlo.
+[Character(name="avg_npc_447_1#7$1",name2="avg_npc_461_1#1$1",focus=1)]
+[name="San Carmen"]Thiago… un operaio di Gran Faro che dà rifugio agli eretici. A quanto pare è lui il nostro bersaglio, signora Kal'tsit.
+[Character(name="char_003_kalts_1#1")]
+[name="Kal'tsit"]…
+[Character(name="avg_npc_461_1#1$1")]
+[name="Paesano tranquillo"]…C'è un'altra cosa, ehm, signor Carmen. Sembra che il Battaglione penale sia stato attaccato.
+[Character(name="avg_npc_447_1#4$1")]
+[name="San Carmen"]Cosa…?
+[Character(name="avg_npc_447_1#3$1")]
+[name="San Carmen"]Il Battaglione penale ha schierato un intero tercio: il poco male annidato a Gran Faro non farebbe in tempo nemmeno a scorgerne le insegne. Che cosa possono aver incontrato?
+[Character(name="avg_npc_461_1#1$1")]
+[name="Paesano tranquillo"]Il marchio abissale è filtrato dal sottosuolo fino in superficie, e attorno a Gran Faro, a una cinquantina di chilometri… ha tracciato un cerchio.
+[name="Paesano tranquillo"]Un cerchio perfetto, per giunta. Come disegnato con un compasso…
+[name="Paesano tranquillo"]A essere circondato non è il paese. Siamo noi.
+[Dialog]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=3, block=true)]
+[stopmusic(fadetime=3)]
+[Character]
+[Image(fadetime=2)]

@@ -1,0 +1,472 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[stopmusic]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_black",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="avg_npc_183#1",blackstart=0.3,blackend=0.7,fadetime=1)]
+[Delay(time=1)]
+[name="Grande Inquisitore"]Irene.
+[Character(name="avg_4009_irene_1#1$1",name2="avg_npc_183#1",blackstart=0.3,blackend=0.7,blackstart2=0.3,blackend2=0.7,focus=1)]
+[name="Inquisitrice Irene"]Eh? Ah, sono qui, maestro… cioè, comandante!
+[Character(name="avg_4009_irene_1#1$1",name2="avg_npc_183#1",focus=2)]
+[name="Grande Inquisitore"]Tutto bene?
+[Character(name="avg_4009_irene_1#1$1",name2="avg_npc_183#1",focus=1)]
+[name="Inquisitrice Irene"]Io… sto bene.
+[Character(name="avg_4009_irene_1#1$1",name2="avg_npc_183#1",focus=2)]
+[name="Grande Inquisitore"]Gran Faro è solo una cittadina, una cittadina che forse non compare nemmeno su molte mappe.
+[name="Grande Inquisitore"]Eppure è un incarico affidato da Sua Eccellenza Carmen, e riguarda la dottoressa Kal'tsit e quegli Ægir.
+[Character(name="avg_4009_irene_1#1$1",name2="avg_npc_183#1",focus=1)]
+[name="Inquisitrice Irene"]Lo so, comandante, per questo io—
+[Character(name="avg_4009_irene_1#1$1",name2="avg_npc_183#1",focus=2)]
+[name="Grande Inquisitore"]Se non hai ancora trovato una risposta, non ti permetterò di venire.
+[Character(name="avg_4009_irene_1#1$1",name2="avg_npc_183#1",focus=1)]
+[name="Inquisitrice Irene"]Quando ho scelto di diventare Inquisitrice e di seguirla, comandante, ero già pronta!
+[Character(name="avg_4009_irene_1#1$1",name2="avg_npc_183#1",focus=2)]
+[name="Grande Inquisitore"]Se la risposta che hai trovato non riesce ancora a spiegare ciò che hai visto e sentito finora, a maggior ragione non trarre conclusioni affrettate.
+[name="Grande Inquisitore"]Non andare incontro a una morte inutile, Irene. Ormai sai contro cosa combattiamo: devi trovare la tua risposta.
+[Character(name="avg_4009_irene_1#1$1",name2="avg_npc_183#1",focus=1)]
+[name="Inquisitrice Irene"]Io—
+[name="Inquisitrice Irene"]…Ho capito, comandante.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(fadetime=0)]
+[Background(image="bg_ibchurch",screenadapt="coverall")]
+[PlayMusic(intro="$suspenseful_intro", key="$suspenseful_loop", volume=0.4,fadetime=3)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[Character(name="avg_474_gladiia_1#1",fadetime=1)]
+[Delay(time=1)]
+[name="Gladiia"]Signora Kal'tsit.
+Il tono di Gladiia non cambia, ma i suoi passi tradiscono il suo stato d'animo.
+[Character(name="char_003_kalts_1#1",name2="avg_474_gladiia_1#1")]
+[Characteraction(name="right", type="move", xpos=30, fadetime=0, block=true)]
+[Characteraction(name="right", type="move", xpos=-30, fadetime=0.3, block=true)]
+Un istante, il tempo che serve al vento per farsi sentire, ed è già al fianco di Kal'tsit.
+[Character(name="char_003_kalts_1#1",name2="avg_474_gladiia_1#1",focus=1)]
+[name="Kal'tsit"]Grazie di essere venuta, Gladiia.
+[Character(name="char_003_kalts_1#1",name2="avg_474_gladiia_1#4",focus=2)]
+[name="Gladiia"]Pare che l'Inquisizione non le abbia fatto niente, giusto?
+[Character(name="char_003_kalts_1#1",name2="avg_474_gladiia_1#4",focus=1)]
+[name="Kal'tsit"]Iberia non è ancora sprofondata: è la prova che conservano ancora un briciolo di umiltà e di prudenza.
+[Character(name="char_003_kalts_1#1",name2="avg_474_gladiia_1#1",focus=2)]
+[name="Gladiia"]Ha trovato un modo, come avevamo concordato.
+[Character(name="char_003_kalts_1#1",name2="avg_474_gladiia_1#1",focus=1)]
+[name="Kal'tsit"]Sì. Però…
+[name="Kal'tsit"]…Se Iberia è disposta a mettere da parte i propri timori, che ne è di Ægir?
+[name="Kal'tsit"]E di te?
+[Character(name="char_003_kalts_1#1",name2="avg_474_gladiia_1#1",focus=2)]
+[name="Gladiia"]Se non abbiamo altra strada… e se una collaborazione temporanea può aiutarci a tornare nel mare, sono disposta a collaborare.
+[Dialog]
+[Character]
+[playsound(key="$d_gen_walk_n", loop=true, channel="bgs")]
+[Character(name="npc_2004_Alty",fadetime=1)]
+[Delay(time=1)]
+[StopSound(channel="bgs", fadetime=1)]
+[name="Alty"]Finalmente un'Ægir come si deve, eh? Come le onde stesse, come la luce e il tocco del mare.
+[Character(name="npc_2004_Alty",name2="avg_474_gladiia_1#1",focus=1)]
+[name="Alty"]Ciao, Ægir speciale. Credo che tu abbia già conosciuto le altre del gruppo.
+[Character(name="npc_2004_Alty",name2="avg_474_gladiia_1#3",focus=2)]
+[name="Gladiia"]Sì. Dunque anche lei fa parte degli Alive Until Sunset.
+[Character(name="npc_2004_Alty",name2="avg_474_gladiia_1#3",focus=1)]
+[name="Alty"]Alty, bassista. Piacere di conoscerti.
+[name="Alty"]Com'è la situazione là fuori?
+[Character(name="npc_2004_Alty",name2="avg_474_gladiia_1#1",focus=2)]
+[name="Gladiia"]I cultisti degli Abissi sono usciti allo scoperto in massa. Sono parecchi, ma deboli.
+[name="Gladiia"]Le cacciatrici bastano a risolvere ogni problema.
+[Character(name="char_003_kalts_1#1")]
+[name="Kal'tsit"]L'Inquisizione collaborerà con noi solo dopo che avremo risolto i problemi di Gran Faro.
+[Character(name="avg_474_gladiia_1#1")]
+[name="Gladiia"]Allora cominciamo subito.
+[Dialog]
+[Character(fadetime=0.5)]
+Gladiia solleva la sua lunga lancia.
+Ma quasi nello stesso istante avverte qualcosa di strano.
+[Character(name="avg_474_gladiia_1#5")]
+[name="Gladiia"]…!
+[Character(name="avg_474_gladiia_1#2")]
+[name="Gladiia"]…No, in mezzo a questi terrori marini c'è… impossibile…
+[Dialog]
+[Character(name="char_003_kalts_1#1")]
+[PlaySound(key="$d_gen_transmissionget",volume=0.6)]
+[Delay(time=1)]
+[Character(name="char_003_kalts_1#3")]
+[name="Kal'tsit"]Qui Kal'tsit.
+[Character(name="char_003_kalts_1#3",focus=3)]
+[name="Elysium"]Dottoressa Kal'tsit! Il loro obiettivo è—
+[Dialog]
+[PlaySound(key="$d_sp_chixiaobadao",volume=0.4)]
+[PlaySound(key="$transmission",volume=0.5)]
+[PlaySound(key="Sound_Beta_2/Player/p_imp/p_imp_funnel_end_h",delay=1)]
+[Delay(time=2)]
+[Character(name="char_003_kalts_1#2")]
+[name="Kal'tsit"]…Elysium?
+[Character(name="char_003_kalts_1#2",name2="avg_474_gladiia_1#5",focus=2)]
+[name="Gladiia"]Che succede?
+[Character(name="char_003_kalts_1#2",name2="avg_474_gladiia_1#5",focus=1)]
+[name="Kal'tsit"]Uno dei nostri operatori è in pericolo.
+[Character(name="char_003_kalts_1#2",name2="avg_474_gladiia_1#5",focus=2)]
+[name="Gladiia"]C'è qualcosa in agguato, qui.
+[Character(name="char_003_kalts_1#1")]
+[name="Kal'tsit"]…Alty, come avevamo detto. Agli Alive Until Sunset basta restare a terra.
+[name="Kal'tsit"]Risolveremo il problema il prima possibile.
+[Character(name="npc_2004_Alty")]
+[name="Alty"]Va bene, ti aspettiamo.
+[name="Alty"]E se alla vostra spedizione servisse un po' di musica di sottofondo, saremo ancora più felici di dare una mano.
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(fadetime=0)]
+[Delay(time=0.6)]
+[Background(image="27_g16_lighthouse_street",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[PlaySound(key="$skadi_n", volume=1)]
+[Character(name="avg_npc_457_1#3$1")]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.3, block=true)]
+[Character(fadetime=0.5)]
+[Delay(time=1)]
+[Character(name="char_263_skadi#3",fadetime=0.5)]
+[name="Skadi"]…Troppo deboli.
+[name="Skadi"]Continuano ad arrivare uno dopo l'altro, come per guadagnare tempo…
+[Character(name="char_263_skadi#8")]
+[name="Skadi"]…Oppure stanno… diffondendo qualcosa?
+[Character(name="char_263_skadi#8")]
+[name="Skadi"]Devo trovare il loro capo.
+[Character(name="avg_npc_457_1#1$1")]
+[name="Terrore marino"]—Gah—!
+[Dialog]
+[PlaySound(key="$e_skill_skulsrsword", volume=1)]
+[Blocker(a=1, r=1, g=1, b=1, fadetime=0.05, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.03, block=true)]
+[Character(fadetime=0.5)]
+[Delay(time=1)]
+[Character(name="avg_1023_ghost2_1#4$1",fadetime=0.3)]
+[name="Specter"]…
+[Character(name="avg_1023_ghost2_1#4$1",name2="char_263_skadi#3",focus=2)]
+[name="Skadi"]Specter.
+[Character(name="avg_1023_ghost2_1#4$1",name2="char_263_skadi#3",focus=1)]
+[name="Specter"]…Mh?
+[Character(name="avg_1023_ghost2_1#2$1",name2="char_263_skadi#3",focus=1)]
+[name="Specter"]Ah… sei qui, Skadi. Da quanto tempo.
+[name="Specter"]C'è qualcosa?
+[Character(name="avg_1023_ghost2_1#2$1",name2="char_263_skadi#5",focus=2)]
+[name="Skadi"]…Stai bene?
+[Character(name="avg_1023_ghost2_1#2$1",name2="char_263_skadi#5",focus=1)]
+[name="Specter"]Benissimo. Solo… ho un po' sonno.
+[name="Specter"]Mh… stiamo combattendo, vero? Questo odore di mare… fa sempre tornare in mente… l'odore di casa.
+[name="Specter"]Ma, casa? La mia casa… fiuu…
+[Character]
+[Character(name="avg_npc_457_1#1$1",fadetime=1)]
+[Characteraction(name="middle", type="jump", xpos=2, power=300,times=1, fadetime=0.8, block=false)]
+[name="Terrore marino"]Gah—!
+[Dialog]
+[PlaySound(key="$e_skill_skulsrsword", volume=1)]
+[Blocker(a=1, r=1, g=1, b=1, fadetime=0.05, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.03, block=true)]
+[Characteraction(name="middle", type="move", xpos=600, fadetime=0.8, block=true)]
+[Character(fadetime=0.5)]
+[Delay(time=1)]
+[Character(name="avg_1023_ghost2_1#3$1")]
+[name="Specter"]…Il mare.
+[Character(name="avg_1023_ghost2_1#4$1")]
+[name="Specter"]L'odore del mare si fa sempre più forte. Skadi, siamo tornate a casa? È questa la strada di casa?
+[Character(name="avg_1023_ghost2_1#4$1",name2="char_263_skadi#7",focus=2)]
+[name="Skadi"]…Lo sarà, Specter. Laurentina. Te lo prometto.
+[Character(name="avg_1023_ghost2_1#4$1",name2="char_263_skadi#7",focus=1)]
+[name="Specter"]Allora dimmi… che cos'è quello che ho davanti?
+[Character(name="avg_1023_ghost2_1#4$1",name2="char_263_skadi#9",focus=2)]
+[name="Skadi"]Davanti?
+[Dialog]
+[Character]
+[Character(name="npc_2003_Frost_1",fadetime=1)]
+[Delay(time=1)]
+Una figura avanza dall'altro capo della strada, canticchiando una melodia.
+Il panico degli abitanti ha lasciato la strada nel caos, ma la giovane Frost sembra non accorgersene nemmeno. Pizzica l'aria, immaginando la musica.
+[Character(name="char_263_skadi#8")]
+[name="Skadi"]Mh!
+[Dialog]
+[Delay(time=1)]
+[Character(name="char_empty")]
+[characteraction(name="middle", type="move",  fadetime=0, block=true)]
+[characteraction(name="middle", type="zoom",scale=0.8,fadetime=0,block=true)]
+[Character(name="avg_npc_457_1#1$1",fadetime=1)]
+[Characteraction(name="middle", type="move", xpos=70,fadetime=1, block=false)]
+[characteraction(name="middle", type="zoom",scale=0.9,fadetime=1,block=true)]
+[Delay(time=1)]
+[PlaySound(key="$d_avg_fish_howl",volume=0.3)]
+[Characteraction(name="middle", type="move", xpos=-70, fadetime=1, block=false)]
+[characteraction(name="middle", type="zoom",scale=0.9,fadetime=0,block=true)]
+[characteraction(name="middle", type="zoom",scale=1,fadetime=1,block=true)]
+[StopSound(channel="bgs", fadetime=1)]
+[Character(name="avg_npc_457_1#1$1")]
+[name="Terrore marino"](Fruscio ondeggiante)—!
+[Dialog]
+[PlaySound(key="$skadi_n", volume=1)]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Delay(time=1)]
+[Character(fadetime=0.5)]
+[Delay(time=1)]
+[Character(name="avg_1023_ghost2_1#4$1",name2="char_263_skadi#4",focus=2)]
+[name="Skadi"]…I terrori marini non le si avvicinano. No, è come se lei non esistesse… Sta suonando?
+[Character(name="avg_1023_ghost2_1#4$1",name2="char_263_skadi#4",focus=1)]
+[name="Specter"]È bello?
+[Character(name="avg_1023_ghost2_1#4$1",name2="char_263_skadi#3",focus=2)]
+[name="Skadi"]Non lo so.
+[Character(name="avg_1023_ghost2_1#2$1",name2="char_263_skadi#3",focus=1)]
+[name="Specter"]Allora chiediamolo a lei.
+[Character(name="char_empty",name2="char_263_skadi#6",fadetime=0.3,focus=2)]
+[name="Skadi"]Aspetta!
+[StopMusic(fadetime=2)]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(fadetime=0)]
+[Background(image="27_g17_lighthouse_alley",screenadapt="coverall")]
+[PlayMusic(intro="$escape_intro", key="$escape_loop", volume=0.4,fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="avg_npc_450_1#12$1")]
+[name="Elysium"]Haah, haah…
+[Character(name="avg_npc_450_1#11$1")]
+[name="Elysium"](Non mi ha seguito…)
+[Dialog]
+[PlaySound(key="$transmission", volume=1)]
+[Delay(time=2)]
+[Character(name="avg_npc_450_1#7$1")]
+[name="Elysium"]…Oh, no?!
+[Character(name="avg_npc_450_1#2$1")]
+[name="Elysium"]Che sia stato quando ci siamo incontrati… Non può essere, l'avevo schivato…
+[Dialog]
+[Character(fadetime=0)]
+[Character(name="avg_npc_445_1#1$1",fadetime=1)]
+[Delay(time=1)]
+[name="Ulpianus"]…Iberico, quei documenti vanno distrutti.
+[name="Ulpianus"]Puoi obbedirmi e tenerti tutti gli arti.
+[Character(name="avg_npc_450_1#12$1")]
+[name="Elysium"](Maledizione, com'è che questo tizio è così veloce…)
+[Character(name="avg_npc_450_1#7$1")]
+[name="Elysium"]…Strano. I tuoi compagni hanno dovuto bruciare questi documenti perché scappavano di corsa, no?
+[name="Elysium"]Con un'abilità come la tua, non era più semplice riprenderteli e portarli via? Perché ti ostini a volerli bruciare?
+[Character(name="avg_npc_445_1#1$1")]
+[name="Ulpianus"]Compagni?
+L'uomo mormora qualcosa per un istante; un suono gli si contorce in gola, una raucedine nata dall'umiliazione.
+[name="Ulpianus"]Noi… non siamo compagni.
+[Character(name="avg_npc_450_1#7$1")]
+[name="Elysium"]E allora?
+[Character(name="avg_npc_445_1#1$1")]
+[name="Ulpianus"]Non ti riguarda… Devi solo consegnarmi quei documenti, e andartene da qui.
+[name="Ulpianus"]Che tu sia dell'Inquisizione, o di un altro paese…
+[CameraShake(duration=0.2, xstrength=10, ystrength=10, vibrato=20, randomness=90, fadeout=true, block=false)]
+[name="Ulpianus"]…!
+[Character(name="avg_npc_450_1#12$1")]
+[name="Elysium"](Perché si è fermato…)
+[Character(name="avg_npc_445_1#1$1")]
+[name="Ulpianus"]Già… siete sempre state così perspicaci. Sempre.
+Il misterioso Ægir guarda fisso in una direzione.
+“Compagni”.
+[name="Ulpianus"](In lingua di Ægir) Siamo legati dal sangue, ma adesso dovete stare lontane da Ægir.
+[Character(name="avg_npc_450_1#7$1")]
+[name="Elysium"]—!
+[Dialog]
+[PlaySound(key="$d_sp_chixiaobadao")]
+[Blocker(a=0.7, r=1, g=1, b=1, fadetime=0.03, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.02, block=true)]
+[characteraction(name="middle", type="move", xpos=100, fadetime=0.3, block=true)]
+[Delay(time=1)]
+Elysium schiva il colpo. Ma proprio in quell'istante capisce anche perché ci è riuscito.
+[Character(fadetime=0.5)]
+[playsound(key="$d_avg_paper2")]
+[playsound(key="$d_avg_paper1")]
+Il fendente solleva le pagine ancora annerite; la verità va in mille pezzi e ricade sparpagliata a mezz'aria.
+[StopSound(channel="a", fadetime=1)]
+[Character(name="avg_npc_450_1#12$1")]
+[name="Elysium"]Accidenti—
+[Character(name="avg_npc_445_1#1$1")]
+[name="Ulpianus"](In lingua di Ægir) Non possono ancora tornare ad Ægir. Lasciare che tutti continuino a fare di testa loro accelererà soltanto la distruzione di Ægir.
+[name="Ulpianus"](In lingua di Ægir) Anche se Ægir ha già scelto… di distruggersi da sola.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(fadetime=0)]
+[Delay(time=0.6)]
+[Background(image="27_g18_lighthouse_square",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="avg_npc_447_1#1$1")]
+[name="San Carmen"]Pare che non si avvicinino più terrori marini.
+[name="San Carmen"]Sulla costa, numeri del genere non sorprendono. Dove vi nascondete, tutti quanti?
+[Character(name="avg_npc_454_1#1$1")]
+[name="Adepto ferito"]Tu… coff coff… q-quella lanterna! Toglimi di dosso quella lanterna…!
+[Character(name="avg_npc_447_1#6$1",name2="avg_npc_454_1#1$1",focus=1)]
+[name="San Carmen"]Rispondimi. Che cosa volete da Gran Faro?
+[Character(name="avg_npc_447_1#6$1",name2="avg_npc_454_1#1$1",focus=2)]
+[name="Adepto ferito"]La lanterna, la lanterna! No, portala via…
+[Character(name="avg_npc_447_1#3$1",name2="avg_npc_454_1#1$1",focus=1)]
+[name="San Carmen"]Rispondimi.
+[Character(name="avg_npc_447_1#3$1",name2="avg_npc_454_1#1$1",focus=2)]
+[name="Adepto ferito"]Ugh…
+[name="Adepto ferito"]È… è quello…
+[Character(name="avg_npc_447_1#4$1",name2="avg_npc_454_1#1$1",focus=1)]
+[name="San Carmen"]Mh? Che cosa stai indicando?
+[Dialog]
+[Character]
+Carmen si volta, e guarda nella direzione indicata dal cultista degli Abissi.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="27_g18_lighthouse_square",xScale=1.3,yScale=1.3,fadetime=0,screenadapt="coverall")]
+[backgroundTween(xTo=100,yTo=0, duration=0,block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[backgroundTween(xTo=100, yTo=-100, duration=5,block=true)]
+Una statua. Isolata al centro della piazza.
+[name="San Carmen"]Ah.
+[name="San Carmen"]Gran Faro, il grande faro. Ma certo, a Gran Faro voi cercate il faro.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="27_g18_lighthouse_square",fadetime=0,screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="avg_npc_447_1#1$1",name2="avg_npc_454_1#1$1",focus=2)]
+[name="Adepto ferito"]Basta… basta con il tuo incantesimo… ugh…
+[Character(name="avg_npc_447_1#1$1",name2="avg_npc_454_1#1$1",focus=1)]
+[name="San Carmen"]Queste grandiose opere dell'industria un tempo i nobili le celebravano come “Occhio di Iberia”. In passato, lungo le coste di Iberia sorgevano decine di fari come questo…
+[name="San Carmen"]Nemmeno l'alta torre del Re Stregone di Leithanien, se non fosse stata distrutta, potrebbe competere con questi giganti che vegliano sul mare.
+[name="San Carmen"]Sono la traccia più grandiosa che la civiltà umana abbia lasciato su questa terra.
+[Character(name="avg_npc_447_1#1$1",name2="avg_npc_454_1#1$1",focus=2)]
+[name="Adepto ferito"]Il mare… coff coff… l'Occhio di Iberia…
+[name="Adepto ferito"]Il miracolo… ha spazzato via quelle profanazioni… aargh… porta via la tua lanterna!
+[Character(name="avg_npc_447_1#1$1",name2="avg_npc_454_1#1$1",focus=1)]
+[name="San Carmen"]La Grande Quiete ha distrutto la maggior parte dei fari, e quelli rimasti sono quasi inutilizzabili.
+[name="San Carmen"]Che cosa state tramando?
+[Character(name="avg_npc_447_1#1$1",name2="avg_npc_454_1#1$1",focus=2)]
+[name="Adepto ferito"]…
+[Character(name="avg_npc_447_1#2$1",name2="avg_npc_454_1#1$1",focus=1)]
+[name="San Carmen"]Capisco. Voi sapete…
+[name="San Carmen"]Sapete che c'è ancora un ultimo faro che si può rimettere in funzione. Sapete che lo scopo ultimo di tutti i progetti di Gran Faro era proteggere quell'Occhio di Iberia.
+[Character(name="avg_npc_447_1#10$1",name2="avg_npc_454_1#1$1",focus=1)]
+[name="San Carmen"]Ed è per questo che vi siete annidati qui, in attesa del momento giusto?
+[Character(name="avg_npc_447_1#10$1",name2="avg_npc_454_1#1$1",focus=2)]
+[name="Adepto ferito"]…Tu…
+[Character(name="avg_npc_447_1#7$1",name2="avg_npc_454_1#1$1",focus=1)]
+[name="San Carmen"]Che ci fossero traditori perfino nel cuore dell'Inquisizione, questo non me l'aspettavo. Dove sono?
+[Character(name="avg_npc_447_1#7$1",name2="avg_npc_454_1#1$1",focus=2)]
+[Stopmusic(fadetime=3)]
+[name="Adepto ferito"]…Hmph… ahahah…
+[name="Adepto ferito"]Mentre tu… stai qui a blaterare…
+[name="Adepto ferito"]Guardati sotto i piedi… e renditi conto ancora una volta… di quanto siete ottusi… patetici!
+[Character(name="avg_npc_447_1#3$1",name2="avg_npc_454_1#1$1",focus=1)]
+[name="San Carmen"]Cosa?
+[Dialog]
+[Character]
+[PlayMusic(intro="$tense_intro", key="$tense_loop", volume=0.4,fadetime=2)]
+[Character(name="avg_npc_457_1#2$1",fadetime=1)]
+[name="Terrore marino morente"]…
+[PlaySound(key="$d_avg_fish_howl",volume=1,delay=0.3)]
+[characteraction(name="middle", type="zoom", xpos=-1,scale=0.3,fadetime=0.1,block=true)]
+[Character]
+[characteraction(name="middle", type="zoom", xpos=-1,scale=1,fadetime=0.3,block=true)]
+[Character]
+[Blocker(a=1, r=1, g=1, b=1, fadetime=0.02, block=true)]
+[Character(name="avg_npc_457_1#1$1",fadetime=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.2, block=true)]
+[characteraction(name="middle", type="zoom", xpos=-1,scale=1.2,fadetime=0.1,block=true)]
+[Character]
+[Blocker(a=0.05, r=0, g=0.58, b=1, fadetime=0.02, block=true)]
+[characteraction(name="middle", type="zoom", xpos=-1,scale=1,fadetime=0.3,block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Character(name="avg_npc_457_1#1$1",fadetime=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.03, block=true)]
+[playsound(key="$watergun_n_cast", volume=0.7)]
+[name="Terrore marino morente"]…(Fruscio inquietante)…
+[Character(name="avg_npc_447_1#4$1")]
+[name="San Carmen"]…Mh.
+[name="San Carmen"]I corpi di questi terrori marini… brillano?
+[name="San Carmen"]Cosa sono queste chiazze di luce?
+[CameraShake(duration=0.3, xstrength=8, ystrength=6, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Character(name="char_003_kalts_1#2")]
+[name="Kal'tsit"]Eccellenza Carmen, si allontani!
+[Character(name="avg_npc_447_1#1$1")]
+[name="San Carmen"]Mh…
+[Character(name="char_003_kalts_1#3")]
+[name="Kal'tsit"]Mon3tr!
+[Character]
+[Character(name="npc_10002",fadetime=0.5)]
+[PlaySound(key="$Mon3tr_n")]
+[Characteraction(name="middle", type="jump", ypos=-50, power=100,times=1, fadetime=0.3, block=true)]
+[name="Mon3tr"](Ringhio impaziente)
+[Character(name="char_003_kalts_1#2")]
+[name="Kal'tsit"]Fusione.
+[Character(name="npc_10002")]
+[CameraShake(duration=2, xstrength=20, ystrength=20, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$char_Mon3tr")]
+[Blocker(a=1, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.08, block=true)]
+[name="Mon3tr"](Ruggito furioso)
+[Stopmusic(fadetime=2)]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(fadetime=0)]
+[PlayMusic(intro="$loneliness_intro", key="$loneliness_loop",fadetime=3,volume=0.4)]
+[Delay(time=0.6)]
+[Background(image="27_g16_lighthouse_street",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="avg_1023_ghost2_1#2$1")]
+[name="Specter"]Ciao.
+[Character(name="npc_2003_Frost_1")]
+[name="Frost"](Un assolo pacato)
+[Character(name="avg_1023_ghost2_1#2$1",name2="npc_2003_Frost_1",focus=1)]
+[name="Specter"]Hai addosso… un odore familiare. Sai che cos'è?
+[Character(name="avg_1023_ghost2_1#2$1",name2="npc_2003_Frost_1",focus=2)]
+[name="Frost"](Un assolo travolgente)
+[Character(name="avg_1023_ghost2_1#2$1",name2="npc_2003_Frost_1",focus=1)]
+[name="Specter"]…Una melodia splendida, ma molto diversa da quelle che conosco.
+[Character(name="avg_1023_ghost2_1#2$1",name2="npc_2003_Frost_1",focus=2)]
+[name="Frost"]…E quella che conosci tu com'è?
+[Character(name="avg_1023_ghost2_1#2$1",name2="npc_2003_Frost_1",focus=1)]
+[name="Specter"]…
+[Character(name="avg_1023_ghost2_1#3$1")]
+Quando lei prega, le stelle smettono di brillare♪
+Quando lei piange, la notte si apre in un sorriso♪
+Quando lei si dispera, il dolore dilaga nella sua follia♪
+[Character(name="avg_1023_ghost2_1#3$1",name2="npc_2003_Frost_1",focus=2)]
+[name="Frost"]…Un canto di Ægir. Un canto triste.
+[name="Frost"]Ma non mi piace. Appartiene al passato, ha rinunciato alla passione per una malinconia inutile. Proprio come Ægir.
+[Character(name="avg_1023_ghost2_1#2$1",name2="npc_2003_Frost_1",focus=1)]
+[name="Specter"]Peccato.
+[Character(name="avg_1023_ghost2_1#2$1",name2="npc_2003_Frost_1",focus=2)]
+[name="Frost"]Ægir, sei tornata a casa.
+[Character(name="avg_1023_ghost2_1#2$1",name2="npc_2003_Frost_1",focus=1)]
+[name="Specter"]A casa? Io?
+[Character(name="avg_1023_ghost2_1#2$1",name2="npc_2003_Frost_1",focus=2)]
+[name="Frost"]Canta.
+[name="Frost"]È così che ritroverai te stessa.
+[Character(name="avg_1023_ghost2_1#2$1",name2="npc_2003_Frost_1",focus=1)]
+[name="Specter"]Cantare?
+[name="Specter"]Cantando… riuscirò a ricordare qualcosa?
+[Character(name="avg_1023_ghost2_1#2$1",name2="npc_2003_Frost_1",focus=2)]
+[name="Frost"]Canta, e incontrerai il tuo passato. Prima o poi dovrai affrontare il tuo destino, oppure lasciare che sia lui a trovarti.
+[name="Frost"]Da quando ho lasciato il mare, è sempre stato così.
+[Dialog]
+[Character(name="avg_1023_ghost2_1#2$1",name2="char_empty",fadetime=1)]
+[Delay(time=1)]
+[Character(name="avg_1023_ghost2_1#2$1",name2="char_empty",focus=1)]
+[name="Specter"]…Che tipa strana. Ma cantare non mi dispiace.
+[name="Specter"]E allora cantiamo.
+[Character(name="avg_1023_ghost2_1#3$1",name2="char_empty",focus=1)]
+[name="Specter"]Mmh, mmh mmh mmh♪
+[name="Specter"]Quando lei prega, le stelle smettono di brillare♪…
+…
+…
+[Dialog]
+[Character]
+[MusicVolume(volume=0.4, fadetime=2)]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[Character(name="avg_npc_449_1#7$1",fadetime=1)]
+[Delay(time=1)]
+[name="Amaia"]…Sempre lo stesso canto, così triste.
+[Character(name="avg_1023_ghost2_1#4$1")]
+[name="Specter"]E tu… chi sei?
+[Character(name="avg_npc_449_1#6$1")]
+[name="Amaia"]Non pensavo che ci saremmo riviste in una situazione simile, Laurentina.
+[Dialog]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=3, block=true)]
+[stopmusic(fadetime=3)]
+[Character]
