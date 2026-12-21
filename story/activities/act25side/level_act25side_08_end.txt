@@ -1,0 +1,480 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 
+[stopmusic]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background(image="38_g8_storage",screenadapt="coverall")]
+[delay(time=1)]
+[playMusic(intro="$act17_intro", key="$act17_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[PlaySound(key="$d_avg_energybody", volume=1)]
+[delay(time=1.5)]
+[name="？？？"]Ti ordino di rispondermi, unità di servizio.
+[dialog]
+[Decision(options="U-unità di servizio…?;……;Guarda che io non sono al servizio di Kal'tsit…",values="1;2;3")]
+[Predicate(references="1;2;3")]
+[charslot(slot = "m", name = "char_003_kalts_1#1", duration=1, isblock=true)]
+[name="Kal'tsit"]…Dr. {@nickname} ha perso la memoria. Il Dottore non è nessuna delle persone che conosci. Non più.
+[name="Kal'tsit"]Il Dottore ora fa parte di Terra, fa parte di Rhodes Island.
+[name="Kal'tsit"]Abbiamo già affrontato molte cose insieme, fino a oggi.
+[charslot]
+[name="？？？"]…Rhodes Island?
+[name="？？？"](Lingua sconosciuta) Rhodes Island?
+[name="？？？"]…Capisco.
+[name="？？？"]Dunque, “perdita di memoria”. E perché non racconti tutto da capo a questo… “Dottore”?
+[charslot(slot = "m", name = "char_003_kalts_1#1")]
+[name="Kal'tsit"]…
+[charslot]
+[name="？？？"]Ah, ho capito.
+[name="？？？"]Non hai mai smesso di dubitare dell'autenticità di questo “Dottore”. Piuttosto che ripristinare una memoria non più attendibile, preferisci affidarti a chi sta imparando a conoscere il mondo da capo.
+[name="？？？"]Mh… Non mi stupisce. Ciò che è accaduto in superficie non può essere un falso. Se ci fossero stati davvero interventi sufficienti, Terra non avrebbe l'aspetto che ha oggi.
+[name="？？？"]A quanto pare, niente è andato come desideravamo. Anche se tu non lo ricordi… Dr. {@nickname}.
+[name="？？？"]Che occasione rara. Incontrarvi qui. Eppure, in circostanze come queste…
+[dialog]
+[Decision(options="……",values="1")]
+[Predicate(references="1")]
+[name="？？？"]Allora, “Dr. {@nickname}” senza memoria, e AMa-10 che ora si fa chiamare Kal'tsit: che cosa vi porta qui?
+[name="？？？"]È Kristen a mettervi in ansia? Tutto questo è sfuggito al vostro controllo?
+[dialog]
+[Decision(options="Mi pare che tu non abbia ancora risposto alla mia domanda.;Non guardarci così dall'alto in basso!;Un dialogo alla pari comincia con le presentazioni.",values="1;2;3")]
+[Predicate(references="1;2;3")]
+[name="？？？"]…
+[name="？？？"]Sono la personalità simulata del piano. Da decine di migliaia di anni veglio su questa sala buia e sui corpi gelidi di centinaia di migliaia di miei simili.
+[name="？？？"]Sono stato l'ultima speranza, un tentativo pessimista, un sinonimo di nichilismo.
+[name="？？？"]Ma ora, forse, per voi, creature minuscole… sono il complice del folle piano di Kristen, e la mano che lo muove nell'ombra.
+[name="？？？"]Sono il “Conservatore”, ormai a un passo dalla tomba. Tutto ciò che vedi merita la tua reverenza: io sono l'estinguersi stesso della civiltà.
+[dialog]
+[musicvolume(volume=0.2, fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background(image="38_g15_energywell_glowed",screenadapt="coverall")]
+[delay(time=1)]
+[musicvolume(volume=0.6, fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[charslot(slot = "m", name = "avg_1031_slent2_1#1$2", duration=1.5, isblock=true)]
+[name="Silence"]La posizione è giusta. La reazione del mediatore… è fortissima…
+[charslot(slot = "m", name = "avg_1031_slent2_1#4$2")]
+[name="Silence"]Io—
+[dialog]
+[charslot(slot = "m", posfrom="0,0", posto="0,-80", duration=0.5)]
+[charslot(slot = "l",  name = "avg_npc_893_1#9$1", posfrom="-300,0", posto="0,-50", duration=0.5, isblock=true)]
+[PlaySound(key="$bodyfalldown3", volume=1)]
+[delay(time=1)]
+[charslot(slot = "m", posfrom="0,-80", posto="0,0", duration=1.5)]
+[charslot(slot = "l", posfrom="0,-50", posto="0,0", duration=1.5, isblock=true)]
+[charslot(slot = "m", posfrom="0,0", posto="250,0", duration=2, isblock=true)]
+[delay(time=0.5)]
+[charslot(slot = "m", name = "avg_1031_slent2_1#9$2", focus="m")]
+[name="Silence"]Direttrice Jara…?
+[name="Silence"]Come mai è qui?
+[charslot(slot = "l", name = "avg_npc_893_1#9$1", focus="l")]
+[name="Jara"]Sei arrivata fin qui portando con te la mia benedizione. E va bene così.
+[charslot(slot = "m", name = "avg_1031_slent2_1#1$2", focus="m")]
+[name="Silence"]…
+[charslot(slot = "m", name = "avg_1031_slent2_1#5$2", focus="m")]
+[name="Silence"]Lei… è venuta per fermarmi.
+[charslot(slot = "l", name = "avg_npc_893_1#10$1", focus="l")]
+[name="Jara"]Non hai lasciato andare l'arma che ti ho dato. Ne sono felice.
+[name="Jara"]E a quanto pare non sei qui solo sull'onda dell'entusiasmo.
+[charslot(slot = "m", name = "avg_1031_slent2_1#5$2", focus="m")]
+[name="Silence"]È così.
+[charslot(slot = "l", name = "avg_npc_893_1#9$1", focus="l")]
+[name="Jara"]È la tua ultima occasione, ragazza mia.
+[name="Jara"]Ti tiri fuori, o vai avanti?
+[charslot(slot = "m", name = "avg_1031_slent2_1#5$2", focus="m")]
+[name="Silence"]Io… imparerò a essere la guerriera di cui parlava, direttrice Jara.
+[charslot(slot = "l", name = "avg_npc_893_1#9$1", focus="l")]
+[name="Jara"]…
+[name="Jara"]Silence, lo sai benissimo: Kristen non punterà mai l'energia raccolta dal generatore di focalizzazione contro una qualunque città di questa terra.
+[name="Jara"]Non c'è bisogno che tu la fermi.
+[name="Jara"]Come ogni scienziato, si prepara soltanto ad avanzare dove nessuno ha mai messo piede.
+[charslot(slot = "m", name = "avg_1031_slent2_1#1$2", focus="m")]
+[name="Silence"]Può darsi, direttrice Jara.
+[charslot(slot = "m", name = "avg_1031_slent2_1#2$2", focus="m")]
+[name="Silence"]Io non conosco la Direttrice generale quanto lei, ma se è lei a dirlo, sono disposta a crederci.
+[charslot(slot = "m", name = "avg_1031_slent2_1#1$2", focus="m")]
+[name="Silence"]Però continuerò a provare a fermare tutto questo, anche se a sbarrarmi la strada dovesse essere lei.
+[charslot(slot = "l", name = "avg_npc_893_1#1$1", focus="l")]
+[name="Jara"]…Perché?
+[charslot(slot = "m", name = "avg_1031_slent2_1#1$2", focus="m")]
+[name="Silence"]Perché se la Direttrice generale portasse avanti così il suo esperimento, qualunque esso sia, e riuscisse—
+[name="Silence"]Lo sappiamo tutti: è la Direttrice generale della Rhine Lab. Che a dirlo sia la fiducia o la ragione, è molto probabile che ci riesca.
+[charslot(slot = "m", name = "avg_1031_slent2_1#5$2", focus="m")]
+[name="Silence"]E secondo lei, con che occhi la guarderanno i ricercatori di Columbia?
+[name="Silence"]Ha lavorato così a lungo nella Sezione verifica delle risorse umane della Rhine Lab: nessuno conosce meglio di lei le persone che stanno qui.
+[charslot(slot = "l", name = "avg_npc_893_1#8$1", focus="l")]
+[name="Jara"]…Un'eroina.
+[name="Jara"]Kristen diventerebbe l'eroina e l'idolo della comunità scientifica di Columbia.
+[charslot(slot = "m", name = "avg_1031_slent2_1#1$2", focus="m")]
+[name="Silence"]Già. Diventerebbe un esempio per gli scienziati, il metro di paragone per i ricercatori.
+[charslot(slot = "m", name = "avg_1031_slent2_1#5$2", focus="m")]
+[name="Silence"]…E allora cose come questa non si fermerebbero mai più.
+[name="Silence"]Una dopo l'altra, una dietro l'altra, e i ricercatori non se ne stancherebbero mai.
+[name="Silence"]Ma, direttrice Jara, solo lei è Kristen Wright. Solo lei.
+[charslot(slot = "m", name = "avg_1031_slent2_1#10$2", focus="m")]
+[name="Silence"]E gli altri, quelli che si proclamano guide e geni? Quelli che si lasciano esaltare da questo cosiddetto “spirito pionieristico a ogni costo”?
+[name="Silence"]Quelli che metteranno in pratica le loro ossessioni o i loro ideali senza farsi alcuno scrupolo?
+[name="Silence"]Quelli avidi, arroganti, avventati, testardi… quelli come noi?
+[name="Silence"]Se tutti loro prendessero per una virtù il modo di agire della Direttrice generale della Rhine Lab—
+[dialog]
+[delay(time=1.5)]
+[charslot(slot = "m", name = "avg_1031_slent2_1#5$2", focus="m")]
+[name="Silence"]Sono certa che lei può immaginarlo, che razza di futuro sarebbe.
+[charslot(slot = "m", name = "avg_1031_slent2_1#4$2", focus="m")]
+[name="Silence"]O forse non c'è nemmeno bisogno di immaginarlo…
+[name="Silence"]Delle ricerche che la Rhine Lab ha già condotto, lei non è mai stata all'oscuro.
+[charslot(slot = "l", name = "avg_npc_893_1#9$1", focus="l")]
+[name="Jara"]Lo so bene, Silence.
+[name="Jara"]So bene quante cose del genere sono successe, e stanno succedendo, a Trimounts… no, in tutto il territorio di Columbia.
+[name="Jara"]Mi sono passati davanti innumerevoli progetti folli e allettanti, e chi me li presentava aveva gli occhi che brillavano e un sorriso sincero.
+[name="Jara"]Erano convinti, dal profondo del cuore, di servire la “scienza pura”, di essere i pionieri delle terre selvagge della conoscenza.
+[charslot(slot = "m", name = "avg_1031_slent2_1#5$2", focus="m")]
+[name="Silence"]E a lei e ai suoi colleghi toccava soltanto valutare se, sotto i grandiosi disegni dei loro progetti sperimentali, non ci fosse ogni tanto da mettere in conto qualche piccolo “prezzo”, qualche “perdita”.
+[charslot(slot = "l", name = "avg_npc_893_1#9$1", focus="l")]
+[name="Jara"]“Prezzo”.
+[name="Jara"]Un prezzo che a volte è una distesa di terra fertile, a volte qualche malato terminale o condannato a morte. A volte un villaggio o una città, a volte una certa razza, o addirittura una nazione.
+[charslot(slot = "l", name = "avg_npc_893_1#6$1", focus="l")]
+[name="Jara"]E a volte, per come la vedo io, sono loro stessi.
+[charslot(slot = "m", name = "avg_1031_slent2_1#5$2", focus="m")]
+[name="Silence"]Tutto questo le fa paura, direttrice Jara? O anche lei si entusiasma davanti alle possibilità del progresso scientifico?
+[charslot(slot = "m", name = "avg_1031_slent2_1#10$2", focus="m")]
+[name="Silence"]Direttrice Jara, a questo mondo una “scienza pura”, da tenere sotto una campana di vetro, non è mai esistita.
+[name="Silence"]La scienza sta nel palmo delle nostre mani, nelle mani delle persone. Bisogna conoscerne il calore e il peso, sapere se scotta, quale dolore o quale conforto porterà.
+[name="Silence"]Quella gente non fa che ripetere di stare andando avanti, ma in realtà allunga il piede alla cieca, ovunque le vada di calpestare.
+[charslot(slot = "l", name = "avg_npc_893_1#8$1", focus="l")]
+[name="Jara"]Ma questo, Silence, è andare avanti.
+[name="Jara"]Nessuno sa dove sia la strada: possono solo procedere così.
+[name="Jara"]I fortunati trovano il posto giusto ed entrano nella luce. Gli sfortunati finiscono in un vicolo cieco, e lì girano in tondo.
+[charslot(slot = "l", name = "avg_npc_893_1#9$1", focus="l")]
+[name="Jara"]Ma non c'è modo di farli fermare.
+[name="Jara"]Anche tu sei una ricercatrice, sai bene che cos'è davvero impossibile arrestare.
+[charslot(slot = "m", name = "avg_1031_slent2_1#5$2", focus="m")]
+[name="Silence"]…
+[charslot(slot = "l", name = "avg_npc_893_1#1$1", focus="l")]
+[name="Jara"]—È la sete.
+[name="Jara"]La materia non può incatenarla, la morale non può incatenarla, e nemmeno le regole.
+[name="Jara"]Su questa terra, dall'antichità a oggi, ben prima di Kristen, tutti gli avidi, gli arroganti, gli avventati e i testardi di cui parli si sono mai fermati?
+[charslot(slot = "m", name = "avg_1031_slent2_1#5$2", focus="m")]
+[name="Silence"]Allora, d'ora in poi, dovranno fermarsi.
+[name="Silence"]O almeno, finché non si saranno chinati a guardare bene che cosa c'è davvero sotto i loro piedi, dovranno fermarsi.
+[charslot(slot = "m", name = "avg_1031_slent2_1#2$2", focus="m")]
+[name="Silence"]Direttrice Jara, io credo che… il carburante della scienza non debba essere il desiderio, né l'ideale, e nemmeno il calcolo di che cosa si può sacrificare.
+[charslot(slot = "m", name = "avg_1031_slent2_1#1$2", focus="m")]
+[name="Silence"]La scienza è guardare davvero in faccia ogni singola persona.
+[charslot(slot = "l", name = "avg_npc_893_1#2$1", focus="l")]
+[name="Jara"]…
+[charslot(slot = "l", name = "avg_npc_893_1#1$1", focus="l")]
+[name="Jara"]Silence, hai detto una frase bellissima, di quelle da appendere nel corridoio di una biblioteca universitaria.
+[charslot(slot = "l", name = "avg_npc_893_1#9$1", focus="l")]
+[name="Jara"]Ma temo che nessun ricercatore vorrebbe vederla sulla parete del suo laboratorio.
+[name="Jara"]Sono parole vuote.
+[charslot(slot = "m", name = "avg_1031_slent2_1#5$2", focus="m")]
+[name="Silence"]Allora sarò io a dar loro sostanza, direttrice Jara.
+[charslot(slot = "m", name = "avg_1031_slent2_1#1$2", focus="m")]
+[name="Silence"]Non voglio arrendermi a metà strada. Ho ancora con me la sua benedizione.
+[charslot(slot = "l", name = "avg_npc_893_1#8$1", focus="l")]
+[name="Jara"]…
+[charslot(slot = "l", name = "avg_npc_893_1#9$1", focus="l")]
+[name="Jara"]Silence, Kristen ha impiegato moltissimo tempo a preparare questo piano. Non so quanto abbia dato, per arrivarci.
+[name="Jara"]Ma la sua determinazione non sarà certo inferiore a quella dei suoi genitori.
+[charslot(slot = "l", name = "avg_npc_893_1#11$1", focus="l")]
+[name="Jara"]Tu—
+[charslot(slot = "l", name = "avg_npc_893_1#6$1", focus="l")]
+[name="Jara"]E va bene… Non tu: io.
+[name="Jara"]…Io non posso restare a guardare mentre la speranza svanisce ancora una volta come una bolla di sapone.
+[charslot(slot = "m", name = "avg_1031_slent2_1#1$2", focus="m")]
+[name="Silence"]E allora, direttrice Jara, che cosa spera? Di assistere al successo di Kristen, o di vederla tornare sana e salva?
+[charslot(slot = "l", name = "avg_npc_893_1#6$1", focus="l")]
+[name="Jara"]…
+[charslot(slot = "m", name = "avg_1031_slent2_1#1$2", focus="m")]
+[name="Silence"]Conosco una ricercatrice di nome Ruby: la sua più grande speranza è finire il turno in orario e arrivare senza intoppi alla pensione.
+[name="Silence"]E poco fa ho incontrato un soldato. Credo che in questo momento speri solo di uscire incolume da questo pozzo di energia fuori controllo, e di portare i suoi parenti lontano dalle grinfie degli scienziati pazzi di Trimounts.
+[charslot(slot = "m", name = "avg_1031_slent2_1#1$2", focus="m")]
+[name="Silence"]In confronto alle loro, la speranza della Direttrice generale è forse più nobile?
+[name="Silence"]Perché quello che vuole rappresenta abbastanza “progresso”?
+[charslot(slot = "m", name = "avg_1031_slent2_1#2$2", focus="m")]
+[name="Silence"]O è solo perché il legame tra voi due è abbastanza stretto?
+[name="Silence"]Direttrice Jara, lei sa che non è giusto.
+[charslot(slot = "m", name = "avg_1031_slent2_1#1$2", focus="m")]
+[name="Silence"]Non può essere così egoista.
+[charslot(slot = "l", name = "avg_npc_893_1#6$1", focus="l")]
+[name="Jara"]Io…
+[name="Jara"]…
+[charslot(slot = "l", name = "avg_npc_893_1#9$1", focus="l")]
+[name="Jara"]Io… sono proprio così egoista. Non riesco a ingannare me stessa in nome della morale o della giustizia, e poi lasciarti passare.
+[charslot(slot = "l", name = "avg_npc_893_1#7$1", focus="l")]
+[name="Jara"]Dobbiamo ammettere che i sentimenti hanno un peso. Davanti a quel sogno di Kristen, non posso restarmene con le mani in mano.
+[name="Jara"]…Silence, non puoi non capirlo.
+[charslot(slot = "m", name = "avg_1031_slent2_1#10$2", focus="m")]
+[name="Silence"]Ma se riuscissimo a fermarla, forse la Direttrice generale potrebbe ancora—
+[charslot(slot = "l", name = "avg_npc_893_1#6$1", focus="l")]
+[name="Jara"]No.
+[name="Jara"]No, ragazza mia.
+[name="Jara"]Lo so bene… Quando ha iniziato questo piano, non aveva già più intenzione di tornare.
+[name="Jara"]Da molto tempo prima, anzi, fin da quando ci siamo incontrate, tutto questo… era già irreparabile.
+[charslot(slot = "l", name = "avg_npc_893_1#1$1", focus="l")]
+[name="Jara"]Silence, che tu sia riuscita a sbarrarmi la strada mi riempie di soddisfazione. Potrei persino dire che appoggio le tue idee.
+[charslot(slot = "l", name = "avg_npc_893_1#6$1", focus="l")]
+[name="Jara"]Ma io, per Kristen, sono…
+[name="Jara"]…
+[charslot(slot = "l", name = "avg_npc_893_1#9$1", focus="l")]
+[name="Jara"]…una di famiglia. E non ti lascerò passare comunque.
+[charslot(slot = "l", name = "avg_npc_893_1#7$1", focus="l")]
+[name="Jara"]Fammi vedere, allora: sei davvero… pronta a reggere il peso di quello che hai detto?
+[name="Jara"]D'ora in poi non avrai più davanti un singolo Parvis, o una singola Kristen.
+[name="Jara"]Quelli che dovrai affrontare sono tutti coloro che cercano di andare avanti.
+[charslot(slot = "m", name = "avg_1031_slent2_1#2$2", focus="m")]
+[name="Silence"]…
+[charslot(slot = "m", name = "avg_1031_slent2_1#1$2", focus="m")]
+[name="Silence"]Lo farò. Devo essere pronta. Glielo prometto.
+[name="Silence"]La scienza deve andare avanti, ed è inevitabile che lo faccia.
+[name="Silence"]Forse alcuni, come la Direttrice generale, sono più portati per la parte dell'“andare avanti”.
+[charslot(slot = "m", name = "avg_1031_slent2_1#5$2", focus="m")]
+[name="Silence"]Ma ci vuole anche qualcuno che si esponga, e si assicuri che la scienza—
+[PlaySound(key="$d_avg_drone", volume=1)]
+[name="Silence"]Che la scienza resti nelle mani delle persone.
+[dialog]
+[charslot(slot = "m", posfrom="250,0", posto="50,0", duration=0.3)]
+[PlaySound(key="$d_avg_clothmovement", volume=1)]
+[delay(time=0.2)]
+[PlaySound(key="$swordtsing4", volume=1)]
+[charslot(slot = "l", action="shake", power=5, times=60, duration=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[charslot]
+[Background(image="38_g8_storage",screenadapt="coverall")]
+[delay(time=3)]
+[charslot(slot = "m", name = "char_003_kalts_1#3")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot(slot = "m", name = "char_003_kalts_1#3")]
+[name="Kal'tsit"]…Il “Conservatore”…
+[name="Kal'tsit"]Non avrei mai immaginato che fosse proprio lei.
+[name="Kal'tsit"]Ma se è davvero lei, come ha potuto…
+[charslot]
+[name="“Conservatore”"]Assecondare il folle piano di un animaletto?
+[name="“Conservatore”"]O restare a guardare una giovane civiltà che muove il primo passo fuori dalla culla?
+[name="“Conservatore”"]Hai tardato troppo, “Dottore”.
+[name="“Conservatore”"]La mia attesa… ha già perso ogni significato.
+[dialog]
+[charslot(slot = "m", focus="none")]
+[Decision(options="In confronto a ciò che ho davanti, tutto quello che è successo a Trimounts sembra una sciocchezza.;……;…Mi serve qualche spiegazione in più.",values="1;2;3")]
+[Predicate(references="1;2;3")]
+[charslot(slot = "m", name = "char_003_kalts_1#3")]
+[name="Kal'tsit"]È lei che sta aiutando Kristen. In qualche modo, Kristen è entrata in contatto con lei.
+[charslot]
+[name="“Conservatore”"]La storia di Terra, la cultura, le lingue, le razze, il livello tecnologico: attraverso la rete di Columbia sono ormai al corrente di ogni cosa.
+[name="“Conservatore”"]È ridicolo: in superficie, a oggi, le comunicazioni non riescono nemmeno a coprire l'intero pianeta, mentre i vostri mezzi per distruggervi a vicenda si sono evoluti con un'efficienza più che discreta.
+[charslot(slot = "m", name = "char_003_kalts_1#1")]
+[name="Kal'tsit"]I mezzi di Terra sono troppo primitivi, e dipendono dall'Originium. Con un simile tasso di conversione, l'energia necessaria al tentativo di Kristen… sarebbe inconcepibile.
+[charslot(slot = "m", name = "char_003_kalts_1#3")]
+[name="Kal'tsit"]È quasi impossibile che Terra disponga della tecnologia per risolvere un problema del genere. A meno che—
+[charslot]
+[name="“Conservatore”"]Sì.
+[name="“Conservatore”"]Le ho dato il mio ultimo sangue. Alimentare un cuore nuovo è forse meglio che vegliare su una lampada che si spegne.
+[charslot(slot = "m", name = "char_003_kalts_1#3")]
+[name="Kal'tsit"]…
+[name="Kal'tsit"]Lei ha davvero—
+[name="Kal'tsit"]…Perché arrivare a tanto? Tutti gli sforzi che ha fatto in un tempo così lungo… sono andati in fumo.
+[charslot]
+[name="“Conservatore”"]Già. In fumo.
+[name="“Conservatore”"]Sono stato io stesso a chiudere il piano, io stesso a immettere il comando.
+[name="“Conservatore”"]È una decisione che non mi concede rimpianti.
+[name="“Conservatore”"]Manca poco. Molto poco.
+[dialog]
+[charslot]
+[CameraShake(duration=5, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_avg_collapse", volume=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.4, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[delay(time=0.5)]
+[Blocker(a=0.5, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Blocker(a=0.9, r=0, g=0, b=0, fadetime=0.3, block=true)]
+[delay(time=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+Da lontano si propaga una scossa enorme, e le luci del sotterraneo sfarfallano.
+L'entità che si fa chiamare “Conservatore” tace per un momento, e poi sembra quasi trarre un profondo sospiro.
+[dialog]
+[Decision(options="C-che succede?!;……;Che sia il pozzo di energia?",values="1;2;3")]
+[Predicate(references="1;2;3")]
+[name="“Conservatore”"]È soltanto lo sguardo curioso di un neonato—
+[name="“Conservatore”"]Ma quali ostacoli dovrà superare?
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=1)]
+[delay(time=2)]
+8:11 P.M. Accumulo anomalo nel pozzo di energia
+[dialog]
+[Background(image="38_g15_energywell_glowed",screenadapt="coverall")]
+[delay(time=2)]
+[PlaySound(key="$d_avg_magic_3", volume=1)]
+[delay(time=0.8)]
+[PlaySound(key="$swordtsing5", volume=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[PlaySound(key="$d_avg_ftrub", volume=1)]
+[charslot(slot = "r", name = "avg_1031_slent2_1#9$2", posfrom="-600,0", posto="40,-20", duration=1, isblock=true)]
+[delay(time=0.5)]
+[charslot(slot = "r", posfrom="40,-20", posto="0,0", duration=1.5, isblock=true)]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[charslot(slot = "l", name = "avg_npc_893_1#1$1", posfrom="-300,0", posto="0,0", duration=2.5, isblock=true)]
+[delay(time=1)]
+[charslot(slot = "l", name = "avg_npc_893_1#1$1", focus="l")]
+[name="Jara"]Quell'azienda, quella che si chiama Rhodes Island, ti ha addestrata bene.
+[charslot(slot = "r", name = "avg_1031_slent2_1#9$2", focus="r")]
+[name="Silence"]Hah… hah…
+[charslot(slot = "l", name = "avg_npc_893_1#1$1", focus="l")]
+[name="Jara"]Riesci ancora ad alzare le braccia?
+[charslot(slot = "r", name = "avg_1031_slent2_1#1$2", focus="r")]
+[name="Silence"]Sto bene.
+[name="Silence"]E le sue, di braccia?
+[charslot(slot = "l", name = "avg_npc_893_1#1$1", focus="l")]
+[name="Jara"]Tranquilla, ho l'assicurazione sanitaria.
+[charslot(slot = "l", name = "avg_npc_893_1#1$1", focus="l")]
+[name="Jara"]Vuoi continuare?
+[charslot(slot = "r", name = "avg_1031_slent2_1#5$2", focus="r")]
+[name="Silence"]…Se lei continua a sbarrarmi la strada.
+[charslot(slot = "l", name = "avg_npc_893_1#9$1", focus="l")]
+[name="Jara"]Va bene. Allora continuiamo.
+[dialog]
+[PlaySound(key="$d_avg_energywell", volume=0, loop=true, channel="a")]
+[SoundVolume(volume=0.4, channel="a",fadetime=2)]
+[delay(time=1.5)]
+[playMusic(intro="$act25side_intro",key="$act25side_loop", volume=0.6)]
+[charslot(slot = "l", name = "avg_npc_893_1#7$1", focus="l")]
+[name="Jara"]…Aspetta, c'è qualcosa che non va.
+[name="Jara"]Questa temperatura… Anche se il pozzo si sta preparando a lanciare l'energia, qui dentro non dovrebbe salire così tanto.
+[charslot(slot = "r", name = "avg_1031_slent2_1#1$2", focus="r")]
+[name="Silence"]Per fermare l'accumulo, i militari hanno staccato quasi tutta l'alimentazione di questo posto.
+[charslot(slot = "l", name = "avg_npc_893_1#3$1", focus="l")]
+[name="Jara"]Compresi tutti gli allarmi di sicurezza e i sistemi di controllo? Quegli idioti—
+[name="Jara"]Presto! Dobbiamo andarcene di qui!
+[charslot(slot = "r", name = "avg_1031_slent2_1#5$2", focus="r")]
+[name="Silence"]Di sopra ci sono ancora dei soldati di guardia, direttrice Jara. La prego, li porti via con sé.
+[charslot(slot = "l", name = "avg_npc_893_1#4$1", focus="l")]
+[name="Jara"]E tu dove vai?
+[charslot(slot = "r", name = "avg_1031_slent2_1#1$2", focus="r")]
+[name="Silence"]Se l'alimentazione del sistema di controllo è stata staccata, com'è che la Direttrice generale riesce ancora a comandare questo posto a distanza?
+[charslot(slot = "r", name = "avg_1031_slent2_1#5$2", focus="r")]
+[name="Silence"]La reazione del mediatore continua a crescere. Io… ho ancora una possibilità.
+[dialog]
+[PlaySound(key="$rungeneral", volume=1)]
+[charslot(slot = "r", afrom=1, ato=0, duration=1, focus="r", isblock=true)]
+[delay(time=1)]
+[charslot(slot = "l", focus="l")]
+[name="Jara"]Silence!
+[dialog]
+[charslot(duration=0.5)]
+[delay(time=1)]
+[Image(image="38_i15_1", screenadapt="coverall", fadetime=2)]
+[CameraShake(duration=-1, xstrength=10, ystrength=10, vibrato=30, randomness=90, fadeout=false, block=false)]
+[PlaySound(key="$d_avg_collapse", volume=1)]
+[PlaySound(key="$d_avg_energywell", volume=0.8, loop=true, channel="a")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=2)]
+L'ondata di calore brucia il viso di Jara: quella ricercatrice Liberi a cui prima non aveva mai badato più di tanto continua a correre verso gli strati più profondi del pozzo di energia.
+All'improvviso Jara sente che niente potrebbe fermare quella figura.
+Forse riuscirà davvero a fare ciò che le ha promesso.
+E quando verrà quel momento, pensa Jara, forse anche lei potrà dare una mano.
+[dialog]
+[PlaySound(key="$d_avg_energywell", volume=1, loop=true, channel="a")]
+[CameraShake(duration=-1, xstrength=15, ystrength=15, vibrato=30, randomness=90, fadeout=false, block=false)]
+[PlaySound(key="$d_avg_collapse", volume=1)]
+[Image(image="38_i15_2", screenadapt="coverall", fadetime=1)]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=3.5)]
+[name="Jara"]A quanto pare, i preparativi per il lancio sono finiti.
+[name="Jara"]“La scienza è guardare davvero in faccia ogni singola persona.”
+[name="Jara"]Ah, ma io non sono una scienziata.
+[dialog]
+[PlaySound(key="$d_avg_energygather", volume=1)]
+[delay(time=1.5)]
+[name="Jara"]Kristen, volerai nello spazio profondo che hai sempre sognato…
+[name="Jara"]Ne sono certa.
+[dialog]
+[StopSound(channel="a", fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[CameraShake(duration=0.1, xstrength=0, ystrength=0, vibrato=30, randomness=90, fadeout=false, block=false)]
+[image]
+[charslot]
+[Background(image="29_g7_mainstreet_n",screenadapt="coverall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot(slot = "r", name = "avg_npc_891_1#1$1", duration=1, isblock=true)]
+[name="Nasti"]…
+[dialog]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[charslot(slot = "l", name = "avg_npc_892_1#1$1", duration=1.5)]
+[delay(time=2)]
+[charslot(slot = "l", name = "avg_npc_892_1#9$1", focus="l")]
+[name="Justin Jr."]Nasti, non potevi scegliere un posto con una vista migliore?
+[charslot(slot = "r", name = "avg_npc_891_1#6$1", focus="r")]
+[name="Nasti"]…Quand'è che la smetterai di infastidirmi?
+[charslot(slot = "l", name = "avg_npc_892_1#9$1", focus="l")]
+[name="Justin Jr."]Quando sono stato in Leithanien in viaggio di studio, ho assistito alla loro festa dei fuochi d'artificio. Invitano i migliori compositori a scrivere musica apposta per l'occasione.
+[charslot(slot = "l", name = "avg_npc_892_1#3$1", focus="l")]
+[name="Justin Jr."]Quando sboccia il primo fuoco, i musicisti attaccano a suonare tutti insieme. Uno spettacolo… guarda, una meraviglia.
+[charslot(slot = "r", name = "avg_npc_891_1#6$1", focus="r")]
+[name="Nasti"]La tua retorica è troppo povera. In Leithanien non piaceresti a nessuno.
+[charslot(slot = "l", name = "avg_npc_892_1#1$1", focus="l")]
+[name="Justin Jr."]Eh, già. Eppure oggi, proprio qui a Trimounts, ci tocca uno spettacolo altrettanto splendente.
+[name="Justin Jr."]L'anello sospeso in cima al cielo, la pioggia di luce tracciata dai proiettili dei droni, le scintille che schizzano dalla corazza…
+[name="Justin Jr."]Non ha niente da invidiare a una festa di fuochi d'artificio.
+[charslot(slot = "l", name = "avg_npc_892_1#9$1", focus="l")]
+[name="Justin Jr."]A occhio e croce, l'esecuzione dovrebbe essere arrivata al momento culminante.
+[name="Justin Jr."]Qui ci vorrebbe un fortissimo da far tremare i cuori—
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[background]
+[charslot]
+[Image(image="38_i10", xScale=1.8, yScale=1.8, x=50,y=200, screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[delay(time=0.5)]
+[CameraShake(duration=-1, xstrength=2, ystrength=10, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_avg_energybeamfire", volume=0.6)]
+[Image(image="38_i16", screenadapt="coverall", xScale=1.8, yScale=1.8, x=50,y=200,fadetime=0.2)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=1, block=false)]
+[ImageTween(xTo=50,yTo=-180,duration=3.5)]
+[delay(time=3)]
+[PlaySound(key="$d_avg_beamamb", volume=1)]
+[delay(time=0.5)]
+[CameraShake(duration=1.5, xstrength=4, ystrength=30, vibrato=50, randomness=90, fadeout=true, block=false)]
+[ImageTween(xScaleFrom=1.8, yScaleFrom=1.8, xScaleTo=1.2, yScaleTo=1.2, duration=0.2, ease="InOutCubic", xTo=0,yTo=0,block=true)]
+[Image(image="38_i16", screenadapt="coverall", xScale=2.5, yScale=2.5, fadetime=0.1)]
+[ImageTween(xScaleFrom=2.5, yScaleFrom=2.5, xScaleTo=1.2, yScaleTo=1.2, duration=0.1, ease="InOutCubic", xTo=0,yTo=0,block=true)]
+[delay(time=1)]
+[CameraShake(duration=6, xstrength=30, ystrength=30, vibrato=50, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$glass", volume=1)]
+[PlaySound(key="$d_avg_collapse", volume=1)]
+[PlaySound(key="$d_gen_thunders_amb", volume=0.7)]
+[ImageTween(xScaleFrom=1.2, yScaleFrom=1.2, xScaleTo=1, yScaleTo=1, duration=20)]
+[delay(time=3.5)]
+[name="Justin Jr."]…
+[name="Nasti"]…
+[name="Justin Jr."]È… ancora più bello di quanto immaginassi. La Rhine Lab dovrebbe far pagare il biglietto a chiunque in città si stia godendo la scena.
+[name="Nasti"]…Ce l'abbiamo fatta. Per ora i materiali e la struttura del generatore di focalizzazione hanno retto l'impatto del fascio di energia.
+[name="Nasti"]Ora toccano la carica e la focalizzazione. Basta riuscire a raccogliere le letture in condizioni di pressione così alta…
+[name="Justin Jr."]Ora, temo, i militari e quelli della Maylander si aggrapperanno all'ultima occasione per impedire che la focalizzazione si completi.
+[name="Justin Jr."]Non sei in pensiero per la Direttrice generale?
+[name="Nasti"]E quando mai ha avuto bisogno che ci preoccupassimo per lei?
+[name="Nasti"]Siamo compagni di strada, e soltanto compagni di strada.
+[name="Nasti"]A noi basta fare bene la nostra parte, e poi… augurarle buona fortuna.
+[name="Nasti"](In lingua sarkaz) Se un giorno anche Kazdel sarà sospesa in cima al cielo, inciderò il tuo nome sulla fornace.
+[dialog]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=3, block=true)]
+[delay(time=1)]
+[stopmusic(fadetime=2)]
+[charslot]
+[Image]

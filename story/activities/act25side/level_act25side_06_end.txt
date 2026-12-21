@@ -1,0 +1,688 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[Background(image="38_g5_rhinelab_indoor",screenadapt="coverall")]
+[playMusic(intro="$act25side_01_intro",key="$act25side_01_loop", volume=0.6)]
+[Blocker(a=0.3, r=0.4, g=0.1, b=0.1, fadetime=2, block=true)]
+[Delay(time=2)]
+[playsound(key="$d_avg_rosoutofcontrol", loop=true, channel="bgs",volume=0)]
+[SoundVolume(volume=0.2, fadetime=3,channel="bgs")]
+[PlaySound(key="$d_avg_broadswordblood")]
+[CameraShake(duration=0.8, xstrength=50, ystrength=20, vibrato=30, randomness=90, fadeout=true, block=false)]
+Tagliare. Le patate tagliate per traverso, un pezzo dopo l'altro, buttate nell'acqua che bolle. Un cranio aperto dal bisturi è molto più duro.
+Strappare. I tessuti più molli del corpo umano sono come zucchero filato: basta un piccolo strappo di una mano guantata di gomma, e si spargono per terra.
+[PlaySound(key="$d_avg_tear")]
+[CameraShake(duration=0.5, xstrength=30, ystrength=30, vibrato=20, randomness=90, fadeout=true, block=false)]
+Schiacciare. I fiori appallottolati in un palmo che trema, il succo dai colori vivaci che rende la mano tutta appiccicosa, e che sporca le scarpe di pelle appena comprate.
+Urlare. Se lo strumento recide i nervi abbastanza in fretta, è come una dose enorme di anestetico: porta via la vita senza che nessuno se ne accorga.
+Piangere. I miei fratelli morti piangono sul tavolo operatorio. Perché hanno ucciso loro? Perché quella costretta a sopravvivere sono io?
+No. No.
+Non sono ancora morti. Sono in piedi dietro di me, e picchiano e gridano con tutte le loro forze.
+Non c'è mai stato nessun giardino. C'era solo una gabbia crudele, che ci imprigionava, ci tagliava, e giocava con le nostre vite.
+Loro vogliono distruggere quella gabbia.
+Anch'io.
+[Dialog]
+[SoundVolume(volume=0, fadetime=2,channel="bgs")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background(image="29_g4_corridor",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[CameraShake(duration=3.5, xstrength=20, ystrength=20, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_avg_collapse")]
+[delay(time=2)]
+[charslot(slot = "m",name="avg_249_mlyss_1#11$1")]
+[name="Muelsyse"]Le pareti esterne del laboratorio… si stanno facendo a pezzi? Sono fatte coi materiali più nuovi e più resistenti che ci siano, come fanno a… sembrano patate!
+[dialog]
+[charslot(slot="m",focus="n")]
+[Decision(options="Rosmontis.;Forse ha perso il controllo.;È l'ultima cosa che avrei voluto vedere.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[charslot(slot = "m",name="avg_249_mlyss_1#7$1")]
+[name="Muelsyse"]Uaaah! Laggiù il pavimento si sta arricciando come la buccia di una mela!
+[name="Muelsyse"]Se va avanti così, ci ridurrà in purea di mele!
+[dialog]
+[charslot(slot="m",focus="n")]
+[Decision(options="Qualcuno deve andare a trattenerla.", values="1")]
+[Predicate(references="1")]
+[Decision(options="Amiya saprebbe calmare Rosmontis, ma non è qui.;Ci provo io…", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot = "m",name="avg_249_mlyss_1#11$1")]
+[name="Muelsyse"]Dottore, non vorrai mica andarci di persona…
+[charslot(slot = "m",name="avg_249_mlyss_1#5$1")]
+[name="Muelsyse"]Ma non hai visto? Le armature potenziate le strappa come foglietti di carta, e tu sei solo un comune essere umano! Perché sei davvero solo un essere umano, vero?
+[dialog]
+[charslot(slot="m",focus="n")]
+[Decision(options="Garantito al cento per cento.;……;Nemmeno così lascerò sola Rosmontis.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[charslot]
+[delay(time=0.5)]
+[charslot(slot = "m",name="avg_npc_895_1#9$1",duration=0.5)]
+[delay(time=1)]
+[name="Ifrit"]…Vado io.
+[dialog]
+[charslot(slot="m",focus="n")]
+[Decision(options="Ifrit?", values="1")]
+[Predicate(references="1")]
+[charslot(slot = "m",name="avg_249_mlyss_1#11$1")]
+[name="Muelsyse"]Non è mica uno scherzo, Iffy!
+[name="Muelsyse"]Il Diαblo che hai dentro… mmh, anche il tuo potere è già pericoloso di suo. Non vorrai mica…
+[charslot(slot = "m",name="avg_npc_895_1#9$1")]
+[name="Ifrit"]No.
+[name="Ifrit"]Non userò il suo potere. Ci vado con le mie forze.
+[name="Ifrit"]È… una promessa tra me e Rosmontis.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[Background(image="38_g5_rhinelab_indoor",screenadapt="coverall")]
+[charslot]
+[SoundVolume(volume=0.2, fadetime=3,channel="bgs")]
+[Blocker(a=0.3, r=0.4, g=0.1, b=0.1, fadetime=1.5, block=true)]
+[delay(time=0.5)]
+[charslot(slot = "m",name="avg_npc_526_1#1$1")]
+[name="Soldato in armatura potenziata"]Chiedo… rinforzi…
+[dialog]
+[PlaySound(key="$d_avg_maskbreakk")]
+[delay(time=1)]
+[name="Soldato in armatura potenziata"]Il comunicatore… è stato schiacciato?
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Soldato in armatura potenziata"]Che razza di…
+[charslot(slot = "m",name="avg_npc_895_1#4$1")]
+[name="Ifrit"]Non dirlo.
+[charslot(slot = "m",name="avg_npc_526_1#1$1")]
+[name="Soldato in armatura potenziata"]Cosa?
+[charslot(slot = "m",name="avg_npc_895_1#9$1")]
+[name="Ifrit"]So che parola stai per dire, ma non dirla.
+[dialog]
+[charslot(slot = "m",name="avg_npc_895_1#4$1")]
+[Blocker(a=1, r=1, g=1, b=1, fadetime=0.02, block=true)]
+[PlaySound(key="$fireburst")]
+[Effect(name="$e_magic_fire_01",y=-650,x=300,layer = 2,delay=0.2)]
+[Effect(name="$e_magic_fire_01",y=-650,x=-300,layer = 5,delay=0.2)]
+[Blocker(a=0.3, r=0.4, g=0.1, b=0.1, fadetime=1.5, block=false)]
+[Effect(name="$e_magic_fire_01",y=-550,x=450,layer = 3,delay=0.4)]
+[Effect(name="$e_magic_fire_01",y=-550,x=-450,layer = 6,delay=0.4)]
+[Effect(name="$e_magic_fire_01",y=-450,x=650,layer = 4,delay=0.6)]
+[Effect(name="$e_magic_fire_01",y=-450,x=-650,layer = 7,delay=0.6)]
+[CameraShake(duration=2, xstrength=18, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[delay(time=2.5)]
+[charslot(slot = "m",name="avg_npc_895_1#9$1")]
+[name="Ifrit"]È una mia amica. Un'amica a cui voglio un gran bene.
+[name="Ifrit"]No, non è solo un'amica. Siamo anche colleghe, di quelle che camminano per la stessa strada a braccetto e pestano i nemici insieme.
+[name="Ifrit"]Rosmontis…
+[dialog]
+[charslot]
+[CameraShake(duration=1.5, xstrength=15, ystrength=10, vibrato=40, randomness=90, fadeout=true, block=false)]
+[charslot(slot="m",name="avg_391_rosmon_1#3$2",duration=1.5,action="shake", power=10, times=100)]
+[delay(time=2)]
+[name="Rosmontis"]…Tutto quello che non è giusto, io lo distruggerò.
+[name="Rosmontis"]Un laboratorio così non avrebbe…
+[charslot(slot = "m",name="avg_npc_895_1#3$1")]
+[name="Ifrit"]Non avrebbe mai dovuto esistere.
+[charslot(slot = "m",name="avg_npc_895_1#9$1")]
+[name="Ifrit"]Quello che vuoi dire lo capisco benissimo.
+[charslot(slot = "m",name="avg_npc_895_1#3$1")]
+[name="Ifrit"]Questi maledetti camici bianchi, questi laboratori bastardi, tutta la roba che ci ha rovinato la vita… andava bruciata fino all'ultimo pezzo già da un sacco di tempo!
+[name="Ifrit"]Certo che abbiamo il diritto di arrabbiarci, il diritto di gridare insulti, il diritto di distruggere tutto quanto!
+[name="Ifrit"]Ma possiamo anche scegliere di non farlo!
+[charslot(slot="m",name="avg_391_rosmon_1#3$2")]
+[name="Rosmontis"]Perché?
+[name="Rosmontis"]Anche tu… vuoi sbarrare la strada giusta?
+[dialog]
+[charslot(duration=0.5)]
+[CameraShake(duration=3.5, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$p_skill_asyouwish",volume=0.3)]
+[delay(time=2.5)]
+[charslot(slot = "m",name="avg_npc_895_1#6$1")]
+[name="Ifrit"]Che forza… Però… non è mica questa gran cosa!
+[charslot(slot = "m",name="avg_npc_895_1#9$1")]
+[name="Ifrit"]Rosmontis, non lascerò che anche tu, come Darya, davanti ai miei occhi… Avevamo promesso di visitare per bene questa città insieme, e anche di tornare insieme a Rhodes Island!
+[charslot(slot = "m",name="avg_npc_895_1#3$1")]
+[name="Ifrit"]Non mi va tanto di ammetterlo, ma sei sempre stata molto più brava di me! Sei già un'operatrice d'élite di Rhodes Island, e hai fatto un sacco, un sacco di cose straordinarie.
+[name="Ifrit"]Pensa ad Amiya, pensa a quella gattona di Blaze, pensa al Dottore! Hanno le mani morbide, i loro vestiti sanno di pulito, e i loro abbracci sono come la coperta più spessa che ci sia!
+[charslot(slot="m",name="avg_391_rosmon_1#6$2")]
+[name="Rosmontis"]Una coperta…?
+[charslot(slot = "m",name="avg_npc_895_1#3$1")]
+[name="Ifrit"]Non è vero che non ci vuole bene nessuno. La vita non è giusta per niente, ma dopo tutti quei bastardi, alla fine abbiamo incontrato delle persone buone, buonissime.
+[charslot(slot = "m",name="avg_npc_895_1#9$1")]
+[name="Ifrit"]Le storie di Silence finiscono sempre bene. Io lo so che certe volte se le inventa di sana pianta.
+[name="Ifrit"]Saria mi controlla i compiti ed è severissima, ma quando cado mi aiuta a rialzarmi, ogni volta, sempre.
+[name="Ifrit"]Questi bei ricordi non vanno distrutti insieme al resto.
+[charslot(slot = "m",name="avg_npc_895_1#6$1")]
+[name="Ifrit"]Quindi, Rosmontis… adesso puoi smettere.
+[charslot(slot="m",name="avg_391_rosmon_1#10$2")]
+[name="Rosmontis"]Smet… tere?
+[charslot(slot="m",name="avg_391_rosmon_1#5$2")]
+[name="Rosmontis"]If… if…
+[dialog]
+[StopSound(channel="bgs", fadetime=2)]
+[stopmusic(fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=false)]
+[charslot(slot="l",posfrom = "0,0", posto = "200,0",duration=0.1)]
+[charslot(slot="m",afrom = 1, ato = 0,duration=2.5)]
+[charslot(slot="l",name="avg_391_rosmon_1#5$1",duration=2.5)]
+[delay(time=3)]
+[charslot(slot = "m", focus = "n")]
+Le scosse si attenuano.
+Ifrit afferra la mano di Rosmontis.
+[charslot]
+[playMusic(intro="$warm_intro",key="$warm_loop", volume=0.6)]
+[charslot(slot="l",name="avg_npc_895_1#8$1",focus="l")]
+[charslot(slot="r",name="avg_391_rosmon_1#5$1",focus="n")]
+[name="Ifrit"]Sì, Ifrit. Ti ricordi di me. Ahah, lo sapevo che non mi dimenticavi. Mi sono mangiata di nascosto i biscotti che avevi messo da parte, e tu non te ne sei ancora accorta.
+[charslot(slot="r",name="avg_391_rosmon_1#7$1",focus="r")]
+[name="Rosmontis"]Mm… Mi sa di sì.
+[name="Rosmontis"]I biscotti erano di meno. Non era stato il Dottore. Devo correggerlo sul terminale.
+[charslot(slot="l",name="avg_npc_895_1#2$1",focus="l")]
+[name="Ifrit"]Ahah… ahahah!
+[charslot(slot="r",name="avg_391_rosmon_1#5$1",focus="r")]
+[name="Rosmontis"]Hai l'aria di stare tanto male. Perché… ridi?
+[charslot(slot="l",name="avg_npc_895_1#2$1",focus="l")]
+[name="Ifrit"]Rido perché voglio ridere.
+[charslot(slot="l",name="avg_npc_895_1#8$1",focus="l")]
+[name="Ifrit"]Non hai perso il controllo, vero? Persino il Dottore aveva paura che lo perdessi. Invece volevi solo fare a modo tuo quello che volevi fare.
+[charslot(slot="r",name="avg_391_rosmon_1#4$1",focus="r")]
+[name="Rosmontis"]…Mm.
+[charslot(slot="l",name="avg_npc_895_1#8$1",focus="l")]
+[name="Ifrit"]Non fa niente. Anche Saria ha paura tutto il giorno che io perda il controllo. Non è che non si fidino: diciamo che si preoccupano per niente, e basta.
+[charslot(slot="l",name="avg_npc_895_1#9$1",focus="l")]
+[name="Ifrit"]E quei cattivi… il potere che ci hanno piantato in corpo, le ferite che ci hanno lasciato addosso: niente di tutto questo può comandarci.
+[name="Ifrit"]Solo noi possiamo.
+[name="Ifrit"]E allora siamo noi che dobbiamo ridergli in faccia, forte.
+[charslot(slot="r",name="avg_391_rosmon_1#9$1",focus="r")]
+[name="Rosmontis"]Mm… Così va bene?
+[charslot(slot="l",name="avg_npc_895_1#2$1",focus="l")]
+[name="Ifrit"]Bravissima, su gli angoli della bocca. Va' da quel Loken e digli che per te lui non è niente!
+[charslot(slot="r",name="avg_391_rosmon_1#7$1",focus="r")]
+[name="Rosmontis"]…Loken.
+[charslot(slot="r",name="avg_391_rosmon_1#1$1",focus="r")]
+[name="Rosmontis"]Va bene. Andrò da lui. Adesso so che cosa devo dire.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background(image="29_g4_corridor",screenadapt="coverall")]
+[charslot]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[charslot(slot = "m",name="avg_249_mlyss_1#11$1")]
+[name="Muelsyse"]…Si è calmato tutto.
+[charslot(slot = "m",name="avg_249_mlyss_1#1$1")]
+[name="Muelsyse"]Ifrit ce l'ha fatta, è riuscita a calmare Rosmontis. Fiuu… Stavolta l'abbiamo scampata bella.
+[charslot]
+Le Arti di Rosmontis hanno lasciato una quantità di crepe sulle pareti intorno a te.
+I muri del labirinto sono crollati, e più in fondo all'edificio è comparso un altro corridoio.
+[dialog]
+[Decision(options="Muelsyse, a che serve la stanza qui davanti?;Vedo…", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot = "m",name="avg_249_mlyss_1#8$1")]
+[name="Muelsyse"]Mh?
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[Background(image="38_g10_ecolab",screenadapt="coverall")]
+[charslot]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[delay(time=1)]
+[Decision(options="Questo è… un parco ecologico.;Il tuo parco ecologico.", values="1;2")]
+[Predicate(references="1;2")]
+[Decision(options="Muelsyse, perché c'è un parco ecologico anche nel generatore di focalizzazione?;È collegato al laboratorio di Loken.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot = "m",name="avg_249_mlyss_1#4$1")]
+[name="Muelsyse"]…
+[charslot(slot = "m",name="avg_249_mlyss_1#2$1")]
+[name="Muelsyse"]Kristen… non l'ha dimenticato.
+[Dialog]
+[charslot]
+[Decision(options="E poi, quella cosa là in fondo è…", values="1")]
+[Predicate(references="1")]
+[Stopmusic(fadetime=2)]
+Il “Sarcofago”.
+Ne hai la certezza: quello che hai visto è il Sarcofago.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[Background(image="bg_graduate",screenadapt="coverall")]
+[playMusic(intro="$act19side_intro",key="$act19side_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+Impossibile sbagliarsi, è l'inizio di tutti i ricordi che hai adesso…
+Perfino il capogiro che provi in questo momento è identico.
+[Dialog]
+[Decision(options="Loken sta aiutando Kristen a studiare il Sarcofago?;Che cosa se ne fa Kristen del Sarcofago?", values="1;2")]
+[Predicate(references="1;2")]
+[Decision(options="Vuole distruggersi con le sue mani?;Si trasformerà in una strana creatura coperta di pelo bianco!", values="1;2")]
+[Predicate(references="1;2")]
+[Decision(options="No…;Muelsyse?", values="1;2")]
+[Predicate(references="1;2")]
+Muelsyse non ti risponde.
+[dialog]
+[playsound(key="$d_avg_divebubble",volume=0.7)]
+Allunghi la mano, ma non tocchi niente.
+Accanto a te resta solo un piccolo spruzzo d'acqua, un velo leggero di bolle.
+La vera Muelsyse è già in piedi nel punto più profondo del parco ecologico.
+[Dialog]
+[Decision(options="Vuoi lasciarmi?;Vuoi lasciarci?", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot = "m",name="avg_249_mlyss_1#2$1")]
+[name="Muelsyse"]Dottore… Avevo promesso di portare te e Rosmontis da Loken.
+[name="Muelsyse"]L'obiettivo ormai è raggiunto, quindi la nostra collaborazione finisce qui.
+[name="Muelsyse"]Non puoi andare oltre. È qui che dobbiamo salutarci.
+[dialog]
+[charslot(slot="m",focus="n")]
+[Decision(options="Era questo il tuo piano fin dall'inizio.", values="1")]
+[Predicate(references="1")]
+[Decision(options="Ecco perché sei riuscita a farti dare l'indirizzo di questo posto.", values="1")]
+[Predicate(references="1")]
+[charslot(slot = "m",name="avg_249_mlyss_1#2$1")]
+[name="Muelsyse"]…No.
+[charslot(slot = "m",name="avg_249_mlyss_1#6$1")]
+[name="Muelsyse"]In realtà ho ingannato un'altra persona ancora. Ahah, sono proprio cattiva, vero?
+[charslot(slot = "m",name="avg_249_mlyss_1#1$1")]
+[name="Muelsyse"]Quella testa di legno di Nasti, sempre così schietta… Le ho raccontato che avevo già preso la mia decisione. In realtà non l'avevo presa.
+[charslot(slot = "m",name="avg_249_mlyss_1#3$1")]
+[name="Muelsyse"]Solo poco fa, nel momento in cui ho visto questo parco ecologico, ho fatto la mia scelta.
+[charslot(slot = "m",name="avg_249_mlyss_1#2$1")]
+[name="Muelsyse"]Mi dispiace.
+[name="Muelsyse"]Sono venuta solo per accertarmi di una cosa… Sì, il mio sogno è qui. Questo parco ecologico, il futuro che racchiude… è questo il mio sogno.
+[name="Muelsyse"]La risposta sulla mia vita e su quella della mia gente è tutta qui.
+[name="Muelsyse"]Kristen mi aveva promesso che l'avrebbe portato via con sé.
+[name="Muelsyse"]Non mi ha mentito. È solo che non me l'ha detto… Forse era stufa del mio doppio gioco, della mia testa sempre altrove. O forse per lei la fiducia tra noi non è mai cambiata…
+[name="Muelsyse"]L'ha fatto davvero…
+[charslot(slot = "m",name="avg_249_mlyss_1#4$1")]
+[name="Muelsyse"]Allora anch'io devo rispettare la promessa che c'è tra me e lei.
+[charslot(slot = "m",name="avg_249_mlyss_1#2$1")]
+[name="Muelsyse"]E per favore, di' anche a Saria… che mi dispiace.
+[dialog]
+[playsound(key="$watergunbuff")]
+[charslot(duration=1)]
+[bgeffect(name="$eb_dim_closeeye",layer=1)]
+L'acqua ti viene incontro e ti spinge lontano, con la dolcezza di sempre, ma senza ammettere rifiuti.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=3, block=true)]
+[Background(image="29_g4_corridor",screenadapt="coverall")]
+[bgeffect]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+Ti ritrovi nel corridoio esterno, e davanti a te la porta del laboratorio ecologico si chiude lentamente.
+L'acqua sparisce senza lasciare traccia. La tua mano è di nuovo vuota, ma stavolta non è più un aggraziato cambio di scena nel mezzo di una danza.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[Background(image="29_g11_monitoringroom",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[charslot(slot="m",name="avg_npc_536_1#1$1")]
+[name="Ho'olheyak"]È quasi ora. Posso andarmene?
+[charslot(slot="m",name="avg_npc_537_1#1$1")]
+[name="Kristen"]Lo scambio è concluso. Puoi andare via quando vuoi.
+[charslot(slot="m",name="avg_npc_536_1#1$1")]
+[name="Ho'olheyak"]Quello che mi avevi promesso…
+[charslot(slot="m",name="avg_npc_537_1#1$1")]
+[name="Kristen"]È già sul tuo terminale.
+[charslot(slot="m",name="avg_npc_536_1#11$1")]
+[name="Ho'olheyak"]E questi sarebbero… tutti i risultati delle ricerche di Loken?
+[charslot(slot="m",name="avg_npc_536_1#1$1")]
+[name="Ho'olheyak"]No, c'è anche un indirizzo… un indirizzo vago. Ahah, ha un'aria familiare. Ne hai combinate parecchie, proprio sotto il naso della Maylander. Tra un po' finirò per ammirarti ancora di più.
+[charslot(slot="m",name="avg_npc_537_1#1$1")]
+[name="Kristen"]Che peccato.
+[charslot(slot="m",name="avg_npc_536_1#1$1")]
+[name="Ho'olheyak"]Come dici?
+[charslot(slot="m",name="avg_npc_537_1#1$1")]
+[name="Kristen"]Non vedrai il cielo che avresti potuto vedere.
+[charslot(slot="m",name="avg_npc_536_1#1$1")]
+[name="Ho'olheyak"]Quelle stelle? La mia gente ci ha giocherellato fin troppo a lungo. Le informazioni che ti dovevo te le ho date tutte. Pensi ancora che valga la pena guardare quei puntini di luce distorti?
+[charslot(slot="m",name="avg_npc_537_1#1$1")]
+[name="Kristen"]No, non il cielo di adesso.
+[name="Kristen"]Quello del futuro. Il suo vero aspetto.
+[charslot(slot="m",name="avg_npc_536_1#4$1")]
+[name="Ho'olheyak"]Basta così. Conosco il tuo grandioso progetto, ma quel futuro non è il mio. Purché i tuoi dati siano autentici, presto realizzerò il grande desiderio dei miei antenati e mi riprenderò il mio vero potere—
+[charslot(slot="m",name="avg_npc_537_1#1$1")]
+[name="Kristen"]Il potere che vuoi non è riuscito nemmeno a resistere al tempo. Lo sai benissimo: a solcare il cielo del futuro potranno essere delle macchine, o altre forme di vita in continua evoluzione…
+[name="Kristen"]Ma non un fantasma di diecimila anni fa.
+[charslot(slot="m",name="avg_npc_536_1#11$1")]
+[name="Ho'olheyak"]Ti stai prendendo gioco… del mio sangue, dei miei ricordi, della mia missione?
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[charslot(slot="m",name="avg_npc_536_1#10$1")]
+[name="Ho'olheyak"]Tu—
+[charslot(slot="m",name="avg_npc_537_1#8$1")]
+[name="Kristen"]Sacrificare gli anni di vita di un intero popolo, solo per tornare al passato… Ne vale davvero la pena?
+[charslot(slot="m",name="avg_npc_536_1#11$1")]
+[name="Ho'olheyak"]…
+[charslot(slot="m",name="avg_npc_536_1#1$1")]
+[name="Ho'olheyak"]Lasciamo perdere. Tanto quello che mi spettava ce l'ho. Salutiamoci con un po' di dignità.
+[dialog]
+[charslot(duration=0.5)]
+Ho'olheyak salta giù con leggerezza dalla piattaforma di monitoraggio.
+Non si volta a guardare Kristen in viso, perché non vuole assolutamente che lei veda l'espressione che ha in questo momento.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[Background(image="38_g3_rhinelab_corridor",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[playsound(key="$d_gen_walk_n")]
+[charslot(slot = "l",name="avg_249_mlyss_1#2$1",posfrom = "-150,0", posto = "0,0",duration=1.5)]
+[charslot(slot="r",name="avg_npc_536_1#1$1",posfrom = "150,0", posto = "0,0",duration=1.5)]
+[delay(time=2)]
+[charslot(slot = "l",name="avg_249_mlyss_1#2$1",focus="l")]
+[name="Muelsyse"]…Sei tu.
+[charslot(slot="r",name="avg_npc_536_1#6$1",focus="r")]
+[name="Ho'olheyak"]Ci si rivede, eh.
+[charslot(slot = "l",name="avg_249_mlyss_1#2$1",focus="l")]
+[name="Muelsyse"]…
+[charslot(slot="r",name="avg_npc_536_1#1$1",focus="r")]
+[name="Ho'olheyak"]…
+[charslot(slot="r",focus="n")]
+Per un attimo le due restano in silenzio.
+Passato e futuro si sfiorano e proseguono, senza incontrarsi, come sempre.
+[stopmusic(fadetime=3)]
+[charslot(duration=1)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background(image="bg_black",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Subtitle(text="Cinque minuti.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[subtitle]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background(image="bg_aircraft_2",screenadapt="coverall")]
+[Delay(time=1)]
+[playMusic(intro="$loading_intro",key="$loading_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[charslot(slot="m",name="avg_1031_slent2_1#5$1")]
+[CameraShake(duration=0.5, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_gen_doorclose",volume=1)]
+[delay(time=1)]
+[name="Silence"]La porta… ngh, non si apre!
+[charslot(slot="m",name="avg_npc_893_1#1$1")]
+[name="Jara"]Ecco, basta fare così.
+[charslot]
+[dialog]
+[PlaySound(key="$d_avg_funnel",volume=0.5)]
+[delay(time=1)]
+[CameraShake(duration=2, xstrength=8, ystrength=6, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_avg_sundries",volume=0.7)]
+[delay(time=2.5)]
+[charslot(slot="m",name="avg_1031_slent2_1#9$1")]
+[name="Silence"]Eh?
+[name="Silence"]Questa è… l'arma che mi ha prestato?
+[charslot(slot="m",name="avg_npc_893_1#1$1")]
+[name="Jara"]Non te l'ho prestata, ormai è tua. Ti serve solo un altro po' di pratica, ragazza mia.
+[charslot(slot="m",name="avg_1031_slent2_1#9$1")]
+[name="Silence"]Pratica… ehm…
+[charslot(slot="m",name="avg_npc_893_1#8$1")]
+[name="Jara"]Esci di qui e sarai libera. Agenti e soldati hanno ben altro a cui pensare. Hanno trovato il generatore di focalizzazione, hanno quello che volevano: non ti daranno più noie.
+[name="Jara"]Puoi correre verso il centro di Trimounts. Una volta lì, sarai ancora la ricercatrice Silence.
+[charslot(slot="m",name="avg_1031_slent2_1#4$1")]
+[name="Silence"]Mmh…
+[charslot(slot="m",name="avg_npc_893_1#2$1")]
+[name="Jara"]Tu invece vuoi correre verso il posto più pericoloso. Non è così? In quel caso, non solo potresti rischiare la vita, ma forse non riuscirai mai più a sottrarti allo sguardo della Maylander.
+[name="Jara"]Sarà una lotta che dura tutta la vita. Potresti perdere per sempre qualcosa: la libertà, la tua vita di prima, la fiducia incondizionata dei tuoi cari, il diritto di vivere alla luce del sole. E anche te stessa.
+[name="Jara"]Vuoi davvero gettarti in una vita così?
+[charslot(slot="m",name="avg_1031_slent2_1#6$1")]
+[name="Silence"]Non lo so. Non ho ancora visto coi miei occhi… questa faccenda risolversi. Non voglio mollare a metà strada.
+[charslot(slot="m",name="avg_npc_893_1#8$1")]
+[name="Jara"]Sei una studiosa di talento e un medico di buon cuore. E adesso hai deciso: vuoi imparare a essere una guerriera?
+[charslot(slot="m",name="avg_1031_slent2_1#5$1")]
+[name="Silence"]Forse… non sarò mai una guerriera.
+[name="Silence"]Ma, se sarà necessario, stringerò forte l'arma che mi ha dato.
+[charslot(slot="m",name="avg_npc_893_1#1$1")]
+[name="Jara"]E va bene, ragazza mia. Va' avanti, con la mia benedizione.
+[charslot(slot="m",name="avg_1031_slent2_1#7$1")]
+[name="Silence"]Grazie, direttrice Jara.
+[dialog]
+[playsound(key="$d_gen_walk_n",loop=true, channel="bgs")]
+[charslot(slot = "m",afrom = 1, ato = 0,duration = 1)]
+[delay(time=1)]
+[StopSound(channel="bgs", fadetime=0.5)]
+[delay(time=0.5)]
+[charslot(slot="m",name="avg_1031_slent2_1#1$1",duration=0.5)]
+[delay(time=1)]
+[name="Silence"]Ah, la Direttrice generale… Kristen potrebbe essere proprio qui davanti.
+[name="Silence"]Non vuole vederla?
+[charslot(slot="m",name="avg_npc_893_1#6$1")]
+[name="Jara"]Se non voglio…? Come potrei non volerlo.
+[name="Jara"]È solo che temo di non poterla più raggiungere.
+[dialog]
+[charslot(duration=0.5)]
+Jara fissa il laboratorio poco distante.
+Dopo un po', il suo sguardo si sposta verso l'alto.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[Background(image="38_g17_corridor_symmetry",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[charslot(slot="m",name="avg_npc_899_1#3$1")]
+[name="Blake"]Trovato qualcosa?
+[charslot(slot="m",name="avg_npc_901_1#1$1")]
+[name="Soldato columbiano"]Non ancora!
+[charslot(slot="m",name="avg_npc_899_1#3$1")]
+[name="Blake"]Continuate. Il dispositivo centrale del generatore di focalizzazione è qui dentro.
+[name="Blake"]E c'è anche Kristen… Non può scapparci di nuovo da sotto il naso.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background(image="bg_black",screenadapt="coverall")]
+[charslot]
+[Subtitle(text="Tre minuti.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[subtitle]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background(image="38_g5_rhinelab_indoor",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[charslot(slot = "left", name = "avg_npc_895_1#9$1",duration = 1)]
+[charslot(slot = "right", name = "avg_npc_896_1#1$1",duration = 1)]
+[delay(time=1.5)]
+[charslot(slot = "right", name = "avg_npc_896_1#8$1",focus="r")]
+[name="Saria"]…Ifrit?
+[charslot(slot = "left", name = "avg_npc_895_1#9$1",focus="l")]
+[name="Ifrit"]Saria! Allora, hai trovato il modo di entrare?
+[charslot(slot = "right", name = "avg_npc_896_1#1$1",focus="r")]
+[name="Saria"]Non ancora.
+[charslot(slot = "left", name = "avg_npc_895_1#7$1",focus="l")]
+[name="Ifrit"]Che posto strano. Rosmontis ha sbriciolato quasi tutte le pareti esterne del laboratorio come se fossero biscotti, eppure di quello che c'è dentro non si vede ancora niente.
+[charslot(slot = "right", name = "avg_npc_896_1#5$1",focus="r")]
+[name="Saria"]…Questo non è un edificio completo.
+[charslot(slot = "left", name = "avg_npc_895_1#9$1",focus="l")]
+[name="Ifrit"]Cosa?
+[charslot(slot = "right", name = "avg_npc_896_1#1$1",focus="r")]
+[name="Saria"]Ifrit, hai ragione. Questo non è un laboratorio.
+[charslot(slot = "right", name = "avg_npc_896_1#9$1",focus="r")]
+[name="Saria"]Questo è… questo è…
+[charslot(slot = "right", name = "avg_npc_896_1#10$1",focus="r")]
+[name="Saria"]Non avrà mica montato il propulsore dei suoi genitori su… Com'è possibile? Come ho… come ho fatto a non pensarci prima?!
+[dialog]
+[playsound(key="$rungeneral")]
+[charslot(slot = "right",posfrom = "0,0", posto = "250,0",afrom = 1, ato = 0,duration = 1)]
+[delay(time=1.5)]
+[charslot(slot = "left", name = "avg_npc_895_1#3$1",focus="l")]
+[name="Ifrit"]Saria! Dove stai andando?
+[stopmusic(fadetime=2)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[charslot]
+[Background(image="29_g4_corridor",screenadapt="coverall")]
+[playMusic(intro="$drift_intro",key="$drift_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[charslot(slot="m",name="avg_npc_896_1#10$1")]
+[name="Saria"]…
+[name="Saria"]Se… se sfondassi questo muro…
+[charslot(slot="m",name="avg_npc_896_1#5$1")]
+[name="Saria"]Non può non aver previsto che sarei venuta. Non ha senso.
+[charslot(slot = "left",focus="n")]
+E allora che cos'è che ha senso?
+Non puoi cambiare niente.
+E se fosse già troppo tardi?
+[charslot(slot="m",name="avg_npc_896_1#10$1")]
+[name="Saria"]…No.
+[name="Saria"]Devo assolutamente…
+[charslot(slot = "left",focus="n")]
+Devi assolutamente fare cosa?
+[charslot]
+[name="？？？"]Saria.
+[charslot(slot="m",name="avg_npc_896_1#3$1")]
+[name="Saria"]Si… lence?
+[charslot(slot="m",name="avg_npc_896_1#10$1")]
+[name="Saria"]Dovresti andartene da qui… Questo posto potrebbe…
+[charslot]
+[dialog]
+[charslot(slot="m",name="avg_1031_slent2_1#1$1",duration=0.5)]
+[delay(time=1)]
+[name="Silence"]No.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Image(image="38_i06", screenadapt="coverall", xScale=1.1, yScale=1.1)]
+[ImageTween(xScaleFrom=1.1, yScaleFrom=1.1, xScaleTo=1, yScaleTo=1, duration=20, block=false)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[name="Silence"]Saria, non sono venuta fin qui per sentirti dire queste cose.
+[name="Saria"]…
+[name="Silence"]So fin dove può spingersi uno scienziato per il proprio sogno. Ho provato anch'io quella sensazione, quasi un delirio, e per questo so quanta forza serve per opporle la morale.
+[name="Silence"]Saria, tu hai sempre cercato un equilibrio tra la ricerca scientifica e l'ordine. Ci sei riuscita bene, forse fin troppo.
+[name="Silence"]Il tuo ordine sta crollando. Ma se rinunci all'equilibrio, forse… in mezzo al caos potrai ritrovare la tua origine.
+[name="Saria"]Ritrovare… la mia origine?
+[name="Silence"]Sono convinta che tu ne sia capace.
+[name="Silence"]Ognuna di noi ha la sua parte da fare. Separiamoci qui.
+[name="Saria"]…
+[name="Silence"]Ah, Saria. Adesso posso dirtelo.
+[dialog]
+[delay(time=1.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=1, block=true)]
+[Subtitle(text="Quanto, quanto ti ho ammirata.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[subtitle]
+[delay(time=1.5)]
+[Subtitle(text="Quanto, quanto avrei voluto camminare al tuo fianco.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[subtitle]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=3, block=true)]
+[delay(time=1)]
+[Subtitle(text="Un minuto.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[subtitle]
+[charslot]
+[Background(image="38_g10_ecolab",screenadapt="coverall")]
+[image]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot(slot = "m",name="avg_249_mlyss_1#2$1")]
+[name="Muelsyse"]…
+[name="Muelsyse"]Sigh, per una volta che avevo fatto amicizia con qualcuno con cui si chiacchiera bene, ecco che è già tutto finito.
+[charslot(slot = "m",name="avg_249_mlyss_1#3$1")]
+[name="Muelsyse"]Kristen, e adesso come pensi di ripagarmi?
+[playsound(key="$d_gen_walk_n")]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[Subtitle(text="Trenta secondi.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[subtitle]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Delay(time=1)]
+[Background(image="38_g5_rhinelab_indoor",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[charslot(slot = "left", name = "avg_391_rosmon_1#1$1",duration = 1)]
+[charslot(slot = "right", name = "avg_npc_894_1#1$1",duration = 1)]
+[delay(time=2)]
+[charslot(slot = "left", name = "avg_391_rosmon_1#1$1",focus="l")]
+[name="Rosmontis"]…
+[charslot(slot = "right", name = "avg_npc_894_1#8$1",focus="r")]
+[name="Loken"]Narcissa… sei tornata davanti a me. Sei pronta a pronunciare la sentenza?
+[charslot(slot = "left", name = "avg_391_rosmon_1#1$1",focus="l")]
+[name="Rosmontis"]Sì. Voglio ucciderti.
+[name="Rosmontis"]Non per vendetta. Ti odio, ma Amiya e il Dottore dicono che la vendetta non può riportare da me le persone che amavo e che non ci sono più.
+[name="Rosmontis"]E non per distruggere. Tu vuoi usare le mie mani per distruggere te stesso, e io non voglio. Non sono la tua arma.
+[charslot(slot = "left", name = "avg_391_rosmon_1#6$1",focus="l")]
+[name="Rosmontis"]Per me non sei niente. Sei solo un criminale.
+[name="Rosmontis"]Quello che la legge e la prigione non sono riuscite a fare, lo faccio io.
+[name="Rosmontis"]Ti condanno a morte.
+[charslot(slot = "right", name = "avg_npc_894_1#9$1",focus="r")]
+[name="Loken"]Bene… bene così.
+[charslot(slot = "right", name = "avg_npc_894_1#8$1",focus="r")]
+[name="Loken"]Com'è che faceva, quella canzone… Ah, sì.
+[name="Loken"]Strade di campagna♪ Portatemi a casa♪
+[name="Loken"]Là dove ho le mie radici♪
+[charslot(slot = "right", name = "avg_npc_894_1#9$1",focus="r")]
+[name="Loken"]Ci siamo quasi. Manca poco.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[CameraShake(duration=5, xstrength=3, ystrength=8, vibrato=30, randomness=90, fadeout=true, block=false)]
+[playsound(key="$smallearthquake")]
+[Dialog]
+[charslot]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background(image="29_g4_corridor",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+Un tremito violento sale dalle profondità della terra fino alla pianta dei piedi.
+Come se una forma di vita tenacissima stesse per sbucare dal terreno.
+Guardi il corridoio interno, poco lontano, che continua a sollevarsi, e attraverso le finestre scorgi una persona.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[Background(image="38_g3_rhinelab_corridor",screenadapt="coverall")]
+[charslot]
+[charslot(slot="m",name="avg_npc_537_1#8$1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[name="Kristen"]—
+[charslot(slot="m",focus="n")]
+Kristen.
+Un nome sentito e risentito di continuo, negli ultimi tempi.
+Una pazza. Un genio. Una nemica. Un'amica.
+O forse… soltanto una sognatrice che non appartiene a quest'epoca.
+È la prima volta che la vedi. E lei continua a tenere lo sguardo alzato verso il cielo, come se quel vuoto dove sembra non esserci nulla fosse l'unica cosa di cui le importa.
+[stopmusic(fadetime=3)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[Background(image="29_g4_corridor",screenadapt="coverall")]
+[charslot]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[playMusic(intro="$act19side_01_intro",key="$act19side_01_loop", volume=0.6)]
+[CameraShake(duration=-1, xstrength=3, ystrength=8, vibrato=30, randomness=90, fadeout=false, block=false)]
+[delay(time=1)]
+[Decision(options="Che… sta succedendo?;Non riesco a stare in piedi!", values="1;2")]
+[Predicate(references="1;2")]
+Una figura familiare compare davanti a te.
+[charslot(slot="m",name="char_003_kalts_1#3")]
+[name="Kal'tsit"]Mon3tr!
+[dialog]
+[charslot]
+[charslot(slot="m",name="npc_10002",duration=0.5)]
+[PlaySound(key="$char_Mon3tr")]
+[name="Mon3tr"](Strido acuto)
+[charslot(duration=0.3)]
+In un istante distende tutto il corpo. Gli artigli affilati ti afferrano piano le spalle, e la sua mole enorme ti ricopre per intero.
+Presto, alle spalle di Mon3tr, si alza un'ombra ancora più grande.
+Il generatore di focalizzazione.
+Solo adesso ne hai la certezza: il misterioso corridoio ad anello che hai davanti e il parco ecologico di Muelsyse fanno entrambi parte del generatore di focalizzazione.
+Per averlo, la Maylander e l'esercito si sono combattuti senza tregua, e poi hanno fatto pace. Eppure nessuno aveva immaginato che si sarebbe mostrato a tutti in questa forma.
+Le fiamme dei propulsori quasi ti feriscono gli occhi, e la violenza del getto d'aria ti fa perdere l'equilibrio.
+Ne hai la certezza: senza Kal'tsit e Mon3tr, quel getto ti avrebbe fatto volare via all'istante, scaraventandoti lontano come chiunque altro intorno a te e come il laboratorio ormai in pezzi.
+[dialog]
+[Decision(options="Kal'tsit…", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="char_003_kalts_1#3")]
+[name="Kal'tsit"]Reggiti più forte, Dottore.
+[dialog]
+[charslot(slot="m",focus="n")]
+[Decision(options="Ho visto il “Sarcofago”.;Non mi aspettavo che il laboratorio di Kristen sapesse volare.", values="1;2")]
+[Predicate(references="1;2")]
+[Decision(options="Eravamo a un passo dalla verità…", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="char_003_kalts_1#1")]
+[name="Kal'tsit"]Lo so.
+[charslot]
+Ti accorgi che la persona a mezz'aria ha rivolto lo sguardo verso di voi.
+No, non verso di voi. Sta guardando il mostro nero che ti protegge.
+[charslot(slot="m",name="npc_10002")]
+[name="Mon3tr"](Un sibilo, come se avvertisse qualcosa)
+[charslot]
+Kristen muove le labbra, come se facesse una domanda.
+Senti Kal'tsit ripetere la risposta che ti ha appena dato.
+[dialog]
+[charslot(slot="m",name="char_003_kalts_1#1",duration=0.5)]
+[delay(time=1)]
+[name="Kal'tsit"]—Lo so.
+[Dialog]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=3, block=true)]
+[CameraShake(duration=0.1, xstrength=3, ystrength=8, vibrato=30, randomness=90, fadeout=false, block=false)]
+[Image]
+[stopmusic(fadetime=2)]
+[charslot]
+[Image]

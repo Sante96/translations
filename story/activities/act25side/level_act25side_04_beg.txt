@@ -1,0 +1,555 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[Background(image="38_g13_trimountlivingroom",screenadapt="coverall")]
+[playMusic(intro="$lab_intro",key="$lab_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=2)]
+[charslot(slot="l",name="avg_391_rosmon_1#1$1",duration=1)]
+[charslot(slot="r",name="avg_npc_894_1#8$1",duration=1)]
+[Delay(time=2)]
+[charslot(slot="l",name="avg_391_rosmon_1#7$1",focus="l")]
+[name="Rosmontis"]La lettera l'hai scritta tu? Volevi che venissi qui?
+[charslot(slot="r",name="avg_npc_894_1#8$1",focus="r")]
+[name="Loken"]Sì, piccola. Ho sempre pensato di venire io a cercarti.
+[name="Loken"]Ma il tempo stringeva troppo, e ho dovuto chiedere a un amico di recapitare la lettera a… Rhodes Island. Sì, Rhodes Island, si chiama così.
+[name="Loken"]Dopo quella catastrofe… ho saputo che ti avevano accolta loro. Ti trattano bene?
+[charslot(slot="l",name="avg_391_rosmon_1#1$1",focus="l")]
+[name="Rosmontis"]Loro sono… la mia famiglia.
+[charslot(slot="l",name="avg_391_rosmon_1#9$1",focus="l")]
+[name="Rosmontis"]La dottoressa Kal'tsit, Amiya, il Dottore, Blaze, Raidian… e tutti quelli della squadra. Sono tutti la mia famiglia.
+[charslot(slot="r",name="avg_npc_894_1#8$1",focus="r")]
+[name="Loken"]Famiglia… Quindi hai trovato una nuova casa… coff coff coff…
+[charslot(slot="l",focus="n")]
+L'uomo, scarno, ha un violento accesso di tosse, e il suo corpo, già poco dritto di suo, sembra incurvarsi ancora di più.
+Fissa Rosmontis come se volesse avvicinarsi, ma un sottile muro d'acqua gli sbarra il passo.
+Non è solo Muelsyse a essersi ricordata chi è. Anche tu conosci quel nome: ricorre di continuo nel fascicolo di Rosmontis.
+Un criminale che dovrebbe trovarsi in prigione è comparso all'improvviso davanti a voi, come un parente che, finito il lavoro, passa di corsa a trovare la sua bambina.
+[dialog]
+[Decision(options="Sei venuto da solo?;Sei venuto… da solo, a cercare Rosmontis?", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="r",name="avg_npc_894_1#1$1",focus="r")]
+[name="Loken"]Lo desideravo io, tutto qui. Nessun altro c'entra niente.
+[name="Loken"]Lascia… lascia che ti guardi per bene…
+[charslot(slot="l",name="avg_391_rosmon_1#1$1",focus="l")]
+[name="Rosmontis"]…
+[charslot(slot="r",name="avg_npc_894_1#8$1",focus="r")]
+[name="Loken"]…Sei cresciuta, piccola.
+[name="Loken"]In questi quattro anni… no, ormai saranno quasi cinque? In tutto questo tempo ti ho pensata spesso.
+[charslot(slot="r",name="avg_npc_894_1#5$1",focus="r")]
+[name="Loken"]Ogni volta che ripenso a quando ci siamo separati, provo sempre… rammarico.
+[charslot(slot="r",name="avg_npc_894_1#1$1",focus="r")]
+[name="Loken"]Coff coff… coff coff coff.
+[charslot(slot="r",name="avg_npc_894_1#5$1",focus="r")]
+[name="Loken"]Mi dispiace… di non essere riuscito a proteggerti da quella gente. Quei mediocri, che vedevano solo il loro misero tornaconto… hanno distrutto fino in fondo il futuro che avremmo potuto raggiungere insieme.
+[charslot(slot="l",name="avg_391_rosmon_1#4$1",focus="l")]
+[name="Rosmontis"]Il nostro futuro? Prima vivevamo insieme?
+[charslot(slot="l",name="avg_391_rosmon_1#7$1",focus="l")]
+[name="Rosmontis"]Ma io non mi ricordo di te.
+[charslot(slot="l",name="avg_391_rosmon_1#2$1",focus="l")]
+[name="Rosmontis"]Mmh… Dovrei ricordarmelo? Tutto quello che non voglio dimenticare l'ho segnato sul terminale.
+[charslot(slot="r",name="avg_npc_894_1#10$1",focus="r")]
+[name="Loken"]Mi hai dimenticato? Non dirmi che hai perso la memoria, che hai scordato del tutto le mie colpe?
+[charslot(slot="l",name="avg_391_rosmon_1#10$1",focus="l")]
+[name="Rosmontis"]Sei cattivo? Mi hai fatto qualcosa di molto brutto?
+[charslot(slot="r",name="avg_npc_894_1#2$1",focus="r")]
+[name="Loken"]Non sta a me dirtelo, piccola. Toglierebbe ogni senso a questo incontro.
+[charslot(slot="r",name="avg_npc_894_1#10$1",focus="r")]
+[name="Loken"]I danni alla tua memoria… non dovrebbero dipendere dall'esperimento di allora. Che ci sia di mezzo qualcun altro? La Maylander, o la Rhine Lab?
+[charslot]
+[charslot(slot="m",name="avg_249_mlyss_1#8$1")]
+[name="Muelsyse"]Non mi guardi così male, signor Williams, io sono soltanto l'umile direttrice della Sezione ecologia.
+[name="Muelsyse"]E poi, anche se qui ci fosse il vecchio caprone, la sua morale, per traballante che sia, non sarebbe certo messa peggio di quella che ha lei, no?
+[charslot]
+[charslot(slot="l",name="avg_391_rosmon_1#10$1",focus="n")]
+[charslot(slot="r",name="avg_npc_894_1#6$1",focus="r")]
+[name="Loken"]La morale non c'entra niente.
+[name="Loken"]Rhodes Island, siete stati voi a cancellare i ricordi di questa bambina, a manipolare le sue emozioni?
+[charslot(slot="l",focus="n")]
+[dialog]
+[Decision(options="Non accetto accuse campate in aria.;Rhodes Island non farebbe mai una cosa simile.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="r",name="avg_npc_894_1#2$1",focus="r")]
+[name="Loken"]Già, non potete essere stati voi. È opera mia, dopotutto… così raffinata che nessuno potrebbe privarla di una parte precisa e lasciare intatte le sue funzioni vitali.
+[charslot(slot="r",name="avg_npc_894_1#5$1",focus="r")]
+[name="Loken"]Ho capito… Allora è ancora colpa mia? Solo che all'epoca non l'avevo osservata abbastanza… Giusto… in effetti non avevamo molto tempo… e la pressione della coscienza è già di per sé qualcosa che una persona normale non può nemmeno immaginare…
+[charslot(slot="r",name="avg_npc_894_1#7$1",focus="r")]
+[name="Loken"]…O forse quei ricordi li hai affidati a tuo fratello?
+[charslot(slot="l",name="avg_391_rosmon_1#2$1",focus="l")]
+[name="Rosmontis"]Mmh…
+[charslot(slot="l",name="avg_391_rosmon_1#1$1",focus="l")]
+[name="Rosmontis"]Io… non so risponderti.
+[charslot(slot="r",name="avg_npc_894_1#2$1",focus="r")]
+[name="Loken"]Fammi pensare, dev'esserci un altro modo.
+[name="Loken"]I frammenti di quei fatti non contano niente, proprio come i registri e i dati di allora: era giusto che finissero nell'immondizia. Le emozioni, le forme, gli odori… Gli odori… ma certo.
+[charslot(slot="r",name="avg_npc_894_1#1$1",focus="r")]
+[dialog]
+[charslot(slot = "r",posfrom = "0,0", posto = "-100,0",duration = 1)]
+[delay(time=2)]
+[charslot(slot="l",name="avg_391_rosmon_1#4$1",focus="l")]
+[name="Rosmontis"]Profumo… di fiori?
+[name="Rosmontis"]Quest'odore… il succo che esce quando li schiacci… spalmato sui muri, e sulle mani…
+[dialog]
+[delay(time=1)]
+[charslot(slot="l",name="avg_391_rosmon_1#5$1",focus="l")]
+[charslot(slot="l",focus="l",posfrom = "0,0", posto = "-50,0",duration=1)]
+[name="Rosmontis"]No… no…
+[CameraShake(duration=0.3, xstrength=30, ystrength=20, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Rosmontis"]Basta, non ci devo pensare! Non voglio!
+[charslot(slot="r",name="avg_npc_894_1#4$1",focus="r")]
+[name="Loken"]Lo sapevo, lo sapevo! Sono ancora nella tua mente!
+[CameraShake(duration=0.3, xstrength=30, ystrength=20, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Loken"]Ricorda, presto, ti supplico, piccola! Ricorda l'odio che provi per me, lascia che la rabbia ti riempia il corpo, la testa, quella tua mente che arriva ovunque!
+[dialog]
+[charslot(slot ="l", action="shake", power=15, times=30, duration=0.5)]
+[delay(time=1)]
+[charslot(slot="l",name="avg_391_rosmon_1#2$1",focus="l")]
+[name="Rosmontis"]Ugh…
+[dialog]
+[charslot]
+[charslot(slot="m",name="avg_npc_894_1#1$1",focus="n")]
+[Decision(options="Fermati.", values="1")]
+[Predicate(references="1")]
+[charslot]
+[charslot(slot="m",name="avg_npc_894_1#1$1",focus="n")]
+[Decision(options="Vattene da qui, per favore.;Stai facendo del male a Rosmontis.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_npc_894_1#10$1")]
+[name="Loken"]…Farle del male, io?
+[name="Loken"]No, il suo dolore viene dal passato, non dal presente. Io volevo solo farle un regalo che desidera da tanto tempo.
+[dialog]
+[charslot(slot="m",focus="n")]
+[Decision(options="Questo non è un regalo.;Questa è una tortura.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_npc_894_1#7$1")]
+[name="Loken"]Avete mai capito davvero il suo dolore?
+[charslot(slot="m",name="avg_npc_894_1#6$1")]
+[name="Loken"]Dalla Maylander avete ricevuto tutte le informazioni su di lei, sapete tutto quello che ha passato: non pensate che abbia il diritto di essere arrabbiata, il diritto di odiare?
+[charslot(slot="m",name="avg_npc_894_1#10$1")]
+[name="Loken"]Ah, ho capito: voi e la Maylander siete della stessa pasta, ahah. Volete poterla controllare meglio, perché avete paura di lei, paura di…
+[charslot(slot="m",name="avg_npc_894_1#6$1")]
+[name="Loken"]…un'arma che ritrova la sua collera.
+[charslot(slot="m",focus="n")]
+“Un'arma”.
+Ti torna davanti agli occhi tutto ciò che hai vissuto con Rosmontis a Chernobog: la risolutezza di quando lottavate con le unghie e con i denti, il dolore di quegli addii senza ritorno.
+Sì, in passato hai sentito tante volte quella parola, usata per descrivere la ragazzina Feline al tuo fianco. Ogni volta ti ha dato fastidio, ma mai è stata insopportabile come adesso.
+Perché a pronunciarla è Loken Williams, l'origine di tutto ciò che ha spinto fin qui il destino di Rosmontis.
+Hai già in mente tante cose da ribattergli. Pensi anche che, se ci fosse Kal'tsit, saprebbe trovarne molte di più.
+Ma prima di ogni parola si fa strada un altro pensiero.
+[dialog]
+[Decision(options="(Dargli un pugno);(Dargli un calcio);(Dargli uno schiaffo)", values="1;2;3")]
+[Predicate(references="1;2")]
+[PlaySound(key="$d_avg_punch")]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[stopmusic(fadetime=2)]
+[charslot(slot="m",name="avg_npc_894_1#5$1")]
+[name="Loken"]Ugh… coff coff… ahah…
+[name="Loken"]Le mie parole ti fanno rabbia. Bene così. Non vuoi considerarla un'“arma”, ma guardala… Si è messa davanti a te, e per te impugna la spada.
+[dialog]
+[charslot]
+[Predicate(references="3")]
+[PlaySound(key="$d_avg_slap")]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[stopmusic(fadetime=2)]
+[charslot(slot="m",name="avg_npc_894_1#5$1")]
+[name="Loken"]Ugh… coff coff… ahah…
+[name="Loken"]Le mie parole ti fanno rabbia. Bene così. Non vuoi considerarla un'“arma”, ma guardala… Si è messa davanti a te, e per te impugna la spada.
+[dialog]
+[charslot]
+[Predicate(references="1;2;3")]
+[playMusic(intro="$act19side_01_intro",key="$act19side_01_loop", volume=0.6)]
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[playsound(key="$p_skill_asyouwish",volume=0.4)]
+[Blocker(a=0, fadetime=2, block=false)]
+[charslot(slot="m",name="avg_391_rosmon_1#6$2",duration=1)]
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[delay(time=1)]
+[name="Rosmontis"]…
+[name="Rosmontis"]Dottore, mettiti dietro di me, per favore.
+[name="Rosmontis"]Tra poco la mia spada potrebbe trapassare il muro esterno del palazzo.
+[dialog]
+[charslot(slot="m",focus="n")]
+[Decision(options="Rosmontis, tu…", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_391_rosmon_1#6$2")]
+[name="Rosmontis"]…Nemici.
+[name="Rosmontis"]Dei nemici si stanno avvicinando velocissimi.
+[name="Rosmontis"]Ti proteggo io, Dottore. Quello che sento… è ancora tutto in disordine. Ma la dottoressa Kal'tsit e Amiya dicono che la mia mente è molto più stabile. Mi hanno dato il permesso di proteggerti.
+[name="Rosmontis"]E allora ci riuscirò di sicuro.
+[dialog]
+[charslot(slot="m",focus="n")]
+[Decision(options="Grazie.;……;Lo so.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[charslot(slot="m",name="avg_npc_894_1#7$1")]
+[name="Loken"]Il Dottore… di Rhodes Island.
+[name="Loken"]Se ci tieni davvero a lei, saprai di che cosa ha davvero bisogno.
+[name="Loken"]Prova a chiederti… chi volevi proteggere, poco fa: una guerriera che rischia la vita per te, o una bambina con un passato terribile?
+[dialog]
+[charslot(slot="m",focus="n")]
+[Decision(options="……", values="1")]
+[Predicate(references="1")]
+[charslot]
+Non è una domanda così difficile, ma è evidente che a Loken non interessa la tua risposta.
+Da quando ha messo piede nella stanza non ha guardato altro che la ragazzina Feline dai capelli bianchi al tuo fianco. Nei suoi occhi torbidi brillano fervore, tristezza, e una sorta di attesa.
+[dialog]
+[CameraShake(duration=1, xstrength=30, ystrength=30, vibrato=20, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$glass")]
+[delay(time=1.5)]
+[PlaySound(key="$d_avg_mechawalk")]
+[CameraShake(duration=0.5, xstrength=10, ystrength=30, vibrato=10, randomness=90, fadeout=true, block=false)]
+[charslot(slot = "l", name = "avg_npc_526_1#1$1",duration = 1.5)]
+[delay(time=1)]
+[CameraShake(duration=0.5, xstrength=10, ystrength=30, vibrato=10, randomness=90, fadeout=true, block=false)]
+[delay(time=1.2)]
+[CameraShake(duration=0.5, xstrength=10, ystrength=30, vibrato=10, randomness=90, fadeout=true, block=false)]
+[charslot(slot = "r", name = "avg_npc_526_1#1$1",duration = 1.5)]
+[delay(time=1)]
+[CameraShake(duration=0.5, xstrength=10, ystrength=30, vibrato=10, randomness=90, fadeout=true, block=false)]
+[delay(time=2)]
+[charslot]
+[charslot(slot="m",name="avg_391_rosmon_1#6$2")]
+[name="Rosmontis"]I nemici sono qui!
+[charslot(slot="m",name="avg_npc_894_1#2$1")]
+[name="Loken"]…Che peccato, per oggi il nostro incontro deve finire qui.
+[charslot(slot="m",name="avg_npc_894_1#8$1")]
+[name="Loken"]Non sei ancora pronta, piccola… ma so che lo sarai.
+[name="Loken"]Ti aspetto a “casa”.
+[dialog]
+[PlaySound(key="$d_avg_clothmovementsp")]
+[charslot(duration=0.5)]
+[delay(time=1)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="29_g7_mainstreet_n",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot(slot="m",name="avg_249_mlyss_1#2$1",duration=0.5)]
+[delay(time=1)]
+[name="Muelsyse"]Fermo lì.
+[charslot(slot="m",name="avg_npc_894_1#7$1")]
+[name="Loken"]Mi hai raggiunto, addirittura… No, mi stavi aspettando.
+[name="Loken"]Qual è quella vera? Quella fin troppo silenziosa che era nella stanza, o quella che ho davanti adesso?
+[charslot(slot="m",name="avg_249_mlyss_1#2$1")]
+[name="Muelsyse"]…Non ha importanza.
+[charslot(slot="m",name="avg_npc_894_1#8$1")]
+[name="Loken"]Arti dell'Originium davvero interessanti, o forse… Lasciamo stare, non ho più tempo per le curiosità superflue.
+[name="Loken"]Che cosa vuoi da me, direttrice della Rhine Lab?
+[charslot(slot="m",name="avg_249_mlyss_1#2$1")]
+[name="Muelsyse"]…
+[name="Muelsyse"]Dov'è Kristen?
+[charslot(slot="m",name="avg_npc_894_1#10$1")]
+[name="Loken"]Ah… Sei tu quella della Rhine Lab. Sei sicura di doverlo chiedere a me?
+[charslot(slot="m",name="avg_249_mlyss_1#11$1")]
+[name="Muelsyse"]…È stata Kristen a tirarla fuori di prigione, non c'è altra spiegazione.
+[name="Muelsyse"]E se lei adesso è qui, vuol dire che il lavoro che Kristen le aveva affidato è finito.
+[name="Muelsyse"]È pronta, vero? Ha davvero intenzione di…
+[charslot(slot="m",name="avg_npc_894_1#1$1")]
+[name="Loken"]…Povera ragazza.
+[charslot(slot="m",name="avg_249_mlyss_1#11$1")]
+[name="Muelsyse"]Lei…
+[name="Muelsyse"]Non sono ancora ridotta al punto di farmi compatire da un vecchiaccio che sembra non lavarsi da tre giorni.
+[charslot(slot="m",name="avg_npc_894_1#7$1")]
+[name="Loken"]Stupore, amarezza, inquietudine… Hai paura, ragazzina. Paura che chi ha la tua fiducia ti tradisca, che chi ti è vicino ti abbandoni.
+[name="Loken"]E poi, peggio ancora, lo smarrimento… Non sai più che pesci pigliare, tanto che puoi solo venire a chiedere a me, un “estraneo”.
+[charslot(slot="m",name="avg_npc_894_1#2$1")]
+[name="Loken"]Quanto mi è familiare… Coff, coff coff…
+[charslot(slot="m",name="avg_npc_894_1#1$1")]
+[name="Loken"]Quando il mio maestro consegnò i miei appunti di ricerca alla Maylander, e mi cacciò dal mondo accademico…
+[name="Loken"]Quando i miei studenti passarono in anticipo i miei dati ai militari, e mi costrinsero ad accelerare gli esperimenti fino al fallimento finale…
+[name="Loken"]Quando la mia famiglia svendette tutte le nostre proprietà a Max D.C. e svanì nel nulla…
+[name="Loken"]Quello stesso sguardo l'ho visto anch'io, allo specchio.
+[charslot(slot="m",name="avg_249_mlyss_1#8$1")]
+[name="Muelsyse"]…Le mie occhiaie non saranno mica così terribili, no?
+[name="Muelsyse"]È che non capisco… Perché Kristen preferisce fidarsi di quella strega della Maylander, e di uno come lei, piuttosto che di Saria, o di… uff…
+[charslot(slot="m",name="avg_249_mlyss_1#7$1")]
+[name="Muelsyse"]Sta prendendo tempo? Se aspetta che Ho'olheyak venga a riprenderla, guardi che non è detto che sia io a perdere, eh?
+[charslot(slot="m",name="avg_npc_894_1#7$1")]
+[name="Loken"]Tu non vuoi avermi come nemico, ragazzina.
+[charslot(slot="m",name="avg_249_mlyss_1#8$1")]
+[name="Muelsyse"]…Mh?
+[charslot(slot="m",name="avg_npc_894_1#7$1")]
+[name="Loken"]Mi hai inseguito davvero per fermare me e Kristen?
+[name="Loken"]Oppure…
+[charslot(slot="m",name="avg_npc_894_1#10$1")]
+[name="Loken"]Vuoi seguire me, seguire… Kristen?
+[charslot(slot="m",name="avg_249_mlyss_1#11$1")]
+[name="Muelsyse"]…
+[charslot(slot="m",name="avg_249_mlyss_1#3$1")]
+[name="Muelsyse"]Io…
+[charslot(slot="m",focus="n")]
+Muelsyse resta imbambolata. Loken le volta le spalle, e lei continua a non muovere un dito.
+[PlaySound(key="$d_avg_wind", volume=0.9)]
+Finché quel vento ben noto le dà un buffetto sul viso, come a prenderla in giro: nella strada davanti a lei, di Loken non c'è più traccia.
+[charslot(slot="m",name="avg_249_mlyss_1#4$1")]
+[name="Muelsyse"]L'ho lasciato andare… Ma che sto facendo…
+[stopmusic(fadetime=2)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Delay(time=1)]
+[Background(image="38_g13_trimountlivingroom",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[playMusic(intro="$nervous_intro",key="$nervous_loop", volume=0.6)]
+[delay(time=1)]
+[Effect(name="$e_muesys_show",y=-650,layer = 1)]
+[charslot(slot="m",name="avg_249_mlyss_1#2$1",duration=1)]
+[delay(time=1.5)]
+[name="Muelsyse"]…
+[Dialog]
+[charslot(slot="m",focus="n")]
+[Decision(options="Muelsyse?;Mi ascolti?", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_249_mlyss_1#1$1")]
+[name="Muelsyse"]Ah, Dottore.
+[name="Muelsyse"]Sono qui… Sono sempre stata qui, ho sentito benissimo ogni tua parola.
+[Dialog]
+[charslot(slot="m",focus="n")]
+[Decision(options="Il tuo clone è riuscito a fermare Loken?;Il tuo clone è in pericolo?", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_249_mlyss_1#2$1")]
+[name="Muelsyse"]Il clone…
+[charslot(slot="m",name="avg_249_mlyss_1#7$1")]
+[name="Muelsyse"]Il mio… ehm ehm… sì, il clone là fuori.
+[charslot(slot="m",name="avg_249_mlyss_1#1$1")]
+[name="Muelsyse"]Dottore, avevi indovinato in pieno: non avrebbero mai mandato qui da solo un vecchio ormai in fin di vita come Loken.
+[name="Muelsyse"]Prima che il suo complice se lo portasse via, ho fatto in tempo ad accertare una cosa sola: Loken Williams è davvero coinvolto nel piano di Kristen.
+[Dialog]
+[charslot(slot="m",focus="n")]
+[Decision(options="La “casa” di cui parlava Loken…;Il segreto che la Maylander e i militari si contendono.", values="1;2")]
+[Predicate(references="1;2")]
+[Decision(options="Gli enigmi si stanno sovrapponendo.", values="1")]
+[Predicate(references="1")]
+[Decision(options="E portano al nascondiglio della signora Kristen Wright.", values="1")]
+[Predicate(references="1")]
+[charslot]
+[delay(time=1)]
+[playsound(key="$phonevibration")]
+[delay(time=2)]
+[charslot(slot="m",name="avg_391_rosmon_1#1$1")]
+[name="Rosmontis"]Dottore, il tuo terminale… è arrivato un messaggio nuovo?
+[Dialog]
+[charslot(slot="m",focus="n")]
+[Decision(options="È un messaggio della Maylander.;La Maylander ha nuove informazioni da scambiare con noi.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_249_mlyss_1#9$1")]
+[name="Muelsyse"]Che combinazione! Mi stavo giusto chiedendo quando avremmo rivisto il signor Tin Man.
+[name="Muelsyse"]Per colpa del suo incarico i militari vi hanno dato la caccia senza tregua: come minimo vi deve un risarcimento, no?
+[Dialog]
+[charslot(slot="m",name="avg_391_rosmon_1#1$1",focus="n")]
+[Decision(options="Rosmontis, te la senti di continuare la missione?", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_391_rosmon_1#9$1")]
+[name="Rosmontis"]Mm, sto bene.
+[Dialog]
+[charslot(slot="m",name="avg_249_mlyss_1#2$1",focus="n")]
+[Decision(options="Muelsyse.", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_249_mlyss_1#8$1")]
+[name="Muelsyse"]…Mh?
+[Dialog]
+[charslot(slot="m",name="avg_249_mlyss_1#8$1",focus="n")]
+[Decision(options="Grazie di essere al mio fianco.;Grazie di aver aiutato Rosmontis.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_249_mlyss_1#6$1")]
+[name="Muelsyse"]Ah… ahah… La nostra collaborazione è ben lontana dall'essere finita: se continui con tutti questi complimenti, ti toccherà ripeterli chissà quante volte, eh?
+[charslot(slot="m",name="avg_249_mlyss_1#3$1")]
+[name="Muelsyse"]…
+[name="Muelsyse"]Dottore… ti fidi davvero così tanto di me?
+[Dialog]
+[charslot(slot="m",name="avg_249_mlyss_1#3$1",focus="n")]
+[Decision(options="Come hai detto?", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_249_mlyss_1#1$1")]
+[name="Muelsyse"]Niente. Su, su, in marcia, andiamo insieme.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Delay(time=1)]
+[Background(image="29_g3_cottage",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[playsound(key="$d_avg_firemagic",volume=0.5)]
+[charslot(slot="l",name="avg_npc_895_1#9$1",duration=1)]
+[charslot(slot="r",name="avg_1031_slent2_1#1$1",duration=1)]
+[delay(time=2)]
+[charslot(slot="l",name="avg_npc_895_1#9$1",focus="l")]
+[name="Ifrit"]Silence, la temperatura va bene così…? Non scotta troppo?
+[charslot(slot="r",name="avg_1031_slent2_1#1$1",focus="r")]
+[name="Silence"]La stai controllando benissimo.
+[name="Silence"]La temperatura corporea di Saria si è stabilizzata, ormai è fuori pericolo.
+[name="Silence"]Ifrit, va' a riposarti un po'. Usare a lungo le Arti dell'Originium logora il corpo.
+[charslot(slot="l",name="avg_npc_895_1#7$1",focus="l")]
+[name="Ifrit"]No, voglio restare con Saria.
+[charslot(slot="l",name="avg_npc_895_1#9$1",focus="l")]
+[name="Ifrit"]Mi ricordo ancora di quando stavo nella casa bianca: anche lei veniva spesso accanto al mio letto a tenermi compagnia.
+[name="Ifrit"]A quei tempi mi faceva sempre male tutto, tanto tanto male, avevo la testa in subbuglio, e bruciavo le cose senza riuscire a fermarmi.
+[name="Ifrit"]Non sempre capivo quando arrivava. So solo che quando aprivo gli occhi e la vedevo lì, in piedi accanto al letto, mi sentivo tranquillissima.
+[charslot(slot="l",name="avg_npc_895_1#6$1",focus="l")]
+[name="Ifrit"]Per questo anch'io voglio restare qui con lei. Anche se ha gli occhi chiusi… di sicuro lo sente che ci sono.
+[charslot(slot="r",name="avg_1031_slent2_1#1$1",focus="r")]
+[name="Silence"]…Lo saprà.
+[charslot(slot="r",name="avg_1031_slent2_1#4$1",focus="r")]
+[name="Silence"]Ha solo bisogno… di dormire ancora un po'.
+[charslot(slot="l",name="avg_npc_895_1#9$1",focus="l")]
+[name="Ifrit"]Mmh…
+[name="Ifrit"]Però fa ancora un effetto strano.
+[charslot(slot="r",name="avg_1031_slent2_1#9$1",focus="r")]
+[name="Silence"]Che cosa c'è?
+[charslot(slot="l",name="avg_npc_895_1#1$1",focus="l")]
+[name="Ifrit"]A guardarla così, Saria non è mica tanto più alta di me. E poi… ha le mani morbide, e delle unghie bellissime. A tenerle la mano, sembra quasi di tenere la tua, Silence.
+[charslot(slot="r",name="avg_1031_slent2_1#6$1",focus="r")]
+[name="Silence"]…Sì.
+[charslot(slot="r",name="avg_1031_slent2_1#2$1",focus="r")]
+[name="Silence"]Certo, Saria… è soltanto una persona normale.
+[charslot(slot="r",focus="n")]
+[name="？？？"]Temo che “normale” non sia proprio l'aggettivo più adatto a lei.
+[charslot(slot="r",name="avg_1031_slent2_1#3$1",focus="r")]
+[name="Silence"]Direttrice Jara…
+[charslot]
+[charslot(slot="m",name="avg_npc_893_1#1$1")]
+[name="Jara"]Davanti a qualsiasi guaio vuole cavarsela da sola, senza dire una parola, e ha sempre quella faccia di marmo, così anche chi ha qualcosa da ridire non osa aprire bocca.
+[name="Jara"]Prova a indovinare quanti dipendenti della Sezione difesa dovevo assistere ogni anno con un sostegno psicologico.
+[charslot(slot="m",name="avg_1031_slent2_1#9$1")]
+[name="Silence"]Lei… ce l'ha molto con Saria?
+[charslot(slot="m",name="avg_npc_893_1#8$1")]
+[name="Jara"]Avercela con lei? Tsk.
+[charslot(slot="m",name="avg_npc_893_1#9$1")]
+[name="Jara"]Quell'anno chiesi a Kristen se fosse davvero decisa a mettere per forza una ricercatrice a capo della Sezione difesa. Indovina che cosa fece questa tizia che hai davanti, quando lo venne a sapere.
+[charslot(slot="m",name="avg_npc_893_1#1$1")]
+[name="Jara"]Mi scaraventò sulla scrivania più di trenta microspie e, davanti ai miei occhi, con le Arti dell'Originium che aveva messo a punto da poco le fece vibrare fino a ridurle in briciole.
+[name="Jara"]Purtroppo parecchie erano in funzione, e appartenevano alla nostra stimatissima amministrazione cittadina.
+[name="Jara"]Non facevano altro che nutrire un minimo di diffidenza per un'azienda tecnologica in rapida ascesa.
+[name="Jara"]E a me faceva piacere condividere con loro qualche informazione “controllabile”, perché ci venissero incontro su certe clausole.
+[name="Jara"]Dopo mi toccò faticare parecchio per rimediare al pasticcio… Ma chi avrebbe potuto negare la determinazione e la stoffa di quella giovane Vouivre?
+[charslot(slot="m",name="avg_1031_slent2_1#6$1")]
+[name="Silence"]A sentire lei… Saria è sempre stata la Saria di oggi.
+[charslot(slot="m",name="avg_npc_893_1#1$1")]
+[name="Jara"]Già. Sono passati tanti anni, e rispetto ad allora non è maturata neanche un po'.
+[charslot(slot="m",name="avg_1031_slent2_1#2$1")]
+[name="Silence"]…È la persona dalla volontà più salda che io abbia mai conosciuto.
+[charslot(slot="m",name="avg_npc_893_1#1$1")]
+[name="Jara"]E chi dice il contrario? Ho visto lei e Kristen fare tutta la strada fino a oggi, so benissimo quanto è tenace, quanto è forte.
+[charslot(slot="m",name="avg_npc_893_1#2$1")]
+[name="Jara"]Ma anche con capacità così fuori dal comune, non può mettersi contro… un paese intero. Se lasciamo che si carichi ancora sulle spalle pesi che da tempo non può più reggere, finirà in frantumi.
+[charslot(slot="m",name="avg_1031_slent2_1#1$1")]
+[name="Silence"]…
+[charslot(slot="m",name="avg_npc_893_1#1$1")]
+[name="Jara"]Prendi questa.
+[playsound(key="$d_avg_key")]
+[charslot(slot="m",name="avg_1031_slent2_1#9$1")]
+[name="Silence"]È… la chiave di un'auto?
+[charslot(slot="m",name="avg_npc_893_1#1$1")]
+[name="Jara"]Porta via di qui Saria e Ifrit, finché siete in tempo.
+[charslot(slot="m",name="avg_1031_slent2_1#1$1")]
+[name="Silence"]Saria… non sarà d'accordo.
+[charslot(slot="m",name="avg_npc_893_1#1$1")]
+[name="Jara"]No, ragazza mia. Non è con Saria che sto parlando.
+[name="Jara"]“La vita degli innocenti non va messa in pericolo per colpa di altri”: non è quello che hai sempre pensato? Questa ragazzina non dev'essere trascinata in questa storia, e nemmeno tu. Nessuno dovrebbe perdere la vita qui.
+[charslot(slot="m",name="avg_1031_slent2_1#4$1")]
+[name="Silence"]…
+[name="Silence"]Mi serve… un po' di tempo.
+[dialog]
+[stopmusic(fadetime=2)]
+[charslot(slot="m",name="avg_npc_893_1#9$1")]
+[playsound(key="$phonevibration")]
+[delay(time=2)]
+[name="Jara"]…
+[charslot(slot="m",name="avg_1031_slent2_1#9$1")]
+[name="Silence"]Direttrice Jara?
+[charslot(slot="m",name="avg_npc_893_1#7$1")]
+[name="Jara"]Temo che il tempo sia finito. Uscite dal passaggio segreto, subito.
+[charslot(slot="m",name="avg_1031_slent2_1#1$1")]
+[name="Silence"]Che succede?
+[playMusic(intro="$ponder_intro",key="$ponder_loop", volume=0.6)]
+[charslot(slot="m",name="avg_npc_893_1#9$1")]
+[name="Jara"]…È arrivato un vecchio amico.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Delay(time=1)]
+[Background(image="38_g1_rhinemeetingroom",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[charslot(slot="l",name="avg_npc_893_1#9$1",duration=1)]
+[charslot(slot="r",name="avg_npc_890_1#1$1",duration=1)]
+[delay(time=2)]
+[charslot(slot="r",name="avg_npc_890_1#1$1",focus="r")]
+[name="Ferdinand"]…La sala riunioni.
+[name="Ferdinand"]Alle riunioni Parvis si sedeva di solito accanto alla finestra, a Muelsyse piaceva stare in mezzo, e tu… direttrice Jara, questo era il posto che ti sceglievi: il più lontano da Kristen.
+[charslot(slot="l",name="avg_npc_893_1#9$1",focus="l")]
+[name="Jara"]E tu sei come un tempo: ti è sempre piaciuto stare in piedi dietro la sedia degli altri.
+[charslot(slot="r",name="avg_npc_890_1#2$1",focus="r")]
+[name="Ferdinand"]Fiuu… Che nostalgia.
+[charslot(slot="l",name="avg_npc_893_1#9$1",focus="l")]
+[name="Jara"]Bevi qualcosa? Vino rosso, o champagne?
+[charslot(slot="r",name="avg_npc_890_1#7$1",focus="r")]
+[name="Ferdinand"]È proprio il caso?
+[charslot(slot="l",name="avg_npc_893_1#1$1",focus="l")]
+[name="Jara"]Certo. Il signor Ferdinand Clooney ha trovato un posto migliore, ed eccolo di ritorno alla Rhine Lab… Non vale la pena di festeggiare?
+[charslot(slot="r",name="avg_npc_890_1#1$1",focus="r")]
+[name="Ferdinand"]Credi che io sia qui a fare da guida ai militari?
+[name="Ferdinand"]No. Volevano agire dentro la Rhine, e io non ero d'accordo. Perché so che, se al vicepresidente succede qualcosa alla Rhine, la Rhine è finita.
+[name="Ferdinand"]Kristen può anche infischiarsene della Rhine, ma io no.
+[charslot(slot="l",name="avg_npc_893_1#1$1",focus="l")]
+[name="Jara"]Mi risulta che l'evento di oggi si sia concluso senza intoppi.
+[charslot(slot="r",name="avg_npc_890_1#6$1",focus="r")]
+[name="Ferdinand"]Non fare la finta tonta con me, Jara.
+[name="Ferdinand"]Che razza di gente c'è nell'esercito, lo sai bene quanto me. Quello che è successo oggi può ripetersi in qualsiasi momento.
+[name="Ferdinand"]Prima che quei barbari facciano a brandelli il frutto dei nostri ultimi dieci e passa anni di fatiche, puoi dirmi la verità? Che cosa diavolo sta combinando Kristen?
+[charslot(slot="l",name="avg_npc_893_1#11$1",focus="l")]
+[name="Jara"]Il colonnello Blake non te l'ha detto?
+[name="Jara"]Dal primo giorno in cui la signora Wright è scomparsa, ho consegnato tutta la documentazione su ogni progetto e sulla Direttrice generale.
+[name="Jara"]Ah, e non una volta sola. Per questa faccenda ho fatto un sacco di giorni di straordinario.
+[charslot(slot="r",name="avg_npc_890_1#1$1",focus="r")]
+[name="Ferdinand"]Eh, “la signora Wright”: come se tra voi due ci fosse un normalissimo rapporto di lavoro.
+[name="Ferdinand"]Vuoi che porti a Blake la foto che tieni nello scomparto segreto del cassetto, in ufficio?
+[name="Ferdinand"]O la nostra cara direttrice delle risorse umane ha già pronta una spiegazione sul perché conserva ancora il biglietto di buon anno che la piccola Kristen le scrisse vent'anni fa?
+[charslot(slot="l",name="avg_npc_893_1#2$1",focus="l")]
+[name="Jara"]…È solo un vecchio pezzo di carta.
+[charslot(slot="l",name="avg_npc_893_1#1$1",focus="l")]
+[name="Jara"]Quando crescono, i bambini di solito non sono più così ubbidienti e adorabili. Dovresti saperlo meglio di me, Ferdinand. Quel pugno che ti sei preso alla Base 359 fa ancora parecchio male, vero?
+[charslot(slot="r",name="avg_npc_890_1#6$1",focus="r")]
+[name="Ferdinand"]…Heh.
+[name="Ferdinand"]Si è nascosta, come una bambina che si tiene stretto il suo giocattolo preferito e non lo molla. Ma quello non è un giocattolo: è una dannata superarma, e dietro ci sono segreti che nessuno può permettersi di toccare.
+[name="Ferdinand"]Se tieni ancora a lei, devi tirarla fuori di lì.
+[name="Ferdinand"]O preferisci stare a guardare mentre va a morire per un ideale campato in aria?
+[charslot(slot="l",name="avg_npc_893_1#9$1",focus="l")]
+[name="Jara"]…
+[charslot(slot="l",name="avg_npc_893_1#7$1",focus="l")]
+[name="Jara"]Anche ammesso… che in effetti io non abbia cuore di vederla arrivare a quel punto, come fai a sapere che ho il modo di fermarla?
+[name="Jara"]Stiamo parlando di Kristen, Ferdinand. Ti ha battuto su tutta la linea.
+[name="Jara"]Ti pare possibile che lasci un punto debole così grosso—sempre che vogliate considerare un punto debole il rapporto tra me e lei—proprio a portata delle vostre mani?
+[charslot(slot="r",name="avg_npc_890_1#7$1",focus="r")]
+[name="Ferdinand"]…Bene, benissimo. Ti rifiuti di collaborare.
+[name="Ferdinand"]E gli altri? Per esempio…
+[dialog]
+[delay(time=1.5)]
+[charslot(slot="r",name="avg_npc_890_1#7$1",focus="r")]
+[name="Ferdinand"]Saria.
+[charslot(slot="r",name="avg_npc_890_1#6$1",focus="r")]
+[name="Ferdinand"]L'hai salvata, e l'hai nascosta qui vicino.
+[name="Ferdinand"]Se hai avuto voglia di fare tutta questa chiacchierata con me, è anche per lasciarle il tempo di mettersi in salvo.
+[name="Ferdinand"]Ma anche se Saria riuscisse a uscire di qui senza problemi, da chi potrebbe andare?
+[name="Ferdinand"]Da Rhodes Island, che è nel fango fino al collo quanto lei, o da quegli agenti della Maylander che, come te, amano tanto agire nell'ombra?
+[charslot(slot="l",name="avg_npc_893_1#2$1",focus="l")]
+[name="Jara"]…Non capisco di che cosa parli.
+[dialog]
+[PlaySound(key="$transmission", volume=0.7)]
+[charslot(slot="r",name="avg_npc_890_1#1$1",focus="r")]
+[delay(time=1.5)]
+[name="Ferdinand"]Proprio poco fa i militari hanno ricevuto una nuova informazione.
+[name="Ferdinand"]Saria… e l'azienda che le sta dietro, quella che si chiama Rhodes Island, sono sospettate di aver aiutato Kristen a rubare segreti che riguardano la sicurezza nazionale.
+[charslot(slot="l",name="avg_npc_893_1#9$1",focus="l")]
+[name="Jara"]…
+[charslot(slot="r",name="avg_npc_890_1#1$1",focus="r")]
+[name="Ferdinand"]Non dirmi che dieci e passa anni di lavoro alla Rhine Lab ti hanno resa così ingenua… da scambiare il tuo vecchio datore di lavoro per una specie di paladino della giustizia?
+[Dialog]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=3, block=true)]
+[Image]
+[stopmusic(fadetime=2)]
+[charslot]
+[Image]

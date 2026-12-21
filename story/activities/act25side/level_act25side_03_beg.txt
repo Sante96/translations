@@ -1,0 +1,711 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[Background(image="29_g6_mainstreet",screenadapt="coverall")]
+[playsound(key="$d_avg_crwddiscuss_outside", loop=true, channel="bgs",volume=0)]
+[playMusic(intro="$Tremont_intro",key="$Tremont_loop", volume=0)]
+[MusicVolume(volume=0.6, fadetime=3)]
+[SoundVolume(volume=0.4, channel="bgs",fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=2)]
+[PlaySound(key="$d_gen_walk_n", volume=0.7)]
+[charslot(slot="l",name="avg_npc_524_1#1$1",duration=0.5)]
+[charslot(slot="r",name="avg_npc_523_1#1$1",duration=0.5)]
+[Delay(time=1)]
+[charslot(slot="l",name="avg_npc_524_1#1$1",focus="l")]
+[name="Giornalista A"]Muoviti, andiamo. Domani la visita del vicepresidente alla Rhine Lab sarà in prima pagina dappertutto: se le nostre foto non hanno un'inquadratura migliore di quelle della concorrenza, il caporedattore ci ammazza.
+[Dialog]
+[charslot(slot="r",name="avg_npc_523_1#1$1",focus="r")]
+[PlaySound(key="$d_avg_clothmovement", volume=0.7)]
+[Delay(time=1)]
+[name="Giornalista B"]Aspetta, mi sa che non trovo più il tesserino…
+[charslot(slot="l",name="avg_npc_524_1#1$1",focus="l")]
+[name="Giornalista A"]E adesso come facciamo?! Senza quello non entri!
+[charslot(slot="r",name="avg_npc_523_1#1$1",focus="r")]
+[name="Giornalista B"]Tu va' avanti e prendi un buon posto, io torno indietro a cercarlo!
+[Dialog]
+[PlaySound(key="$rungeneral", volume=0.7)]
+[charslot(slot = "right",posfrom = "0,0", posto = "300,0",afrom = 1, ato = 0,duration = 1)]
+[Delay(time=1.5)]
+[charslot(duration=1)]
+[Delay(time=2)]
+[charslot(slot="l",name="avg_npc_529_1#1$1",duration=1)]
+[charslot(slot="r",name="avg_npc_530_1#1$1",duration=1)]
+[Delay(time=2)]
+[charslot(slot="l",name="avg_npc_529_1#1$1",focus="l")]
+[name="Impiegato della Rhine Lab A"]Ma quanta gente c'è…
+[name="Impiegato della Rhine Lab A"]E io che volevo prendermi la colazione al bar qui sotto… Non si riesce nemmeno a entrare.
+[charslot(slot="r",name="avg_npc_530_1#1$1",focus="r")]
+[name="Impiegato della Rhine Lab B"]Il vicepresidente fa una visita ufficiale all'azienda, per giunta in diretta: sono arrivati i giornalisti di tutte le testate. È già tanto che non abbiano bloccato la strada.
+[Dialog]
+[charslot(duration=1)]
+[Delay(time=2)]
+[charslot(slot="m",name="avg_npc_534_1#1$1",duration=1)]
+[delay(time=1.5)]
+[name="Comuni cittadini?"]…
+[Dialog]
+[StopSound(channel="bgs", fadetime=2)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[PlaySound(key="$d_gen_walk_n", volume=0.7)]
+[charslot(slot="l",name="avg_npc_895_1#1$1",duration=1)]
+[charslot(slot="r",name="avg_391_rosmon_1#1$1",duration=1)]
+[Delay(time=2)]
+[charslot(slot="l",name="avg_npc_895_1#1$1",focus="l")]
+[name="Ifrit"]Rosmontis, ci hai fatto caso?
+[charslot(slot="r",name="avg_391_rosmon_1#1$1",focus="r")]
+[name="Rosmontis"]A cosa?
+[charslot(slot="l",name="avg_npc_895_1#9$1",focus="l")]
+[name="Ifrit"]Prima la fabbrica, adesso la Rhine Lab. Qui a Trimounts, appena in un posto succede qualcosa, lo chiudono.
+[charslot(slot="r",name="avg_391_rosmon_1#1$1",focus="r")]
+[name="Rosmontis"]Ma la Rhine Lab non è come quella fabbrica, no? Hanno solo vietato il transito in alcuni tratti importanti che portano lì. Dovrebbe passarci il corteo del vicepresidente, quindi per sicurezza…
+[charslot(slot="l",name="avg_npc_895_1#9$1",focus="l")]
+[name="Ifrit"]E così nelle altre strade c'è sempre più gente.
+[name="Ifrit"]Credono che se chiudono tutto gli altri non vedano niente? Che metodi da bruti. Non è mica furbo.
+[charslot(slot="r",name="avg_391_rosmon_1#1$1",focus="r")]
+[name="Rosmontis"]…Mm.
+[charslot(slot="r",name="avg_391_rosmon_1#4$1",focus="r")]
+[name="Rosmontis"]Dottore, cosa stai guardando?
+[Dialog]
+[charslot(slot="l",focus="n")]
+[Decision(options="Oggi pioverà?", values="1")]
+[Predicate(references="1")]
+[charslot(slot="l",name="avg_npc_895_1#2$1",focus="l")]
+[name="Ifrit"]Ma se oggi c'è un sole che spacca! Mentre uscivamo, la TV dell'hotel stava dando proprio le previsioni. Dottore, che memoria corta che hai!
+[name="Ifrit"]E poi a Trimounts non è neanche la stagione delle piogge.
+[Dialog]
+[charslot(duration=0.5)]
+[delay(time=1)]
+In effetti è un'altra giornata di sole.
+L'urbanistica di Trimounts è studiata nei minimi dettagli: i grattacieli sono una selva, ma si alternano con sapienza, e tra l'uno e l'altro la luce ha tutto lo spazio per filtrare. Il sole tiepido di inizio inverno si stende uniforme su ogni strada.
+Alzi gli occhi. Lontanissima, una nuvola nera ciondola pigra. Il vento soffia verso di lei, e sembra che si stia allontanando sempre più dalla città.
+Eppure non esce mai dalla tua visuale.
+E nella tua visuale ci sono anche gli incroci affollati, i veicoli in sosta, un lampo di luce che balena in alto, e dei “passanti” molto ben camuffati…
+Non lasci trasparire nulla, ti limiti a dire alle due ragazzine di allungare il passo.
+[Dialog]
+[charslot(slot="l",name="avg_npc_895_1#1$1",focus="n")]
+[charslot(slot="r",name="avg_391_rosmon_1#1$1",focus="r")]
+[name="Rosmontis"]Dottore, hai scoperto qualcosa?
+[Dialog]
+[charslot(slot="l",focus="n")]
+[Decision(options="Potrebbero essere spie della Fondazione Maylander.;Potrebbero essere agenti dei militari.;Andiamo, su. Muelsyse ci aspetta.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[charslot(slot="l",name="avg_npc_895_1#2$1",focus="l")]
+[charslot(slot="r",name="avg_391_rosmon_1#1$1",focus="n")]
+[name="Ifrit"]Non preoccuparti, Dottore, ti proteggiamo noi.
+[Dialog]
+[charslot(slot="l",focus="n")]
+[Decision(options="Non dimenticate la missione di oggi…", values="1")]
+[Predicate(references="1")]
+[charslot(slot="l",name="avg_npc_895_1#7$1",focus="l")]
+[charslot(slot="r",name="avg_391_rosmon_1#1$1",focus="n")]
+[name="Ifrit"]Lo so, Dottore. Prima di uscire ce l'hai ripetuto non so quante volte.
+[charslot(slot="l",name="avg_npc_895_1#9$1",focus="l")]
+[name="Ifrit"]La Grande Ifrit, quando promette una cosa, la fa! Seguirò i tuoi ordini, garantito.
+[charslot(slot="r",name="avg_391_rosmon_1#1$1",focus="r")]
+[name="Rosmontis"]Dovremmo esserci.
+[Dialog]
+[delay(time=0.5)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Delay(time=1)]
+[Background(image="29_g9_headquarter",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[playsound(key="$d_gen_walk_n",volume=0.7)]
+[charslot(slot="m",name="avg_249_mlyss_1#1$1",duration=1.5)]
+[delay(time=2)]
+[name="Muelsyse"]Dr. {@nickname}, ci rivediamo.
+[name="Muelsyse"]E anche stavolta sono io che ti aspetto.
+[charslot(slot="m",focus="n")]
+[Dialog]
+[Decision(options="Non mi pare di essere in ritardo.;……;Ho perfino un minuto di anticipo.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[charslot(slot="m",name="avg_249_mlyss_1#10$1",focus="m")]
+[name="Muelsyse"]Eh, che ci vuoi fare, sono arrivata prima di te. Appena ho ricevuto il tuo messaggio ho cominciato a prepararmi.
+[charslot(slot="m",focus="n")]
+[Dialog]
+[Decision(options="Per forza, questa è la tua azienda…", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_249_mlyss_1#9$1",focus="m")]
+[playsound(key="$d_avg_paper2")]
+[name="Muelsyse"]Bene. Ecco quello che volevi… Le planimetrie del palazzo della Rhine Lab, e i pass per te e per le tue due piccole assistenti.
+[name="Muelsyse"]Ho sfruttato i miei agganci nella Sezione ecologia per farvi avere dei permessi temporanei: per tutta la giornata di oggi potrete girare liberamente quasi ovunque nel palazzo e consultare i dati che vi servono.
+[name="Muelsyse"]Ah, giusto: per facilitare il trasporto dei materiali da esperimento, sia i piani in superficie sia le strutture sotterranee sono pieni di intercapedini nascoste. Ti consiglio di mettere una persona a occuparsi solo del sottosuolo.
+[charslot(slot="m",focus="n")]
+[Dialog]
+[Decision(options="E tu?", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_249_mlyss_1#1$1",focus="m")]
+[name="Muelsyse"]Io devo accompagnare il signor vicepresidente nella visita alla Rhine Lab, ovvio.
+[name="Muelsyse"]Già manca Kristen, e i direttori delle dieci sezioni non ci sono nemmeno tutti. Se fossimo ancora di meno, sarebbe davvero troppo scortese.
+[charslot(slot="m",name="avg_249_mlyss_1#9$1",focus="m")]
+[name="Muelsyse"]Bene, Dottore, quando sarà finita ti ringrazierò come si deve, a tu per tu.
+[Dialog]
+[Effect(name="$e_muesys_hide",layer = 1)]
+[playsound(key="$d_avg_divebubble",volume=0.6)]
+[charslot(duration=1)]
+[delay(time=2.5)]
+[Decision(options="Possibile che mandi sempre un clone a fare le tue veci…;Ifrit, forse dovrai muoverti da sola.", values="1;2")]
+[Predicate(references="1;2")]
+[stopmusic(fadetime=2)]
+[delay(time=0.5)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Delay(time=1)]
+[Background(image="38_g2_colombiaoffice",screenadapt="coverall")]
+[playMusic(intro="$darkness01_intro",key="$darkness01_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[charslot(slot="m",name="avg_npc_893_1#9$1",duration=1)]
+[delay(time=2)]
+[name="Jara"]Bieber, ho letto la tua lettera di dimissioni. Come mai così all'improvviso?
+[charslot(slot="m",name="avg_npc_530_1#1$1")]
+[name="Ricercatore della Sezione energia"]…Mi dispiace molto, direttrice Jara.
+[name="Ricercatore della Sezione energia"]Sa, ieri ho scoperto una cosa.
+[charslot(slot="m",name="avg_npc_893_1#9$1")]
+[name="Jara"]Sentiamo.
+[charslot(slot="m",name="avg_npc_530_1#1$1")]
+[name="Ricercatore della Sezione energia"]Al piano della Sezione energia ci sono in tutto trentotto lampadari e ventuno bocchette di aerazione.
+[name="Ricercatore della Sezione energia"]E poi la moquette che abbiamo sotto i piedi: sembra tutta uguale, ma il numero dei riquadri e i motivi lungo i bordi cambiano un po'. In realtà ce ne sono tre modelli.
+[charslot(slot="m",name="avg_npc_893_1#11$1")]
+[name="Jara"]Bieber, e quando avresti deciso di metterti a fare l'arredatore d'interni? Non ne sapevo nulla.
+[charslot(slot="m",name="avg_npc_530_1#1$1")]
+[name="Ricercatore della Sezione energia"]Se tutti i progetti a cui lavora fossero diventati incerti, e se ogni giorno il suo unico compito fosse rileggere la relazione che ha già scritto il giorno prima, lo farebbe anche lei.
+[charslot(slot="m",name="avg_npc_893_1#6$1")]
+[name="Jara"]Sì, dev'essere stata dura: rassicurare i tuoi, e intanto fingere che tutto proceda come al solito.
+[charslot(slot="m",name="avg_npc_530_1#1$1")]
+[name="Ricercatore della Sezione energia"]A dire il vero, direttrice Jara, la fatica non mi spaventa.
+[name="Ricercatore della Sezione energia"]Le sezioni sono sempre state abbastanza indipendenti, e poi la ricerca va avanti per moduli. Anche se succede qualcosa alla Base 359, anche se Ferdinand se ne va di punto in bianco, tutti gli altri continuano a fare quello che devono fare.
+[name="Ricercatore della Sezione energia"]Però quelli che stanno sotto di me sanno poco, e credono che stavolta sia come tutte le altre… Un'azienda tecnologica, si sa, trova sempre il modo di gestire gli “incidenti di ricerca” che capitano un giorno sì e uno no.
+[name="Ricercatore della Sezione energia"]Ma io lo so che stavolta è diverso…
+[name="Ricercatore della Sezione energia"]La Direttrice generale è come svanita nel nulla, poi Ferdinand se n'è andato all'improvviso. Ultimamente ogni giornata è un supplizio. Nessuno è venuto alla Sezione energia per il passaggio di consegne, nessuno mi ha detto cosa è successo, né cosa dovrei fare.
+[name="Ricercatore della Sezione energia"]E oggi il vicepresidente viene in visita alla Rhine Lab. Quando entro in laboratorio e vedo tutti quegli sguardi pieni di aspettativa, mi si contorce lo stomaco.
+[charslot(slot="m",name="avg_npc_893_1#8$1")]
+[name="Jara"]E così hai contattato quella cacciatrice di teste della Volvort Kochinski… Si chiama Sonya, giusto?
+[charslot(slot="m",name="avg_npc_530_1#1$1")]
+[name="Ricercatore della Sezione energia"]Io… sì.
+[charslot(slot="m",name="avg_npc_893_1#1$1")]
+[name="Jara"]Non ti sto rimproverando, Bieber.
+[name="Jara"]Dalla tua posizione, alla Rhine Lab, vedi più cose di un dipendente comune, ma non il quadro completo. Al tuo posto sarei in ansia anch'io, è normalissimo.
+[name="Jara"]È anche colpa mia, non ci ho pensato abbastanza. Ti ho chiesto di tenere tranquilla la gente della Sezione energia, e non ho badato a come stavi tu.
+[charslot(slot="m",name="avg_npc_530_1#1$1")]
+[name="Ricercatore della Sezione energia"]Lei non c'entra, sono io che ho vacillato…
+[charslot(slot="m",name="avg_npc_893_1#2$1")]
+[name="Jara"]Bieber, secondo te perché il vicepresidente viene in visita alla Rhine Lab così all'improvviso?
+[charslot(slot="m",name="avg_npc_530_1#1$1")]
+[name="Ricercatore della Sezione energia"]Io… non lo so, ma appena arriva il vicepresidente, si accorgerà che qui dentro ormai siamo…
+[charslot(slot="m",name="avg_npc_893_1#9$1")]
+[name="Jara"]La conferenza stampa che il vicepresidente ha tenuto qualche giorno fa riguarda la Rhine Lab.
+[charslot(slot="m",name="avg_npc_530_1#1$1")]
+[name="Ricercatore della Sezione energia"]…Davvero?
+[charslot(slot="m",name="avg_npc_893_1#9$1")]
+[name="Jara"]Per il momento non posso dirti altro.
+[charslot(slot="m",name="avg_npc_893_1#1$1")]
+[name="Jara"]Facciamo così: ti concedo un mese di ferie pagate. Spero che ti basti per rimettere in ordine le idee e tornare al tuo posto.
+[name="Jara"]Certo, se a quel punto vorrai ancora dare le dimissioni, non ti tratterrò.
+[charslot(slot="m",name="avg_npc_530_1#1$1")]
+[name="Ricercatore della Sezione energia"]…
+[charslot(slot="m",name="avg_npc_893_1#1$1")]
+[name="Jara"]Dalla sua nascita a oggi, la Rhine Lab è arrivata ad avere dieci sezioni e a portare avanti insieme più di cento grandi progetti di ricerca. Di momenti anche più burrascosi di questo ne ha passati.
+[name="Jara"]Ma quando mai è crollata davvero?
+[name="Jara"]Ti chiedo solo di pensarci bene…
+[Dialog]
+[charslot]
+[charslot(slot="m",name="avg_npc_530_1#1$1")]
+[charslot(slot="m",posfrom = "0,0", posto = "-150,0",duration=1)]
+[playsound(key="$d_gen_walk_n",volume=0.7)]
+[delay(time=1.5)]
+[charslot(duration=0.5)]
+[playsound(key="$doorclosequite",volume=0.7)]
+[delay(time=1.5)]
+[charslot]
+[charslot(slot="m",name="avg_npc_893_1#1$1",duration=0.5)]
+[delay(time=0.5)]
+[playsound(key="$d_avg_telephonebusy")]
+[delay(time=2)]
+[name="Jara"]Sonya, ti ho disturbata un'altra volta.
+[name="Jara"]Sigh, quando gli animi sono agitati, ai dipendenti bisogna pur dare una valvola di sfogo.
+[name="Jara"]Bieber dovrebbe essere l'ultimo. Se si tranquillizza lui, per ora la Sezione energia non darà problemi.
+[name="Jara"]Sì, appena abbiamo tempo andiamo a mangiare insieme. Ringrazia Tin Man da parte mia.
+[Dialog]
+[playsound(key="$d_avg_telephone")]
+[delay(time=1)]
+[name="Jara"]Sigh…
+[Dialog]
+[charslot(slot = "m", focus = "n")]
+[playsound(key="$doorknockquite",volume=0.7)]
+[delay(time=1)]
+[charslot(slot = "m", focus = "m")]
+[name="Jara"]Avanti.
+[Dialog]
+[charslot]
+[playsound(key="$dooropenquite",volume=0.7)]
+[charslot(slot="m",name="avg_npc_892_1#1$1",duration=1)]
+[delay(time=2)]
+[name="Justin Jr."]Questo che numero era, questa settimana?
+[charslot(slot="m",name="avg_npc_893_1#9$1")]
+[name="Jara"]Non è cosa di cui tu debba preoccuparti.
+[charslot(slot="m",name="avg_npc_892_1#1$1")]
+[name="Justin Jr."]Se deve riassegnare questa gente, la prego, qualunque cosa ma non alla Sezione commerciale. Non so che farmene di mediocri che vanno dove tira il vento.
+[charslot(slot="m",name="avg_npc_893_1#9$1")]
+[name="Jara"]Loro, proprio come te, sono le pietre su cui poggia questa azienda, Justin.
+[name="Jara"]E poi sarò anche avanti con gli anni, ma non sono ancora così rimbambita da mandare un dottore di ricerca in dinamica dell'energia a fare il piazzista per te.
+[name="Jara"]…Il vicepresidente sta per arrivare. Non credo che tu abbia tempo di venire nel mio ufficio a fare dello spirito.
+[charslot(slot="m",name="avg_npc_892_1#1$1")]
+[name="Justin Jr."]Ahah, sono venuto solo ad avvisarla: oggi ho appuntamento con alcuni nuovi investitori, e ho anche parecchie riunioni importanti da remoto.
+[name="Justin Jr."]Il vicepresidente viene alla Rhine Lab per vedere la ricerca. Un amministrativo come me farebbe solo numero.
+[charslot(slot="m",name="avg_npc_893_1#9$1")]
+[name="Jara"]…
+[charslot(slot="m",name="avg_npc_892_1#1$1")]
+[name="Justin Jr."]Il giorno in cui ha annunciato la visita ufficiale, i telefoni della Sezione commerciale sono andati in tilt. Ho dovuto perfino far installare altre due linee dedicate in ufficio.
+[name="Justin Jr."]È un segnale luminoso. Gli ambienti finanziari di Trimounts…
+[charslot(slot="m",name="avg_npc_892_1#3$1")]
+[name="Justin Jr."]No, non solo Trimounts, e non solo la finanza. In tutta Columbia, chiunque abbia un minimo di fiuto per gli investimenti ha gli occhi puntati su di noi.
+[name="Justin Jr."]Quel Bieber di prima ha un bel pacchetto di opzioni, vero? Se vuole il mio parere, doveva accettargli le dimissioni. Quando le nostre azioni saranno alle stelle e lui verrà a supplicarci di riprenderlo, potrà anche tagliargli lo stipendio.
+[charslot(slot="m",name="avg_npc_893_1#7$1")]
+[name="Jara"]Justin, la Rhine Lab non è il giocattolo delle tue speculazioni.
+[charslot(slot="m",name="avg_npc_892_1#9$1")]
+[name="Justin Jr."]Così però mi ferisce.
+[name="Justin Jr."]Tra le persone che devo sentire oggi ci sono anche il sindaco Benjamin, il consigliere comunale Chris, lo sceriffo Phil, il tenente colonnello Colette, e perfino un giudice della Corte Suprema…
+[name="Justin Jr."]Se in questo periodo non avessi continuato a riempire di premure tutti questi amici, difficilmente Kristen avrebbe potuto giocare a nascondino con Blake così a lungo.
+[charslot(slot="m",name="avg_npc_893_1#2$1")]
+[name="Jara"]Hai mosso parecchie risorse…
+[charslot(slot="m",name="avg_npc_892_1#9$1")]
+[name="Justin Jr."]È il mio lavoro.
+[charslot(slot="m",name="avg_npc_892_1#8$1")]
+[name="Justin Jr."]Però ha detto una cosa sbagliata… Io non sono una delle pietre su cui poggia la Rhine Lab.
+[name="Justin Jr."]Una pietra, per quanto solida, può solo lastricare la strada su cui avanzano gli altri.
+[name="Justin Jr."]Io non provo per Kristen un affetto sincero come il suo. Sono stato io a scegliere lei, a scegliere la Rhine Lab.
+[name="Justin Jr."]E se la aiuto, è perché voglio tenere in mano il mio destino, e il destino di tutti.
+[charslot(slot="m",name="avg_npc_892_1#7$1")]
+[name="Justin Jr."]…Questo non è un gioco.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Delay(time=1)]
+[Background(image="29_g6_mainstreet",screenadapt="coverall")]
+[charslot(slot="l",name="avg_npc_897_1#1$1")]
+[charslot(slot="r",name="avg_npc_523_1#1$1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[playsound(key="$d_avg_ringoff")]
+[delay(time=1)]
+[charslot(slot="l",name="avg_npc_897_1#1$1",focus="l")]
+[name="Jackson"]Notizie dalla Fondazione Maylander?
+[charslot(slot="r",name="avg_npc_523_1#1$1",focus="r")]
+[name="Segretario del vicepresidente"]Sì, signor vicepresidente. Hanno finito di predisporre la sorveglianza negli isolati qui intorno: garantiranno la sua sicurezza.
+[charslot(slot="l",name="avg_npc_897_1#1$1",focus="l")]
+[name="Jackson"]Mm. Quanto manca?
+[charslot(slot="r",name="avg_npc_523_1#1$1",focus="r")]
+[name="Segretario del vicepresidente"]Ancora due incroci, e il corteo arriverà alla sede centrale della Rhine Lab.
+[name="Segretario del vicepresidente"]Se è preoccupato, la visita di oggi si può benissimo annullare.
+[charslot(slot="l",name="avg_npc_897_1#5$1",focus="l")]
+[name="Jackson"]Se non possiamo fidarci nemmeno della Fondazione Maylander, non è detto che annullare la visita basti a salvarmi.
+[charslot(slot="l",name="avg_npc_897_1#1$1",focus="l")]
+[name="Jackson"]Non posso mica fare come da ragazzo, quando avevo paura degli esami e marinavo la scuola per andare a vedere le piattaforme minerarie mobili inseguire il tramonto…
+[name="Jackson"]Può permettersi certi capricci, il vicepresidente di Columbia?
+[charslot(slot="r",name="avg_npc_523_1#1$1",focus="r")]
+[name="Segretario del vicepresidente"]Allora ne approfitti per riposare un momento. Oggi… non credo che ne avrà più occasione.
+[charslot(slot="l",name="avg_npc_897_1#1$1",focus="l")]
+[name="Jackson"]Ti ricordi come ho descritto Trimounts ieri sera alla cena?
+[charslot(slot="r",name="avg_npc_523_1#1$1",focus="r")]
+[name="Segretario del vicepresidente"]“La stella nascente di Columbia”. Ha detto che ama questa giovane città, così come ama questo giovane Paese.
+[charslot(slot="l",name="avg_npc_897_1#2$1",focus="l")]
+[name="Jackson"]Oh, in realtà questo posto non mi piace per niente.
+[name="Jackson"]Qui non ci sono bestie da soma, non c'è polvere che si alza, non ci sono duelli per qualche motivo “stupido”, non c'è lo spirito dei pionieri.
+[name="Jackson"]Ci sono solo impiegati col sacchetto del caffè in mano, grattacieli che fanno a fette il cielo, e… (Annusa) un'aria così pulita da mettere angoscia.
+[charslot(slot="r",name="avg_npc_523_1#1$1",focus="r")]
+[name="Segretario del vicepresidente"]Ho sentito che il circuito di ricircolo interno di Trimounts impiega…
+[charslot(slot="l",name="avg_npc_897_1#7$1",focus="l")]
+[name="Jackson"]Oh, Pavard, non spiegarmi come funziona. Di illustrazioni del genere ne dovrò sentire già abbastanza tra poco.
+[charslot(slot="r",name="avg_npc_523_1#1$1",focus="r")]
+[name="Segretario del vicepresidente"]Quindi in realtà non le piace avere a che fare con gli scienziati?
+[charslot(slot="l",name="avg_npc_897_1#7$1",focus="l")]
+[name="Jackson"]Non direi così.
+[name="Jackson"]Sono persone semplici. Ti illustrano senza prendere fiato i loro prodotti, i loro progetti, i loro ideali. Certe cose sembrano esagerate o folli, ma il più delle volte non ci capisco granché…
+[name="Jackson"]Posso pensare ad altro: basta che alla fine gli stringa la mano e gli dica che hanno il mio sostegno.
+[name="Jackson"]In confronto ai rapporti con quei vecchiacci di Max D.C., è un lavoro piuttosto leggero.
+[charslot(slot="r",name="avg_npc_523_1#1$1",focus="r")]
+[name="Segretario del vicepresidente"]Lei rappresenta questo Paese. Al popolo fa piacere vedere che Columbia sostiene la scienza: aiuta a preservare la sua immagine politica, e torna utile per le prossime elezioni.
+[charslot(slot="l",name="avg_npc_897_1#5$1",focus="l")]
+[name="Jackson"]Le elezioni per la vicepresidenza, il più grande evento della politica di Columbia… Eppure mi chiedo se non farei meglio a non spenderci troppe energie.
+[charslot(slot="r",name="avg_npc_523_1#1$1",focus="r")]
+[name="Segretario del vicepresidente"]In questi anni ha ottenuto risultati notevoli, e nei sondaggi il suo consenso non è affatto basso…
+[name="Segretario del vicepresidente"]Alcuni deputati che la sostengono sono già stati in contatto con quel direttore Vulpo della Rhine Lab che sa tenersi buoni tutti. Non è facile ottenere l'appoggio di queste aziende tecnologiche: ha già accumulato qualche vantaggio.
+[charslot(slot="l",name="avg_npc_897_1#2$1",focus="l")]
+[name="Jackson"]No, intendo in confronto a Mark Max, il signor Presidente, l'uomo di cui Columbia avrà sempre bisogno per farsi guidare verso il giusto futuro.
+[name="Jackson"]Un'elezione alla vicepresidenza seguita da tutto il Paese… per come la vedo io, c'è solo da vergognarsi.
+[stopmusic(fadetime=2)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Delay(time=1)]
+[Background(image="29_g11_monitoringroom",screenadapt="coverall")]
+[playMusic(intro="$suspenseful_intro",key="$suspenseful_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[charslot(slot="m",name="avg_npc_899_1#1$1",duration=1)]
+[delay(time=2)]
+[name="Blake"]Questo schermo che zona inquadra?
+[charslot(slot="m",name="avg_npc_901_1#1$1")]
+[name="Soldato columbiano"]…Il passaggio merci d'emergenza sul retro della Rhine Lab.
+[charslot(slot="m",name="avg_npc_899_1#1$1")]
+[name="Blake"]Gira la telecamera un po' a sinistra, e ingrandisci ancora… Mm, così non ci sono più angoli morti.
+[charslot(duration=0.5)]
+[playsound(key="$keyboard")]
+Il soldato esegue in fretta. È un po' nervoso: fin dall'inizio il colonnello gli è rimasto alle spalle, con la fronte aggrottata.
+Con il palazzo della Rhine Lab al centro, cinque isolati tutt'intorno sono già sotto sorveglianza.
+Su molti schermi si vede un brulicare di teste: il governo ha vietato il transito nei tratti più importanti, ma tutt'intorno la folla sembra ancora fitta.
+Certo, dove c'è tanta gente c'è anche tanta confusione, e questo facilita la loro operazione.
+Il soldato passa in rassegna i monitor uno a uno, senza osare nemmeno battere ciglio.
+[charslot(slot="m",name="avg_npc_899_1#1$1")]
+[name="Blake"]Com'è la situazione sul posto?
+[charslot(slot="m",name="avg_npc_901_1#1$1")]
+[name="Soldato columbiano"]Tutte le unità infiltrate e quelle di supporto sono in posizione.
+[charslot(slot="m",name="avg_npc_899_1#1$1")]
+[name="Blake"]Mm, molto bene.
+[name="Blake"]Dov'è Ferdinand?
+[charslot(slot="m",name="avg_npc_901_1#1$1")]
+[name="Soldato columbiano"]È al telefono.
+[charslot(slot="m",name="avg_npc_899_1#6$1")]
+[name="Blake"]Al telefono?
+[charslot(slot="m",name="avg_npc_901_1#1$1")]
+[name="Soldato columbiano"]Sì. Devo farlo venire qui?
+[charslot(slot="m",name="avg_npc_899_1#1$1")]
+[name="Blake"]Lascia stare, non serve avvisarlo.
+[name="Blake"]E quei suoi cari colleghi della Sezione difesa di cui ci aveva parlato?
+[charslot(slot="m",name="avg_npc_901_1#1$1")]
+[name="Soldato columbiano"]Li abbiamo già “presi in consegna”.
+[charslot(slot="m",name="avg_npc_899_1#5$1")]
+[name="Blake"]Molto bene.
+[charslot(slot = "m", focus = "n")]
+Una piccola ombra attraversa veloce lo schermo in basso a sinistra, poi la stessa immagine compare su altri monitor: è una bandiera di Columbia, piantata sul muso di un'auto…
+E poi alcuni veicoli neri tutti uguali, che procedono in ordine perfetto, a distanza costante l'uno dall'altro.
+[Dialog]
+[charslot(slot="m",name="avg_npc_899_1#1$1")]
+[playsound(key="$d_gen_transmissionget")]
+[delay(time=1)]
+[charslot(slot="m",name="avg_npc_899_1#7$1")]
+[name="Blake"]Si comincia.
+[charslot(slot="m",name="avg_npc_901_1#1$1")]
+[name="Soldato columbiano"]Attenzione, il corteo del vicepresidente è in vista. Inizio operazione.
+[charslot(slot="m",name="avg_npc_899_1#5$1")]
+[name="Blake"]Jackson, ti auguro fin d'ora una piacevole visita.
+[stopmusic(fadetime=2)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Delay(time=1)]
+[playsound(key="$d_avg_crwddiscuss_outside", loop=true, channel="bgs",volume=0)]
+[Background(image="29_g9_headquarter",screenadapt="coverall")]
+[playMusic(key="$formal_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=false)]
+[SoundVolume(volume=0.4, channel="bgs",fadetime=2)]
+[delay(time=1)]
+[playsound(key="$d_avg_cardoorc")]
+[delay(time=1)]
+[playsound(key="$d_gen_walk_n")]
+[charslot(slot="r",name="avg_npc_897_1#1$1",duration=1)]
+[delay(time=2)]
+[charslot(slot="l",name="avg_npc_524_1#1$1",duration=0.5)]
+[delay(time=0.5)]
+[playsound(key="$skill_flash",volume=0.3,channel="x")]
+[playsound(key="$skill_flash",volume=0.3,channel="y",delay=0.15)]
+[charslot(slot="l",focus="l")]
+[name="Giornalista"]Signor vicepresidente, secondo alcune voci l'esplosione avvenuta nei giorni scorsi allo stabilimento della Triton, nel distretto 13, sarebbe collegata alla Rhine Lab…
+[name="Giornalista"]La questione sta montando nell'opinione pubblica. La sua scelta di visitare la Rhine Lab proprio adesso è una smentita a queste ipotesi?
+[Dialog]
+[charslot(slot="l",focus="a")]
+[charslot(slot="m",name="avg_npc_523_1#1$1",posfrom = "-600,0", posto = "-500,0",duration=0.6)]
+[delay(time=1)]
+[charslot(slot="l",focus="m")]
+[name="Giornalista?"]Permesso, scusate.
+[charslot(slot="l",focus="l")]
+[name="Giornalista"]Il distretto 13 è ancora sotto controllo temporaneo. Lei era al corrente in anticipo dell'intervento dei militari? Lo ha autorizzato lei? E quanto ci vorrà ancora prima che le restrizioni vengano revocate?
+[name="Giornalista"]La Direttrice generale della Rhine Lab, Kristen, oggi sarà presente ad accoglierla?
+[Dialog]
+[charslot(slot="l",focus="m")]
+[charslot(slot = "m",posfrom = "-500,0", posto = "-450,0",duration = 0.5)]
+[delay(time=0.5)]
+[charslot(slot="l",focus="m")]
+[name="Giornalista?"]Permesso… Signor vicepresidente, riguardo ai suoi prossimi impegni a Trimounts…
+[Dialog]
+[charslot(slot="r",focus="r")]
+[name="Jackson"]…
+[Dialog]
+[charslot(duration=0.7)]
+[delay(time=1)]
+[charslot(slot="r",name="avg_npc_529_1#1$1",duration=0.5,posfrom = "-150,0", posto = "-200,0")]
+[delay(time=1)]
+[name="Dipendente della Rhine Lab"]Signori, un po' di pazienza, per favore.
+[Dialog]
+[StopSound(channel="bgs", fadetime=1)]
+[delay(time=1)]
+[name="Dipendente della Rhine Lab"]Al termine della visita, il signor vicepresidente dedicherà del tempo alle vostre domande.
+[name="Dipendente della Rhine Lab"]La Rhine Lab ha allestito uno spazio apposito come area stampa provvisoria. Vi prego di seguirmi e di non intralciare il lavoro del personale. Grazie della collaborazione.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[charslot]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[playsound(key="$d_gen_walk_n",volume=0.6)]
+[charslot(slot="m",name="avg_npc_523_1#1$1",duration=0.5)]
+[delay(time=1)]
+[name="Giornalista?"]…Non c'è nessuno?
+[Dialog]
+[delay(time=0.5)]
+[name="Giornalista?"]Maledizione!
+[Dialog]
+[CameraShake(duration=0.3, xstrength=20, ystrength=15, vibrato=20, randomness=90, fadeout=true, block=false)]
+[charslot(slot="l",name="avg_npc_530_1#1$1",duration=0.3,posfrom = "-100,0", posto = "0,0")]
+[charslot(slot="r",name="avg_npc_530_1#1$1",duration=0.3,posfrom = "100,0", posto = "0,0")]
+[delay(time=0.3)]
+[charslot(slot="m",action="shake", power=15, times=20,duration=0.5)]
+[playsound(key="$d_avg_clothmovement")]
+[delay(time=0.6)]
+[CameraShake(duration=0.5, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[charslot(slot="l",duration=0.5,posfrom = "0,0", posto = "0,-100")]
+[charslot(slot="m",duration=0.5,posfrom = "0,0", posto = "0,-100")]
+[charslot(slot="r",duration=0.5,posfrom = "0,0", posto = "0,-100")]
+[delay(time=0.3)]
+[charslot(duration=0.5)]
+[playsound(key="$bodyfalldown1")]
+[delay(time=1)]
+[charslot]
+[name="Impiegato della Rhine Lab?"]Tappategli la bocca.
+[name="Giornalista?"]Mmh—
+[name="Impiegato della Rhine Lab?"]Nascondere le armi nell'attrezzatura audio, complimenti. Portatelo via e perquisitelo, controllate che non abbia altre armi addosso.
+[name="Impiegato della Rhine Lab?"]Il tesserino non è in regola… Trovate il modo di ricontrollare quelli di tutti i giornalisti nell'area stampa. Senza dare nell'occhio.
+[Dialog]
+[delay(time=1)]
+[charslot(slot="m",name="avg_npc_530_1#1$1",duration=0.5)]
+[delay(time=1)]
+[playsound(key="$transmission")]
+[delay(time=0.5)]
+[name="Impiegato della Rhine Lab?"]Qui ho risolto, senza fare rumore.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[charslot]
+[charslot(slot="m",name="avg_npc_901_1#1$1")]
+[Background(image="38_g13_trimountlivingroom",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[name="Cecchino"]A1, A2, A3, segnale perso…
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Cecchino"]Conoscono tutte le nostre postazioni?!
+[Dialog]
+[playsound(key="$d_gen_transmissionget")]
+[delay(time=0.5)]
+[name="Cecchino"]Base, rispondete. Base, rispondete. Dobbiamo procedere con il piano di tiro? In attesa di istruzioni—
+[Dialog]
+[charslot(slot="r",name="avg_npc_534_1#1$1",posfrom = "200,0", posto = "-50,0",duration=0.4)]
+[delay(time=0.2)]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[playsound(key="$knifegore")]
+[delay(time=0.3)]
+[charslot(slot="r",posfrom = "-50,0", posto = "0,0",duration=0.5)]
+[delay(time=0.7)]
+[charslot(slot="m",afrom = 1, ato = 0,posfrom = "0,0", posto = "0,-80",duration = 0.4)]
+[delay(time=0.4)]
+[CameraShake(duration=0.3, xstrength=20, ystrength=20, vibrato=10, randomness=90, fadeout=true, block=false)]
+[playsound(key="$bodyfalldown3")]
+[charslot(slot="r",focus="n")]
+[name="Cecchino"]Ngh…
+[Dialog]
+[charslot(slot="r",focus="r")]
+[playsound(key="$d_avg_clothmovement")]
+[charslot(slot="r",posfrom = "0,0", posto = "0,-50",duration=0.5)]
+[delay(time=1)]
+[charslot(slot="r",posfrom = "0,-50", posto = "0,0",duration=0.5)]
+[delay(time=1)]
+[name="Cittadino?"]E questa è la nona.
+[name="Cittadino?"]C'è da dire che chi ha sempre a che fare con i terroristi sa anche come si organizza un attentato.
+[Dialog]
+[playsound(key="$d_gen_transmissionget")]
+[CharacterCutin(widgetID="1", name="avg_npc_900_1#1$1", style="cutin", fadestyle= "horiz_expand_center", fadetime=0.5, offsetx=-200, width=200, block=true)]
+[delay(time=1)]
+[charslot(slot="r",focus="n")]
+[name="Tin Man"]Rapporto.
+[charslot(slot="r",focus="r")]
+[name="Cittadino?"]Tutti i punti sopraelevati a portata di tiro intorno alla Rhine Lab sono stati ripuliti.
+[name="Cittadino?"]Il nemico aveva predisposto nove postazioni di tiro in tutto. Sul posto abbiamo trovato undici sicari, travestiti da lavoratori di vario genere. Sono stati tutti neutralizzati.
+[charslot(slot="r",focus="n")]
+[name="Tin Man"]Continuate a perlustrare i dintorni della Rhine Lab: strade, veicoli, passanti… Non lasciatevi scappare niente di sospetto.
+[charslot(slot="r",focus="r")]
+[name="Cittadino?"]Ricevuto.
+[name="Cittadino?"]Il vicepresidente è entrato nel palazzo della Rhine Lab. All'interno non possiamo schierare direttamente i nostri uomini: se ne occupa lei di persona?
+[charslot(slot="r",focus="n")]
+[name="Tin Man"]…No.
+[name="Tin Man"]Ho ricevuto un messaggio da una collega. Prima devo passare da un'altra parte.
+[name="Tin Man"]Condividete con Dr. {@nickname} di Rhodes Island le informazioni che ottenete e, se necessario, seguite i suoi ordini.
+[charslot(slot="r",focus="r")]
+[name="Cittadino?"]Ho capito.
+[stopmusic(fadetime=2)]
+[CharacterCutin(widgetID="1", fadetime=0.5,block=false)]
+[playsound(key="$d_gen_transmissionget")]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[charslot(slot="m",name="avg_npc_526_1#1$1")]
+[playMusic(intro="$escape_intro",key="$escape_loop", volume=0.6)]
+[Background(image="38_g3_rhinelab_corridor",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[playsound(key="$d_avg_mechadown")]
+[CameraShake(duration=1, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[charslot(slot = "m",posfrom = "0,0", posto = "0,-150",afrom = 1, ato = 0,duration = 1.5)]
+[delay(time=2)]
+[charslot]
+[charslot(slot="m",name="avg_391_rosmon_1#6$2",duration=0.5)]
+[delay(time=1)]
+[name="Rosmontis"]E sono sette.
+[Dialog]
+[charslot(slot="m",focus="n")]
+[Decision(options="Rosmontis, stai bene?", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",focus="m")]
+[charslot(slot="m",name="avg_391_rosmon_1#1$2")]
+[name="Rosmontis"]Sono solo armature potenziate di serie, Dottore…
+[name="Rosmontis"]Non mi serve usare troppa forza… Non preoccuparti troppo.
+[dialog]
+[playsound(key="$d_avg_scan")]
+[delay(time=2)]
+[name="Rosmontis"]…
+[name="Rosmontis"]Dottore, i numeri di serie corrispondono a quelli delle armature potenziate autonome sparite dalla Sezione difesa, ma la quantità non torna: ne mancano ancora cinque.
+[name="Rosmontis"]Continuiamo a cercare, Dottore? Dobbiamo eliminarle tutte prima che escano dal passaggio segreto, vero?
+[name="Rosmontis"]Se… se comparissero davvero davanti a tutti… anche senza riuscire a ferire il vicepresidente, scatenerebbero comunque un bel caos.
+[Dialog]
+[charslot(slot="m",focus="n")]
+[Decision(options="Ottimo lavoro, Rosmontis.", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",focus="m")]
+[name="Rosmontis"]Dottore, come ti è venuto in mente di usare i permessi di Muelsyse per controllare prima di tutto il registro di carico e scarico dell'equipaggiamento della Sezione difesa?
+[Dialog]
+[charslot(slot="m",focus="n")]
+[Decision(options="Andando per tentativi? Non mi aspettavo di beccare subito la risposta giusta.;Un sicario non si travestirebbe certo da ricercatore per gettare del solvente corrosivo addosso al vicepresidente.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot="m",name="avg_391_rosmon_1#9$2")]
+[name="Rosmontis"]Mm. Ho capito.
+[Dialog]
+[charslot(slot="m",focus="n")]
+[Decision(options="C'è qualcosa di strano. Queste armature potenziate autonome si muovono con molta prudenza.", values="1")]
+[Predicate(references="1")]
+[Decision(options="Più che i preparativi di un attentato, sembrano…", values="1")]
+[Predicate(references="1")]
+[playsound(key="$d_gen_walk_n")]
+[delay(time=2)]
+[charslot(slot="m",focus="m")]
+[charslot(slot="m",name="avg_391_rosmon_1#6$2")]
+[name="Rosmontis"]Dottore, si muove qualcosa.
+[Dialog]
+[charslot(slot="m",focus="n")]
+[Decision(options="È un'armatura potenziata?", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_391_rosmon_1#7$2")]
+[name="Rosmontis"]No. A quest'ora, qualcuno che passa dal passaggio segreto…
+[Dialog]
+[charslot]
+[MusicVolume(volume=0, fadetime=1)]
+[playsound(key="$b_char_defboost")]
+[CameraShake(duration=1, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.8, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[Blocker(a=0.8, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Decision(options="Rosmontis, ferma.", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_391_rosmon_1#4$2")]
+[name="Rosmontis"]…
+[Dialog]
+[charslot]
+[MusicVolume(volume=0.6, fadetime=2)]
+[charslot(slot="m",name="avg_npc_896_1#3$1",duration=1)]
+[delay(time=2)]
+[name="Saria"]…
+[charslot(slot="m",name="avg_npc_896_1#1$1")]
+[name="Saria"]Dottore, operatrice Rosmontis… Che cosa fate qui?
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[charslot(slot="m",name="avg_npc_896_1#5$1")]
+[name="Saria"]Capisco… Scusa, Dottore: sono rientrata di nascosto alla Rhine Lab per recuperare dei documenti per Kal'tsit, quindi per ora ho schermato il segnale di comunicazione.
+[charslot(slot="m",name="avg_npc_896_1#1$1")]
+[name="Saria"]Quanto a Kal'tsit, nemmeno io so dove sia andata.
+[charslot(slot="m",name="avg_391_rosmon_1#1$2")]
+[name="Rosmontis"]Le armature potenziate autonome che mancano…
+[charslot(slot="m",name="avg_npc_896_1#1$1")]
+[name="Saria"]Me n'ero accorta prima di incontrarvi: le ho seguite e ne ho eliminate cinque. Le armature sparite dalla Sezione difesa sono dodici in tutto, quindi il conto torna.
+[name="Saria"]Per questo sono andata a cercare una persona.
+[Dialog]
+[charslot]
+[playsound(key="$d_gen_walk_n")]
+[charslot(slot="m",name="avg_npc_528_1#1$1",duration=1)]
+[delay(time=2)]
+[charslot]
+[charslot(slot="l",name="avg_npc_896_1#1$1")]
+[charslot(slot="r",name="avg_npc_528_1#1$1",focus="n")]
+[name="Saria"]Immagino che tu non voglia provare un'altra volta la sensazione di essere tirato fuori a forza da un'armatura potenziata, Reggie.
+[charslot(slot="r",focus="r")]
+[name="Membro della Sezione difesa"]…
+[charslot(slot="r",focus="l")]
+[name="Saria"]Dimmi, che ordini ti ha dato Ferdinand, esattamente?
+[charslot(slot="r",focus="r")]
+[name="Membro della Sezione difesa"]…Mi ha solo chiesto il favore di prestargli qualche armatura potenziata autonoma.
+[charslot(slot="r",focus="l")]
+[name="Saria"]Delle parole di Ferdinand non ci si può fidare.
+[charslot(slot="r",focus="r")]
+[name="Membro della Sezione difesa"]…E delle sue?
+[name="Membro della Sezione difesa"]Come faccio a fidarmi di lei, che ha ignorato una volta dopo l'altra le regole che lei stessa aveva stabilito, che entra ed esce dalla Rhine Lab come le pare, che ha abbandonato ogni responsabilità?
+[name="Membro della Sezione difesa"]Negli anni in cui lei non c'era, è stato lui a prendersi carico della Sezione difesa. È lui che ci ha pagato lo stipendio.
+[name="Membro della Sezione difesa"]E si ricorda come si chiama ognuno di noi, che cosa ci piace fare. Ci fa anche dei regali.
+[name="Membro della Sezione difesa"]Ferdinand forse è davvero un bastardo.
+[name="Membro della Sezione difesa"]Ma, direttrice Saria, c'è una cosa che deve sapere—
+[name="Membro della Sezione difesa"]È grazie a lui se potevamo pagarci il pranzo.
+[charslot(slot="r",focus="l")]
+[name="Saria"]In questo momento il vicepresidente è ancora dentro la Rhine Lab. Dovresti sapere quali sarebbero le conseguenze, se qualcosa andasse storto.
+[name="Saria"]Dobbiamo controllare tutto quello su cui Ferdinand può aver messo le mani alla Rhine Lab.
+[charslot(slot="r",focus="r")]
+[name="Membro della Sezione difesa"]Ci sono solo quelle dieci armature potenziate autonome, glielo garantisco.
+[Dialog]
+[charslot]
+[Decision(options="Dieci?", values="1")]
+[Predicate(references="1")]
+[charslot(slot="m",name="avg_391_rosmon_1#10$2")]
+[name="Rosmontis"]Io ne ho stritolate sette, la signora Saria ne ha distrutte cinque…
+[charslot]
+[charslot(slot="l",name="avg_npc_896_1#1$1",focus="n")]
+[charslot(slot="r",name="avg_npc_528_1#1$1",focus="r")]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Membro della Sezione difesa"]Non è possibile!
+[name="Membro della Sezione difesa"]Ferdinand me ne ha chieste in prestito soltanto dieci, e ho controllato di persona gli ordini che inseriva!
+[Dialog]
+[charslot(slot="r",focus="n")]
+[Decision(options="Saria, secondo te che tipo di uomo è Ferdinand?", values="1")]
+[Predicate(references="1")]
+[charslot(slot="l",name="avg_npc_896_1#5$1",focus="l")]
+[name="Saria"]Un presuntuoso che si crede superiore a tutti.
+[name="Saria"]Però devo ammettere che in una cosa, e solo in quella, vale più degli altri come lui—
+[charslot(slot="l",name="avg_npc_896_1#1$1",focus="l")]
+[name="Saria"]Gli altri sanno solo fare promesse campate in aria. Lui le sue promesse campate in aria le mantiene.
+[Dialog]
+[charslot(slot="r",focus="n")]
+[Decision(options="Se non mi sbaglio, almeno…", values="1")]
+[Predicate(references="1")]
+[Decision(options="Quelle dieci armature non erano qui per assassinare il vicepresidente.", values="1")]
+[Predicate(references="1")]
+[charslot(slot="l",name="avg_npc_896_1#3$1",focus="l")]
+[name="Saria"]Che cosa hai detto?
+[Dialog]
+[charslot(slot="r",focus="n")]
+[Decision(options="Quanto alle due in più…;A quanto pare, anche lui e i militari si guardano l'uno dagli altri.;Ferdinand non vuole che il vicepresidente venga assassinato alla Rhine Lab.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[delay(time=0.5)]
+[Dialog]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=3, block=true)]
+[Image]
+[stopmusic(fadetime=2)]
+[charslot]
+[Image]

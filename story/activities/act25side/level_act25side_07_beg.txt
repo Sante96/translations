@@ -1,0 +1,618 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 
+[stopmusic]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=1)]
+[charslot]
+[delay(time=1)]
+21 novembre 1099
+7:11 P.M. Tre minuti dopo il decollo del generatore di focalizzazione
+[dialog]
+[Background(image="38_g12_trimountrestarea",screenadapt="coverall")]
+[Delay(time=1)]
+[playMusic(intro="$Tremont_intro",key="$Tremont_loop", volume=0)]
+[musicvolume(volume=0.6, fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot(slot = "m", name = "avg_npc_223", duration=1, isblock=true)]
+[name="Ricercatore"]Mmh… ngh…
+[name="Ricercatore"]Brr, che freddo. Hanno spento di nuovo il riscaldamento.
+[name="Ricercatore"]Quante volte devo reclamare prima che si rendano conto che c'è gente che la notte fa gli straordinari in laboratorio…
+[dialog]
+[PlaySound(key="$d_avg_telephonering", volume=0.6, loop=true, channel="a")]
+[delay(time=2)]
+[playsound(key="$d_avg_telephone")]
+[StopSound(channel="a", fadetime=0.5)]
+[delay(time=1)]
+[name="Ricercatore"]Pronto, amore, come mai mi chiami?
+[name="Ricercatore"]Aspetta un momento… Esco e ne parliamo fuori.
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="29_g7_mainstreet_n",screenadapt="coverall",xScale=1.3,yScale=1.3,y=80)]
+[PlaySound(key="$d_avg_snowstormflp", volume=1, loop=true, channel="a")]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[name="Ricercatore"]Che giorno è oggi?
+[name="Ricercatore"]Mmh… Mancano nove giorni alla scadenza del progetto, e siamo messi malissimo.
+[name="Ricercatore"]Nemmeno oggi torno a casa.
+[dialog]
+[delay(time=1)]
+[name="Ricercatore"]L'anniversario di matrimonio? …Tsk.
+[name="Ricercatore"]Scusami, in questi giorni sono preso fino al collo… Lo so, amore, è da tanto che non vedevi l'ora di andare in quel ristorante… Lo so, lo so, perdonami.
+[name="Ricercatore"]Di recente il vicepresidente è andato in visita ufficiale alla Rhine Lab, e per questo quei cretini pelati del consiglio d'amministrazione stanno impazzendo.
+[name="Ricercatore"]Hanno ordinato a tutti i gruppi di progetto di tirare fuori subito dei risultati intermedi, altrimenti ci cacciano a calci.
+[name="Ricercatore"]…Non sto cercando scuse, amore, qui c'è di mezzo… Ascoltami, oggi non posso proprio. Ti prometto che poi trovo il modo di farmi perdonare.
+[name="Ricercatore"]Pronto? Amore, pronto?
+[dialog]
+[PlaySound(key="$d_avg_phonestop", volume=1)]
+[delay(time=2)]
+[name="Ricercatore"]…Maledizione.
+[name="Ricercatore"]…Se solo succedesse qualcosa.
+[name="Ricercatore"]Un'esplosione negli uffici, una banda che assalta una banca, i cingoli di Trimounts che si spezzano da un lato all'improvviso.
+[name="Ricercatore"]Qualsiasi cosa.
+[dialog]
+[charslot(slot = "m", focus = "n")]
+La notte si fa sempre più densa. Le luci degli uffici resteranno accese fino al mattino, e l'ombra avvolge il povero ricercatore.
+Ha un brivido: tra qualche settimana dovrebbe nevicare. All'improvviso qualcuno lo urta.
+[dialog]
+[charslot(slot = "m", name = "avg_npc_223")]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[delay(time=0.5)]
+[charslot(slot = "m", action="jump", posto="20,0", power=10, times=1, duration=0.5)]
+[playsound(key="$bodyfalldown3")]
+[delay(time=1.5)]
+[name="Ricercatore"]E va bene, non succede niente.
+[dialog]
+[charslot(duration=0.5)]
+[stopmusic(fadetime=3)]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+Alla fine si muove e si avvia verso il palazzo, soffocando la voglia di restare fuori ancora un po'. Ma proprio in quel momento, da lontano, arriva un ronzio fastidioso.
+[PlaySound(key="$d_avg_airdefensealert", volume=1, loop=true, channel="b")]
+L'allarme Catastrofe scatta senza alcun preavviso. Per le strade riecheggiano gli altoparlanti che ordinano di mettersi al riparo, e il ricercatore, d'istinto, fa per affrettare il passo.
+Ma di colpo si accorge che la gente intorno a lui si sta fermando, e che tutti, come d'accordo, guardano il cielo.
+Perplesso, alza la testa ancora una volta.
+[dialog]
+[backgroundtween(yFrom=80,  yTo=-80, duration=2, block=false)]
+[delay(time=1.5)]
+[Image(image="38_i10", fadetime=1, screenadapt="coverall", xScale=1.1, yScale=1.1)]
+[ImageTween(xScaleFrom=1.05, yScaleFrom=1.05, xScaleTo=1, yScaleTo=1, duration=10, block=false)]
+[delay(time=1)]
+[background]
+[charslot(slot = "m", name = "avg_npc_223")]
+[name="Ricercatore"]…Che cos'è… quello?
+[charslot]
+[StopSound(channel="a", fadetime=1)]
+[PlaySound(key="$d_avg_airshiptakeoff", volume=0, loop=true, channel="c")]
+[SoundVolume(volume=1, channel="c",fadetime=2)]
+Un'immensa struttura ad anello, che ruota lentamente, emerge da dietro i palazzi.
+Nel buio, man mano che si dispiegano dei congegni meccanici, i neon della città riflessi sulla sua superficie mutano, e lo splendore del metallo è così forte che non si riesce a tenere gli occhi aperti.
+È così grandiosa, così elegante, che dovrebbe esistere soltanto nel più splendido dei sogni. Attraversa gli strati di nubi, e, incredibile a dirsi… sta ancora salendo.
+[SoundVolume(volume=0, channel="c",fadetime=5)]
+[name="Ricercatore"]Un… anello?
+[dialog]
+[StopSound(channel="a", fadetime=2)]
+[StopSound(channel="b", fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[image]
+7:13 P.M. Generatore di focalizzazione in volo
+[dialog]
+[Background(image="38_g1_rhinemeetingroom",screenadapt="coverall")]
+[Delay(time=1)]
+[playMusic(intro="$m_dia_street_intro", key="$m_dia_street_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot(slot = "r", name = "avg_npc_524_1$1", focus="none")]
+[charslot(slot = "l", name = "avg_npc_892_1#1$1", focus="l")]
+[name="Justin Jr."]Mi interessa. Certo che mi interessa.
+[charslot(slot = "r", name = "avg_npc_524_1$1", focus="r")]
+[name="Imprenditrice nervosa"]Davvero? Che bello! Se il nostro progetto potesse ottenere il finanziamento della Rhine…
+[charslot(slot = "l", name = "avg_npc_892_1#1$1", focus="l")]
+[name="Justin Jr."]Si accomodi, signora. Gradisce qualcosa da bere?
+[charslot(slot = "r", name = "avg_npc_524_1$1", focus="r")]
+[name="Imprenditrice nervosa"]Ah… Un bicchiere d'acqua andrà benissimo, signor Justin.
+[charslot(slot = "l", name = "avg_npc_892_1#1$1", focus="l")]
+[name="Justin Jr."]Non faccia complimenti, può chiamarmi Justin Jr.
+[charslot(slot = "l", name = "avg_npc_892_1#1$1", focus="l")]
+[name="Justin Jr."]Un po' di vino? L'Impero di Gaul è finito in cenere con la guerra, ma, grazie ai generali che la combatterono, ci sono rimaste le sue zone vinicole migliori.
+[charslot(slot = "l", name = "avg_npc_892_1#1$1", focus="l")]
+[name="Justin Jr."]Prego.
+[charslot(slot = "r", name = "avg_npc_524_1$1", focus="r")]
+[name="Imprenditrice nervosa"]V-va bene, grazie.
+[dialog]
+[charslot(slot = "r",  focus="none")]
+[PlaySound(key="$doorknockquite", volume=1)]
+[delay(time=1)]
+[charslot(slot = "l", name = "avg_npc_892_1#1$1", focus="l")]
+[name="Justin Jr."]Avanti.
+[dialog]
+[charslot]
+[PlaySound(key="$dooropenquite", volume=1)]
+[charslot(slot = "m", name = "avg_npc_529_1#1$1", duration=1, isblock=true)]
+[name="Impiegato della Sezione commerciale"]Direttore, il telefono del suo ufficio non smette di squillare.
+[charslot(slot = "m", name = "avg_npc_892_1#2$1")]
+[name="Justin Jr."]Di' che in questo momento sono occupato.
+[charslot(slot = "m", name = "avg_npc_529_1#1$1")]
+[name="Impiegato della Sezione commerciale"]Alcuni dei… suoi amici la stanno cercando.
+[charslot(slot = "m", name = "avg_npc_892_1#2$1")]
+[name="Justin Jr."]Il sindaco Benjamin, il consigliere comunale Chris, lo sceriffo Phil, il tenente colonnello Colette. Chi altro?
+[charslot(slot = "m", name = "avg_npc_529_1#1$1")]
+[name="Impiegato della Sezione commerciale"]Il signor Lewis, quello che si occupa della sicurezza della zona industriale.
+[charslot(slot = "m", name = "avg_npc_892_1#7$1")]
+[name="Justin Jr."]Hmpf.
+[charslot(slot = "m", name = "avg_npc_529_1#1$1")]
+[name="Impiegato della Sezione commerciale"]Dicono che— Ehm, e la signora sarebbe?
+[charslot(slot = "m", name = "avg_npc_524_1$1")]
+[name="Imprenditrice nervosa"]Ah, scusate! Aspetto fuori!
+[charslot(slot = "m", name = "avg_npc_892_1#7$1")]
+[name="Justin Jr."]Si figuri, non c'è bisogno che esca.
+[name="Justin Jr."]Continua pure.
+[charslot(slot = "m", name = "avg_npc_529_1#1$1")]
+[name="Impiegato della Sezione commerciale"]Ah, d'accordo.
+[name="Impiegato della Sezione commerciale"]…Si sono detti estremamente contrariati per quello che lei teneva nella Piattaforma 7. Credevano che si trattasse solo di progetti un po' più… “normali”.
+[name="Impiegato della Sezione commerciale"]Il tenente colonnello Colette è andato dal signor Lewis. Temo che domani tutte le registrazioni di sorveglianza della Piattaforma 7 saranno andate perdute.
+[name="Impiegato della Sezione commerciale"]Il sindaco e il consigliere comunale hanno rispedito indietro tutte le valigette che gli abbiamo mandato in questi anni, e hanno dichiarato che nelle prossime campagne elettorali non chiederanno più il suo aiuto.
+[name="Impiegato della Sezione commerciale"]Lo sceriffo si è espresso in termini piuttosto… radicali. A quanto pare ha già ottenuto d'urgenza un mandato d'arresto dal procuratore dello stato, e temo che adesso stia venendo qui.
+[name="Impiegato della Sezione commerciale"]Ho avvertito la Sezione difesa, ma non riusciranno a trattenerli a lungo.
+[charslot]
+[charslot(slot = "r", name = "avg_npc_524_1$1", focus="none")]
+[charslot(slot = "l", name = "avg_npc_892_1#2$1", focus="l")]
+[name="Justin Jr."]E io che credevo che tra me e loro ci fosse abbastanza intimità.
+[charslot(slot = "l", name = "avg_npc_892_1#9$1", focus="l")]
+[name="Justin Jr."]Sigh, com'è fragile l'amicizia. Vero, signora?
+[charslot(slot = "r", name = "avg_npc_524_1$1", focus="r")]
+[name="Imprenditrice nervosa"]Signor Justin, i-io sono venuta solo per chiederle un investimento. In queste faccende, temo, non dovrei immischiarmi…
+[charslot(slot = "l", name = "avg_npc_892_1#9$1", focus="l")]
+[name="Justin Jr."]Non è nemmeno un po' curiosa? L'élite, i burocrati, le uniformi nere e i guanti bianchi: che cosa potrà mai avere la Rhine Lab per spaventarli al punto da farli alzare dal letto a lavorare in piena notte?
+[charslot(slot = "r", name = "avg_npc_524_1$1", focus="r")]
+[name="Imprenditrice nervosa"]Io… Non saprei. Dei n-nanorobot che allungano la vita all'infinito… o qualcosa del genere?
+[charslot(slot = "l", name = "avg_npc_892_1#9$1", focus="l")]
+[name="Justin Jr."]È una buona idea. Se qualcuno mi portasse il prospetto e un prototipo, ci investirei di sicuro.
+[charslot(slot = "r", name = "avg_npc_524_1$1", focus="r")]
+[name="Imprenditrice nervosa"]Ah… ahah…
+[name="Imprenditrice nervosa"]Però, in effetti, un po' di curiosità ce l'ho—
+[name="Imprenditrice nervosa"]Come mai è stato proprio lei a cercarmi…
+[charslot(slot = "l", name = "avg_npc_892_1#1$1", focus="l")]
+[name="Justin Jr."]Ha mai sentito parlare della malattia di Stade, signora?
+[charslot(slot = "r", name = "avg_npc_524_1$1", focus="r")]
+[name="Imprenditrice nervosa"]Eh? L-l'ho vista citata in qualche documento. Mi pare che sia una rara malattia ereditaria del sangue.
+[name="Imprenditrice nervosa"]Molto rara, molto letale e molto ostinata. Di solito chi ne soffre non supera i quarantacinque anni, e le probabilità di trasmetterla ai figli sono altissime.
+[name="Imprenditrice nervosa"]Immagino che la Rhine Lab abbia sviluppato—
+[charslot(slot = "l", name = "avg_npc_892_1#2$1", focus="l")]
+[name="Justin Jr."]Non c'è tutta questa fretta di compiacere il suo potenziale investitore.
+[charslot(slot = "l", name = "avg_npc_892_1#1$1", focus="l")]
+[name="Justin Jr."]Però sì, proprio come in una fiaba, è arrivato il farmaco miracoloso contro la malattia di Stade. La ricerca non aveva niente a che fare con la Rhine Lab, ma ne hanno beneficiato davvero in tanti.
+[charslot(slot = "l", name = "avg_npc_892_1#8$1", focus="l")]
+[name="Justin Jr."]Peccato che sia arrivato un po' tardi. Il vecchio Justin è morto per un'insufficienza d'organi causata dalla malattia di Stade, tre giorni prima che il farmaco fosse pronto.
+[charslot(slot = "r", name = "avg_npc_524_1$1", focus="r")]
+[name="Imprenditrice nervosa"]Il vecchio Justin? Vuole dire…
+[charslot(slot = "l", name = "avg_npc_892_1#1$1", focus="l")]
+[name="Justin Jr."]Esatto. E suo figlio, Justin Jr., dopo aver lottato per più di dieci anni con la paura addosso, si è sentito dire all'improvviso che da quel momento avrebbe potuto vivere come una persona qualunque.
+[name="Justin Jr."]Puf. L'incubo che perseguitava la mia famiglia è svanito, come se non fosse mai esistito.
+[name="Justin Jr."]Solo più tardi ho saputo che l'ingrediente chiave di quel farmaco veniva da un errore: un ricercatore tirocinante aveva sbagliato a preparare un reagente.
+[charslot(slot = "l", name = "avg_npc_892_1#9$1", focus="l")]
+[name="Justin Jr."]Il destino, ah, il destino.
+[charslot(slot = "r", name = "avg_npc_524_1$1", focus="r")]
+[name="Imprenditrice nervosa"]Io… Però almeno lei si è liberato della malattia.
+[charslot(slot = "l", name = "avg_npc_892_1#1$1", focus="l")]
+[name="Justin Jr."]Grazie a uno stupido errore casuale?
+[name="Justin Jr."]Gli incapaci lo chiamano “scherzo del destino”, e in segreto ne gioiscono pure, tutti compiaciuti.
+[name="Justin Jr."]Lo considerano un regalo del caso.
+[charslot(slot = "l", name = "avg_npc_892_1#7$1", focus="l")]
+[name="Justin Jr."]Mentre io—
+[charslot(slot = "l", name = "avg_npc_892_1#4$1", focus="l")]
+[name="Justin Jr."]io non posso tollerarlo. Non lo permetterò mai.
+[name="Justin Jr."]Voglio tenere questa cosa ben stretta nelle mie mani. La controllerò, la dominerò.
+[name="Justin Jr."]Sarò io a indicarle la direzione in cui andare.
+[dialog]
+[stopmusic(fadetime=1)]
+[charslot(slot = "r", focus="n")]
+[PlaySound(key="$d_avg_airdefensealert", volume=1, loop=true, channel="b")]
+[delay(time=2)]
+[charslot(slot = "r", name = "avg_npc_524_1$1", focus="r")]
+[name="Imprenditrice nervosa"]Un allarme Catastrofe? Ma perché proprio adesso…
+[name="Imprenditrice nervosa"]Signor Justin, dobbiamo metterci al riparo!
+[charslot(slot = "l", name = "avg_npc_892_1#1$1", focus="l")]
+[name="Justin Jr."]Ah, finalmente.
+[dialog]
+[charslot]
+[StopSound(channel="b", fadetime=3)]
+[playMusic(key="$formal_loop", volume=0.6)]
+[PlaySound(key="$d_avg_telephonering", volume=1)]
+[delay(time=1.5)]
+[PlaySound(key="$d_avg_telephone", volume=1)]
+[delay(time=1)]
+[charslot(slot = "m", name = "avg_npc_892_1#1$1", focus="none")]
+[name="？？？"]Justin Fitzroy Jr.
+[charslot(slot = "m", name = "avg_npc_892_1#1$1")]
+[name="Justin Jr."]Finalmente mi ha chiamato, Vostro Onore.
+[charslot(slot = "m", focus="none")]
+[name="？？？"]Qual è la tua promessa?
+[charslot(slot = "m", name = "avg_npc_892_1#1$1")]
+[name="Justin Jr."]Guiderà Columbia in avanti.
+[charslot(slot = "m", focus="none")]
+[name="？？？"]E con quale garanzia?
+[charslot(slot = "m", name = "avg_npc_892_1#1$1")]
+[name="Justin Jr."]Il mio coinvolgimento non basta?
+[charslot(slot = "m", focus="none")]
+[name="？？？"]Molti dei tuoi “amici” mi stanno mettendo in guardia.
+[name="？？？"]Dicono che la legge di Columbia non dovrebbe permettere a gente come te di continuare a fare il proprio comodo.
+[charslot(slot = "m", name = "avg_npc_892_1#7$1")]
+[name="Justin Jr."]Se il vezzo di regalare valigette piene di soldi è fare il proprio comodo, allora quello che fa Kristen come lo chiamiamo?
+[name="Justin Jr."]Vostro Onore, una volta mi ha detto che la legge di Columbia non esiste per proteggere una qualche ipocrita “morale”.
+[charslot(slot = "m", focus="none")]
+[name="？？？"]Deve aprire la strada tra i rovi a chi va avanti.
+[charslot(slot = "m", name = "avg_npc_892_1#7$1")]
+[name="Justin Jr."]E allora, qual è la sua conclusione?
+[dialog]
+[charslot(slot = "m", focus="none")]
+[delay(time=1)]
+[name="？？？"]Se i tribunali di Columbia diventassero deboli e pavidi, non varrebbe più la pena che io continuassi a lavorarci.
+[charslot(slot = "m", name = "avg_npc_892_1#1$1")]
+[name="Justin Jr."]La ringrazio.
+[dialog]
+[charslot]
+[PlaySound(key="$d_avg_telephone", volume=1)]
+[delay(time=1.5)]
+[charslot(slot = "l", name = "avg_npc_892_1#1$1", focus="none")]
+[charslot(slot = "r", name = "avg_npc_524_1$1", focus="r")]
+[name="Imprenditrice nervosa"]Al telefono, poco fa, c'era… un giudice della C-Corte Suprema?
+[name="Imprenditrice nervosa"]Lei… Che ricerche fa, di preciso, la Rhine Lab?
+[charslot(slot = "l", name = "avg_npc_892_1#1$1", focus="l")]
+[name="Justin Jr."]Stia tranquilla, la Rhine Lab non corre rischi legali. Siamo un'azienda di cui ci si può fidare.
+[charslot(slot = "r", name = "avg_npc_524_1$1", focus="r")]
+[name="Imprenditrice nervosa"]Però…
+[charslot(slot = "l", name = "avg_npc_892_1#9$1", focus="l")]
+[name="Justin Jr."]Ah, torniamo al discorso di prima. Che cosa avevo nascosto, dunque, nei posti che dipendono da quei miei “amici”.
+[name="Justin Jr."]Apra le tende, signora. Questa notte non dovrebbe perdersela.
+[dialog]
+[playsound(key="$d_gen_walk_n")]
+[charslot(duration=1.5)]
+[charslot(slot = "r", posfrom="0,0", posto="300,0", focus="r", afrom=1, ato=0, duration=1.5, isblock=true)]
+[charslot(slot = "r", focus="none")]
+[PlaySound(key="$d_avg_pullcurtain", volume=1)]
+[delay(time=2)]
+[PlaySound(key="$d_avg_airshiptakeoff", volume=0, loop=true, channel="c")]
+[SoundVolume(volume=1, channel="c",fadetime=2)]
+[delay(time=2)]
+[charslot(slot = "m", name = "avg_npc_524_1$1")]
+[name="Imprenditrice nervosa"]Che cos'è… quello?
+[name="Imprenditrice nervosa"]Una cosa così enorme… sta volando?
+[name="Imprenditrice nervosa"]Anche quello è… un progetto della Rhine Lab?
+[StopSound(channel="c", fadetime=5)]
+[charslot(slot = "m", name = "avg_npc_892_1#2$1")]
+[name="Justin Jr."]A dire il vero, lei non è una brava imprenditrice. È debole, timida, poco sicura di sé, indecisa, e perde troppo tempo a scegliere le parole.
+[name="Justin Jr."]Che nel mondo degli investitori di Trimounts non piaccia a nessuno è più che comprensibile.
+[charslot(slot = "m", name = "avg_npc_892_1#1$1")]
+[name="Justin Jr."]Per fortuna, per me niente di tutto questo conta.
+[name="Justin Jr."]La Rhine Lab acquisirà il suo laboratorio di propulsione al cento per cento. Le fornirò fondi di ricerca adeguati, e avrà tutto il mio appoggio per ogni ricerca futura.
+[name="Justin Jr."]E con un po' di fortuna, un giorno potrebbe anche diventare direttrice alla Rhine Lab e aprire una sezione tutta sua. Non è affatto impensabile.
+[name="Justin Jr."]Proprio come quella giovane, la signorina Dorothy.
+[charslot(slot = "m", name = "avg_npc_524_1$1")]
+[name="Imprenditrice nervosa"]Ma… Non capisco, oggi sono successe troppe cose…
+[charslot(slot = "m", name = "avg_npc_892_1#1$1")]
+[name="Justin Jr."]Accetti. Perché non è frutto del caso: è una mia valutazione.
+[charslot(slot = "m", name = "avg_npc_892_1#9$1")]
+[name="Justin Jr."]Fin dove arriva la mano di Justin Jr. il caso non esisterà più, signora.
+[name="Justin Jr."]Io aiuto i pazzi ad avere successo.
+[charslot(slot = "m", name = "avg_npc_524_1$1")]
+[name="Imprenditrice nervosa"]…Ho capito, direttore Justin.
+[name="Imprenditrice nervosa"]È un piacere fare affari con lei.
+[charslot(slot = "m", name = "avg_npc_892_1#9$1")]
+[name="Justin Jr."]Benvenuta alla Rhine Lab. Cin cin.
+[dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[charslot]
+7:25 P.M. Generatore di focalizzazione in volo
+[dialog]
+[Background(image="38_g2_colombiaoffice",screenadapt="coverall")]
+[Delay(time=1)]
+[playMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[charslot(slot = "r", name = "avg_npc_899_1#1$1",duration=1)]
+[charslot(slot = "l", name = "avg_npc_897_1#1$1",duration=1)]
+[delay(time=1.5)]
+[charslot(slot = "r", name = "avg_npc_899_1#1$1",focus="none")]
+[charslot(slot = "l", name = "avg_npc_897_1#1$1",focus="l")]
+[name="Jackson"]A quanto pare l'abbiamo finalmente trovato, colonnello.
+[name="Jackson"]Non è stato facile, eh?
+[charslot(slot = "r", name = "avg_npc_899_1#1$1",focus="r")]
+[name="Blake"]…
+[name="Blake"]In effetti non avevamo previsto che Kristen avesse preparato un secondo sistema di propulsione per il generatore di focalizzazione.
+[name="Blake"]L'aveva nascosto in mezzo a un mucchio di spazzatura, e adesso lo fa sfilare con la massima sfacciataggine sopra Trimounts.
+[name="Blake"]…È una mia mancanza.
+[charslot(slot = "l", name = "avg_npc_897_1#2$1",focus="l")]
+[name="Jackson"]Mettersi a discutere di responsabilità adesso non serve, colonnello.
+[name="Jackson"]Le cose, comunque, hanno preso la piega peggiore.
+[charslot(slot = "r", name = "avg_npc_899_1#1$1",focus="r")]
+[name="Blake"]Il generatore di focalizzazione sta ancora volando verso il pozzo di energia. Si prevede che ci arrivi esattamente sopra tra venti minuti.
+[charslot(slot = "r", name = "avg_npc_899_1#1$1",focus="r")]
+[name="Blake"]Secondo il manuale tecnico, si fermerà a circa cinquemila metri sopra il pozzo di energia, così da poter colpire il più possibile i bersagli a terra che rientrano nel suo angolo di inclinazione.
+[charslot(slot = "r", name = "avg_npc_899_1#1$1",focus="r")]
+[name="Blake"]Naturalmente, in questo momento “Arco-01” non si trova in una posizione adatta per lanciare un attacco o per respingerne uno. In origine volevamo solo dimostrarne la fattibilità a Trimounts.
+[charslot(slot = "l", name = "avg_npc_897_1#2$1",focus="l")]
+[name="Jackson"]A cinquemila metri di quota i mezzi aerei comuni non riescono praticamente ad arrivare. Se non fosse stato per questo imprevisto, avevate davvero pensato a tutto.
+[charslot(slot = "r", name = "avg_npc_899_1#1$1",focus="r")]
+[name="Blake"]Stiamo facendo arrivare da Max D.C. dei droni speciali in grado di volare più in alto, ma ci vorrà ancora un po' di tempo.
+[charslot(slot = "r", name = "avg_npc_899_1#1$1",focus="r")]
+[name="Blake"]Tuttavia, i normali droni da combattimento di stanza a Trimounts si sono già alzati tutti in volo, e faranno il possibile per impedire al generatore di focalizzazione di salire ancora.
+[charslot(slot = "l", name = "avg_npc_897_1#5$1",focus="l")]
+[name="Jackson"]Non sembra che stiano ottenendo granché.
+[name="Jackson"]A quanto pare i generali hanno preparato per quest'anello una corazza bella robusta. E io che credevo che i droni della Maylander, in Columbia, fossero già piuttosto avanzati.
+[charslot(slot = "l", name = "avg_npc_897_1#2$1",focus="l")]
+[name="Jackson"]Un lavoro eccellente. I generali meriterebbero proprio un encomio.
+[name="Jackson"]Il Ministero della Difesa ci ha puntato sopra una bella somma.
+[charslot(slot = "r", name = "avg_npc_899_1#2$1",focus="r")]
+[name="Blake"]…“Mettersi a discutere di responsabilità adesso non serve”, signore.
+[name="Blake"]L'importante è riportare la situazione sotto il suo controllo.
+[charslot(slot = "l", name = "avg_npc_897_1#2$1",focus="l")]
+[name="Jackson"]Sotto il “nostro” controllo, colonnello. Dal punto di vista personale, capisco le richieste dell'esercito: dopo il fallimento in Bolívar non vedete l'ora di tornare sulla scena.
+[name="Jackson"]Ma facciamo tutti parte di Columbia, non è così?
+[charslot(slot = "r", name = "avg_npc_899_1#1$1",focus="r")]
+[name="Blake"]Certamente. Quando mi sono arruolato, è a Columbia che ho giurato fedeltà.
+[name="Blake"]Al momento Kristen non ci ha ancora contattati, e non risponde a nessuna delle nostre comunicazioni.
+[name="Blake"]Non è affatto il comportamento di un'opportunista o di una sequestratrice, ma nemmeno l'ipotesi di un ricatto militare sta in piedi.
+[name="Blake"]L'unica fortuna è che, qualunque cosa voglia fare, il pozzo di energia è sempre rimasto sotto la nostra sorveglianza. Non può in alcun modo…
+[dialog]
+[PlaySound(key="$transmission", volume=1)]
+[delay(time=1)]
+[PlaySound(key="$d_avg_ringoff", volume=1)]
+[delay(time=1)]
+[charslot(slot = "r", name = "avg_npc_899_1#1$1",focus="r")]
+[name="Blake"]Mi scusi, signor vicepresidente. Mi permetta di continuare.
+[dialog]
+[PlaySound(key="$transmission", volume=1)]
+[delay(time=1.5)]
+[charslot(slot = "l", name = "avg_npc_897_1#2$1",focus="l")]
+[name="Jackson"]Colonnello, a quanto pare i suoi colleghi hanno notizie urgenti da darle.
+[charslot(slot = "r", name = "avg_npc_899_1#1$1",focus="r")]
+[name="Blake"]…
+[dialog]
+[PlaySound(key="$d_gen_transmissionget", volume=1)]
+[delay(time=1)]
+[charslot(slot = "r", name = "avg_npc_899_1#1$1",focus="r")]
+[name="Blake"]Sono io, sono con il signor vicepresidente…
+[charslot(slot = "r", name = "avg_npc_899_1#6$1",focus="r")]
+[name="Blake"]…Accumulo di energia?
+[charslot(slot = "r", name = "avg_npc_899_1#6$1",focus="r")]
+[name="Blake"]Ma non avevamo il pieno controllo del pozzo di energia già da un pezzo? Come fa a… Spegnete subito l'intero pozzo!
+[charslot(slot = "r", name = "avg_npc_899_1#7$1",focus="r")]
+[name="Blake"]Non si riesce a staccarlo? Che vuol dire che non si riesce? Trovate quel maledetto interruttore, o quello che è, abbassatelo e finita lì, no?
+[name="Blake"]Oppure strappate i cavi, fermate la fonte di energia, inventatevi qualcosa, e non me ne importa niente se rovinate gli impianti!
+[charslot(slot = "r", name = "avg_npc_899_1#6$1",focus="r")]
+[name="Blake"]…
+[name="Blake"]…Cosa?
+[name="Blake"]Mi stai dicendo che avete fatto tutto quello che potevate, e non solo non riuscite a spegnere il pozzo di energia, ma i valori di quell'affare stanno ancora salendo?
+[charslot(slot = "r", name = "avg_npc_899_1#1$1",focus="r")]
+[name="Blake"]…
+[name="Blake"]…Prendete tutto l'esplosivo che abbiamo a Trimounts e fate saltare in aria quell'impianto.
+[charslot(slot = "l", name = "avg_npc_897_1#2$1",focus="l")]
+[name="Jackson"]Sta già accumulando energia. Se lo fa saltare, quella che si sprigionerà distruggerà l'intera città, colonnello. Gli agenti della Maylander mi hanno appena segnalato questa eventualità.
+[charslot(slot = "l", name = "avg_npc_897_1#5$1",focus="l")]
+[name="Jackson"]Una bella gatta da pelare, eh.
+[charslot(slot = "r", name = "avg_npc_899_1#7$1",focus="r")]
+[name="Blake"]Quella pazza! Possibile che odi questo Paese fino a questo punto?! Che cosa diavolo vuole fare?!
+[charslot(slot = "r", name = "avg_npc_899_1#1$1",focus="r")]
+[name="Blake"]Un momento… Una possibilità c'è.
+[name="Blake"]—Max D.C.
+[charslot(slot = "r", name = "avg_npc_899_1#3$1",focus="r")]
+[name="Blake"]È Max D.C.! Se il generatore di focalizzazione si inclina abbastanza, è molto probabile che la minaccia riguardi Max D.C.!
+[name="Blake"]Il nostro stimato Presidente è ancora lì. Kristen… vuole distruggere il cervello e il cuore di Columbia.
+[name="Blake"]Bisogna evacuare subito tutta la popolazione di Max D.C.
+[dialog]
+[charslot(slot = "l", name = "avg_npc_897_1#1$1",focus="l")]
+[name="Jackson"]Non si preoccupi, colonnello. Il signor Presidente mi ha appena contattato. Andrà tutto bene.
+[name="Jackson"]Le truppe di Max D.C. si sono già mosse, e la generale Barry assumerà il comando della difesa. Mi ha garantito che proteggerà il signor Presidente a costo della vita.
+[charslot(slot = "r", name = "avg_npc_899_1#6$1",focus="r")]
+[name="Blake"]…La generale Barry?
+[charslot(slot = "l", name = "avg_npc_897_1#1$1",focus="l")]
+[name="Jackson"]Oh, forse la notizia non le è ancora arrivata. È stata appena promossa.
+[name="Jackson"]Prosegua pure la sua missione, colonnello. La nostra patria ha ancora bisogno di lei.
+[dialog]
+[delay(time=1.5)]
+[name="Jackson"]C'è altro?
+[charslot(slot = "r", name = "avg_npc_899_1#1$1",focus="r")]
+[name="Blake"]…
+[charslot(slot = "r", name = "avg_npc_899_1#1$1",focus="r")]
+[name="Blake"]No, nient'altro.
+[charslot(slot = "r", name = "avg_npc_899_1#3$1",focus="r")]
+[name="Blake"]Stia tranquillo: metterò fine a questa farsa di persona.
+[charslot(slot = "l", name = "avg_npc_897_1#5$1",focus="l")]
+[name="Jackson"]Non si sforzi troppo.
+[charslot(slot = "r", name = "avg_npc_899_1#1$1",focus="r")]
+[name="Blake"]…Con permesso.
+[dialog]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[charslot(slot = "r", focus="r", afrom=1, ato=0, duration=1.5, isblock=true)]
+[delay(time=1)]
+[charslot(slot = "l",focus="l")]
+[PlaySound(key="$d_gen_transmissionget", volume=1)]
+[delay(time=2)]
+[charslot(slot = "l", name = "avg_npc_897_1#2$1",focus="l")]
+[name="Jackson"]Basta dare gli ordini in questo modo, signor Presidente?
+[name="Jackson"]A essere sincero, non sono del tutto tranquillo. Ma se è questo il suo giudizio, non lo metterò in discussione—
+[name="Jackson"]…
+[charslot(slot = "l", name = "avg_npc_897_1#4$1",focus="l")]
+[name="Jackson"]Ho capito. Parto immediatamente.
+[dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[dialog]
+[Background(image="29_g7_mainstreet_n",screenadapt="coverall")]
+[playMusic(intro="$tense_intro", key="$tense_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot(slot = "l", name = "avg_npc_901_1#1$1", focus="l")]
+[charslot(slot = "r", name = "avg_npc_901_1#1$1", focus="none")]
+[name="Soldato columbiano A"]L'hai visto? Che cos'è?
+[charslot(slot = "r", name = "avg_npc_901_1#1$1", focus="r")]
+[name="Soldato columbiano B"]Sarà quella cosa che i pezzi grossi stanno cercando da un pezzo?
+[charslot(slot = "l", name = "avg_npc_901_1#1$1", focus="l")]
+[name="Soldato columbiano A"]Certo che vola in alto, quell'affare…
+[charslot(slot = "l", name = "avg_npc_901_1#1$1", focus="l")]
+[name="Soldato columbiano A"]E dove starà andando?
+[dialog]
+[charslot]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[charslot(slot = "m",bstart=0.2,bend=0.7, name = "avg_1031_slent2_1#1$1", duration=1, isblock=true)]
+[name="？？？"]…Verso l'esterno della città.
+[dialog]
+[charslot(slot = "m", name = "avg_1031_slent2_1#1$1", duration=1, isblock=true)]
+[name="Silence"]A giudicare dall'aspetto, dovrebbe essere un dispositivo per concentrare l'energia.
+[charslot]
+[charslot(slot = "r", name = "avg_npc_901_1#1$1", focus="none")]
+[charslot(slot = "l", name = "avg_npc_901_1#1$1", focus="l")]
+[name="Soldato columbiano A"]Verso l'esterno della città? Il pozzo di energia?
+[charslot(slot = "r", name = "avg_npc_901_1#1$1", focus="r")]
+[name="Soldato columbiano B"]Come lo chiamava, il colonnello, quest'affare? “Arco-01”? Generatore di focalizzazione?
+[charslot(slot = "r", name = "avg_npc_901_1#1$1", focus="r")]
+[name="Soldato columbiano B"]Ma che cosa vuole fare, quella scienziata pazza?
+[charslot]
+Ma che cosa vuole fare, quella scienziata pazza?
+Ideali, ossessione, curiosità, intraprendenza.
+Sono qualità che si associano sempre agli scienziati.
+Silence lo ammette: da scienziata, e da ex membro della Rhine Lab, la prima volta che ha visto quella megastruttura salire in cielo ha provato anche lei un'emozione sottile.
+E un orgoglio che si vergognava a confessare.
+L'azienda per cui un tempo ha lottato sta costruendo, anzi, ha già costruito una meraviglia di questa terra… di questo cielo. Dovrebbe sentirsene onorata… no?
+Inganni, calcoli, sacrifici, macchinazioni.
+Le basta un istante per ricordarsi su che cosa è stata costruita quella meraviglia.
+[charslot(slot = "m", name = "avg_1031_slent2_1#5$1")]
+[name="Silence"]La Direttrice generale, Kristen Wright…
+[charslot(slot = "m", focus = "n")]
+Era una semplice ricercatrice, e con Kristen non ha mai avuto molto a che fare. Solo alle riunioni di fine anno le capitava, ogni tanto, di scorgere la figura della Direttrice generale della Rhine Lab.
+Ricorda ancora lo sguardo di Kristen.
+Nei suoi occhi c'era una cosa sola.
+[charslot(slot = "m", name = "avg_1031_slent2_1#1$1")]
+[name="Silence"]Uno scienziato deve pensare a una cosa sola… “a come arrivare al risultato”.
+[charslot(slot = "m", name = "avg_1031_slent2_1#1$1")]
+[name="Silence"]Uno scienziato deve solo mandare avanti la scienza. “E questa sola cosa basta già a prosciugarci di ogni energia”.
+[charslot(slot = "m", name = "avg_1031_slent2_1#2$1")]
+[name="Silence"]…
+[name="Silence"]…Ma avanti, verso dove?
+[charslot(slot = "m", name = "avg_1031_slent2_1#1$1")]
+[name="Silence"]Nelle terre selvagge di Columbia, dopo la pioggia, le piante crescono sempre all'impazzata. Non mi piace che la gente giudichi dall'alto quali siano utili, e quali vadano declassate a erbacce.
+[charslot(slot = "m", name = "avg_1031_slent2_1#5$1")]
+[name="Silence"]Dobbiamo anche riconoscere che, in ogni caso, quello non andrebbe chiamato “andare avanti”.
+[dialog]
+[charslot]
+Kristen, quelli che somigliano a Kristen, quelli che si drappeggiano addosso le stesse vesti di Kristen…
+Tutti sostengono che la direzione in cui guardano loro sia quella in cui la scienza deve andare avanti.
+Non osa dire di conoscere quella Direttrice generale che si mostrava così di rado. Ma conosce tutti gli altri, tutti quelli che… sono stati il prezzo da pagare per andare avanti.
+Chi stabilisce che cosa vuol dire andare avanti? Chi bada che, andando avanti… non si passi sopra a troppe vittime?
+[charslot(slot = "m", name = "avg_1031_slent2_1#1$1")]
+[name="Silence"]La scienza deve andare avanti, certo.
+[charslot(slot = "m", name = "avg_1031_slent2_1#1$1")]
+[name="Silence"]Anch'io sono una ricercatrice, è un sentimento che condivido.
+[charslot(slot = "m", name = "avg_1031_slent2_1#5$1")]
+[name="Silence"]Ma dobbiamo sapere qual è il prezzo.
+[name="Silence"]E dobbiamo anche sapere—
+[name="Silence"]che la scienza non è soltanto al servizio degli ideali o delle ossessioni di un singolo.
+[dialog]
+[PlaySound(key="$d_avg_attack_ready", volume=1)]
+[delay(time=2)]
+[PlaySound(key="$d_avg_drone", volume=1)]
+[charslot(slot = "m", name = "avg_1031_slent2_1#5$2", duration=1)]
+[delay(time=2.5)]
+[charslot]
+[charslot(slot = "l", name = "avg_npc_901_1#1$1", focus="l")]
+[charslot(slot = "r", name = "avg_npc_901_1#1$1", focus="none")]
+[name="Soldato columbiano A"]Un drone?
+[name="Soldato columbiano A"]Ricercatrice, che cosa vuole fare?
+[name="Soldato columbiano A"]Non voglio crearle problemi. Ai piani alti non hanno più bisogno di lei, quindi dovrebbe—
+[charslot(slot = "r", name = "avg_npc_901_1#1$1", focus="r")]
+[name="Soldato columbiano B"]Ehi! Stiamo parlando con lei!
+[dialog]
+[charslot]
+[charslot(slot = "m", name = "avg_1031_slent2_1#1$2")]
+[delay(time=1)]
+[PlaySound(key="$rungeneral", volume=1)]
+[charslot(duration=1, isblock=true)]
+[charslot(slot = "l", name = "avg_npc_901_1#1$1", focus="l")]
+[charslot(slot = "r", name = "avg_npc_901_1#1$1", focus="none")]
+[name="Soldato columbiano A"]Ma che cos'ha in mente, questa?
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[charslot(slot = "r", name = "avg_npc_901_1#1$1", focus="r")]
+[name="Soldato columbiano B"]Le chiavi, le chiavi della tua macchina!
+[dialog]
+[charslot(slot = "r", focus="none")]
+[PlaySound(key="$sportscarstart", volume=0.8)]
+[delay(time=2)]
+[charslot(slot = "l", name = "avg_npc_901_1#1$1", focus="l")]
+[charslot(slot = "r", name = "avg_npc_901_1#1$1", focus="none")]
+[name="Soldato columbiano A"]Ha rubato una delle nostre macchine? Ma è pazza?
+[charslot(slot = "r", name = "avg_npc_901_1#1$1", focus="r")]
+[name="Soldato columbiano B"]Maledizione, dobbiamo—
+[dialog]
+[charslot]
+[PlaySound(key="$rungeneral", volume=1)]
+[charslot(slot = "m", name = "avg_npc_895_1#3$1", duration=1, isblock=true)]
+[name="Ifrit"]Silence! Silence!
+[charslot]
+[charslot(slot = "l", name = "avg_npc_901_1#1$1", focus="none")]
+[charslot(slot = "r", name = "avg_npc_901_1#1$1", focus="r")]
+[name="Soldato columbiano B"]E questa ragazzina da dove spunta? Questa è zona militare, vietato l'accesso!
+[charslot(slot = "l", name = "avg_npc_901_1#1$1", focus="l")]
+[name="Soldato columbiano A"]Che cosa vuoi fare?!
+[charslot]
+[charslot(slot = "m", name = "avg_npc_895_1#4$1")]
+[name="Ifrit"]Togliti dai piedi!
+[dialog]
+[charslot]
+[charslot(slot = "l", name = "avg_npc_901_1#1$1")]
+[charslot(slot = "r", name = "avg_npc_901_1#1$1")]
+[delay(time=0.5)]
+[Blocker(a=0, r=255,g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255,g=255, b=255, fadetime=0.03, block=true)]
+[CameraShake(duration=0.5, xstrength=40, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_avg_punch02", volume=1)]
+[Blocker(a=0, r=255,g=255, b=255, fadetime=0.3, block=true)]
+[Dialog]
+[Blocker(a=0, r=255,g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255,g=255, b=255, fadetime=0.03, block=true)]
+[CameraShake(duration=0.5, xstrength=40, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$fightgeneral", volume=1)]
+[Blocker(a=0, r=255,g=255, b=255, fadetime=0.5, block=true)]
+[Dialog]
+[delay(time=0.5)]
+[charslot(slot = "l", posfrom="0,0", posto="0,-100", afrom=1, ato=0, duration=1)]
+[playsound(key="$bodyfalldown2")]
+[delay(time=0.2)]
+[charslot(slot = "r", posfrom="0,0", posto="0,-100", afrom=1, ato=0, duration=1)]
+[playsound(key="$bodyfalldown2")]
+[delay(time=1.5)]
+[charslot]
+[playsound(key="$d_gen_walk_n")]
+[delay(time=1)]
+[playsound(key="$d_avg_clothmovement", volume=1)]
+[name="Soldato columbiano B"]Ugh!
+[name="Ifrit"]Fuori le chiavi, anche quelle della tua macchina!
+[charslot(slot = "m", focus="none")]
+[name="Soldato columbiano B"]Ehm, m-ma tu la sai guidare, la macchina, ragazzina?
+[name="Soldato columbiano B"]Se vuoi posso—
+[dialog]
+[charslot]
+[CameraShake(duration=0.5, xstrength=40, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_avg_punch02", volume=1)]
+[delay(time=1)]
+[playsound(key="$bodyfalldown1")]
+[delay(time=1)]
+[charslot(slot = "m", name = "avg_npc_895_1#1$1",duration=1, isblock=true)]
+[charslot(slot = "m", name = "avg_npc_895_1#4$1")]
+[name="Ifrit"]Poche storie, la Grande Ifrit sa come cavarsela!
+[dialog]
+[delay(time=1.5)]
+[charslot(slot = "m", name = "avg_npc_895_1#9$1")]
+[name="Ifrit"]…Però, il freno è quello a sinistra, vero?
+[dialog]
+[Dialog]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=2)]
+[charslot]
+[Image]

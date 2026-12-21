@@ -1,0 +1,553 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 
+[stopmusic]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Dialog]
+[Background(image="29_g7_mainstreet_n",screenadapt="coverall")]
+[charslot(slot = "m", name = "char_003_kalts_1#1")]
+[playMusic(intro="$mist_intro",key="$mist_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot(slot = "m", name = "char_003_kalts_1#1")]
+[name="Kal'tsit"]Dottore, dobbiamo andarcene subito di qui.
+[name="Kal'tsit"]Ho trovato la fonte di energia di Kristen.
+[charslot(slot = "m", name = "char_003_kalts_1#3")]
+[name="Kal'tsit"]Prima che tutto diventi irreparabile, prima che si avveri la peggiore delle possibilità che avevo previsto…
+[name="Kal'tsit"]Abbiamo ancora un'occasione per fermarla.
+[dialog]
+[charslot(slot = "m", focus="none")]
+[Decision(options="Che ci fa qui un Sarcofago?",values="1")]
+[Predicate(references="1")]
+[charslot(slot = "m", name = "char_003_kalts_1#1")]
+[name="Kal'tsit"]Il piano di Kristen richiede una quantità enorme di energia, di una portata e di una purezza che gli abitanti di Terra di oggi non sanno padroneggiare, e nemmeno immaginare.
+[dialog]
+[charslot(slot = "m", focus="none")]
+[Decision(options="Quindi ha usato la tecnologia di questo Sarcofago?",values="1")]
+[Predicate(references="1")]
+[charslot(slot = "m", name = "char_003_kalts_1#1")]
+[name="Kal'tsit"]Parliamo di un'energia così immensa che nemmeno un Sarcofago basterebbe a fornirla.
+[dialog]
+[charslot(slot = "m", focus="none")]
+[Decision(options="Ma allora come ha…",values="1")]
+[Predicate(references="1")]
+[charslot(slot = "m", name = "char_003_kalts_1#1")]
+[name="Kal'tsit"]Ho detto che non basterebbe nemmeno “un” Sarcofago.
+[name="Kal'tsit"]Non me l'aspettavo… Proprio in Columbia.
+[name="Kal'tsit"]Proprio sotto queste terre selvagge.
+[name="Kal'tsit"]Dottore, ho bisogno del tuo aiuto.
+[name="Kal'tsit"]E l'unico aiuto possibile… puoi darmelo soltanto tu.
+[dialog]
+[charslot(slot = "m", focus="none")]
+[Decision(options="E Rosmontis?;Sono in pensiero per Rosmontis.",values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot = "m", name = "char_003_kalts_1#1")]
+[name="Kal'tsit"]…
+[name="Kal'tsit"]Il combattimento è finito, non corre pericoli.
+[name="Kal'tsit"]Abbi fiducia in Rosmontis. È ancora una bambina, ma è anche un'operatrice d'élite di Rhodes Island.
+[name="Kal'tsit"]E abbi fiducia… anche negli anni che hai trascorso con lei.
+[name="Kal'tsit"]L'operazione a Chernobog, le sue giornate a Rhodes Island: niente di quel passato è andato sprecato. Anche queste esperienze l'hanno resa ciò che è.
+[name="Kal'tsit"]Farà la sua scelta, e noi non potremo che rispettarla.
+[name="Kal'tsit"]Solo che… adesso tocca anche a noi.
+[dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[delay(time=1)]
+7:45 P.M. Il generatore di focalizzazione arriva sopra il pozzo di energia
+[dialog]
+[Background(image="38_g2_colombiaoffice",screenadapt="coverall")]
+[delay(time=1)]
+[charslot(slot = "r", name = "avg_npc_526_1#1$1")]
+[charslot(slot = "l", name = "avg_npc_526_1#1$1")]
+[PlaySound(key="$d_gen_surfacefrozen", volume=1, loop=false, channel="a")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[dialog]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[CameraShake(duration=1, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.03, block=true)]
+[Effect(name="$e_fist_hit_02",x=180,layer = 1)]
+[Effect(name="$e_fist_hit_02",x=-180,layer = 1)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.5, block=true)]
+[StopSound(channel="a", fadetime=2)]
+[charslot(slot = "l", posfrom="0,0", posto="0,-100", afrom=1, ato=0, duration=1)]
+[charslot(slot = "r", posfrom="0,0", posto="0,-100", afrom=1, ato=0, duration=1)]
+[CameraShake(duration=0.8, xstrength=60, ystrength=60, vibrato=30, randomness=90, fadeout=true, block=false)]
+[playsound(key="$d_avg_mechadown")]
+[delay(time=1)]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[charslot(slot = "m", name = "avg_npc_896_1#10$1",duration=1.5, isblock=true)]
+[delay(time=1.5)]
+[charslot(slot = "m", name = "avg_npc_896_1#10$1",focus="n")]
+[PlayMusic(intro="$nervous_intro", key="$nervous_loop", volume=0.6)]
+[PlaySound(key="$d_avg_strangeclap", volume=1)]
+[delay(time=1.5)]
+[charslot]
+[name="？？？"]Magnifico.
+[name="？？？"]Mi sono sempre chiesto come facessi, con quella montagna di progetti di ricerca da seguire, a diventare anche così brava a combattere.
+[name="？？？"]E io che credevo di sfruttare bene il mio tempo. Ma tu non dormi mai?
+[charslot(slot = "m", name = "avg_npc_896_1#1$1")]
+[name="Saria"]Che ci fai qui?
+[charslot(slot = "m", name = "avg_npc_896_1#1$1")]
+[name="Saria"]Ferdinand.
+[dialog]
+[charslot]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[charslot(slot = "m", name = "avg_npc_890_1#6$1",duration=1.5)]
+[delay(time=2)]
+[name="Ferdinand"]Questo dovrei chiederlo io, Saria. Hai fatto irruzione nell'ufficio operazioni speciali dei militari a Trimounts: che cosa hai in mente?
+[charslot(slot = "m", name = "avg_npc_896_1#1$1")]
+[name="Saria"]…
+[charslot(slot = "m", name = "avg_npc_890_1#2$1")]
+[name="Ferdinand"]Fammi indovinare: cerchi qualcosa con cui raggiungere quell'affare lassù in cielo.
+[name="Ferdinand"]Per esempio, dirottare un drone pesante dell'esercito e legartici sopra?
+[charslot(slot = "m", name = "avg_npc_890_1#1$1")]
+[name="Ferdinand"]Non la stai facendo un po' troppo semplice, direttrice Saria? Non ti credevo così impulsiva.
+[charslot(slot = "m", name = "avg_npc_896_1#10$1")]
+[name="Saria"]Fatti da parte, Ferdinand. Ora non ho tempo per le tue chiacchiere.
+[charslot(slot = "m", name = "avg_npc_890_1#2$1")]
+[name="Ferdinand"]Ma guarda, che pena. Gli unici tre… e va bene, quello della Sezione esplorazioni scientifiche non conta: gli unici due direttori che la Direttrice generale ha escluso dal suo grandioso piano, e si ritrovano proprio qui.
+[charslot(slot = "m", name = "avg_npc_896_1#10$1")]
+[name="Saria"]…
+[charslot(slot = "m", name = "avg_npc_890_1#2$1")]
+[name="Ferdinand"]Che cosa vuoi fare? Fermare quella pazza?
+[charslot(slot = "m", name = "avg_npc_890_1#1$1")]
+[name="Ferdinand"]Oppure… salvarla?
+[charslot(slot = "m", name = "avg_npc_896_1#10$1")]
+[name="Saria"]Non ti devo nessun rapporto.
+[charslot(slot = "m", name = "avg_npc_890_1#1$1")]
+[name="Ferdinand"]Tranquilla, non ho intenzione di dare giudizi sul rapporto tra te e Kristen.
+[name="Ferdinand"]Sono qui apposta per aspettare te.
+[name="Ferdinand"]Ascoltami bene, Saria: non sono venuto a metterti i bastoni tra le ruote.
+[charslot(slot = "m", name = "avg_npc_896_1#2$1")]
+[name="Saria"]Ho detto: fatti da parte.
+[charslot(slot = "m", name = "avg_npc_890_1#6$1")]
+[name="Ferdinand"]E io ho detto: “ascoltami bene”.
+[dialog]
+[PlaySound(key="$d_avg_plane", volume=1)]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Image(image="38_i01", xScale=1.3, yScale=1.3, screenadapt="coverall")]
+[ImageTween(xScaleFrom=1.15, yScaleFrom=1.15, xScaleTo=1, yScaleTo=1, duration=60, block=false)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[name="Saria"]…È il rumore di un velivolo.
+[name="Saria"]Ferdinand, da dove salta fuori quel velivolo?
+[name="Ferdinand"]Il “Progetto Arco d'Orizzonte” non è soltanto la superarma che Kristen sta facendo galleggiare in cima al cielo: è un intero piano strategico.
+[name="Ferdinand"]Ho mosso qualche conoscenza e ho preso in prestito un velivolo usato per la manutenzione di “Arco-01”. E già che c'ero, ho fatto saltare in aria tutti gli altri.
+[name="Ferdinand"]In tutta Columbia, sappilo, non ce ne sono molti, di velivoli con equipaggio in grado di volare in sicurezza a una quota vicina allo strato di barriera.
+[name="Ferdinand"]A loro non servirà molto tempo per far arrivare altri velivoli d'alta quota da Max D.C., ma per te, e per me, è più che sufficiente.
+[name="Saria"]Mi stai proponendo di collaborare.
+[name="Saria"]E credi davvero di esserne all'altezza?
+[name="Ferdinand"]Sei sempre la stessa, Saria.
+[name="Ferdinand"]Sempre con quell'aria di chi saprebbe risolvere qualsiasi problema anche senza il mio aiuto.
+[name="Ferdinand"]Cosa di cui, peraltro, non dubito minimamente.
+[name="Ferdinand"]Saria, come ti ho già detto, non c'è nessun bisogno di scontrarci.
+[name="Ferdinand"]Il generatore di focalizzazione è arrivato sopra il pozzo di energia, e il pozzo ha già cominciato ad accumulare.
+[name="Ferdinand"]Se lasciamo che la situazione vada avanti così, qualunque cosa voglia fare Kristen e comunque vada a finire, il Ministero della Difesa sarà chiamato a pagare il conto.
+[name="Ferdinand"]Quanto alla Rhine Lab, che gli ha fatto da “complice”, che fine farà possiamo immaginarlo tutti e due.
+[name="Saria"]E anche tu sei finito, Ferdinand: sia come uomo di paglia dei militari, sia come ex direttore della Rhine Lab.
+[name="Ferdinand"]Esatto.
+[name="Ferdinand"]Ma io non ho intenzione di lasciar correre.
+[name="Ferdinand"]Siamo ancora in tempo.
+[name="Ferdinand"]Se riusciamo a far atterrare dolcemente il generatore di focalizzazione prima che l'energia venga eccitata, c'è ancora margine per rimediare.
+[name="Saria"]Quello che vuoi salvare è la tua pelle o la Rhine Lab?
+[dialog]
+[delay(time=1.5)]
+[name="Ferdinand"]…Ha importanza?
+[name="Saria"]Faresti meglio a essere sincero, Ferdinand.
+[name="Saria"]Avevi già pronto questo velivolo: sapevi da un pezzo che Kristen sarebbe arrivata a tanto.
+[name="Ferdinand"]…Credevo che tutte quelle scartoffie della Sezione difesa avessero ormai smussato il tuo intuito di ricercatrice.
+[name="Ferdinand"]Comunque, non da così tanto tempo come credi.
+[name="Saria"]Pensi davvero che quest'azzardo possa salvare qualcosa?
+[name="Ferdinand"]…Se non lo pensassi anche tu, perché saresti venuta qui?
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[image]
+[Background(image="38_g2_colombiaoffice",screenadapt="coverall")]
+[charslot(slot = "r", name = "avg_npc_890_1#1$1")]
+[charslot(slot = "l", name = "avg_npc_896_1#1$1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot(slot = "r", name = "avg_npc_890_1#1$1", focus="r")]
+[name="Ferdinand"]Saria, sai qual è la cosa che ho sentito più a fondo in quest'ultimo periodo?
+[name="Ferdinand"]Che del nome della Rhine Lab, a quanto pare, non importa niente a nessuno.
+[name="Ferdinand"]Agli altri interessano soltanto le risorse per la ricerca che la Rhine Lab può dare loro, oppure quello che sta facendo Kristen.
+[charslot(slot = "r", name = "avg_npc_890_1#7$1", focus="r")]
+[name="Ferdinand"]A come andrà a finire Kristen ci avrai pensato, forse. Ma hai pensato a che ne sarà della Rhine?
+[charslot(slot = "l", name = "avg_npc_896_1#1$1", focus="l")]
+[name="Saria"]…
+[charslot(slot = "r", name = "avg_npc_890_1#7$1", focus="r")]
+[name="Ferdinand"]Sì, lo capisco: siete venuti tutti attratti dal suo carisma.
+[name="Ferdinand"]E io, mano sul cuore, posso forse dire di no? Anch'io.
+[charslot(slot = "r", name = "avg_npc_890_1#1$1", focus="r")]
+[name="Ferdinand"]Ma la Rhine Lab è il frutto del sangue e del sudore di tutti noi. Non posso accettare che lei dia fuoco a qualcosa in cui ho messo anche il mio.
+[charslot(slot = "r", name = "avg_npc_890_1#6$1", focus="r")]
+[name="Ferdinand"]Per nessuna ragione al mondo.
+[name="Ferdinand"]Perciò, se serve a tirare indietro la Rhine dall'orlo del precipizio, preferisco fare la bestia zannuta al guinzaglio dei militari. Ho forse torto?
+[charslot(slot = "l", name = "avg_npc_896_1#9$1", focus="l")]
+[name="Saria"]Non mi aspettavo di sentirti dire una cosa del genere.
+[charslot(slot = "r", name = "avg_npc_890_1#2$1", focus="r")]
+[name="Ferdinand"]Sembra una battuta da direttrice della Sezione difesa, eh?
+[name="Ferdinand"]Anzi, a dirla tutta, dovrei farmi dare anche il tuo stipendio.
+[charslot(slot = "l", name = "avg_npc_896_1#1$1", focus="l")]
+[name="Saria"]Non sono più la direttrice della Sezione difesa.
+[charslot(slot = "r", name = "avg_npc_890_1#2$1", focus="r")]
+[name="Ferdinand"]Bene. Quando sarà tutto finito, andrò a parlare del mio aumento con Jara.
+[charslot(slot = "l", name = "avg_npc_896_1#1$1", focus="l")]
+[name="Saria"]Prima dovrai farti riassumere.
+[charslot(slot = "r", name = "avg_npc_890_1#1$1", focus="r")]
+[name="Ferdinand"]Però su una cosa hai ragione.
+[name="Ferdinand"]Salvare la Rhine… non è il mio unico scopo.
+[name="Ferdinand"]Io ho bisogno della Rhine, e la Rhine ha bisogno di me: lo dico con la testa e con il cuore.
+[charslot(slot = "r", name = "avg_npc_890_1#1$1", focus="r")]
+[name="Ferdinand"]Ma—
+[charslot(slot = "r", name = "avg_npc_890_1#6$1", focus="r")]
+[name="Ferdinand"]A essere sincero, sono curioso.
+[name="Ferdinand"]Si tratta di Kristen, della Kristen che conosciamo. I militari credono che voglia bombardare chissà che cosa. Figuriamoci.
+[name="Ferdinand"]Abbiamo lavorato con lei così a lungo che sappiamo tutti che persona è. E tu, certo, la conosci meglio di chiunque di noi.
+[name="Ferdinand"]Saria, dimmi la verità: che cosa vuole fare, in fin dei conti?
+[name="Ferdinand"]Fino a che punto si spingerà?
+[charslot(slot = "l", name = "avg_npc_896_1#1$1", focus="l")]
+[name="Saria"]Ho delle congetture.
+[charslot(slot = "r", name = "avg_npc_890_1#1$1", focus="r")]
+[name="Ferdinand"]Congetture. Parola molto prudente.
+[dialog]
+[delay(time=1)]
+[charslot(slot = "r", name = "avg_npc_890_1#6$1", focus="r")]
+[name="Ferdinand"]Allora, vieni o no?
+[charslot(slot = "l", name = "avg_npc_896_1#1$1", focus="l")]
+[name="Saria"]…
+[charslot(slot = "l", name = "avg_npc_896_1#1$1", focus="l")]
+[name="Saria"]I droni che stanno attaccando in questo momento, per ora, non riescono a perforare la corazza del generatore di focalizzazione né a raggiungere la quota a cui è sospeso.
+[name="Saria"]Ma abbattere questo tuo velivolo da manutenzione non sarebbe affatto difficile.
+[name="Saria"]E scommetto che i militari e la Maylander stanno già schierando droni speciali, con più potenza di fuoco e una quota operativa più alta, e magari anche mezzi da sbarco carichi di soldati. Che entrino in azione è solo questione di tempo.
+[charslot(slot = "l", name = "avg_npc_896_1#10$1", focus="l")]
+[name="Saria"]Dovremo attraversare il fuoco incrociato dei droni con questo tuo piccolo velivolo, quasi senza corazza e senza nemmeno un'arma a bordo.
+[charslot(slot = "r", name = "avg_npc_890_1#1$1", focus="r")]
+[name="Ferdinand"]In effetti è un tantino rischioso.
+[charslot(slot = "l", name = "avg_npc_896_1#1$1", focus="l")]
+[name="Saria"]Piloto io.
+[charslot(slot = "r", name = "avg_npc_890_1#1$1", focus="r")]
+[name="Ferdinand"]Come ti pare.
+[charslot(slot = "r", name = "avg_npc_890_1#6$1", focus="r")]
+[name="Ferdinand"]Però, sei sicura di saperlo guidare, questo coso?
+[charslot(slot = "l", name = "avg_npc_896_1#6$1", focus="l")]
+[name="Saria"]…All'università… avevo preso lezioni.
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[delay(time=1)]
+7:50 P.M. Il generatore di focalizzazione raggiunge quota 3000 metri
+[dialog]
+[Background(image="38_g14_energywell",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[charslot(slot = "m", name = "avg_1031_slent2_1#1$2", posfrom="300,0", posto="0,0", duration=1.5, isblock=true)]
+[name="Silence"]Ugh…
+[name="Silence"]È già da un po' che la reazione del mediatore… sembra più forte.
+[name="Silence"]Dovrebbe… essere qui vicino.
+[dialog]
+[charslot(slot = "m", name = "avg_1031_slent2_1#6$2")]
+[delay(time=1)]
+[charslot(slot = "m", posfrom="0,0", posto="100,0", afrom=1, ato=0, duration=1)]
+[charslot(slot = "m", action="zoom", poszoom = "0.5,0.5", scale=0.95,  duration=1, isblock=true)]
+[delay(time=1)]
+[PlaySound(key="$rungeneral", volume=1)]
+[charslot(slot = "r", name = "avg_npc_530_1#1$1", posfrom="-600,0", posto="0,0", duration=1.5)]
+[delay(time=1)]
+[charslot(slot = "l",  name = "avg_npc_901_1#1$1", posfrom="-300,0", posto="0,0", duration=1.5)]
+[delay(time=2)]
+[charslot(slot = "r", name = "avg_npc_530_1#1$1", focus="r")]
+[name="Ricercatore"]Niente, non funziona!
+[name="Ricercatore"]L'indicatore di energia non mostra più nessun dato!
+[charslot(slot = "l",  name = "avg_npc_901_1#1$1", focus="l")]
+[name="Soldato columbiano"]Si è fermato?
+[charslot(slot = "r", name = "avg_npc_530_1#1$1", focus="r")]
+[name="Ricercatore"]No! Ha superato il valore massimo che lo strumento può segnare!
+[name="Ricercatore"]Nel manuale tecnico non c'è scritto niente di una situazione così!
+[charslot(slot = "l",  name = "avg_npc_901_1#1$1", focus="l")]
+[name="Soldato columbiano"]Lascia perdere quel *gergo columbiano* di manuale tecnico e trovami una soluzione!
+[charslot(slot = "r", name = "avg_npc_530_1#1$1", focus="r")]
+[name="Ricercatore"]Ma le linee che alimentano l'impianto dovrebbero essere già state staccate tutte…
+[name="Ricercatore"]Tutta questa energia… da dove diavolo arriva?
+[charslot(slot = "l",  name = "avg_npc_901_1#1$1", focus="l")]
+[name="Soldato columbiano"]Mi stai dicendo che quest'energia, che ci ridurrebbe in cenere al minimo contatto, è spuntata dal nulla?
+[charslot(slot = "r", name = "avg_npc_530_1#1$1", focus="r")]
+[name="Ricercatore"]Ehm, questa tua ipotesi andrebbe ancora dimostrata…
+[charslot(slot = "l",  name = "avg_npc_901_1#1$1", focus="l")]
+[name="Soldato columbiano"]Chiudi il becco e continua a cercare una soluzione, o ti ci butto dentro per primo!
+[charslot(slot = "r", name = "avg_npc_530_1#1$1", focus="r")]
+[name="Ricercatore"]Ricontrollo da capo. Linee… interruttori… nodi energetici…
+[charslot(slot = "l",  name = "avg_npc_901_1#1$1", focus="l")]
+[name="Soldato columbiano"]Questo affare… non è che questo affare esplode?
+[charslot(slot = "r", name = "avg_npc_530_1#1$1", focus="r")]
+[name="Ricercatore"]Nel manuale tecnico… ehm, direi che, a occhio e croce, l'energia accumulata ha già superato il valore teorico di sicurezza della struttura.
+[charslot(slot = "l",  name = "avg_npc_901_1#1$1", focus="l")]
+[name="Soldato columbiano"]E se esplode, che succede?
+[charslot(slot = "r", name = "avg_npc_530_1#1$1", focus="r")]
+[name="Ricercatore"]Non… non lo so…
+[charslot(slot = "l",  name = "avg_npc_901_1#1$1", focus="l")]
+[name="Soldato columbiano"]…Ehi, fammi un po' di analisi.
+[name="Soldato columbiano"]Se dovesse davvero succedere qualcosa… arriverebbe fino a Yorktown? Non è lontana da qui!
+[charslot(slot = "r", name = "avg_npc_530_1#1$1", focus="r")]
+[name="Ricercatore"]Y-Yorktown? Non saprei…
+[charslot(slot = "l",  name = "avg_npc_901_1#1$1", focus="l")]
+[name="Soldato columbiano"]Dimmi solo quanto sarebbe grande l'esplosione!
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Soldato columbiano"]L'avevo detto io a mio cognato, che venire a fare il pioniere vicino a Trimounts non era una buona idea! Qui ci vivono solo pazzi!
+[charslot(slot = "r", name = "avg_npc_530_1#1$1", focus="r")]
+[name="Ricercatore"]C-ci sto lavorando, sto calcolando!
+[charslot(slot = "l",  name = "avg_npc_901_1#1$1", focus="l")]
+[name="Soldato columbiano"]*Gergo columbiano*, voi scienziati siete tutti pazzi! Pazzi furiosi!
+[name="Soldato columbiano"]Ma in quella testa non ce l'avete, uno straccio di fusibile? Tutti i giorni a riempirvi la bocca di progetti che sembrano chissà quanto straordinari, e a quello che succede se va tutto a rotoli non ci pensate mai?
+[name="Soldato columbiano"]Il tanto decantato spirito scientifico di Trimounts sarebbe questo? Costruire una bomba gigante che si accende da sola e che non c'è verso di spegnere?
+[charslot(slot = "r", name = "avg_npc_530_1#1$1", focus="r")]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Ricercatore"]Questo progetto non è mio! È il vostro colonnello che mi ha spedito qui a dare una mano!
+[name="Ricercatore"]Io… se dipendesse da me, avrei fatto di sicuro qualche esperimento in più…
+[charslot(slot = "l",  name = "avg_npc_901_1#1$1", focus="l")]
+[name="Soldato columbiano"]Ma non dire stronzate, vi conosco fin troppo bene! Alla gente come voi basta il minimo segno di successo per perdere la testa!
+[charslot(slot = "r", name = "avg_npc_530_1#1$1", focus="r")]
+[name="Ricercatore"]Ma… a dirigere questo progetto non era gente del Ministero della Difesa?
+[charslot(slot = "l",  name = "avg_npc_901_1#1$1", focus="l")]
+[name="Soldato columbiano"]…Allora sono pazzi anche loro! Quando mia nonna disse che si trasferivano in Columbia per farsi una vita, io li avevo avvertiti: Columbia è un Paese fatto di pazzi!
+[name="Soldato columbiano"]Maledizione, hai finito con quei calcoli?! Niente, devo fare una telefonata…
+[dialog]
+[PlaySound(key="$d_avg_phonestop", volume=1)]
+[delay(time=1.5)]
+[name="Soldato columbiano"]Perché non riesco a chiamare?
+[charslot(slot = "r", name = "avg_npc_530_1#1$1", focus="r")]
+[name="Ricercatore"]Forse la densità di energia è troppo alta e disturba la trasmissione del segnale…
+[charslot(slot = "l",  name = "avg_npc_901_1#1$1", focus="l")]
+[name="Soldato columbiano"]Maledizione, maledizione!
+[name="Soldato columbiano"]Dove prende meglio? Se cambio corridoio serve a qualcosa?
+[dialog]
+[PlaySound(key="$rungeneral", volume=1)]
+[charslot(slot = "l", posfrom="0,0", posto="-300,0", afrom=1, ato=0, duration=1, isblock=true)]
+[delay(time=1.5)]
+[charslot(slot = "m", name = "avg_1031_slent2_1#9$2", focus="none", duration = 1)]
+[charslot(slot = "m", action="zoom", poszoom = "0.5,0.5", scale=0.95, duration=0)]
+[charslot(slot = "m", posfrom="100,0", posto="0,0", duration = 2, isblock=true)]
+[delay(time=1)]
+[name="Silence"]…
+[dialog]
+[charslot(slot = "m", posfrom="0,0", posto="-300,0", focus="r", afrom = 1, ato = 0, duration=0.5, isblock=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[PlaySound(key="$d_avg_crwddiscuss_inside", volume=0.6, loop=true, channel="a")]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=1)]
+[StopSound(channel="a", fadetime=2)]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[charslot(slot = "m", name = "avg_1031_slent2_1#1$2",  posfrom="300,0", posto="0,0", duration = 1, isblock=true)]
+[name="Silence"]Qui ormai è il caos totale.
+[charslot(slot = "m", name = "avg_1031_slent2_1#5$2")]
+[name="Silence"]Il trasferimento di energia… non si può fermare? Che cosa vuole fare, Kristen?
+[name="Silence"]Mmh…
+[name="Silence"]La reazione del mediatore continua ad aumentare…
+[name="Silence"]Il mediatore modificato dal professore dovrebbe essere tutto a bordo del generatore di focalizzazione. Perché anche qui c'è una reazione così violenta…?
+[charslot(slot = "m", name = "avg_1031_slent2_1#2$2")]
+[name="Silence"]Ugh… Devo…
+[dialog]
+[PlaySound(key="$d_avg_energywell", volume=0, loop=true, channel="b")]
+[SoundVolume(volume=0.8, channel="b",fadetime=1)]
+[delay(time=2)]
+[charslot(slot = "m", name = "avg_1031_slent2_1#1$2")]
+[name="Silence"]Dov'è il passaggio? Devo scendere ancora.
+[dialog]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[charslot(duration=1.5, isblock=true)]
+[delay(time=2)]
+[StopSound(channel="b", fadetime=1)]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[charslot(slot = "m", name = "avg_npc_893_1#6$1", duration=1.5)]
+[delay(time=2)]
+[name="Jara"]…
+[charslot(slot = "m", name = "avg_npc_893_1#6$1")]
+[name="Jara"]Sigh… Silence.
+[name="Jara"]Alla fine sei venuta qui: è questa la direzione in cui hai scelto di andare avanti.
+[charslot(slot = "m", name = "avg_npc_893_1#2$1")]
+[name="Jara"]Ogni volta che Parvis mi chiedeva dei posti per nuovi assunti, mi diceva che la qualità a cui dava più peso, in un ricercatore, era l'ostinazione ad “andare avanti”.
+[name="Jara"]Non mi stupisce che ti abbia dato voti così alti.
+[name="Jara"]…
+[charslot(slot = "m", name = "avg_npc_893_1#1$1")]
+[name="Jara"]E tu… Tu, in questo momento, a che cosa starai pensando?
+[name="Jara"]Kristen.
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=1)]
+[charslot]
+[dialog]
+[Background(image="bg_cave_2",screenadapt="coverall")]
+[charslot(slot = "m", name = "char_003_kalts_1#1")]
+[PlaySound(key="$d_avg_cavewaterdrop", volume=1, loop=true, channel="a")]
+[Delay(time=1)]
+[playMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.6)]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot(slot = "m", focus="none")]
+[Decision(options="È questa la nostra destinazione?;Kristen ha nascosto davvero bene i suoi segreti.",values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot = "m", name = "char_003_kalts_1#1")]
+[name="Kal'tsit"]…
+[dialog]
+[charslot(slot = "m", name = "char_003_kalts_1#1")]
+[name="Kal'tsit"]In questo periodo ho indagato su diversi luoghi di Trimounts in cui la Rhine Lab aveva condotto dei rilievi, e alla fine ho trovato questo posto.
+[name="Kal'tsit"]E la realtà non si discosta molto da ciò che avevo immaginato.
+[dialog]
+[delay(time=1)]
+[charslot(slot = "m", name = "char_003_kalts_1#1", focus = "n")]
+Kal'tsit dà qualche colpetto alla parete di roccia accanto a sé.
+[charslot(slot = "m", name = "char_003_kalts_1#1", focus = "m")]
+[name="Kal'tsit"]Il pozzo di energia del “Progetto Arco d'Orizzonte” è a poche centinaia di metri da noi. Se ti andasse di fare una gita, temo che Kristen abbia preparato una strada anche per quello.
+[dialog]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[charslot(duration=1.5, isblock=true)]
+[charslot(slot = "m", focus="none")]
+[Decision(options="Kal'tsit.",values="1")]
+[Predicate(references="1")]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[BackgroundTween(xScaleFrom=1, yScaleFrom=1, xScaleTo=1.15, yScaleTo=1.15, duration=20)]
+[delay(time=3)]
+[dialog]
+[name="Kal'tsit"]…Dr.{@nickname}.
+[name="Kal'tsit"]Avrai ormai intuito che, se Rhodes Island è intervenuta con tanta decisione nella vicenda di Trimounts, non è solo per le persone e i fatti che hai visto.
+[dialog]
+[Decision(options="Le persone…?;I fatti…?",values="1;2")]
+[Predicate(references="1;2")]
+[name="Kal'tsit"]Silence, Ifrit e Saria, Loken e Rosmontis… persino l'Anima morta che si fa chiamare Tin Man: sono tutti soltanto persone comuni, lontane dalla verità.
+[name="Kal'tsit"]Quanto ai disordini alla Rhine Lab e a Kristen fuori controllo, i militari e la Fondazione Maylander sono come pesi messi ancora una volta sui piatti della bilancia, che si sforzano di salvare le apparenze di un Paese civile.
+[name="Kal'tsit"]…Ma niente di tutto questo è la cosa più importante, né la più preoccupante.
+[name="Kal'tsit"]Fin dal principio Kristen è entrata in contatto con qualcosa che va ben oltre l'immaginazione di chiunque, e da lì ha lanciato il suo assalto al cielo.
+[name="Kal'tsit"]Temo che le sue azioni portino a Terra qualcosa di imprevisto. Era mia intenzione fermarla prima… ma abbiamo tardato di un passo.
+[name="Kal'tsit"]Su Terra, oggi, interferire in cose del genere non è più semplice. La civiltà è cresciuta molto più di quanto immaginassi.
+[name="Kal'tsit"]Prima o poi l'umanità arriverà a compiere questo passo.
+[dialog]
+[charslot(slot = "m", focus="none")]
+[Decision(options="Perché non condividi quello che sai con gli altri?;Kristen non sta solo cercando di sfondare il cielo?",values="1;2")]
+[Predicate(references="1")]
+[name="Kal'tsit"]Non è che non l'abbia mai fatto. È solo che, di solito, non è finita bene.
+[name="Kal'tsit"]Anche nella Rhodes Island di oggi Amiya, Closure, o le cacciatrici legate ad Ægir… sanno già molte cose, quelle che servono a risolvere i loro problemi.
+[name="Kal'tsit"]Ma quando ari un campo non ti curi del perché all'orizzonte si formino nuvole, pioggia e fulmini. Forse, però, vorresti sapere quando arriverà la prossima tempesta.
+[name="Kal'tsit"]L'arroganza dei nobili e dei politici, le Catastrofi sempre più frequenti, le stime del raccolto, le nuove regole sulle tasse: sono queste le fondamenta della vita. E a dire il vero, a molti non interessa nemmeno questo.
+[name="Kal'tsit"]Il destino degli altri non li riguarda.
+[name="Kal'tsit"]Dal punto di vista di chi vive su Terra, anche scegliendo di credere a conoscenze e informazioni così remote, che cosa si potrebbe fare? A che servirebbe?
+[name="Kal'tsit"]Solo pochissimi saggi, attenti a tutto ciò che li circonda, sanno continuare a pensare.
+[name="Kal'tsit"]Gli altri, di fronte a ciò che supera la loro comprensione, per difendere il comodo guscio della propria ignoranza scelgono quasi sempre lo scherno o la persecuzione.
+[name="Kal'tsit"]Loro sono soltanto “da compatire”, ma è per questo che la verità si allontana.
+[dialog]
+[charslot(slot = "m", focus="none")]
+[Predicate(references="2")]
+[name="Kal'tsit"]“Sfondare”. È una descrizione neutra, eppure il tuo inconscio dà ancora per scontato che il “cielo” non debba avere limiti.
+[name="Kal'tsit"]Per qualunque studioso di questa terra, tutto ciò che accade lassù è un fenomeno naturale ancora irrisolto, proprio come le Catastrofi e l'oceano.
+[name="Kal'tsit"]Le persone si interrogano sul cielo, ne esplorano i misteri, analizzano ogni cosa con le loro conoscenze e la loro filosofia. Ne studiano i fenomeni, ma non pensano che “il cielo non dovrebbe essere così”.
+[name="Kal'tsit"]Tanti bambini hanno sognato di volare lassù, e tutti imparano presto che nel cielo non si vola liberi.
+[name="Kal'tsit"]L'altitudine di droni e velivoli è rigidamente limitata, e ogni bestia piumata spiega le ali entro i confini del proprio istinto.
+[name="Kal'tsit"]Su questa terra, oggi, è semplice buon senso. Nessuno ha mai messo in dubbio il sorgere del sole e il tramontare della luna, né il crescere di ogni cosa vivente.
+[name="Kal'tsit"]Ma Kristen, ostinata, ha scelto di “non crederci”. Come un poeta che non crede che i sogni siano finti.
+[dialog]
+[Predicate(references="1;2")]
+[charslot(slot = "m", focus="none")]
+[Decision(options="Non è la prima volta che mi spieghi le cose solo all'ultimo momento.;……;Comincio a chiedermi che cosa ci sia, laggiù.",values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Background(image="bg_cave_2",screenadapt="coverall", xScale=1.15, yScale=1.15,fadetime=1)]
+[playsound(key="$d_gen_walk_n")]
+[delay(time=1.5)]
+[charslot(slot = "m", name = "char_003_kalts_1#1",duration=1.5, isblock=true)]
+[name="Kal'tsit"]Prima promettimi una cosa, Dottore.
+[dialog]
+[charslot(slot = "m", focus="none")]
+[Decision(options="Dimmi.;……;Ho forse scelta?",values="1;2;3")]
+[Predicate(references="1;2;3")]
+[charslot(slot = "m", name = "char_003_kalts_1#1")]
+[name="Kal'tsit"]Qualunque cosa ti accada d'ora in poi, qualunque cosa ti torni in mente, non vacillare. Io sono al tuo fianco.
+[name="Kal'tsit"]Se dovessi scegliere di… No, non lo farai.
+[name="Kal'tsit"]Io credo nel Dottore che ha accompagnato Amiya e Rhodes Island fino a oggi, e credo anche che, a modo tuo, tu abbia già messo in conto tutto questo.
+[name="Kal'tsit"]…Anche se, in ogni caso, non ci resta molto tempo.
+[dialog]
+[charslot(slot = "m", focus="none")]
+[Decision(options="……",values="1")]
+[Predicate(references="1")]
+[stopmusic(fadetime=1)]
+[charslot(slot = "m", focus="all")]
+[name="Kal'tsit"]—Aspetta.
+[name="Kal'tsit"]Indietro, Dottore. Le spiegazioni dovranno attendere.
+[dialog]
+[charslot]
+Segui lo sguardo di Kal'tsit: in alto, sulla parete di roccia nerissima, si annida un pericoloso bagliore argenteo.
+Una donna si tiene avvinghiata alla parete di stalattiti con la sola coda e, come se fluttuasse a mezz'aria, vi squadra divertita.
+Senti salire l'inquietudine.
+Non perché Ho'olheyak vi è comparsa davanti all'improvviso, ma perché ti rendi conto che Kal'tsit, prudente quanto un automa, ha commesso un errore che persino a te sembra da principianti.
+Ho'olheyak si posa lentamente accanto a voi. Il suo sorriso divertito ti graffia il cuore.
+[dialog]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[charslot(slot = "m", name = "avg_npc_536_1#1$1",duration=1.5, isblock=true)]
+[name="Ho'olheyak"]Ti credevo una persona più prudente, dottoressa di Rhodes Island.
+[charslot(slot = "m", name = "avg_npc_536_1#3$1")]
+[name="Ho'olheyak"]Anche se, mh-mh… non pensavo nemmeno che avreste davvero trovato questo posto. Neanche Kristen mi aveva mai detto dove fosse di preciso.
+[charslot(slot = "m", name = "char_003_kalts_1#1")]
+[name="Kal'tsit"]Serpente Piumato.
+[charslot(slot = "m", name = "avg_npc_536_1#3$1")]
+[name="Ho'olheyak"]…
+[charslot(slot = "m", name = "char_003_kalts_1#1")]
+[name="Kal'tsit"]Tradire la Fondazione Maylander equivale a seppellire il tuo futuro in Columbia. Quello che ti ha promesso Kristen dev'essere molto più generoso di quanto la Maylander possa darti.
+[name="Kal'tsit"]Tu e la tua famiglia avete scelto una strada senza ritorno. E ora cerchi, nelle ricerche della Direttrice generale e di Loken, la fonte del potere della tua razza.
+[name="Kal'tsit"]Ti consiglio di fermarti. Questo non è inseguire il tuo antico io, è solo un modo di autodistruggersi. Nel corso del tempo i Divini hanno perso quei loro poteri leggendari, e tra loro e le altre razze, quelle degli Antichi, non c'è più alcuna—
+[dialog]
+[charslot]
+[PlayMusic(intro="$nervous_intro", key="$nervous_loop", volume=0.6)]
+Le parole di Kal'tsit vengono interrotte.
+[dialog]
+[PlaySound(key="$d_avg_bldwhoosh", volume=1)]
+La coda di Ho'olheyak si è già posata, silenziosa, sulla tua gola.
+[charslot(slot = "m", name = "char_003_kalts_1#1")]
+[name="Kal'tsit"]…
+[charslot(slot = "m", name = "avg_npc_536_1#3$1")]
+[name="Ho'olheyak"]Mh, quell'espressione calma e quel tono pacato sembrano fatti apposta per mettere pressione: così la tua testa, che pare una banca dati, può trasformare le parole in armi.
+[charslot(slot = "m", name = "avg_npc_536_1#2$1")]
+[name="Ho'olheyak"]Ma sai, a volte… questa retorica non funziona.
+[name="Ho'olheyak"]Il Sarcofago lasciato da Loken e i documenti che Kristen ha avuto chissà dove bastano già a realizzare il sogno che inseguiamo da tanto, quel sogno pieno di forza e di autorità.
+[name="Ho'olheyak"]Guarda adesso… guarda me. I miei capelli, la mia pelle, la mia coda: la memoria mi dice che vengono tutti da un sangue che avrebbe dovuto essere nobile. Il sangue del Serpente Piumato.
+[charslot(slot = "m", name = "avg_npc_536_1#7$1")]
+[name="Ho'olheyak"]Sono forte, vero, “Dottore”?
+[dialog]
+[charslot(slot = "m", focus="none")]
+[Decision(options="Non posso negarlo.;Potresti parlare togliendo la coda, per favore?",values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot = "m", name = "avg_npc_536_1#3$1")]
+[name="Ho'olheyak"]Ahah… La tua calma non mi dispiace. Però vedi, se volessi spezzarti il collo, non dovrei nemmeno sforzarmi troppo.
+[charslot(slot = "m", name = "avg_npc_536_1#1$1")]
+[name="Ho'olheyak"]Ricordo che anche quella volta la scena era questa. Senza quei suoi marchingegni prodigiosi, Kristen non è molto più robusta di una persona qualunque. Avrei potuto strangolarla allo stesso modo.
+[name="Ho'olheyak"]Eppure lei ha liquidato la “forza” con due parole, come se niente fosse.
+[name="Ho'olheyak"]Gli scienziati un po' invasati non mi piacciono granché, ma lei mi ha costretta a chiedermi: a parte il mio sangue, io che cosa sono?
+[name="Ho'olheyak"]È ironico. Le sue parole erano come spine nella schiena. Ha insultato la missione e i ricordi che ho ereditato, e io volevo persino fargliela pagare—
+[charslot(slot = "m", name = "avg_npc_536_1#4$1")]
+[name="Ho'olheyak"]—ma lei sembrava così inattaccabile. Serena, come chi dalla vita ha già avuto tutto.
+[charslot(slot = "m", name = "avg_npc_536_1#10$1")]
+[name="Ho'olheyak"]Quella serenità mi faceva… invidia, e mi metteva addosso un'inquietudine da impazzire.
+[charslot(slot = "m", name = "char_003_kalts_1#1")]
+[name="Kal'tsit"]Lei ti ha… convinta?
+[name="Kal'tsit"]Che cosa vuoi?
+[charslot(slot = "m", name = "avg_npc_536_1#1$1")]
+[name="Ho'olheyak"]Voglio vedere come andrà a finire, intuire le sue vere intenzioni, dissotterrare la sua eredità. E poi le porterò via tutto quello che pensava mentre si faceva beffe di me.
+[charslot(slot = "m", name = "avg_npc_536_1#4$1")]
+[name="Ho'olheyak"]Forse così avrò la mia risposta. Prima di tornare, come tanto desidero, all'epoca in cui il popolo del Serpente Piumato era invincibile, voglio sapere che valore abbia tutto questo, nel mondo di oggi—
+[name="Ho'olheyak"]—che valore abbia io.
+[charslot(slot = "m", name = "avg_npc_536_1#3$1")]
+[name="Ho'olheyak"]Ecco che cosa vuole fare Ho'olheyak. Spero che non vi mettiate in mezzo, “Dottore”, signora Kal'tsit.
+[dialog]
+[StopSound(channel="a", fadetime=2)]
+[Dialog]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=2)]
+[charslot]
+[Image]

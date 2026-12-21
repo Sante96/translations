@@ -1,0 +1,829 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[stopmusic]
+[Dialog]
+[Background(image="35_g9_yumensuburb",screenadapt="coverall")]
+[Delay(time=1)]
+[PlayMusic(intro="$nervous_intro", key="$nervous_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=2)]
+[charslot(slot="m",name="avg_npc_795_1#1$1",duration=0.7)]
+[delay(time=1)]
+[name="Sentinella di Yumen A"]Ora che siamo entrati a Yumen, dovremmo essere al sicuro.
+[charslot(slot="m",name="avg_4080_lin_1#1$1",focus="m")]
+[name="Lin Yühsia"]Non abbassate la guardia.
+[charslot(slot="m",name="avg_4080_lin_1#1$1",focus="m")]
+[name="Lin Yühsia"]Prima torniamo al campo e mandiamo i dati all'Osservatorio Imperiale. Poi faremo rapporto al generale Zuo su quello che è successo fuori città.
+[charslot(slot="m",name="avg_npc_795_1#1$1",focus="m")]
+[name="Sentinella di Yumen A"]Sì.
+[dialog]
+[charslot]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[CameraShake(duration=1, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.03, block=true)]
+[PlaySound(key="$d_avg_arrow_rain", volume=1,delay=0.2)]
+[PlaySound(key="$d_avg_sandsword", volume=1)]
+[PlaySound(key="$d_avg_glassbroken", volume=1,delay=0.4)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.5, block=true)]
+[delay(time=2)]
+[charslot(slot="m",name="avg_4080_lin_1#8$1",focus="m")]
+[name="Lin Yühsia"]Hmpf, non ho neanche finito di parlare.
+[charslot(slot="m",name="avg_npc_795_1#1$1",focus="m")]
+[name="Sentinella di Yumen A"]Un'imboscata! Proteggete l'inviata Lin e ripieghiamo!
+[charslot(slot="m",name="avg_4080_lin_1#1$1",focus="m")]
+[name="Lin Yühsia"]Inutile. Siamo già circondati.
+[dialog]
+[character]
+[delay(time=1)]
+[PlaySound(key="$d_gen_soldiersrun", volume=1)]
+[charslot(slot="l",bstart=0.2,bend=0.7,name="avg_npc_794_1#1$1",duration=1,afrom=1,ato=1,posfrom="-800,0",posto="0,0")]
+[charslot(slot="r",bstart=0.2,bend=0.7,name="avg_npc_794_1#1$1",duration=1,afrom=1,ato=1,posfrom="800,0",posto="0,0")]
+[delay(time=1.5)]
+[charslot(duration=0.2)]
+[delay(time=0.2)]
+[charslot(slot="m",name="avg_npc_796_1#1$1",focus="m")]
+[name="Sentinella di Yumen B"]Bloccare i soldati dell'esercito dentro Yumen! Chi siete?!
+[dialog]
+[charslot]
+[charslot(slot="l",name="avg_npc_794_1#1$1",duration=0.7)]
+[charslot(slot="r",name="avg_npc_794_1#1$1",duration=0.7)]
+[delay(time=1)]
+[name="Assalitore sconosciuto"]…
+[charslot]
+[charslot(slot="m",name="avg_npc_796_1#1$1",focus="m")]
+[name="Sentinella di Yumen B"]Attenta, inviata Lin!
+[Dialog]
+[stopmusic(fadetime=1)]
+[PlaySound(key="$d_avg_battlefield_environment", volume=0.4, loop=true, channel="steam")]
+[delay(time=1)]
+[Dialog]
+[PlayMusic(intro="$warchaos_intro", key="$warchaos_loop", volume=0.4)]
+[charslot(slot="r",name="avg_npc_794_1#1$1",posfrom = "500,0", posto = "-100,0",duration = 0.5,isblock=false)]
+[playsound(key="$rungeneral",channel="run")]
+[PlaySound(key="$e_skill_skulsrsword", volume=1)]
+[CameraShake(duration=0.5, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[PlaySound(key="$swordtsing2",volume=0.3)]
+[PlaySound(key="$d_avg_axehitscrape", volume=1)]
+[stopsound(channel="run")]
+[charslot(slot = "m", action="shake",random=true, power=8, times=60,isblock=false,duration=0.2)]
+[charslot(slot="m",name="avg_npc_796_1#1$1",posfrom = "0,0", posto = "-200,0",duration = 0.3,isblock=true)]
+[PlaySound(key="$swordtsing1",volume=0.3)]
+[charslot(slot="m",name="avg_npc_796_1#1$1",posfrom = "-200,0", posto = "-400,0",duration = 0.5,afrom=1,ato=0,isblock=false)]
+[charslot(slot="l",name="avg_4080_lin_1#1$1",posfrom = "-500,0", posto = "0,0",duration = 0.5,isblock=false)]
+[Dialog]
+[charslot(slot = "right",posfrom = "800,0", posto = "-200,0",duration = 0.3,isblock=true)]
+[CameraShake(duration=0.5, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[PlaySound(key="$d_avg_wepncontact", volume=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.05, block=true)]
+[charslot(slot = "right", name = "avg_npc_794_1#1$1",posfrom = "-100,0", posto = "0,0",duration = 0.2,isblock=true)]
+[delay(time=0.5)]
+[charslot(slot = "right",focus="r")]
+[name="Assalitore sconosciuto"]Trasformare la sabbia in vetro… Che Arti curiose.
+[dialog]
+[charslot]
+[CameraShake(duration=1, xstrength=20, ystrength=15, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_avg_wepncontact", volume=1)]
+[PlaySound(key="$swordtsing4",delay=0.1)]
+[delay(time=1.5)]
+[charslot(slot="m",name="avg_4080_lin_1#9$1",focus="m")]
+[name="Lin Yühsia"]Già fuori città qualcosa non mi tornava…
+[charslot(slot="m",name="avg_4080_lin_1#1$1",focus="m")]
+[name="Lin Yühsia"]Volete i dati di osservazione della Catastrofe, vero? Avete teso l'agguato alla squadra di messaggeri e li avete massacrati, ma i dati non li avete trovati, così avete dovuto sistemare tutto alla bell'e meglio per farlo sembrare un saccheggio dei predoni… Che lavoro grossolano.
+[dialog]
+[charslot]
+[charslot(slot="l",name="avg_npc_794_1#1$1",duration=0.7)]
+[charslot(slot="r",name="avg_npc_794_1#1$1",duration=0.7)]
+[delay(time=1)]
+[name="Assalitore sconosciuto"]Prima uccidete quella donna, deve averli addosso lei. Attenti alle sue Arti.
+[charslot]
+[charslot(slot="m",name="avg_4080_lin_1#11$1",focus="m")]
+[name="Lin Yühsia"]Contate sul numero? Heh…
+[dialog]
+[charslot]
+[PlaySound(key="$d_avg_singleblunt", volume=1)]
+[delay(time=0.8)]
+[PlaySound(key="$d_avg_singleblunt", volume=1)]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.1, block=true)]
+[PlaySound(key="$d_avg_hammer", volume=0.8)]
+[PlaySound(key="$d_sp_ballista",volume=0.3)]
+[PlaySound(key="$b_char_rockexplo",delay=0.04)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=false)]
+[Delay(time=1)]
+Qualcosa di pesante fende l'aria, spazza via il sicario davanti a Lin Yühsia e, senza perdere slancio, va a schiantarsi sul lastricato, mandando in pezzi le pietre.
+È un comune martello. Ha forgiato ferro e spaccato pietre chissà per quanto tempo, finché la testa ruvida non si è fatta liscia.
+Un uomo raccoglie il martello e si piazza davanti a Lin Yühsia.
+È un comune fabbro di lame. Il volto, arrossato dal fuoco della fornace e poi solcato dal vento e dalla sabbia, sembra un tamburo di guerra dismesso: ruvido, ma ancora resistente.
+[dialog]
+[charslot]
+[charslot(slot="l",name="avg_npc_789_1#10$1",duration=0.7)]
+[charslot(slot="r",name="avg_npc_296_1#1$1",duration=0.7)]
+[delay(time=1)]
+[charslot(slot="l",name="avg_npc_789_1#2$1",focus="l")]
+[name="？？？"]Come osate!
+[charslot(slot="l",name="avg_npc_794_1#1$1")]
+[charslot(slot="r",name="avg_npc_794_1#1$1")]
+[name="Assalitore sconosciuto"]…
+[dialog]
+[PlaySound(key="$d_avg_crowdrun", volume=1,channel="2")]
+[charslot(duration=1.5,isblock=true)]
+[stopSound(channel="2", fadetime=1)]
+[stopsound(channel="steam",fadetime=1)]
+[delay(time=2)]
+[dialog]
+[charslot]
+[charslot(slot="l",name="avg_npc_789_1#5$1",focus="r")]
+[charslot(slot="r",name="avg_npc_296_1#5$1",focus="r")]
+[name="Du Yaoye"]Zio Meng, li inseguo!
+[charslot(slot="l",name="avg_npc_789_1#5$1",focus="l")]
+[name="Meng Tieyi"]Yaoye, prima guarda come stanno quei soldati, presto.
+[charslot(slot="r",name="avg_npc_296_1#1$1",focus="r")]
+[name="Du Yaoye"]…Va bene.
+[dialog]
+[Dialog]
+[stopmusic(fadetime=1.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[charslot]
+[delay(time=1.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[playMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.4)]
+[Delay(time=1)]
+[charslot(slot="r",name="avg_npc_296_1#1$1",focus="l")]
+[charslot(slot="l",name="avg_npc_789_1#10$1",focus="l")]
+[name="Meng Tieyi"]Quei furfanti picchiano per uccidere. Lei sta bene, signorina?
+[charslot]
+[charslot(slot="m",name="avg_4080_lin_1#12$1",focus="m")]
+[name="Lin Yühsia"]…
+[charslot(slot="m",name="avg_4080_lin_1#8$1",focus="m")]
+[name="Lin Yühsia"]Ci vuole altro per farmi del male.
+[charslot]
+[charslot(slot="l",name="avg_npc_789_1#1$1",focus="r")]
+[charslot(slot="r",name="avg_npc_296_1#1$1",focus="r")]
+[name="Du Yaoye"]Alcuni soldati sono feriti, ma non sono in pericolo di vita. Sono solo svenuti.
+[charslot(slot="r",name="avg_npc_296_1#1$1",focus="r")]
+[name="Du Yaoye"]Attaccare i soldati in piena città, alla luce del sole! Chissà da dove salta fuori questa gente.
+[charslot(slot="r",name="avg_npc_296_1#9$1",focus="r")]
+[name="Du Yaoye"]Zio Meng, perché non mi hai lasciata andare? Ne prendevo uno e lo facevamo parlare!
+[charslot(slot="l",name="avg_npc_789_1#10$1",focus="l")]
+[name="Meng Tieyi"]Non sappiamo ancora chi abbiamo di fronte… Yaoye, non essere sempre così avventata.
+[name="Meng Tieyi"]Dagli abiti, lei non è di Yumen, signorina, eppure la scortano i soldati della guarnigione: non dev'essere una persona qualunque. Posso chiederle perché questa banda ce l'aveva con lei?
+[charslot]
+[charslot(slot="m",name="avg_4080_lin_1#2$1",focus="m")]
+[name="Lin Yühsia"]Affari di Stato. Non faccia altre domande.
+[charslot]
+[charslot(slot="l",name="avg_npc_789_1#10$1",focus="r")]
+[charslot(slot="r",name="avg_npc_296_1#5$1",focus="r")]
+[name="Du Yaoye"]Ma guarda questa…!
+[charslot]
+[charslot(slot="m",name="avg_4080_lin_1#1$1",focus="m")]
+[name="Lin Yühsia"]E voi chi siete? Perché siete qui?
+[charslot]
+[charslot(slot="l",name="avg_npc_789_1#10$1",focus="l")]
+[charslot(slot="r",name="avg_npc_296_1#1$1",focus="l")]
+[name="Meng Tieyi"]Meng Tieyi. Ho una Fucina delle Spade nella zona sud della città. E lei è Du Yaoye, è appena arrivata da Shangshu…
+[charslot(slot="r",name="avg_npc_296_1#2$1",focus="r")]
+[name="Du Yaoye"]Titolare della “Logistica Xingyu”, la prima compagnia di logistica di Yumen.
+[charslot(slot="l",name="avg_npc_789_1#10$1",focus="l")]
+[name="Meng Tieyi"]Stavamo andando alla porta della città ad accogliere qualcuno.
+[charslot(slot="r",name="avg_npc_296_1#2$1",focus="r")]
+[name="Du Yaoye"]Due dei ragazzi che ho portato con me da Shangshu sono alla loro prima scorta qui a Yumen, e per giunta è un incarico grosso, proteggere dei messaggeri delle Catastrofi! È ovvio che li voglio accogliere.
+[charslot(slot="r",name="avg_npc_296_1#1$1",focus="r")]
+[name="Du Yaoye"]Zio Meng, a quest'ora dovrebbero essere di ritorno…
+[charslot]
+[charslot(slot="m",name="avg_4080_lin_1#6$1",focus="m")]
+[name="Lin Yühsia"]Messaggeri delle Catastrofi…
+[charslot(slot="m",name="avg_4080_lin_1#1$1",focus="m")]
+[name="Lin Yühsia"]Credo che non serva più che ci andiate.
+[musicvolume(volume=0.2, fadetime=1)]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Delay(time=1)]
+[Background(image="35_g7_zuosroom",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[musicvolume(volume=0.4, fadetime=1)]
+[dialog]
+[charslot]
+[charslot(slot="l",name="avg_npc_788_1#1$1",duration=0.7)]
+[charslot(slot="r",name="char_2005_weiyw_1#1",duration=0.7)]
+[delay(time=1)]
+[charslot(slot="r",name="char_2005_weiyw_1#1",focus="r")]
+[name="Wei Yenwu"]…
+[charslot(slot="l",name="avg_npc_788_1#9$1",focus="l")]
+[name="Zuo Xuanliao"]Signor Wei, ha messo gli occhi su un'altra delle armi della mia tenda?
+[name="Zuo Xuanliao"]E va bene, tanto a me non servono più. Se le piacciono, perché non si porta a Lungmen l'intera armeria?
+[charslot(slot="r",name="char_2005_weiyw_1#1",focus="r")]
+[name="Wei Yenwu"]Lei scherza, marchese Pingsui. Anche se a lei non servono più, amico mio, queste armi devono restare a Yumen.
+[charslot(slot="l",name="avg_npc_788_1#1$1",focus="l")]
+[name="Zuo Xuanliao"]Se ricordo bene, dieci anni fa, signor Wei, vinse una scommessa con me e si portò via una spada celebre che avevo appena trovato. E cinque anni fa approfittò di una bevuta per portarsi via un arco, dono della Corte dei Maestri Celesti.
+[charslot(slot="r",name="char_2005_weiyw_1#1",focus="r")]
+[name="Wei Yenwu"]Allora oggi beviamo e scommettiamo: vinca pure quanto vuole, e non mi dia più vantaggio.
+[charslot(slot="l",name="avg_npc_788_1#1$1",focus="l")]
+[name="Zuo Xuanliao"]Dicevo per scherzo. In tutti questi anni Lungmen ha rifornito Yumen senza sosta, e senza un solo ritardo. Basterebbe questo perché le dovessi qualche regalo, signor Wei.
+[charslot(slot="r",name="char_2005_weiyw_1#1",focus="r")]
+[name="Wei Yenwu"]Ho fatto solo il mio dovere.
+[charslot(slot="l",name="avg_npc_788_1#1$1",focus="l")]
+[name="Zuo Xuanliao"]Ma lei è il governatore di Lungmen, amico mio, e ha mille impegni… Venire oggi fin qui a ispezionare Yumen, questo non rientrerà mica nei suoi doveri?
+[charslot(slot="r",name="char_2005_weiyw_1#2",focus="r")]
+[name="Wei Yenwu"]Diciamo che è una questione privata.
+[charslot(slot="r",name="char_2005_weiyw_1#1",focus="r")]
+[name="Wei Yenwu"]Qualche giorno senza il governatore Wei non basta a gettare Lungmen nel caos. E se Wei Yenwu ne approfitta per rivedere i vecchi amici, non è poi una brutta cosa.
+[charslot(slot="r",name="char_2005_weiyw_1#2",focus="r")]
+[name="Wei Yenwu"]Il giorno in cui il Gran Maestro lascerà l'incarico è vicino. È l'occasione per salutarlo.
+[charslot(slot="l",name="avg_npc_788_1#1$1",focus="l")]
+[name="Zuo Xuanliao"]Il congedo del Gran Maestro è davvero una faccenda spinosa.
+[charslot(slot="l",name="avg_npc_788_1#8$1",focus="l")]
+[name="Zuo Xuanliao"]La sua spada va sistemata con la dovuta cura.
+[charslot]
+[name="Chongyue"]Eh, gira e rigira, l'argomento spinoso torna sempre a cadere sulla mia testa.
+[stopmusic(fadetime=1)]
+[dialog]
+[charslot]
+[delay(time=1)]
+[playsound(key="$d_gen_walk_n")]
+[charslot(slot="l",name="avg_2023_ling_1#1$1",duration=1.5)]
+[charslot(slot="r",name="avg_2024_chyue_1#1$1",duration=1.5)]
+[playMusic(key="$midautumn", volume=0.4)]
+[delay(time=2)]
+[charslot]
+[charslot(slot="m",name="char_2005_weiyw_1#1",focus="m")]
+[name="Wei Yenwu"]Gran Maestro, signorina Ling, da quanto tempo.
+[charslot(slot="m",name="avg_2024_chyue_1#1$1",focus="m")]
+[name="Chongyue"]È passato un bel po', in effetti.
+[charslot(slot="m",name="avg_2023_ling_1#3$1",focus="m")]
+[name="Ling"]Oh!
+[charslot(slot="m",name="avg_2023_ling_1#8$1",focus="m")]
+[name="Ling"]Tanti vecchi amici che si ritrovano nello stesso giorno: è proprio l'occasione per bere fino in fondo. Generale Zuo, il vino l'ha già fatto preparare?
+[charslot(slot="m",name="avg_npc_788_1#9$1",focus="m")]
+[name="Zuo Xuanliao"]Per tutto quello che ha fatto per Yumen, signorina Ling, dovrei bere con lei ben più di un bicchiere. 
+[charslot(slot="m",name="avg_npc_788_1#1$1",focus="m")]
+[name="Zuo Xuanliao"]Ma per oggi il vino dovrà aspettare ancora un poco.
+[charslot(slot="m",name="avg_npc_788_1#1$1",focus="m")]
+[name="Zuo Xuanliao"]Ho sentito che ha già deciso, Gran Maestro: affiderà la spada a chi uscirà primo dai duelli?
+[charslot(slot="m",name="avg_2024_chyue_1#1$1",focus="m")]
+[name="Chongyue"]Le arti marziali sono solo la prima prova. Per stabilire se qualcuno merita che gliela affidi, ho anche altri criteri.
+[charslot(slot="m",name="avg_2024_chyue_1#4$1",focus="m")]
+[name="Chongyue"]Credevo che lei ne fosse al corrente già da tempo, generale Zuo.
+[charslot(slot="m",name="avg_npc_788_1#1$1",focus="m")]
+[name="Zuo Xuanliao"]L'ultima volta che me ne ha parlato, Gran Maestro, la situazione non era quella di oggi.
+[charslot(slot="m",name="avg_2024_chyue_1#1$1",focus="m")]
+[name="Chongyue"]Ma per me quella spada va affidata a una persona adatta, non a una situazione adatta.
+[charslot(slot="m",name="avg_npc_788_1#7$1",focus="m")]
+[name="Zuo Xuanliao"]Intende dire, Gran Maestro, che in tutto questo tempo, nell'esercito o a corte, tra chi ha avuto alle spalle e chi ha davanti agli occhi, non ha trovato nessuno di adatto?
+[charslot(slot="m",name="avg_2024_chyue_1#1$1",focus="m")]
+[name="Chongyue"]…
+[charslot]
+[name="？？？"]Che bell'animazione.
+[dialog]
+[playsound(key="$d_gen_walk_n")]
+[charslot(slot="m",name="avg_npc_301_1#1$1",duration=1.5)]
+[delay(time=2)]
+[charslot(slot="m",name="avg_npc_788_1#2$1",focus="m")]
+[name="Zuo Xuanliao"]Le chiedo perdono per non esserle venuto incontro, Gran Precettore.
+[charslot(slot="m",name="char_2005_weiyw_1#1",focus="m")]
+[name="Wei Yenwu"]Dopo tanti anni, Gran Precettore, la trovo ancora in ottima forma.
+[charslot(slot="m",name="avg_npc_301_1#1$1",focus="m")]
+[name="Gran Precettore"]Voi tutti avete il merito di presidiare i confini della Grande Yan, e avete una tempra fuori dal comune. Vedervi riuniti qui oggi è una gioia anche per i miei occhi.
+[charslot(slot="m",name="avg_npc_301_1#1$1",focus="m")]
+[name="Gran Precettore"]Ma ci sono questioni urgenti, e non c'è tempo per lunghe chiacchiere.
+[charslot(slot="m",name="avg_npc_301_1#4$1",focus="m")]
+[name="Gran Precettore"]Ci siamo tutti. Generale Zuo, congeda gli altri.
+[dialog]
+[charslot]
+[PlaySound(key="$d_gen_soldiersrun",volume=0.7)]
+[delay(time=3)]
+[charslot(slot="m",name="avg_npc_301_1#1$1",focus="m")]
+[name="Gran Precettore"]Venendo qui ho incontrato per caso un esploratore del battaglione di pattuglia, di ritorno da fuori città. Sentiamo da lui come stanno le cose.
+[charslot(slot="m",name="avg_npc_796_1#1$1",focus="m")]
+[name="Soldato di pattuglia"]Quattro ore fa le sentinelle sulle mura hanno visto in lontananza un segnale di soccorso.
+[stopmusic(fadetime=3)]
+[name="Soldato di pattuglia"]Siamo accorsi sul posto e abbiamo scoperto… che la squadra di messaggeri delle Catastrofi partita da Yumen tre giorni fa è stata intercettata e sterminata.
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[charslot(slot="m",name="avg_npc_788_1#4$1",focus="m")]
+[name="Zuo Xuanliao"]…!
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[charslot]
+[Background(image="35_g5_swordcastingworkshop",screenadapt="coverall")]
+[Delay(time=1)]
+[playMusic(intro="$darkness02_intro", key="$darkness02_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]
+[charslot(slot="l",name="avg_npc_789_1#10$1",focus="l")]
+[charslot(slot="r",name="avg_npc_296_1#1$1",focus="l")]
+[name="Meng Tieyi"]Yaoye, ma questo non è lo stendardo di scorta che hai disegnato tu? Perché lo metti via?
+[charslot(slot="r",name="avg_npc_296_1#6$1",focus="r")]
+[name="Du Yaoye"]…
+[charslot(slot="l",name="avg_npc_789_1#3$1",focus="l")]
+[name="Meng Tieyi"]Pensi di tornartene a casa? Ti sei pentita, non avresti dovuto mandare i due Qi a fare quella scorta?
+[charslot(slot="r",name="avg_npc_296_1#1$1",focus="r")]
+[name="Du Yaoye"]Mi sono pentita di non essere andata con loro.
+[charslot(slot="l",name="avg_npc_789_1#6$1",focus="l")]
+[name="Meng Tieyi"]Hai sentito anche tu quella funzionaria: di dieci, non ne è rimasto vivo nessuno. E quelli che hanno ricevuto il segnale e sono andati in soccorso, sulla via del ritorno sono stati assaliti anche loro.
+[charslot(slot="l",name="avg_npc_789_1#5$1",focus="l")]
+[name="Meng Tieyi"]Non sono certo semplici predoni. Se ci fossi stata anche tu, che cosa sarebbe cambiato?
+[charslot(slot="r",name="avg_npc_296_1#1$1",focus="r")]
+[name="Du Yaoye"]…Zio Meng, a te sono capitate tante volte, cose così?
+[charslot(slot="l",name="avg_npc_789_1#10$1",focus="l")]
+[name="Meng Tieyi"]Tu che dici?
+[charslot(slot="r",name="avg_npc_296_1#7$1",focus="r")]
+[name="Du Yaoye"]…
+[charslot(slot="l",name="avg_npc_789_1#10$1",focus="l")]
+[name="Meng Tieyi"]Più di dieci anni fa l'Agenzia di Scorte Xingyu ha fatto qualche scorta fino a Yumen, ed è allora che ho conosciuto tuo padre. In questi ultimi anni ci siamo sentiti poco, ma ci lega una bella amicizia.
+[charslot(slot="r",name="avg_npc_296_1#1$1",focus="r")]
+[name="Du Yaoye"]Anche papà parla spesso di te.
+[charslot(slot="l",name="avg_npc_789_1#10$1",focus="l")]
+[name="Meng Tieyi"]Quindici giorni fa ti sei presentata di corsa alla mia Fucina, dicendo che volevi fondare una compagnia di logistica tutta tua.
+[name="Meng Tieyi"]Saranno passati poco più di dieci anni, ma ormai non c'è cosa che non sia cambiata. Che i giovani vogliano mettersi in proprio è normale.
+[charslot(slot="l",name="avg_npc_789_1#8$1",focus="l")]
+[name="Meng Tieyi"]E poi, quando si tratta di accompagnare un carico, riconoscere le strade e cavarsela nelle terre selvagge, ne sai quanto un vecchio del mestiere. Non per niente sei la figlia dell'“Interrogatore del Gelo”.
+[charslot(slot="l",name="avg_npc_789_1#10$1",focus="l")]
+[name="Meng Tieyi"]È per questo che ti ho accolta. Di logistica moderna non m'intendo granché, ma dopo tanti anni a Yumen, qualche occasione potevo trovartela.
+[charslot(slot="l",name="avg_npc_789_1#9$1",focus="l")]
+[name="Meng Tieyi"]E adesso, a quanto pare, ho mandato i tuoi amici alla rovina…
+[charslot(slot="r",name="avg_npc_296_1#1$1",focus="r")]
+[name="Du Yaoye"]Sono io che ho portato i due Qi a Yumen, e sono sempre io che li ho mandati a scortare i messaggeri.
+[charslot(slot="r",name="avg_npc_296_1#3$1",focus="r")]
+[name="Du Yaoye"]La responsabilità è mia, e non mi tiro indietro.
+[charslot(slot="l",name="avg_npc_789_1#8$1",focus="l")]
+[name="Meng Tieyi"]Se ne hai coscienza, sono più tranquillo.
+[charslot(slot="l",name="avg_npc_789_1#10$1",focus="l")]
+[name="Meng Tieyi"]Agenzia di scorte o logistica, la sostanza non cambia: in gioco ci sono vite umane, ed è per delle vite umane che lo si fa. Se vuoi farti un nome in questo mestiere, devi sapere quanto pesa quello che porti sulle spalle.
+[name="Meng Tieyi"]Yaoye, che un domani tu prenda o no questa strada, quello che provi in questo momento ricordatelo per sempre.
+[charslot(slot="r",name="avg_npc_296_1#2$1",focus="r")]
+[name="Du Yaoye"]…Mh. Certo che me lo ricorderò.
+[charslot(slot="r",name="avg_npc_296_1#6$1",focus="r")]
+[name="Du Yaoye"]Ma chi li ha uccisi, giuro che non la passerà liscia!
+[stopmusic(fadetime=2)]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[charslot]
+[Delay(time=1)]
+[playMusic(intro="$path_intro", key="$path_loop", volume=0.4)]
+[Background(image="25_g04_yaninn",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[musicvolume(volume=0.4, fadetime=1)]
+[dialog]
+[charslot]
+[charslot(slot="l",name="avg_243_waaifu_1#1$1",duration=0.7,isblock=true)]
+[delay(time=1)]
+[charslot(slot="r",name="avg_322_lmlee_1#10$1",duration=0.7,focus="r")]
+[name="Lee"]Un'altra giornata di corsa, eh? Su, riposati.
+[charslot(slot="r",name="avg_322_lmlee_1#10$1",focus="r")]
+[name="Lee"]Ti ho tenuto da parte due piatti. Li ho già fatti riscaldare in cucina.
+[charslot(slot="r",name="avg_322_lmlee_1#9$1",focus="r")]
+[name="Lee"]Il cuoco di questa locanda ha una mano fuori dal comune, quasi quasi gli rubo qualche trucco.
+[charslot(slot="l",name="avg_243_waaifu_1#6$1",focus="l")]
+[name="Waai Fu"]Non ho fame… Non mi va giù niente.
+[charslot(slot="r",name="avg_322_lmlee_1#1$1",focus="r")]
+[name="Lee"]Quello sciagurato di tuo padre va trovato, ma bisogna anche mangiare. Se non hai forze, quando sarà il momento, come fai a dargliele?
+[charslot(slot="l",name="avg_243_waaifu_1#1$1",focus="l")]
+[name="Waai Fu"](Prende le bacchette in silenzio)
+[charslot(slot="r",name="avg_322_lmlee_1#4$1",focus="r")]
+[name="Lee"]E quella mano…?
+[charslot(slot="l",name="avg_243_waaifu_1#4$1",focus="l")]
+[name="Waai Fu"]Oggi, durante l'incontro, l'ho sbattuta per sbaglio… È una sciocchezza, non è niente! A Yumen l'arena è aperta dalla mattina alla sera, e ci salgono un sacco di avversari forti, ma alla fine ho vinto io!
+[charslot(slot="r",name="avg_322_lmlee_1#1$1",focus="r")]
+[name="Lee"]Ecco perché la locanda tiene sempre tutte quelle medicine… Aspetta, vado a prendertene un po'.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[charslot(slot="r",name="avg_322_lmlee_1#1$1",focus="r")]
+[name="Lee"]Dammi la mano.
+[charslot(slot="l",name="avg_243_waaifu_1#1$1",focus="l")]
+[name="Waai Fu"]Ah, sì.
+[charslot(slot="r",name="avg_322_lmlee_1#8$1",focus="r")]
+[name="Lee"]Solo in momenti così mi torna in mente che, in fondo, sei pur sempre la figlia di Huai Tianpei.
+[charslot(slot="l",name="avg_243_waaifu_1#10$1",focus="l")]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Waai Fu"]Io non gli assomiglio per niente!
+[charslot(slot="l",name="avg_243_waaifu_1#10$1",focus="l")]
+[name="Waai Fu"]Un uomo fatto e finito che pianta tutto e scappa quando gli gira: non ha nessun senso di responsabilità.
+[charslot(slot="l",name="avg_243_waaifu_1#8$1",focus="l")]
+[name="Waai Fu"]È vero che me la cavo benissimo anche da sola, ma quando se n'è andato di casa ero ancora minorenne: quello è un reato!
+[charslot(slot="r",name="avg_322_lmlee_1#10$1",focus="r")]
+[name="Lee"]Hai ragione. Perciò, quando lo troveremo, dovremmo portarlo di peso dritto all'L.G.D.
+[charslot(slot="l",name="avg_243_waaifu_1#5$1",focus="l")]
+[name="Waai Fu"]…
+[charslot(slot="l",name="avg_243_waaifu_1#6$1",focus="l")]
+[name="Waai Fu"]Zio Lee, secondo te è davvero qui a Yumen?
+[charslot(slot="r",name="avg_322_lmlee_1#9$1",focus="r")]
+[name="Lee"]Si dice che un anno fa qualcuno l'abbia visto in giro da queste parti. L'informazione viene dallo zio Liang: non mi resta che credergli.
+[charslot(slot="l",name="avg_243_waaifu_1#5$1",focus="l")]
+[name="Waai Fu"]Se è davvero a Yumen, ormai dovrebbe aver visto il mio nome nella classifica dell'arena, alla porta della città. E in tutti questi anni, anche solo passando da Lungmen, poteva fare un salto a vedermi…
+[charslot(slot="l",name="avg_243_waaifu_1#6$1",focus="l")]
+[name="Waai Fu"]Alla fine, è che non vuole cercarmi, o che mi sta evitando di proposito?
+[charslot(slot="r",name="avg_322_lmlee_1#2$1",focus="r")]
+[name="Lee"]Che cosa passi nel cuore di un padre quando pensa a suo figlio, non te lo so proprio dire.
+[charslot(slot="r",name="avg_322_lmlee_1#1$1",focus="r")]
+[name="Lee"]Ma il sangue non è acqua, e questo, qualunque cosa succeda, non cambierà mai.
+[charslot(slot="r",name="avg_322_lmlee_1#1$1",focus="r")]
+[name="Lee"]Io ho sempre creduto che voi due, prima o poi, vi sareste ritrovati. Il problema è se, una volta faccia a faccia, ognuno troverà la risposta che cerca.
+[charslot(slot="l",name="avg_243_waaifu_1#5$1",focus="l")]
+[name="Waai Fu"]A dire il vero… ancora adesso non so se sono pronta a vederlo.
+[charslot(slot="r",name="avg_322_lmlee_1#1$1",focus="r")]
+[name="Lee"]Allora prova a pensarci: se adesso uscissi e te lo trovassi davanti, proprio qui in strada, che cosa faresti?
+[charslot(slot="l",name="avg_243_waaifu_1#7$1",focus="l")]
+[name="Waai Fu"]…
+[charslot(slot="l",name="avg_243_waaifu_1#9$1",focus="l")]
+[name="Waai Fu"]Gli darei un bel calcio sul mento.
+[Dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[charslot]
+[Background(image="35_g7_zuosroom",screenadapt="coverall")]
+[Delay(time=1)]
+[playMusic(intro="$darkness02_intro", key="$darkness02_loop", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]
+[charslot(slot="m",name="avg_npc_796_1#1$1",focus="m")]
+[name="Soldato di pattuglia"]Questa è la situazione. I dati sulla Catastrofe sono stati consegnati alla stazione d'osservazione dell'Osservatorio Imperiale, che in base ai calcoli ha già proposto una nuova rotta corretta.
+[name="Soldato di pattuglia"]I soldati feriti sono stati tutti affidati alle cure dei medici. Del resto del caso si sta ancora occupando l'inviata Lin.
+[charslot(slot="m",name="char_2005_weiyw_1#1",focus="m")]
+[name="Wei Yenwu"]Mh…
+[charslot(slot="m",name="avg_npc_788_1#2$1",focus="m")]
+[name="Zuo Xuanliao"]Ho capito. Puoi andare.
+[dialog]
+[charslot(slot="m",name="avg_npc_796_1#1$1",focus="m")]
+[playsound(key="$d_gen_walk_n")]
+[delay(time=0.5)]
+[charslot(duration=1.5)]
+[Delay(time=2)]
+[charslot(slot="m",name="avg_npc_788_1#6$1",focus="m")]
+[name="Zuo Xuanliao"]La Catastrofe si avvicina, e in un momento così critico, dentro Yumen, è potuta accadere una cosa simile. È una mia mancanza.
+[charslot(slot="m",name="avg_npc_301_1#1$1",focus="m")]
+[name="Gran Precettore"]Il rammarico lascialo da parte.
+[charslot(slot="m",name="avg_npc_301_1#1$1",focus="m")]
+[name="Gran Precettore"]Quel che conta è l'identità dei criminali che seminano disordine in città. Hai qualche idea, marchese Pingsui?
+[charslot(slot="m",name="avg_npc_788_1#1$1",focus="m")]
+[name="Zuo Xuanliao"]…Gli “Shanhaizhong”.
+[charslot(slot="m",name="avg_npc_788_1#1$1",focus="m")]
+[name="Zuo Xuanliao"]Vent'anni fa avrebbero dovuto finire in trappola tutti, dal primo all'ultimo.
+[charslot(slot="m",name="avg_npc_301_1#2$1",focus="m")]
+[name="Gran Precettore"]Mille anni fa la caccia ai Feranmut mise fine all'epoca in cui spadroneggiavano sulle terre della Grande Yan, ma non riuscì a spegnere nel cuore degli uomini la fede in quelle creature smisurate.
+[charslot(slot="m",name="avg_npc_301_1#1$1",focus="m")]
+[name="Gran Precettore"]C'è sempre stato chi ne adora la potenza e li venera come dèi. Si fanno chiamare seguaci dei Feranmut, si riuniscono in fazioni, e vanno in cerca delle loro tracce.
+[charslot(slot="m",name="avg_npc_301_1#1$1",focus="m")]
+[name="Gran Precettore"]La Sovrintendenza di Sui segue da sempre i movimenti di questa organizzazione fuorilegge. Dopo i disordini scatenati da quel criminale, pare che questi ribelli abbiano sentito una sorta di richiamo, e le loro azioni sono tornate a farsi più frequenti.
+[charslot(slot="m",name="avg_npc_301_1#1$1",focus="m")]
+[name="Gran Precettore"]Si sono dati il nome di “Shanhaizhong”, e proclamano: “Monti e mari, fino ai confini del mondo, torneranno tutti al loro signore”.
+[charslot(slot="m",name="avg_npc_301_1#1$1",focus="m")]
+[name="Gran Precettore"]È uno slogan assurdo, ma di fedeli, in effetti, ne ha attirati parecchi. Negli Shanhaizhong c'è gente di ogni provenienza, e nel nome dei Feranmut tramano la rivolta.
+[charslot(slot="m",name="avg_2024_chyue_1#8$1",focus="m")]
+[name="Chongyue"]Vecchi rancori di oltre mille anni… e c'è chi fatica a lasciarli andare più di noi.
+[charslot(slot="m",name="avg_npc_788_1#1$1",focus="m")]
+[name="Zuo Xuanliao"]In vent'anni, è la seconda volta che alzano le mani su Yumen.
+[charslot(slot="m",name="avg_npc_301_1#1$1",focus="m")]
+[name="Gran Precettore"]Yumen stessa è un monumento alla vittoria della Grande Yan sui Feranmut. Quei malfattori avranno sempre un motivo per volerle nuocere.
+[charslot(slot="m",name="avg_npc_788_1#1$1",focus="m")]
+[name="Zuo Xuanliao"]Yumen è alla vigilia di un lungo viaggio, e gli Shanhaizhong puntano dritti alle informazioni sulla Catastrofe. Temo che abbiano già saputo dove finirà, questa volta, il viaggio della città.
+[charslot(slot="m",name="avg_npc_301_1#1$1",focus="m")]
+[name="Gran Precettore"]Indagate a fondo, e subito. La sicurezza di Yumen va garantita: non sono ammessi errori.
+[charslot(slot="m",name="avg_npc_788_1#1$1",focus="m")]
+[name="Zuo Xuanliao"]…
+[charslot(slot="m",name="avg_npc_788_1#7$1",focus="m")]
+[name="Zuo Xuanliao"]Non ci sono riusciti vent'anni fa, e a maggior ragione non ci riusciranno adesso.
+[charslot(slot="m",name="avg_npc_301_1#1$1",focus="m")]
+[name="Gran Precettore"]Oggi vi avevo convocati per decidere insieme che cosa fare della spada del Gran Maestro.
+[charslot(slot="m",name="avg_npc_301_1#1$1",focus="m")]
+[name="Gran Precettore"]Dopo i fatti di Shangshu, possiamo essere certi che quel criminale sta già prendendo contatto con gli altri rappresentanti.
+[charslot(slot="m",name="avg_npc_301_1#4$1",focus="m")]
+[name="Gran Precettore"]Nella spada del Gran Maestro è sigillato un dodicesimo della coscienza della Bestia Sui.
+[charslot(slot="m",name="avg_npc_788_1#7$1",focus="m")]
+[name="Zuo Xuanliao"]Proprio per questo, come si può consegnarla come se fosse un gioco?
+[charslot(slot="m",name="avg_2024_chyue_1#8$1",focus="m")]
+[name="Chongyue"]…
+[charslot(slot="m",name="avg_npc_301_1#1$1",focus="m")]
+[name="Gran Precettore"]Al momento, delle altre centottanta pietre nere non si hanno notizie, e nessuno può prevedere dove cadrà la sua prossima mossa.
+[charslot(slot="m",name="avg_npc_301_1#1$1",focus="m")]
+[name="Gran Precettore"]Se paragoniamo la confusione delle cose del mondo a una partita a go, nessuno può dire di superarlo nel calcolo.
+[charslot(slot="m",name="avg_npc_301_1#1$1",focus="m")]
+[name="Gran Precettore"]La Sovrintendenza di Sui gli è troppo vicina: se fosse lei a custodire la spada, temo che otterremmo l'effetto contrario.
+[charslot(slot="m",name="avg_npc_301_1#1$1",focus="m")]
+[name="Gran Precettore"]Contro un avversario simile, una mossa azzardata può rivelarsi una mossa magistrale. Trovare la persona giusta, estranea alla partita, e affidarle la spada del Gran Maestro: anche questa può essere una soluzione.
+[charslot(slot="m",name="avg_2024_chyue_1#8$1",focus="m")]
+[name="Chongyue"]Questo mio fratello, alla fine, ha creato non pochi problemi a tutti voi.
+[charslot(slot="m",name="avg_npc_788_1#8$1",focus="m")]
+[name="Zuo Xuanliao"]…Se è questo che pensano sia il Gran Precettore sia il Gran Maestro, per ora non ho obiezioni.
+[charslot(slot="m",name="avg_npc_301_1#1$1",focus="m")]
+[name="Gran Precettore"]Gran Maestro.
+[charslot(slot="m",name="avg_2024_chyue_1#1$1",focus="m")]
+[name="Chongyue"]Che cosa desidera dirmi, Gran Precettore?
+[charslot(slot="m",name="avg_npc_301_1#1$1",focus="m")]
+[name="Gran Precettore"]Aiuta il marchese Pingsui a stroncare gli Shanhaizhong in città. È l'ultimo incarico che la Sovrintendenza di Sui ti affida.
+[charslot(slot="m",name="avg_npc_301_1#1$1",focus="m")]
+[name="Gran Precettore"]Una volta trovata la persona a cui affidare la spada, la corte ti permetterà di viaggiare liberamente per tutto il territorio di Yan, e non interferirà più.
+[charslot(slot="m",name="avg_npc_301_1#1$1",focus="m")]
+[name="Gran Precettore"]La gente di Yumen non saprà chi sei, né il tuo nome; tra cent'anni, forse, né tu né io saremo più al mondo. Ma gli archivi della Sovrintendenza di Sui serberanno per sempre il ricordo di tutto ciò che hai fatto per la Grande Yan.
+[charslot(slot="m",name="avg_2024_chyue_1#6$1",focus="m")]
+[name="Chongyue"]Il lungo sogno sta per finire: a che serve tenere il conto di queste cose?
+[charslot(slot="m",name="avg_2024_chyue_1#9$1",focus="m")]
+[name="Chongyue"]Non so soltanto se rammaricarmi del fatto che, alla fine, non potrò stare accanto a questa città fino all'ultimo.
+[charslot(slot="m",name="avg_2023_ling_1#1$1",focus="m")]
+[name="Ling"]Mh…?
+[charslot(slot="m",name="avg_npc_301_1#5$1",focus="m")]
+[name="Gran Precettore"]Signorina Ling, hai forse qualcosa da aggiungere?
+[charslot(slot="m",name="avg_2023_ling_1#3$1",focus="m")]
+[name="Ling"]Non sentite anche voi un profumo di fiori…
+[charslot(slot="m",name="avg_2023_ling_1#7$1",focus="m")]
+[name="Ling"]Si direbbero… fiori di pesco?
+[charslot(slot="m",name="avg_npc_788_1#8$1",focus="m")]
+[name="Zuo Xuanliao"]Fiori di pesco…?
+[dialog]
+[stopmusic(fadetime=1.5)]
+[charslot(duration=0.5)]
+[dialog]
+[PlaySound(key="$d_avg_snowstormflp", volume=0.6)]
+[Blocker(a=0.1, r=1, g=1, b=1, fadetime=1, block=true)]
+[Blocker(a=0.2, r=1, g=1, b=1, fadetime=1, block=true)]
+[Blocker(a=0.1, r=1, g=1, b=1, fadetime=1, block=true)]
+[Blocker(a=0, r=1, g=1, b=1, fadetime=1, block=true)]
+[delay(time=1)]
+Terra di battaglie e di morte: nel cortile del marchese Pingsui non ci sono peschi.
+E in questa stagione, a Yumen, non dovrebbero essercene in fiore.
+Eppure tutti i presenti lo sentono davvero: quel profumo diffuso filtra tra i telai delle finestre come luce di luna. E tutti lo vedono: un petalo rosso come il cinabro arriva fluttuando davanti alla sala, e scende lentamente.
+[charslot(slot="m",name="char_2005_weiyw_1#1",focus="m")]
+[name="Wei Yenwu"]Questa sì che è una cosa singolare…
+[dialog]
+[delay(time=1)]
+[charslot(slot="m",name="char_2005_weiyw_1#4",focus="m")]
+[name="Wei Yenwu"]—
+[charslot]
+[charslot(slot="m",name="avg_2024_chyue_1#7$1",focus="m")]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Chongyue"]Attenzione!
+[dialog]
+[charslot(slot="m",name="char_2005_weiyw_1#4",focus="r",duration=0.2,posfrom="0,0",posto="200,0",isblock=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[charslot(slot="r",name="char_2005_weiyw_1#4",focus="m",duration=0.2,end=false,isCopy=true)]
+[charslot(slot="m",name="avg_2024_chyue_1#7$1",focus="m",posfrom="400,0",posto="150,0",duration=0.4,isblock=true)]
+[CameraShake(duration=1, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.03, block=true)]
+[Effect(name="$e_slash_02_l",rox = 300, roy = 130, roz=-316,layer = 2)]
+[PlaySound(key="$d_avg_bldwhoosh")]
+[playsound(key="$swordtsing6",Delay=0.05,volume=1)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.5, block=true)]
+[delay(time=1)]
+[charslot(duration=0.5)]
+Una lama che sembra sbucare dal nulla.
+La punta è a meno di un pollice dalla gola di Wei Yenwu. Il gelo penetra nella pelle, ma il profumo dei fiori scende fino al cuore.
+[dialog]
+[delay(time=1)]
+[charslot(slot="r",name="avg_2024_chyue_1#6$1")]
+[delay(time=0.5)]
+[playMusic(intro="$plot_intro", key="$plot_loop", volume=0.4)]
+[charslot(slot="l",name="avg_npc_786_1#1$2",duration=1.5,bstart=0.2,bend=0.7,isblock=true)]
+[delay(time=0.5)]
+[charslot(slot="l",focus="l")]
+[name="Donna distaccata"]…
+[name="Donna distaccata"]Hai fermato la mia lama a mani nude. Puoi andarne fiero.
+[charslot(slot="r",name="avg_2024_chyue_1#6$1",focus="r")]
+[name="Chongyue"]Con una simile maestria, perché abbassarti a una cosa ignobile come un agguato?
+[dialog]
+[charslot(slot="l",name="avg_npc_786_1#1$2",duration=0.5,isblock=true)]
+[delay(time=1)]
+[charslot(slot="l",name="avg_npc_786_1#1$2",focus="l")]
+[name="Donna distaccata"]Dovrei chiederlo io a te: con una forza tanto immensa, perché scambiarla con un corpo così gracile? 
+[charslot(slot="r",name="avg_2024_chyue_1#7$1",focus="r")]
+[name="Chongyue"]Tu sai che io…?
+[charslot(slot="l",name="avg_npc_786_1#1$2",focus="l")]
+[name="Donna distaccata"]…
+[dialog]
+[charslot(slot="m",name="char_2005_weiyw_1#4",focus="m")]
+[charslot(slot="r",posfrom="0,0",posto="200,0",duration=0.4,end=false,focus="m")]
+[charslot(slot="m",posfrom="400,0",posto="200,0",duration=0.4,isblock=true,focus="m")]
+[dialog]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[CameraShake(duration=1, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=1, r=0.9, g=0.1, b=0.1, fadetime=0.1, block=true)]
+[charslot]
+[PlaySound(key="$d_sp_chixiaobadao")]
+[Effect(name="$e_spark_01_mid",layer = 1)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.5, block=true)]
+[delay(time=1)]
+[charslot(slot="l",name="avg_npc_786_1#6$2")]
+[delay(time=0.5)]
+[charslot(slot="l",name="avg_npc_786_1#6$2",posfrom="0,0",posto="100,0",afrom=1,ato=0,duration=0.5,isblock=true)]
+[dialog]
+[charslot]
+[delay(time=1)]
+[charslot(slot="m",name="avg_2024_chyue_1#1$1",focus="m")]
+[name="Chongyue"]Ling.
+[charslot(slot="m",name="avg_2023_ling_1#1$1",focus="m")]
+[name="Ling"]Capito.
+[dialog]
+[charslot(slot="m",name="avg_2023_ling_1#1$1",focus="m")]
+[charslot(slot="m",action="jump",posto="200,50",afrom=1,ato=1,times=1,power=20,duration=0.5,isblock=true)]
+[PlaySound(key="$d_avg_clothmovement", volume=0.7)]
+[charslot(slot="m",action="jump",posto="600,150",afrom=1,ato=0,duration=0.4,isblock=true)]
+[charslot]
+[delay(time=0.5)]
+[charslot(slot="m",name="avg_2024_chyue_1#1$1",focus="m")]
+[name="Chongyue"]Gran Precettore, generale Zuo, state tutti bene?
+[charslot(slot="m",name="avg_npc_301_1#1$1",focus="m")]
+[name="Gran Precettore"]Tutto bene.
+[charslot(slot="m",name="avg_npc_788_1#7$1",focus="m")]
+[name="Zuo Xuanliao"]Al mondo c'è qualcuno capace di sottrarsi all'attacco congiunto del signor Wei e del Gran Maestro… Non riesco a crederci.
+[charslot(slot="m",name="char_2005_weiyw_1#1",focus="m")]
+[name="Wei Yenwu"]Grazie infinite per avermi salvato, Gran Maestro.
+[charslot(slot="m",name="avg_2024_chyue_1#1$1",focus="m")]
+[name="Chongyue"]Un'abilità del genere, temo, non si spiega solo con pugni e calci.
+[charslot(slot="m",name="avg_npc_301_1#1$1",focus="m")]
+[name="Gran Precettore"]Gran Maestro, i soldati saranno qui a momenti. La priorità è catturare l'assassina.
+[charslot(slot="m",name="avg_2024_chyue_1#6$1",focus="m")]
+[name="Chongyue"]State in guardia, tutti.
+[Dialog]
+[PlaySound(key="$d_avg_snowstormflp", volume=0.4, loop=true, channel="bgs")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[stopmusic(fadetime=1)]
+[Character]
+[charslot]
+[Background(image="35_g3_yumenobservationtower_n",screenadapt="coverall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[PlaySound(key="$d_avg_clothmovement", volume=0.7)]
+[charslot(slot="l",name="avg_2023_ling_1#1$1",posto="0,0",posfrom="-1000,200",afrom=0,ato=0.8,duration=1,isblock=true)]
+[charslot(slot="l",action="jump",posto="0,0",times=1,power=2,duration=0.2,isblock=true,afrom=0.8,ato=1)]
+[PlaySound(key="$d_avg_runstop")]
+[delay(time=1)]
+[charslot(slot="l",name="avg_2023_ling_1#8$1",focus="l")]
+[name="Ling"]Che persona raffinata: ci lascia un cortile pieno di petali e pensa di andarsene così, leggera leggera?
+[charslot(slot="l",name="avg_2023_ling_1#8$1",focus="l")]
+[name="Ling"]Visto che aveva tanta voglia di disturbare il banchetto, perché non si trattiene ancora un po'?
+[dialog]
+[charslot(slot="r",name="avg_npc_786_1#1$2",focus="r",duration=0.5)]
+[name="Donna distaccata"]Vediamo con che cosa mi trattieni.
+[SoundVolume(volume=1, fadetime=1,channel="bgs")]
+[dialog]
+[PlaySound(key="$tactfulboost", volume=1)]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.4, block=true)]
+[Background(image="25_g08_pavilion",screenadapt="coverall")]
+[delay(time=0.4)]
+[Blocker(a=0, fadetime=2, block=false)]
+[stopmusic(fadetime=1)]
+[charslot(slot="r",name="avg_npc_786_1#1$2",focus="r")]
+[delay(time=1)]
+[name="Donna distaccata"]Un sogno?
+[charslot(slot="l",name="avg_2023_ling_1#3$1",focus="l")]
+[name="Ling"]Riesce perfino a capire che è un sogno?
+[charslot(slot="r",name="avg_npc_786_1#2$2",focus="r")]
+[name="Donna distaccata"]Si è diviso in dodici, e conserva ancora una facoltà simile…
+[charslot(slot="l",name="avg_2023_ling_1#3$1",focus="l")]
+[name="Ling"]Oh? Non sa solo di me, sa anche di “lui”.
+[charslot(slot="r",name="avg_npc_786_1#1$2",focus="r")]
+[name="Donna distaccata"]È lui che voglio incontrare… Tu non sei lui.
+[charslot(slot="l",name="avg_2023_ling_1#1$1",focus="l")]
+[name="Ling"]Certo, io sono io. E perché mai vuole incontrarlo?
+[charslot(slot="r",name="avg_npc_786_1#1$2",focus="r")]
+[name="Donna distaccata"]Non ho voglia di sprecare altro tempo con te, nemmeno in sogno.
+[charslot(slot="r",name="avg_npc_786_1#5$2",focus="r")]
+[name="Donna distaccata"]E questo sogno effimero non basta a imprigionarmi.
+[dialog]
+[PlaySound(key="$tactfulboost", volume=1)]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[Background(image="35_g3_yumenobservationtower_n",screenadapt="coverall",fadetime=0.7)]
+[Blocker(a=0, fadetime=1.5, block=false)]
+[character]
+[dialog]
+[SoundVolume(volume=0, fadetime=1,channel="bgs")]
+[playMusic(intro="$nervous_intro", key="$nervous_loop", volume=0.4)]
+[charslot(slot="r",name="avg_npc_786_1#5$2",focus="l")]
+[charslot(slot="l",name="avg_2023_ling_1#8$1",focus="l")]
+[name="Ling"]A quanto pare anche il suo, di sogno, dura da molto tempo. Heh.
+[charslot(slot="l",name="avg_2023_ling_1#1$1",focus="l")]
+[name="Ling"]Ma ora che si è svegliata ed è tornata in questo mondo affannato, temo che dovremo incrociare le armi per davvero.
+[dialog]
+[charslot(slot="l",name="avg_2023_ling_1#1$1")]
+[charslot(slot="r",name="avg_npc_786_1#6$2")]
+[playsound(key="$d_avg_drum_on")]
+[Delay(time=1)]
+[charslot(slot="l",posfrom="0,0",posto="100,0",afrom=1,ato=1,duration=0.2)]
+[charslot(slot="right",posfrom="0,0",posto="-100,0",afrom=1,ato=1,duration=0.2)]
+[CameraShake(duration=0.5, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.05, block=true)]
+[PlaySound(key="$e_skill_skulsrsword",volume=1)]
+[PlaySound(key="$swordtsing2", volume=0.9)]
+[CameraShake(duration=100, xstrength=10, ystrength=5, vibrato=30, randomness=50, fadeout=true, block=false)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.05, block=true)]
+[Delay(time=1)]
+[stopmusic(fadetime=1)]
+[CameraShake(duration=0.5, xstrength=8, ystrength=6, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_sp_chixiaobadao")]
+[Blocker(a=0,r=0.9, g=0.25, b=0.2, fadetime=0, block=true)]
+[Blocker(a=1,r=0.9, g=0.25, b=0.2, fadetime=0.01, block=true)]
+[Blocker(a=0,r=0.9, g=0.25, b=0.2, fadetime=0.09, block=true)]
+[Effect(name="$e_slash_01_l",roy=61,roz=182,layer = 1)]
+[Blocker(a=1,r=0.9, g=0.25, b=0.2, fadetime=0.05, block=true)]
+[Blocker(a=0,r=0.9, g=0.25, b=0.2, fadetime=0.1, block=true)]
+[CameraShake(duration=0.5, xstrength=8, ystrength=6, vibrato=30, randomness=90, fadeout=true, block=false)]
+[charslot(slot="l",action="jump",posfrom="100,0",posto="-100,0",afrom=1,ato=1,duration=0.2)]
+[charslot(slot="right",action="jump",posfrom="-100,0",posto="100,0",afrom=1,ato=1,duration=0.2)]
+[character(fadetime=0.5)]
+[Delay(time=0.5)]
+[charslot(slot="m",name="char_2005_weiyw_1#5",focus="m")]
+[name="Wei Yenwu"]Lei vuole la mia vita. Perché non mettiamo in chiaro qui, una volta per tutte, che conto abbiamo in sospeso?
+[charslot(slot="m",name="avg_npc_786_1#3$2",focus="m")]
+[name="Donna distaccata"]Per volere la tua vita, dev'esserci per forza un conto in sospeso?
+[charslot(slot="m",name="char_2005_weiyw_1#5",focus="m")]
+[name="Wei Yenwu"]Se non c'è un conto, basta che ci sia la bravura.
+[charslot(slot="m",name="char_2005_weiyw_1#4",focus="m")]
+[name="Wei Yenwu"]Lasci che metta alla prova la sua ancora una volta.
+[charslot(slot="m",name="avg_npc_786_1#6$2",focus="m")]
+[name="Donna distaccata"]Non sei all'altezza.
+[dialog]
+[charslot(duration=0.5)]
+[delay(time=0.5)]
+[playMusic(intro="$m_bat_act23side_01_intro", key="$m_bat_act23side_01_loop", volume=0.4)]
+[dialog]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[CameraShake(duration=5, xstrength=10, ystrength=8, vibrato=20, randomness=90, fadeout=true, block=false)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.03, block=true)]
+[PlaySound(key="$e_skill_driftsand", volume=0.3)]
+[PlaySound(key="$b_char_defboost", volume=0.3, Delay=0.4)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.5, block=true)]
+[delay(time=1)]
+La donna arretra di un passo.
+Il fendente è come una raffica che sfiora l'erba, ma manca il bersaglio, sia pure di un pollice. La lama perde slancio, e l'erba non si spezza.
+[charslot(slot="m",name="avg_npc_034#1",focus="m")]
+[name="Lin"]Quassù sulle mura tira vento. Attenta a non farti accecare dalla sabbia.
+[charslot(slot="m",name="avg_npc_786_1#1$2",focus="m")]
+[name="Donna distaccata"]Voi altri, prima di entrare in scena e colpire, dovete per forza dire una frase del genere?
+[charslot]
+[dialog]
+[charslot(slot = "l", name = "avg_npc_034#1")]
+[PlaySound(key="$d_avg_bldwhoosh", volume=1)]
+[charslot(slot = "m", name = "avg_npc_786_1#5$2",posfrom = "400,0", posto = "-50,0",duration = 0.5,afrom=1,ato=1,isblock=true)]
+[PlaySound(key="$d_avg_bldwhoosh", volume=1)]
+[charslot(slot = "l",posfrom = "0,0", posto = "-250,0",afrom=1,ato=0,duration = 0.3,isblock=true)]
+[charslot(slot = "r", name = "avg_2024_chyue_1#1$1",posfrom = "200,0", posto = "-100,0",duration = 0.3,isblock=false)]
+[charslot(slot = "m",posfrom = "-50,0", posto = "-100,0",duration = 0.05,isblock=true)]
+[CameraShake(duration=-1, xstrength=5, ystrength=5, vibrato=15, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$swordtsing2", volume=0.9)]
+[PlaySound(key="$d_avg_axehitscrape", volume=0.4)]
+[delay(time=1)]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[charslot(slot="r",name="avg_2024_chyue_1#1$1",focus="r")]
+[name="Chongyue"]Basta così.
+[charslot(slot="r",name="avg_2024_chyue_1#1$1",focus="r")]
+[name="Chongyue"]Non hai più vie di fuga. Arrenditi.
+[dialog]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.1, block=true)]
+[CameraShake(duration=0.5, xstrength=20, ystrength=0, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[PlaySound(key="$swordtsing2", volume=0.9)]
+[charslot(slot = "r",posfrom = "-100,0", posto = "50,0",duration = 0.3,isblock=false)]
+[charslot(slot = "m",posfrom = "-100,0", posto = "-150,0",duration = 0.1,isblock=true)]
+[delay(time=1)]
+[charslot(slot="m",focus="m")]
+[name="Donna distaccata"]Certo che siete venuti in tanti.
+[dialog]
+[PlaySound(key="$tactfulboost", volume=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[CameraShake(duration=2, ystrength=5, vibrato=30, randomness=90, fadeout=false, block=false)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=2)]
+[Effect(name="$e_bladeline_01_large", rox=150,roy=33,roz=-354,layer = 3)]
+[PlaySound(key="$e_skill_skulsrsword", volume=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[curtain(direction = 1,fillfrom = 1,fillto = 0.45,fadetime=0.5,grad=true)]
+[curtain(direction = 5,fillfrom = 1,fillto = 0.45,fadetime=0.5,grad=true)]
+[Image(image="35_i02" ,screenadapt="showall", xScale=1.2, yScale=1.2)]
+[ImageTween(image="35_i02", xScaleFrom=1.2, yScaleFrom=1.2, xScaleTo=1, yScaleTo=1,  duration=20)]
+[Delay(time=2)]
+La donna solleva lentamente la lunga lama, e il suo bagliore è come la luce della luna. E la luna non è che uno squarcio nel nero velo della notte, da cui trabocca tutta la primavera.
+È il terzo mese, il bosco di peschi è nel suo splendore; di chi passava si perde ogni traccia, e solo il profumo dei fiori si fa sempre più intenso.
+[charslot(slot="r",name="avg_npc_786_1#1$2",focus="r")]
+[name="Donna distaccata"]Ma se voglio andarmene, chi di voi può trattenermi?
+[Dialog]
+[curtain(direction = 1,fillfrom = 0.45,fillto = 0,fadetime=3,grad=true)]
+[curtain(direction = 5,fillfrom = 0.45,fillto = 0,fadetime=3,grad=true)]
+[delay(time=4)]
+[curtain]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=3, block=true)]
+[stopmusic(fadetime=2)]
+[Character]
+[charslot]
+[Image]

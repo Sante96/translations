@@ -1,0 +1,658 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 
+[stopmusic]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="29_g6_mainstreet",screenadapt="coverall")]
+[playMusic(intro="$plot_intro",key="$plot_loop", volume=0.6)]
+[PlaySound(key="$d_avg_snowstormflp", volume=1, loop=true, channel="a")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[charslot(slot = "m", name = "avg_npc_536_1#1$1", duration = 1.5, isblock=true)]
+[name="Ho'olheyak"]Mmh, giusto in tempo.
+[dialog]
+[charslot]
+La Liberi sale sul tetto del grattacielo e alza lo sguardo al cielo. Il vento delle alte quote nasconde un fischio appena percettibile; un punto di luce sfocato ingrandisce rapidissimo nelle sue pupille.
+La grossa coda si muove leggera e regolare: è un righello aggraziato, con cui la Liberi traccia una griglia invisibile sulla città ai suoi piedi.
+[charslot(slot = "m", name = "avg_npc_536_1#1$1")]
+[name="Ho'olheyak"]Vediamo un po'… in quale punto di Trimounts si schianterà questa “stella”?
+[charslot(slot = "m", name = "avg_npc_536_1#1$1")]
+[name="Ho'olheyak"]I distretti 3 e 5 sono soprattutto residenziali, e nell'11 sono in corso i lavori per il nuovo polo industriale…
+[charslot(slot = "m", name = "avg_npc_536_1#3$1")]
+[name="Ho'olheyak"]Basta che non sia il distretto centrale. Quei palazzi di uffici sono fitti come scatolette al supermercato, e in un giorno lavorativo, con tutta la gente stipata lì dentro… Tsk.
+[charslot(slot = "m", name = "avg_npc_536_1#3$1")]
+[name="Ho'olheyak"]Hai calcolato con precisione dove sarebbe caduto questo tuo esperimento…
+[charslot(slot = "m", name = "avg_npc_536_1#3$1")]
+[name="Ho'olheyak"]…oppure non ti importa niente del putiferio che scatenerà?
+[dialog]
+[Delay(time=1.5)]
+[charslot(slot = "m", name = "avg_npc_536_1#10$1")]
+[name="Ho'olheyak"]In ogni caso, se il tuo piano è arrivato a questo punto, la cosa si fa sempre più interessante… Kristen.
+[dialog]
+[charslot(slot = "m", focus="none")]
+[PlaySound(key="$d_avg_explosion", volume=0.8)]
+[delay(time=2.5)]
+[PlaySound(key="$transmission", volume=0.5)]
+[delay(time=1)]
+[charslot(slot = "m", name = "avg_npc_536_1#10$1")]
+[name="Ho'olheyak"]Confermato: lo stabilimento della Triton, nel distretto 13.
+[dialog]
+[PlaySound(key="$d_avg_clothmovement", volume=1)]
+[charslot(duration=1)]
+[delay(time=1.5)]
+La Liberi si lancia giù dal grattacielo.
+[dialog]
+[StopSound(channel="a", fadetime=1)]
+[stopmusic(fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background(image="38_g13_trimountlivingroom",screenadapt="coverall")]
+[Delay(time=1)]
+[bgeffect(name="$eb_dim_openeye",layer=1)]
+[charslot(slot="m",name = "avg_249_mlyss_1#1$1",action="zoom",poszoom="0.5,0.65",scale=1.4,duration=0,isblock=true)]
+[PlaySound(key="$d_avg_femaleexhale", volume=1)]
+[Blocker(a=0.5, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot(slot = "m", name = "avg_249_mlyss_1#1$1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=0.5)]
+[playMusic(intro="$warm_intro", key="$warm_loop", volume=0.6)]
+[Delay(time=1)]
+[bgeffect]
+[charslot(slot = "m", focus="none")]
+[Decision(options="Uaaah…;……;Sss… Chi ha aperto le tende?", values="1;2;3")]
+[Predicate(references="1")]
+[charslot(slot = "m", name = "avg_249_mlyss_1#1$1")]
+[name="Muelsyse"]Che sbadiglione! Non hai dormito bene, eh?
+[dialog]
+[Predicate(references="2")]
+[charslot(slot = "m", name = "avg_249_mlyss_1#9$1")]
+[name="Muelsyse"]Anche tu, quando ti svegli, resti un po' a fissare il soffitto?
+[dialog]
+[Predicate(references="3")]
+[charslot(slot = "m", name = "avg_249_mlyss_1#8$1")]
+[name="Muelsyse"]A quest'ora i dipendenti della Rhine sono al lavoro già da un'ora.
+[dialog]
+[Predicate(references="1;2;3")]
+[charslot(slot = "m", focus="none")]
+[Decision(options="È così che gli hotel di Trimounts proteggono la privacy dei clienti?;È così che i direttori della Rhine Lab fanno visita alla gente?", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot = "m", name = "avg_249_mlyss_1#1$1")]
+[name="Muelsyse"]Avevo voglia di vederti, ed eccomi qui.
+[charslot(slot = "m", name = "avg_249_mlyss_1#8$1")]
+[name="Muelsyse"]Tu mi hai tirata fuori da quell'armatura potenziata, io ti porto la colazione. Che c'è di strano?
+[charslot(slot = "m", name = "avg_249_mlyss_1#1$1")]
+[name="Muelsyse"]Viene dalla caffetteria sotto la Rhine Lab. Ne fanno solo cento al giorno, sai?
+[dialog]
+[charslot(slot = "m", focus="none")]
+[Decision(options="……", values="1")]
+[Predicate(references="1")]
+[charslot(slot = "m", name = "avg_249_mlyss_1#7$1")]
+[name="Muelsyse"]Dai, non guardarmi così. Hai proprio un pessimo risveglio, eh.
+[dialog]
+[charslot(slot = "m", focus="none")]
+[Decision(options="Stai cercando Saria, vero?", values="1")]
+[Predicate(references="1")]
+[charslot(slot = "m", name = "avg_249_mlyss_1#1$1")]
+[name="Muelsyse"]In effetti ho perso i contatti con lei. Ma se non c'è, posso chiedere a te, è lo stesso…
+[charslot(slot = "m", name = "avg_249_mlyss_1#2$1")]
+[name="Muelsyse"]Per prima cosa, guarda qui.
+[dialog]
+[charslot]
+[musicvolume(volume=0.2, fadetime=2)]
+[PlaySound(key="$d_avg_devicebeep", volume=1)]
+[delay(time=0.8)]
+[PlaySound(key="$transmission", volume=0.5)]
+[delay(time=2)]
+[name="Notiziario"]Cittadini, questa mattina si è verificata un'esplosione nello stabilimento chimico n. 3 della Triton, nel distretto 13.
+[name="Notiziario"]Le cause precise non sono ancora state accertate. Secondo le prime valutazioni delle autorità competenti, un errore del personale di laboratorio avrebbe provocato l'esplosione di un macchinario di cantiere.
+[name="Notiziario"]Nello stabilimento chimico n. 3 della Triton sono depositate grandi quantità di catalizzatori e reagenti intermedi. Per evitare che una fuga di queste sostanze causi danni maggiori, l'esercito, insieme alle autorità, ha proceduto al necessario sgombero dell'area.
+[name="Notiziario"]Al momento l'intero distretto 13 è sottoposto a controllo temporaneo, con severe restrizioni all'entrata e all'uscita. Si invitano i cittadini interessati a modificare i propri spostamenti e a collaborare.
+[name="Notiziario"]Abbiamo inoltre chiesto alle autorità se il controllo temporaneo del distretto 13 influirà sui prossimi impegni del vicepresidente Jackson a Trimounts, ma non abbiamo ancora ricevuto risposta.
+[dialog]
+[Decision(options="Non sarà un'altra Base 359?;C'entra anche stavolta la Rhine Lab?", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot = "m", name = "avg_249_mlyss_1#2$1")]
+[name="Muelsyse"]I dettagli non li conosco neanch'io.
+[charslot(slot = "m", name = "avg_249_mlyss_1#1$1")]
+[name="Muelsyse"]Ma visto che sei a Trimounts, Dottore, o meglio, visto che c'è Rhodes Island, una notizia così grossa non vorrete certo lasciarvela scappare. Dopotutto Saria si fida molto di voi.
+[dialog]
+[delay(time=1.5)]
+[charslot(slot = "m", name = "avg_249_mlyss_1#9$1")]
+[name="Muelsyse"]Bene, Dottore, hai nuove visite… Ci rivedremo prestissimo.
+[dialog]
+[PlaySound(key="$d_avg_watersubbreak", volume=1)]
+[Effect(name="$e_muesys_hide", layer = 1)]
+[charslot(duration=1.5)]
+[delay(time=4)]
+[Decision(options="Era un clone, lo sapevo.;Nuove visite?", values="1;2")]
+[Predicate(references="1;2")]
+[musicvolume(volume=0.6, fadetime=2)]
+[PlaySound(key="$rungeneral", volume=0.4)]
+[delay(time=2)]
+[PlaySound(key="$dooropenquite", volume=1)]
+[charslot(slot = "m", name = "avg_npc_895_1#2$1", duration=1, isblock=true)]
+[name="Ifrit"]Dottore, sveglia! Il sole ti sta già scottando il sedere!
+[dialog]
+[charslot(slot = "m", focus="none")]
+[Decision(options="Ifrit… Chi ti ha portata qui?", values="1")]
+[Predicate(references="1")]
+[charslot(slot = "m", posfrom="0,0", posto="100,0", afrom=1, ato=0, duration=1)]
+[delay(time=1.5)]
+[charslot]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[charslot(slot = "m", name = "char_003_kalts_1", duration = 2, isblock=true)]
+[name="Kal'tsit"]È da molto che non ci vediamo, Dr. {@nickname}.
+[charslot(slot = "m", name = "char_003_kalts_1")]
+[name="Kal'tsit"]Ptilopsis è già rientrata sulla nave madre, accompagnata da Elena, per i controlli funzionali e le cure. Mechanist è impegnato in una nuova missione. Da adesso in poi agirò insieme a te.
+[charslot(slot = "m", name = "avg_npc_895_1#2$1")]
+[name="Ifrit"]E ci sono anch'io! E poi…
+[dialog]
+[charslot]
+[Decision(options="Rosmontis.;Kal'tsit, mi serve una spiegazione.", values="1;2")]
+[Predicate(references="1;2")]
+Non sai da quanto, ma la piccola Feline, simile a una nuvola, è già entrata nella stanza. Appoggiata alla finestra, vi ascolta parlare in silenzio.
+Osserva te e la tua stanza. Alle sue spalle, nuvole bianchissime scorrono nel cielo sereno di Trimounts.
+[dialog]
+[StopSound(channel="a", fadetime=2)]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[charslot(slot = "m", name = "avg_npc_042", duration=2, isblock=true)]
+[name="Rosmontis"]Dottore, non arrabbiarti.
+[name="Rosmontis"]Sono stata io a chiedere alla dottoressa Kal'tsit di portarmi qui. Ho ricevuto… l'invito di una persona.
+[dialog]
+[charslot(slot = "m", name = "char_003_kalts_1")]
+[name="Kal'tsit"]I particolari te li spiegherò più tardi… Hai acceso la televisione: vedo che sai già del distretto 13.
+[name="Kal'tsit"]La causa di quell'esplosione non è un tecnico di laboratorio distratto, ma qualcosa che è caduto dal cielo.
+[dialog]
+[charslot(slot = "m", focus="none")]
+[Decision(options="……;Dobbiamo vederci chiaro.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot = "m", name = "char_003_kalts_1")]
+[name="Kal'tsit"]Sì. Saria ci ha preceduti e sta già andando sul posto a cercare di indagare.
+[charslot(slot = "m", name = "char_003_kalts_1#2")]
+[name="Kal'tsit"]Quanto a te, il tuo compito è alzarti dal letto e lavarti la faccia.
+[dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="29_g6_mainstreet",screenadapt="coverall")]
+[Delay(time=1)]
+[playMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.6)]
+[PlaySound(key="$d_avg_crwddiscuss_outside", volume=0.6, loop=true, channel="a")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]       
+[Delay(time=2)]
+[charslot(slot = "l", name = "avg_npc_523_1#1$1", duration=1, focus = "l")]
+[charslot(slot = "m", bstart=0.2,bend=0.7, name = "avg_108_silent_1#1$1", duration=1, focus = "none")]
+[charslot(slot = "r", name = "avg_npc_524_1#1$1",duration=1, focus = "none")]
+[delay(time=1)]
+[name="Cittadino furioso"]Io ci abito, là dentro! Con che diritto non mi fate passare?
+[name="Cittadino furioso"]Decidete di bloccare tutto e lo bloccate? È una procedura legale, è in regola? Ce l'avete l'autorizzazione? Basta che lo diciate voi, e diventa un'emergenza?
+[charslot(slot = "r", focus = "r")]
+[name="Cittadino in ansia"]Entro e in dieci minuti sono fuori!
+[name="Cittadino in ansia"]Devo correre a casa a prendere la documentazione di un progetto, i clienti mi stanno aspettando in sala riunioni!
+[charslot]
+[SoundVolume(volume=0.4, channel="a",fadetime=2)]
+[Character(slot = "m", name="avg_npc_901_1#1$1")]
+[name="Soldato columbiano"]Spiacente, mi mostri il lasciapassare elettronico temporaneo.
+[dialog]
+[charslot]
+[charslot(slot = "l", name = "avg_npc_523_1#1$1", focus = "l")]
+[charslot(slot = "r", name = "avg_npc_524_1#1$1", focus = "r")]
+[charslot(slot = "m", bstart=0.2,bend=0.7, name = "avg_108_silent_1#1$1", focus = "none")]
+[name="Cittadino?"]…
+[dialog]
+[StopSound(channel="a", fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[delay(time=1)]
+[charslot(slot = "m", name = "avg_npc_536_1#3$1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[name="Ho'olheyak"]Interessante. Volevo restare a tenere d'occhio le mosse di Saria, e invece ecco che si intrufola anche un uccellino.
+[charslot(slot = "m", name = "avg_npc_536_1#6$1")]
+[name="Ho'olheyak"]…Ah, già. È quella piccola ricercatrice della “Crisi Diαbolic”.
+[name="Ho'olheyak"]Usa i droni per perlustrare gli angoli ciechi, e intanto si confonde tra la folla in attesa dell'occasione giusta. Non se la cava affatto male.
+[name="Ho'olheyak"]Ma i militari vorrebbero riempire di soldati ogni incrocio: non è così facile superare il cordone.
+[name="Ho'olheyak"]Però…
+[dialog]
+[delay(time=1.5)]
+[charslot(slot = "m", name = "avg_npc_536_1#3$1")]
+[name="Ho'olheyak"]Non so cosa tu sia in grado di fare, ma magari puoi creare qualche piccola seccatura a questi guastafeste. Ti darò una mano.
+[dialog]
+[charslot(slot = "m", focus="none")]
+[PlaySound(key="$transmission", volume=0.5)]
+[delay(time=1)]
+[name="？？？"]Che cosa borbotti?
+[charslot(slot = "m", name = "avg_npc_536_1#3$1")]
+[name="Ho'olheyak"]Niente. L'oggetto è stato recuperato, consegna a domicilio in arrivo.
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="29_g6_mainstreet",screenadapt="coverall")]
+[Delay(time=1)]
+[playMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.6)]
+[PlaySound(key="$d_avg_crwddiscuss_outside", volume=0.6, loop=true, channel="a")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]       
+[Character(slot = "m", name="avg_npc_901_1#1$1")]
+[name="Soldato columbiano"]Avete già sentito l'annuncio…
+[charslot]
+[charslot(slot = "l", name = "avg_npc_523_1#1$1", focus = "l")]
+[charslot(slot = "r", name = "avg_npc_524_1#1$1", focus = "none")]
+[charslot(slot = "m", bstart=0.2,bend=0.7, name = "avg_108_silent_1#1$1", focus = "none")]
+[name="Cittadino furioso"]È successo un incidente in una fabbrica: perché bisogna isolare tutto il distretto 13?
+[name="Cittadino furioso"]Se avete davvero paura delle sostanze chimiche, perché non portate le maschere antigas? E perché i vostri possono ancora entrare e uscire? Non ci crede nessuno, a queste storielle!
+[charslot(slot = "r", focus = "r")]
+[name="Cittadino in ansia"]Da questo progetto dipende l'ammodernamento di tutto il polo tecnologico! Se salta, ne rispondete voi?
+[name="Cittadino in ansia"]Fatemi entrare, subito!
+[dialog]
+[PlaySound(key="$d_avg_doorbreak", volume=1)]
+[PlaySound(key="$d_avg_audience_chaos", volume=1)]
+[CameraShake(duration=4, xstrength=20, ystrength=20, vibrato=30, randomness=90, fadeout=true, block=false)]
+[charslot]
+[CameraShake(duration=0.3, xstrength=50, ystrength=50, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Character(slot = "m", name="avg_npc_901_1#1$1")]
+[name="Soldato columbiano"]Non spingete!
+[dialog]
+[SoundVolume(volume=0.4, channel="a",fadetime=1)]
+[PlaySound(key="$d_avg_magic_1", volume=1)]
+[Blocker(a=0, r=255,g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=0.5, r=255,g=255, b=255, fadetime=0.5, block=true)]
+[Blocker(a=0, r=255,g=255, b=255, fadetime=1, block=true)]
+[charslot(slot = "m", action="shake", power=5, times=60,isblock=true,duration=0.5)]
+[name="Soldato columbiano"]Il mio braccio… perché all'improvviso non riesco a muoverlo…
+[CameraShake(duration=0.5, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Soldato columbiano"]Qualcuno ha forzato il cordone… E perché non funzionano nemmeno le comunicazioni?
+[dialog]
+[charslot(slot = "m", bstart=0.2,bend=0.7, name = "avg_108_silent_1#1$1")]
+[name="Cittadino?"]…
+[dialog]
+[PlaySound(key="$d_avg_walkfast", volume=1)]
+[charslot(slot = "m", posfrom="0,0", posto="300,0", afrom=1, ato=0, duration=1)]
+[delay(time=2)]
+[StopSound(channel="a", fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="29_g6_mainstreet",screenadapt="coverall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[charslot(slot = "m", name = "avg_npc_896_1#1$1",duration=2)]
+[Delay(time=2.5)]
+[Character(slot = "m", name="avg_npc_901_1#1$1")]
+[name="Soldato columbiano"]Mi mostri il lasciapassare, signora Saria.
+[charslot(slot = "m", name = "avg_npc_896_1#1$1")]
+[name="Saria"]Lei mi conosce?
+[Character(slot = "m", name="avg_npc_901_1#1$1")]
+[name="Soldato columbiano"]L'ex direttrice della Sezione difesa della Rhine Lab. A Trimounts è molto famosa.
+[charslot(slot = "m", name = "avg_npc_896_1#1$1")]
+[name="Saria"]Quindi non posso entrare nel distretto 13?
+[Character(slot = "m", name="avg_npc_901_1#1$1")]
+[name="Soldato columbiano"]Non soltanto lei.
+[name="Soldato columbiano"]Se non ha un lasciapassare, la prego di tornare indietro.
+[dialog]
+[charslot]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[charslot(slot = "m", name = "avg_npc_900_1#1$1",duration=1.5)]
+[delay(time=2)]
+[CameraShake(duration=0.5, xstrength=20, ystrength=20, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Character(slot = "m", name="avg_npc_901_1#1$1")]
+[name="Soldato columbiano"]Ma lei—!
+[charslot(slot = "m", name = "avg_npc_900_1#1$1")]
+[name="Tin Man"]Calma, metta via l'arma.
+[Character(slot = "m", name="avg_npc_901_1#1$1")]
+[name="Soldato columbiano"]La sua faccia, le sue mani… lei…
+[charslot(slot = "m", name = "avg_npc_900_1#1$1")]
+[name="Tin Man"]Il resto è uguale. Fa impressione, ma è solo un esoscheletro.
+[name="Tin Man"]Lavoro per l'Associazione storica Maylander, e al momento sono il segretario al seguito del vicepresidente Jackson. Ecco il mio codice di autenticazione.
+[name="Tin Man"]La signora Saria è l'esperta che abbiamo invitato.
+[charslot(slot = "m", name = "avg_npc_896_1#8$1")]
+[name="Saria"]…
+[Character(slot = "m", name="avg_npc_901_1#1$1")]
+[name="Soldato columbiano"]Ah, la Fondazione Maylander. La vostra gente è sempre così strana.
+[charslot(slot = "m", name = "avg_npc_900_1#1$1")]
+[name="Tin Man"]Chieda pure istruzioni ai suoi superiori. Vorremmo entrare nel distretto 13 per capire la situazione.
+[Character(slot = "m", name="avg_npc_901_1#1$1")]
+[name="Soldato columbiano"]Attendete un momento.
+[dialog]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[charslot(duration=1.5)]
+[delay(time=2)]
+[charslot(slot = "r", name = "avg_npc_896_1#1$1", focus="none")]
+[charslot(slot = "l", name = "avg_npc_900_1#1$1", focus="l")]
+[name="Tin Man"]Vestita così… Devo dedurne che ha intenzione di mettere giù lo scudo?
+[charslot(slot = "r", name = "avg_npc_896_1#1$1", focus="r")]
+[name="Saria"]No, è solo che a mio giudizio, per quello che ci aspetta, mi servono le mani libere.
+[charslot(slot = "l", name = "avg_npc_900_1#1$1", focus="l")]
+[name="Tin Man"]Le mani libere… Detto dall'ex direttrice della Sezione difesa della Rhine Lab fa tutt'altro effetto che detto da una persona qualunque.
+[name="Tin Man"]A quanto pare sono arrivato appena in tempo.
+[charslot(slot = "r", name = "avg_npc_896_1#1$1", focus="r")]
+[name="Saria"]L'ultima volta che ci siamo visti era per la faccenda della Haydn Pharmaceuticals, detective Tin Man.
+[charslot(slot = "l", name = "avg_npc_900_1#1$1", focus="l")]
+[name="Tin Man"]Quella volta eravamo così presi a parlare di lavoro che mi sono dimenticato di offrire a lei e a Muelsyse un bicchiere di birra alla spina.
+[charslot(slot = "r", name = "avg_npc_896_1#3$1", focus="r")]
+[name="Saria"]So che la Fondazione Maylander arriva dappertutto, ma quando ho ricevuto il messaggio di Kal'tsit mi sono stupita lo stesso… Voi due come vi siete conosciuti?
+[charslot(slot = "l", name = "avg_npc_900_1#1$1", focus="l")]
+[name="Tin Man"]Siamo solo vecchi amici.
+[charslot(slot = "r", name = "avg_npc_896_1#1$1", focus="r")]
+[name="Saria"]E questa volta la Fondazione Maylander che ruolo ha?
+[charslot(slot = "l", name = "avg_npc_900_1#1$1", focus="l")]
+[name="Tin Man"]Signora Saria, le piace la politica?
+[charslot(slot = "r", name = "avg_npc_896_1#1$1", focus="r")]
+[name="Saria"]…Non direi.
+[charslot(slot = "l", name = "avg_npc_900_1#1$1", focus="l")]
+[name="Tin Man"]Allora è proprio necessario che risponda a questa domanda?
+[dialog]
+[charslot]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[charslot(slot = "m", name="avg_npc_901_1#1$1", duration = 1, isblock=true)]
+[name="Soldato columbiano"]Il colonnello sta andando dal vicepresidente. La vostra identità è confermata, e il colonnello vi autorizza a entrare nel distretto 13.
+[name="Soldato columbiano"]Ma al momento stiamo verificando con urgenza il rischio di una fuga di sostanze chimiche, perciò non potrete avvicinarvi al cuore dell'incidente, cioè allo stabilimento chimico n. 3 della Triton.
+[name="Soldato columbiano"]Inoltre manderemo qualcuno ad accompagnarvi, per ogni assistenza necessaria.
+[dialog]
+[charslot]
+[charslot(slot = "r", name = "avg_npc_896_1#1$1", focus="r")]
+[charslot(slot = "l", name = "avg_npc_900_1#1$1", focus="none")]
+[name="Saria"]…
+[charslot(slot = "l", name = "avg_npc_900_1#1$1", focus="l")]
+[name="Tin Man"]Nessun problema, collaboreremo senz'altro.
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="29_g8_alley_n",screenadapt="coverall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[charslot(slot = "m", bstart=0.2,bend=0.7, name = "avg_108_silent_1#1$1", posfrom="-300,0", posto="0,0", duration=1.5, isblock=true)]
+[charslot(slot = "m", name = "avg_108_silent_1#1$1", duration=1.5, isblock=true)]
+[name="Silence"]Fiuu… Sono dentro.
+[dialog]
+[charslot(slot = "m", focus="none")]
+[PlaySound(key="$d_avg_devicebeep", volume=1)]
+[delay(time=1.5)]
+[PlaySound(key="$d_avg_drone", volume=1, loop=true, channel="b")]
+[delay(time=2)]
+[StopSound(channel="b", fadetime=2)]
+[charslot(slot = "m", name = "avg_108_silent_1#1$1")]
+[name="Silence"]Adesso tengo due droni in volo a cento metri di distanza, a perlustrare la zona.
+[charslot(slot = "m", name = "avg_108_silent_1#1$1")]
+[name="Silence"]Lo stabilimento della Triton dev'essere là davanti. Speriamo che le tecniche di infiltrazione imparate a Rhodes Island servano a qualcosa. Mi avvicino piano piano…
+[dialog]
+[delay(time=1.5)]
+[charslot(slot = "m", name = "avg_108_silent_1#10$1")]
+[name="Silence"]Ci saranno davvero indizi sul mediatore, qui?
+[dialog]
+[musicvolume(volume=0.4, fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Background(image="29_g5_laboratory",screenadapt="coverall")]
+[CameraEffect(effect="Grayscale", amount=0.8, keep=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=0.5)]
+[charslot(slot = "l", name = "avg_108_silent_1#8$1", focus="l")]
+[charslot(slot = "r", name = "avg_4048_doroth_1#1$1", focus="none")]
+[name="Silence"]È sparito un lotto di mediatore?
+[charslot(slot = "r", name = "avg_4048_doroth_1#7$1", focus="r")]
+[name="Dorothy"]Esatto. O meglio, un lotto di materiali sperimentali che conteneva mediatore. Doveva essere trasportato alla sede centrale insieme agli altri materiali da smaltire.
+[charslot(slot = "l", name = "avg_108_silent_1#7$1", focus="l")]
+[name="Silence"]Qualcuno ha rubato il mediatore.
+[charslot(slot = "r", name = "avg_4048_doroth_1#6$1", focus="r")]
+[name="Dorothy"]Ed è molto probabile che sia qualcuno della Rhine Lab.
+[charslot(slot = "r", name = "avg_4048_doroth_1#1$1", focus="r")]
+[name="Dorothy"]Silence, vorrei che andassi a Trimounts a indagare per me.
+[charslot(slot = "l", name = "avg_108_silent_1#10$1", focus="l")]
+[name="Silence"]Io?
+[charslot(slot = "r", name = "avg_4048_doroth_1#1$1", focus="r")]
+[name="Dorothy"]Io devo restare alla Base 359 a collaborare con le indagini dei militari, e per un po' non potrò muovermi.
+[charslot(slot = "l", name = "avg_108_silent_1#5$1", focus="l")]
+[name="Silence"]Andrai tu a trattare con i militari?
+[charslot(slot = "r", name = "avg_4048_doroth_1#8$1", focus="r")]
+[name="Dorothy"]Non preoccuparti: non mi piace avere a che fare con questa gente, ma non vuol dire che non ne sia capace. In fondo sono anch'io una direttrice della Rhine Lab.
+[charslot(slot = "r", name = "avg_4048_doroth_1#7$1", focus="r")]
+[name="Dorothy"]Mi preoccupa di più che questo mediatore finisca per fare da catalizzatore alle ambizioni di qualcun altro.
+[charslot(slot = "r", name = "avg_4048_doroth_1#1$1", focus="r")]
+[name="Dorothy"]Allora, te la senti?
+[charslot(slot = "l", name = "avg_108_silent_1#10$1", focus="l")]
+[name="Silence"]Però…
+[charslot(slot = "r", name = "avg_4048_doroth_1#1$1", focus="r")]
+[name="Dorothy"]Silence, tu sei un'allieva del direttore Parvis, eppure sei comparsa alla Base 359.
+[charslot(slot = "r", name = "avg_4048_doroth_1#8$1", focus="r")]
+[name="Dorothy"]All'inizio non capivo, ma adesso lo so: eri venuta a cercare il mio aiuto.
+[name="Dorothy"]O meglio, volevi capire se la direttrice della Sezione applicazioni delle Arti dell'Originium fosse una persona degna di fiducia.
+[charslot(slot = "l", name = "avg_108_silent_1#6$1", focus="l")]
+[name="Silence"]…Mi dispiace.
+[charslot(slot = "r", name = "avg_4048_doroth_1#8$1", focus="r")]
+[name="Dorothy"]Non devi scusarti. C'è mancato poco che combinassi un disastro. Sono io che devo ringraziarti, Silence.
+[charslot(slot = "r", name = "avg_4048_doroth_1#1$1", focus="r")]
+[name="Dorothy"]Ed è anche il motivo per cui mi rivolgo a te. Tu resti fedele ai tuoi principi, e cerchi le tue risposte.
+[charslot(slot = "l", name = "avg_108_silent_1#6$1", focus="l")]
+[name="Silence"]Ma…
+[charslot(slot = "r", name = "avg_4048_doroth_1#1$1", focus="r")]
+[name="Dorothy"]Anche se non te lo chiedessi, avevi comunque intenzione di tornare a Trimounts, non è così?
+[dialog]
+[charslot(slot = "l", name = "avg_108_silent_1#6$1", focus="l")]
+[delay(time=1.5)]
+[charslot(slot = "l", name = "avg_108_silent_1#7$1", focus="l")]
+[name="Silence"]…Sì.
+[dialog]
+[musicvolume(volume=0.6, fadetime=2)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[CameraEffect(effect="Grayscale", fadetime=0, amount=0, block=true)]
+[Background(image="29_g8_alley_n",screenadapt="coverall")]
+[charslot(slot = "m", name = "avg_108_silent_1#8$1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[name="Silence"]…
+[dialog]
+[charslot(slot = "m", focus="none")]
+[PlaySound(key="$d_gen_soldiersrun", volume=0.6)]
+[delay(time=2)]
+[charslot(slot = "m", name = "avg_108_silent_1#4$1")]
+[name="Silence"]Accidenti, perché all'improvviso c'è una pattuglia in più?
+[dialog]
+[charslot(slot = "m", name = "avg_108_silent_1#4$1", isblock=true)]
+[charslot(slot = "m", posfrom="0,0", posto="-300,0", afrom=1, ato=0, duration=1)]
+[delay(time=2)]
+[charslot]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[charslot(slot = "r", name = "avg_npc_901_1#1$1", duration=1)]
+[charslot(slot = "l", name = "avg_npc_901_1#1$1", duration=1)]
+[delay(time=2)]
+[charslot(slot = "l", focus="l")]
+[name="Soldato columbiano A"]Maledizione, da quella parte li hai trovati?
+[charslot(slot = "r", focus="r")]
+[name="Soldato columbiano B"]Ho setacciato tutti e due i vicoli, non li ho visti.
+[charslot(slot = "l", focus="l")]
+[name="Soldato columbiano A"]Il colonnello stava per incontrare il vicepresidente e non potevamo arrivare allo scontro aperto: siamo stati costretti a farli entrare, ma bisognava stargli incollati. Come avete fatto a perderli?!
+[charslot(slot = "r", focus="r")]
+[name="Soldato columbiano B"]Quei due passeggiavano tranquilli. Poi sono passati dietro un muro di cinta, il tempo di allacciarsi una scarpa, ed erano spariti.
+[charslot(slot = "l", focus="l")]
+[name="Soldato columbiano A"]Abbiamo sottovalutato quel tizio tutto di latta. Quelli della Maylander sono come fantasmi.
+[charslot(slot = "r", focus="r")]
+[name="Soldato columbiano B"]Vado a fare rapporto. Tu prendi gli uomini e continua a cercare.
+[name="Soldato columbiano B"]Ah, e manda più gente vicino alla fabbrica.
+[dialog]
+[PlaySound(key="$d_gen_soldiersrun", volume=1, loop=true, channel="a")]
+[charslot(slot = "l", posfrom="0,0", posto="-200,0", afrom=1, ato=0, duration=1)]
+[delay(time=0.3)]
+[charslot(slot = "r", posfrom="0,0", posto="200,0", afrom=1, ato=0, duration=1)]
+[delay(time=2)]
+[StopSound(channel="a", fadetime=1)]
+[delay(time=2.5)]
+[charslot]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[charslot(slot = "r", name = "avg_npc_896_1#1$1", duration=2)]
+[charslot(slot = "l", name = "avg_npc_900_1#1$1", duration=2,isblock=true)]
+[charslot(slot = "r", name = "avg_npc_896_1#6$1", focus="r")]
+[name="Saria"]I suoi riflessi e il suo modo di sparire sono ammirevoli, signor detective.
+[charslot(slot = "l", name = "avg_npc_900_1#1$1", focus="l")]
+[name="Tin Man"]Lei mi lusinga. Se c'è modo di seminarli, non vale la pena di mettere al tappeto quei tirapiedi.
+[charslot(slot = "r", name = "avg_npc_896_1#1$1", focus="r")]
+[name="Saria"]Ci siamo. Lo stabilimento chimico n. 3 della Triton è là davanti.
+[dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="27_g8_jail",screenadapt="coverall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]    
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[charslot(slot = "r", name = "avg_npc_896_1#1$1", duration=1.5)]
+[charslot(slot = "l", name = "avg_npc_900_1#1$1", duration=1.5, isblock=true)]
+[charslot(slot = "l", name = "avg_npc_900_1#1$1", focus="l")]
+[name="Tin Man"]Hanno tirato un cordone tutt'intorno, con soldati armati fino ai denti in ogni punto. Più vicino di così non si può andare.
+[charslot(slot = "r", name = "avg_npc_896_1#1$1", focus="r")]
+[name="Saria"]È già abbastanza vicino. Si vede bene.
+[dialog]
+[charslot]
+[PlayMusic(intro="$suspenseful_intro", key="$suspenseful_loop", volume=0.6)]
+Lo sguardo di Saria passa oltre la folla, oltre il giallo vistoso dei nastri di sbarramento, fino alla fabbrica alle loro spalle.
+Il capannone dalle linee pulite è irriconoscibile. Innumerevoli frammenti hanno scavato nel terreno solchi neri e bruciati; le esplosioni a catena hanno strappato via il rivestimento delle facciate e lasciato solo la struttura portante, e così si vede ancora meglio—
+Al centro del capannone, un enorme congegno ad anello è conficcato di sbieco nel terreno, come una stravagante installazione artistica.
+È quella l'origine dell'esplosione.
+[charslot(slot = "r", name = "avg_npc_896_1#1$1", focus="none")]
+[charslot(slot = "l", name = "avg_npc_900_1#1$1", focus="l")]
+[name="Tin Man"]Cos'ha scoperto?
+[charslot(slot = "r", name = "avg_npc_896_1#1$1", focus="r")]
+[name="Saria"]Né la forma dell'oggetto né la sua struttura meccanica permettono di capire a cosa serva, ma non sembra un dispositivo pensato per un impianto a terra.
+[charslot(slot = "l", name = "avg_npc_900_1#1$1", focus="l")]
+[name="Tin Man"]Si è schiantato qui dal cielo.
+[charslot(slot = "r", name = "avg_npc_896_1#1$1", focus="r")]
+[name="Saria"]…
+[charslot(slot = "r", name = "avg_npc_896_1#1$1", focus="r")]
+[name="Saria"]È troppo lontano per distinguere i dettagli. Ma una cosa è certa… su questo oggetto c'è l'impronta della tecnologia della Rhine.
+[charslot(slot = "r", name = "avg_npc_896_1#10$1", focus="r")]
+[name="Saria"]Per essere precisi, ci ha messo mano Kristen… Non posso sbagliarmi.
+[charslot(slot = "l", name = "avg_npc_900_1#1$1", focus="l")]
+[name="Tin Man"]…
+[name="Tin Man"]Il “Progetto Arco d'Orizzonte”.
+[charslot(slot = "r", name = "avg_npc_896_1#3$1", focus="r")]
+[name="Saria"]Cosa?
+[charslot(slot = "l", name = "avg_npc_900_1#1$1", focus="l")]
+[name="Tin Man"]Con la posizione che aveva alla Rhine, e con il suo legame con Kristen, mi stupisce che questo nome le suoni così nuovo.
+[charslot(slot = "r", name = "avg_npc_896_1#9$1", focus="r")]
+[name="Saria"]…
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="27_g8_jail",screenadapt="coverall", xScale=1.3,yScale=1.3)]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[charslot(slot = "m", name = "avg_108_silent_1#1$1", duration=1, isblock=true)]
+[name="Silence"]Per fortuna non mi hanno scoperta…
+[dialog]
+[BackgroundTween(xFrom=0, xTo=150, duration=2,ease="OutQuad",block=false)]
+[charslot(slot = "m", posfrom="0,0", posto="300,0", afrom = 1, ato = 0, duration=2)]
+[delay(time=2.5)]
+[charslot]
+[playsound(key="$d_avg_liquidmetal")]
+[charslot(slot = "m", posfrom="0,0", posto="-250,0", duration=0)]
+[charslot(slot = "m", name = "avg_npc_533_1#1$1", duration=0.8)]
+[delay(time=2)]
+[playsound(key="$rungeneral")]
+[charslot(slot = "r", name = "avg_108_silent_1#4$1", posfrom="300,0", posto="0,0", duration=1,isblock=true)]
+[charslot(slot = "r", focus="r")]
+[name="Silence"]…Il mediatore è davvero qui!
+[dialog]
+[playsound(key="$d_avg_liquidmetalfly")]
+[charslot(slot = "m", name = "avg_npc_533_1#1$1", posfrom="-250,0", posto="-400,0", afrom=1, ato=0, duration = 1)]
+[delay(time=2)]
+[charslot(slot = "r", focus="r")]
+[name="Silence"]È svanito…
+[dialog]
+[playsound(key="$rungeneral")]
+[charslot(slot = "r", posfrom="0,0", posto="-500,0", afrom=1, ato=0, duration = 1.5)]
+[delay(time=2)]
+[charslot]
+[delay(time=1)]
+[BackgroundTween(xFrom=150, xTo=0, duration=2, ease="OutQuad",block=false)]
+[delay(time=2.5)]
+[playsound(key="$d_avg_liquidmetalfly")]
+[charslot(slot = "m", name = "avg_npc_533_1#1$1", duration = 1.5)]
+[delay(time=2)]
+[playsound(key="$d_avg_magic_1")]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.5, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=1, block=true)]
+[charslot(duration=1.5)]
+[delay(time=2)]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[charslot(slot = "m", name = "avg_108_silent_1#2$1", posfrom="-300,0", posto="0,0", duration = 2,isblock=true)]
+[name="Silence"]Dorothy aveva proprio ragione: tra loro le porzioni di mediatore reagiscono, e con quello che mi ha lasciato lei non è difficile catturarle.
+[charslot(slot = "m", name = "avg_108_silent_1#10$1")]
+[name="Silence"]Ma è troppo poco, la quantità non corrisponde affatto a quella che diceva Dorothy. Ce n'è altro qui vicino?
+[dialog]
+[delay(time=1.5)]
+[charslot(slot = "m", name = "avg_108_silent_1#8$1")]
+[name="Silence"]Un momento…
+[charslot(slot = "m", name = "avg_108_silent_1#8$1")]
+[name="Silence"]Questo è… lo stabilimento della Triton?
+[dialog]
+[charslot]
+Una distesa immensa di macerie.
+Quante persone saranno rimaste ferite o uccise là dentro? Silence ricorda che al notiziario non hanno dato nessuna cifra.
+Le torna in mente la Base 359 distrutta: anche lì, come qui davanti ai suoi occhi, rovine ovunque, tanto che si fa fatica a immaginare com'era prima.
+[charslot(slot = "m", name = "avg_108_silent_1#4$1")]
+[name="Silence"]Quella è… Saria? E chi è la persona accanto a lei…
+[charslot(slot = "m", name = "avg_108_silent_1#4$1")]
+[name="Silence"]…
+[charslot(slot = "m", name = "avg_108_silent_1#8$1")]
+[name="Silence"]Saria, c'entri qualcosa anche tu in questa storia?
+[dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="29_g7_mainstreet_n",screenadapt="coverall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]      
+[charslot(slot = "m", name = "avg_npc_895_1#1$1")]
+[name="Ifrit"]Lo sai dove stiamo andando?
+[charslot(slot = "m", name = "avg_npc_042")]
+[name="Rosmontis"](Scuote la testa)
+[charslot(slot = "m", name = "char_003_kalts_1")]
+[name="Kal'tsit"]Al rifugio di Saria a Trimounts. Siamo già d'accordo.
+[charslot(slot = "m", name = "avg_npc_895_1#8$1")]
+[name="Ifrit"]Saria! È un sacco che non la vedo!
+[charslot(slot = "m", name = "avg_npc_895_1#6$1")]
+[name="Ifrit"]Però se Kal'tsit deve parlare con Saria, avrete un sacco da fare, vero? Vuol dire che non avrete tempo di parlare con me?
+[charslot(slot = "m", name = "char_003_kalts_1")]
+[name="Kal'tsit"]Per ora tu e Rosmontis restate buone accanto al Dottore.
+[charslot(slot = "m", name = "avg_npc_895_1#6$1")]
+[name="Ifrit"]…
+[dialog]
+[charslot(slot = "m", focus="none")]
+[Decision(options="Ifrit, dov'eri rimasta?;Ifrit, continua a raccontare cos'è successo in viaggio.", values="1;2")]
+[Predicate(references="1;2")]
+[charslot(slot = "m", name = "avg_npc_895_1#8$1")]
+[name="Ifrit"]Ah, giusto… Quando è caduta quella stella, stavo raccontando a Rosmontis una storia che mi aveva raccontato Silence.
+[charslot(slot = "m", name = "avg_npc_895_1#1$1")]
+[name="Ifrit"]Mica te la sei dimenticata, vero? Quella volta non te la sei segnata…
+[charslot(slot = "m", name = "avg_npc_042")]
+[name="Rosmontis"]Mm, me la ricordo ancora.
+[dialog]
+[PlayMusic(intro="$loneliness_intro", key="$loneliness_loop", volume=0.6)]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[delay(time=2)]
+[Subtitle(text="Quella notte, tutta la città parve udire la preghiera sussurrata dalla regina, e il suono delle lacrime che cadevano una dopo l'altra e si perdevano nella sabbia… Alla fine la regina cadde svenuta sull'alta terrazza del palazzo.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="La devozione della regina commosse le stelle: una di loro attraversò l'immensità del cielo e venne davanti al vecchio re.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Il vecchio re fu sommerso da una luce infinita, e vide ciò che in tutta la vita non aveva mai visto, né mai immaginato.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Il mattino dopo la regina si svegliò, e vide solo il palazzo squarciato da un'enorme voragine, e il vecchio re, morto ormai da tempo… Sulle sue labbra già irrigidite c'era ancora un sorriso.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Era la stella, ciò che la regina aveva implorato con tanta pena?", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle]
+[delay(time=1)]
+[Subtitle(text="La stella esaudì il suo desiderio, e la stella si portò via il suo amato.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle]
+[Dialog]
+[stopmusic(fadetime=2)]
+[charslot]
+[Image]

@@ -1,0 +1,513 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[playMusic(key="$m_avg_yumennormal_loop", volume=0.6)]
+[playsound(key="$d_avg_crwddiscuss_outside", loop=true, channel="a",volume=0)]
+[Delay(time=1)]
+[Background(image="35_g6_yumengate",screenadapt="coverall")]
+[SoundVolume(volume=0.5, channel="a", fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[PlaySound(key="$d_avg_crowdrun",volume=1)]
+[Delay(time=1)]
+[PlaySound(key="$bodyfalldown2",volume=0.5)]
+[CameraShake(duration=0.3, xstrength=20, ystrength=20, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Civile nella calca"]Mi è caduto il bagaglio! Non spingete, non spingete!
+[name="Soldato di pattuglia"]C'è ancora tempo. Vi preghiamo di evacuare con ordine, niente panico, attenti a non calpestarvi.
+[name="Bambino spaventato"]Mamma, mamma…
+[name="Bambino spaventato"]Sob, ho paura.
+[name="Madre"]Non avere paura. Stringi forte la mano della mamma e non ti perdere.
+[name="Bambino spaventato"]Dove andiamo?
+[name="Madre"]Qui da noi ogni anno, qualche volta, tira un vento fortissimo, no? Anche stavolta è così.
+[name="Madre"]E se non vuoi volare via, fai il bravo e vieni a nasconderti un po'.
+[Dialog]
+[StopSound(channel="a", fadetime=2)]
+[Delay(time=1)]
+[PlaySound(key="$d_avg_rampartclose",volume=0.6)]
+[CameraShake(duration=7, xstrength=8, ystrength=5, vibrato=30, randomness=90, fadeout=true, block=false)]
+Con un rombo cupo, un'ombra enorme e squadrata si leva fuori dalle mura di Yumen e, a poco a poco, copre metà del sole—
+I “Quattro Guardiani di Yumen”. Quattro gruppi di mura protettive mobili esterne, chiamate “Frangivento”, progettate appositamente dai Maestri Celesti delle costruzioni e realizzate dalle fonderie dell'esercito.
+Da secoli Yumen, baluardo di Yan, presidia la frontiera; e i Frangivento, baluardo di Yumen, tengono testa alla sabbia che arriva dal cuore del deserto, ai venti d'inverno, alle tempeste di polvere di Originium.
+Finché i Quattro Guardiani non cadono, i tre venti non passano.
+[Dialog]
+[Delay(time=1)]
+[charslot(slot = "left", name = "avg_npc_795_1#1$1",duration = 0.5)]
+[charslot(slot = "right", name = "avg_npc_796_1#1$1",duration = 0.5)]
+[Delay(time=1)]
+[charslot(slot = "right", name = "avg_npc_796_1#1$1",focus="r")]
+[name="Soldato di pattuglia"]Accidenti, quanto è alto…
+[name="Soldato di pattuglia"]Sono a Yumen da tre anni, e non avevo ancora mai visto alzarsi i Frangivento.
+[charslot(slot = "left", name = "avg_npc_795_1#1$1",focus="l")]
+[name="Chiliarca"]Non hai visto proprio niente, tu.
+[name="Chiliarca"]Le mura di Yumen sono già alte di loro, e in cima c'è un sistema completo di difese a Originium: con una Catastrofe di dimensioni normali, i Frangivento non servono quasi mai. Quasi.
+[name="Chiliarca"]Però trasferire mezza città per mettere la gente al riparo, da quando mi sono arruolato, non mi era mai capitato…
+[charslot(slot = "right", name = "avg_npc_796_1#1$1",focus="r")]
+[name="Soldato di pattuglia"]Ma allora, questa Catastrofe, di che livello dev'essere? Nemmeno i Frangivento riescono a fermarla?
+[charslot]
+I Frangivento sono ormai saldi al loro posto. Le lastre d'acciaio temprato si incastrano così perfettamente che non passa nemmeno il vento.
+Alla loro ombra, la gente in lunghe file cammina nella direzione opposta alle mura. Forse è la solidità di quei Frangivento a rassicurarla: dopo una breve confusione, la folla ha ritrovato l'ordine.
+Da sempre in viaggio oltre la frontiera, i pioppi del deserto al vento e alla sabbia ci hanno fatto l'abitudine.
+[charslot(slot = "left", name = "avg_npc_795_1#1$1",focus="l")]
+[charslot(slot = "right", name = "avg_npc_796_1#1$1",focus="n")]
+[name="Chiliarca"]Che c'è, ragazzo, hai paura?
+[charslot(slot = "right", name = "avg_npc_796_1#1$1",focus="r")]
+[name="Soldato di pattuglia"]…
+[charslot(slot = "left", name = "avg_npc_795_1#1$1",focus="l")]
+[name="Chiliarca"]Non fantasticare, e resta al tuo posto.
+[name="Chiliarca"]E tieni gli occhi bene aperti: quegli Shanhaizhong si nascondono ancora in città. Con tutta questa folla è proprio il momento in cui può succedere qualcosa.
+[name="Chiliarca"]Proteggi la gente.
+[dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="25_g04_yaninn",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[charslot(slot = "left", name = "avg_npc_033",duration = 0.5)]
+[charslot(slot = "right", name = "avg_npc_140#2",duration = 0.5)]
+[Delay(time=1)]
+[charslot(slot = "left", name = "avg_npc_033",focus="l")]
+[name="Agente segreto di Lungmen"]Padrone, ma lei non se n'è ancora andato?
+[name="Agente segreto di Lungmen"]L'hanno annunciato non so quante volte: Yumen sta per finire dentro una Catastrofe, e chi abita nella zona est deve spostarsi nei rifugi a ovest entro mezzogiorno.
+[charslot(slot = "right", name = "avg_npc_140#2",focus="r")]
+[name="Locandiere"]Ho sentito, ho sentito. Calma, calma. Quella nube non è mica già qui. Devo raccogliere le mie cose…
+[name="Locandiere"]Eh, trovato.
+[name="Locandiere"]Tavoli, sedie, sgabelli… quelli pazienza, ma questo ricettario è la mia vita. Guai a perderlo.
+[charslot(slot = "left", name = "avg_npc_033",focus="l")]
+[name="Agente segreto di Lungmen"]Senta, se per sfortuna la locanda non dovesse farcela, perché non viene con me a Lungmen?
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[charslot(slot = "right", name = "avg_npc_140#1",focus="r")]
+[name="Locandiere"]Ma che dice!
+[charslot(slot = "left", name = "avg_npc_033",focus="l")]
+[name="Agente segreto di Lungmen"]Ah, me e la mia linguaccia, sto portando iella! Facciamo gli scongiuri!
+[name="Agente segreto di Lungmen"]È solo che in questi giorni si è preso cura di me, e pensavo che, con la mano che ha in cucina, un ristorante a Lungmen le andrebbe a gonfie vele.
+[charslot(slot = "right", name = "avg_npc_140#2",focus="r")]
+[name="Locandiere"]Eh no, non si può.
+[name="Locandiere"]Se me ne vado, la gente di qui non mangerà mai più la mia carne in salsa, ricetta segreta della casa.
+[charslot(slot = "left", name = "avg_npc_033",focus="l")]
+[name="Agente segreto di Lungmen"]Lei è originario di Yumen, padrone?
+[charslot(slot = "right", name = "avg_npc_140#2",focus="r")]
+[name="Locandiere"]Ah, no.
+[name="Locandiere"]Vengo dalle Pianure Centrali. In origine ero andato a Lungmen a guadagnarmi da vivere. Poi mi è venuta voglia di vedere com'era più a nord, e ho approfittato dell'attracco delle due città per venire a Yumen.
+[name="Locandiere"]Avevo perso il portafogli, e così mi sono messo a lavorare in questa locanda. In un batter d'occhio, ecco che sono il padrone da tanti di quegli anni.
+[name="Locandiere"]La casa in sé non sarebbe una gran perdita… Finché ci sono le persone, c'è la casa.
+[charslot(slot = "left", name = "avg_npc_033",focus="l")]
+[name="Agente segreto di Lungmen"]Non fa una piega.
+[name="Agente segreto di Lungmen"]Eh, va bene, le do una mano, così finisce prima.
+[dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="35_g3_yumenobservationtower_d",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+Nessun vento.
+Pur lontanissima, quella sinistra massa d'aria scura copre già quasi mezzo cielo.
+La nube della Catastrofe non sembra muoversi, ma l'aria si fa sempre più torrida.
+È come se aspettasse soltanto un alito di vento per abbattersi, in un batter d'occhio, sulle mura.
+[dialog]
+[charslot(slot="m",name="avg_2023_ling_1#8$1",duration=1.5)]
+[delay(time=2)]
+[name="Ling"]Fiuu…
+[name="Ling"]Generale Zuo, anche lei in vena di assistere al duello di mio fratello maggiore?
+[charslot(slot="m",name="avg_npc_788_1#1$1")]
+[name="Zuo Xuanliao"]I preparativi contro la Catastrofe sono a posto. Il Gran Maestro vuole vedere, prima che arrivi, se quell'uomo merita la sua fiducia: potevo forse mancare?
+[name="Zuo Xuanliao"]Però continuo a trovare assurdo decidere in questo modo a chi andrà la spada.
+[charslot(slot="m",name="avg_2023_ling_1#9$1")]
+[name="Ling"]Lei e mio fratello siete compagni d'armi da decenni. Nemmeno come amico vuole fidarsi della sua scelta?
+[charslot(slot="m",name="avg_npc_788_1#8$1")]
+[name="Zuo Xuanliao"]…Amico.
+[charslot(slot="m",name="avg_2023_ling_1#9$1")]
+[name="Ling"]Mh.
+[charslot(slot="m",name="avg_npc_788_1#2$1")]
+[name="Zuo Xuanliao"]Siamo scesi in campo insieme, ma non si può dire che abbiamo rischiato la vita insieme. Lame, lance, cannoni: a voi non fanno niente. Come potete capire davvero quello che lega gli uomini che combattono fianco a fianco?
+[name="Zuo Xuanliao"]Voi, in fondo, restate sempre fuori da tutto.
+[charslot(slot="m",name="avg_2023_ling_1#7$1")]
+[name="Ling"]…
+[name="Ling"]“Fuori da tutto”?
+[charslot(slot="m",name="avg_2023_ling_1#1$1")]
+[name="Ling"]Io inseguo la mia libertà, e se lo dice di me, passi. Ma con mio fratello maggiore è un po' ingiusto.
+[charslot(slot="m",name="avg_npc_788_1#8$1")]
+[name="Zuo Xuanliao"]L'uomo e la bestia sono diversi. È così da sempre.
+[charslot(slot="m",name="avg_npc_788_1#1$1")]
+[name="Zuo Xuanliao"]Signorina Ling, lei dovrebbe sapere bene come vi considera la corte.
+[name="Zuo Xuanliao"]Se c'è qualcuno capace di tenervi testa, allora si può vedere in voi un aiuto. Se non c'è nessuno che faccia da contrappeso, meglio non servirsi affatto di voi.
+[name="Zuo Xuanliao"]Io non sono alla sua altezza, e per questo non posso fidarmi di lui senza riserve.
+[charslot(slot="m",name="avg_2023_ling_1#7$1")]
+[name="Ling"]Non pensavo che lei sapesse essere così schietto, generale Zuo.
+[charslot(slot="m",name="avg_2023_ling_1#1$1")]
+[name="Ling"]Però si sottovaluta un po' troppo…
+[charslot]
+Zuo Xuanliao, muto, guarda il deserto oltre le mura. Laggiù si distinguono appena due sagome: due ultime gocce d'inchiostro schizzate su un immenso rotolo dipinto.
+Cielo e terra tacciono, severi.
+[charslot(slot="m",name="avg_2023_ling_1#1$1")]
+[name="Ling"]Quei giorni… sembrano ancora ieri.
+[name="Ling"]Tra una campagna e l'altra andavamo anche a caccia per ogni dove, bevevamo, cantavamo a squarciagola. Yumen è sempre Yumen. E allora perché proprio il marchese Pingsui si è lasciato incanutire da tutte queste preoccupazioni?
+[name="Ling"]A guardare quei due, non le tornano in mente quegli anni ruggenti?
+[name="Ling"]Lei dice che l'uomo e la bestia sono diversi. Eppure guardi: proprio adesso c'è un uomo che sfida questo abisso, questa barriera. Una contesa simile non le fa battere il cuore?
+[charslot(slot="m",name="avg_npc_788_1#8$1")]
+[name="Zuo Xuanliao"]…
+[charslot(slot="m",name="avg_2023_ling_1#8$1")]
+[name="Ling"]Non stia lì con la fronte aggrottata.
+[name="Ling"]Un sorso di vino? Anzi, scommettiamo su chi vince.
+[stopmusic(fadetime=2)]
+[dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=3, block=true)]
+[charslot]
+[Background(image="35_g11_yumendesert",screenadapt="coverall")]
+[playsound(key="$d_avg_snowstormflp", loop=true, channel="a")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[playMusic(intro="$midautumn",key="$midautumn", volume=0.6)]
+[delay(time=1)]
+[charslot(slot="m",name="avg_npc_785_1#9$1",duration=0.5)]
+[delay(time=1)]
+[name="Huai Tianpei"]Bene, bene, bene.
+[name="Huai Tianpei"]Ti sei deciso ad accettare la sfida, finalmente.
+[charslot(slot="m",name="avg_2024_chyue_1#1$1")]
+[name="Chongyue"]Ti ho fatto aspettare tanto. Perdonami.
+[charslot(slot="m",name="avg_npc_785_1#9$1")]
+[name="Huai Tianpei"]Tre anni appena, non è mica tanto. Se hai ancora qualcosa da finire, posso aspettare.
+[dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[CameraEffect(effect="Grayscale", fadetime=0, keep=true, initamount=0, amount=0.7, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+Tre anni prima
+[dialog]
+[delay(time=1)]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_avg_punch",volume=0.8)]
+[delay(time=1)]
+[CameraShake(duration=0.6, xstrength=20, ystrength=10, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$punch_n1")]
+[PlaySound(key="$d_avg_punch02",volume=0.8,delay=0.2)]
+[delay(time=1.5)]
+[charslot(slot="m",name="avg_npc_785_1#3$1",duration=0.3)]
+[name="Huai Tianpei"]Fermo, fermo, fermo.
+[charslot(slot="m",name="avg_2024_chyue_1#6$1")]
+[name="Chongyue"]…
+[name="Chongyue"]È solo il primo scambio.
+[charslot(slot="m",name="avg_npc_785_1#11$1")]
+[name="Huai Tianpei"]Mi è bastato.
+[name="Huai Tianpei"]In uno scambio solo ci siamo incrociati tre pugni. Forti come siamo, se fossero stati veri, a quest'ora uno dei due sarebbe già ferito.
+[name="Huai Tianpei"]Ma tu ti trattieni, e allora non posso dare tutto nemmeno io.
+[name="Huai Tianpei"]Così non c'è gusto, non mi diverto.
+[charslot(slot="m",name="avg_2024_chyue_1#6$1")]
+[name="Chongyue"]In un confronto d'allenamento ci si ferma prima di far male…
+[charslot(slot="m",name="avg_npc_785_1#1$1")]
+[name="Huai Tianpei"]E chi vuole allenarsi con te? Fermarsi prima un corno! Se ci si batte, ci si batte fino in fondo!
+[charslot(slot="m",name="avg_npc_785_1#11$1")]
+[name="Huai Tianpei"]Tutte le arti marziali del mondo sono tecniche per uccidere: ce n'è una sola che non abbia preso forma rischiando la pelle sul serio? Un discorso così non è da primo in classifica dell'arena di Yumen.
+[charslot(slot="m",name="avg_2024_chyue_1#1$1")]
+[name="Chongyue"]Giusto. Però…
+[charslot(slot="m",name="avg_npc_785_1#8$1")]
+[name="Huai Tianpei"]Lascia stare. Lo so, hai ancora un incarico: se facessimo sul serio, avresti le mani legate.
+[name="Huai Tianpei"]Quando lo lasci? Riprendiamo da qui.
+[charslot(slot="m",name="avg_2024_chyue_1#9$1")]
+[name="Chongyue"]Chissà fra quanti anni sarà.
+[charslot(slot="m",name="avg_npc_785_1#11$1")]
+[name="Huai Tianpei"]Dammi una data.
+[charslot(slot="m",name="avg_2024_chyue_1#1$1")]
+[name="Chongyue"]…Tre o cinque anni, a far presto. Se no, più di dieci.
+[charslot(slot="m",name="avg_npc_785_1#11$1")]
+[name="Huai Tianpei"]Va bene, allora aspetto.
+[name="Huai Tianpei"]Tanto sei qui in città, non ho paura che scappi.
+[dialog]
+[charslot]
+[CameraEffect(effect="Grayscale", fadetime=3, amount=0, block=true)]
+[charslot(slot="m",name="avg_2024_chyue_1#1$1",duration=1)]
+[delay(time=2)]
+[name="Chongyue"]Le cose da fare non finiscono mai. Lo scontro che ti devo, qui e adesso è perfetto.
+[name="Chongyue"]C'è anche un piccolo interesse mio, in tutto questo. È giusto che te lo dica.
+[charslot(slot="m",name="avg_npc_785_1#12$1")]
+[name="Huai Tianpei"]Mh?
+[charslot(slot="m",name="avg_2024_chyue_1#1$1")]
+[name="Chongyue"]Una volta, quando l'esercito partiva per la guerra, c'era l'usanza che i comandanti d'avanguardia si esibissero nel campo d'addestramento, per infiammare i soldati.
+[name="Chongyue"]Adesso Yumen sta per affrontare la Catastrofe. Se io e te ci battiamo davanti alle file, daremo un po' di coraggio a tutti i soldati della città.
+[charslot(slot="m",name="avg_npc_785_1#9$1")]
+[name="Huai Tianpei"]Per me è uguale. Basta che non ti vergogni, quando ti metterò al tappeto davanti a tutti.
+[charslot(slot="m",name="avg_2024_chyue_1#10$1")]
+[name="Chongyue"]Ahah…
+[name="Chongyue"]A pensarci, erano molti anni che nessuno mi sfidava così.
+[charslot(slot="m",name="avg_npc_785_1#9$1")]
+[name="Huai Tianpei"]Erano molti anni che non trovavo nessuno che valesse la pena sfidare.
+[name="Huai Tianpei"]Senza trattenerci?
+[charslot(slot="m",name="avg_2024_chyue_1#8$1")]
+[name="Chongyue"]Con tutto quello che ho.
+[charslot(slot="m",name="avg_npc_785_1#11$1")]
+[name="Huai Tianpei"]Vincere o perdere dipende da noi.
+[charslot(slot="m",name="avg_2024_chyue_1#8$1")]
+[name="Chongyue"]Vivere o morire, dal destino.
+[dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[charslot(slot = "left", name = "avg_243_waaifu_1#1$1")]
+[Background(image="35_g11_yumendesert",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[playsound(key="$runsand")]
+[charslot(slot = "right", name = "avg_npc_296_1#2$1",posfrom = "200,0", posto = "0,0",duration = 1)]
+[delay(time=1.5)]
+[charslot(slot = "right", name = "avg_npc_296_1#1$2",focus="r")]
+[name="Du Yaoye"]Allora? Hanno cominciato?!
+[charslot(slot = "left", name = "avg_243_waaifu_1#2$1",focus="l")]
+[name="Waai Fu"]Sei ancora ferita, che fretta hai di alzarti dal letto?
+[charslot(slot = "right", name = "avg_npc_296_1#2$1",focus="r")]
+[name="Du Yaoye"]Ma dai, anch'io mi alleno da un bel po' di anni, non sono mica così delicata.
+[name="Du Yaoye"]E poi una ferita si può curare anche dopo. Se mi perdo uno scontro di questo livello, dove lo rivedo più?
+[charslot(slot = "left", name = "avg_243_waaifu_1#5$1",focus="l")]
+[name="Waai Fu"]A me non pare niente di speciale…
+[charslot(slot = "right", name = "avg_npc_296_1#8$1",focus="r")]
+[name="Du Yaoye"]Quel Feline di mezza età è il papà inaffidabile di cui parli tu, vero?
+[name="Du Yaoye"]Padre e figlia, si vede: vi somigliate proprio.
+[charslot(slot = "left", name = "avg_243_waaifu_1#7$1",focus="l")]
+[name="Waai Fu"]Ma dove?
+[charslot(slot = "right", name = "avg_npc_296_1#2$1",focus="r")]
+[name="Du Yaoye"]Nella grinta prima di battervi.
+[name="Du Yaoye"]Mamma mia, sembra che vogliate mangiarvi qualcuno.
+[charslot(slot = "left", name = "avg_243_waaifu_1#9$1",focus="l")]
+[name="Waai Fu"]Hmpf…
+[charslot(slot = "right", name = "avg_npc_296_1#8$1",focus="r")]
+[name="Du Yaoye"]Però di quel Gran Maestro si dice che la sua bravura sia inconcepibile, e che in questi ultimi anni non si sia quasi mai battuto sul serio. I più esagerati raccontano addirittura che quasi metà delle arti marziali del mondo le abbia inventate lui.
+[name="Du Yaoye"]Ho saputo che tuo padre, ieri sera, ha battuto quella donna malvagia, giusto?
+[name="Du Yaoye"]E allora, chi dici che vince?
+[charslot(slot = "left", name = "avg_243_waaifu_1#5$1",focus="l")]
+[name="Waai Fu"]…
+[charslot(slot = "right", name = "avg_npc_296_1#2$1",focus="r")]
+[name="Du Yaoye"]Che domande, certo che vuoi che vinca tuo padre.
+[charslot(slot = "left", name = "avg_243_waaifu_1#1$1",focus="l")]
+[name="Waai Fu"]Che vinca o che perda, è affar suo.
+[name="Waai Fu"]Io voglio solo vedere con i miei occhi quanto mi manca per arrivare al suo livello.
+[dialog]
+[StopSound(channel="a", fadetime=2)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[charslot(slot = "l", name = "avg_322_lmlee_1#1$1",focus="l")]
+[charslot(slot = "r", name = "avg_npc_295_1#1$1",focus="r")]
+[Background(image="35_g3_yumenobservationtower_d",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[charslot(slot = "l", name = "avg_322_lmlee_1#4$1",focus="l")]
+[name="Lee"]Signor Liang…
+[name="Lee"]Il signor Liang che viene a godersi lo spettacolo di due che si rimboccano le maniche e fanno a pugni… Chi l'avrebbe detto.
+[charslot(slot = "r", name = "avg_npc_295_1#7$1",focus="r")]
+[name="Liang Xun"]Sono un amico. È giusto che venga a vedere.
+[name="Liang Xun"]“Famoso in tutto il mondo”: chissà se si può dire che ci sia riuscito.
+[charslot(slot = "l", name = "avg_322_lmlee_1#10$1",focus="l")]
+[name="Lee"]Guarda quanti occhi puntati su questo duello. Chiunque vinca, chi vive di spada avrà una bella storia in più da raccontare.
+[name="Lee"]Un fanatico, prima di far sapere agli altri chi è, deve rispondere a se stesso.
+[charslot(slot = "r", name = "avg_npc_295_1#1$1",focus="r")]
+[name="Liang Xun"]Tutti dobbiamo rispondere a noi stessi.
+[name="Liang Xun"]Tu, ultimamente…
+[charslot(slot = "l", name = "avg_322_lmlee_1#1$1",focus="l")]
+[name="Lee"]All'inizio mi occupavo soltanto di cercare Huai Tianpei, ma poi mi è piovuta addosso qualche altra grana.
+[name="Lee"]Così ho rispolverato il mio vecchio mestiere di investigatore e ho scoperto un paio di cose. E più o meno ho capito anche che cosa hai in mente.
+[charslot(slot = "r", name = "avg_npc_295_1#1$1",focus="r")]
+[name="Liang Xun"]Se le grane finiscono sempre addosso a te, forse un motivo c'è.
+[charslot(slot = "l", name = "avg_322_lmlee_1#8$1",focus="l")]
+[name="Lee"]Un fratello maggiore deve pur preoccuparsi dei suoi fratelli.
+[charslot(slot = "r", name = "avg_npc_295_1#1$1",focus="r")]
+[name="Liang Xun"]E che cosa hai scoperto?
+[charslot(slot = "l", name = "avg_322_lmlee_1#1$1",focus="l")]
+[name="Lee"]Che quel Gran Maestro è il fratello maggiore della signorina Ling. A Yumen non è che lo sappiano tutti. Anzi, direi che è un segreto. Dico bene?
+[charslot(slot = "r", name = "avg_npc_295_1#1$1",focus="r")]
+[name="Liang Xun"]In effetti…
+[charslot(slot = "l", name = "avg_322_lmlee_1#8$1",focus="l")]
+[name="Lee"]Ritrovare la spada che ha perso il Gran Maestro è la cosa più urgente, certo. Ma il vero problema è che cosa farne dopo.
+[name="Lee"]Tu, signor Liang, non vuoi che resti a Yumen: forse lo vuole la Sovrintendenza di Sui, forse è una valutazione tua, da consigliere di Yumen. Ma proprio il marchese Pingsui non intende mollarla.
+[name="Lee"]Perciò ti serve una persona che possa portarsela via, e che vada bene a tutte e due le parti.
+[name="Lee"]E guarda caso hai un fratello giurato che è un maestro di arti marziali, e che guarda caso si trova proprio in città.
+[name="Lee"]Per legare più stretto Huai Tianpei a tutta la faccenda, è bastato assecondare gli eventi e fare in modo che la ragazza della spada finisse nel suo ambulatorio.
+[charslot(slot = "r", name = "avg_npc_295_1#7$1",focus="r")]
+[name="Liang Xun"]…
+[charslot(slot = "l", name = "avg_322_lmlee_1#10$1",focus="l")]
+[name="Lee"]Da Shangshu a Yumen, ogni volta ti fai risolvere i problemi da un vecchio amico. Non sarai un po' troppo pigro?
+[charslot(slot = "r", name = "avg_npc_295_1#2$1",focus="r")]
+[name="Liang Xun"]Di amici… non ne ho molti.
+[charslot(slot = "l", name = "avg_322_lmlee_1#10$1",focus="l")]
+[name="Lee"]Ho una domanda.
+[name="Lee"]Stavolta, da quando avevi in mente di far entrare in partita Huai Tianpei?
+[charslot(slot = "r", name = "avg_npc_295_1#1$1",focus="r")]
+[name="Liang Xun"]…
+[charslot(slot = "l", name = "avg_322_lmlee_1#10$1",focus="l")]
+[name="Lee"]Lascia stare, non c'è bisogno che tu me lo dica.
+[charslot(slot = "l", name = "avg_322_lmlee_1#2$1",focus="l")]
+[name="Lee"]Sigh…
+[charslot(slot = "l", name = "avg_322_lmlee_1#1$1",focus="l")]
+[name="Lee"]Per quanto tu ci abbia messo del tuo, sfidare il più forte e diventare il più forte è sempre stato il suo sogno. Anche se un giorno scoprisse che gli hai dato una spinta, magari ti ringrazierebbe pure.
+[charslot(slot = "r", name = "avg_npc_295_1#7$1",focus="r")]
+[name="Liang Xun"]Cerchiamo tutti di fare quello che volevamo fare in origine, anche se il mondo non va quasi mai come vorremmo.
+[charslot(slot = "l", name = "avg_322_lmlee_1#8$1",focus="l")]
+[name="Lee"]Dopo tutti questi anni, forse è lui quello rimasto più vicino all'ideale con cui era partito.
+[name="Lee"]“In tutta la vita, riuscire in una cosa sola”: facile a dirsi, eh…
+[dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[charslot(slot = "l", name = "avg_npc_791_1#1$1",focus="l")]
+[charslot(slot = "r", name = "avg_npc_787_1#1$1",focus="r")]
+[Background(image="35_g3_yumenobservationtower_d",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[charslot(slot = "l", name = "avg_npc_791_1#7$1",focus="l")]
+[name="Cronista marziale"]E così il signor Huai è venuto all'appuntamento pur essendo ferito…
+[charslot(slot = "r", name = "avg_npc_787_1#1$1",focus="r")]
+[name="Qiubai"]Uno come lui, altro che ferito: verrebbe a battersi anche con l'ultimo filo di fiato. E se muore, muore.
+[charslot(slot = "l", name = "avg_npc_791_1#8$1",focus="l")]
+[name="Cronista marziale"]So che il signor Huai è venuto a Yumen soltanto per battersi con il maestro, e che il maestro gliel'ha promesso. Ogni tanto me ne parlava: in realtà lo aspettava non meno del signor Huai.
+[charslot(slot = "r", name = "avg_npc_787_1#10$1",focus="r")]
+[name="Qiubai"]Chi pratica le arti marziali sogna sempre un degno avversario.
+[charslot(slot = "r", name = "avg_npc_787_1#1$1",focus="r")]
+[name="Qiubai"]È una specie di ossessione, se vuoi. E non ha molto senso: è normale che tu non la capisca.
+[charslot(slot = "l", name = "avg_npc_791_1#8$1",focus="l")]
+[name="Cronista marziale"]Come te, sorella maggiore, che resti al fianco del maestro…
+[charslot(slot = "r", name = "avg_npc_787_1#12$1",focus="r")]
+[name="Qiubai"]Certe volte non so proprio se sei tonto o se sei sveglio.
+[charslot(slot = "l", name = "avg_npc_791_1#8$1",focus="l")]
+[name="Cronista marziale"]…
+[name="Cronista marziale"]Allora io scendo, sorella maggiore.
+[charslot(slot = "r", name = "avg_npc_787_1#1$1",focus="r")]
+[name="Qiubai"]Va bene. Quei due sono maestri assoluti: temo che il loro scontro ribalterà più di metà del tuo registro marziale.
+[charslot(slot = "l", name = "avg_npc_791_1#8$1",focus="l")]
+[name="Cronista marziale"]Cercherò di annotare tutto con la massima precisione.
+[charslot(slot = "r", name = "avg_npc_787_1#1$1",focus="r")]
+[name="Qiubai"]…Non stargli troppo vicino. Non vorrei che ti facessi male.
+[charslot(slot = "l", name = "avg_npc_791_1#9$1",focus="l")]
+[name="Cronista marziale"]Ho capito, sorella maggiore.
+[Dialog]
+[playsound(key="$d_gen_walk_n",volume=0.7)]
+[charslot(slot = "l",posfrom = "0,0", posto = "-200,0",afrom = 1, ato = 0,duration = 1)]
+[delay(time=2)]
+[dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[CameraEffect(effect="Grayscale", fadetime=0, keep=true, initamount=0, amount=0.7, block=true)]
+[Background(image="35_g8_yumenarena",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+Mezza giornata prima
+[Dialog]
+[CameraEffect(effect="Grayscale", fadetime=2, amount=0, block=true)]
+[charslot(slot = "m", name = "avg_npc_787_1#1$1",duration=0.5)]
+[delay(time=1)]
+[name="Qiubai"]Facciamolo oggi.
+[charslot(slot = "m", name = "avg_2024_chyue_1#1$1")]
+[name="Chongyue"]…
+[name="Chongyue"]Sei pronta?
+[charslot(slot = "m", name = "avg_npc_787_1#4$1")]
+[name="Qiubai"]Qualche veterano mi ha detto che Yumen è passata per più di cento sciagure, tra grandi e piccole, ma mai per una di queste proporzioni.
+[charslot(slot = "m", name = "avg_npc_787_1#11$1")]
+[name="Qiubai"]Come andrà a finire, stavolta, non ne sei sicuro nemmeno tu, vero?
+[charslot(slot = "m", name = "avg_2024_chyue_1#1$1")]
+[name="Chongyue"]La situazione è più complicata di quanto sembri.
+[charslot]
+Da Jiangqi a Yumen, quanti pericoli ho attraversato, e quante volte la mia vita è rimasta appesa a un filo?
+Non sono morta in mezzo alle terre selvagge, e non sono diventata una canaglia come gli Shanhaizhong.
+Che cosa mi ha tenuta in piedi?
+[charslot(slot = "m", name = "avg_npc_787_1#10$1")]
+[name="Qiubai"]In questa città ci sto da tanto, e tutti si sono presi cura di me. È giusto che faccia la mia parte.
+[charslot(slot = "m", name = "avg_npc_787_1#1$1")]
+[name="Qiubai"]Ma prima devo rispondere a me stessa.
+[name="Qiubai"]L'hai detto tu: quando avessi voluto battermi, saresti stato a disposizione in qualsiasi momento.
+[charslot(slot = "m", name = "avg_2024_chyue_1#1$1")]
+[name="Chongyue"]Mh, non serve aggiungere altro.
+[name="Chongyue"]Se sei pronta, sguaina la spada.
+[charslot(slot = "m", name = "avg_npc_787_1#7$1")]
+[name="Qiubai"]…
+[playsound(key="$d_avg_ftrub")]
+[charslot(slot ="m", afrom = 1, ato = 0,posfrom = "0,0", posto = "-100,0",duration = 0.5)]
+La spadaccina arretra di un passo, si concentra, solleva la spada.
+Sa benissimo che l'uomo che ha davanti conosce a menadito ogni sua mossa.
+[dialog]
+[Background(image="bg_black",screenadapt="coverall", fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+Si dice spesso: i torti si vendicano, vita dopo vita.
+Più che una verità incrollabile, è una conseguenza.
+Quanti, passando davanti al forte, sono finiti in fondo al fiume? Anche i loro cari dovrebbero vendicarsi di mio padre?
+Io sono venuta per vendicarmi: se uccido l'uomo che ho davanti, quante persone dovranno vendicarsi di me?
+I torti si vendicano, il sangue si paga col sangue. Un ciclo di morte che si ripete, vita dopo vita.
+[dialog]
+[charslot(slot = "m", name = "avg_npc_787_1#10$1",duration=1)]
+[delay(time=1.5)]
+A tenermi in piedi per tutta questa strada… è stato davvero il rancore?
+Da quanto tempo me lo chiedo? Dai cinque anni passati accanto a quest'uomo, a vedere tutto ciò che vedeva lui?
+[charslot(slot = "m", name = "avg_npc_787_1#2$1")]
+No, da più tempo ancora.
+Da Jiangqi a Yumen, la spada che ho in mano si era già macchiata di sangue. Come posso giudicare, per tutti quei morti, dov'era il bene e dov'era il male?
+[charslot(slot = "m", name = "avg_npc_787_1#1$1")]
+È per questo che sono venuta a Yumen: per vendicarmi, e per interrogare la mia spada.
+Vendicare quello che va vendicato, sciogliere i dubbi che vanno sciolti.
+[charslot(duration=0.5)]
+[dialog]
+[delay(time=1)]
+[PlaySound(key="$d_avg_spear",volume=0.7)]
+[PlaySound(key="$d_avg_swordy",delay=0.3)]
+[Blocker(a=1, r=200, g=200, b=200, fadetime=0.5, block=true)]
+[charslot]
+[delay(time=0.5)]
+[Image(image="35_i15",x=0, y=0, xScale=1, yScale=1., fadetime=0)]
+[ImageTween(xScaleTo=0.85, yScaleTo=0.85, duration=35, block=false)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+L'affondo non è ancora compiuto, quando di colpo viene ritirato.
+[playsound(key="$d_avg_wing",delay=0.9)]
+La lunga spada le sfugge di mano e cade in un canale poco lontano. Una fila di bestie piumate si leva in volo spaventata, e ci vuole un bel po' prima che le loro grida squillanti si spengano.
+Niente della disinvoltura che ha quando si allena o affronta un nemico: nel trattenere il colpo, lo slancio l'ha quasi ferita.
+Ma l'espressione della spadaccina è di sollievo.
+[name="Qiubai"]Così va bene.
+[name="Qiubai"]Questo colpo ormai l'ho tirato. Questo colpo non può ucciderti.
+[name="Chongyue"]…Mh.
+[name="Qiubai"]Ma non ho rinunciato alla vendetta perché non riesco a ucciderti.
+[name="Qiubai"]È solo che il “rancore” da tempo non merita più che io sguaini la spada.
+[dialog]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=2, block=true)]
+[Subtitle(text="Quand'è che ho trovato la risposta?", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[subtitle]
+[stopmusic(fadetime=3)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=3, block=true)]
+[charslot]
+[image]
+[playsound(key="$d_avg_snowstormflp", loop=true, channel="a",volume=0)]
+[charslot(slot = "r", name = "avg_2024_chyue_1#1$1")]
+[charslot(slot = "l", name = "avg_npc_785_1#11$1")]
+[Background(image="35_g11_yumendesert",screenadapt="coverall")]
+[SoundVolume(volume=1,channel="a",fadetime=3)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[delay(time=1)]
+[charslot(slot = "r", name = "avg_2024_chyue_1#1$1",focus="r")]
+[name="Chongyue"]A giudicare dal tuo passo, in questi tre anni devi aver fatto ancora molti progressi.
+[name="Chongyue"]Noi…
+[charslot(slot = "l", name = "avg_npc_785_1#11$1",focus="l")]
+[name="Huai Tianpei"]Noi abbiamo parlato anche troppo.
+[charslot(slot = "r", name = "avg_2024_chyue_1#9$1",focus="r")]
+[name="Chongyue"]Volevo solo…
+[charslot(duration=0.5)]
+Chongyue si rimangia il resto della frase.
+L'avversario è ferito: qualche altra parola, e avrebbe avuto più tempo per regolare il respiro.
+Ma subito si rende conto che per l'uomo che ha davanti questo riguardo può essere soltanto un insulto.
+A questo mondo non è mai esistito uno scontro del tutto leale.
+Mettere da parte ogni altro pensiero, avere in cuore la voglia di vincere, dare il cento per cento: questa è la “lealtà”.
+[dialog]
+[charslot]
+[charslot(slot = "m", name = "avg_2024_chyue_1#8$1",duration=0.5)]
+[delay(time=1)]
+[name="Chongyue"]Cominciamo.
+[charslot(slot = "m", focus = "all")]
+[Dialog]
+[charslot(duration=1)]
+[Image(image="35_i10",y=30, xScale=1.1, yScale=1.1, fadetime=1.5,screenadapt="coverall")]
+[ImageTween(yFrom=-30, yTo=30, duration=10, block=false)]
+[delay(time=3)]
+Huai Tianpei serra i pugni, e sente nitida ogni ruvida linea dei palmi.
+Sono i segni di una vita di allenamenti, il fondamento e l'orgoglio di quarant'anni di arti marziali.
+Ha atteso questo scontro per tre anni, ma ha cominciato a prepararsi il primo giorno in cui ha studiato le arti marziali.
+[Dialog]
+[StopSound(channel="a", fadetime=1.2)]
+[Delay(time=1)]
+Chi pratica le arti marziali, quando sale, deve arrivare alla vetta più alta.
+Non si ode un suono. Il vento cala, le nubi si arrestano.
+[Dialog]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=3, block=true)]
+[Image]
+[charslot]
+[Image]

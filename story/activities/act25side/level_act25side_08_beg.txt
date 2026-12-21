@@ -1,0 +1,669 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 
+[stopmusic]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=1)]
+[charslot]
+[Background(image="bg_cave_2",screenadapt="coverall")]
+[charslot(slot = "m", name = "char_003_kalts_1#1")]
+[Delay(time=1)]
+[playMusic(intro="$nervous_intro", key="$nervous_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[name="Kal'tsit"]…
+[charslot(slot = "m", name = "avg_npc_536_1#3$1")]
+[name="Ho'olheyak"]Che faccia interessante.
+[dialog]
+[charslot(slot = "m", focus="none")]
+[Decision(options="(Ehi, la sua coda mi si sta attorcigliando addosso.);……;(Non sarebbe ora di far entrare in scena Mon3tr?! Kal'tsit!)",values="1;2;3")]
+[Predicate(references="1;2;3")]
+[charslot(slot = "m", name = "char_003_kalts_1#1")]
+[name="Kal'tsit"]…Lascia andare il Dottore.
+[name="Kal'tsit"]Puoi andare a cercare quello che vuoi, se davvero servirà a sciogliere i tuoi dubbi.
+[charslot(slot = "m", name = "avg_npc_536_1#3$1")]
+[name="Ho'olheyak"]…Mh-mh…
+[charslot(slot = "m", name = "avg_npc_536_1#1$1")]
+[name="Ho'olheyak"]…Come? Tutto qui?
+[charslot(slot = "m", name = "char_003_kalts_1#1")]
+[name="Kal'tsit"]Ti garantiamo che non reagiremo in alcun modo a ciò che farai.
+[charslot(slot = "m", name = "avg_npc_536_1#10$1")]
+[name="Ho'olheyak"]…Da come ti trattano Saria e Tin Man, ti credevo una persona molto pericolosa. E invece?
+[name="Ho'olheyak"]Questa debolezza è vera? Perché dall'espressione che hai non sembri affatto una che non può difendersi.
+[charslot(slot = "m", name = "char_003_kalts_1#1")]
+[name="Kal'tsit"]Pensa pure quello che vuoi.
+[charslot(slot = "m", name = "char_003_kalts_1#1")]
+[name="Kal'tsit"]Ma lo capirai anche tu: c'è di mezzo la sicurezza del Dottore, non correrò rischi.
+[charslot(slot = "m", name = "avg_npc_536_1#11$1")]
+[name="Ho'olheyak"]…Così pare.
+[charslot(slot = "m", name = "avg_npc_536_1#3$1")]
+[name="Ho'olheyak"]Ormai con la Fondazione Maylander sono ai ferri corti, e qualche nemico in meno non guasta… Poi il piano di Kristen è già partito: anche il tempo per muovermi liberamente, immagino, è agli sgoccioli.
+[name="Ho'olheyak"]Direi che possiamo chiuderla qui, prima che da Max D.C. comincino a reagire in modo eccessivo—
+[dialog]
+[delay(time=1)]
+[charslot(slot = "m", name = "avg_npc_536_1#1$1")]
+[name="Ho'olheyak"]—!
+[dialog]
+[PlaySound(key="$d_avg_magic_2", volume=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.5, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[charslot(slot = "m", action="shake", power=10, times=100, isblock=true, duration=0.5)]
+[charslot(slot = "m", action="jump", posto="-200,0", power=20, times=1, afrom=1, ato=0, duration=0.5)]
+[PlaySound(key="$d_avg_clothmovementsp", volume=1)]
+[delay(time=1)]
+[name="Ho'olheyak"]Cosa?
+[dialog]
+[charslot]
+[PlaySound(key="$d_avg_cavewaterdrop", volume=0.6, loop=true, channel="a")]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[charslot(slot = "m", name = "avg_npc_900_1#1$1", duration=1.5, isblock=true)]
+[name="Tin Man"]…Sigh, in effetti. Non possiamo certo lasciare che Max D.C. corra un vero pericolo. Dobbiamo sbrigarci a riprendere il controllo della situazione.
+[name="Tin Man"]E visto che si tratta di una traditrice della Fondazione Maylander, in effetti non è il caso di lasciare che se ne occupi qualcun altro, signora Kal'tsit.
+[charslot(slot = "m", name = "char_003_kalts_1#1")]
+[name="Kal'tsit"]Non sei così ottuso. Hai lasciato campo libero a Ho'olheyak di proposito, per approfittare dell'occasione.
+[charslot(slot = "m", name = "avg_npc_900_1#1$1")]
+[name="Tin Man"]…Oh, aveva intuito che avrei seguito la traditrice fin qui? Usato di nuovo dalla signora Kal'tsit… che nostalgia.
+[name="Tin Man"]Dire che le ho lasciato campo libero di proposito è troppo. Gli agenti che avevamo piazzato accanto a Kristen ci hanno traditi uno dopo l'altro, e ho finito per dubitare di me stesso… L'autocritica richiede tempo, sa.
+[name="Tin Man"]Piuttosto, signora: c'erano in ballo due vite, non è stata un po' troppo sicura di sé? Se avesse liberato il suo servitore nero come la pece, catturarla non sarebbe stato difficile.
+[charslot(slot = "m", name = "char_003_kalts_1#1")]
+[name="Kal'tsit"]…“Qui” non è possibile usare alcuna arma.
+[name="Kal'tsit"]Ci troviamo già “esattamente sopra”.
+[charslot(slot = "m", name = "avg_npc_900_1#1$1")]
+[name="Tin Man"]…Basta questa sua frase perché la Fondazione Maylander drizzi le orecchie, e parecchio, signora Kal'tsit. A meno che lei non stia facendo la misteriosa.
+[dialog]
+[PlaySound(key="$d_avg_windmagic", volume=1)]
+[bgeffect(name="$eb_windburst",layer=1)]
+[charslot(slot = "m", action="shake", power=8, times=100, duration=0.5, isblock=true)]
+[PlaySound(key="$d_avg_clothmovement", volume=1)]
+[charslot(slot = "m", action="jump", posto="200,0", power=5, times=1, duration=0.5,isblock=true)]
+[charslot(slot = "m", posfrom="200,0", posto="300,0", afrom=1, ato=0, duration=0.5, isblock=true)]
+[delay(time=2)]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[charslot(slot = "l", name = "avg_npc_536_1#3$1", posfrom="-300,0", posto="200,0", duration=2, isblock=true)]
+[name="Ho'olheyak"]Che… sorpresa, Tin Man. Ma quanti corpi ha, lei?
+[name="Ho'olheyak"]La sua povera testa di metallo non l'avevo buttata via da Loken?
+[charslot(slot = "l", name = "avg_npc_536_1#10$1")]
+[name="Ho'olheyak"]Stavolta mi lascerà andare? O dovrò ucciderla un'altra volta per sfuggire al controllo della Fondazione Maylander?
+[charslot]
+[charslot(slot = "m", name = "avg_npc_900_1#1$1")]
+[name="Tin Man"](Antica lingua sarkaz) Ne parliamo tra un attimo, traditrice.
+[dialog]
+[charslot(slot = "m", name = "avg_npc_536_1#3$1")]
+[PlaySound(key="$d_avg_magic_2", volume=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.5, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[delay(time=0.5)]
+[charslot(slot = "m", action="shake", power=8, times=100, isblock=true, duration=0.5)]
+[charslot(slot = "m", name = "avg_npc_536_1#1$1")]
+[name="Ho'olheyak"]Ugh…!
+[charslot(slot = "m", name = "avg_npc_536_1#11$1")]
+[name="Ho'olheyak"](Mi si oscura la vista? Mi ha fatto qualcosa agli occhi… no, alla mente. Non riesco a muovere le braccia, le gambe—)
+[dialog]
+[charslot(slot = "m", action="shake", power=4, times=40, isblock=true, duration=0.5)]
+[charslot(slot = "m", posfrom="0,0", posto="0,-50", duration=0.5)]
+[delay(time=1)]
+[charslot(slot = "m", posfrom="0,-50", posto="0,-100", afrom=1, ato=0, duration=0.5)]
+[playsound(key="$bodyfalldown2")]
+[delay(time=1)]
+[charslot]
+[charslot(slot = "m", name = "avg_npc_900_1#1$1")]
+[name="Tin Man"]…A quanto pare qui le Arti funzionano ancora.
+[charslot(slot = "m", name = "char_003_kalts_1#1")]
+[name="Kal'tsit"]Le Arti dell'Originium non rientrano tra le “armi” che vengono rilevate.
+[name="Kal'tsit"]E poi, nemmeno un'Anima morta con tutta la sua forza potrebbe causare il minimo danno alle parti importanti di questo luogo.
+[charslot(slot = "m", name = "avg_npc_900_1#1$1")]
+[name="Tin Man"]E l'esplosivo all'Originium e l'unità Arti che ho addosso?
+[charslot(slot = "m", name = "char_003_kalts_1#1")]
+[name="Kal'tsit"]Troppo primitivi.
+[charslot(slot = "m", name = "avg_npc_900_1#1$1")]
+[name="Tin Man"]È la tecnologia più avanzata di tutta Columbia: potrebbe seppellirci nelle viscere della terra senza il minimo sforzo.
+[charslot(slot = "m", name = "avg_npc_900_1#1$1")]
+[name="Tin Man"]Che altro c'è, allora, che non ha detto alla Fondazione Maylander?
+[charslot(slot = "m", name = "char_003_kalts_1#1")]
+[name="Kal'tsit"]…
+[charslot(slot = "m", name = "avg_npc_900_1#1$1")]
+[name="Tin Man"]Né come columbiano né come Sarkaz sono abbastanza degno di accompagnarla?
+[charslot(slot = "m", name = "char_003_kalts_1#1")]
+[name="Kal'tsit"]Dal principio alla fine, ho sempre voluto che ad arrivare laggiù fosse soltanto il Dottore.
+[name="Kal'tsit"]La Direttrice generale della Rhine Lab è già stata un imprevisto.
+[dialog]
+[charslot(slot = "m", focus="none")]
+[Decision(options="…Io?",values="1")]
+[Predicate(references="1")]
+[charslot(slot = "m", name = "avg_npc_900_1#1$1")]
+[name="Tin Man"]Temo che non spetti a lei deciderlo. Al di là dei miei doveri verso la Fondazione Maylander, anch'io ho un forte interesse per questa terra, che un tempo fu la nostra antica patria.
+[name="Tin Man"]Forse laggiù ci sono indizi su Kazdel. Temo di non poter semplicemente—
+[dialog]
+[PlaySound(key="$transmission", volume=1)]
+[delay(time=2)]
+[charslot(slot = "m", name = "avg_npc_900_1#1$1")]
+[name="Tin Man"]—Sono io. Sì, Ho'olheyak è sotto il controllo delle mie Arti, in qualsiasi momento posso… Come?
+[name="Tin Man"]…Il signor Presidente in persona?
+[dialog]
+[charslot]
+[charslot(slot = "m", name = "avg_npc_536_1#1$1", posfrom="0,-100", posto="0,-40", duration=1.5)]
+[delay(time=2)]
+[charslot(slot = "m", action="shake", power=15, times=100,duration=1.5)]
+[delay(time=1.5)]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.03, block=true)]
+[charslot(slot = "m", posfrom="0,-40", posto="0,0", duration=0.5)]
+[PlaySound(key="$e_atk_magic_n", volume=1)]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=1, block=true)]
+[delay(time=1)]
+[charslot(slot = "m", name = "avg_npc_536_1#2$1")]
+[name="Ho'olheyak"]Ah… ah… Si direbbe che le tue Arti non siano poi così salde, mio caro capo.
+[charslot(slot = "m", name = "avg_npc_900_1#1$1")]
+[name="Tin Man"]Mh. Ho sottovalutato Ho'olheyak, a quanto pare. Ho capito. Eseguo gli ordini, naturalmente.
+[name="Tin Man"]A tra poco.
+[dialog]
+[PlaySound(key="$d_avg_ringoff", volume=1)]
+[delay(time=1)]
+[charslot(slot = "m", name = "avg_npc_900_1#1$1")]
+[name="Tin Man"]Che mi sia arrugginito? Sei riuscita a liberarti da questa stregoneria con la sola forza bruta. Cent'anni fa un comune cavaliere da guerra non avrebbe potuto muovere un dito.
+[charslot(slot = "m", name = "avg_npc_536_1#1$1")]
+[name="Ho'olheyak"]Quelle parole di prima… era stregoneria sarkaz? Tu… di che razza sei, in realtà?
+[charslot(slot = "m", name = "avg_npc_536_1#11$1")]
+[name="Ho'olheyak"]Eppure avevo controllato…
+[charslot(slot = "m", name = "avg_npc_900_1#1$1")]
+[name="Tin Man"]Quanto ci tieni alla razza, Ho'olheyak. Mi fai pena.
+[charslot(slot = "m", name = "avg_npc_536_1#11$1")]
+[name="Ho'olheyak"]…
+[charslot(slot = "m", name = "avg_npc_900_1#1$1")]
+[name="Tin Man"]A stupire me, semmai, è un'altra cosa: con l'aspetto che mi ritrovo, come fai a scambiarmi ancora per una persona normale, che muore se perde la testa?
+[charslot(slot = "m", name = "avg_npc_536_1#10$1")]
+[name="Ho'olheyak"]Già, non ha torto. E se la riducessi in briciole, saprebbe rimettersi insieme lo stesso?
+[charslot(slot = "m", name = "avg_npc_900_1#1$1")]
+[name="Tin Man"]A Ho'olheyak penso io. Voi andate.
+[name="Tin Man"]Il signor Presidente ha ordinato di persona di prestare assistenza incondizionata al gruppo di Rhodes Island giunto a queste coordinate. Che strano… Da quando il signor Presidente sa le cose così nel dettaglio…?
+[charslot(slot = "m", name = "char_003_kalts_1#1")]
+[name="Kal'tsit"]E come Sarkaz, invece?
+[charslot(slot = "m", name = "avg_npc_900_1#1$1")]
+[name="Tin Man"]I giovani Sarkaz la odiano e la venerano, per un'infinità di motivi. Ma per come la vedo io, gli anni in cui lei ha combattuto per i Sarkaz sono di più.
+[name="Tin Man"]Certo, sono “soltanto” di più.
+[name="Tin Man"]Ora vada, presto. Dopo, spero che vorrà raccontarmi tutto ciò che si sente di raccontare.
+[charslot(slot = "m", name = "char_003_kalts_1#1")]
+[name="Kal'tsit"]…Hai la mia parola.
+[name="Kal'tsit"]Andiamo, Dottore.
+[dialog]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[charslot(duration=1.5, isblock=true)]
+[charslot(slot = "m", name = "avg_npc_536_1#1$1")]
+[name="Ho'olheyak"]…Certo che rinunci in fretta ai tuoi desideri. La verità per te non conta?
+[name="Ho'olheyak"]Non vuoi scendere con loro a vedere la tua “antica patria”?
+[charslot(slot = "m", name = "avg_npc_900_1#1$1")]
+[name="Tin Man"]Invaghirsi dell'obiettivo durante una missione, arrivare a tradire il Paese pur di tenersi una tecnologia cruciale… Non aver saputo educare i miei sottoposti è la mia vergogna.
+[name="Tin Man"]I danni che hai fatto a questo mio corpo non bastano ancora a scuotermi da una calma fin troppo lunga e a farmi arrabbiare.
+[name="Tin Man"]Ma come tuo superiore, e come responsabile della Fondazione Maylander, ti consiglio di arrenderti senza opporre resistenza e di sperare nella clemenza.
+[charslot(slot = "m", name = "avg_npc_536_1#11$1")]
+[name="Ho'olheyak"]Tsk, vecchio mostro… Quante cose hai perso nella tua vita? Lo senti ancora davvero, il senso del dovere?
+[charslot(slot = "m", name = "avg_npc_900_1#1$1")]
+[name="Tin Man"]Ho usato parecchie Arti per evitare che un tempo così interminabile mi ferisse l'anima, ma non hanno funzionato del tutto.
+[name="Tin Man"]A giudicare dai risultati, sono uno molto ligio al dovere. La morte potrà testimoniarlo.
+[charslot(slot = "m", name = "avg_npc_536_1#3$1")]
+[name="Ho'olheyak"]No. Io ti sconfiggerò. Avrò tutto quello che voglio.
+[name="Ho'olheyak"]Dimostrerò che io sono io. E se per farlo dovrò uccidere te, uccidere tutta la Fondazione Maylander, o addirittura… farmi uccidere da te, ci proverò comunque.
+[charslot(slot = "m", name = "avg_npc_536_1#2$1")]
+[name="Ho'olheyak"]Heh, combattere per me stessa… non sapevo che facesse ribollire il sangue così. Perché mai avevo messo al primo posto la rinascita di un'antica stirpe?
+[charslot(slot = "m", name = "avg_npc_900_1#1$1")]
+[name="Tin Man"]…Di quante generazioni erano, i ricordi che hai ereditato, Ho'olheyak?
+[charslot(slot = "m", name = "avg_npc_536_1#3$1")]
+[name="Ho'olheyak"]…
+[charslot(slot = "m", name = "avg_npc_900_1#1$1")]
+[name="Tin Man"]Trecento anni? O cinquecento?
+[name="Tin Man"]È un tempo abbastanza lungo. Quello che passa tra la fondazione di una città e la sua rovina, o tra l'ascesa e il declino di una dinastia.
+[name="Tin Man"]Eppure per me… non è che il tempo di svegliarsi di soprassalto da un incubo.
+[charslot(slot = "m", name = "avg_npc_536_1#10$1")]
+[name="Ho'olheyak"]…Che sbruffone…
+[charslot(slot = "m", name = "avg_npc_900_1#1$1")]
+[name="Tin Man"]No, a dire la verità—
+[name="Tin Man"]Il tempo dei tuoi tormenti e la commovente storia della tua famiglia, messi insieme, non valgono un solo graffio sulle mie dita di lega, cucciola.
+[dialog]
+[charslot(slot = "m", name = "avg_npc_536_1#10$1")]
+[delay(time=1)]
+[charslot(slot = "m", name = "avg_npc_536_1#1$1")]
+[PlaySound(key="$d_avg_magic_2", volume=1)]
+[charslot(slot = "m", action="shake", power=8, times=100, duration=1, isblock=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Background(image="bg_black",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.1, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=false)]
+[PlaySound(key="$d_gen_heartbeat", volume=1, loop=true, channel="c")]
+[delay(time=1)]
+[StopSound(channel="c", fadetime=1)]
+Per un istante Ho'olheyak si sente stringere il cuore in un pugno.
+La vista le si fa di nuovo nera. Ma ormai ha imparato: rinuncia in fretta agli occhi e prova ad avvolgersi il corpo con le Arti, per estendere il tatto di braccia e gambe.
+Persino tra gli agenti della Maylander, veterani di mille battaglie, è un talento fuori dal comune. I ricordi del Serpente Piumato non sono soltanto un peso: hanno fatto di lei una guerriera nata già esperta.
+Ogni parte del suo corpo è un'arma letale, la sua mente è lucidissima, le sue Arti sono astute e fulminee.
+Ma stavolta…
+Ma stavolta Ho'olheyak comincia a sentire un filo di paura che si allarga.
+Una fitta parte dai timpani, va sempre più a fondo e le trapana il cervello. Ho'olheyak si copre le orecchie per il dolore, anche se in quel momento il silenzio è assoluto.
+La grotta comincia a cambiare aspetto: dai piedi di Tin Man si spande un'oscurità ancora più profonda.
+[dialog]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[charslot(slot = "m", name = "avg_npc_900_1#1$1",duration=1.5, isblock=true)]
+[name="Tin Man"](Antica lingua sarkaz) Visto che vuoi esplorare la storia, lascia che ne condivida con te un altro po'.
+[dialog]
+[charslot]
+[PlaySound(key="$d_avg_snowstormflp", volume=1, loop=true, channel="a")]
+[delay(time=1)]
+Ho'olheyak sente sulle guance il graffio ruvido del vento e della sabbia.
+Le sue spalle tremano leggermente, come se reggessero un peso immane.
+[charslot(slot = "m", name = "avg_npc_900_1#1$1")]
+[name="Tin Man"](Antica lingua sarkaz) Tu prendi troppo alla leggera il peso della storia, Serpente Piumato.
+[name="Tin Man"](Antica lingua sarkaz) Non hai ancora capito che cosa significhi ricordare.
+[dialog]
+[StopSound(channel="a", fadetime=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=1)]
+[charslot]
+[Background(image="bg_aircraft",screenadapt="coverall")]
+[playMusic(intro="$act25side_01_intro", key="$act25side_01_loop", volume=0.6)]
+[PlaySound(key="$d_avg_airwaramb", volume=1, loop=true, channel="a")]
+7:59 P.M. Il generatore di focalizzazione raggiunge quota 5000 metri e smette di salire
+[dialog]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[PlaySound(key="$d_avg_planeshake", volume=0.3)]
+[delay(time=1)]
+[CameraShake(duration=2.5, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[delay(time=1)]
+[charslot(slot = "l", name = "avg_npc_896_1#10$1", focus="none")]
+[charslot(slot = "r", name = "avg_npc_890_1#4$1", focus="r")]
+[name="Ferdinand"]Mi avevi detto che lo sapevi guidare, questo coso!
+[charslot(slot = "l", name = "avg_npc_896_1#10$1", focus="l")]
+[name="Saria"]Tieniti forte.
+[dialog]
+[charslot(slot = "m",focus="none")]
+[PlaySound(key="$d_avg_planeshake", volume=0.6)]
+[delay(time=1)]
+[CameraShake(duration=2.5, xstrength=50, ystrength=50, vibrato=30, randomness=90, fadeout=true, block=false)]
+[delay(time=1)]
+[charslot(slot = "r", name = "avg_npc_890_1#5$1", focus="r")]
+[name="Ferdinand"]Io, ugh—
+[charslot(slot = "l", name = "avg_npc_896_1#10$1", focus="l")]
+[name="Saria"]Sto già facendo tutto il possibile, Ferdinand. Altrimenti saremmo spacciati da un pezzo.
+[dialog]
+[charslot(slot = "m",focus="none")]
+[SoundVolume(volume=0.6, channel="a",fadetime=1)]
+[PlaySound(key="$d_avg_plane", volume=1)]
+[PlaySound(key="$d_avg_planeshake", volume=1)]
+[CameraShake(duration=2.5, xstrength=50, ystrength=50, vibrato=30, randomness=90, fadeout=true, block=false)]
+[delay(time=1)]
+[CameraShake(duration=3, xstrength=80, ystrength=80, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_sp_ballista", volume=1)]
+[delay(time=1)]
+[PlaySound(key="$d_avg_aircraftalarm", volume=0.6, loop=true, channel="c")]
+[delay(time=1)]
+[charslot(slot = "r", name = "avg_npc_890_1#4$1", focus="r")]
+[name="Ferdinand"]Saria, fuori dal finestrino!
+[name="Ferdinand"]Il motore va a fuoco!
+[StopSound(channel="c", fadetime=2)]
+[charslot(slot = "l", name = "avg_npc_896_1#1$1", focus="l")]
+[name="Saria"]Perdita di potenza… Niente di grave.
+[charslot(slot = "r", name = "avg_npc_890_1#4$1", focus="r")]
+[name="Ferdinand"]Quello sembra sul punto di esplodere, e tu mi dici che non è niente di grave?!
+[charslot(slot = "l", name = "avg_npc_896_1#10$1", focus="l")]
+[name="Saria"]Da quando sei così loquace?
+[dialog]
+[CameraShake(duration=2.5, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_avg_funnel", volume=0.2)]
+[delay(time=0.6)]
+[PlaySound(key="$d_avg_funnel", volume=0.4)]
+[delay(time=0.2)]
+[PlaySound(key="$d_avg_funnel", volume=0.8)]
+[delay(time=1)]
+[charslot(slot = "l", name = "avg_npc_896_1#1$1", focus="l")]
+[name="Saria"]Tsk, questi droni non finiscono mai.
+[charslot(slot = "l", name = "avg_npc_896_1#10$1", focus="l")]
+[name="Saria"]Ferdinand, vieni qui.
+[name="Saria"]Tieni questa leva, non mollarla e spingila verso l'alto.
+[name="Saria"]Li vedi questi quadranti? Chiamami quando la lancetta supera questo valore.
+[charslot(slot = "r", name = "avg_npc_890_1#5$1", focus="r")]
+[name="Ferdinand"]Che cosa vuoi fare—
+[charslot(slot = "l", name = "avg_npc_896_1#1$1", focus="l")]
+[name="Saria"]Allaccia la cintura e non mollare la presa. Apro il portello e faccio un salto fuori.
+[charslot(slot = "r", name = "avg_npc_890_1#5$1", focus="r")]
+[name="Ferdinand"]Apri il portello? Che vuol dire “un salto fuori”?
+[charslot(slot = "r", name = "avg_npc_890_1#4$1", focus="r")]
+[name="Ferdinand"]In pieno cielo?!
+[dialog]
+[PlaySound(key="$d_gen_dooropen", volume=1)]
+[PlaySound(key="$d_avg_snowstormflp", volume=1, loop=true, channel="b")]
+[SoundVolume(volume=1, channel="a",fadetime=1)]
+[charslot(slot = "l", afrom=1, ato=0, duration=1, isblock=true)]
+[charslot(slot = "r", posfrom="0,0", posto="-350,0", duration=0.5)]
+[PlaySound(key="$d_avg_planeshake", volume=1)]
+[delay(time=1)]
+[CameraShake(duration=2.5, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[delay(time=1)]
+[charslot(slot = "r", name = "avg_npc_890_1#4$1", focus="r")]
+[name="Ferdinand"]Saria, Saria! Questo coso sta ballando!
+[name="Ferdinand"]Maledizione, dovevo immaginarlo. Prima di salire avrei dovuto chiamare il mio avvocato.
+[charslot(slot = "m", focus="none")]
+[name="Saria"]Da disoccupato te lo puoi ancora permettere, un avvocato?
+[name="Saria"]Non agitarti, pensa solo a tenere d'occhio gli strumenti.
+[charslot(slot = "r", name = "avg_npc_890_1#5$1", focus="r")]
+[name="Ferdinand"]M-ma che stai facendo?!
+[name="Ferdinand"]Mi sa che sta perdendo il controllo! Ci sono delle spie che continuano a lampeggiare!
+[charslot(slot = "r", name = "avg_npc_890_1#4$1", focus="r")]
+[name="Ferdinand"]Saria! Hai finito o no?!
+[dialog]
+[charslot]
+[PlaySound(key="$d_avg_energycannon", volume=1)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=0.5, r=255, g=255, b=255, fadetime=0.5, block=true)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0.5, block=true)]
+[StopSound(channel="a", fadetime=2)]
+[delay(time=1.5)]
+[charslot(slot = "r", posfrom="0,0", posto="-350,0", duration=0)]
+[charslot(slot = "r", name = "avg_npc_890_1#1$1", focus="none")]
+[PlaySound(key="$d_gen_doorclose", volume=1)]
+[StopSound(channel="b", fadetime=1)]
+[charslot(slot = "l", posfrom="0,0", posto="400,0", duration=0)]
+[charslot(slot = "l", name = "avg_npc_896_1#9$1", focus="l", duration=1.5, isblock=true)]
+[name="Saria"]Fiuu.
+[charslot(slot = "l", name = "avg_npc_896_1#1$1", focus="l")]
+[name="Saria"]Ci penso io ai comandi. Molla la leva.
+[charslot(slot = "r", name = "avg_npc_890_1#1$1", focus="r")]
+[name="Ferdinand"]…
+[charslot(slot = "l", name = "avg_npc_896_1#10$1", focus="l")]
+[name="Saria"]Molla la leva, Ferdinand.
+[charslot(slot = "r", name = "avg_npc_890_1#5$1", focus="r")]
+[name="Ferdinand"]Coff, coff coff…
+[dialog]
+[charslot(slot = "r", posfrom="-350,0", posto="0,0", duration=1)]
+[delay(time=1.5)]
+[PlaySound(key="$d_avg_fastener", volume=1)]
+[charslot(slot = "l", posfrom="400,0", posto="0,0", duration=2, isblock=true)]
+[charslot(slot = "r", name = "avg_npc_890_1#7$1", focus="r")]
+[name="Ferdinand"]Non sparano più? Che cos'hai fatto?
+[charslot(slot = "l", name = "avg_npc_896_1#6$1", focus="l")]
+[name="Saria"]Erano anni che non ti vedevo con quella faccia.
+[charslot(slot = "l", name = "avg_npc_896_1#1$1", focus="l")]
+[name="Saria"]Un dispositivo a impulsi. L'ho ricavato per ingegneria inversa da una tecnologia della Raythean Industries.
+[charslot(slot = "l", name = "avg_npc_896_1#1$1", focus="l")]
+[name="Saria"]Pensavo di usarlo per dirottare un drone da trasporto. Non credevo che sarebbe tornato utile adesso.
+[charslot(slot = "r", name = "avg_npc_890_1#1$1", focus="r")]
+[name="Ferdinand"]Ah, ahahah.
+[charslot(slot = "l", name = "avg_npc_896_1#1$1", focus="l")]
+[name="Saria"]Controllo assetto. Prepararsi all'aggancio.
+[dialog]
+[charslot(slot = "r", focus="none")]
+[delay(time=0.5)]
+[CameraShake(duration=1, xstrength=20, ystrength=20, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_gen_dooropen", volume=1)]
+[PlaySound(key="$d_avg_snowstormflp", volume=1, loop=true, channel="b")]
+Saria manovra i comandi e il portello del velivolo si apre: raffiche violente e aria gelida si riversano di colpo all'interno.
+[dialog]
+[PlaySound(key="$d_avg_windmagic", volume=1, loop=true, channel="c")]
+[StopSound(channel="c", fadetime=1)]
+[charslot(slot = "r", name = "avg_npc_890_1#5$1", posfrom="0,0", posto="250,-20", afrom=1, ato=1, duration=1)]
+[delay(time=0.3)]
+[PlaySound(key="$bodyfalldown3", volume=1)]
+[charslot(slot = "l", posfrom="0,0", posto="400,0", duration=0.5)]
+[delay(time=1)]
+[CameraShake(duration=0.5, xstrength=20, ystrength=20, vibrato=20, randomness=90, fadeout=true, block=false)]
+[charslot(slot = "l", posfrom="400,0", posto="200,0", duration=1)]
+[charslot(slot = "r", posfrom="250,-20", posto="0,0", afrom=1, ato=1, duration=1)]
+[delay(time=1)]
+[charslot(slot = "l", posfrom="200,0", posto="0,0", duration=1)]
+[delay(time=1.5)]
+[charslot(slot = "r", name = "avg_npc_890_1#7$1", focus="r")]
+[name="Ferdinand"]Sss… Avrei dovuto mettermi qualcosa di più pesante.
+[charslot(slot = "l", name = "avg_npc_896_1#1$1", focus="l")]
+[name="Saria"]Mettiti la maschera, almeno starai un po' meglio.
+[dialog]
+[charslot(slot = "r", name = "avg_npc_890_1#7$1", focus="r")]
+[PlaySound(key="$d_avg_fastener", volume=1)]
+[charslot(slot = "r", name = "avg_npc_890_1#8$1", duration=1)]
+[StopSound(channel="b", fadetime=1)]
+[delay(time=2)]
+[charslot(slot = "r", name = "avg_npc_890_1#8$1", focus="r")]
+[name="Ferdinand"]Detto francamente, credevo che ti saresti buttata di sotto come una che vuole farla finita, e che avresti aperto un buco nel soffitto del laboratorio.
+[name="Ferdinand"]E invece, proprio come da manuale, hai usato un impulso per tenere i droni lontani dal velivolo e poi hai eseguito con mano esperta un abbordaggio in volo.
+[charslot(slot = "l", name = "avg_npc_896_1#5$1", focus="l")]
+[name="Saria"]Questo laboratorio l'ha costruito Nasti con la massima cura. Non credo proprio che non abbia preso qualche precauzione contro di me.
+[charslot(slot = "l", name = "avg_npc_896_1#1$1", focus="l")]
+[name="Saria"]E poi non potevo garantire che avresti retto la pressione atmosferica a questa quota.
+[charslot(slot = "r", name = "avg_npc_890_1#8$1", focus="r")]
+[name="Ferdinand"]Vedo che, da quando hai lasciato la Sezione difesa, non sei certo rimasta con le mani in mano.
+[name="Ferdinand"]In tutti questi anni che cosa hai fatto, esattamente?
+[charslot(slot = "l", name = "avg_npc_896_1#1$1", focus="l")]
+[name="Saria"]Ho lavorato.
+[charslot(slot = "r", name = "avg_npc_890_1#8$1", focus="r")]
+[name="Ferdinand"]Hmpf, lavorato.
+[charslot(slot = "l", name = "avg_npc_896_1#1$1", focus="l")]
+[dialog]
+[delay(time=1.5)]
+[charslot(slot = "l", name = "avg_npc_896_1#9$1", focus="l")]
+[name="Saria"]Smettila di stringere quella cintura, Ferdinand.
+[name="Saria"]Se vuoi tirare indietro la Rhine Lab dall'orlo del precipizio, dimostramelo con i fatti.
+[charslot(slot = "r", name = "avg_npc_890_1#8$1", focus="r")]
+[name="Ferdinand"]…
+[charslot(slot = "r", name = "avg_npc_890_1#8$1", focus="r")]
+[name="Ferdinand"]Non sono un tuo sottoposto della Sezione difesa, Saria, e tu non ne sei più la direttrice.
+[name="Ferdinand"]Non parlarmi con quel tono.
+[charslot(slot = "l", name = "avg_npc_896_1#1$1", focus="l")]
+[name="Saria"]Riesci a stare in piedi?
+[charslot(slot = "r", name = "avg_npc_890_1#8$1", focus="r")]
+[name="Ferdinand"]Sto benissimo!
+[charslot(slot = "r", name = "avg_npc_890_1#8$1", focus="r")]
+[name="Ferdinand"]…Ma dammi una mano a reggermi!
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[stopmusic(fadetime=2)]
+[Background(image="38_g3_rhinelab_corridor",screenadapt="coverall")]
+[Delay(time=1)]
+[PlaySound(key="$d_avg_energywell", volume=0.4, loop=true, channel="d")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[charslot(slot = "m", name = "avg_npc_890_1#5$1", duration=1.5, isblock=true)]
+[name="Ferdinand"]Che strana sensazione… Siamo davvero sospesi in aria?
+[name="Ferdinand"]Abbiamo il “baccello stellare” quasi sopra la testa…
+[charslot(slot = "m", name = "avg_npc_896_1#1$1")]
+[name="Saria"]È ancora lontano, Ferdinand. Poco fa l'altimetro del velivolo segnava 5037 metri: allo strato di barriera ne manca ancora un migliaio.
+[charslot(slot = "m", name = "avg_npc_890_1#5$1")]
+[name="Ferdinand"]…Non mi sembri per niente impressionata.
+[charslot(slot = "m", name = "avg_npc_890_1#1$1")]
+[name="Ferdinand"]Hmpf, già: tu i velivoli hai imparato a guidarli all'università.
+[charslot(slot = "m", name = "avg_npc_890_1#1$1")]
+[name="Ferdinand"]E i militari credono pure che sia una superarma. Queste apparecchiature, questi sistemi di monitoraggio, questi indicatori… Nasti ne ha fatto il miglior laboratorio di tutta Trimounts.
+[charslot(slot = "m", name = "avg_npc_890_1#7$1")]
+[name="Ferdinand"]O forse è solo il primo passo di chissà quale grande esperimento?
+[name="Ferdinand"]Quella maledetta Sarkaz… Quante cose mi ha tenuto nascoste? E io che la credevo molto meno coinvolta.
+[charslot(slot = "m", name = "avg_npc_890_1#6$1")]
+[name="Ferdinand"]…Aspetta, Saria. Vedo dei trasporti dell'esercito. Sono arrivati prima del previsto.
+[name="Ferdinand"]Si stanno avvicinando, a breve saranno a bordo. Prima che prendano il controllo di tutto dobbiamo…
+[dialog]
+[delay(time=1)]
+[charslot(slot = "m", name = "avg_npc_890_1#5$1")]
+[name="Ferdinand"]Saria?
+[charslot]
+L'uomo si volta e scopre che l'ex direttrice della Sezione difesa si è già incamminata verso il fondo del corridoio ad anello.
+[charslot(slot = "m", name = "avg_npc_890_1#5$1")]
+[name="Ferdinand"]…
+[charslot(slot = "m", name = "avg_npc_890_1#1$1")]
+[name="Ferdinand"]E va bene, va bene.
+[name="Ferdinand"]Quando torno, a Jara devo proprio fare un bel discorso.
+[name="Ferdinand"]Le mie stock option andrebbero raddoppiate.
+[dialog]
+[StopSound(channel="d", fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="bg_cave_2",screenadapt="coverall")]
+[Delay(time=1)]
+[PlaySound(key="$d_avg_cavewaterdrop", volume=1, loop=true, channel="a")]
+[charslot(slot = "m", name = "char_003_kalts_1#1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[name="Kal'tsit"]…
+[dialog]
+[charslot(slot = "m", focus="none")]
+[Decision(options="……",values="1")]
+[Predicate(references="1")]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[charslot(duration=1.5, isblock=true)]
+[delay(time=1)]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[BackgroundTween(xScaleFrom=1, yScaleFrom=1, xScaleTo=1.4, yScaleTo=1.4, duration=40)]
+Segui i passi di Kal'tsit. Di rado l'hai vista così seria.
+Cominci a osservarla di nascosto, da dietro, e ti accorgi che non hai quasi mai avuto occasione di guardarla così, in silenzio.
+L'inquietudine comincia a trasformarsi in tensione. Che tu ricordi, non capita spesso di vedere Kal'tsit a disagio o in ansia, e le conseguenze, ogni volta, sono state sotto gli occhi di tutti.
+Fai per aprire bocca e dire qualcosa.
+[dialog]
+[charslot(slot = "m", focus="none")]
+[Decision(options="Che cos'ha Mon3tr?;Ma Tin Man che cosa vuole?;Ho'olheyak non ti ha ferita, prima, vero?",values="1;2;3")]
+[Predicate(references="1;2;3")]
+[name="Kal'tsit"]Dottore.
+[name="Kal'tsit"]Forse ho perso un po' della mia solita compostezza, ma per altre ragioni. Sono convinta che davanti a noi non ci siano grandi pericoli, non c'è motivo di preoccuparsi.
+[name="Kal'tsit"]Solo che…
+[name="Kal'tsit"]In passato mi hai fatto molte domande, e io non ti ho mai risposto apertamente.
+[name="Kal'tsit"]Forse oggi potrai avere le risposte.
+[dialog]
+[StopSound(channel="a", fadetime=1)]
+[stopmusic(fadetime=1)]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[BackgroundTween(xScaleTo=1.5, yScaleTo=1.5, duration=3)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=3, block=true)]
+[Background(image="38_g9_storage_activated",screenadapt="coverall")]
+[Delay(time=1)]
+[playMusic(intro="$mist_intro", key="$mist_loop", volume=0.6)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=4, block=true)]
+[charslot(slot = "m", focus="none")]
+[Decision(options="Ma questi sono… Sarcofagi?!;……！;Così tanti? Com'è possibile…?",values="1;2;3")]
+[Predicate(references="1;2;3")]
+[charslot(slot = "m", name = "char_003_kalts_1#1")]
+[name="Kal'tsit"]Già da quando Saria ha preso contatto con me e mi ha parlato di Kristen, avevo immaginato che lei ci sarebbe arrivata a qualunque costo.
+[name="Kal'tsit"]I pericoli di un volo spaziale tentato alla cieca vanno oltre ciò che la gente può prevedere. Nemmeno Saria conosce il quadro completo.
+[name="Kal'tsit"]Poi ci sono stati i fatti di Trimounts, e le operatrici Ptilopsis e Silence sono state trascinate in una vicenda all'apparenza del tutto estranea—
+[name="Kal'tsit"]Eppure perfino allora, quando ormai sospettavo che volesse sfidare ancora una volta il cielo… lo ammetto, non avevo previsto la situazione di oggi.
+[name="Kal'tsit"]Poi gli eventi sono andati avanti: abbiamo visto con i nostri occhi le dimensioni del pozzo di energia, l'ascesa del generatore di focalizzazione, e… le ricerche a cui lavora Loken Williams.
+[name="Kal'tsit"]Solo dopo, in ritardo, mi sono resa conto che ciò che vuole fare Kristen Wright, Direttrice generale della Rhine Lab, di per sé sarebbe stato impossibile. Una qualche forza esterna l'ha aiutata, e l'ha influenzata enormemente.
+[name="Kal'tsit"]Sfruttando i fondi e i contatti dei militari e portando avanti le ricerche lasciate dai genitori, questa giovane mente geniale ha usato la Rhine Lab come un guscio per ingannare tutti, puntando dritta al desiderio più ostinato della sua vita.
+[dialog]
+[Delay(time=1)]
+[charslot(slot = "m", name = "char_003_kalts_1#3")]
+[name="Kal'tsit"]Vuole squarciare il cielo.
+[dialog]
+[charslot(slot = "m", focus="none")]
+[Decision(options="Fin qui l'avevo intuito, ma poi?;Non posso accettare che tutto quello che è successo sia solo frutto della sua ostinazione.",values="1;2")]
+[Predicate(references="1")]
+[charslot(slot = "m", name = "char_003_kalts_1#1")]
+[name="Kal'tsit"]Vuole soltanto vedere quella verità con i propri occhi, e farla vedere all'umanità intera.
+[name="Kal'tsit"]E dopo? Un orizzonte tutto nuovo, una tecnologia in pieno rigoglio. Quando il cielo diventerà una possibilità, perfino il modo di fare la guerra ne uscirà stravolto.
+[name="Kal'tsit"]Il tempo per raggiungere un'altra città potrebbe accorciarsi di decine di volte, e i velivoli, finora rari e preziosi, potrebbero diventare da un giorno all'altro un comune mezzo di trasporto.
+[name="Kal'tsit"]Ma tutto questo Kristen ha scelto di lasciarlo a chi verrà dopo.
+[charslot(slot = "m", name = "char_003_kalts_1#3")]
+[name="Kal'tsit"]Non ha mai guardato la questione dal punto di vista dell'interesse, né il suo né quello di tutti. Ha trascurato perfino i pericoli che potrebbero derivarne.
+[name="Kal'tsit"]…O forse c'è anche un'altra possibilità: che quella Kristen che ha perso i genitori da piccola, ed è cresciuta tra dubbi e insulti, voglia soltanto dimostrare al mondo questa verità, e nient'altro?
+[dialog]
+[Predicate(references="2")]
+[charslot(slot = "m", name = "char_003_kalts_1#3")]
+[name="Kal'tsit"]…Forse è proprio ciò che pensa Saria, che di Kristen è stata compagna di studi, e la prima a sostenere il suo ideale…
+[name="Kal'tsit"]Ma per quanto doloroso sia il passato di Kristen Wright, per quanto puro sia il suo ideale, e anche se molte cose non le ha fatte con le sue mani…
+[name="Kal'tsit"]Non ha alcun diritto di sottrarsi a queste responsabilità.
+[name="Kal'tsit"]Pensa a ciò che hanno passato le operatrici Ifrit e Silence. La Direttrice generale della Rhine Lab è egoista, su questo non c'è dubbio.
+[name="Kal'tsit"]Saria spera che si faccia carico di queste responsabilità. Vorrebbe convincerla ad abbassare gli occhi, da sempre fissi sul cielo, sulle singole persone in carne e ossa della Rhine Lab…
+[name="Kal'tsit"]Forse Saria avrebbe dovuto essere la prima a portare il peso dell'ideale di Kristen insieme a lei. Ma alla Rhine Lab, davanti alle divergenze sulla morale e sull'etica, tutto è sfuggito di mano.
+[Predicate(references="1;2")]
+[charslot(slot = "m", name = "char_003_kalts_1#1")]
+[name="Kal'tsit"]In ogni caso, sia io che Saria abbiamo tardato di un passo.
+[name="Kal'tsit"]Con la tecnologia dell'Originium di cui Terra dispone oggi, per squarciare il cielo servirebbe tutta l'elettricità prodotta da Terra intera in un lunghissimo arco di tempo.
+[name="Kal'tsit"]E questo è soltanto un confronto numerico. Nessuno è in grado di concentrare in un solo punto un'energia tanto immensa, e ancor meno sono i mezzi per scagliarla con successo verso il cielo.
+[name="Kal'tsit"]Ma… nella città nucleo di Chernobog, attorno a un Sarcofago, sono successe molte cose. Te ne ricordi?
+[dialog]
+[charslot(slot = "m", focus="none")]
+[Decision(options="Non lo dimenticherò.;……;Non posso dimenticarlo.",values="1;2;3")]
+[Predicate(references="1;2;3")]
+[charslot(slot = "m", name = "char_003_kalts_1#1")]
+[name="Kal'tsit"]Allora bastarono le ricerche superficiali di Ursus per ricavare dal Sarcofago una quantità di energia considerevole. Quelli che abbiamo davanti… basterebbero a realizzare il folle ideale di Kristen.
+[name="Kal'tsit"]Se non altro ha scelto di non condividere questa informazione né con i militari né con la Fondazione Maylander. Un vantaggio simile farebbe perdere la ragione a qualunque apparato statale, e in poco tempo ne farebbe davvero la nuova potenza egemone.
+[dialog]
+[charslot(slot = "m", focus="none")]
+[Decision(options="…Che posto è questo?;Ma come ha fatto Kristen a trovarlo?;Questi Sarcofagi…",values="1;2;3")]
+[Predicate(references="1;2;3")]
+[stopmusic(fadetime=2)]
+[PlaySound(key="$d_avg_collapse", volume=1)]
+[CameraShake(duration=-1, xstrength=10, ystrength=25, vibrato=50, randomness=90, fadeout=false, block=false)]
+[delay(time=2)]
+[charslot(slot = "m", focus="none")]
+[Decision(options="Che c'è?;C'è qualcosa…?",values="1;2")]
+[Predicate(references="1;2")]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=4, block=true)]
+[Background(image="bg_white",screenadapt="coverall")]
+[delay(time=1)]
+[CameraShake(duration=0.01, xstrength=0, ystrength=0, vibrato=0, randomness=90, fadeout=true, block=false)]
+[charslot(slot = "m", name = "char_003_kalts_1#1")]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=3, block=true)]
+[name="Kal'tsit"]…Dr.{@nickname}.
+[name="Kal'tsit"]Ricorda ciò che ti ho detto. Se ci riesci, d'ora in poi pensa ai giorni passati a Rhodes Island.
+[name="Kal'tsit"]Non vacillare.
+[dialog]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=2, block=true)]
+[charslot]
+Una luce intensa ti passa sul corpo, e avverti una familiarità inspiegabile.
+Senza alcun preavviso, ciò che hai davanti ti riporta alla mente quella scena. La scena che ancora oggi non riesci a dimenticare.
+[dialog]
+[charslot]
+[PlayMusic(intro="$ekg_loop", key="$ekg_loop", volume=0.6)]
+[delay(time=1.5)]
+Il Sarcofago. Una luce fredda, severa.
+Amiya ti stringe la mano e tu non ricordi nulla. Il vortice di Chernobog ti risucchia: è l'inizio di tutto.
+[dialog]
+[delay(time=1.5)]
+È passato molto tempo da allora… ma qualcosa, un sentimento ancora più antico, si diffonde nella nebbia dei tuoi ricordi.
+Ti rattrista, ti riempie di nostalgia, ti turba… Ti appartiene, eppure lo rifuggi.
+[dialog]
+[stopmusic(fadetime=2)]
+[delay(time=1)]
+Ti sforzi di mantenere salda la mente. Dopo il tormento indescrivibile, e insieme brevissimo, di quel rumore silenzioso e di quell'oscurità abbagliante, la vista ti ritorna.
+[dialog]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=2, block=true)]
+[Background(image="38_g8_storage",screenadapt="coverall")]
+[Delay(time=1)]
+[playMusic(intro="$act17_intro", key="$act17_loop", volume=0.6)]
+[bgeffect(name="$eb_dim_openeye",layer=1)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=2, block=true)]
+[delay(time=3)]
+A stento trattieni un'esclamazione di stupore.
+Ma quella creazione sconosciuta ti precede, e il suono del suo risveglio riecheggia nella grande sala.
+[dialog]
+[PlaySound(key="$d_avg_energybody", volume=1)]
+[delay(time=2)]
+[name="？？？"](Lingua sconosciuta) …Incredibile.
+[name="？？？"](Lingua sconosciuta) Dopo tanto… tanto tempo, posso ancora vedere con i miei occhi… una persona con cui ho lavorato… e la sua unità di servizio.
+[name="？？？"](Lingua sconosciuta) È davvero… troppo incredibile…
+[dialog]
+[Decision(options="La lingua che usi… perché la capisco?",values="1")]
+[Predicate(references="1")]
+[Decision(options="Tu chi sei?!",values="1")]
+[Predicate(references="1")]
+[name="？？？"](Lingua sconosciuta) Chi sono io?
+[name="？？？"](Lingua standard di Columbia) Chi sono io?
+[name="？？？"]…Perché usi una lingua di Terra? Non sai della mia esistenza?
+[name="？？？"]Che cos'è successo? Rispondi tu al suo posto, unità di servizio. AMa-10.
+[dialog]
+[delay(time=1)]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[charslot(slot = "m", name = "char_003_kalts_1#1", duration=2, isblock=true)]
+[delay(time=2)]
+[Dialog]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=2)]
+[charslot]
+[Image]
