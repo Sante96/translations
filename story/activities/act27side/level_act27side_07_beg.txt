@@ -1,0 +1,674 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[stopmusic]
+[Dialog]
+[Background(image="bg_cave_2",screenadapt="coverall")]
+[CameraEffect(effect="Grayscale", fadetime=0, keep=true, initamount=0, amount=0.8, block=true)]
+[Delay(time=0.5)]
+[playMusic(intro="$warm_intro", key="$warm_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=1)]
+[name="Giovane smarrito"]Continuo a non capire. Perché una signora come lei passa le sue giornate in fondo a una miniera? Non le pesa avere a che fare con gli infetti?
+[name="Studiosa gentile"]Gli infetti non sono forse persone normali a cui è capitata una disgrazia?
+[name="Studiosa gentile"]Prendi la mia bambina, che deve ancora nascere. Un giorno forse sarà un'infetta anche lei, o magari soltanto una persona normale, una fortunata, che con gli infetti farà amicizia.
+[name="Studiosa gentile"]Ma in ogni caso, spero che possa vivere in una città piena d'amore e di gentilezza.
+[name="Giovane smarrito"]Se continuare a scavare qui serve solo a rovinare l'ambiente, non dovremmo fermarci?
+[name="Studiosa gentile"]Per ora questa città può contare solo su quello che le dà la natura. Ma un giorno la sua gente saprà costruirsi una casa con le proprie mani, ne sono sicura.
+[name="Studiosa gentile"]E quel giorno spero di vedere te, me e ognuno di loro… Spero che ognuno, a Siesta, trovi qualcosa che ama fare.
+[name="Studiosa gentile"]Invecchiare senza preoccupazioni, ammalarsi senza disperare: è questa la Siesta che immagino… È la Siesta che vorrei far vedere a mia figlia.
+[name="Giovane smarrito"]Ma è davvero possibile…?
+[name="Studiosa gentile"]E allora cominciamo dalla miniera!
+[Dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="41_g7_siestahightechtouristzone", screenadapt="coverall", block=true)]
+[CameraEffect(effect="Grayscale", fadetime=0, keep=true, amount=0, block=true)]
+[Delay(time=1)]
+[PlayMusic(intro="$m_dia_street_intro", key="$m_dia_street_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=0.5)]
+[charslot(slot="l",name="avg_npc_1013_1#1$1",duration=0.7)]
+[charslot(slot="r",name="avg_180_amgoat_1#1$1",duration=0.7)]
+[Delay(time=1)]
+[charslot(slot="r",name="avg_180_amgoat_1#1$1",focus="r")]
+[name="Adele"]Pecorella nera, perché sei rimasta solo tu? Sai dove sono andate le altre?
+[name="Adele"]E poi continui a mangiare questi vecchi cartelli stradali e gli indirizzi sulle lettere… È perché ti sei persa e stai cercando la strada?
+[charslot(slot="r",name="avg_180_amgoat_1#9$1",focus="r")]
+[name="Adele"]Ma tu… capisci quello che dico…?
+[charslot(slot="l",name="avg_npc_1013_1#1$1",focus="l")]
+[name="Creatura smarrita"]…
+[charslot(slot="l",name="avg_npc_1013_1#1$1",focus="none")]
+[PlaySound(key="$d_avg_catsmell", volume=1)]
+La soffice creatura non risponde: annusa qua e là, scegliendo il cartello più adatto da mettere sotto i denti.
+[charslot(slot="r",name="avg_180_amgoat_1#1$1",focus="r")]
+[name="Adele"]È per via del trasferimento di Siesta che non trovi più la strada per la miniera?
+[name="Adele"]O forse non cerchi la miniera, ma la tua casa dalle parti della piattaforma non ancora costruita?
+[Dialog]
+[charslot(slot="l",name="avg_npc_1013_1#1$1",focus="l")]
+[Delay(time=0.2)]
+[PlaySound(key="$d_avg_sandftsingle",volume=0.7)]
+[PlaySound(key="$d_avg_sandftsingle", volume=0.7, loop=false, channel="bgs1",delay=0.5)]
+[PlaySound(key="$d_avg_sandftsingle", volume=0.7, loop=false, channel="bgs2",delay=1)]
+[Delay(time=1.5)]
+[charslot(slot="r",name="avg_180_amgoat_1#1$1",focus="none")]
+Con una certa impazienza, la soffice creatura raspa il terreno con lo zoccolo. Adele, in piedi dietro di lei, la aspetta in silenzio.
+[charslot(slot="r",name="avg_180_amgoat_1#11$1",focus="r")]
+[name="Adele"]…Ma dove vorrà andare?
+[Dialog]
+[charslot(slot="r",name="avg_180_amgoat_1#11$1",focus="l")]
+[Delay(time=0.2)]
+[charslot(slot = "l", action="jump",posfrom="0,0",posto="100,0",power=5,times=0,duration=1.5,focus="l",isblock=false)]
+[Delay(time=1.5)]
+[charslot(slot="r",name="avg_180_amgoat_1#11$1",focus="l")]
+[PlaySound(key="$d_gen_heartbeat", channel="hb",volume=0.6)]
+[stopsound(channel="hb",fadetime=4)]
+[Delay(time=2.5)]
+Esitante, la creatura si avvicina e appoggia la testa al petto di Adele, come per ascoltarle il cuore.
+Tu-tum, tu-tum, tu-tum…
+[Dialog]
+[charslot(slot="l",name="avg_npc_1013_1#1$1",focus="l")]
+[name="Creatura smarrita"]…
+[Dialog]
+[charslot(slot="l",name="avg_npc_1013_1#1$1",focus="none")]
+Non è questo il suono. Non è questo.
+[Dialog]
+[charslot(slot="r",name="avg_180_amgoat_1#11$1",focus="all")]
+[Delay(time=0.2)]
+[PlaySound(key="$d_avg_pawfootstep_1",loop=true, channel="sfoot2", volume=0.7)]
+[StopSound(channel="sfoot2", fadetime=3)]
+[charslot(slot = "l", action="jump",posfrom="0,0",posto="-200,0",power=0,times=1,duration=1.5)]
+[charslot(slot="l",name="avg_npc_1013_1#1$1",afrom=1,ato=0,duration=1)]
+[Delay(time=2)]
+[charslot(slot="r",name="avg_180_amgoat_1#11$1",focus="none")]
+La soffice creatura abbassa la testa e riprende la strada che ha davanti.
+[charslot(slot="r",name="avg_180_amgoat_1#1$1",focus="r")]
+[name="Adele"]Cerchi la casa di un tempo? O i parenti, gli amici di allora?
+[name="Adele"]E sai dove andare a cercarli?
+[Dialog]
+[charslot]
+La soffice creatura si volta e la guarda incuriosita.
+[Dialog]
+[Delay(time=1)]
+[PlaySound(key="$d_gen_transmissionget",volume=0.6)]
+[CharacterCutin(widgetID="1", name="avg_npc_999_1#1$1",style="cutin", fadestyle= "horiz_expand_center", fadetime=0.5, offsetx=0, width=200, block=true)]
+[name="Keller"]Adele, dove sei?
+[name="Keller"]Ci sono dei dati che dovremmo elaborare insieme. Puoi venire subito al museo?
+[Dialog]
+[CharacterCutin(widgetID="1",fadetime=0,block=true)]
+Adele guarda la creatura che ha davanti, piena di aspettativa.
+[charslot(slot="m",name="avg_180_amgoat_1#9$1",focus="m")]
+[name="Adele"]Ah… professoressa Keller, io, oggi… oggi sono malata!
+[name="Adele"]Mi gira un po' la testa, e mi fa anche male, e pure le gambe non stanno tanto bene… Mi sento uno straccio…!
+[Dialog]
+[charslot]
+[CharacterCutin(widgetID="2", name="avg_npc_999_1#5$1",style="cutin", fadestyle= "horiz_expand_center", fadetime=0, offsetx=0, width=200, block=true)]
+[name="Keller"]Uno straccio? Adele, come stai?
+[name="Keller"]Vuoi andare in ospedale a farti vedere? Vuoi che venga da te? Hai delle medicine a portata di mano? Io… Quanto hai di temperatura, hai la febbre?
+[Dialog]
+[CharacterCutin(widgetID="2",fadetime=0,block=true)]
+[charslot(slot="m",name="avg_180_amgoat_1#9$1",focus="m")]
+[name="Adele"]No, professoressa Keller, tutto bene… Sono in ospedale proprio adesso!
+[Dialog]
+[charslot(slot="m",name="avg_180_amgoat_1#9$1",focus="none")]
+[PlaySound(key="$d_avg_sheeprun", volume=0.8)]
+[Delay(time=0.8)]
+[charslot(slot="m",name="avg_180_amgoat_1#9$1",focus="m")]
+[Delay(time=0.2)]
+[PlaySound(key="$d_avg_walkfast", volume=0.7)]
+[charslot(duration=1)]
+[Delay(time=1.5)]
+Non ottenendo risposta, la soffice creatura pesta il terreno con impazienza e si gira per andarsene. Adele si affretta a seguirla—
+Un'auto che arriva a tutta velocità vede Adele avviarsi e suona il clacson, allarmata.
+[Dialog]
+[CameraShake(duration=1, xstrength=35, ystrength=35, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_avg_carhorn", volume=1)]
+[PlaySound(key="$drift", volume=0.7,delay=0.2)]
+Beep— Beep—!
+[Dialog]
+[Delay(time=1)]
+[charslot(slot="m",name="avg_npc_999_1#5$1",duration=1.5)]
+[Delay(time=2)]
+[charslot(slot="m",name="avg_npc_999_1#5$1",focus="m")]
+[name="Keller"]Uh, le mie orecchie…
+[charslot(slot="m",name="avg_npc_999_1#10$1",focus="m")]
+[name="Keller"]Adele? Che ci fai qui? Ma tu non eri…?
+[charslot(slot="m",name="avg_180_amgoat_1#9$1",focus="m")]
+[name="Adele"]Pro… professoressa Keller, io, io…
+[charslot(slot="m",name="avg_npc_999_1#5$1",focus="m")]
+[name="Keller"]…
+[name="Keller"](Allora le ho davvero messo addosso troppa pressione, se perfino una ragazza come Adele si finge malata pur di riposarsi…)
+[name="Keller"]Adele…
+[name="Keller"]Se ultimamente ti senti troppo sotto pressione, vuoi prenderti un giorno di riposo?
+[Dialog]
+[charslot(slot="m",name="avg_npc_1013_1#1$1",focus="m")]
+[Delay(time=0.2)]
+[PlaySound(key="$d_avg_throwstone", volume=0.8)]
+[charslot(slot = "m", action="jump",posfrom="0,0",posto="-200,0",power=10,times=1,duration=1)]
+[charslot(slot="m",name="avg_npc_1013_1#1$1",afrom=1,ato=0,duration=0.4)]
+[Delay(time=1.5)]
+[charslot]
+La soffice creatura si volta, si assicura che Adele non la segua più, poi con un balzo leggero lascia la strada.
+[charslot(slot="m",name="avg_180_amgoat_1#11$1",focus="m")]
+[name="Adele"]Professoressa Keller, vorrei fare due passi qui intorno per distrarmi…!
+[Dialog]
+[musicvolume(volume=0, fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="41_g5_siestaunbuiltland_d", screenadapt="coverall", block=true)]
+[charslot(slot="m",name="avg_npc_1003_1#11$1")]
+[Delay(time=1)]
+[musicvolume(volume=0.6, fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=0.5)]
+[charslot(slot="m",name="avg_npc_1003_1#11$1",focus="m")]
+[name="Ceylon"]E se vi dicessi che voglio offrirvi un lavoro con uno stipendio garantito, e che non faccia peggiorare in fretta la malattia? Ci sarebbe anche un posto apposta per voi dove abitare.
+[name="Ceylon"]State tranquilli: l'ambiente, le condizioni, l'assistenza medica, garantisco io per tutto. Voi dovreste solo pagare al governo una parte dell'affitto…
+[charslot(slot="m",name="avg_npc_001",focus="m")]
+[name="Operaio scoraggiato"]Eh, nemmeno tu riesci ad arrivare in fondo al discorso, vero? Io non so cosa passi per la testa a quelli del governo, so solo che per queste cose servono soldi, un sacco di soldi. Non cento certificati aurei, e nemmeno mille.
+[name="Operaio scoraggiato"]Con quei soldi magari mi compro un letto decente, mangio qualcosa che di solito non mi posso permettere, e chissà, se serve mi salvano pure la vita. Ma non ci si costruisce mica la roba di cui parli tu.
+[charslot(slot="m",name="avg_npc_1003_1#6$1",focus="m")]
+[name="Ceylon"]…Posso farcela.
+[charslot(slot="m",name="avg_npc_998_1#1$1",focus="m")]
+[name="Operaio svogliato"]Signorina dottoressa, se mi dicessi che vuoi costruire un ospedale che ci faccia pagare un po' meno, ti ringrazierei di cuore, e crederei pure che puoi riuscirci. Ma darci un lavoro, darci una casa, darci le cure…
+[name="Operaio svogliato"]Guardati intorno. Dopo tutto questo tempo, non siamo riusciti a finire nemmeno questa piattaforma…
+[charslot(slot="m",name="avg_npc_1003_1#6$1",focus="m")]
+[name="Ceylon"]Per ora vi chiedo solo di fidarvi di me. Se l'ho detto, vuol dire che lo farò.
+[charslot(slot="m",name="avg_npc_1003_1#11$1",focus="m")]
+[name="Ceylon"]Allora, se un posto così esistesse davvero, sareste disposti a trasferirvi? Vi andrebbe bene?
+[charslot(slot="m",name="avg_npc_001",focus="m")]
+[name="Operaio scoraggiato"]…
+[Dialog]
+[charslot(slot="m",name="avg_npc_1003_1#11$1",focus="m")]
+[Delay(time=0.2)]
+[PlaySound(key="$d_gen_heartbeat",channel="ht",loop=false, volume=0.8)]
+[stopsound(channel="ht",fadetime=2)]
+[Delay(time=1.5)]
+Ceylon si infervora: sente il cuore batterle all'impazzata e il sangue rimbombarle nelle orecchie.
+[charslot(slot="m",name="avg_npc_1003_1#11$1",focus="m")]
+[name="Ceylon"]Come ha detto? Mi scusi, non ho sentito bene…
+[charslot(slot="m",name="avg_npc_001",focus="m")]
+[name="Operaio scoraggiato"]Ho detto che perfino uno come il signor Pelipper, con tutti i mezzi che ha, e che per giunta era il nostro capo ai tempi della miniera, più di così non è riuscito ad aiutarci.
+[name="Operaio scoraggiato"]Dottoressa, tu a noi ci conosci appena, e noi per te non abbiamo mai fatto niente. Se anche in futuro venissi solo a darci un'occhiata quando stiamo male, ti saremmo già grati.
+[Dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="41_g3_siestanewstreet_d", screenadapt="coverall", block=true)]
+[Delay(time=1)]
+[PlayMusic(key="$calm_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=0.5)]
+La soffice creatura cammina davanti, Adele la segue, e Keller procede al fianco di Adele con aria un po' colpevole.
+Dopo aver esitato più volte, sceglie con cura le parole e si decide a parlare.
+[Dialog]
+[charslot(slot="m",name="avg_npc_999_1#5$1",duration=0.7)]
+[Delay(time=1)]
+[charslot(slot="m",name="avg_npc_999_1#5$1",focus="m")]
+[name="Keller"]Adele, lo sai? Anche dopo il trasferimento, la pianta di Siesta è rimasta la stessa di prima… Andando avanti per questa strada, c'è un caffè.
+[charslot(slot="m",name="avg_npc_999_1#5$1",focus="none")]
+Adele cammina a passo svelto, come se inseguisse qualcosa, e non si ferma a quelle parole.
+[charslot(slot="m",name="avg_npc_999_1#5$1",focus="m")]
+[name="Keller"]…È lì che io, Katia e Magna ci siamo incontrati la prima volta.
+[Dialog]
+[charslot]
+[PlaySound(key="$d_avg_runstop")]
+Adele si ferma e socchiude gli occhi, cercando di mettere a fuoco il caffè in lontananza.
+[Dialog]
+[charslot(slot="m",name="avg_180_amgoat_1#1$1",duration=0.5)]
+[Delay(time=0.7)]
+[charslot(slot="m",name="avg_180_amgoat_1#1$1",focus="m")]
+[name="Adele"]È… quello là davanti? Non riesco a leggere bene l'insegna, è il Caffè del Pe…?
+[charslot(slot="m",name="avg_npc_999_1#8$1",focus="m")]
+[name="Keller"]Il Caffè del Pettirosso.
+[charslot(slot="m",name="avg_npc_999_1#8$1",focus="none")]
+Keller tira un sospiro di sollievo, e il suo tono cambia.
+[charslot(slot="m",name="avg_npc_999_1#8$1",focus="m")]
+[name="Keller"]All'epoca ero solo una studentessa, e del mondo fuori dalla mia vita sapevo giusto quello che avevo letto sui libri.
+[name="Keller"]Katia e Magna erano come due fuochi… due giovani fuochi. Nemmeno l'ossidiana brillava quanto i loro occhi.
+[charslot(slot="m",name="avg_180_amgoat_1#1$1",focus="m")]
+[name="Adele"]E i miei genitori, a quel tempo… com'erano?
+[charslot(slot="m",name="avg_npc_999_1#8$1",focus="m")]
+[name="Keller"]Splendenti… Divertenti, pieni di fascino.
+[name="Keller"]Certo, c'era anche chi li trovava strani. Più che professori o studiosi, sembravano due vagabondi che correvano dietro ai vulcani.
+[name="Keller"]Amavano i vestiti e gli accessori dai colori accesi, e l'esperienza li rendeva ancora più coraggiosi. A volte si accampavano accanto alla lava, per sentirla scorrere.
+[charslot(slot="m",name="avg_180_amgoat_1#13$1",focus="m")]
+[name="Adele"]Eh? Pff, e io che pensavo che cose del genere le proibissero nel modo più assoluto!
+[charslot(slot="m",name="avg_npc_999_1#8$1",focus="m")]
+[name="Keller"]Oh sì, le proibivano. A me. Perché una volta, andando con loro a raccogliere campioni in una pozza di acido solforico, avevo messo per sbaglio un piede in una sorgente bollente.
+[name="Keller"]Katia mi trascinò fuori dall'acqua. Non avevo ancora fatto in tempo a sentire dolore, e vidi le mie scarpe aprirsi come spicchi d'aglio…
+[name="Keller"]Magna si prese uno spavento tremendo. Fu un incidente, ma da allora non mi perse più di vista un attimo, per paura che alla prima distrazione finissi in qualche altra buca.
+[Dialog]
+[charslot]
+La soffice creatura sembra aver capito qualcosa: si volta e squadra Keller da capo a piedi.
+Come se fosse preoccupata, le dà qualche testata alle caviglie e prova perfino a mangiarle i tacchi, per farla camminare più comoda.
+[charslot(slot="m",name="avg_180_amgoat_1#8$1",focus="m")]
+[name="Adele"]…Proprio come la mamma, che aveva sempre paura che mi facessi male di nuovo.
+[charslot(slot="m",name="avg_npc_999_1#8$1",focus="m")]
+[name="Keller"]Magna? Come vuoi che l'affetto che aveva per me fosse uguale a quello che aveva per te?
+[charslot(slot="m",name="avg_180_amgoat_1#1$1",focus="m")]
+[name="Adele"]Mi scusi… mi ero distratta un momento.
+[charslot(slot="m",name="avg_npc_999_1#8$1",focus="m")]
+[name="Keller"]Dopo che sei nata, ogni tanto venivo a trovarti, e pensavo: quanto gli somigli…
+[charslot(slot="m",name="avg_npc_999_1#9$1",focus="m")]
+[name="Keller"]E adesso fai il loro stesso lavoro. È come se… come se una parte di loro non se ne fosse mai andata, come se fosse ancora qui.
+[charslot(slot="m",name="avg_180_amgoat_1#2$1",focus="m")]
+[name="Adele"]…Se solo fossero ancora qui.
+[Dialog]
+[charslot]
+L'aria porta l'odore salmastro della brezza di mare, e la soffice creatura si mette a correre. All'orizzonte spuntano le cime delle gru sulla piattaforma non ancora costruita. Keller avanza a passo svelto, poi si volta.
+[charslot(slot="m",name="avg_npc_999_1#1$1",focus="m")]
+[name="Keller"]Adele!
+[name="Keller"]Una volta Magna mi disse che siamo come formichine minuscole: ce ne stiamo in piedi su queste montagne, e ci riempiamo pure la bocca dicendo che le conquisteremo.
+[name="Keller"]Adele, guardaci adesso: due minuscole formichine in piedi su questa piattaforma, davanti a edifici decine di volte più alti di noi.
+[charslot(slot="m",name="avg_npc_999_1#5$1",focus="m")]
+[name="Keller"]…Pensavo che mi sarei sentita come allora, piccolissima, quasi un niente.
+[name="Keller"](Sottovoce) E invece solo ora mi accorgo di quanto certe cose siano difficili da dire.
+[charslot(slot="m",name="avg_npc_999_1#5$1",focus="none")]
+[name="Adele"]…Professoressa Keller, cosa dice—?
+[charslot(slot="m",name="avg_npc_999_1#5$1",focus="m")]
+[name="Keller"]…Niente…
+[Dialog]
+[stopmusic(fadetime=1.5)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Delay(time=1)]
+[name="Keller"]…Adele, come faccio a dirtelo?
+[Dialog]
+[Background(image="41_g5_siestaunbuiltland_d", screenadapt="coverall", block=true)]
+[Delay(time=1)]
+[PlaySound(key="$beach", channel="siesta", loop=true, volume=0.4)]
+[playMusic(intro="$warm_intro", key="$warm_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[name="Keller"]Da qui si vede ancora un pezzetto della vecchia Siesta. E più in là c'è il vulcano di Siesta.
+[name="Adele"]Chissà quando erutterà davvero.
+Anche la creatura con la lampada da minatore sulla schiena si ferma, e resta incantata a guardare verso la vecchia Siesta.
+Le onde battono una dopo l'altra sulla sabbia lontana, e la superficie del mare scintilla come una distesa di gemme.
+[Dialog]
+[Delay(time=1)]
+[name="Keller"]Quando avrà eruttato, e quando il museo sarà allestito, il mio compito sarà finito.
+[name="Keller"]Scusami, Adele, ti ho rubato tanto tempo…
+[name="Adele"]Ma no, affatto, professoressa Keller. A parte lei, non c'è più nessuno che possa raccontarmi queste cose dei miei genitori.
+[name="Adele"]Sono felice di averle sapute…
+[Dialog]
+[stopsound(channel="siesta", fadetime=1)]
+[Delay(time=1)]
+[PlaySound(key="$d_avg_clothmovement", volume=0.7)]
+[charslot(slot="m",name="avg_npc_999_1#8$1",posfrom="0,-20",posto="0,0",afrom=0,ato=1,duration=1)]
+[Delay(time=1.5)]
+Keller si alza e si scuote la terra di dosso.
+[charslot(slot="m",name="avg_npc_999_1#8$1",focus="none")]
+[name="Adele"]Va già via?
+[charslot(slot="m",name="avg_npc_999_1#8$1",focus="m")]
+[name="Keller"]Come nel sogno che mi hai raccontato, forse anch'io dovrei andare in qualche negozio a comprare un po' di coraggio.
+[name="Keller"]Io vado, Adele. Ci vediamo domani.
+[name="Keller"]Riposati, e non stancarti troppo.
+[Dialog]
+[charslot]
+Adele guarda la creatura, ancora incantata a fissare da lontano la vecchia Siesta.
+[name="Adele"]Arrivederci, professoressa Keller!
+[Dialog]
+[charslot(slot="m",name="avg_npc_999_1#8$1",focus="m")]
+[Delay(time=0.5)]
+[PlaySound(key="$d_gen_walk_n",volume=0.6)]
+[charslot(duration=1)]
+[Delay(time=1.5)]
+[name="Adele"]…
+La soffice creatura è ferma sulla spiaggia, immobile.
+[Dialog]
+[charslot(slot="l",name="avg_npc_1013_1#1$1")]
+[Delay(time=0.5)]
+[PlaySound(key="$d_avg_footstep_stonestep",volume=0.6,channel="step1",loop=false)]
+[stopsound(channel="step1",fadetime=1.5)]
+[charslot(slot="r",name="avg_180_amgoat_1#1$1",duration=0.7)]
+[Delay(time=1)]
+[charslot(slot="r",name="avg_180_amgoat_1#1$1",focus="r")]
+[name="Adele"]Hai trovato il posto che cercavi?
+[Dialog]
+[charslot(slot="r",name="avg_180_amgoat_1#1$1",focus="all")]
+[Delay(time=0.2)]
+[PlaySound(key="$d_avg_cloakmovement", volume=1)]
+[charslot(slot="r",name="avg_180_amgoat_1#1$1",afrom=1,ato=0,duration=1)]
+[Delay(time=1.5)]
+Adele si siede accanto alla creatura immobile.
+[charslot(slot="l",name="avg_npc_1013_1#1$1",focus="none")]
+[name="Adele"]Fammi indovinare… Eri un minatore, e volevi tornare a vedere questi posti?
+[charslot(slot="l",name="avg_npc_1013_1#1$1",focus="l")]
+La creatura immobile scuote la testa, distoglie lo sguardo dal mare e si gira verso Adele, seduta al suo fianco. Ha gli occhi limpidi.
+Mastica una fila di vecchi cartelli stradali, battendo ritmicamente lo zoccolo a terra.
+[Dialog]
+[charslot(slot="l",name="avg_npc_1013_1#1$1",focus="l")]
+[Delay(time=0.2)]
+[PlaySound(key="$d_avg_pawfootstep_1",loop=true, channel="sfootn", volume=0.7)]
+[StopSound(channel="sfootn", fadetime=3.5)]
+[charslot(slot="l",posfrom="0,0",posto="-200,0",duration=2,isblock=false)]
+[charslot(slot="l",name="avg_npc_1013_1#1$1",afrom=1,ato=0,duration=1)]
+[Delay(time=2)]
+Tu-tum, tu-tum, tu-tum…
+Poi, piano piano, si volta e se ne va.
+[Charslot]
+[name="Adele"]Non è così…?
+[Dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="41_g12_obsidianhotspringshotel", screenadapt="coverall", block=true)]
+[Delay(time=1)]
+[playMusic(intro="$loneliness_intro", key="$loneliness_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=0.5)]
+[charslot(slot="l",name="avg_npc_995_1#7$1",duration=0.7)]
+[charslot(slot="r",name="avg_npc_1003_1#7$1",duration=0.7)]
+[Delay(time=1)]
+[charslot(slot="l",name="avg_npc_995_1#7$1",focus="l")]
+[name="Pelipper"]No, no, no! Sono solo un vecchio che colleziona questi sassi preziosi e bada al suo albergo: le cose che dici tu non le so fare, e non posso aiutarti in niente!
+[charslot(slot="r",name="avg_npc_1003_1#7$1",focus="r")]
+[name="Ceylon"]Me l'hanno detto tutti gli operai, signor Brown: suo padre era il padrone della miniera, loro hanno lavorato per lei per tanti anni, e anche dopo il trasferimento lei ha continuato ad aiutarli di nascosto, per rendergli la vita un po' meno dura—
+[charslot(slot="l",name="avg_npc_995_1#7$1",focus="l")]
+[name="Pelipper"]Ecco, appunto. La miniera di mio padre li ha fatti ammalare, e io mi riempio la casa delle pietre che hanno estratto rischiando la pelle.
+[charslot(slot="l",name="avg_npc_995_1#8$1",focus="l")]
+[name="Pelipper"]Aiutarli, io? Ma quando mai. E poi mica se la passano bene, adesso: al massimo hanno un lavoro.
+[charslot(slot="r",name="avg_npc_1003_1#7$1",focus="r")]
+[CameraShake(duration=0.3, xstrength=20, ystrength=20, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Ceylon"]Quindi lo ammette?
+[charslot(slot="l",name="avg_npc_995_1#7$1",focus="l")]
+[name="Pelipper"]No! Santo cielo, parla quanto vuoi, ma senza questi scatti, che mi rompi la collezione!
+[charslot(slot="r",name="avg_npc_1003_1#7$1",focus="r")]
+[name="Ceylon"]Bene, allora torniamo alla collezione.
+[name="Ceylon"]Prima del trasferimento di Siesta, queste ossidiane erano pietre preziosissime. Ma solo quelle abbastanza pure, o con riflessi di tutti i colori, si vendevano a un buon prezzo: lei lo sa di sicuro.
+[Dialog]
+[charslot(slot="r",name="avg_npc_1003_1#7$1",focus="r")]
+[Delay(time=0.2)]
+[charslot(slot="r",name="avg_npc_1003_1#7$1",afrom=1,ato=0,duration=0.7,focus="r",isblock=true)]
+[Delay(time=0.3)]
+[playsound(key="$d_avg_dragsofa",volume=0.8,loop=true, channel="bgs")]
+[StopSound(channel="bgs", fadetime=2)]
+[Delay(time=2)]
+[charslot(slot="r",name="avg_npc_1003_1#7$1",afrom=0,ato=1,duration=1,focus="r",isblock=true)]
+Ceylon si china e tira fuori da dietro l'armadio due casse di pietre.
+[charslot(slot="r",name="avg_npc_1003_1#7$1",focus="r")]
+[name="Ceylon"]E queste, allora, cosa sono?
+[name="Ceylon"]Perché un collezionista come lei ha delle ossidiane così grezze e impure, uguali a quelle scavate di nascosto che ho visto nelle case degli operai?
+[charslot(slot="l",name="avg_npc_995_1#4$1",focus="l")]
+[name="Pelipper"]Bah, che ne sai tu dei miei tesori? Per me ogni ossidiana è bella!
+[charslot(slot="r",name="avg_npc_1003_1#4$1",focus="r")]
+[name="Ceylon"]E allora perché non lascia che gli operai continuino a scavare per lei, a scavare fino a morirne? Perché invece li ha sistemati uno per uno, chi come autista, chi come bigliettaio, chi come guardia?
+[charslot(slot="l",name="avg_npc_995_1#4$1",focus="l")]
+[name="Pelipper"]Quella è gente che si è trovata da vivere da sola!
+[charslot(slot="r",name="avg_npc_1003_1#4$1",focus="r")]
+[name="Ceylon"]Ah, quindi lei ha solo colto l'occasione, e per vie traverse si è messo in tasca i loro soldi?
+[charslot(slot="l",name="avg_npc_995_1#4$1",focus="l")]
+[name="Pelipper"]Esatto, proprio così!
+[charslot(slot="r",name="avg_npc_1003_1#7$1",focus="r")]
+[name="Ceylon"]…Perché si ostina a non volerlo ammettere?
+[name="Ceylon"]Anche adesso non vivono affatto bene. Siesta l'ha tenuta in piedi l'ossidiana scavata da loro, eppure—
+[charslot(slot="l",name="avg_npc_995_1#7$1",focus="l")]
+[name="Pelipper"]…
+[Dialog]
+[Charslot(duration=0.3)]
+[Delay(time=0.5)]
+Pelipper sospira e si lascia cadere sulla sedia.
+[charslot(slot="m",name="avg_npc_995_1#6$1",focus="m")]
+[name="Pelipper"]Ragazzina, pensi che sia tanto facile cambiare la politica di una città?
+[name="Pelipper"]Guarda loro, adesso. E guarda me.
+[name="Pelipper"]Hai detto che mi chiamano “signor Brown”. Le Miniere Brown: ho in mano l'intera industria mineraria, eppure nemmeno io posso costruirgli una fabbrica così, su due piedi, e farceli vivere bene.
+[name="Pelipper"]Il governo verrebbe a cercarmi, i concorrenti tramerebbero contro di me, e là fuori ci sono Columbia e pure Victoria. A starcene rintanati qui a Siesta, ci è già andata di lusso.
+[name="Pelipper"]Non dirmi che… non sai che Columbia fa pagare agli infetti assicurazioni a prezzi astronomici, e poi li manda nelle lande a fare i pionieri?
+[charslot(slot="m",name="avg_npc_1003_1#6$1",focus="m")]
+[name="Ceylon"]Certo che lo so!
+[name="Ceylon"]È per questo che sono venuta a chiederle aiuto! Lei ne sa più di me, e ha visto più cose di me.
+[name="Ceylon"]Se Columbia usa la questione degli infetti per attaccarci, possiamo costruire per primi una piattaforma nostra, per gli infetti. Se i concorrenti tramano, troveremo il modo di trattare con loro.
+[name="Ceylon"]Un modo ci sarà pure. Non possiamo starcene rintanati in un albergo termale: che cosa cambierebbe?
+[Dialog]
+[charslot]
+[PlaySound(key="$d_gen_heartbeat",channel="heart",loop=false, volume=0.6)]
+[stopsound(channel="heart",fadetime=1)]
+[Delay(time=1.5)]
+Ceylon si infervora: le sembra che il cuore stia per saltarle fuori dal petto.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[musicvolume(volume=0.3, fadetime=2)]
+[charslot]
+[Background(image="bg_cave_2", screenadapt="coverall", block=true)]
+[CameraEffect(effect="Grayscale", fadetime=0, keep=true, initamount=0, amount=0.8, block=true)]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=0.5)]
+[name="Studiosa gentile"]Al momento è la carta migliore che Siesta possa giocarsi con Columbia…
+[name="Giovane smarrito"]Ma lei… mi sembra che…
+[name="Studiosa gentile"]Sì, sono già al quinto mese. Il dottore dice che è una bambina.
+[name="Giovane smarrito"]Congratulazioni! Ma allora, perché lei è ancora…?
+[name="Studiosa gentile"]Siesta deve crescere, non c'è più tempo da perdere. Per questo voglio aiutare gli operai, voglio insegnargli…
+[name="Studiosa gentile"]Voglio che sappiano evitare i pericoli, osservare l'ambiente, proteggersi il più possibile quando succede un disastro. Loro si affidano solo all'esperienza: io posso dargli la conoscenza.
+[name="Giovane smarrito"]Ma servirà a qualcosa? La miniera è enorme, e c'è tanta gente che non sa leggere, che pensa solo a guadagnare. Papà dice che sono cose normali, che di operai ce ne sono sempre in abbondanza e che non bisogna farci caso…
+[name="Studiosa gentile"]No, non è la stessa cosa.
+[name="Studiosa gentile"]Tom ci fa caso, Hank ci fa caso, Bill ci fa caso. Tanti operai ci fanno caso.
+[name="Studiosa gentile"]Vorrei anche far approvare una legge che affronti la situazione di questi operai. Chi ha preso l'oripatia estraendo ossidiana merita di essere assistito meglio.
+[name="Giovane smarrito"]Ma papà mi ha detto che adesso il governo non ha certo tempo per queste cose. Vogliono solo fare soldi, sempre più soldi, per far crescere Siesta.
+[name="Studiosa gentile"]Allora sarò io a farglielo notare, questo posto. Non posso mica starmene seduta in ufficio con la testa piena di conoscenze, a guardarli farsi male e ammalarsi uno dopo l'altro. A cosa servirebbe?
+La donna si accarezza con dolcezza il ventre arrotondato, dove una piccola vita cresce tranquilla. Riesce a sentirne il minuscolo battito.
+[Dialog]
+[PlaySound(key="$d_gen_heartbeat",channel="heart0",loop=false, volume=0.4)]
+[stopsound(channel="heart0",fadetime=2)]
+Tu-tum, tu-tum, tu-tum…
+[Dialog]
+[name="Giovane smarrito"]Signora… posso chiederle come si chiama?
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Background(image="41_g12_obsidianhotspringshotel", screenadapt="coverall", block=true)]
+[CameraEffect(effect="Grayscale", fadetime=0, keep=true, amount=0, block=true)]
+[charslot(slot="m",name="avg_npc_995_1#1$1")]
+[Delay(time=1)]
+[musicvolume(volume=0.6, fadetime=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=0.5)]
+[charslot(slot="m",name="avg_npc_995_1#1$1",focus="m")]
+[name="Pelipper"]Ragazzina, tu come ti chiami?
+[name="Pelipper"]…Chissà, magari un giorno ci incontreremo ancora da qualche parte. Se riuscirai davvero a combinare qualcosa, ti aiuterò.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[charslot]
+[Background(image="bg_cave_2", screenadapt="coverall", block=true)]
+[CameraEffect(effect="Grayscale", fadetime=0, keep=true, initamount=0, amount=0.8, block=true)]
+[Delay(time=0.5)]
+[musicvolume(volume=0.3, fadetime=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=0.5)]
+[name="Studiosa gentile"]Barbara Doykos.
+[name="Studiosa gentile"]Chiamami pure Barbara.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[charslot]
+[Background(image="41_g12_obsidianhotspringshotel", screenadapt="coverall", block=true)]
+[CameraEffect(effect="Grayscale", fadetime=0, keep=true, amount=0, block=true)]
+[charslot(slot="m",name="avg_npc_1003_1#1$1")]
+[Delay(time=0.5)]
+[musicvolume(volume=0.6, fadetime=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=0.5)]
+[charslot(slot="m",name="avg_npc_1003_1#1$1",focus="m")]
+[name="Ceylon"]Ceylon. Ceylon Doykos.
+[charslot(slot="m",name="avg_npc_995_1#1$1",focus="m")]
+[name="Pelipper"]Bene, me lo ricorderò.
+[Dialog]
+[stopmusic(fadetime=3)]
+[Delay(time=0.8)]
+[charslot(slot="m",name="avg_npc_995_1#5$1",focus="m")]
+[name="Pelipper"]Aspetta… Doykos?
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Background(image="41_g1_siestacommercialstreet_d", screenadapt="coverall", block=true)]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=0.5)]
+[charslot(slot="m",name="avg_180_amgoat_1#1$1",focus="m")]
+[name="Adele"]Siamo già dalle parti di Fashion Street. Ma dov'è che vuoi andare?
+[name="Adele"]Pecorella nera, che cosa significa la lampada da minatore che porti sulla schiena…?
+[Dialog]
+[charslot]
+La soffice creatura avanza tranquilla, un po' cercando e un po' masticando. Le passano accanto alle orecchie il fruscio del vento, il brusio della folla e, da molto lontano, i rumori del vulcano.
+[PlaySound(key="$d_gen_heartbeat",channel="heartw",loop=false, volume=0.3)]
+[stopsound(channel="heartw",fadetime=6)]
+Tu-tum, tu-tum, tu-tum…!
+Un suono le esplode nelle orecchie come un tuono, e copre il movimento della terra e lo scorrere della lava.
+Tu-tum…! Tu-tum…! Tu-tum…!
+[Dialog]
+[charslot(slot="m",name="avg_npc_1013_1#1$1",duration=0.3)]
+[Delay(time=0.7)]
+[PlaySound(key="$d_avg_sheeprun", volume=1)]
+[charslot(slot="m",name="avg_npc_1013_1#1$1",posfrom="0,0",posto="-200,0",duration=0.8)]
+[charslot(slot="m",name="avg_npc_1013_1#1$1",afrom=1,ato=0,duration=0.5,isblock=true)]
+[delay(time=1.5)]
+[charslot]
+Si ferma smarrita in mezzo alla strada, gira la testa di qua e di là senza sapere dove guardare. Poi quella creatura sempre così lenta, all'improvviso, si lancia di corsa sulle quattro zampe.
+[charslot(slot="m",name="avg_180_amgoat_1#5$1",focus="m")]
+[name="Adele"]Aspetta… Dove vai?
+[name="Adele"]L'hai trovato? È qui?
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Background(image="41_g12_obsidianhotspringshotel", screenadapt="coverall", block=true)]
+[charslot(slot="m",name="avg_npc_995_1#5$1")]
+[Delay(time=1)]
+[PlayMusic(intro="$warm_intro", key="$warm_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[charslot(slot="m",name="avg_npc_995_1#5$1",focus="m")]
+[name="Pelipper"]Barbara è tua madre?
+[name="Pelipper"]—Aspetta!
+[Dialog]
+[charslot(slot="m",name="avg_npc_995_1#5$1",afrom=1,ato=0,duration=0.5)]
+[Delay(time=0.7)]
+[PlaySound(key="$d_avg_chairrub", volume=1)]
+[PlaySound(key="$d_avg_cardboard", volume=1,delay=0.8)]
+[Delay(time=1.5)]
+[name="Pelipper"]Aspetta, questo è… questo è…
+Pelipper sale su una sedia e prende da sopra l'armadio una scatola finemente lavorata. Dietro il vetro riposa un enorme geode grezzo, con i cristalli di ossidiana che scintillano.
+[Dialog]
+[charslot(slot="m",name="avg_npc_995_1#5$1",afrom=0,ato=1,duration=0.5)]
+[Delay(time=0.7)]
+[charslot(slot="m",name="avg_npc_995_1#5$1",focus="m")]
+[name="Pelipper"]No, un momento, devo chiamare anche loro, sono stati loro a lasciarmelo in custodia… Tom, Hank e Bill, devo farli venire qui tutti, quei vecchiacci…!
+[charslot(slot="m",name="avg_npc_1003_1#11$1",focus="m")]
+[name="Ceylon"]Sì, Barbara era mia madre… Signor Brown, che cos'è questo? E chi sono Tom, Hank e Bill?
+[charslot(slot="m",name="avg_npc_995_1#1$1",focus="m")]
+[name="Pelipper"]Ceylon Doykos…
+[name="Pelipper"]È il regalo che gli operai, tanto tempo fa, volevano fare a tua madre. Per festeggiare la tua nascita, e per ringraziarla del suo aiuto.
+[charslot(slot="m",name="avg_npc_1003_1#11$1",focus="m")]
+[name="Ceylon"]Un regalo per mia madre? Per mia madre…?
+[charslot(slot="m",name="avg_npc_995_1#9$1",focus="m")]
+[name="Pelipper"]Ma alla fine quel regalo non è mai stato consegnato…
+[charslot(slot="m",name="avg_npc_995_1#1$1",focus="m")]
+[name="Pelipper"]Quando saranno arrivati quei vecchi operai glielo dirò: te lo consegneremo tutti insieme. Tua madre, lei…!
+[musicvolume(volume=0.3, fadetime=1)]
+[Dialog]
+[Charslot]
+[PlaySound(key="$d_gen_heartbeat",channel="heart1",loop=false, volume=0.4)]
+[stopsound(channel="heart1",fadetime=2)]
+[Delay(time=2)]
+Tu-tum, tu-tum, tu-tum…!
+[Dialog]
+[PlaySound(key="$d_gen_heartbeat",channel="heart2",loop=false, volume=0.6)]
+[stopsound(channel="heart2",fadetime=2)]
+[Delay(time=2)]
+Tu-tum…! Tu-tum…! Tu-tum…!
+[Dialog]
+[PlaySound(key="$d_avg_runstop")]
+[charslot(slot="m",name="avg_180_amgoat_1#5$1",duration=0.5)]
+[Delay(time=0.7)]
+[charslot(slot="m",name="avg_180_amgoat_1#5$1",focus="m")]
+[name="Adele"]Pecorella nera—!
+[Dialog]
+[charslot]
+Una soffice creatura varca la porta dell'albergo, guidata da un suono.
+[Dialog]
+[PlaySound(key="$d_gen_heartbeat",channel="heart3",loop=false, volume=0.7)]
+[stopsound(channel="heart3",fadetime=2)]
+[Delay(time=2)]
+Tu-tum…! Tu-tum…! Tu-tum…!
+Il suono viene dal petto di una donna, che si alza e si abbassa per l'emozione.
+È il cuore che batte. Un colpo, e poi un altro: spinge il sangue in ogni angolo del corpo, porta il nutrimento da una madre alla creaturina che le dorme tranquilla in grembo.
+Quel minuscolo battito è cresciuto.
+[Dialog]
+[PlaySound(key="$d_gen_heartbeat",channel="heart4",loop=false, volume=0.7)]
+[stopsound(channel="heart4",fadetime=2)]
+[Delay(time=2)]
+Tu-tum…! Tu-tum…! Tu-tum…!
+[Dialog]
+La soffice creatura appoggia la testa al petto di Ceylon.
+Ceylon non vede niente, ma si sente avvolgere all'improvviso da un tepore.
+Un peso, come se qualcosa le fosse caduto tra le braccia.
+[charslot(slot="m",name="avg_180_amgoat_1#1$1",focus="m")]
+[name="Adele"]Signorina Ceylon?
+[charslot(slot="m",name="avg_npc_1003_1#11$1",focus="m")]
+[name="Ceylon"]…Eyjafjalla?
+[Dialog]
+A un tratto Ceylon ha l'impressione di riuscire a vedere qualcosa, e il peso tra le sue braccia si fa sempre più netto.
+[Dialog]
+[musicvolume(volume=0.6, fadetime=3)]
+[charslot(slot="m",name="avg_npc_1003_1#11$1",focus="all")]
+[Delay(time=0.3)]
+[PlaySound(key="$d_gen_heartbeat",channel="heart5",loop=false, volume=0.7)]
+[stopsound(channel="heart5",fadetime=2)]
+[charslot(slot="l",name="avg_npc_1013_1#1$1",posfrom="-50,130",posto="-50,130",afrom=0,ato=0,duration=0,isblock=true)]
+[Delay(time=0.2)]
+[charslot(slot="l",afrom=0,ato=1,duration=2,isblock=false)]
+[Delay(time=3)]
+Davanti ai suoi occhi prende forma una pecorella: ha la testa appoggiata al suo petto, e ascolta in silenzio.
+[Dialog]
+[PlaySound(key="$d_gen_heartbeat",channel="heart4",loop=false, volume=0.9)]
+[stopsound(channel="heart4",fadetime=2)]
+[Delay(time=2)]
+Tu-tum! Tu-tum! Il cuore di Ceylon batte all'impazzata, con un fragore che possono sentire solo lei e la pecorella.
+Vede la pecorella sfiorare il geode con la punta del naso, e poi appoggiare la fronte contro la sua.
+[charslot(slot="m",name="avg_npc_1003_1#11$1",focus="m")]
+[name="Ceylon"]Cos'è…?
+[Dialog]
+[charslot]
+[charslot(slot="m",name="avg_180_amgoat_1#8$1",focus="m")]
+[name="Adele"]…La pecorella nera… non è più smarrita.
+[name="Adele"]A quanto pare ha trovato quello che cercava.
+[Dialog]
+[charslot]
+[charslot(slot="l",name="avg_npc_1013_1#1$1",posfrom="-50,130",posto="-50,130",afrom=1,ato=1,duration=0,focus="m")]
+[charslot(slot="m",name="avg_npc_1003_1#11$1",focus="m")]
+[name="Ceylon"]Smarrita…?
+[Dialog]
+[charslot]
+[charslot(slot="m",name="avg_npc_995_1#5$1",focus="m")]
+[name="Pelipper"]Ohi, ohi— Attenta, che il geode non deve cadere— Se si rompe, giuro che non ho più il coraggio di guardare in faccia nessuno—
+[Dialog]
+[charslot(slot="l",name="avg_npc_1013_1#1$1",posfrom="-50,130",posto="-50,130",afrom=1,ato=1,duration=0,focus="all")]
+[charslot(slot="m",name="avg_npc_1003_1#11$1",focus="all")]
+[Delay(time=0.2)]
+[PlaySound(key="$d_avg_throwstone",volume=0.8)]
+[PlaySound(key="$d_avg_sheeprun", volume=0.4,delay=0.5)]
+[charslot(slot = "l", action="jump",posfrom="0,0",posto="-100,-70",power=5,focus="l" ,times=1,duration=1,isblock=false)]
+[charslot(slot="l",afrom=1,ato=0,ocus="l" ,duration=0.5)]
+[Delay(time=1)]
+Con un balzo leggero la pecorella scende dalle braccia di Ceylon, e in un attimo svanisce tra i vapori.
+[charslot(slot="m",name="avg_npc_1003_1#11$1",focus="m")]
+[name="Ceylon"]Eyjafjalla… che cos'era?
+[charslot(slot="m",name="avg_180_amgoat_1#8$1",focus="m")]
+[name="Adele"]L'hai vista anche tu, vero?
+[name="Adele"]…È un addio, credo.
+[charslot(slot="m",name="avg_180_amgoat_1#12$1",focus="m")]
+[name="Adele"]…Un addio, sì… e anche un ritrovarsi!
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=3, block=true)]
+[stopmusic(fadetime=3)]
+[charslot]
+[Image]

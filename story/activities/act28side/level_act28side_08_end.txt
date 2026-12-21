@@ -1,0 +1,796 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[Background(image="42_g11_blacksteelplatform",screenadapt="coverall")]
+[playMusic(intro="$mist_intro",key="$mist_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=2)]
+[charslot(slot = "m", name = "avg_npc_1036_1#1$1",duration=0.5)]
+[Delay(time=1)]
+[name="“Clip” Cliff"]…A che punto siamo?
+[charslot(slot = "m", focus = "n")]
+[name="Segretario"]La signorina Jessica l'abbiamo già individuata… Con gli ordini che ci sono, i mercenari sul campo hanno per forza le mani legate, ma a fare due conti ormai dovrebbe essere quasi a corto di munizioni.
+[charslot(slot = "m", name = "avg_npc_1036_1#1$1")]
+[name="“Clip” Cliff"]E da Tila, notizie?
+[charslot(slot = "m", focus = "n")]
+[name="Segretario"]La signora Helena e il minatore sono entrati nella torre energetica con i soldi… Nessuno dei due è uscito.
+[charslot(slot = "m", name = "avg_npc_1036_1#7$1")]
+[name="“Clip” Cliff"]Spariti sotto gli occhi di tutti? Deve esserci per forza un'altra uscita. Di' a Tila di continuare a cercare.
+[charslot(slot = "m", focus = "n")]
+[name="Segretario"]Sì, signore.
+[charslot(slot = "m", name = "avg_npc_1036_1#1$1")]
+[name="“Clip” Cliff"]E Woody? Se n'è andato?
+[charslot(slot = "m", focus = "n")]
+[name="Segretario"]Il signor Woodrow… non ha lasciato la piattaforma. A quanto pare ha rinunciato al piano di fuga che avevano preparato.
+[name="Segretario"]All'inizio, secondo il rapporto di Tila, a cose finite aveva intenzione di nascondersi tra i monti con quel minatore.
+[charslot(slot = "m", name = "avg_npc_1036_1#10$1")]
+[name="“Clip” Cliff"]E dove sta andando, Woody…
+[charslot(slot = "m", focus = "n")]
+[name="Segretario"]Sta… venendo da questa parte.
+[charslot(slot = "m", name = "avg_npc_1036_1#1$1")]
+[name="“Clip” Cliff"]…
+[charslot(slot = "m", focus = "n")]
+[name="Segretario"]Mandiamo qualcuno a fermarlo?
+[charslot(slot = "m", name = "avg_npc_1036_1#1$1")]
+[name="“Clip” Cliff"]No, lasciatelo venire. Se ha deciso di venire, non c'è nessuno che possa fermarlo.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[playsound(key="$d_avg_woodcracle", loop=true, channel="a")]
+[Background(image="42_g2_mine_ruined",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot(slot = "left", name = "avg_106_franka_1#1$1",duration=0.5)]
+[charslot(slot = "right", name = "avg_107_liskam_1#1$1",duration=0.5)]
+[delay(time=1)]
+[charslot(slot = "left", name = "avg_106_franka_1#1$1",focus="l")]
+[name="Franka"]Liskarm, più avanti ci sono degli ostacoli in fiamme, la macchina non passa. Ci tocca scendere e andare a piedi.
+[charslot(slot = "right", name = "avg_107_liskam_1#7$1",focus="r")]
+[name="Liskarm"]Quelli sono… veicoli della Blacksteel?
+[charslot(slot = "left", name = "avg_106_franka_1#5$1",focus="l")]
+[name="Franka"]È stato il signor Woodrow… oppure Jessica…
+[charslot(slot = "right", name = "avg_107_liskam_1#4$1",focus="r")]
+[name="Liskarm"]Se non altro vuol dire che, quando la torre energetica è esplosa, non erano tutti lì dentro.
+[charslot(slot = "left", name = "avg_106_franka_1#8$1",focus="l")]
+[name="Franka"]Aspetta, Liskarm… C'è un messaggio dall'alto.
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[playsound(key="$d_gen_transmissionget")]
+[delay(time=1.5)]
+[name="Terminale"]Attenzione, a tutte le squadre. La situazione è questa: dopo l'esplosione di poco fa non è chiaro se il bersaglio artificiere sia vivo o morto, mentre del bersaglio Helena si sono perse le tracce…
+[charslot(slot = "left", name = "avg_106_franka_1#5$1",focus="l")]
+[name="Franka"]Oddio…
+[charslot(slot = "m", focus = "n")]
+[name="Terminale"]Ordine dal comando: lasciar perdere il bersaglio Woodrow e concentrare tutte le forze sul bersaglio Jessica. Il bersaglio si trova nei vicoli abbandonati a est della miniera ed è pesantemente armato.
+[charslot(slot = "left", name = "avg_106_franka_1#11$1",focus="l")]
+[name="Franka"]…Liskarm, e noi… che dobbiamo fare…?
+[charslot(slot = "right", name = "avg_107_liskam_1#4$1",focus="r")]
+[name="Liskarm"]…Qualcosa che possiamo fare c'è di sicuro. La miniera la conosciamo meglio di tutte le altre squadre. Pensa… a come arrivare da lei nel minor tempo possibile.
+[Dialog]
+[StopSound(channel="a", fadetime=2)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[delay(time=1)]
+[Background(image="42_g11_blacksteelplatform",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[PlaySound(key="$d_gen_walk_n", volume=0.7)]
+[charslot(slot = "m", name = "avg_npc_1034_1#1$1",duration=1)]
+[delay(time=2.5)]
+[charslot]
+[charslot(slot = "l", name = "avg_npc_1034_1#1$1",focus="r")]
+[charslot(slot = "r", name = "avg_npc_1036_1#1$1",focus="r")]
+[name="“Clip” Cliff"]Sei arrivato un po' prima di quanto pensassi… Woody.
+[charslot(slot = "l", name = "avg_npc_1034_1#1$1",focus="l")]
+[name="Woodrow"]Lungo la strada tutti gli edifici erano deserti. Non mi restava che venire a trovare te.
+[charslot(slot = "r", name = "avg_npc_1036_1#10$1",focus="r")]
+[name="“Clip” Cliff"]È un rimprovero?
+[charslot(slot = "l", name = "avg_npc_1034_1#6$1",focus="l")]
+[name="Woodrow"]Non te lo meriti? A volte un uomo si carica di una colpa non per quello che ha fatto, ma perché non ha fatto niente.
+[charslot(slot = "r", name = "avg_npc_1036_1#1$1",focus="r")]
+[name="“Clip” Cliff"]Allora dovevi spararmelo decenni fa, quel proiettile, Woody.
+[name="“Clip” Cliff"]E invece sei scappato con la coda tra le gambe. Perché?
+[charslot(slot = "l", name = "avg_npc_1034_1#6$1",focus="l")]
+[name="Woodrow"]Perché la mia empatia, dopo tutto quel silenzio, si è finalmente accorta, cazzo, che accanto a me c'era di nuovo un Sankta. Ed eri tu.
+[charslot(slot = "r", name = "avg_npc_1036_1#5$1",focus="r")]
+[name="“Clip” Cliff"]Ero un disastro in quel momento, Woody. Provare quello che provavo io non dev'essere stato piacevole.
+[charslot(slot = "l", name = "avg_npc_1034_1#2$1",focus="l")]
+[name="Woodrow"]Che vuoi farci, è la natura dei Sankta… Condividiamo sempre tutto.
+[charslot(slot = "l", name = "avg_npc_1034_1#6$1",focus="l")]
+[name="Woodrow"]In confronto alla roba che ho sentito uscire dalla tua testa, quello che ho passato al campo di prigionia forse non era niente.
+[charslot(slot = "r", name = "avg_npc_1036_1#1$1",focus="r")]
+[name="“Clip” Cliff"]È davvero crudele, Woody: mi odi così tanto, eppure la mia sofferenza non riesce a darti nessuna gioia.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[delay(time=1)]
+[Background(image="42_g8_abandonedblock",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[playsound(key="$d_avg_drone")]
+[delay(time=1)]
+[playsound(key="$transmission")]
+[name="Terminale"]Rapporto: vedo Jessica, ho condiviso le coordinate.
+[name="Terminale"]Il bersaglio si sta spostando verso l'esterno della miniera. Ha con sé un cannone a energia pesante, un mitra semiautomatico… e una pistola, modello sconosciuto.
+[name="Terminale"]Si porta addosso tutta quella roba da sola?
+[name="Terminale"]Ah, già, sulla schiena ha pure uno scudo pesante. Di quelli che all'occorrenza fanno da affusto per il cannone.
+[name="Terminale"]Però, che forza. A quanto pare in tutti questi anni la nostra signorina è diventata… mica male.
+[name="Terminale"]Com'è messa, è aggressiva? I rapinatori con l'acqua alla gola hanno i nervi a fior di pelle, basta un niente per farli scattare.
+[name="Terminale"]Mh… Mi sembra piuttosto tranquilla. Cammina dritta davanti a sé e basta, non fa niente.
+[dialog]
+[playsound(key="$d_avg_snowbootwalk")]
+[charslot(slot="m",name="avg_1034_jesca2_1#1$2",duration=1.5)]
+[delay(time=2)]
+[charslot(slot = "m", focus = "n")]
+Nel vicolo, con le armi in spalla, la ragazza avanza a fatica nella bufera, e ai lati della strada i muri diroccati scorrono lenti dietro di lei.
+Finché arriva a un bivio. Lì resta un attimo imbambolata, poi si stringe il colletto e imbocca la strada controvento.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[delay(time=1)]
+[charslot(slot = "r", name = "avg_npc_1036_1#1$1")]
+[charslot(slot = "l", name = "avg_npc_1034_1#6$1")]
+[Background(image="42_g11_blacksteelplatform",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot(slot = "l", name = "avg_npc_1034_1#6$1",focus="l")]
+[name="Woodrow"]Al campo di prigionia il tempo era fermo. Ma là fuori la guerra andava avanti.
+[charslot(slot = "r", name = "avg_npc_1036_1#5$1",focus="r")]
+[name="“Clip” Cliff"]Eh già, Woody. Dopo che tu e lui foste catturati, io portai ancora più uomini su campi di battaglia ancora più grandi.
+[charslot(slot = "r", name = "avg_npc_1036_1#1$1",focus="r")]
+[name="“Clip” Cliff"]A gennaio attraversavi un fiume sotto il fuoco dei cannoni, ad agosto tenevi la posizione in un deserto rovente, senza poter arretrare di un passo.
+[name="“Clip” Cliff"]A volte conquistavi la vittoria e avanzavi sui cadaveri dei nemici. A volte lo scontro andava male e ti ritiravi calpestando quelli dei compagni.
+[charslot(slot = "r", name = "avg_npc_1036_1#7$1",focus="r")]
+[name="“Clip” Cliff"]E altre volte era anche peggio: dovevo sacrificare qualcuno per salvare qualcun altro.
+[charslot(slot = "l", name = "avg_npc_1034_1#5$1",focus="l")]
+[name="Woodrow"]Come hai fatto con me e con lui.
+[charslot(slot = "r", name = "avg_npc_1036_1#5$1",focus="r")]
+[name="“Clip” Cliff"]Sì. L'ho fatto un'infinità di volte, e non solo con voi.
+[name="“Clip” Cliff"]È questo che la guerra mi metteva davanti: sembra una scelta, ma in realtà è una regola a cui non ci si può ribellare.
+[charslot(slot = "l", name = "avg_npc_1034_1#5$1",focus="l")]
+[name="Woodrow"]Eppure hai scelto.
+[charslot(slot = "r", name = "avg_npc_1036_1#1$1",focus="r")]
+[name="“Clip” Cliff"]Che potevo fare? Non scegliere voleva dire buttare via tutto e andare incontro alla disfatta. Così ho scelto di accettare la regola.
+[charslot(slot = "l", name = "avg_npc_1034_1#2$1",focus="l")]
+[name="Woodrow"]…
+[charslot(slot = "l", name = "avg_npc_1034_1#1$1",focus="l")]
+[name="Woodrow"]È davvero triste vedere un uomo che ammiravi con tutto te stesso rimodellato dalle regole e dalla logica della guerra.
+[name="Woodrow"]Ti ricordi ancora com'eri? Com'eri prima di passare per la Guerra d'indipendenza?
+[charslot(slot = "l", name = "avg_npc_1034_1#6$1",focus="l")]
+[name="Woodrow"]Quello che andava in giro sempre con le scritture in mano, che sognava solo di viaggiare ovunque e giurava di mettere fine con la sua arma a tutte le ingiustizie e a tutti i conflitti. Te lo ricordi?
+[charslot(slot = "r", name = "avg_npc_1036_1#10$1",focus="r")]
+[name="“Clip” Cliff"]Certo, Woody. Non ricordo solo com'ero io: ricordo ancora meglio com'eri tu.
+[name="“Clip” Cliff"]Avevi sempre un pennello con te, e passavi le giornate a sognare di lasciare un giorno i tuoi dipinti sulla cupola di una chiesa.
+[name="“Clip” Cliff"]In questi anni l'hai più preso in mano, un pennello, Woody?
+[charslot(slot = "l", name = "avg_npc_1034_1#5$1",focus="l")]
+[name="Woodrow"]…No. Quattro dita me le hanno dovute riattaccare.
+[stopmusic(fadetime=3)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[delay(time=1)]
+[Background(image="42_g2_mine_ruined",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[PlaySound(key="$transmission")]
+[delay(time=1)]
+[PlaySound(key="$d_avg_snowrun", volume=0.8)]
+[name="Terminale"]Il bersaglio sta svoltando a sinistra, non va veloce. Le unità nei paraggi si preparino all'arresto.
+[charslot(slot = "m", name = "avg_106_franka_1#8$1")]
+[name="Franka"]Quelle coordinate… sono proprio qui davanti. Sbrigati… Liskarm.
+[charslot(slot = "m", name = "avg_107_liskam_1#7$1")]
+[name="Liskarm"]Fiuu… A-aspetta.
+[charslot]
+Svoltato un vicolo, le due si fermano: davanti ai loro occhi, all'improvviso, c'è la ragazza, sola, di spalle.
+[playMusic(intro="$distressed_intro",key="$distressed_loop", volume=0.6)]
+[charslot(slot = "m", name = "avg_107_liskam_1#8$1")]
+[name="Liskarm"]Jessica…
+[charslot]
+Sentendosi chiamare, la ragazza si volta.
+Quando vede chi è arrivato, sul viso le affiora un'ombra di gioia. Ma svanisce subito, e al suo posto restano smarrimento e panico.
+[Dialog]
+[charslot(slot = "m", name = "avg_1034_jesca2_1#1$2",duration=1)]
+[delay(time=1.5)]
+[charslot(slot = "m", name = "avg_1034_jesca2_1#3$2")]
+[name="Jessica"]C-caposquadra… Siete venute anche voi?
+[charslot(slot = "m", name = "avg_107_liskam_1#8$1")]
+[name="Liskarm"]Sì. Abbiamo ricevuto le tue coordinate e siamo corse qui più in fretta che potevamo…
+[charslot(slot = "m", name = "avg_1034_jesca2_1#9$2")]
+[name="Jessica"]Mi dispiace tanto, caposquadra… Stavolta ho combinato un guaio a cui temo proprio non ci sia rimedio.
+[charslot(slot = "m", name = "avg_107_liskam_1#8$1")]
+[name="Liskarm"]La tua richiesta di lasciare la squadra alla fine l'ho approvata. A rigor di termini non sono più la tua caposquadra, Jessica.
+[charslot(slot = "m", name = "avg_1034_jesca2_1#9$2")]
+[name="Jessica"]Già… E poi è ovvio, sarete venute qui per arrestarmi.
+[charslot(slot = "m", name = "avg_107_liskam_1#8$1")]
+[name="Liskarm"]No… Siamo venute da amiche.
+[name="Liskarm"]Mentre arrivavamo ho ricevuto una comunicazione: nell'esplosione della torre energetica il signor Leone è… Non so se tu lo sapessi già, ma ho pensato che, in ogni caso, avresti voluto qualcuno accanto.
+[charslot(slot = "m", name = "avg_1034_jesca2_1#9$2")]
+[name="Jessica"]Sì… lo so. Un attimo prima dell'esplosione stavo parlando con lui… Grazie, grazie di essere venute, è solo che…
+[charslot(slot = "m", name = "avg_106_franka_1#11$1")]
+[name="Franka"]Stai bene, Jessica?
+[charslot(slot = "m", name = "avg_1034_jesca2_1#9$2")]
+[name="Jessica"]Io…
+[charslot(slot = "m", name = "avg_1034_jesca2_1#7$2")]
+[name="Jessica"]No. Sto malissimo.
+[charslot(slot = "m", name = "avg_106_franka_1#11$1")]
+[name="Franka"]Vuoi che veniamo lì ad abbracciarti?
+[charslot(slot = "m", name = "avg_1034_jesca2_1#10$2")]
+[name="Jessica"]No… non venite. Se avete qualcosa da dirmi, ditemelo così… Da questa distanza vi sento bene.
+[dialog]
+[charslot]
+[charslot(slot = "m", name = "avg_106_franka_1#11$1",duration=1)]
+[PlaySound(key="$d_avg_snowbootwalk")]
+[delay(time=1.5)]
+[name="Franka"]Jessica…
+[charslot(slot = "m", name = "avg_1034_jesca2_1#6$2")]
+[name="Jessica"]Resta lì, non muoverti, Franka.
+[charslot(slot = "m", focus = "n")]
+Nella confusione, Jessica estrae la pistola dalla cintura per impedire a Franka di fare un altro passo.
+[charslot(slot = "m", name = "avg_106_franka_1#5$1")]
+[name="Franka"]Vuoi… puntarmi contro la pistola, Jessica?
+[charslot(slot = "m", name = "avg_1034_jesca2_1#7$2")]
+[name="Jessica"]S-scusa… Io, io volevo solo… Franka, non fare così… Lasciami da sola, ti prego.
+[charslot(slot = "m", name = "avg_106_franka_1#11$1")]
+[name="Franka"]Jessica…
+[charslot(slot = "m", name = "avg_107_liskam_1#1$1")]
+[name="Liskarm"]Franka, lascia che le parli io…
+[dialog]
+[charslot(slot = "m", name = "avg_107_liskam_1#8$1")]
+[delay(time=1)]
+[name="Liskarm"]C'è un posto dove vorresti andare, Jessica? Quando sarà finito tutto questo.
+[charslot(slot = "m", name = "avg_1034_jesca2_1#9$2")]
+[name="Jessica"]E dove potrei andare…? Quei droni mi stanno alle costole da un pezzo. Non dovevate venire a cercarmi… Ho paura che, una volta tornate, ci saranno cose che non riuscirete a spiegare.
+[charslot(slot = "m", name = "avg_107_liskam_1#4$1")]
+[name="Liskarm"]Io non ho paura… Se non riusciremo a spiegarle, pazienza. Finché siamo insieme, non ho paura di niente.
+[charslot(slot = "m", name = "avg_1034_jesca2_1#9$2")]
+[name="Jessica"]Ma io sì… Io ho tanta paura…
+[charslot(slot = "m", name = "avg_107_liskam_1#8$1")]
+[name="Liskarm"]E di cosa?
+[charslot(slot = "m", name = "avg_1034_jesca2_1#7$2")]
+[name="Jessica"]Ho paura che quella vasca di acqua tiepida e pulita sia troppo accogliente, troppo bella.
+[charslot(slot = "m", name = "avg_107_liskam_1#8$1")]
+[name="Liskarm"]Ma… che cosa vuol dire…?
+[dialog]
+[charslot]
+[playsound(key="$d_avg_truckengine", loop=true, channel="a",volume=0)]
+[SoundVolume(volume=1, fadetime=1.5,channel="a")]
+[Blocker(a=0.6, r=1, g=1, b=1, fadetime=1.5, block=true)]
+[delay(time=0.5)]
+I fari dei veicoli si puntano dritti su Jessica, e diversi enormi cerchi di luce la imprigionano.
+Gli occhi della ragazza non reggono un bagliore così intenso: con una mano tiene la pistola, con l'altro braccio non può che ripararsi il viso.
+Dopo un po' sembra abituarsi. Abbassa il braccio e, con gli occhi socchiusi, guarda il convoglio che avanza da lontano verso di lei.
+[StopSound(channel="a", fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1.5, block=false)]
+[Dialog]
+[delay(time=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[delay(time=1)]
+[charslot(slot = "r", name = "avg_npc_1036_1#1$1")]
+[charslot(slot = "l", name = "avg_npc_1034_1#1$1")]
+[Background(image="42_g11_blacksteelplatform",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[charslot(slot = "r", name = "avg_npc_1036_1#1$1",focus="r")]
+[name="“Clip” Cliff"]Woody, in tutti questi anni come sei vissuto?
+[charslot(slot = "l", name = "avg_npc_1034_1#1$1",focus="l")]
+[name="Woodrow"]Nelle terre di frontiera, per decenni, sono sempre stato lontano dalla gente. Vagabondavo da solo con un branco di bestie da soma.
+[charslot(slot = "r", name = "avg_npc_1036_1#10$1",focus="r")]
+[name="“Clip” Cliff"]Perché non sei tornato nella Città Santa?
+[charslot(slot = "l", name = "avg_npc_1034_1#1$1",focus="l")]
+[name="Woodrow"]Non volevo. E tu? Perché non sei tornato?
+[charslot(slot = "r", name = "avg_npc_1036_1#7$1",focus="r")]
+[name="“Clip” Cliff"]Io sono un mercenario, a Laterano non c'è posto per me. Perché non volevi?
+[charslot(slot = "l", name = "avg_npc_1034_1#5$1",focus="l")]
+[name="Woodrow"]Heh…
+[name="Woodrow"]Una volta tornati a Laterano, quale dolore non si finirebbe per dimenticare?
+[name="Woodrow"]Ma al campo di prigionia sono morti quasi tutti, e di quelli che ricordano ne restano ben pochi. Qualcuno dovrà pur ricordare.
+[charslot(slot = "r", name = "avg_npc_1036_1#1$1",focus="r")]
+[name="“Clip” Cliff"]Eppure sei finito qui, a fare quella vita tranquilla che rifiutavi, giorno dopo giorno, anno dopo anno.
+[charslot(slot = "l", name = "avg_npc_1034_1#6$1",focus="l")]
+[name="Woodrow"]Ma non ho dimenticato. Me lo sono sempre ricordato, fino a oggi.
+[charslot(slot = "r", name = "avg_npc_1036_1#8$1",focus="r")]
+[name="“Clip” Cliff"]Lo so. Prima o poi saresti venuto a presentarmi quel vecchio conto.
+[name="“Clip” Cliff"]Solo che non pensavo che quel giorno sarebbe arrivato così tardi.
+[dialog]
+[charslot]
+[charslot(slot = "m", name = "avg_npc_1034_1#6$1",duration=0.5)]
+[delay(time=0.5)]
+[PlaySound(key="$d_avg_gunload")]
+[delay(time=1.5)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[delay(time=1)]
+[Background(image="42_g2_mine_ruined",screenadapt="coverall")]
+[PlaySound(key="$d_avg_driveincar", loop=true, channel="a",volume=0)]
+[SoundVolume(volume=1, fadetime=2,channel="a")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[StopSound(channel="a", fadetime=3)]
+[delay(time=1)]
+[PlaySound(key="$d_avg_drone")]
+[delay(time=1)]
+[dialog]
+[PlaySound(key="$d_gen_soldiersrun")]
+[charslot(slot = "left", name = "avg_npc_1045_1#1$1",duration = 1)]
+[charslot(slot = "right", name = "avg_npc_1045_1#1$1",duration = 1)]
+[delay(time=2)]
+[charslot]
+[playsound(key="$transmission")]
+[name="Terminale"]Bersaglio circondato. Ripeto, bersaglio circondato.
+[dialog]
+[PlaySound(key="$d_gen_walk_n")]
+[charslot(slot = "m", name = "avg_npc_1045_1#1$1",focus="m",duration=1)]
+[delay(time=1.5)]
+[PlaySound(key="$d_avg_mictest")]
+[delay(time=1)]
+[name="Mercenario calmo di Blacksteel"]Signorina Jessica, getti le armi. È finita.
+[name="Mercenario calmo di Blacksteel"]Si guardi intorno, non può andare da nessuna parte. La sceneggiata di oggi è finita, e fra poco nevicherà ancora più forte… Cazzo, e dire che oggi potevo staccare presto e infilarmi sotto le coperte.
+[charslot]
+[charslot(slot = "m", name = "avg_1034_jesca2_1#9$2")]
+[name="Jessica"]…Vorrei tanto chiedere scusa un'altra volta, ma oggi credo di averlo già fatto fin troppo, e a insistere… sembrerebbero scuse di circostanza.
+[charslot]
+[charslot(slot = "m", name = "avg_npc_1045_1#1$1")]
+[name="Mercenario calmo di Blacksteel"]Vedrà che non le succederà niente. Lo spiegamento di forze fa impressione, ma qui lo sanno tutti che lei se la caverà.
+[name="Mercenario calmo di Blacksteel"]Appena assunto ho sentito parlare di lei, signorina Jessica. Mi dicevano tutti di non pestarle mai i piedi, perché la sua famiglia ha più avvocati di quanti mercenari ci sono qui oggi.
+[charslot]
+[charslot(slot = "m", name = "avg_1034_jesca2_1#10$2")]
+[name="Jessica"]…Anche di più, volendo.
+[charslot(slot = "m", name = "avg_npc_1045_1#1$1")]
+[name="Mercenario calmo di Blacksteel"]Vede? Lo sa anche lei che, nel peggiore dei casi, si fa un paio d'anni di galera, poi esce e ricomincia a vivere come le pare.
+[charslot]
+[charslot(slot = "m", name = "avg_107_liskam_1#1$1")]
+[name="Liskarm"]Puoi mettere giù quel megafono? Da questa distanza non serve a niente.
+[dialog]
+[charslot]
+[charslot(slot = "m", name = "avg_npc_1045_1#1$1")]
+[PlaySound(key="$d_avg_doorknob")]
+[delay(time=0.5)]
+[name="Mercenario calmo di Blacksteel"]Eh, ormai me lo sono portato dietro.
+[charslot(slot = "m", name = "avg_107_liskam_1#3$1")]
+[name="Liskarm"]Te lo chiedo per favore: chiudi il becco.
+[charslot(slot = "m", name = "avg_npc_1045_1#1$1")]
+[name="Mercenario calmo di Blacksteel"]Se hai qualcosa di meglio per convincerla, sarò ben felice di starmene zitto.
+[charslot(slot = "m", name = "avg_1034_jesca2_1#9$2")]
+[name="Jessica"]Non fa niente, Liskarm, non serve che mi difenda così. So benissimo come mi vedono tutti.
+[charslot(slot = "m", name = "avg_1034_jesca2_1#7$2")]
+[name="Jessica"]Eh sì, a quanto pare fin da piccola ho sempre fatto le cose senza pensare alle conseguenze, perché qualunque cosa facessi c'era la mia famiglia a coprirmi le spalle. Per questo a volte sono stata un po' capricciosa.
+[charslot(slot = "m", name = "avg_1034_jesca2_1#9$2")]
+[name="Jessica"]Ma il mondo non funziona così… Ogni cosa ha il suo prezzo. E quando prendi una decisione avventata, devi pagarne le conseguenze.
+[charslot(slot = "m", name = "avg_107_liskam_1#8$1")]
+[name="Liskarm"]Jessica… Pensavo che a tutto questo avessi già riflettuto quando hai lasciato la squadra.
+[charslot(slot = "m", name = "avg_1034_jesca2_1#9$2")]
+[name="Jessica"]No, Liskarm, non parlo di stanotte. Parlo di sette anni fa, quando sono arrivata a Fort Barron e ho varcato quel portone.
+[name="Jessica"]Allora volevo solo fare la collaudatrice nel reparto Equipaggiamento e Tecnologie applicate. Come potevo immaginare che un giorno avrei davvero alzato un'arma su un campo di battaglia, puntandola contro un'altra persona?
+[name="Jessica"]Eh sì, il problema è proprio questo: è sempre così facile prendere in mano un'arma, e nessuno si chiede mai che prezzo c'è dietro.
+[name="Jessica"]Ecco, questa piccola arma: mi bastano due mani per sollevarla, mi basta un dito per farla sparare. In meno di un mese avevo imparato a usarla.
+[charslot(slot = "m", name = "avg_1034_jesca2_1#10$2")]
+[name="Jessica"]E la cosa più spaventosa è che… per togliere la vita a una persona, con questa mi basta un secondo.
+[charslot(slot = "m", name = "avg_1034_jesca2_1#9$2")]
+[name="Jessica"]Ma per dimenticare quel secondo mi ci vorrebbe tutta la vita.
+[charslot(slot = "m", name = "avg_1034_jesca2_1#10$2")]
+[name="Jessica"]Ecco com'ero allora: che stupida. Prima di impugnarla non avevo riflettuto nemmeno su cosa, un giorno, le avrei messo davanti.
+[name="Jessica"]…Ma il primo colpo è già partito. Continuare a non rifletterci sarebbe imperdonabile.
+[charslot(slot = "m", name = "avg_npc_1045_1#1$1")]
+[name="Mercenario calmo di Blacksteel"]E adesso, signorina Jessica, ci ha riflettuto?
+[name="Mercenario calmo di Blacksteel"]Perché quell'arma lei continua a tenerla alzata, non l'ha abbassata nemmeno per un istante.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[delay(time=1)]
+[Background(image="42_g11_blacksteelplatform",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot(slot = "m", name = "avg_npc_1034_1#10$1")]
+[name="Woodrow"]Quanta presunzione. Quando mai ho detto di essere venuto per un vecchio conto?
+[name="Woodrow"]Pensi che ti abbia portato il proiettile per chiudere i nostri rancori di un tempo?
+[charslot(slot = "m", name = "avg_npc_1036_1#1$1")]
+[name="“Clip” Cliff"]Perché, non sei tu quello rimasto intrappolato nel passato, Woody?
+[charslot(slot = "m", name = "avg_npc_1034_1#5$1")]
+[name="Woodrow"]No. Quello che non riesce a uscirne sei tu.
+[name="Woodrow"]Hai fatto il mercenario fino a più di novant'anni. Fuori da un campo di battaglia, sapresti ancora vivere?
+[charslot(slot = "m", name = "avg_npc_1036_1#1$1")]
+[name="“Clip” Cliff"]Woody, io resto sul campo di battaglia e non voglio andarmene perché la guerra non finirà mai.
+[charslot(slot = "m", name = "avg_npc_1034_1#1$1")]
+[name="Woodrow"]La guerra di Columbia è finita da un pezzo.
+[charslot(slot = "m", name = "avg_npc_1036_1#1$1")]
+[name="“Clip” Cliff"]Quella di Columbia sì, ma poi è cominciata quella di Bolívar. E adesso in Victoria gli incendi della guerra si sono placati, per il momento, ma le scosse sono tutt'altro che finite…
+[name="“Clip” Cliff"]Woody, la guerra c'è sempre. Ogni tanto si ferma, e poi riesplode.
+[charslot(slot = "m", name = "avg_npc_1034_1#6$1")]
+[name="Woodrow"]E allora che ci fai, tu, su un campo di battaglia? Continui a farti battezzare dal suo fuoco?
+[charslot(slot = "m", name = "avg_npc_1036_1#2$1")]
+[name="“Clip” Cliff"]Visto che alla guerra non posso mettere fine, mi accontento del ripiego: provare a tenerne l'interruttore stretto in mano.
+[charslot(slot = "m", name = "avg_npc_1036_1#1$1")]
+[name="“Clip” Cliff"]È per questo che ho fondato una compagnia di mercenari come la Blacksteel.
+[charslot(slot = "m", name = "avg_npc_1034_1#6$1")]
+[name="Woodrow"]E riesci davvero a controllarla?
+[charslot(slot = "m", name = "avg_npc_1036_1#1$1")]
+[name="“Clip” Cliff"]Ci ho provato tante volte, ho pagato un prezzo altissimo, ma alla fine ci sono riuscito.
+[charslot(slot = "m", name = "avg_npc_1034_1#5$1")]
+[name="Woodrow"]Ne vale la pena?
+[charslot(slot = "m", name = "avg_npc_1036_1#1$1")]
+[name="“Clip” Cliff"]Anche solo riuscire a fermarla per pochi, brevi secondi basta perché tanta gente come te possa riprendere in mano il pennello.
+[charslot(slot = "m", name = "avg_npc_1034_1#6$1")]
+[name="Woodrow"]E allora perché quello che state facendo qui non poteva fermarsi per qualche secondo?
+[name="Woodrow"]Anche solo qualche secondo, credo, sarebbe bastato perché tanta gente come me avesse un attimo di respiro, invece di essere cacciata in malo modo nelle terre di frontiera.
+[charslot(slot = "m", name = "avg_npc_1036_1#5$1")]
+[name="“Clip” Cliff"]Perché Davistown non è un campo di battaglia.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[delay(time=1)]
+[charslot(slot = "m", name = "avg_1034_jesca2_1#10$2")]
+[Background(image="42_g2_mine_ruined",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[charslot(slot = "m", name = "avg_1034_jesca2_1#11$2")]
+[name="Jessica"]Non posso metterla giù, perché… è l'unica cosa che ho addosso che abbia un po' di forza.
+[name="Jessica"]In tutti questi anni mi sono sempre sentita come un simbolo sbiadito…
+[name="Jessica"]E davanti ai problemi che volevo risolvere con tutte le mie forze, la ricchezza, la famiglia, il potere che quel simbolo rappresenta… non hanno nessun significato. Non servono a niente.
+[charslot(slot = "m", name = "avg_1034_jesca2_1#9$2")]
+[name="Jessica"]Almeno, grazie a quello che ho in mano… ho portato a termine qualche missione, ho raggiunto qualche obiettivo.
+[name="Jessica"]Almeno, quando la impugno, non sono un simbolo del tutto inutile.
+[charslot(slot = "m", name = "avg_107_liskam_1#4$1")]
+[name="Liskarm"]Sciocchezze.
+[charslot(slot = "m", name = "avg_1034_jesca2_1#10$2")]
+[name="Jessica"]Caposquadra…?
+[charslot(slot = "m", name = "avg_107_liskam_1#4$1")]
+[name="Liskarm"]Sono cinque anni, Jessica. In cinque anni ti sei mai chiesta davvero perché allora ho scelto te come vice?
+[name="Liskarm"]È la Blacksteel Worldwide… Gente in gamba ne potevo trovare quanta ne volevo, no, Jessica? Eppure ho scelto te. E non per l'arma che hai in mano, ma per le tue lacrime.
+[charslot(slot = "m", name = "avg_1034_jesca2_1#14$2")]
+[name="Jessica"]Le lacrime… Ma, caposquadra, io non posso proteggere chi sta dietro di me con delle lacrime da debole…
+[charslot(slot = "m", name = "avg_107_liskam_1#4$1")]
+[name="Liskarm"]Le lacrime non sono mai state un segno di debolezza, Jessica. Il lavoro della squadra BPRS è sporco, sfiancante, pericoloso: nessuno lo farebbe solo per i soldi.
+[name="Liskarm"]Solo chi riesce a sentire il dolore degli altri può buttarsi anima e corpo per un gruppo di perfetti sconosciuti, per un posto che non conosce.
+[charslot(slot = "m", name = "avg_1034_jesca2_1#9$2")]
+[name="Jessica"]Caposquadra… Quando credevo di non valere niente, lei mi ha portata nella sua squadra.
+[name="Jessica"]È stata la prima volta in vita mia che qualcuno mi ha apprezzata. Me ne sono sempre ricordata.
+[charslot(slot = "m", name = "avg_1034_jesca2_1#13$2")]
+[name="Jessica"]Per ricambiare la sua fiducia mi sarei gettata nel fuoco senza esitare. E tutto quello che ho fatto l'ho fatto di cuore.
+[charslot(slot = "m", name = "avg_107_liskam_1#4$1")]
+[name="Liskarm"]Ma non è quella la strada che dovresti percorrere… Perché non si può andare avanti solo per avere l'approvazione degli altri.
+[charslot(slot = "m", name = "avg_107_liskam_1#5$1")]
+[name="Liskarm"]Jessica, fa' quello che vuoi fare davvero, quello che può renderti davvero felice. Per quello non serve l'approvazione di nessuno. Basta che dentro di te lo senta giusto tu.
+[charslot(slot = "m", name = "avg_1034_jesca2_1#8$2")]
+[name="Jessica"]Caposquadra, io adesso… vorrei tanto farmi un bel pianto…
+[charslot(slot = "m", name = "avg_107_liskam_1#8$1")]
+[name="Liskarm"]E allora piangi, lascia scendere le lacrime. Non c'è motivo di trattenersi.
+[Stopmusic(fadetime=2)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[delay(time=1)]
+[Background(image="42_g11_blacksteelplatform",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[playMusic(intro="$epic_intro",key="$epic_loop", volume=0.6)]
+[charslot(slot = "m", name = "avg_npc_1036_1#1$1")]
+[name="“Clip” Cliff"]Woody, la tua aureola non smette di lampeggiare.
+[charslot(slot = "m", name = "avg_npc_1034_1#6$1")]
+[name="Woodrow"]Sì, hai visto bene: ho davvero voglia di ucciderti.
+[name="Woodrow"]Non fai che ripetere che la guerra non può finire, che puoi solo controllarla.
+[name="Woodrow"]Ma ti sbagli. La guerra può finire. Sei tu che non sei capace di metterle fine.
+[name="Woodrow"]A mettere fine alla guerra sono innumerevoli persone comuni, che dalla guerra sono state colpite, eppure continuano a vivere con tenacia, come l'erba.
+[name="Woodrow"]E i posti che le fiamme della guerra hanno bruciato li ricuciono innumerevoli persone comuni che, anche senza più speranza, si sforzano di mandare avanti la vita di prima.
+[charslot(slot = "m", name = "avg_npc_1034_1#3$1")]
+[name="Woodrow"]Avresti fatto meglio a morire sul campo di battaglia, invece di diventare quello che sei adesso: un pazzo che ha sempre e solo la guerra in bocca.
+[name="Woodrow"]All'inizio volevo soltanto restituirti un proiettile. Ma adesso ho davvero voglia di ucciderti.
+[dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Background]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[bgeffect(name="$eb_blizzard",layer=1)]
+[image(image="42_i11",screenadapt="coverall",xScale=1.2, yScale=1.2)]
+[ImageTween(image="42_i11",xScaleFrom=1.2, yScaleFrom=1.2, xScaleTo=1, yScaleTo=1, xFrom=80, xTo=0, duration=9)]
+[bgeffect(name="$eb_glow_42i11_01",layer=2)]
+[bgeffect(name="$eb_glow_42i11_02",layer=3)]
+[cgitem(image="cgitem_42_i11", style="cg",pfrom = "-200,0",pto = "0,0",pduration = 10,layer = 4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=false)]
+[playsound(key="$d_avg_snowstormflp", loop=true, channel="bgs")]
+[StopSound(channel="bgs", fadetime=3)]
+[delay(time=7)]
+Una folata furiosa strappa il cappello dalla testa del vecchio e lo scaglia in alto, nell'aria.
+Ma lui non ha tempo di guardarlo, e nemmeno voglia di raccoglierlo.
+Il suo sguardo è puntato dritto sull'uomo che ha di fronte. Non batte ciglio, e dalle guance al collo ogni muscolo è teso.
+E sopra la sua testa l'aureola lampeggia all'impazzata.
+L'uomo di fronte tace a lungo, poi sospira piano, come se solo adesso fosse riuscito a distinguere le parole del vecchio nell'ululato del vento.
+[name="“Clip” Cliff"]Allora, Woody, lo sai chi stai per uccidere?
+[name="“Clip” Cliff"]Un nemico giurato, un amico che ti ha tradito, o un pazzo e basta?
+[name="Woodrow"]Niente di tutto questo. Un uomo che non vede nessuno al di fuori di sé.
+[name="Woodrow"]Uno per cui qualunque cosa si può mettere su una bilancia, e che per il suo obiettivo è pronto a sacrificare tutto.
+[name="“Clip” Cliff"]…E tu? Nei panni di chi gli sparerai, tu, quel proiettile?
+[name="Woodrow"]Di un uomo comune.
+[name="Woodrow"]Un uomo comune che, sotto quel tuo sguardo dall'alto in basso, ha perso tutto, e a cui è rimasta solo la rabbia.
+[name="“Clip” Cliff"]Molto bene.
+[name="Woodrow"]Perché ridi?
+[name="“Clip” Cliff"]Rido perché le dita che volevano stringere un pennello finiranno per premere un grilletto, e le mani che volevano reggere le scritture sono finite coperte di sangue.
+[name="“Clip” Cliff"]Quanto si diverte, il destino, a prendersi gioco di noi.
+Il vento gonfia il cappotto di Cliff e scopre l'arma alla cintura e la mano che la cerca.
+Nel turbinio dei fiocchi vede Woodrow fare lo stesso gesto.
+E gli torna vagamente in mente che, tanti anni fa, a Laterano, sulla via del dormitorio, il vento della sera si portò via il cappello di Woodrow, che restò a volteggiare nell'aria e non voleva saperne di scendere.
+In un lampo sono passati gli anni, e quel cappello nel vento finalmente è caduto a terra.
+[Stopmusic(fadetime=3)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[hidecgitem]
+[Background(image="bg_black",screenadapt="coverall")]
+[bgeffect]
+[image]
+[delay(time=1)]
+[Blocker(a=1, r=1, g=1, b=1, fadetime=0.02, block=true)]
+[PlaySound(key="$d_avg_gunshot")]
+[Blocker(a=0, r=0, g=0, b=0, afrom=1, rfrom=1, gfrom=1, bfrom=1, fadetime=0.15, block=false)]
+[PlaySound(key="$d_avg_gunsingle",channel="a",delay=0.3)]
+[delay(time=0.16)]
+[Blocker(a=0, r=0, g=0, b=0, afrom=1, rfrom=1, gfrom=1, bfrom=1, fadetime=0.5, block=false)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[charslot]
+[delay(time=2.5)]
+[charslot(slot = "m", name = "avg_1034_jesca2_1#9$2")]
+[Background(image="42_g2_mine_ruined",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[playMusic(key="$wasteland_loop", volume=0.6)]
+[name="Jessica"]Le mie lacrime… voi le vedete.
+[name="Jessica"]Ma le loro?
+[charslot(slot = "m", name = "avg_107_liskam_1#3$1")]
+[name="Liskarm"]…
+[charslot(slot = "m", name = "avg_npc_1045_1#1$1")]
+[name="Mercenario calmo di Blacksteel"]Le loro? Di chi?
+[charslot(slot = "m", name = "avg_1034_jesca2_1#7$2",focus="n")]
+Jessica non risponde. Si volta soltanto a guardare gli impianti desolati e in rovina, che dopo l'esplosione sono ancora più devastati.
+[charslot(slot = "m", name = "avg_1034_jesca2_1#9$2")]
+[name="Jessica"]Signore, lei sa com'era prima questo posto?
+[charslot(slot = "m", name = "avg_npc_1045_1#1$1")]
+[name="Mercenario calmo di Blacksteel"]No.
+[charslot(slot = "m", name = "avg_1034_jesca2_1#9$2")]
+[name="Jessica"]Io sì…
+[charslot(slot = "m", name = "avg_1034_jesca2_1#7$2")]
+[name="Jessica"]So che quella torre energetica bruciava senza sosta e portava calore, giorno dopo giorno, a chi abitava qui.
+[charslot(slot = "m", name = "avg_1034_jesca2_1#2$2")]
+[name="Jessica"]So che quella tavola calda restava aperta tutta la notte, e la gente si sedeva intorno ai tavoli a bere birra e cantare a squarciagola.
+[charslot(slot = "m", name = "avg_1034_jesca2_1#10$2")]
+[name="Jessica"]Qui l'inverno è lungo e gelido, ma chiunque abbia vissuto in questo posto ha dato luce e calore con le sue fatiche e il suo lavoro.
+[name="Jessica"]Quella luce splendente e ardente ricopriva ogni palmo di questa terra e scacciava il gelo e il buio delle notti d'inverno.
+[name="Jessica"]Il viavai della loro vita di tutti i giorni si è fatto sangue rosso e caldo, che scorreva in questa piattaforma irrigidita dall'inverno e le dava vita e vigore.
+[charslot(slot = "m", name = "avg_1034_jesca2_1#11$2")]
+[name="Jessica"]Sono persone che davanti a sé non avevano nessuna speranza, eppure hanno continuato ad andare avanti.
+[name="Jessica"]Sono persone che la vita ha tormentato senza pietà, a cui ha piegato la schiena, eppure hanno continuato a vivere, contro il vento e la neve.
+[name="Jessica"]Sono… persone le cui lacrime non sono mai importate a nessuno.
+[name="Jessica"]Le mie lacrime… non possono esprimere il dolore al posto loro.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[delay(time=1)]
+[bgeffect(name="$eb_blizzard",layer=1)]
+[image(image="42_i09",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+La ragazza solleva l'arma e, attraverso il mirino, vede volti di ogni genere.
+C'è chi non capisce e chi disprezza, chi è impietrito e chi è assente, chi ride sotto i baffi e chi sospira.
+Ma quei volti non contano. Agli occhi della ragazza scivolano dentro in un attimo e in un attimo scivolano via, senza fermarsi nel suo cuore nemmeno per un istante.
+Nella sua mente ci sono altri volti.
+[dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[bgeffect]
+[image]
+[Background(image="34_g9_tent",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+Quella ragazza che pregava in una tenda.
+[dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[image]
+[Background(image="bg_iceforest_1",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+Quella donna che correva a perdifiato nella neve.
+[dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[image]
+[Background(image="42_g11_blacksteelplatform",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+Quel vecchio che estraeva la pistola nel buio della notte.
+[dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[image]
+[image(image="42_i09",screenadapt="coverall")]
+[delay(time=0.5)]
+Quell'uomo che se ne andava tra le fiamme.
+[dialog]
+[bgeffect(name="$eb_blizzard",layer=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[name="Jessica"]Ma la mia arma tuonerà per il loro dolore.
+[dialog]
+[MusicVolume(volume=0.3, fadetime=2)]
+[delay(time=3)]
+[Blocker(a=0, r=0, g=0, b=0, afrom=1, rfrom=1, gfrom=1, bfrom=1, fadetime=0.15, block=false)]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_avg_gunshot")]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, afrom=1, rfrom=1, gfrom=1, bfrom=1, fadetime=0.15, block=false)]
+[CameraShake(duration=0.4, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_avg_gunshot",channel="2")]
+[delay(time=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, afrom=1, rfrom=1, gfrom=1, bfrom=1, fadetime=0.15, block=false)]
+[CameraShake(duration=0.4, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_avg_gunshot",channel="3")]
+[delay(time=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, afrom=1, rfrom=1, gfrom=1, bfrom=1, fadetime=0.15, block=false)]
+[CameraShake(duration=0.4, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_avg_gunshot",channel="4")]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, afrom=1, rfrom=1, gfrom=1, bfrom=1, fadetime=0.15, block=false)]
+[CameraShake(duration=0.4, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_avg_gunshot",channel="5")]
+[delay(time=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, afrom=1, rfrom=1, gfrom=1, bfrom=1, fadetime=0.15, block=false)]
+[CameraShake(duration=0.4, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_avg_gunshot",channel="6")]
+[delay(time=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, afrom=1, rfrom=1, gfrom=1, bfrom=1, fadetime=0.15, block=false)]
+[CameraShake(duration=0.4, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_avg_gunshot",channel="7")]
+[delay(time=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, afrom=1, rfrom=1, gfrom=1, bfrom=1, fadetime=0.15, block=false)]
+[CameraShake(duration=0.4, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_avg_gunshot",channel="8")]
+[delay(time=0.5)]
+[PlaySound(key="$d_avg_ejectempaty",channel="x")]
+[delay(time=2.5)]
+[MusicVolume(volume=0.6, fadetime=2)]
+Alza il polso e, mirando al cielo lontano, spara un colpo dopo l'altro, fino all'ultimo proiettile.
+[PlaySound(key="$d_avg_bulltdrpsnw")]
+[PlaySound(key="$d_avg_bulltdrpsnw",channel="a",delay=0.3,volume=0.5)]
+[PlaySound(key="$d_avg_bulltdrpsnw",channel="b",delay=0.45,volume=0.3)]
+I bossoli cadono insieme ai fiocchi che riempiono il cielo, e con il calore che ancora conservano scavano nella neve tante piccole buche.
+Gli spari echeggiano a lungo nell'aria. E prima che tutto torni silenzioso, le orecchie della ragazza colgono un rumore sottile, appena percettibile.
+È il rumore delle sue lacrime che si infrangono al suolo.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=3, block=true)]
+[bgeffect]
+[charslot]
+[image]
+[delay(time=1)]
+[Background(image="42_g11_blacksteelplatform",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[charslot(slot = "m", name = "avg_npc_1036_1#5$2",duration=1.5)]
+[delay(time=2)]
+[name="“Clip” Cliff"]Haa…
+[charslot(slot = "m", name = "avg_npc_1036_1#1$2")]
+[name="“Clip” Cliff"]Sss…
+[dialog]
+[charslot]
+[charslot(slot = "m", name = "avg_npc_1034_1#1$2",duration=1)]
+[delay(time=1.5)]
+[name="Woodrow"]Hai perso…
+[charslot(slot = "m", name = "avg_npc_1036_1#1$2")]
+[name="“Clip” Cliff"]Mi dispiace, Woody. Io ho scelto la guerra. Ho scelto una guerra senza fine.
+[name="“Clip” Cliff"]Perciò… la mia vita è come un proiettile che non torna indietro, come un'esplosione che non si può fermare. È un attacco e una difesa che non hanno mai tregua.
+[name="“Clip” Cliff"]Io non posso mettere fine alla guerra, ma tu, Woody, puoi mettere fine a me.
+[name="“Clip” Cliff"]Solo quando cade l'ultimo soldato che ancora combatte, la guerra può fermarsi.
+[charslot(slot = "m", name = "avg_npc_1034_1#5$2")]
+[name="Woodrow"]Rupert…
+[charslot(slot = "m", name = "avg_npc_1036_1#8$2")]
+[name="“Clip” Cliff"]Era davvero tanto… che non lo sentivo.
+[name="“Clip” Cliff"]Ti ringrazio, Woody, per aver voluto pronunciare ancora quel nome. A parte te, non lo conosce più nessuno.
+[charslot(slot = "m", name = "avg_npc_1034_1#6$2")]
+[name="Woodrow"]Addio…
+[dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+Cliff chiude gli occhi e aspetta che quel proiettile gli squarci la fronte.
+[playsound(key="$phonevibration")]
+Ma prima del proiettile arriva uno squillo.
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+Tira fuori il comunicatore dalla tasca, gli dà un'occhiata, fa una risatina sprezzante e se lo rimette in tasca.
+[charslot(slot = "m", name = "avg_npc_1034_1#10$2")]
+[name="Woodrow"]Chi è?
+[charslot(slot = "m", name = "avg_npc_1036_1#1$2")]
+[name="“Clip” Cliff"]I militari.
+[name="“Clip” Cliff"]Non badarci, Woody. Continua pure.
+[dialog]
+[charslot]
+[playsound(key="$phonevibration")]
+[delay(time=1.5)]
+[charslot(slot = "m", name = "avg_npc_1034_1#10$2")]
+[name="Woodrow"]…È Bolívar, o è Victoria?
+[charslot(slot = "m", name = "avg_npc_1036_1#6$2")]
+[name="“Clip” Cliff"]Lascia stare, Woody.
+[charslot(slot = "m", name = "avg_npc_1034_1#10$2")]
+[name="Woodrow"]Oppure è Columbia?
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[charslot(slot = "m", name = "avg_npc_1036_1#3$2")]
+[name="“Clip” Cliff"]Fallo!
+[charslot(slot = "m", name = "avg_npc_1034_1#6$2")]
+[name="Woodrow"]Sta per cominciare un'altra guerra, vero?
+[name="Woodrow"]…Fin dove arriverà?
+[charslot(slot = "m", name = "avg_npc_1036_1#1$2")]
+[name="“Clip” Cliff"]Sono solo avvisaglie, non è detto che succeda.
+[charslot(slot = "m", name = "avg_npc_1034_1#6$2")]
+[name="Woodrow"]Dammelo.
+[charslot(slot = "m", name = "avg_npc_1036_1#1$2")]
+[name="“Clip” Cliff"]Woody, per me la maggior parte di quello che c'è qui sopra è solo ordinaria amministrazione, ma per te…
+[charslot(slot = "m", name = "avg_npc_1036_1#7$2")]
+[name="“Clip” Cliff"]Per te sarà soltanto un altro incubo.
+[charslot(slot = "m", name = "avg_npc_1034_1#6$2")]
+[name="Woodrow"]…Da' qua.
+[charslot(slot = "m", name = "avg_npc_1036_1#1$2")]
+[name="“Clip” Cliff"]Se proprio ci tieni a guardare, fa' pure.
+[charslot(slot = "m", name = "avg_npc_1034_1#6$2")]
+[name="Woodrow"]…
+[name="Woodrow"]…Tutta la roba che c'è qui, se tu muori, chi la prende in mano?
+[charslot(slot = "m", name = "avg_npc_1036_1#2$2")]
+[name="“Clip” Cliff"]Qualcuno ci sarà.
+[charslot(slot = "m", name = "avg_npc_1034_1#7$2")]
+[name="Woodrow"]…Non deve esserci.
+[charslot(slot = "m", name = "avg_npc_1034_1#6$2")]
+[name="Woodrow"]Non deve esserci un altro come te.
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[PlaySound(key="$d_avg_revolver",volume=0.7)]
+Getta a terra il comunicatore, poi sposta la canna dell'arma e lo riduce a un colabrodo.
+[charslot(slot = "m", name = "avg_npc_1034_1#6$2")]
+[name="Woodrow"]…
+[charslot(slot = "m", name = "avg_npc_1034_1#1$2")]
+[name="Woodrow"]Non posso ucciderti.
+[name="Woodrow"]Questa colpa è giusto che continui a portarla tu.
+[charslot(duration=0.5)]
+[PlaySound(key="$d_gen_soldiersrun",volume=0.7)]
+Woodrow posa l'arma a terra e alza le mani.
+Alle sue spalle continuano ad accorrere mercenari attirati dagli spari, e i loro passi concitati lo circondano.
+Dal cielo scendono, leggeri, gli ultimi fiocchi di questa notte.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[delay(time=1)]
+[charslot(slot = "m", name = "avg_1034_jesca2_1#9$2")]
+[Background(image="42_g2_mine_ruined",screenadapt="coverall")]
+[playsound(key="$d_avg_snowstormflp", loop=true, channel="bgs",volume=0)]
+[SoundVolume(volume=0.8, fadetime=3,channel="bgs")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[name="Jessica"]Portatemi via, signori. Sono pronta.
+[charslot(slot = "m", focus = "n")]
+La ragazza si rimette la pistola alla cintura e alza le mani sopra la testa.
+[charslot]
+[charslot(slot = "m", name = "avg_106_franka_1#1$1")]
+[name="Franka"]Metti le mani dietro la schiena.
+[charslot(slot = "m", name = "avg_1034_jesca2_1#9$2")]
+[name="Jessica"]…Le manette non sono fredde come immaginavo.
+[charslot(slot = "m", name = "avg_106_franka_1#3$1")]
+[name="Franka"]Le ho tenute in mano a lungo, per scaldarle.
+[charslot(slot = "m", name = "avg_1034_jesca2_1#9$2")]
+[name="Jessica"]Grazie…
+[charslot(slot = "m", name = "avg_npc_1045_1#1$1")]
+[name="Mercenario calmo di Blacksteel"]Prima che vada, posso dirle due parole?
+[charslot(slot = "m", name = "avg_1034_jesca2_1#15$2")]
+[name="Jessica"]Anch'io volevo ringraziarla, signore. Grazie di avermi ascoltata così a lungo.
+[charslot(slot = "m", name = "avg_npc_1045_1#1$1")]
+[name="Mercenario calmo di Blacksteel"]Si figuri… Prima di lei c'era un altro che di quelle cose blaterava in continuazione, non la finiva più.
+[charslot(slot = "m", name = "avg_1034_jesca2_1#10$2")]
+[name="Jessica"]…
+[charslot(slot = "m", name = "avg_npc_1045_1#1$1")]
+[name="Mercenario calmo di Blacksteel"]Penso che ne sarebbe molto felice… di sapere che lei si ricorda le sue parole.
+[charslot(slot = "m", name = "avg_1034_jesca2_1#3$2")]
+[name="Jessica"]Ah… Allora lo conosceva anche lei…
+[charslot(slot = "m", name = "avg_npc_1045_1#1$1")]
+[name="Mercenario calmo di Blacksteel"]Era un gran bravo ragazzo. Uno così, una volta che lo incontri, è difficile dimenticarlo… Addio, Jessica.
+[PlaySound(key="$d_avg_cloakmovement")]
+[charslot(duration=1)]
+Il mercenario dà una pacca leggera sulla spalla della ragazza, sollevando un po' di polvere nella luce dell'alba, poi si volta e se ne va.
+Guardando quel pulviscolo nella luce del sole, Jessica si rende conto all'improvviso che la notte è già passata.
+E anche la fitta nevicata, senza che nessuno se ne accorgesse, si è fermata in silenzio.
+[dialog]
+[charslot(slot = "m", name = "avg_1034_jesca2_1#15$2",duration=1)]
+[delay(time=2)]
+[name="Jessica"]♪Spalancò le braccia e mi strinse a sé♪
+[name="Jessica"]♪E da allora in quelle braccia ho la casa e i sogni miei♪
+[Dialog]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[StopSound(channel="bgs", fadetime=3)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=3, block=true)]
+[Image]
+[stopmusic(fadetime=2)]
+[charslot]
+[Image]

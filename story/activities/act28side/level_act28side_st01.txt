@@ -1,0 +1,746 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Background(image="bg_iceforest_2",screenadapt="coverall")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[CameraEffect(effect="Grayscale", fadetime=0, keep=true, initamount=0, amount=0.7, block=true)]
+[Background(image="bg_cher_9",screenadapt="coverall")]
+[playMusic(key="$saferoom_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=2)]
+[Blocker(a=0.3, r=0, g=0, b=0, fadetime=1, block=true)]
+[Subtitle(text="Si prevede un'altra ondata tra una mezz'ora. Vuoi un sorso d'acqua?", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Lascia stare: sei così tesa che la vomiteresti… Inspira, espira… Rilassati. Da dove vieni, ragazza?", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[subtitle]
+[delay(time=1.5)]
+[Subtitle(text="Columbia, eh…? Allora hai mai sentito parlare di Davistown?", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[subtitle]
+[delay(time=1.5)]
+[Subtitle(text="No? Che peccato. È un bel posto. La rotta gira intorno alle foreste dell'est e l'inverno è lungo e gelido, ma sulla piattaforma c'è una miniera, e al centro una torre energetica che non smette mai di bruciare.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Basta il calore che disperde per tenere al caldo tutta la piattaforma per un inverno intero.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="In casa si scoppia e fuori si gela, così, dovunque vai, appena apri una porta ti investe una nuvola di vapore bollente, che ti si condensa sulle ciglia in tante goccioline: stanno lì in bilico, come lacrime.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Devi asciugarti in fretta, sennò i bambini dentro casa ti prendono in giro da morire. Ma non fa niente, puoi sempre vendicarti: ne acchiappi uno per le ascelle e lo scaraventi fuori, dove la neve è bella alta.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="E a quel punto tocca a te ridere di lui, con la neve fin sopra i capelli.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[subtitle]
+[delay(time=1.5)]
+[Subtitle(text="Ah… ti è venuta un po' voglia di andarci?", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="È proprio un bel posto, sì. Tutti vorrebbero vederlo almeno una volta. E anch'io vorrei tanto…", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[subtitle]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=3, block=false)]
+[delay(time=3)]
+[Sticker(id="st1", text="tornarci, per vederlo un'altra volta.", alignment="center", x=300,y=370,size=24,delay=0, width=700,block = true,duration=1)]
+[Sticker(id="st1",duration=3,block = false)]
+[delay(time=2)]
+[stopmusic(fadetime=3)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[CameraEffect(effect="Grayscale", fadetime=0, amount=0, block=true)]
+[Background(image="42_g1_mine",screenadapt="coverall")]
+[PlaySound(key="$d_avg_snowstormflp", volume=1, loop=true, channel="bgs")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[delay(time=1)]
+[PlaySound(key="$d_avg_snowbootwalk")]
+[charslot(slot = "m", name = "avg_npc_1035_1#1$1",duration=1.5)]
+[delay(time=2.5)]
+[name="Leone"]Brrr— Ma com'è che fa così freddo, maledetto tempo? Io non me lo spiego!
+[charslot(slot = "m", name = "avg_npc_1035_1#7$1")]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Leone"]Come può fare così freddo? Così freddo, cazzo!
+[dialog]
+[charslot]
+[PlaySound(key="$dooropenquite")]
+[delay(time=1.5)]
+[name="Helena"]E allora entra, muoviti! Se lo sai che fa freddo, che ci fai lì sulla porta a lagnarti del tempo?
+[stopsound(channel="bgs",fadetime=2)]
+[stopmusic(fadetime=2)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="42_g3_diner",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[PlaySound(key="$d_avg_doorbell")]
+[delay(time=1)]
+[PlayMusic(intro="$bar_intro", key="$bar_loop", volume=0.6)]
+[charslot(slot = "r", name = "avg_npc_1035_1#1$1",duration=0.5)]
+[delay(time=1)]
+[name="Leone"]È che non volevo sporcarti il pavimento.
+[dialog]
+[charslot(slot = "l", name = "avg_4104_coldst_1#1$1",duration=1)]
+[delay(time=1.5)]
+[charslot(slot = "m", focus = "l")]
+[name="Helena"]Come se pestando i piedi ti togliessi davvero la neve di dosso… Tieni, un tè caldo.
+[dialog]
+[delay(time=1)]
+[charslot(slot = "r", name = "avg_npc_1035_1#10$1",focus="r")]
+[CameraShake(duration=0.1, xstrength=15, ystrength=10, vibrato=15, randomness=90, fadeout=false, block=false)]
+[multiline(name="Leone",delay=0.01,end=true)] Pff… Scotta!
+[name="Leone"]…Oggi il pavimento è già bello lercio. A saperlo entravo subito.
+[charslot(slot = "l", name = "avg_4104_coldst_1#1$1",focus="l")]
+[name="Helena"]Con tutta questa neve, basta che entri uno e si sporca. Dopo la chiusura do un'altra passata.
+[name="Helena"]Cosa ti porto, fagioli o pane secco?
+[charslot(slot = "r", name = "avg_npc_1035_1#9$1",focus="r")]
+[name="Leone"]E questa sarebbe una scelta?
+[charslot(slot = "l", name = "avg_4104_coldst_1#1$1",focus="l")]
+[name="Helena"]C'è solo questo. Se non ti va, puoi anche non mangiare.
+[charslot(slot = "r", name = "avg_npc_1035_1#9$1",focus="r")]
+[name="Leone"]Non posso avere un po' dell'uno e un po' dell'altro?
+[charslot(slot = "l", name = "avg_4104_coldst_1#1$1",focus="l")]
+[name="Helena"]E va bene. Visto che stasera sei il primo cliente perbene, ci aggiungo un cucchiaio di burro. Offre la casa.
+[dialog]
+[charslot(slot = "l",posfrom = "0,0", posto = "-150,0",duration = 1,afrom=1,ato=0)]
+[delay(time=2)]
+[charslot(slot = "r", name = "avg_npc_1035_1#10$1",focus="r")]
+[name="Leone"]Helena…
+[charslot(slot = "r", name = "avg_npc_1035_1#10$1",focus="l")]
+[name="Helena"]Che c'è adesso?
+[charslot(slot = "r", name = "avg_npc_1035_1#1$1",focus="r")]
+[multiline(name="Leone")]Ma qui c'è fango pure sulle sedie—
+[charslot(slot = "r", name = "avg_npc_1035_1#7$1",focus="r")]
+[multiline(name="Leone",end=true)]Ehi, voi due, non siete mica a casa vostra! Giù quei piedi!
+[dialog]
+[charslot]
+[playsound(key="$d_avg_smashtable")]
+[delay(time=0.5)]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[charslot(slot = "left", name = "avg_npc_1044_1#1$1",duration = 0.3)]
+[charslot(slot = "right", name = "avg_npc_1044_1#1$1",duration = 0.3)]
+[delay(time=0.5)]
+[charslot(slot = "r", name = "avg_npc_1044_1#1$1",focus="r")]
+[name="Teppista prepotente"]Vecchio, con chi credi di parlare?
+[charslot]
+[charslot(slot = "m", name = "avg_4104_coldst_1#2$1")]
+[name="Helena"]Sigh… Calmatevi, tutti quanti.
+[charslot]
+[charslot(slot = "left", name = "avg_npc_1044_1#1$1",focus="l")]
+[charslot(slot = "right", name = "avg_npc_1044_1#1$1",focus="l")]
+[name="Teppista rozzo"]Non sono affari tuoi, padrona.
+[charslot]
+[charslot(slot = "m", name = "avg_4104_coldst_1#1$1")]
+[name="Helena"]Su, non fate così. Siamo tutti qui per un boccone caldo: le cose si possono dire con le buone, no?
+[charslot]
+[charslot(slot = "left", name = "avg_npc_1044_1#1$1",focus="r")]
+[charslot(slot = "right", name = "avg_npc_1044_1#1$1",focus="r")]
+[name="Teppista prepotente"]Ma guarda, padrona, come te lo coccoli.
+[charslot]
+[charslot(slot = "m", name = "avg_4104_coldst_1#1$1")]
+[name="Helena"]È solo una battuta di troppo. Non mi pare il caso di tirare fuori i coltelli, tu che dici?
+[charslot]
+[charslot(slot = "left", name = "avg_npc_1044_1#1$1",focus="r")]
+[charslot(slot = "right", name = "avg_npc_1044_1#1$1",focus="r")]
+[name="Teppista prepotente"]Chiudi il becco, o infilzo pure te.
+[charslot]
+[charslot(slot = "m", name = "avg_4104_coldst_1#9$1")]
+[name="Helena"]Ma tu guarda…
+[charslot(slot = "m", name = "avg_npc_1035_1#7$1")]
+[name="Leone"]Helena, stanne fuori. A questi bastardi gliela insegno io l'educazione.
+[charslot]
+[charslot(slot = "r", name = "avg_npc_1044_1#1$1")]
+[name="Teppista prepotente"]Vuoi proprio crepare!
+[dialog]
+[playsound(key="$d_avg_knifeplank",delay=0.7)]
+[charslot(slot = "r",posfrom = "0,0", posto = "-150,0",duration = 0.5)]
+[delay(time=0.6)]
+[Blocker(a=0.5, r=1, g=1, b=1, fadetime=0.05, block=true)]
+[CameraShake(duration=0.3, xstrength=25, ystrength=20, vibrato=25, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[charslot(slot ="r", action="jump", posto = "180,0",power=20,times=1,duration = 0.35)]
+[delay(time=0.6)]
+[charslot(slot = "m", focus = "n")]
+Il teppista fa per avanzare con il coltello in mano, quando dal lato opposto arriva in volo un coltello da tavola che si pianta dritto ai suoi piedi.
+[charslot(slot = "r", focus = "r")]
+[name="Teppista prepotente"]Tu?!
+[charslot]
+[charslot(slot = "l", name = "avg_4104_coldst_1#11$1")]
+[name="Helena"]Non un passo di più, piccolo. È tardi, corri a casa dalla mamma.
+[charslot]
+[charslot(slot = "r",posfrom = "80,0", posto = "80,0",duration = 0)]
+[charslot(slot = "r", name = "avg_npc_1044_1#1$1")]
+[name="Teppista prepotente"]Sei tu, donna, che ti ostini a—
+[dialog]
+[Blocker(a=0.5, r=1, g=1, b=1, fadetime=0.05, block=true)]
+[playsound(key="$d_avg_knifeplank")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=false)]
+[delay(time=0.3)]
+[CameraShake(duration=0.5, xstrength=30, ystrength=30, vibrato=25, randomness=90, fadeout=true, block=false)]
+[charslot(slot = "m", focus = "n")]
+Il teppista non fa in tempo a muoversi: un secondo coltello gli sfiora la guancia e si conficca nel muro alle sue spalle.
+Qualche goccia di sangue gli cade accanto ai piedi.
+[dialog]
+[charslot(slot = "r", name = "avg_npc_1044_1#1$1")]
+[charslot(slot ="r", action="shake", power=10, times=50, duration=0.3)]
+[name="Teppista prepotente"]Il mio orecchio?!
+[charslot]
+[charslot(slot = "l", name = "avg_4104_coldst_1#2$1")]
+[name="Helena"]Ce l'hai ancora attaccato alla testa, di che ti preoccupi?
+[charslot(slot = "l", name = "avg_4104_coldst_1#6$1")]
+[name="Helena"]Se però non te ne vai adesso, non garantisco più niente.
+[charslot(slot = "l", focus = "n")]
+La padrona si volta, prende lo strofinaccio dalla mensola e si mette a pulire con cura il bancone.
+Tra le dita stringe ancora un altro coltello da tavola.
+[charslot]
+[charslot(slot = "left", name = "avg_npc_1044_1#1$1",focus="r")]
+[charslot(slot = "right", name = "avg_npc_1044_1#1$1",focus="r")]
+[name="Teppista prepotente"]Cazzo…
+[charslot(slot = "right", name = "avg_npc_1044_1#1$1",focus="l")]
+[name="Teppista rozzo"]Lascia perdere, dai, andiamocene. Avremo un sacco di occasioni per fargliela pagare.
+[dialog]
+[playsound(key="$rungeneral")]
+[charslot(slot = "r",posfrom = "0,0", posto = "200,0",afrom = 1, ato = 0,duration = 0.6)]
+[delay(time=0.3)]
+[charslot(slot = "l",posfrom = "0,0", posto = "350,0",afrom = 1, ato = 0,duration = 1)]
+[delay(time=1)]
+[CameraShake(duration=0.5, xstrength=20, ystrength=15, vibrato=10, randomness=90, fadeout=true, block=false)]
+[playsound(key="$d_avg_closedoorheavy",volume=0.6)]
+[delay(time=2)]
+[charslot]
+[charslot(slot = "r", name = "avg_npc_1035_1#1$1")]
+[charslot(slot = "l", name = "avg_4104_coldst_1#1$1",posfrom = "-100,0", posto = "0,0",duration = 0.7)]
+[delay(time=1.5)]
+[playsound(key="$d_avg_glassclink")]
+[charslot(slot = "l", name = "avg_4104_coldst_1#1$1",focus="l")]
+[name="Helena"]Ecco qua, adesso c'è tutto.
+[charslot(slot = "r", name = "avg_npc_1035_1#9$1",focus="r")]
+[multiline(name="Leone")]Grazie…
+[charslot(slot = "r", name = "avg_npc_1035_1#6$1",focus="r")]
+[CameraShake(duration=0.1, xstrength=15, ystrength=10, vibrato=15, randomness=90, fadeout=false, block=false)]
+[multiline(name="Leone",delay=0.01,end=true)]Ahia, scotta!
+[charslot(slot = "l", name = "avg_4104_coldst_1#1$1",focus="l")]
+[name="Helena"]Una sola visita, e ti scotti la lingua due volte. Solo tu ci puoi riuscire.
+[charslot(slot = "r", name = "avg_npc_1035_1#9$1",focus="r")]
+[name="Leone"]È tutto il giorno che non mi siedo a mangiare qualcosa, ho fretta. Comunque, Helena, non ti pare che di bastardi in paese ce ne siano sempre di più?
+[charslot(slot = "l", name = "avg_4104_coldst_1#4$1",focus="l")]
+[name="Helena"]Woodrow è fuori a cercare Miles, e avranno pensato che non c'è più nessuno in grado di tenerli a bada.
+[charslot(slot = "r", name = "avg_npc_1035_1#8$1",focus="r")]
+[name="Leone"]Hmph… Certo che pure Miles: se ne va dalla piattaforma a cercare combustibile senza dire niente a nessuno, sparisce, e tocca a Woodrow andarlo a cercare. Solo grane.
+[charslot(slot = "l", name = "avg_4104_coldst_1#2$1",focus="l")]
+[name="Helena"]Sulla piattaforma il combustibile scarseggia, che altro poteva fare? E poi, qualunque cosa abbia incontrato Miles, uomo o bestia, Woodrow in tre secondi la riduce a un colabrodo.
+[charslot(slot = "r", name = "avg_npc_1035_1#8$1",focus="r")]
+[name="Leone"]Ma se Woodrow arrivasse tardi—
+[charslot(slot = "l", name = "avg_4104_coldst_1#1$1",focus="l")]
+[name="Helena"]Basta, parla di meno e mangia i tuoi fagioli in umido, da bravo.
+[charslot(slot = "r", name = "avg_npc_1035_1#1$1",focus="r")]
+[name="Leone"]Sigh, è che sono preoccupato…
+[charslot(slot = "l", name = "avg_4104_coldst_1#10$1",focus="l")]
+[name="Helena"]Tieni, è l'ultimo pezzetto di burro. Basta a tapparti la bocca?
+[stopmusic(fadetime=2)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[delay(time=1)]
+[Background(image="bg_black",screenadapt="coverall")]
+[PlaySound(key="$d_avg_strangeclap")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[name="Voce femminile indolente"]Ragazzi, siete svegli?
+[name="Voce femminile indolente"]Nel bosco potrebbe esserci un'imboscata. L'avanguardia è già andata in ricognizione, e se ha bisogno di supporto armato noi non possiamo starcene seduti qui nel veicolo a girarci i pollici.
+[name="Voce femminile non più indolente"]Perciò, se non è troppo disturbo: su le chiappe, prendete l'equipaggiamento e copritevi bene. Uno, due e tre.
+[stopmusic(fadetime=2)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Background(image="24_g1_snowyforest",screenadapt="coverall")]
+[playsound(key="$d_avg_cardoorc")]
+[Blocker(a=0.8, r=1, g=1, b=1, fadetime=1, block=true)]
+[playMusic(intro="$m_dia_street_intro",key="$m_dia_street_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2.5, block=false)]
+[name="Voce femminile non più indolente"]Ahi, i miei occhi…
+[playsound(key="$transmission")]
+[name="Comunicazione"]Che succede?
+[dialog]
+[charslot(slot="m",name="avg_106_franka_1#9$1",duration=1)]
+[delay(time=2)]
+[name="Franka"]È il riverbero del sole sulla neve, mi abbaglia.
+[charslot(slot = "m", focus = "n")]
+[name="Comunicazione"]Mi pareva di averti ricordato le precauzioni per combattere in mezzo alla neve. Gli occhiali da sole?
+[charslot(slot="m",name="avg_106_franka_1#3$1")]
+[name="Franka"]Non sono previdente come te. Mi arrangerò con quello che ho sottomano.
+[name="Franka"]Insomma, com'è la situazione là davanti?
+[charslot(slot = "m", focus = "n")]
+[name="Comunicazione"]Porta pazienza, c'è qualche complicazione. Qui la neve è troppo alta e i nemici ci si nascondono dentro: non è facile trovarli, e ci vorrà un po' per segnare le posizioni esatte.
+[charslot(slot="m",name="avg_106_franka_1#10$1")]
+[name="Franka"]Sigh. Prima di partire si parlava solo di riparare un reattore, e adesso ci tocca pure ripulire la zona dai predoni… Facciamo conto che sia una buona azione per la piattaforma.
+[charslot(slot="m",name="avg_106_franka_1#3$1")]
+[name="Franka"]Voi che ne dite, ragazzi?
+[dialog]
+[charslot]
+[charslot(slot="l",name="avg_npc_1045_1#1$1",duration=0.5)]
+[charslot(slot="r",name="avg_npc_1045_1#1$1",duration=0.5)]
+[delay(time=1)]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Operatore di Blacksteel"]Siamo pronti.
+[charslot]
+[charslot(slot="m",name="avg_106_franka_1#7$1")]
+[name="Franka"]I miei uomini non vedono l'ora di andare all'assalto, caposquadra. Riusciamo a metterci in contatto con le autorità di Davistown?
+[charslot(slot = "m", focus = "n")]
+[name="Comunicazione"]Hanno risposto che manderanno qualcuno ad accoglierci all'ingresso della piattaforma. Quanto al supporto in combattimento qua fuori, però, sono dolenti ma non possono aiutarci.
+[charslot(slot="m",name="avg_106_franka_1#3$1")]
+[name="Franka"]Wow, che gentili. E io che avevo tanta paura di perdermi in paese.
+[charslot(slot = "m", focus = "n")]
+[name="Comunicazione"]Davistown è solo una piattaforma mineraria sull'orlo della bancarotta. Non possiamo pretendere molto di più.
+[name="Comunicazione"]All'inizio dell'anno hanno segnalato al governo dello stato una fuga di combustibile dovuta all'esplosione del reattore, ma nessuno ha trovato il tempo di occuparsene.
+[name="Comunicazione"]Se la sono cavata bene da soli e hanno evitato una contaminazione su larga scala, ma i danni al reattore sono difficili da riparare, e lì non c'è nessuno in grado di farlo.
+[charslot(slot="m",name="avg_106_franka_1#9$1")]
+[name="Franka"]Aspetta: è successo a inizio anno, e ci chiamano solo adesso che sta per finire?
+[charslot(slot = "m", focus = "n")]
+[name="Comunicazione"]Un posto piccolo ha sempre le casse vuote. Finché una cosa si può rimandare, non ci spendono un soldo.
+[name="Comunicazione"]All'inizio il reattore riusciva ancora a far muovere la piattaforma, bene o male. Qualche mese fa si è bloccato del tutto, e adesso temo che non riesca a garantire nemmeno il riscaldamento, il minimo indispensabile.
+[charslot(slot="m",name="avg_106_franka_1#5$1")]
+[name="Franka"]Adesso siamo a quattordici sotto zero…
+[charslot(slot = "m", focus = "n")]
+[name="Comunicazione"]E di notte scende ancora.
+[charslot(slot="m",name="avg_106_franka_1#9$1")]
+[name="Franka"]Ma una buona notizia, no?
+[charslot(slot = "m", focus = "n")]
+[name="Comunicazione"]Secondo la mappa, Davistown è proprio qui davanti. Appena usciti da quel bosco la vedrai.
+[charslot(slot="m",name="avg_106_franka_1#3$1")]
+[name="Franka"]Me ne dai un'altra?
+[charslot(slot = "m", focus = "n")]
+[name="Comunicazione"]…Capita a proposito: abbiamo localizzato tutti i bersagli. Potete procedere.
+[stopmusic(fadetime=2)]
+[charslot(slot="m",name="avg_106_franka_1#7$1")]
+[name="Franka"]Così mi piace.
+[charslot(slot="m",name="avg_106_franka_1#10$1")]
+[dialog]
+[Blocker(a=0.3, r=0.6, g=0, b=0.2, fadetime=0.05, block=true)]
+[playsound(key="$d_avg_drawfiresword")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=false)]
+[delay(time=1.3)]
+[charslot(slot="m",name="avg_106_franka_1#3$1")]
+[name="Franka"]Un'ultima domanda prima di attaccare: Jessica e Laura? Dove le hai mandate?
+[charslot(slot = "m", focus = "n")]
+[name="Comunicazione"]All'accampamento nemico. Tengono prigioniero uno del posto. A fare la guardia sono in pochi, quindi non era il caso di mandare troppa gente a liberarlo.
+[charslot(slot="m",name="avg_106_franka_1#1$1")]
+[name="Franka"]Va bene, ricevuto. Cercherò di chiudere in fretta.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[delay(time=1)]
+[Background(image="bg_iceforest_2",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[playMusic(intro="$mist_intro",key="$mist_loop", volume=0.6)]
+[delay(time=1)]
+[charslot(slot = "left", name = "avg_npc_1044_1#1$1",duration = 0.5)]
+[charslot(slot = "right", name = "avg_npc_1044_1#1$1",duration = 0.5)]
+[delay(time=1)]
+[charslot(slot = "l", focus = "l")]
+[name="Bandito delle nevi crudele"]Ehi, vecchio, è un'ora che stai lì appeso. Non hai sete? Vuoi un po' d'acqua?
+[dialog]
+[charslot]
+[charslot(slot="m",name="avg_npc_1038_1#7$1",duration=1)]
+[delay(time=2)]
+[name="Miles"]…
+[charslot]
+[charslot(slot = "left", name = "avg_npc_1044_1#1$1",focus = "l")]
+[charslot(slot = "right", name = "avg_npc_1044_1#1$1",focus = "l")]
+[name="Bandito delle nevi crudele"]Non dici niente? Allora vuol dire di sì.
+[dialog]
+[charslot(slot = "l",posfrom = "0,0", posto = "0,-60",duration = 0.5)]
+[delay(time=0.6)]
+[charslot(slot = "l",posfrom = "0,-60", posto = "0,0",duration = 0.3)]
+[CameraShake(duration=0.3, xstrength=10, ystrength=10, vibrato=10, randomness=90, fadeout=true, block=false)]
+[charslot(slot = "right", name = "avg_npc_1044_1#1$1",focus = "l")]
+[name="Bandito delle nevi crudele"](Raccoglie da terra una manciata di neve)
+[charslot(slot = "right", name = "avg_npc_1044_1#1$1",focus = "l")]
+[name="Bandito delle nevi crudele"]Dai, che ti faccio bere a sazietà. Non c'è bisogno che mi ringrazi!
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, afrom=1, rfrom=1, gfrom=1, bfrom=1, fadetime=0.3, block=false)]
+[charslot(slot = "left",action="zoom", poszoom = "0.5,0.5", scale=1.05,duration = 0.3)]
+[charslot(duration=0.3)]
+[delay(time=0.31)]
+[charslot(slot="m",name="avg_npc_1038_1#7$1")]
+[PlaySound(key="$fightgeneral",volume=0.6)]
+[CameraShake(duration=0.5, xstrength=18, ystrength=16, vibrato=20, randomness=90, fadeout=true, block=false)]
+[delay(time=0.4)]
+[name="Miles"]Bleah… coff coff…
+[name="Miles"]Lasciami andare, ti prego, non ho niente addosso… Coff, coff!
+[charslot]
+[charslot(slot = "left", name = "avg_npc_1044_1#1$1",focus = "l")]
+[charslot(slot = "right", name = "avg_npc_1044_1#1$1",focus = "l")]
+[name="Bandito delle nevi crudele"]Ma che dici? In mezzo a tutta questa neve ci si annoia da morire. Finalmente incontriamo te, e possiamo divertirci un po'.
+[charslot(slot = "left", name = "avg_npc_1044_1#1$1",focus = "r")]
+[charslot(slot = "right", name = "avg_npc_1044_1#1$1",focus = "r")]
+[name="Bandito delle nevi indifferente"]Smettila di fare il cretino e sbrigati a farlo fuori. Vorrei starmene un po' in pace.
+[charslot(slot = "left", name = "avg_npc_1044_1#1$1",focus = "l")]
+[charslot(slot = "right", name = "avg_npc_1044_1#1$1",focus = "l")]
+[name="Bandito delle nevi crudele"]Eh, che ci vuoi fare, vecchio: stai disturbando il mio amico. D'ora in poi non voglio più sentire un fiato—
+[dialog]
+[charslot]
+[CameraShake(duration=0.3, xstrength=18, ystrength=16, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$fightgeneral",volume=0.6,channel="b")]
+[delay(time=0.6)]
+[CameraShake(duration=0.2, xstrength=28, ystrength=26, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$fightgeneral",delay=,volume=0.6)]
+[delay(time=0.21)]
+[CameraShake(duration=0.3, xstrength=28, ystrength=26, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_avg_punch",channel="a")]
+[delay(time=1)]
+[charslot(slot="m",name="avg_npc_1038_1#2$1")]
+[name="Miles"]Ngh…!
+[charslot]
+[charslot(slot = "left", name = "avg_npc_1044_1#1$1",focus = "r")]
+[charslot(slot = "right", name = "avg_npc_1044_1#1$1",focus = "r")]
+[name="Bandito delle nevi indifferente"]…Che fenomeno.
+[charslot(slot = "left", name = "avg_npc_1044_1#1$1",focus = "l")]
+[name="Bandito delle nevi crudele"]Tutti gli altri sono a tendere l'imboscata a quel convoglio, e a noi quattro gatti tocca fare la guardia all'accampamento.
+[name="Bandito delle nevi crudele"]Poi tornano con gli zaini pieni e ci buttano gli scarti per tenerci buoni. E tu riesci a startene lì tranquillo?
+[charslot(slot = "right", name = "avg_npc_1044_1#1$1",focus = "r")]
+[name="Bandito delle nevi indifferente"]Tsk… Se tu non ne hai voglia, allora faccio io.
+[charslot]
+[charslot(slot="m",name="avg_npc_1038_1#6$1")]
+[name="Miles"]C-che cosa vuoi fare?!
+[dialog]
+[charslot(slot = "m", name = "avg_npc_1044_1#1$1")]
+[charslot(slot = "m",action="zoom", poszoom = "0.5,0.51", scale=1.05,duration = 1)]
+[delay(time=1)]
+[name="Bandito delle nevi indifferente"]Zitto. Metto fine alle tue pene.
+[charslot]
+[CameraShake(duration=0.5, xstrength=28, ystrength=26, vibrato=30, randomness=90, fadeout=true, block=false)]
+[charslot(slot="m",name="avg_npc_1038_1#7$1")]
+[name="Miles"]No!!
+[dialog]
+[charslot]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Background(image="bg_black",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Effect(name="$e_slash_01_s",x = 250,y=0,rox=265,roy=78,roz=0,layer = 1)]
+[charslot(slot="m",name="avg_4105_almond_1#1$1",posfrom = "-400,-30", posto = "-200,0",duration=0.3,bstart=0.1,bend=0.7)]
+[PlaySound(key="$d_avg_hookropehit")]
+[delay(time=0.3)]
+[charslot(slot = "m",posfrom = "-200,0", posto = "-400,-30",afrom = 1, ato = 0,duration = 0.5)]
+[delay(time=0.5)]
+[charslot]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Background(image="bg_iceforest_2",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Effect(name="$e_fist_hit_01",layer = 1,x=50,xTo=100,movetime=0.3)]
+[CameraShake(duration=0.3, xstrength=28, ystrength=16, vibrato=30, randomness=90, fadeout=true, block=false)]
+[charslot(slot = "m", name = "avg_npc_1044_1#1$1",duration=0.2)]
+[charslot(slot = "m",posfrom = "0,0", posto = "150,0",duration = 0.3)]
+[delay(time=0.5)]
+[CameraShake(duration=0.5, xstrength=18, ystrength=16, vibrato=20, randomness=90, fadeout=true, block=false)]
+[charslot(slot = "m",posfrom = "150,0", posto = "150,-50",duration = 0.5)]
+[PlaySound(key="$bodyfalldown1")]
+[charslot(duration=0.5)]
+[name="Bandito delle nevi indifferente"]Hgh—
+[dialog]
+[delay(time=0.6)]
+[charslot]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[charslot(slot = "m", name = "avg_npc_1044_1#1$1")]
+[name="Bandito delle nevi crudele"]Chi è là?!
+[dialog]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.3, block=false)]
+[CameraShake(duration=0.3, xstrength=18, ystrength=16, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_avg_hookropehit")]
+[delay(time=0.3)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.3, block=true)]
+[charslot(slot = "m",posfrom = "0,0", posto = "0,-50",afrom = 1, ato = 0,duration = 0.5)]
+[delay(time=0.3)]
+[PlaySound(key="$bodyfalldown1")]
+[CameraShake(duration=0.3, xstrength=18, ystrength=16, vibrato=30, randomness=90, fadeout=true, block=false)]
+[delay(time=1.5)]
+[charslot]
+[charslot(slot="m",name="avg_npc_1038_1#7$1",duration=0.5)]
+[delay(time=1)]
+[name="Miles"]Tu… tu chi sei?
+[dialog]
+[charslot]
+[delay(time=1)]
+[charslot(slot="m",name="avg_4105_almond_1#5$1",duration=1)]
+[delay(time=1)]
+[name="Operatore di Blacksteel"]Shh! Non faccia rumore!
+[name="Operatore di Blacksteel"]Adesso le sciolgo le corde. Mi stia dietro per tutta la strada e mantenga la calma. Ce la fa?
+[charslot(slot="m",name="avg_npc_1038_1#1$1")]
+[name="Miles"]Mh.
+[dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[PlaySound(key="$d_gen_transmissionget")]
+[charslot(slot="m",name="avg_4105_almond_1#2$1",duration=0.5)]
+[delay(time=1)]
+[name="Operatore di Blacksteel"]Qui Laura. L'ostaggio è in salvo. Lì da te come va?
+[charslot(slot = "m", focus = "n")]
+[name="Jessica"]Ho sistemato tutto, è solo che io…
+[charslot(slot="m",name="avg_4105_almond_1#7$1")]
+[name="Laura"]Jessica, sei ferita?
+[charslot(slot = "m", focus = "n")]
+[name="Jessica"]N-no, non è… è che il mio comunicatore si è ro… bzzt… Posso sistemarlo da sola, non c'è problema…
+[name="Jessica"]Bzzt… grazie.
+[charslot(slot="m",name="avg_4105_almond_1#11$1")]
+[name="Laura"]Jessica, non c'è bisogno che mi ringrazi.
+[charslot(slot = "m", focus = "n")]
+[name="Jessica"]Bzzt… mh.
+[charslot(slot="m",name="avg_4105_almond_1#1$1")]
+[name="Laura"]Allora io comincio a portare l'ostaggio al punto di raccolta. Ci vediamo tra poco.
+[charslot(slot = "m", focus = "n")]
+[name="Jessica"]Bzzt… a tra poco.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="bg_iceforest_2",screenadapt="coverall")]
+[PlaySound(key="$d_avg_bulletshotair")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[CameraShake(duration=0.5, xstrength=28, ystrength=20, vibrato=30, randomness=90, fadeout=true, block=false)]
+[charslot(slot = "m", name = "avg_npc_1044_1#1$1")]
+[name="Malvivente delle nevi irriducibile"]Ti porto all'inferno con me!
+[charslot(slot = "m", name = "avg_106_franka_1#3$1")]
+[name="Franka"]Attacchi frontalmente, eh? Bello mio, il coraggio non ti manca.
+[dialog]
+[Blocker(a=1, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[CameraShake(duration=0.3, xstrength=28, ystrength=20, vibrato=30, randomness=90, fadeout=true, block=false)]
+[charslot(slot = "m", name = "avg_106_franka_1#8$1")]
+[charslot(slot = "m",action="zoom", poszoom = "0.53,0.53", scale=1.05,duration = 0.3)]
+[PlaySound(key="$d_avg_spear")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.2, block=false)]
+[charslot(duration=0.5)]
+[delay(time=1)]
+[charslot(slot = "m", name = "avg_npc_1044_1#1$1")]
+[name="Malvivente delle nevi irriducibile"]Hgh—!
+[dialog]
+[charslot(slot = "m",posfrom = "0,0", posto = "0,-50",afrom = 1, ato = 0,duration = 0.5)]
+[delay(time=0.3)]
+[CameraShake(duration=0.3, xstrength=18, ystrength=16, vibrato=15, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$bodyfalldown1")]
+[charslot]
+[delay(time=1)]
+[charslot]
+[charslot(slot = "m", name = "avg_106_franka_1#1$1")]
+[name="Franka"]E questo era l'ultimo.
+[dialog]
+[PlaySound(key="$d_avg_exsheath")]
+[delay(time=1)]
+[PlaySound(key="$d_gen_transmissionget")]
+[delay(time=0.5)]
+[charslot(slot = "m", name = "avg_106_franka_1#3$1")]
+[name="Franka"]Caposquadra, a rapporto: tutti i bersagli eliminati.
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[name="Comunicazione"]Bene. Anche noi stiamo ripiegando, dovremmo raggiungerti tra qualche minuto. Continuate ad aspettare Jessica e Laura—
+[dialog]
+[PlaySound(key="$d_avg_gunsingle",volume=0.3)]
+[delay(time=0.5)]
+[PlaySound(key="$transmission")]
+[delay(time=1)]
+[charslot(slot = "m", name = "avg_106_franka_1#5$1")]
+[name="Franka"]Ehi? Ehi?! Che succede lì da te?!
+[stopmusic(fadetime=2)]
+[dialog]
+[charslot]
+[delay(time=1)]
+[playsound(key="$d_avg_snowbootwalk")]
+[charslot(slot="m",name="avg_107_liskam_1#1$1",duration=1)]
+[delay(time=1.5)]
+[name="Liskarm"]A questa distanza, direi che il comunicatore non ci serve più.
+[charslot(slot = "m", name = "avg_106_franka_1#9$1")]
+[name="Franka"]Dovevi proprio farmi uno scherzo del genere?
+[charslot(slot="m",name="avg_107_liskam_1#2$1")]
+[name="Liskarm"]Qualcuno mi ha detto che ogni tanto prendere in giro gli altri aiuta a sciogliere la tensione dopo un combattimento.
+[charslot(slot = "m", name = "avg_106_franka_1#4$1")]
+[name="Franka"]…Stai prendendo delle brutte abitudini.
+[charslot(slot="m",name="avg_107_liskam_1#1$1")]
+[name="Liskarm"]È lei che è una brava insegnante.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[delay(time=1)]
+[Background(image="bg_iceforest_1",screenadapt="coverall")]
+[playMusic(intro="$darkness01_intro",key="$darkness01_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[charslot(slot = "m", name = "avg_106_franka_1#1$1",duration=0.5)]
+[delay(time=1)]
+[name="Franka"]Certo che qui il tempo cambia in un attimo… Fino a un momento fa era bello, e adesso si è alzata la nebbia.
+[charslot(slot="m",name="avg_107_liskam_1#1$1")]
+[name="Liskarm"]Signor Miles, le altre ferite gliele abbiamo medicate tutte. L'ematoma all'addome non sembra grave, ma quando rientra le consiglio comunque di farsi vedere in ospedale.
+[charslot(slot="m",name="avg_npc_1038_1#6$1")]
+[name="Miles"]Ospedale…? Davistown non ce l'ha più da un pezzo, un ospedale.
+[charslot(slot = "m", name = "avg_106_franka_1#1$1")]
+[name="Franka"]Ehm… Guarda caso, anche noi siamo dirette a Davistown. Già che ci siamo la riportiamo a casa.
+[charslot(slot="m",name="avg_npc_1038_1#6$1")]
+[name="Miles"]E cosa ci andate a fare, a Davistown?
+[charslot(slot="m",name="avg_107_liskam_1#1$1")]
+[name="Liskarm"]Stia tranquillo, signor Miles. La nostra missione è proprio aiutare la piattaforma a rimettersi in moto.
+[name="Liskarm"]Abbiamo portato un po' di provviste e di combustibile: dovrebbero permettere agli abitanti di tirare avanti finché non avremo riparato il reattore.
+[charslot(slot="m",name="avg_npc_1038_1#1$1")]
+[name="Miles"]Ma… un tecnico ce l'avete?
+[charslot(slot="m",name="avg_npc_1038_1#3$1")]
+[name="Miles"]Il reattore è agli sgoccioli da un pezzo. Senza un tecnico, quando si spegnerà del tutto, la gente della piattaforma non sopravvivrà a questo freddo assassino…
+[charslot(slot="m",name="avg_4105_almond_1#11$1")]
+[name="Laura"]Tranquillo, signor Miles: la capotecnica della squadra sono io. Mi chiami pure Laura. Piacere di conoscerla.
+[charslot(slot="m",name="avg_npc_1038_1#1$1")]
+[name="Miles"]…Fuochista di Davistown. Miles.
+[name="Miles"]Grazie… grazie…
+[charslot(slot = "m", name = "avg_106_franka_1#1$1")]
+[name="Franka"]Signor Miles, perché ha lasciato la piattaforma? Qui intorno è molto pericoloso.
+[charslot(slot="m",name="avg_npc_1038_1#1$1")]
+[name="Miles"]Sulla piattaforma non si trova quasi più combustibile, e sono uscito a tentare la fortuna… Visto che siete qui per riparare il reattore, non potremmo partire il prima possibile?
+[charslot(slot="m",name="avg_4105_almond_1#10$1")]
+[name="Laura"]Un attimo, sento dov'è Jessica.
+[dialog]
+[playsound(key="$d_gen_transmissionget")]
+[delay(time=1.5)]
+[charslot(slot="m",name="avg_4105_almond_1#11$1")]
+[name="Laura"]Pronto, Jessica? Qui Laura. Hai finito?
+[charslot(slot = "m", focus = "n")]
+[name="Jessica"]Bzzt… Ho sistemato tutt— bzzt…
+[charslot(slot="m",name="avg_4105_almond_1#11$1")]
+[name="Laura"]Allora sbrigati a raggiungerci—
+[dialog]
+[playsound(key="$transmission")]
+[delay(time=1)]
+[charslot(slot="m",name="avg_4105_almond_1#5$1")]
+[name="Laura"]Pronto? Jessica?
+[charslot(slot="m",name="avg_4105_almond_1#6$1")]
+[name="Laura"]Jessica??
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="bg_iceforest_2",screenadapt="coverall")]
+[playsound(key="$d_avg_snowstormflp", loop=true, channel="bgs",volume=0.3)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[charslot(slot="m",name="avg_1034_jesca2_1#1$1",duration=1)]
+[delay(time=1.5)]
+[name="Jessica"]Laura, dove siete? Arrivo subito—
+[dialog]
+[playsound(key="$transmission")]
+[delay(time=1)]
+[charslot(slot="m",name="avg_1034_jesca2_1#10$1")]
+[name="Jessica"]Laura? Pronto? Pronto??
+[charslot(slot="m",name="avg_1034_jesca2_1#16$1")]
+[name="Jessica"]Ma proprio adesso doveva rompersi il comunicatore…
+[name="Jessica"]Vediamo le coordinate… E l'accampamento?
+[charslot(slot="m",name="avg_1034_jesca2_1#14$1")]
+[name="Jessica"]Possibile che qui intorno non ci sia nemmeno un punto di riferimento…? Ma adesso dove sono? Non mi sarò mica persa…
+[charslot(slot="m",name="avg_1034_jesca2_1#11$1")]
+[name="Jessica"]Calma, calma… Sei nei dintorni di Davistown, la piattaforma non è lontana…
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[SoundVolume(volume=0.7, fadetime=1,channel="a")]
+[PlaySound(key="$d_avg_wind")]
+[delay(time=2)]
+[charslot(slot="m",name="avg_1034_jesca2_1#9$1")]
+[name="Jessica"]Ma così… Non mi resta che aspettare che il vento si calmi.
+[SoundVolume(volume=1, fadetime=1,channel="a")]
+[name="Jessica"]Sigh… che freddo.
+[charslot(slot = "m", focus = "n")]
+Con un sospiro, Jessica si infila le mani in tasca.
+Le sue dita sfiorano il sacchetto di velluto e, dentro, il piccolo oggetto duro che contiene.
+Tira fuori il sacchetto e ne rovescia il contenuto sul palmo.
+[MusicVolume(volume=0.3, fadetime=2)]
+[Dialog]
+[StopSound(channel="bgs", fadetime=2)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[CameraEffect(effect="Grayscale", fadetime=0, keep=true, initamount=0, amount=0.7, block=true)]
+[Background(image="42_g9_modernoffice",screenadapt="coverall")]
+[playsound(key="$d_avg_glassdooropen")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot(slot="m",name="avg_1034_jesca2_1#1$1",duration=0.5)]
+[delay(time=0.5)]
+[name="Jessica"]A rapporto.
+[dialog]
+[charslot]
+[charslot(slot="m",name="avg_npc_1036_1#1$1",duration=1)]
+[delay(time=2)]
+[name="“Clip” Cliff"]Come mai sei tu?
+[charslot(slot="m",name="avg_1034_jesca2_1#1$1")]
+[name="Jessica"]La caposquadra Liskarm è incappata in una bufera durante il rientro e per ora non può tornare alla nave madre. Sono venuta a fare rapporto al posto suo.
+[charslot(slot="m",name="avg_npc_1036_1#1$1")]
+[name="“Clip” Cliff"]E l'avviso della missione a Davistown l'hai ricevuto?
+[charslot(slot="m",name="avg_1034_jesca2_1#1$1")]
+[name="Jessica"]Sì.
+[charslot(slot="m",name="avg_npc_1036_1#1$1")]
+[name="“Clip” Cliff"]Il contenuto? L'hai letto?
+[charslot(slot="m",name="avg_1034_jesca2_1#1$1")]
+[name="Jessica"]Andremo a Davistown, una piattaforma mineraria su cui è cresciuta una piccola zona residenziale.
+[name="Jessica"]A causa dell'esplosione del reattore, al momento la piattaforma è arenata nelle foreste della Columbia orientale. L'obiettivo della missione è riparare il reattore e rimetterla in marcia.
+[charslot(slot="m",name="avg_npc_1036_1#8$1")]
+[name="“Clip” Cliff"]Molto bene. Se non ricordo male, i documenti sono stati distribuiti solo oggi. E dei passi successivi che mi dici?
+[charslot(slot="m",name="avg_1034_jesca2_1#14$1")]
+[name="Jessica"]Gli ordini di missione si fermano qui.
+[charslot(slot="m",name="avg_npc_1036_1#7$1")]
+[name="“Clip” Cliff"]Come non detto… Tanto vale che te lo dica. Una volta tornata sulla sua rotta, Davistown troverà ad aspettarla Fort Barron, che la rimorchierà fino a una città mobile vicina per l'accorpamento e il recupero.
+[charslot(slot="m",name="avg_1034_jesca2_1#16$1")]
+[name="Jessica"]Perché mi sta dicendo queste cose?
+[charslot(slot="m",name="avg_npc_1036_1#1$1")]
+[name="“Clip” Cliff"]Jessica, da quando sei tornata da Victoria, sul lavoro non hai più l'entusiasmo di prima.
+[charslot(slot="m",name="avg_1034_jesca2_1#10$1")]
+[name="Jessica"]…Signor Cliff, non capisco perché mi dia un giudizio simile.
+[name="Jessica"]Sto facendo del mio meglio in tutte le missioni che mi vengono assegnate, e gli obiettivi di mia competenza… li ho raggiunti tutti.
+[charslot(slot="m",name="avg_npc_1036_1#1$1")]
+[name="“Clip” Cliff"]Giusto il mese scorso hai provato a rifiutarti di evacuare una zona contaminata dalla polvere di Originium.
+[charslot(slot="m",name="avg_1034_jesca2_1#10$1")]
+[name="Jessica"]Lì vicino c'era qualcuno che aveva bisogno di aiuto…
+[charslot(slot="m",name="avg_npc_1036_1#2$1")]
+[name="“Clip” Cliff"]Sei mesi fa, durante un'incursione, hai trasgredito agli ordini di un superiore e ti sei ostinata a prendere una strada lontana dalle zone abitate. Per poco non hai trascinato l'intera squadra in uno scontro inutile.
+[charslot(slot="m",name="avg_1034_jesca2_1#9$1")]
+[name="Jessica"]Il piano originale avrebbe fatto molto male alla gente del posto… Io… io…
+[charslot(slot="m",name="avg_npc_1036_1#1$1")]
+[name="“Clip” Cliff"]E un anno fa, appena rientrata a Fort Barron da Victoria, hai fatto irruzione nella sala di comando. Se non fossi stata disarmata, avrei pensato a un ammutinamento.
+[charslot(slot="m",name="avg_1034_jesca2_1#14$1")]
+[name="Jessica"]M-mi dispiace, signor Cliff… In quel momento non sono riuscita a controllarmi… Ma erano centinaia di civili di Victoria…
+[charslot(slot="m",name="avg_npc_1036_1#6$1")]
+[name="“Clip” Cliff"]Non è che non capisca la tua rabbia. Ma ci hai pensato? Se non ci fossimo ritirati il più in fretta possibile, e un qualche granduca avesse scoperto i movimenti della Blacksteel Worldwide, “radicata in Columbia”…
+[name="“Clip” Cliff"]Quello che sarebbe successo dopo, tra due nazioni, si chiama “attrito”, si chiama “conflitto”. Ma quando cade sulla testa della gente comune si chiama “disastro”, si chiama “ecatombe”.
+[charslot(slot="m",name="avg_1034_jesca2_1#1$1")]
+[name="Jessica"]Quello che dice è giusto, ma non capisco… Cosa c'entra con la missione che stiamo per svolgere?
+[charslot(slot="m",name="avg_npc_1036_1#6$1")]
+[name="“Clip” Cliff"]Ti sto solo avvertendo: non commettere lo stesso errore che hai commesso in Victoria.
+[charslot(slot="m",name="avg_1034_jesca2_1#14$1")]
+[name="Jessica"]Lo stesso errore… Cosa vuole dire?
+[charslot(slot="m",name="avg_npc_1036_1#7$1")]
+[name="“Clip” Cliff"]…
+[dialog]
+[playsound(key="$d_avg_open_box")]
+[delay(time=1.5)]
+[charslot(slot="m",name="avg_npc_1036_1#1$1")]
+[name="“Clip” Cliff"]Già che ci sei, prendi questo sacchetto e consegna quello che c'è dentro a un uomo di Davistown che si chiama Woodrow Bianchi.
+[charslot(slot="m",name="avg_1034_jesca2_1#1$1")]
+[name="Jessica"]Ha qualche informazione più precisa su questo signore? Che aspetto ha, di che razza è—
+[charslot(slot="m",name="avg_npc_1036_1#1$1")]
+[name="“Clip” Cliff"]Non serve. Quando sarai lì lo riconoscerai a colpo d'occhio.
+[charslot(slot="m",name="avg_1034_jesca2_1#10$1")]
+[name="Jessica"]…Signor Cliff, continuo a non capire. Si tratta solo di riparare un reattore, perché allora…
+[charslot(slot="m",name="avg_npc_1036_1#1$1")]
+[name="“Clip” Cliff"]Ti ricordo una cosa, Jessica: sei una mercenaria. Le tue missioni sono solo affari, non un dovere.
+[name="“Clip” Cliff"]Vai.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[CameraEffect(effect="Grayscale", fadetime=0, amount=0, block=true)]
+[charslot(slot="m",name="avg_1034_jesca2_1#1$1",focus="n")]
+[Background(image="bg_iceforest_2",screenadapt="coverall")]
+[MusicVolume(volume=0.6, fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[PlaySound(key="$d_avg_onebulletland")]
+Jessica prende tra due dita il proiettile uscito dal sacchetto e lo osserva attentamente in controluce.
+[charslot(slot="m",name="avg_1034_jesca2_1#1$1")]
+[name="Jessica"]Cartuccia flangiata, calibro .44… E sul fondello c'è inciso un motivo.
+[charslot(slot="m",name="avg_1034_jesca2_1#16$1")]
+[name="Jessica"]Niente da fare… È troppo consumato, non si vede niente.
+[name="Jessica"]Un proiettile dei Sankta… A vederlo non è tanto diverso dai proiettili incisi della Blacksteel…
+[charslot(slot = "m", focus = "n")]
+Il bossolo è chiazzato di ruggine e il rame della superficie si è scurito: persino sotto una luce forte non manda quasi nessun riflesso.
+Jessica sospira e rimette il proiettile nel sacchetto.
+[charslot(slot="m",name="avg_1034_jesca2_1#14$1")]
+[name="Jessica"]“Commettere lo stesso errore di Victoria”…?
+[charslot(slot="m",name="avg_1034_jesca2_1#9$1")]
+[name="Jessica"]Ma che cosa succede a Davistown?
+[charslot(duration=0.5)]
+[stopmusic(fadetime=2)]
+All'improvviso, oltre alla bufera, sente un altro rumore.
+[dialog]
+[playsound(key="$d_avg_gunload")]
+[delay(time=1.5)]
+[name="？？？"]Non ti muovere, ragazzina.
+[name="？？？"]Non ci tieni a beccarti una pallottola, vero?
+[Dialog]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=3, block=true)]
+[Image]
+[charslot]
+[Image]

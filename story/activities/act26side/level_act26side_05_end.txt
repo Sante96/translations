@@ -1,0 +1,485 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[stopmusic]
+[Dialog]
+[Background(image="bg_black",screenadapt="coverall")]
+[Delay(time=1)]
+[playMusic(intro="$loneliness_intro", key="$loneliness_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[Subtitle(text="Quando ero a Laterano, pregavo di rado.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Naturalmente, non significa che a quel tempo la mia fede avesse qualche macchia, né che fossi più superbo o più pigro di adesso. E non potrei nemmeno dimostrare di essere, oggi, più devoto, più umile o più zelante.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="È solo che, quando ero ancora a Laterano, l'ambiente in cui vivevo mi portava a ritenere superflue molte cose.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="A Laterano, tutto ciò che la gente cerca è già lì. La benedizione della Città Santa è lì.", x=300, y=370, alignment="center", size=24, delay=0.04, width=720)]
+[Subtitle(text="È ovunque, è in ogni cosa.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Noi Sankta lo sappiamo bene.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[subtitle]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Image(image="39_i13",screenadapt="coverall",fadetime=0,block=true)]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[Delay(time=1)]
+“Signore, ti chiedo perdono…”
+“Avevo fatto un voto: trattare con benevolenza chiunque chiedesse aiuto, chiunque fosse, senza distinzioni, e fare per lui tutto ciò che era in mio potere.”
+“Ma sono venuto meno alla mia parola.”
+“Non so più rispondere a chi implora di essere salvato, non posso lasciarlo restare: le nostre scorte non bastano, non possiamo permettercelo.”
+“Tra un gruppo di persone e un altro, devo scegliere…”
+“…Scegliere. Sì, ho già scelto più di una volta…”
+“Ma scegliere è sbagliato. E ormai non riesco più a sopportare altri errori.”
+“Non posso più voltare le spalle alla mia fede, sacrificare qualcuno per salvare altri, abbandonare i pochi per il bene dei molti!”
+“Laterano… Patria che non rivedo da tanto tempo…”
+“Perché soltanto Laterano dev'essere il paradiso?”
+“Se per arrivare a ciò in cui credo devo prima tradire la guida sospesa alta nella mia mente; se soltanto una fede straniera può davvero abbattere gli ostacoli…”
+“…Tra non molto, ogni cosa avrà la sua risposta.”
+“Se tu, nostro Signore, esisti davvero, allora ti prego: perdona i miei peccati…”
+[stopmusic(fadetime=1)]
+[Dialog]
+[PlaySound(key="$d_avg_cloakmovement", volume=0.7)]
+[Delay(time=2)]
+“—!”
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[image]
+[charslot]
+[Delay(time=0.5)]
+[Background(image="39_g12_anbandonspace", screenadapt="coverall", block=true)]
+[charslot(slot="m",name="avg_npc_923_1#6$1")]
+[Delay(time=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[charslot(slot="m",name="avg_npc_923_1#6$1",focus="m")]
+[name="Vescovo del monastero"]Chi va là?!
+[Dialog]
+[PlaySound(key="$d_avg_footstep_stonestep",volume=0.6,channel="step1",loop=false)]
+[stopsound(channel="step1",fadetime=1.5)]
+[charslot(slot="m",name="avg_npc_923_1#6$1",posfrom="0,0",posto="150,0",afrom=1,ato=1,duration=1.5)]
+[Delay(time=2)]
+[name="Vescovo del monastero"]…
+[Dialog]
+[PlaySound(key="$d_avg_walkfast",volume=0.4,channel="step2",loop=false)]
+[stopsound(channel="step2",fadetime=1)]
+[charslot(slot="m",name="avg_npc_923_1#6$1",posfrom="150,0",posto="-150,0",afrom=1,ato=1,duration=1)]
+[Delay(time=1.1)]
+[PlaySound(key="$d_avg_clothmovementsp",volume=1)]
+[CameraShake(duration=0.8, xstrength=12, ystrength=15, vibrato=30, randomness=90, fadeout=true, block=false)]
+[charslot(slot="m",name="avg_npc_923_1#6$1",posfrom="-150,0",posto="60,0",afrom=1,ato=1,duration=0.6)]
+[Delay(time=0.3)]
+[PlaySound(key="$d_avg_runstop", volume=1)]
+[charslot(slot="l",name="avg_npc_372_1#1$1",bstart=0.2,bend=0.7,posfrom="-60,0",posto="0,0",duration=0.5)]
+[Delay(time=1)]
+[charslot(slot="l",name="avg_npc_372_1#1$1",bstart=0.2,bend=0.7,focus="l")]
+[name="？？？"]Ehi, calma, niente violenza. Parliamone con le buone.
+[name="？？？"]È un bel pezzo che la cerco, signor vescovo.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="bg_snowconutryinside", screenadapt="coverall", block=true)]
+[delay(time=1)]
+[playMusic(intro="$darkness02_intro", key="$darkness02_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=0.5)]
+[charslot(slot="l",name="avg_1032_excu2_1#1$1",duration=0.5)]
+[charslot(slot="r",name="avg_npc_926_1#1$1",duration=0.5)]
+[delay(time=1)]
+[charslot(slot="r",name="avg_npc_926_1#1$1",focus="r")]
+[name="Gerald"]Ultimamente il cibo scarseggia parecchio, da offrire agli ospiti ho solo questo. Non le dispiace, vero?
+[name="Gerald"]E anche se le dispiacesse, altro non c'è. Il sapore forse non è un granché, ma per riempirsi lo stomaco può andare.
+[charslot(slot="l",name="avg_1032_excu2_1#1$1",focus="l")]
+[name="Federico"]Al momento non ho necessità di nutrirmi.
+[charslot(slot="r",name="avg_npc_926_1#1$1",focus="r")]
+[name="Gerald"]Mangi. Ormai è in tavola, non lo sprechi.
+[charslot(slot="l",name="avg_1032_excu2_1#1$1",focus="l")]
+[name="Federico"]…
+[charslot(slot="l",name="avg_1032_excu2_1#10$1",focus="l")]
+[name="Federico"]Gerald, capo dei Sarkaz: lei conosce quei due bambini Liberi.
+[charslot(slot="r",name="avg_npc_926_1#7$1",focus="r")]
+[name="Gerald"]…È sempre così diretto?
+[name="Gerald"]Non mi chiami capo. Io l'ho visto, il vero re dei Sarkaz: un semplice cacciatore come me non merita quel titolo.
+[charslot(slot="l",name="avg_1032_excu2_1#10$1",focus="l")]
+[name="Federico"]Perché si definisce un cacciatore?
+[charslot(slot="r",name="avg_npc_926_1#7$1",focus="r")]
+[name="Gerald"]Perché è quello che sono. Vado a caccia per sfamare me stesso e gli altri.
+[name="Gerald"]È arrivato solo oggi, ma immagino che si sia già fatto un'idea della situazione.
+[charslot(slot="l",name="avg_1032_excu2_1#1$1",focus="l")]
+[name="Federico"]Non del tutto.
+[name="Federico"]Lei vive qui insieme ai suoi Sarkaz. Siete arrivati dopo gli altri, ma un tempo vi eravate integrati bene.
+[charslot(slot="r",name="avg_npc_926_1#10$1",focus="r")]
+[name="Gerald"]Già. Un tempo andava tutto bene.
+[charslot(slot="l",name="avg_1032_excu2_1#1$1",focus="l")]
+[name="Federico"]Ora siete in conflitto con gli altri. A giudicare dalla situazione attuale, è molto probabile che il conflitto si aggravi ancora.
+[charslot(slot="r",name="avg_npc_926_1#10$1",focus="r")]
+[name="Gerald"]Giudica bene. È per questo che ce ne andiamo.
+[charslot(slot="l",name="avg_1032_excu2_1#1$1",focus="l")]
+[name="Federico"]In condizioni normali, in uno scontro con gli altri abitanti sareste voi ad avere la meglio.
+[name="Federico"]Tra chi viveva qui prima di voi sono pochi quelli capaci di combattere. La loro debolezza militare è uno dei motivi per cui siete stati accettati.
+[name="Federico"]Ora, però, l'intervento di Laterano vi ha tolto il vantaggio della forza. Andarsene è la scelta prudente.
+[charslot(slot="r",name="avg_npc_926_1#1$1",focus="r")]
+[name="Gerald"]È molto bravo a trovare spiegazioni ragionevoli, signor esecutore.
+[name="Gerald"]Ma c'è una cosa che ho capito tanto tempo fa, e che ancora oggi mi viene ricordata a ogni istante—
+[charslot(slot="r",name="avg_npc_926_1#4$1",focus="r")]
+[name="Gerald"]Nella nostra vita non c'è mai stato niente di ragionevole.
+[Dialog]
+[charslot(slot="r",name="avg_npc_926_1#4$1",focus="none")]
+La luce della candela tremola.
+Lo sguardo dell'anziano Sarkaz si posa sulla parete, dove si disegnano ombre sfocate: in questo momento, ogni differenza ha perso i suoi contorni.
+[Dialog]
+[charslot(slot="r",name="avg_npc_926_1#4$1",focus="r")]
+[name="Gerald"]Non ce ne andiamo perché qui non riusciamo a sopravvivere.
+[name="Gerald"]Prima di arrivare qui, a dirla tutta, non avevo mai immaginato di poter vivere così.
+[name="Gerald"]Ci sono stati rischi di ogni tipo, e parecchi attriti, ma siamo stati riconosciuti, accolti. Ci siamo costruiti le case con le nostre mani, ci siamo guadagnati il cibo col nostro lavoro…
+[name="Gerald"]A lei forse sembrerà normale. Ma per noi era una vita che un tempo non osavamo nemmeno immaginare.
+[charslot(slot="l",name="avg_1032_excu2_1#1$1",focus="l")]
+[name="Federico"]Qual è il vero motivo per cui avete scelto di andarvene?
+[charslot(slot="r",name="avg_npc_926_1#1$1",focus="r")]
+[name="Gerald"]È semplice.
+[name="Gerald"]Come ha detto lei, tutti prevediamo i conflitti che verranno. La frattura c'è già, e nessuno può ricomporla. Io posso solo stare a guardare mentre le cose vanno sempre peggio…
+[name="Gerald"]Per adesso sono solo litigi, solo accuse. Ma dopo?
+[charslot(slot="l",name="avg_1032_excu2_1#6$1",focus="l")]
+[name="Federico"]…È molto probabile che i litigi degenerino in scontri violenti, e che gli abitanti e i Sarkaz finiscano per odiarsi.
+[charslot(slot="r",name="avg_npc_926_1#1$1",focus="r")]
+[name="Gerald"]L'incendio di stanotte forse è stato un avvertimento.
+[name="Gerald"]Se ce ne andiamo adesso, resteremo dei compagni da ricordare con nostalgia, degli amici da rimpiangere.
+[name="Gerald"]Ma se ci lasciamo vincere dalla fatica di separarci, se continuiamo a non decidere…
+[charslot(slot="r",name="avg_npc_926_1#10$1",focus="r")]
+[name="Gerald"]Torneremo a essere i Sarkaz che tutti hanno in mente: gente capace solo di seminare discordia, malvista ovunque, un branco di vagabondi senza una casa a cui tornare né un posto dove andare.
+[charslot(slot="l",name="avg_1032_excu2_1#10$1",focus="l")]
+[name="Federico"]È soltanto un pregiudizio.
+[charslot(slot="r",name="avg_npc_926_1#4$1",focus="r")]
+[name="Gerald"]Per noi, invece, è la realtà.
+[name="Gerald"]Voi Sankta avete la vostra Laterano.
+[name="Gerald"]Ma i Sarkaz… quando mai siamo appartenuti davvero a un posto?
+[charslot(slot="l",name="avg_1032_excu2_1#5$1",focus="l")]
+[name="Federico"]…
+[charslot(slot="r",name="avg_npc_926_1#1$1",focus="r")]
+[name="Gerald"]Per questo penso che sia ora.
+[name="Gerald"]I più giovani, quelli nati dopo, forse faranno fatica ad abituarsi a passare la notte senza un tetto. Ma si adatteranno.
+[name="Gerald"]Quanto a quei due bambini di oggi…
+[charslot(slot="l",name="avg_1032_excu2_1#1$1",focus="l")]
+[name="Federico"]Lei li conosce.
+[charslot(slot="r",name="avg_npc_926_1#1$1",focus="r")]
+[name="Gerald"]…Qualcosa so, da dove vengono.
+[charslot(slot="l",name="avg_1032_excu2_1#1$1",focus="l")]
+[name="Federico"]Gli abitanti del monastero e Raimund non ne erano al corrente.
+[charslot(slot="r",name="avg_npc_926_1#1$1",focus="r")]
+[name="Gerald"]Sono in pochi a sapere che esistono.
+[name="Gerald"]Anche le mie sono solo supposizioni. Devono essere due piccoli vagabondi arrivati da fuori: forse è successa una disgrazia alla famiglia, forse li hanno abbandonati. Può essere tutto.
+[name="Gerald"]In passato Stefano ne ha accolti, di vagabondi come loro. Ma per come stanno le cose adesso, qui è difficile farsi carico di altre bocche.
+[charslot(slot="r",name="avg_npc_926_1#6$1",focus="r")]
+[name="Gerald"]Però… qualcuno li ha presi con sé di nascosto.
+[charslot(slot="l",name="avg_1032_excu2_1#10$1",focus="l")]
+[name="Federico"]Lei sa chi è stato.
+[charslot(slot="r",name="avg_npc_926_1#1$1",focus="r")]
+[name="Gerald"]È raro che qualcosa resti davvero segreto per sempre, soprattutto di questi tempi, con ogni chicco di grano contato.
+[name="Gerald"]Li ha presi con sé Hyman. Ogni giorno metteva da parte un po' della sua razione, e qualche volta ha preso di nascosto della selvaggina. Quando me ne sono accorto, ho sempre rimpiazzato io quello che mancava.
+[name="Gerald"]Anche così, hanno comunque avuto una vita piuttosto dura.
+[charslot(slot="l",name="avg_1032_excu2_1#10$1",focus="l")]
+[name="Federico"]Dove si trova adesso questa signora Hyman?
+[charslot(slot="r",name="avg_npc_926_1#1$1",focus="r")]
+[name="Gerald"]…Me lo sto chiedendo anch'io. Oggi doveva tornare con la selvaggina, ma finora nessuna notizia.
+[name="Gerald"]Non l'abbiamo ancora trovata. È scomparsa.
+[name="Gerald"]In ogni caso, spero con tutto il cuore che non faccia qualche sciocchezza.
+[charslot(slot="l",name="avg_1032_excu2_1#10$1",focus="l")]
+[name="Federico"]Scomparsa? No, non è così.
+[charslot(slot="r",name="avg_npc_926_1#9$1",focus="r")]
+[name="Gerald"]Che intende dire?
+[charslot(slot="l",name="avg_1032_excu2_1#6$1",focus="l")]
+[name="Federico"]La signora Hyman ha accolto i due bambini in segreto e di norma non permetterebbe loro di uscire da soli. La presenza di Erendel ed Estara nel santuario non è stata un caso.
+[charslot(slot="r",name="avg_npc_926_1#3$1",focus="r")]
+[name="Gerald"]…Qualcuno li ha portati fuori di casa.
+[charslot(slot="l",name="avg_1032_excu2_1#4$1",focus="l")]
+[name="Federico"]Dov'è la casa della signora Hyman? Ho bisogno di controllare di persona.
+[Dialog]
+[stopmusic(fadetime=1.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="bg_black", screenadapt="coverall", block=true)]
+[delay(time=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=0.5)]
+[PlayMusic(key="$calm_loop", volume=0.6)]
+Per i due piccoli, quella vecchia casetta di legno era un porto sicuro.
+Abbandonati come oggetti che non servono più, perché gli adulti non avevano i mezzi per crescerli, vagavano nelle terre selvagge, allo stremo delle forze, quando li raccolse una Sarkaz con cui non avevano alcun legame.
+Portati di nascosto in questa casupola malridotta, vi trovarono assi piene di spifferi e coperte che non tenevano caldo, vestiti logori ma puliti, e cibo che non era buono ma bastava a riempire la pancia.
+Eppure quelle pareti non fermavano del tutto il vento gelido: anche ammucchiando ogni stoffa pesante che c'era in casa e stringendosi addosso gli abiti invernali, il freddo che entrava nelle ossa li faceva rannicchiare perfino nel sonno.
+Ma questa era “casa”. E a casa c'era la mamma.
+Era il posto in cui i bambini si sentivano più al sicuro.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[charslot]
+[Image(image="39_i05_2",screenadapt="coverall",fadetime=0,block=true)]
+[Delay(time=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+L'ospite indesiderato non turba i loro respiri leggeri,
+che continuano, regolari e profondi.
+Un'ombra mostruosa e contorta si allunga sui bambini.
+[name="Mostro deforme"](Strano sussurro)
+[name="Mostro deforme"]…Fame, mangiare…
+[name="Erendel"]Mmh…
+[Dialog]
+[PlaySound(key="$d_avg_cloakmovement", volume=0.7)]
+[Delay(time=1)]
+[name="Estara"](Si rigira nel sonno)
+[name="Mostro deforme"]Mangiare, mangiare…
+[name="Mostro deforme"]Freddo…
+[Dialog]
+Il mostro, che ha perduto la forma di un tempo, emette un mormorio cupo e strano.
+L'ombra, fino a quel momento immobile, finalmente si muove.
+Al chiaro di luna, la coda lunga, grossa e possente del mostro si protende in avanti. La punta, che sa di umido, sfiora le guance tenere dei bambini, e subito dopo—
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[PlaySound(key="$d_avg_cardboard", volume=0.6)]
+[charslot]
+[Image(image="39_i05_3",screenadapt="coverall",fadetime=0,block=true)]
+[Delay(time=3)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=4, block=true)]
+[Delay(time=1)]
+Finisce in una “prigione” piccola piccola, morbida e senza forza.
+Estara ed Erendel dormono ancora. Ma d'istinto i loro corpi si accostano a quella presenza rassicurante.
+[name="Mostro deforme"]…Freddo…
+[name="Erendel"]Ronf… ronf…
+[name="Estara"]Mamma…
+[name="“Mostro deforme”"]Ah… Fame… Mangiare, mangiare… Freddo…
+[name="“Mostro deforme”"]…
+[name="“Mostro deforme”"]Coprire… Coprire…
+[name="“Mostro deforme”"]Freddo… Coprire…
+[Dialog]
+[Delay(time=1)]
+[name="“Mostro deforme”"]E… ren… Sara…
+[Dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=3, block=true)]
+[image]
+[charslot]
+[Background(image="39_g12_anbandonspace", screenadapt="coverall", block=true)]
+[charslot(slot="l",name="avg_npc_372_1#5$1")]
+[charslot(slot="r",name="avg_npc_923_1#6$1")]
+[delay(time=1)]
+[playMusic(intro="$darkness01_intro",key="$darkness01_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=0.5)]
+[charslot(slot="l",name="avg_npc_372_1#5$1",focus="l")]
+[name="Richele"]Che cosa ha fatto, signor vescovo?
+[charslot(slot="r",name="avg_npc_923_1#6$1",focus="r")]
+[name="Vescovo del monastero"]Mi stavo soltanto confessando. Lei che è un esecutore di Laterano dovrebbe sapere che in questi momenti non si origlia.
+[charslot(slot="l",name="avg_npc_372_1#1$1",focus="l")]
+[name="Richele"]Ma no, non mi fraintenda. È ovvio che non ho sentito una parola della sua confessione.
+[name="Richele"]E naturalmente saprà anche lei che non parlavo di questo. Né di chi ha mandato a suonare la campana, o di come organizza i pasti del monastero…
+[name="Richele"]Parlavo dell'odore che arrivava dal santuario all'ultimo piano.
+[charslot(slot="r",name="avg_npc_923_1#4$1",focus="r")]
+[name="Vescovo del monastero"]Riconosce l'odore di quell'accelerante? …La fabbrica d'armi del Pagus Griffin esiste ancora?
+[charslot(slot="l",name="avg_npc_372_1#10$1",focus="l")]
+[name="Richele"]Ahah, per quel che ne so, rifornisce ancora gli istituti di armi per le esercitazioni.
+[name="Richele"]E naturalmente anche di bombe incendiarie.
+[charslot(slot="r",name="avg_npc_923_1#7$1",focus="r")]
+[name="Vescovo del monastero"]…Soltanto la Città Santa resiste ai millenni.
+[charslot(slot="l",name="avg_npc_372_1#10$1",focus="l")]
+[name="Richele"]Sento che è molto addolorato. Eh, la colpa sarà di Federico: quel ragazzo è sempre così brusco, quando lavora.
+[name="Richele"]Però per ora è bruciato solo un angolo dell'edificio, c'è ancora margine per sistemare le cose. Potete ancora tornare a Laterano tutti quanti, sani e salvi. Non crede anche lei?
+[charslot(slot="r",name="avg_npc_923_1#1$1",focus="r")]
+[name="Vescovo del monastero"]Temo che stia parlando con la persona sbagliata.
+[name="Vescovo del monastero"]Ho insegnato a tutti, da tempo, a smontare le vecchie munizioni del monastero per riutilizzarle. Il combustibile è poco, e l'inverno è lungo.
+[name="Vescovo del monastero"]Ma se lei è convinto che sia stato io a istigare quell'incendio… non intendo smentirla.
+[charslot(slot="l",name="avg_npc_372_1#10$1",focus="l")]
+[name="Richele"]Non dica così. Troviamo un posto dove sederci e parliamone con calma, che ne dice? Cerchiamo una soluzione accettabile per entrambe le parti.
+[charslot(slot="r",name="avg_npc_923_1#10$1",focus="r")]
+[name="Vescovo del monastero"]—Parlarne? Una soluzione? Ah.
+[name="Vescovo del monastero"]Esiste forse una soluzione che non mi obblighi a scegliere tra una persona e un'altra? Vi ho già esposto ciò in cui credo. Voi sareste davvero disposti a cedere?
+[name="Vescovo del monastero"]Sette anni fa, durante una grave siccità, un gruppo di profughi arrivò fino al monastero, fermo in mezzo alle terre selvagge, e ci supplicò di dargli asilo. Io gli chiusi le porte in faccia.
+[name="Vescovo del monastero"]Se ne andarono barcollando, quasi strisciando, verso il cuore di quella desolazione. Non era la prima volta che assistevo a una scena del genere.
+[name="Vescovo del monastero"]Ma giurai al Signore che sarebbe stata l'ultima.
+[name="Vescovo del monastero"]Esecutore, è forse sbagliato ciò in cui credo?
+[charslot(slot="l",name="avg_npc_372_1#1$1",focus="l")]
+[name="Richele"]No, no, certo che no, ha ragione lei. Capisco il suo dolore.
+[name="Richele"]E devo anche ammettere che ci sono cose a cui Laterano non può arrivare.
+[name="Richele"]O meglio, che la Legge ha i suoi punti imperfetti.
+[charslot(slot="r",name="avg_npc_923_1#4$1",focus="r")]
+[name="Vescovo del monastero"]Lei…
+[charslot(slot="l",name="avg_npc_372_1#1$1",focus="l")]
+[name="Richele"]So pensare, quindi mi vengono anche dei dubbi.
+[name="Richele"]Solo che… con tutti i suoi difetti, per me la Laterano di oggi va già bene così. Non voglio che niente e nessuno ne minacci la pace e l'armonia.
+[name="Richele"]È una sensazione che lei può capire, vero, signor vescovo?
+[charslot(slot="r",name="avg_npc_923_1#1$1",focus="r")]
+[name="Vescovo del monastero"]…
+[charslot(slot="l",name="avg_npc_372_1#1$1",focus="l")]
+[name="Richele"]Se ci mettiamo d'accordo adesso e lei evita di creare altre complicazioni, per me sarà più facile convincere certi colleghi.
+[name="Richele"]Se nessuno di voi alza le mani, questa missione potrò portarla a termine con un po' meno fatica.
+[name="Richele"]E anche se non posso garantire che tutti tornino a Laterano, mi pare che non sia il caso di fare in modo che non ci torni proprio nessuno.
+[charslot(slot="r",name="avg_npc_923_1#1$1",focus="r")]
+[name="Vescovo del monastero"]Inviato di Laterano, ciò che Laterano è per lei, questo luogo lo è per me.
+[name="Vescovo del monastero"]Credo che tra noi non ci sia più motivo di continuare a parlare.
+[charslot(slot="r",name="avg_npc_923_1#2$1",focus="r")]
+[name="Vescovo del monastero"]—La prego di andare. Non disturbi oltre la mia confessione.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Background(image="39_g1_monasteryentrance", screenadapt="coverall", block=true)]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[charslot(slot="l",name="avg_npc_924_1#10$1",duration=0.5)]
+[charslot(slot="r",name="avg_npc_931_1#1$1",duration=0.5)]
+[Delay(time=0.7)]
+[charslot(slot="l",name="avg_npc_924_1#10$1",focus="l")]
+[name="Clément"]Raimund? È tardissimo, perché non vai a riposare?
+[charslot(slot="r",name="avg_npc_931_1#1$1",focus="r")]
+[name="Raimund"]…Ah, sei tu, Clément.
+[name="Raimund"]Niente, ho ancora una cosa da fare.
+[charslot(slot="l",name="avg_npc_924_1#5$1",focus="l")]
+[name="Clément"]Mi dispiace davvero tanto, per oggi…
+[charslot(slot="r",name="avg_npc_931_1#1$1",focus="r")]
+[name="Raimund"]Lascia stare, tanto ormai ce ne andiamo.
+[charslot(slot="l",name="avg_npc_924_1#5$1",focus="l")]
+[name="Clément"]…Già.
+[name="Clément"]Quando pensate di partire…?
+[charslot(slot="r",name="avg_npc_931_1#1$1",focus="r")]
+[name="Raimund"]Dipende dal capo Gerald. Ma domattina partiamo in ogni caso.
+[name="Raimund"]Credo dopo la funzione del mattino.
+[charslot(slot="l",name="avg_npc_924_1#5$1",focus="l")]
+[name="Clément"]La funzione del mattino…
+[charslot(slot="r",name="avg_npc_931_1#11$1",focus="r")]
+[name="Raimund"]Ah, Clément! Tu… sai dove sono Fortuna e Delfina?
+[name="Raimund"]Volevo chiamarle per… ehm, niente. Insomma, devo dire una cosa a tutte e due.
+[charslot(slot="l",name="avg_npc_924_1#3$1",focus="l")]
+[name="Clément"]…Aspetta, Raimund. Gerald non te l'ha detto?
+[charslot(slot="r",name="avg_npc_931_1#10$1",focus="r")]
+[name="Raimund"]Cosa…? Detto cosa?
+[charslot(slot="l",name="avg_npc_924_1#5$1",focus="l")]
+[name="Clément"]…
+[name="Clément"]Delfina è… Delfina non c'è più.
+[Dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="39_g6_villagestreet", screenadapt="coverall", block=true)]
+[delay(time=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[PlaySound(key="$doorclosequite", volume=1)]
+[Delay(time=1.5)]
+[charslot(slot="m",name="avg_npc_930_1#1$1",duration=0.7)]
+[delay(time=1)]
+[charslot(slot="m",name="avg_npc_930_1#1$1",focus="m")]
+[name="“Mostro deforme”"]…
+[name="“Mostro deforme”"]Ad… dio…
+[charslot(slot="m",name="avg_npc_930_1#1$1",focus="none")]
+[name="？？？"]Se il mio udito non mi inganna… quello era un congedo?
+[playMusic(intro="$escape_intro",key="$escape_loop", volume=0.6)]
+[charslot(slot="m",name="avg_npc_930_1#1$1",focus="m")]
+[name="“Mostro deforme”"]—!
+[Dialog]
+[charslot]
+[PlaySound(key="$d_gen_walk_n",volume=0.6)]
+[charslot(slot="m",name="avg_1032_excu2_1#4$1",duration=1)]
+[Delay(time=2.5)]
+[charslot(slot="m",name="avg_1032_excu2_1#4$1",focus="m")]
+[name="Federico"]Dispone di una certa capacità di linguaggio. Pare che la valutazione precedente fosse errata.
+[charslot(slot="m",name="avg_npc_930_1#1$1",focus="m")]
+[name="“Mostro deforme”"]Tu… sei…
+[name="“Mostro deforme”"]San… kta.
+[charslot(slot="m",name="avg_1032_excu2_1#4$1",focus="m")]
+[name="Federico"]Conserva la capacità di pensare. O meglio: si può ipotizzare che, in questa fase, le rimangano in parte il ragionamento logico e la capacità di decidere autonomamente.
+[name="Federico"]Corpo alterato, ma la comunicazione è possibile.
+[charslot(slot="m",name="avg_npc_930_1#1$1",focus="m")]
+[name="“Mostro deforme”"]…
+[Dialog]
+[charslot(slot="m",name="avg_1032_excu2_1#4$1",focus="m")]
+[delay(time=0.5)]
+[playsound(key="$bullet_loading")]
+[delay(time=1)]
+[name="Federico"]Non è certo se sia contagiosa. Impossibile stabilire se il suo comportamento cambierà col tempo. Livello di pericolosità sconosciuto.
+[name="Federico"]In base al regolamento dell'Ufficio Notarile, a tutela dei diritti dei cittadini, è consentito abbattere sul posto le minacce di livello non determinabile.
+[charslot(slot="m",name="avg_npc_930_1#1$1",focus="m")]
+[name="“Mostro deforme”"]…
+[charslot(slot="m",name="avg_1032_excu2_1#4$1",focus="m")]
+[name="Federico"]Nessuna resistenza. Presunta assenza di istinto di sopravvivenza.
+[name="Federico"]Mi perdoni. Farò il possibile per ridurre al minimo il dolore.
+[Dialog]
+[charslot]
+Il mostro resta immobile dove si trova.
+Davanti ha una strada sbarrata, alle spalle un passato a cui non può tornare.
+Ogni giustificazione e ogni urlo, il dolore e il rimpianto: tutto si consuma dentro quel corpo che ormai non ha più nulla di umano, prima di poter trapelare dalla sua dura corazza.
+Di fronte a un ostacolo insormontabile, la creatura deforme ha perso ogni forza, ma si ostina a non rinunciare all'ultimo briciolo di dignità.
+Se ne sta lì, muta e immobile.
+Come una statua.
+[name="Gerald"]Aspetti!
+[Dialog]
+[charslot(slot="l",name="avg_1032_excu2_1#4$1",focus="all")]
+[delay(time=0.2)]
+[PlaySound(key="$d_avg_runstop", volume=1)]
+[charslot(slot="r",name="avg_npc_926_1#10$1",duration=0.5)]
+[Delay(time=0.8)]
+[charslot(slot="r",name="avg_npc_926_1#10$1",focus="r")]
+[name="Gerald"]Non spari! Signor esecutore!
+[Dialog]
+[charslot]
+[charslot(slot="m",name="avg_npc_930_1#1$1",focus="m")]
+[name="“Mostro deforme”"]…
+[name="“Mostro deforme”"]…Ge… rald…
+[Dialog]
+[charslot]
+[charslot(slot="l",name="avg_1032_excu2_1#4$1",focus="r")]
+[charslot(slot="r",name="avg_npc_926_1#10$1",focus="r")]
+[name="Gerald"]…Hyman. Sai, per poco non mi mettevo a pregare anch'io, come Stefano e gli altri… Pregavo che il “mostro” di cui parlava il signor esecutore non fossi tu.
+[Dialog]
+[charslot]
+[charslot(slot="m",name="avg_npc_930_1#1$1",focus="m")]
+[name="Hyman"]…
+[Dialog]
+[charslot]
+[charslot(slot="l",name="avg_1032_excu2_1#10$1",focus="l")]
+[charslot(slot="r",name="avg_npc_926_1#10$1",focus="l")]
+[name="Federico"]Era la deduzione più logica. Ora è stata confermata.
+[name="Federico"]Si sposti, Gerald.
+[charslot(slot="r",name="avg_npc_926_1#1$1",focus="r")]
+[name="Gerald"]Non posso.
+[charslot(slot="l",name="avg_1032_excu2_1#4$1",focus="l")]
+[name="Federico"]…Mi permetta di essere franco: sta ostacolando un pubblico ufficiale.
+[charslot(slot="r",name="avg_npc_926_1#1$1",focus="r")]
+[name="Gerald"]Lo so benissimo. Può premere il grilletto e liberarsi di questo Sarkaz colpevole quando vuole: da me non sentirà una sola lamentela.
+[name="Gerald"]Ma non posso lasciarle fare del male a Hyman.
+[charslot(slot="l",name="avg_1032_excu2_1#4$1",focus="l")]
+[name="Federico"]…Motivo.
+[charslot(slot="r",name="avg_npc_926_1#1$1",focus="r")]
+[name="Gerald"]Non ho un motivo “legittimo” o “ragionevole” da darle.
+[name="Gerald"]Posso dirle solo questo—
+[name="Gerald"]Guardi alle spalle di Hyman. Dietro quella porta, in questo momento, ci sono due bambini che dormono.
+[Dialog]
+[charslot]
+[charslot(slot="m",name="avg_npc_930_1#1$1",focus="m")]
+[name="Hyman"]Ah… Bambini…
+[name="Hyman"]I miei… bambini…
+[Dialog]
+[charslot]
+[charslot(slot="l",name="avg_1032_excu2_1#5$1",focus="l")]
+[charslot(slot="r",name="avg_npc_926_1#1$1",focus="l")]
+[name="Federico"]…
+[charslot(slot="r",name="avg_npc_926_1#1$1",focus="r")]
+[name="Gerald"]Non sanno niente di quello che è successo. Sperano che lei riesca a trovare la loro mamma.
+[name="Gerald"]Si fidano di lei.
+[Dialog]
+[charslot]
+Con la sua mano ruvida, segnata dalle intemperie, un Sarkaz ferma la mano di un Sankta che impugna un fucile.
+Non c'è l'affetto né la confidenza di due fratelli, non c'è la fiducia né l'intesa di due compagni.
+Ma il Sarkaz tiene ferma davvero la mano del Sankta.
+Un centimetro alla volta, la canna si abbassa.
+[Dialog]
+[charslot(slot="l",name="avg_1032_excu2_1#5$1",focus="r")]
+[charslot(slot="r",name="avg_npc_926_1#1$1",focus="r")]
+[name="Gerald"]Non lo faccia, signor esecutore.
+[name="Gerald"]Finché non avrà tratto le sue conclusioni, finché non avrà convinto sé stesso, non lo faccia.
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=2)]
+[charslot]
+[Image]

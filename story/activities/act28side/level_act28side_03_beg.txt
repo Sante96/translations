@@ -1,0 +1,639 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 
+[stopmusic]
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[PlayMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.6)]
+[Background(image="42_g6_sonwydowntown_d",screenadapt="coverall", xScale=1.1,yScale=1.1, x=60)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[charslot(slot = "r", name = "avg_npc_1042_1#1$1", duration=1)]
+[charslot(slot = "l", name = "avg_npc_1043_1#1$1", duration=1, isblock=true)]
+[Delay(time=1)]
+[charslot(slot = "r", name = "avg_npc_1042_1#1$1", focus="r")]
+[charslot(slot = "l", name = "avg_npc_1043_1#1$1", focus="none")]
+[name="Uomo agitato"]Un prestito in banca? Ma sei impazzita?
+[charslot(slot = "l", name = "avg_npc_1043_1#1$1", focus="l")]
+[name="Donna irascibile"]E allora dimmi tu cosa facciamo! In così pochi giorni, dove li trovi i soldi del viaggio per Trimounts? Questa sperimentazione clinica è l'ultima possibilità di Tibby!
+[charslot(slot = "r", name = "avg_npc_1042_1#1$1", focus="r")]
+[name="Uomo agitato"]Fammici pensare ancora…
+[charslot(slot = "l", name = "avg_npc_1043_1#1$1", focus="l")]
+[name="Donna irascibile"]Pensare a cosa? A parte il prestito, non c'è più nessun'altra strada!
+[charslot(slot = "r", name = "avg_npc_1042_1#1$1", focus="r")]
+[name="Uomo agitato"]…E-ecco, giusto! Per Tibby avevamo fatto quella polizza contro le malattie gravi!
+[charslot(slot = "l", name = "avg_npc_1043_1#1$1", focus="l")]
+[name="Donna irascibile"]E ieri pomeriggio dove credi che sia andata? Sono stata in banca a riscuotere la polizza, ma la malattia di Tibby non rientra affatto tra quelle coperte!
+[charslot(slot = "r", name = "avg_npc_1042_1#1$1", focus="r")]
+[name="Uomo agitato"]Ti supplico, almeno per adesso lascia perdere il prestito, va bene?
+[name="Uomo agitato"]Pensa a tua sorella: aveva preso solo una piccola somma, ma per colpa di quei soldi è finita in bancarotta, l'hanno ridotta in quello stato, e alla fine…
+[charslot(slot = "l", name = "avg_npc_1043_1#1$1", focus="l")]
+[name="Donna irascibile"]…
+[name="Donna irascibile"]…Sono morti tutti, tutta la famiglia, sulla strada per le terre di frontiera.
+[charslot(slot = "r", name = "avg_npc_1042_1#1$1", focus="r")]
+[name="Uomo agitato"]Perciò adesso calmati. Un altro modo ci sarà di sicuro…
+[dialog]
+[charslot(slot = "r", posfrom="0,0", posto="-120,0", afrom=1, ato=0, duration=1.5)]
+[charslot(slot = "l", posfrom="0,0", posto="-120,0", afrom=1, ato=0, duration=1.5)]
+[BackgroundTween(xFrom=60, xTo=-60, duration=1.5,ease="OutQuad",block=true)]
+[Delay(time=1)]
+[charslot]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[charslot(slot = "l", name = "avg_106_franka_1#1$1", posfrom="150,0", posto="0,0", duration=1.5)]
+[Delay(time=0.5)]
+[charslot(slot = "r", name = "avg_107_liskam_1#1$1", posfrom="150,0", posto="0,0", duration=1.5, isblock=true)]
+[Delay(time=1)]
+[charslot(slot = "l", name = "avg_106_franka_1#1$1", focus="l")]
+[name="Franka"]Ogni volta che si viene in banca, tocca vedere scene così…
+[charslot(slot = "r", name = "avg_107_liskam_1#1$1", focus="r")]
+[name="Liskarm"]Una ragione in più per venirci, Franka. E per partecipare a questo cosiddetto “ricevimento di ringraziamento”.
+[charslot(slot = "r", name = "avg_107_liskam_1#2$1", focus="r")]
+[name="Liskarm"]Se non veniamo a vedere con i nostri occhi… continueremo a non sapere niente di niente.
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="bg_ltroom",screenadapt="coverall")]
+[Delay(time=1)]
+[PlaySound(key="$d_avg_crwddiscuss_inside", volume=0, loop=true, channel="a")]
+[SoundVolume(volume=0.8, channel="a",fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=2)]
+[SoundVolume(volume=0.1, channel="a",fadetime=2)]
+[charslot(slot = "m", name = "avg_npc_1041_1#1$1")]
+[name="Direttrice della banca"]Quindi sarà Fort Barron in persona a rimorchiare Davistown fino alla sua vecchia rotta?
+[charslot(slot = "m", name = "avg_107_liskam_1#1$1")]
+[name="Liskarm"]L'incarico ci è stato affidato direttamente dal governo dello stato, e dal risultato finale dipendono la reputazione e l'immagine della Blacksteel. Faremo tutto il possibile.
+[charslot(slot = "m", name = "avg_npc_1041_1#1$1")]
+[name="Direttrice della banca"]Ma è magnifico! Ve ne siamo infinitamente grati.
+[charslot(slot = "m", name = "avg_107_liskam_1#1$1")]
+[name="Liskarm"]È solo il nostro dovere.
+[charslot(slot = "m", name = "avg_npc_1041_1#1$1")]
+[name="Direttrice della banca"]Gradite una birra o dello champagne? In un posto piccolo come il nostro, quello che possiamo offrire lascerà senz'altro a desiderare: vi prego di avere pazienza.
+[charslot(slot = "m", name = "avg_106_franka_1#3$1")]
+[name="Franka"]…A desiderare? È troppo modesta.
+[charslot(slot = "m", name = "avg_106_franka_1#7$1")]
+[name="Franka"]Guarda un po', caposquadra. Su questa bottiglia di birra non c'è l'etichetta, ma non ha niente da invidiare a certi marchi di nicchia dei birrifici artigianali. E anche questo champagne è roba di lusso… Che buon gusto!
+[charslot(slot = "m", name = "avg_npc_1041_1#1$1")]
+[name="Direttrice della banca"]È un piccolo privilegio per chi è distaccato in una zona disagiata: tra le nostre forniture c'è sempre qualcosa di un po' più pregiato. Dopotutto, bisogna pur tenere alto il morale.
+[charslot(slot = "m", name = "avg_106_franka_1#1$1")]
+[name="Franka"]E anche un riscaldamento che fa venir voglia di scolarsi birra ghiacciata serve a tenere alto il morale?
+[charslot(slot = "m", name = "avg_npc_1041_1#1$1")]
+[name="Direttrice della banca"]…Come dice giustamente lei, disponiamo di un impianto di riserva autonomo, che ci fornisce tra l'altro la corrente e il riscaldamento.
+[charslot(slot = "m", name = "avg_106_franka_1#4$1")]
+[name="Franka"]Mi pare che gli altri edifici un impianto di riserva così non ce l'abbiano.
+[charslot(slot = "m", name = "avg_npc_1041_1#1$1")]
+[name="Direttrice della banca"]È una saggia decisione che il nostro primo presidente prese per ragioni di sicurezza, quando la banca era ancora in fase di progetto.
+[name="Direttrice della banca"]I servizi di un istituto finanziario sono un po' particolari: entrano ed escono grosse somme di denaro, e che si tratti di impianti o di risorse, è sempre più affidabile contare sui propri.
+[name="Direttrice della banca"]Immagino che la Blacksteel abbia allestito una propria casa sicura a Davistown per le stesse ragioni. Lei che ne dice, signora Franka?
+[charslot(slot = "m", name = "avg_106_franka_1#4$1")]
+[name="Franka"]Ah… per me basta un bicchiere d'acqua. Questa birra lasciamola ai vostri dipendenti, che si tirino su il morale.
+[dialog]
+[StopSound(channel="a", fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[charslot(slot = "m", name = "avg_107_liskam_1#1$1")]
+[name="Liskarm"]Quanto alle riparazioni del reattore di Davistown, abbiamo già mandato qualcuno a fare rapporto alla sede centrale della Blacksteel.
+[name="Liskarm"]Al momento il reattore non è ancora in grado di sostenere la navigazione. Immagino che la sede centrale elaborerà una nuova soluzione.
+[charslot(slot = "m", name = "avg_npc_1041_1#1$1")]
+[name="Direttrice della banca"]E noi siamo molto riconoscenti alla vostra compagnia per quanto sta facendo per Davistown.
+[name="Direttrice della banca"]Tuttavia, in attesa di questa soluzione, avremmo una richiesta un po' sfacciata da farvi.
+[charslot(slot = "m", name = "avg_106_franka_1#1$1")]
+[name="Franka"]…Sfacciata?
+[charslot(slot = "m", name = "avg_npc_1041_1#1$1")]
+[name="Direttrice della banca"]Vorremmo che ci aiutaste a mantenere l'ordine pubblico a Davistown.
+[name="Direttrice della banca"]Nei dintorni della piattaforma avrete senz'altro incontrato dei predoni. Ci hanno causato danni ingenti, ma la cosa più preoccupante è che…
+[name="Direttrice della banca"]…certa gente di questa piattaforma, a voler essere gentili, è una massa di teppisti; a voler essere meno gentili, è la riserva di quei predoni.
+[name="Direttrice della banca"]Se poteste aiutarci ad allontanarli da Davistown, ve ne saremmo infinitamente grati. Qui c'è un elenco…
+[dialog]
+[PlaySound(key="$d_avg_paper1", volume=1)]
+[delay(time=1)]
+[charslot(slot = "m", name = "avg_107_liskam_1#1$1")]
+[name="Liskarm"]In questi giorni abbiamo messo i nostri uomini di guardia attorno alla piattaforma. Stando ai loro rapporti, non mi risulta che qui ci siano così tanti elementi pericolosi.
+[dialog]
+[PlaySound(key="$d_avg_paper2", volume=1)]
+[delay(time=1)]
+[charslot(slot = "m", name = "avg_npc_1041_1#1$1")]
+[name="Direttrice della banca"]Gente che è già in bancarotta, ma che non ha voglia di ripagare i debiti con un lavoro onesto… Chi ci garantisce che un giorno o l'altro non tenti il tutto per tutto?
+[charslot(slot = "m", name = "avg_107_liskam_1#3$1")]
+[name="Liskarm"]…Se è lei a dirlo, faremo delle verifiche più approfondite.
+[charslot(slot = "m", name = "avg_npc_1041_1#1$1")]
+[name="Direttrice della banca"]“Verifiche più approfondite”? Dice sul serio? La nostra parola non le basta?
+[charslot(slot = "m", name = "avg_107_liskam_1#2$1")]
+[name="Liskarm"]Se bastasse verificare un elenco per incrinare la fiducia che abbiamo nella vostra banca, vorrebbe dire che era una fiducia davvero fragile.
+[dialog]
+[charslot(slot = "m", name = "avg_npc_1041_1#1$1")]
+[delay(time=1)]
+[name="Direttrice della banca"]…Non importa.
+[name="Direttrice della banca"]Visto che ci tiene tanto a verificare, verifichi pure tutto, fino in fondo.
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=1)]
+[charslot]
+[Background(image="bg_indoor_2",screenadapt="coverall")]
+[Delay(time=1)]
+[playMusic(intro="$ponder_intro", key="$ponder_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[charslot(slot = "r", name = "avg_1034_jesca2_1#1$1")]
+[name="Jessica"]Allora? Da voi avete scoperto qualcosa?
+[dialog]
+[charslot(slot = "r", name = "avg_1034_jesca2_1#1$1", focus="n")]
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[CharacterCutin(widgetID="1", name="avg_npc_1045_1#1$1", style="cutin", fadestyle= "horiz_expand_center", fadetime=0.5, offsetx=-300, width=200, block=true)]
+[name="Mercenario di Blacksteel"]Sì, il bersaglio è entrato nel nostro campo visivo… A quanto pare non è venuto da solo.
+[charslot(slot = "r", name = "avg_1034_jesca2_1#11$1")]
+[name="Jessica"]Ha dei complici?
+[charslot(slot = "r", name = "avg_1034_jesca2_1#11$1", focus="n")]
+[name="Mercenario di Blacksteel"]…Sembrerebbe qualcuno della piattaforma.
+[charslot(slot = "r", name = "avg_1034_jesca2_1#11$1")]
+[name="Jessica"]Signor Woodrow, ma… è possibile?
+[charslot]
+[CharacterCutin(widgetID="1", fadetime=0, block=false)]
+[charslot(slot = "m", name = "avg_npc_1034_1#1$1")]
+[name="Woodrow"]Perché non dovrebbe? Da quando qui il governo è crollato, certi giovani sfaccendati hanno messo su delle bande e vanno a cercare rogne dappertutto.
+[charslot]
+[CharacterCutin(widgetID="1", name="avg_npc_1045_1#1$1", style="cutin", fadestyle= "horiz_expand_center", fadetime=0, offsetx=-300, width=200, block=true)]
+[charslot(slot = "r", name = "avg_1034_jesca2_1#11$1")]
+[name="Jessica"]Ma… che cosa ci fanno in combutta con quei predoni delle lande?
+[charslot(slot = "r", name = "avg_1034_jesca2_1#11$1", focus="n")]
+[name="Mercenario di Blacksteel"]Signorina Jessica… sembra che stiano per separarsi. Procediamo con l'arresto?
+[charslot(slot = "r", name = "avg_1034_jesca2_1#10$1")]
+[name="Jessica"]Signor Woodrow…?
+[CharacterCutin(widgetID="1", fadetime=0, block=false)]
+[charslot]
+[charslot(slot = "m", name = "avg_npc_1034_1#1$1")]
+[name="Woodrow"]Aspettate. Non è ancora il momento.
+[charslot]
+[CharacterCutin(widgetID="1", name="avg_npc_1045_1#1$1", style="cutin", fadestyle= "horiz_expand_center", fadetime=0, offsetx=-300, width=200, block=true)]
+[charslot(slot = "r", name = "avg_1034_jesca2_1#11$1")]
+[name="Jessica"]Allora… per adesso non muovetevi. Segnatevi il punto in cui si sono fatti vedere, e se ricompaiono avvertitemi subito.
+[charslot(slot = "r", name = "avg_1034_jesca2_1#11$1", focus="n")]
+[name="Mercenario di Blacksteel"]Va bene, nessun problema.
+[CharacterCutin(widgetID="1", fadetime=0, block=false)]
+[charslot]
+[charslot(slot = "m", name = "avg_npc_1034_1#10$1")]
+[name="Woodrow"]Un momento. Da che parte se ne sono andati, quei predoni? Li seguo e do un'occhiata.
+[charslot]
+[CharacterCutin(widgetID="1", name="avg_npc_1045_1#1$1", style="cutin", fadestyle= "horiz_expand_center", fadetime=0, offsetx=-300, width=200, block=true)]
+[charslot(slot = "r", name = "avg_1034_jesca2_1#11$1", focus="n")]
+[name="Mercenario di Blacksteel"]Verso sud-est.
+[charslot(slot = "r", name = "avg_1034_jesca2_1#11$1")]
+[name="Jessica"]Vuole che venga anch'io?
+[charslot]
+[CharacterCutin(widgetID="1", fadetime=0, block=false)]
+[charslot(slot = "m", name = "avg_npc_1034_1#10$1")]
+[name="Woodrow"]No, basto io.
+[charslot(slot = "m", name = "avg_npc_1034_1#1$1")]
+[name="Woodrow"]Tu puoi tornare indietro.
+[dialog]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[charslot(duration=1.5, isblock=true)]
+[Delay(time=1)]
+[charslot(slot = "r", name = "avg_1034_jesca2_1#1$1", focus="n")]
+[CharacterCutin(widgetID="1", name="avg_npc_1045_1#1$1", style="cutin", fadestyle= "horiz_expand_center", fadetime=0, offsetx=-300, width=200, block=true)]
+[name="Mercenario di Blacksteel"]Signorina Jessica… quel signore è uno della piattaforma?
+[charslot(slot = "r", name = "avg_1034_jesca2_1#1$1")]
+[name="Jessica"]Sì. Stava già indagando su questi predoni, può darci una mano con la missione.
+[charslot(slot = "r", name = "avg_1034_jesca2_1#1$1", focus="n")]
+[name="Mercenario di Blacksteel"]Io… signorina Jessica, non spetterebbe a me dirlo, ma devo metterla in guardia… Affezionarsi troppo alla gente del posto, alla fine, non porta mai niente di buono.
+[charslot(slot = "r", name = "avg_1034_jesca2_1#16$1")]
+[name="Jessica"]P-perché?
+[charslot(slot = "r", name = "avg_1034_jesca2_1#16$1", focus="n")]
+[name="Mercenario di Blacksteel"]Quando il governo recupera una piattaforma come Davistown, non la lascia mai com'era: ha di sicuro altri progetti. E a quel punto le attività, gli impianti… persino gli abitanti, viene cambiato tutto.
+[charslot(slot = "r", name = "avg_1034_jesca2_1#3$1")]
+[name="Jessica"]Cambiati? E la gente che c'era prima? Dove va a finire?
+[charslot(slot = "r", name = "avg_1034_jesca2_1#3$1", focus="n")]
+[name="Mercenario di Blacksteel"]Non so come si regolerà la Blacksteel, ma nella compagnia per cui lavoravo prima il nostro compito era solo cacciare la gente. Dove andasse, che fine facesse, non gliene importava niente a nessuno.
+[charslot(slot = "r", name = "avg_1034_jesca2_1#12$1")]
+[name="Jessica"]Non gliene importava?! Ma è illegale! Con che diritto cacciavano da una piattaforma i suoi legittimi abitanti?!
+[charslot(slot = "r", name = "avg_1034_jesca2_1#12$1", focus="n")]
+[name="Mercenario di Blacksteel"]Eh… con una piattaforma sull'orlo del fallimento, i pretesti si sprecano. Debiti, controlli fiscali, rischi per la sicurezza…
+[charslot(slot = "r", name = "avg_1034_jesca2_1#14$1")]
+[name="Jessica"]Debiti…
+[dialog]
+[PlaySound(key="$flashback", volume=0.8)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.5, block=true)]
+[CharacterCutin(widgetID="1", fadetime=0, block=false)]
+[charslot]
+[Background(image="42_g3_diner",screenadapt="coverall")]
+[charslot(slot = "m", name = "avg_npc_1035_1#2$1")]
+[CameraEffect(effect="Grayscale", amount=0.8, keep=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Delay(time=1)]
+[name="Leone"]Mica solo io, su questa piattaforma ne hanno tutti. Sigh… Arrivati a questo punto, tanto vale parlar chiaro.
+[charslot(slot = "m", name = "avg_npc_1035_1#1$1")]
+[name="Leone"]Quell'uomo che andava verso la neve, di cui hai chiesto appena arrivata… molto probabilmente c'entrano i debiti… Ne sono già successe tante, di cose così: uno si indebita, fallisce, non sa più dove sbattere la testa, e non gli resta che…
+[dialog]
+[PlaySound(key="$flashback", volume=0.8)]
+[Blocker(a=0, r=255, g=255, b=255, fadetime=0, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.5, block=true)]
+[charslot]
+[Background(image="bg_indoor_2",screenadapt="coverall")]
+[CameraEffect(effect="Grayscale", amount=0, keep=true)]
+[charslot(slot = "m", name = "avg_1034_jesca2_1#14$1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Delay(time=2.5)]
+[charslot(slot = "m", name = "avg_1034_jesca2_1#14$1", focus="n")]
+[name="Mercenario di Blacksteel"]Jessica, ehi, Jessica! Che le prende?
+[charslot(slot = "m", name = "avg_1034_jesca2_1#11$1")]
+[name="Jessica"]Io… devo rientrare.
+[dialog]
+[PlaySound(key="$rungeneral", volume=1)]
+[charslot(duration=1, isblock=true)]
+[Delay(time=1)]
+[PlaySound(key="$d_avg_cardoorc", volume=0.4)]
+[Delay(time=1)]
+[PlaySound(key="$sportscarstart", volume=0.4)]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=2)]
+[charslot]
+[Background(image="42_g8_abandonedblock",screenadapt="coverall")]
+[backgroundTween(xScaleFrom=1.1, yScaleFrom=1.1, xScaleTo=1.1, yScaleTo=1.1, duration=0, block=false)]
+[Delay(time=1)]
+[curtain(direction = 0,fillfrom = 0.01,fillto = 0.11, fadetime=0.1)]
+[curtain(direction = 4,fillfrom = 0.01,fillto = 0.11, fadetime=0.1)]
+[charslot(slot = "m", name = "avg_1034_jesca2_1#11$1", afrom = 1, ato = 1, duration = 0)]
+[CameraShake(duration=-1,xstrength=0.5,ystrength=0.5,vibrato=10,randomness=10, fadeout=false,block=false)]
+[PlaySound(key="$d_avg_truckengine", volume=0.15, loop=true, channel="bg")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[PlayMusic(intro="$calamity_intro", key="$calamity_loop", volume=0.6)]
+[charslot(slot = "m", focus="n")]
+[name="Voce lontana"]…quel vecchio testone di tuo padre… se oggi non…
+[charslot(slot = "m", name = "avg_1034_jesca2_1#16$1")]
+[name="Jessica"]Eh?
+[charslot(slot = "m", focus="n")]
+[name="Voce lontana"]…ma che ci stai a parlare…
+[name="Voce lontana"]…lasciatemi…
+[charslot(slot = "m", name = "avg_1034_jesca2_1#3$1")]
+[name="Jessica"]La voce di un bambino?!
+[dialog]
+[charslot(slot = "m", name = "avg_1034_jesca2_1#11$1")]
+[PlaySound(key="$d_avg_drivestop", volume=1, channel="a")]
+[backgroundTween(xScaleFrom=1.1, yScaleFrom=1.1, xScaleTo=1, yScaleTo=1, duration=2, block=false)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[StopSound(channel="a", fadetime=2)]
+[Background(image="42_g8_abandonedblock",screenadapt="coverall")]
+[curtain]
+[charslot]
+[CameraShake(duration=0,xstrength=0.5,ystrength=0.5,vibrato=10,randomness=10, fadeout=false,block=false)]
+[StopSound(channel="bg", fadetime=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[charslot(slot = "r", name = "avg_npc_1044_1#1$1", focus="n")]
+[charslot(slot = "l", name = "avg_npc_1044_1#1$1", focus="l")]
+[name="Teppista spietato"]Certo che ce ne ha, di fiato, il moccioso. Secondo me bisogna tappargli la bocca e dargli una bella ripassata, se vogliamo che ci segua buono buono—
+[dialog]
+[charslot]
+[PlaySound(key="$d_avg_cardoorc", volume=1)]
+[Delay(time=1)]
+[PlaySound(key="$d_avg_snowbootwalk", volume=1, loop=true, channel="b")]
+[StopSound(channel="b", fadetime=2)]
+[charslot(slot = "m", name = "avg_1034_jesca2_1#12$1", duration = 1, isblock=true)]
+[name="Jessica"]Fermi! Lasciatelo andare!
+[charslot]
+[charslot(slot = "r", name = "avg_npc_1044_1#1$1", focus="r")]
+[charslot(slot = "l", name = "avg_npc_1044_1#1$1", focus="n")]
+[name="Teppista tonto"]Lasciarlo? E tu chi ti credi di essere?
+[charslot]
+[charslot(slot = "m", name = "avg_npc_1037_1#6$1")]
+[name="Benny"]Aiuto! Mi vogliono rapire!
+[charslot(slot = "m", name = "avg_1034_jesca2_1#13$1")]
+[name="Jessica"]Ve lo ripeto: lasciate andare quel bambino!
+[charslot]
+[charslot(slot = "r", name = "avg_npc_1044_1#1$1", focus="r")]
+[charslot(slot = "l", name = "avg_npc_1044_1#1$1", focus="n")]
+[name="Teppista tonto"]Suo padre ha talmente tanti debiti che neanche a vendere questo marmocchio si va in pari. Lo rapiamo, sì, e allora?
+[charslot]
+[charslot(slot = "m", name = "avg_1034_jesca2_1#3$1")]
+[name="Jessica"]Debiti? Con la banca? Lavorate per la banca?!
+[charslot]
+[charslot(slot = "r", name = "avg_npc_1044_1#1$1", focus="n")]
+[charslot(slot = "l", name = "avg_npc_1044_1#1$1", focus="l")]
+[name="Teppista spietato"]…Non ficcare il naso dove non ti riguarda e sparisci, subito!
+[charslot]
+[charslot(slot = "m", name = "avg_npc_1037_1#8$1")]
+[name="Benny"]Aiutami, ti prego—
+[charslot(slot = "m", name = "avg_npc_1044_1#1$1")]
+[name="Teppista spietato"]Piantala di strillare!
+[dialog]
+[CameraShake(duration=0.3, xstrength=40, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$fightgeneral", volume=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.03, block=true)]
+[charslot(slot = "m", name = "avg_npc_1044_1#1$1", afrom = 1, ato = 1, duration = 0.2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5)]
+[charslot(slot = "m", action="zoom", poszoom = "0.5,0.5", scale=1.05, duration = 0.2, isblock=true)]
+[charslot]
+[charslot(slot = "m", name = "avg_npc_1037_1#8$1")]
+[Delay(time=0.2)]
+[PlaySound(key="$bodyfalldown3", volume=1)]
+[charslot(slot = "m", posfrom = "0,0", posto = "-20, -50", afrom = 1, ato = 0, duration = 0.5)]
+[charslot(slot = "m", action="zoom", poszoom = "0.5,0.5", scale=0.95, duration = 0.5, isblock=true)]
+[Delay(time=1)]
+[name="Benny"]Ngh, coff…
+[dialog]
+[charslot]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[PlaySound(key="$d_avg_gunshot", volume=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[PlaySound(key="$d_avg_bulletshtland", volume=1)]
+[charslot(slot = "m", name = "avg_1034_jesca2_1#11$1", duration=0.5, isblock=true)]
+[name="Jessica"]Ve lo dico per l'ultima volta: non fate scherzi e lasciate andare il bambino. Altrimenti il prossimo colpo non sarà un avvertimento!
+[charslot]
+[charslot(slot = "r", name = "avg_npc_1044_1#1$1", focus="n")]
+[charslot(slot = "l", name = "avg_npc_1044_1#1$1", focus="l")]
+[name="Teppista spietato"]…Tsk. Però, sei una dura.
+[name="Teppista spietato"]Andiamocene. Non vale la pena rimetterci la pelle per questo marmocchio.
+[dialog]
+[PlaySound(key="$d_avg_snowrun", volume=1, loop=true, channel="b")]
+[StopSound(channel="b", fadetime=2)]
+[charslot(slot = "l", name = "avg_npc_1044_1#1$1", afrom=1, ato=0, duration=1)]
+[delay(time=0.5)]
+[stopmusic(fadetime=2)]
+[charslot(slot = "r", name = "avg_npc_1044_1#1$1", afrom=1, ato=0, duration=1, isblock=true)]
+[delay(time=2.5)]
+[PlaySound(key="$d_avg_snowrun", volume=1, loop=true, channel="b")]
+[StopSound(channel="b", fadetime=1)]
+[charslot(slot = "l", name = "avg_1034_jesca2_1#10$1", posfrom = "0,0", posto = "200, -20", afrom=1, ato=1, duration=1, isblock=true)]
+[delay(time=1)]
+[PlaySound(key="$d_avg_clothmovement", volume=1)]
+[charslot(slot = "l", name = "avg_1034_jesca2_1#10$1", posfrom = "200, -20", posto = "200, 0", afrom=1, ato=1, duration=1)]
+[charslot(slot = "r", name = "avg_npc_1037_1#7$1", posfrom = "0, -50", posto = "0, 0", duration=1, isblock=true)]
+[delay(time=1.5)]
+[charslot(slot = "r", name = "avg_npc_1037_1#7$1", focus="r")]
+[name="Benny"]Hah… hah…
+[dialog]
+[PlayMusic(key="$wasteland_loop", volume=0)]
+[musicvolume(volume=0.6, fadetime=2)]
+[charslot(slot = "l", name = "avg_1034_jesca2_1#1$1", posfrom = "200,0", posto = "0,0", afrom=1, ato=1, duration=0.8, isblock=true)]
+[delay(time=0.5)]
+[charslot(slot = "l", name = "avg_1034_jesca2_1#16$1", focus="l")]
+[name="Jessica"]Come ti chiami? Dove abiti? Ti riaccompagno a casa.
+[charslot(slot = "r", name = "avg_npc_1037_1#7$1", focus="r")]
+[name="Benny"]Mi chiamo Benny… Accompagnami alla tavola calda qui avanti, basta quello. Mio padre ci va tutte le sere, lo aspetto lì.
+[charslot(slot = "l", name = "avg_1034_jesca2_1#3$1", focus="l")]
+[name="Jessica"]Tuo padre… è il signor Leone?
+[charslot(slot = "r", name = "avg_npc_1037_1#5$1", focus="r")]
+[name="Benny"]Come fai a saperlo?
+[charslot(slot = "l", name = "avg_1034_jesca2_1#11$1", focus="l")]
+[name="Jessica"]Lo conosco. Senti, quei due parlavano di debiti… Li ha assoldati la banca per riscuotere?
+[charslot(slot = "r", name = "avg_npc_1037_1#7$1", focus="r")]
+[name="Benny"]Eh… All'inizio mandavano le lettere di sollecito, poi hanno mandato gente a piantare grane a casa nostra, e papà l'ha cacciata. Stavolta, immagino, la banca voleva usare me per costringerlo a pagare.
+[charslot(slot = "l", name = "avg_1034_jesca2_1#11$1", focus="l")]
+[name="Jessica"]Ma questo è un rapimento…
+[charslot(slot = "r", name = "avg_npc_1037_1#7$1", focus="r")]
+[name="Benny"]Tanto sulla piattaforma la polizia non c'è.
+[dialog]
+[charslot(slot = "l", name = "avg_1034_jesca2_1#11$1", focus="l")]
+[delay(time=1.5)]
+[charslot(slot = "l", name = "avg_1034_jesca2_1#13$1", focus="l")]
+[name="Jessica"]…Mi faresti vedere le bollette e i solleciti di tuo padre? Forse posso dare una mano.
+[charslot(slot = "r", name = "avg_npc_1037_1#5$1", focus="r")]
+[name="Benny"]Ma… dici sul serio? Ne ha una montagna, fanno paura…
+[dialog]
+[musicvolume(volume=0.2, fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="42_g1_mine",screenadapt="coverall")]
+[Delay(time=1)]
+[musicvolume(volume=0.6, fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[charslot(slot = "r", name = "avg_npc_1038_1#1$1", focus="n")]
+[charslot(slot = "l", name = "avg_npc_1035_1#8$1", focus="l")]
+[name="Leone"]Dopo questo giro, direi che nella torre energetica… noi non possiamo fare più niente.
+[charslot(slot = "r", name = "avg_npc_1038_1#1$1", focus="r")]
+[name="Miles"]Te l'avevo detto: Laura è una ragazza svelta e in gamba, quello che c'era da rattoppare l'ha già sistemato. Ma no, tu dovevi venire a vedere per forza.
+[charslot(slot = "l", name = "avg_npc_1035_1#2$1", focus="l")]
+[name="Leone"]Volevo solo controllare se restava qualcosa che la Blacksteel non ha fatto e che possiamo fare noi.
+[charslot(slot = "r", name = "avg_npc_1038_1#7$1", focus="r")]
+[name="Miles"]E pensi che così la Blacksteel ti pagherà di più, e tu salderai il prestito della banca?
+[charslot(slot = "l", name = "avg_npc_1035_1#2$1", focus="l")]
+[name="Leone"]…Almeno è una speranza.
+[charslot(slot = "r", name = "avg_npc_1038_1#7$1", focus="r")]
+[name="Miles"]Fai prima a sperare che piovano certificati aurei dal cielo.
+[name="Miles"]Te l'avevo già detto: vendi le quote della miniera. Ormai è l'unica strada che ti resta.
+[charslot(slot = "l", name = "avg_npc_1035_1#7$1", focus="l")]
+[name="Leone"]No.
+[charslot(slot = "r", name = "avg_npc_1038_1#7$1", focus="r")]
+[name="Miles"]Lo so che in quelle quote ci hai messo i risparmi di una vita, che ti sei pure indebitato—
+[charslot(slot = "l", name = "avg_npc_1035_1#7$1", focus="l")]
+[name="Leone"]Ho detto no, ed è no.
+[charslot(slot = "r", name = "avg_npc_1038_1#7$1", focus="r")]
+[name="Miles"]Allora ti chiedo una cosa: con i soldi della Blacksteel, quanti debiti riesci a ripianare? Non mi dirai che non ci copri neanche gli interessi?
+[charslot(slot = "l", name = "avg_npc_1035_1#8$1", focus="l")]
+[name="Leone"]…
+[charslot(slot = "r", name = "avg_npc_1038_1#1$1", focus="r")]
+[name="Miles"]Allora facciamo così: tu mi dai una mano con la manutenzione del reattore, visto che in questi giorni può bruciare il combustibile portato dalla Blacksteel.
+[name="Miles"]Io ne approfitto per farmi qualche giorno di ferie, e i soldi che mi ha dato la Blacksteel diventano la tua paga. Così strappi alla banca un po' di tempo per schiarirti le idee.
+[charslot(slot = "l", name = "avg_npc_1035_1#6$1", focus="l")]
+[name="Leone"]No, Miles. Quei soldi te li sei sudati tu. E poi che differenza c'è con il regalarmeli?
+[charslot(slot = "r", name = "avg_npc_1038_1#4$1", focus="r")]
+[name="Miles"]Questo no, quello neanche… E quando la banca ti avrà dichiarato fallito e verrà a portarti via tutto, la liquiderai con un altro “no e basta”?
+[charslot(slot = "l", name = "avg_npc_1035_1#6$1", focus="l")]
+[name="Leone"]…Un modo si troverà.
+[dialog]
+[musicvolume(volume=0.2, fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="42_g3_diner",screenadapt="coverall")]
+[Delay(time=1)]
+[musicvolume(volume=0.6, fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[charslot(slot = "m", name = "avg_1034_jesca2_1#1$1")]
+[name="Jessica"]Birra, bolletta della luce, garanzie… Fin qui tutto bene, sono cifre che posso ancora coprire…
+[charslot(slot = "m", name = "avg_4104_coldst_1#8$1")]
+[name="Helena"]Che puoi coprire… Vuoi pagare i debiti di Leone?
+[charslot(slot = "m", name = "avg_1034_jesca2_1#1$1")]
+[name="Jessica"]Se fosse possibile, sì.
+[charslot(slot = "m", name = "avg_npc_1037_1#7$1")]
+[name="Benny"]Non c'è niente che papà odi più dei favori da restituire. Quando è morto mio fratello non aveva i soldi per il funerale, e a chi voleva prestarglieli diceva che lo trattavano da mendicante.
+[name="Benny"]Alla fine è andato fuori dalla piattaforma con il signor Woodrow, a tagliare legna, a cacciare, a pescare… Due mesi a spaccarsi la schiena, e quando è tornato aveva le dita tutte deformate.
+[charslot(slot = "m", name = "avg_1034_jesca2_1#9$1")]
+[name="Jessica"]E alla fine quanto ha guadagnato?
+[charslot(slot = "m", name = "avg_npc_1037_1#1$1")]
+[name="Benny"]Due o tremila, più o meno.
+[charslot(slot = "m", name = "avg_1034_jesca2_1#10$1")]
+[name="Jessica"]…Di questo passo, i suoi debiti non si ripagheranno mai.
+[dialog]
+[PlaySound(key="$d_avg_paper1", volume=1)]
+[delay(time=1)]
+[PlaySound(key="$d_avg_paper2", volume=1)]
+[delay(time=1)]
+[charslot(slot = "m", name = "avg_1034_jesca2_1#3$1")]
+[name="Jessica"]Un momento… Il signor Leone è ancora azionista della miniera?!
+[charslot(slot = "m", name = "avg_4104_coldst_1#5$1")]
+[name="Helena"]Lasciamo perdere. Da quando la miniera ha chiuso del tutto, per tenersi quelle quote deve pagare il combustibile, la tassa sugli impianti fermi, le spese di gestione della piattaforma… Ogni anno si fa prestare un mucchio di soldi dalla banca.
+[charslot(slot = "m", name = "avg_1034_jesca2_1#10$1")]
+[name="Jessica"]M-ma è come tagliarsi le vene da solo! Anche se lo aiutassi io, non riuscirebbe mai a saldare tutto…
+[charslot(slot = "m", name = "avg_1034_jesca2_1#9$1")]
+[name="Jessica"]Se non vende le quote della miniera, al signor Leone non resterà più niente.
+[charslot(slot = "m", name = "avg_npc_1037_1#9$1")]
+[name="Benny"]Impossibile. Papà ama la sua miniera più di ogni altra cosa. Piuttosto che lasciarla, mi porterebbe con sé a spaccarci la schiena nelle terre di frontiera.
+[charslot(slot = "m", name = "avg_4104_coldst_1#9$1")]
+[name="Helena"]Benny, non parlare così. Lo sai che tuo padre non è fatto così.
+[charslot(slot = "m", name = "avg_npc_1037_1#7$1")]
+[name="Benny"]…
+[charslot(slot = "m", name = "avg_4104_coldst_1#2$1")]
+[name="Helena"]E tu, Jessica, perché tutta questa fretta? Che cosa è successo? Leone è pur sempre un azionista della miniera, la banca non dovrebbe dichiararlo fallito così presto.
+[charslot(slot = "m", name = "avg_1034_jesca2_1#9$1")]
+[name="Jessica"]Oggi ho visto della gente che cercava di rapire Benny… per costringere il signor Leone a pagare.
+[charslot(slot = "m", name = "avg_4104_coldst_1#8$1")]
+[name="Helena"]Rapirlo?!
+[charslot(slot = "m", name = "avg_4104_coldst_1#6$1")]
+[name="Helena"]Passi che stiano addosso a Leone, ma rapire un ragazzino di dieci anni o poco più… Ci vuole proprio un bello stomaco!
+[charslot(slot = "m", name = "avg_4104_coldst_1#7$1")]
+[name="Helena"]Benny, per qualche giorno stai qui da me. E quando Leone si accorgerà che suo figlio non c'è, glielo chiedo io che cavolo di padre è!
+[charslot(slot = "m", name = "avg_npc_1037_1#6$1")]
+[name="Benny"]No, non dirglielo. Non voglio che si preoccupi…
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_avg_smashtable", volume=1)]
+[charslot(slot = "m", name = "avg_4104_coldst_1#7$1")]
+[name="Helena"]Qui non si tratta di farlo preoccupare o no: deve sapere quali conseguenze ha quello che fa!
+[dialog]
+[charslot(slot = "m", name = "avg_npc_1037_1#7$1")]
+[delay(time=1)]
+[name="Benny"]Io… io devo tornare a casa.
+[charslot(slot = "m", name = "avg_4104_coldst_1#5$1")]
+[name="Helena"]Eh… ma come ha fatto quel testone ad avere un figlio d'oro come te?
+[charslot(slot = "m", name = "avg_1034_jesca2_1#1$1")]
+[name="Jessica"]In ogni caso, se il signor Leone accettasse di vendere le quote, con in più qualche rimborso fiscale e qualche agevolazione che gli sono sfuggiti, dovrebbe riuscire a saldare il debito.
+[charslot(slot = "m", name = "avg_4104_coldst_1#8$1")]
+[name="Helena"]Ne sei sicura?
+[charslot(slot = "m", name = "avg_1034_jesca2_1#14$1")]
+[name="Jessica"]Io… direi di sì.
+[charslot(slot = "m", name = "avg_4104_coldst_1#6$1")]
+[name="Helena"]Bene. Mi sa che c'è proprio bisogno di qualcuno che gli dia una svegliata: non può più andare avanti a fare di testa sua.
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=2)]
+[charslot]
+[Background(image="42_g4_bank",screenadapt="coverall")]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[charslot(slot = "m", name = "avg_npc_1039_1#1$1",duration=1.5, isblock=true)]
+[delay(time=1)]
+[charslot(slot = "m", name = "avg_npc_1039_1#2$1")]
+[name="Sylvia"]Finalmente è finita…
+[charslot(slot = "m", name = "avg_npc_1039_1#3$1")]
+[name="Sylvia"]Ma perché l'interruttore generale di tutto l'edificio sta a cento passi esatti dal portone? È un'altra lungimirante trovata del fondatore della banca?
+[dialog]
+[delay(time=1)]
+[charslot(slot = "m", name = "avg_npc_1039_1#10$1")]
+[name="Sylvia"]…Ma figuriamoci.
+[name="Sylvia"]…Non c'è proprio nessuna logica.
+[dialog]
+[PlaySound(key="$d_avg_spotlightc", volume=0.4)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.01, block=true)]
+[delay(time=1.5)]
+[PlaySound(key="$d_gen_walk_n", volume=0.5)]
+[charslot(duration=2, isblock=true)]
+[name="Sylvia"]Un passo, due passi, tre passi… Al settimo c'è un bancone, e lì si gira a sinistra…
+[name="Sylvia"]…Ventiquattro, venticinque, ventisei… Ahi, ho urtato quella lampada.
+[dialog]
+[PlaySound(key="$d_gen_walk_n", volume=0.2)]
+[delay(time=1)]
+[name="Sylvia"]Cinquantasette, cinquantotto, cinquantanove…
+[name="Sylvia"]Cento.
+[dialog]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=1)]
+[charslot]
+[Background(image="42_g7_sonwydowntown_n",screenadapt="coverall")]
+[Delay(time=1)]
+[playMusic(intro="$loneliness_intro", key="$loneliness_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[PlaySound(key="$rungeneral", volume=1)]
+[Delay(time=1)]
+[charslot(slot = "m", name = "avg_npc_1042_1#1$1", duration=1.5, isblock=true)]
+[name="Uomo agitato"]Buonasera…
+[charslot(slot = "m", name = "avg_npc_1039_1#1$1")]
+[name="Sylvia"]…Buonasera?
+[charslot(slot = "m", name = "avg_npc_1042_1#1$1")]
+[name="Uomo agitato"]La banca è ancora aperta, vero? Io… vorrei chiedere un prestito—
+[charslot(slot = "m", name = "avg_npc_1042_1#1$1", focus="n")]
+[name="Donna irascibile"]Sylvia? Sylvia, vieni qui, presto! Vorrei chiedere un prestito alla banca, non è che mi faresti un piccolo sconto sugli interessi? Lo so, non avrei dovuto essere sempre così dura con te—
+[dialog]
+[charslot]
+[Delay(time=1)]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[charslot(slot = "m", name = "avg_npc_1043_1#1$1", duration=1.5, isblock=true)]
+[Delay(time=1.5)]
+[name="Donna irascibile"]Tu… che ci fai qui?
+[charslot(slot = "m", name = "avg_npc_1042_1#1$1")]
+[name="Uomo agitato"]…E tu… che cosa ci fai tu, qui…
+[charslot(slot = "m", name = "avg_npc_1039_1#7$1")]
+[name="Sylvia"]Mi dispiace molto, signori, per oggi siamo chiusi…
+[dialog]
+[charslot]
+[PlaySound(key="$d_avg_wind", volume=1)]
+[delay(time=2)]
+Davanti a marito e moglie che si fissano senza una parola, Sylvia abbassa la testa e si allontana dal portone della banca.
+[dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="42_g7_sonwydowntown_n",screenadapt="coverall")]
+[Delay(time=1)]
+[PlaySound(key="$d_avg_snowstormflp", volume=0, loop=true, channel="a")]
+[SoundVolume(volume=0.8, channel="a",fadetime=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[Delay(time=1)]
+Per tutta la strada le tiene compagnia il buio, così denso che i lampioni non riescono a dissiparlo, e le cinge affettuoso il collo.
+Da quando è morta sua madre, ogni giorno torna dal lavoro così.
+[dialog]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[charslot(slot = "m", name = "avg_npc_1039_1#1$1", duration=2, isblock=true)]
+[name="Sylvia"]…Milleottocentosettantasette, milleottocentosettantotto. Eccomi.
+[dialog]
+[PlaySound(key="$doorknockquite", volume=1)]
+[Delay(time=2)]
+[charslot(slot = "m", name = "avg_npc_1039_1#9$1")]
+[name="Sylvia"]Mamma, sono a casa.
+[dialog]
+[Delay(time=2)]
+[SoundVolume(volume=0.2, channel="a",fadetime=2)]
+[charslot(slot = "m", name = "avg_npc_1039_1#1$1")]
+[Delay(time=2)]
+[charslot(slot = "m", name = "avg_npc_1039_1#1$1", focus="n")]
+Passa un lungo momento, ma dietro la porta c'è sempre e solo silenzio.
+[dialog]
+[charslot(slot = "m", name = "avg_npc_1039_1#8$1")]
+[PlaySound(key="$d_avg_key", volume=1)]
+[Delay(time=1.5)]
+[PlaySound(key="$dooropenquite", volume=1)]
+[Delay(time=1)]
+[charslot(duration=1, isblock=true)]
+Dopo un po' tira fuori le chiavi, apre la porta, struscia le suole sullo zerbino e si lascia alle spalle, in strada, quel buio che toglie il respiro.
+[dialog]
+[PlaySound(key="$doorclosequite", volume=1)]
+[Delay(time=2)]
+[StopSound(channel="a", fadetime=2)]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=2)]
+[charslot]
+[Background]
+[Image]

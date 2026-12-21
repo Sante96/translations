@@ -1,0 +1,610 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[stopmusic]
+[Dialog]
+[Background(image="bg_desert_1",screenadapt="showall")]
+[Delay(time=1)]
+[curtain(direction = 0,fillfrom = 0.01,fillto = 0.15, fadetime=0.1)]
+[curtain(direction = 4,fillfrom = 0.01,fillto = 0.15, fadetime=0.1)]
+[playMusic(intro="$path_intro", key="$path_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=2)]
+[PlaySound(key="$transmission", volume=1)]
+[Delay(time=1.5)]
+[name="Radio"]…Dal 1097, a causa dell'attività sempre più intensa del vulcano, lo Stato Libero di Siesta ha avviato il “Progetto di trasferimento”, secondo il piano del sindaco Herman Doykos.
+[name="Radio"]Entro l'inizio del 1099 si prevede che oltre il novanta per cento dei cittadini di Siesta dirà addio al vulcano e alla spiaggia, per cominciare una nuova vita su una città mobile…
+[name="Camionista"]Mettiamo le cose in chiaro, ragazzina: i soldi che mi hai dato bastano solo fino al prossimo punto di sosta. Da lì in poi te la devi cavare da sola.
+[Dialog]
+[charslot(slot="m",name="avg_npc_1015_1#1$1",duration=1)]
+[delay(time=2)]
+[name="Ragazza abbattuta"]Sì… me la caverò.
+[charslot(slot="m",name="avg_npc_1015_1#1$1",focus="none")]
+[name="Camionista"]La fai facile. Una ragazzina della tua età che se ne va all'estero da sola… lo sai quanto sono pericolose le lande?
+[name="Camionista"]Perché vai a Siesta? Di nascosto dai tuoi, dietro al tuo gruppo preferito?
+[charslot(slot="m",name="avg_npc_1015_1#8$1",focus="m")]
+[name="Ragazza abbattuta"]A cercare lavoro.
+[charslot(slot="m",name="avg_npc_1015_1#8$1",focus="none")]
+[name="Camionista"]Andare da Columbia a Siesta per lavorare? Sembra che tu abbia vissuto fuori dal mondo per settant'anni.
+[name="Camionista"]In effetti tempo fa era un bel posto per fare fortuna: dicono che sul vulcano bastava raccogliere una manciata di terra per trovarci dentro dell'ossidiana.
+[name="Camionista"]Ma adesso, se cerchi un lavoro per campare, Columbia offre comunque più occasioni.
+[charslot(slot="m",name="avg_npc_1015_1#1$1",focus="m")]
+[name="Ragazza abbattuta"]Prima di laurearmi ho firmato con un'impresa edile. Appena finito il tirocinio c'è stato un grave incidente in cantiere: all'azienda serviva un capro espiatorio, e hanno scaricato tutta la colpa su di me.
+[charslot(slot="m",name="avg_npc_1015_1#2$1",focus="m")]
+[name="Ragazza abbattuta"]Con quella macchia sul curriculum non trovavo più lavoro, potevo solo aggregarmi a piccole squadre di demolizione. Hanno usato male gli esplosivi di Originium, io sono rimasta ferita per sbaglio e ho preso l'oripatia.
+[name="Ragazza abbattuta"]Avrei voluto restare in una città mobile, ma quando ho pagato l'assicurazione sanitaria sono incappata in un truffatore, e ho perso anche gli ultimi risparmi.
+[charslot(slot="m",name="avg_npc_1015_1#2$1",focus="none")]
+[name="Camionista"]…Be', sfortunata lo sei di sicuro.
+[Dialog]
+[charslot]
+[PlaySound(key="$transmission", volume=1)]
+[Delay(time=0.5)]
+[name="Radio"]L'oripatia ti tormenta? Non sarà lei a impedirti di diventare un fondatore della Federazione, un pioniere della frontiera!
+[name="Radio"]Le squadre di pionieri offrono a ogni figlio di Columbia l'occasione di inseguire un futuro di benessere e prosperità…
+[charslot(slot="m",name="avg_npc_1015_1#1$1",focus="m")]
+[name="Ragazza abbattuta"]Mi sono detta che era ora di cambiare posto dove vivere… Il nonno diceva che Siesta è bellissima.
+[charslot(slot="m",name="avg_npc_1015_1#1$1",focus="none")]
+[name="Camionista"]E va bene, ragazzina. Ti auguro di avere un po' più di fortuna, là.
+[charslot(slot="m",name="avg_npc_1015_1#9$1",focus="m")]
+[stopmusic(fadetime=1.5)]
+[name="Ragazza abbattuta"]Sono sicura che andrà così.
+[Dialog]
+[charslot]
+[PlaySound(key="$transmission", volume=1)]
+[Delay(time=0.5)]
+[name="Radio"]Ho smarrito la mia direzione♪
+[name="Radio"]Ho smarrito la mia strada♪
+[Dialog]
+[PlaySound(key="$transmission", volume=1)]
+[Delay(time=0.5)]
+[PlaySound(key="$transmission", volume=1)]
+[Delay(time=0.7)]
+[PlaySound(key="$transmission", volume=1)]
+[Delay(time=1)]
+La voce della radio di bordo si fa strana: fischi e scariche prendono il posto della ballata rilassante di prima. 
+Il camion perde di colpo potenza e, piano piano, si ferma in mezzo alle terre selvagge.
+[name="Camionista"]Ma che diavolo… Che succede?
+[Dialog]
+[PlaySound(key="$sportscarstart", volume=1,channel="1")]
+[Delay(time=0.65)]
+[StopSound(channel="1")]
+[Delay(time=1.5)]
+[PlaySound(key="$sportscarstart", volume=1,channel="1")]
+[Delay(time=0.65)]
+[StopSound(channel="1")]
+[Delay(time=1.5)]
+[PlaySound(key="$sportscarstart", volume=1,channel="1")]
+[Delay(time=0.8)]
+[StopSound(channel="1")]
+[PlaySound(key="$d_avg_engingivup",volume=1,channel="2")]
+[CameraShake(duration=1, xstrength=40, ystrength=10, vibrato=20, randomness=90, fadeout=true, block=false)]
+[Delay(time=2.5)]
+[name="Camionista"]…
+[charslot(slot="m",name="avg_npc_1015_1#3$1",focus="m")]
+[name="Ragazza abbattuta"]…
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[curtain]
+[Delay(time=2)]
+[charslot(slot="l",name="avg_npc_1005_1#10$1")]
+[charslot(slot="r",name="avg_npc_994_1#1$1")]
+[Background(image="41_g9_purewhitevolcano_inside",screenadapt="showall")]
+[PlayMusic(intro="$farce_intro", key="$farce_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[charslot(slot="l",name="avg_npc_1005_1#10$1",focus="l")]
+[name="Snowsant"]Signora, potrei avere un'altra porzione di questo dolce in offerta?
+[charslot(slot="r",name="avg_npc_994_1#1$1",focus="r")]
+[name="Negoziante alla moda"]Certo! O magari ti va di provare un altro gusto?
+[charslot(slot="l",name="avg_npc_1005_1#4$1",focus="l")]
+[name="Snowsant"]Si vede che Siesta è una meta turistica, i prezzi sono tutt'altra cosa rispetto a Columbia…
+[charslot(slot="l",name="avg_npc_1005_1#11$1",focus="l")]
+[name="Snowsant"]I dolci qui sembrano tutti così raffinati, e anche i cocktail sono bellissimi…
+[charslot(slot="r",name="avg_npc_994_1#5$1",focus="r")]
+[name="Negoziante alla moda"]Certo, sono tutte creazioni mie: altrove non le trovi.
+[name="Negoziante alla moda"]E ogni cocktail che facciamo ha una sua storia. Per esempio questo, “Spiaggia alla noce moscata”…
+[Dialog]
+[charslot]
+[charslot(slot="m",name="avg_4106_bryota_1#10$1",focus="m")]
+[name="Enis"]Ehi, ehi—
+[name="Enis"]Quei due seduti laggiù, sono amici anche loro?
+[Dialog]
+[charslot]
+[charslot(slot="l",name="avg_4106_bryota_1#10$1",focus="r")]
+[charslot(slot="r",name="avg_npc_1005_1#10$1",focus="r")]
+[name="Snowsant"]Sì, siamo tutti di Lungmen, e siamo pure colleghi nella stessa compagnia. Andiamo molto d'accordo.
+[charslot(slot="l",name="avg_4106_bryota_1#20$1",focus="l")]
+[name="Enis"]E allora perché quei due hanno l'aria di stare per azzuffarsi da un momento all'altro…
+[charslot(slot="r",name="avg_npc_1005_1#7$1",focus="r")]
+[name="Snowsant"]Anche i buoni amici ogni tanto litigano…
+[Dialog]
+[charslot]
+[charslot(slot="l",name="avg_1033_swire2_1#8$1",focus="r")]
+[charslot(slot="r",name="avg_npc_990_1#10$1",focus="r")]
+[name="Bison"]Non mi aspettavo che venisse qui di persona, direttrice Swire.
+[charslot(slot="l",name="avg_1033_swire2_1#8$1",focus="l")]
+[name="Swire"]Anche all'L.G.D. ci sono le ferie. Prendersele quando spettano non è un problema, no?
+[charslot(slot="r",name="avg_npc_990_1#10$1",focus="r")]
+[name="Bison"]Signorina Swire, so benissimo perché è venuta qui.
+[charslot(slot="r",name="avg_npc_990_1#3$1",focus="r")]
+[name="Bison"]Devo ammettere che vedere il suo nome e quello del gruppo della sua famiglia nell'elenco dei concorrenti per la costruzione della nuova piattaforma e la riqualificazione della via commerciale mi ha sorpreso.
+[charslot(slot="r",name="avg_npc_990_1#3$1",focus="none")]
+[CameraShake(duration=0.5, xstrength=15, ystrength=15, vibrato=20, randomness=70, fadeout=true, block=false)]
+[name="Enis"]Coff coff coff coff coff—
+[name="Snowsant"]Signor Enis! C-che le succede!
+[name="Enis"]Mi sono spav… no, mi è andato di traverso…
+[charslot(slot="l",name="avg_1033_swire2_1#6$1",focus="l")]
+[name="Swire"]Mh-mh, della collaborazione tra la MountainDash Logistics e Siesta avevo sentito parlare da un pezzo. Anche voi avete messo gli occhi su questa piattaforma per la posizione, per costruirci un centro logistico, vero? Ed Eurill?
+[charslot(slot="r",name="avg_npc_990_1#10$1",focus="r")]
+[name="Bison"]Del progetto, adesso, ho io la piena responsabilità.
+[name="Bison"]Può metterla così: la “Mountaincomm Trade” che rappresento è una controllata della MountainDash Logistics, ma non dipende in nessun modo dalle sue risorse.
+[charslot(slot="l",name="avg_1033_swire2_1#10$1",focus="l")]
+[name="Swire"]Non dipende in nessun modo dalle risorse di famiglia: tipica frase da figlio di papà. Quindi anche stavolta è venuto in bicicletta?
+[charslot(slot="r",name="avg_npc_990_1#3$1",focus="r")]
+[name="Bison"]Signorina Swire, in un'occasione come questa la prego di non scherzare…
+[charslot(slot="l",name="avg_1033_swire2_1#8$1",focus="l")]
+[name="Swire"]Va bene. Visto che è un incontro d'affari, andiamo dritti al punto.
+[name="Swire"]Questo progetto è molto promettente, e sono in tanti a tenerlo d'occhio. Naturalmente interessa molto anche a me.
+[name="Swire"]Finché la MountainDash Logistics non avrà firmato un contratto ufficiale con Siesta, siamo concorrenti alla pari.
+[charslot(slot="r",name="avg_npc_990_1#10$1",focus="r")]
+[name="Bison"]Se è così, posso permettermi di chiederle quali sono i suoi piani per quest'area?
+[charslot(slot="l",name="avg_1033_swire2_1#8$1",focus="l")]
+[name="Swire"]Questo direi che è… un segreto commerciale?
+[charslot(slot="l",name="avg_1033_swire2_1#6$1",focus="l")]
+[name="Swire"]Che sia un centro commerciale o una pista da sci, qualunque investimento che porti un ritorno economico ha motivo di partecipare alla gara.
+[charslot(slot="l",name="avg_1033_swire2_1#1$1",focus="l")]
+[name="Swire"]Ah, venendo qui ho visto delle terme vulcaniche artificiali. Carine, devo dire. Magari investo e trasformo tutta la zona in un villaggio termale.
+[charslot(slot="r",name="avg_npc_990_1#11$1",focus="r")]
+[name="Bison"]Signorina Swire, credo che qui si stia parlando di una cosa seria.
+[name="Bison"]So che la sua famiglia è un pilastro insostituibile del commercio di Lungmen, e che anche lei ha dato un contributo notevole allo sviluppo della città.
+[name="Bison"]Ma la pianificazione di quest'area di Nuova Siesta non è una semplice operazione commerciale: bisogna considerare anche lo sviluppo a lungo termine di tutta la città e il sostentamento di chi ci abita.
+[name="Bison"]Se per lei è soltanto un gioco, le consiglio di togliersi quest'idea dalla testa…
+[charslot(slot="l",name="avg_1033_swire2_1#2$1",focus="l")]
+[name="Swire"]Signor Bison della MountainDash Logistics.
+[name="Swire"]Se crede davvero nella sua proposta, le basta battermi a viso aperto alla gara. Che bisogno c'era di venire prima a cercarmi per dirmi tutto questo?
+[charslot(slot="l",name="avg_1033_swire2_1#8$1",focus="l")]
+[name="Swire"]Mettere in piedi un commercio internazionale su larga scala: quella della MountainDash Logistics è senz'altro un'iniziativa pionieristica. Ma essere pionieri vuol dire anche rischiare.
+[name="Swire"]Tutti e due creiamo profitto con i mezzi del commercio: da dove le viene la certezza che il suo modo sia più giusto del mio?
+[charslot(slot="r",name="avg_npc_990_1#3$1",focus="r")]
+[name="Bison"]A quanto pare non riesco a convincerla… Se insiste con questa competizione inutile, non mi resta che prepararmi a dare battaglia.
+[charslot(slot="l",name="avg_1033_swire2_1#8$1",focus="l")]
+[name="Swire"]E io ci sto volentieri. Alla gara ufficiale manca ancora un po': fino ad allora, ognuno giocherà le proprie carte.
+[Dialog]
+[charslot(slot="r",name="avg_npc_990_1#10$1",focus="all")]
+[Delay(time=0.5)]
+[charslot(slot="r",posfrom="0,0",posto="-30,0",duration=0.8)]
+[charslot(slot="l",posfrom="0,0",posto="30,0",duration=0.8)]
+[PlaySound(key="$clink", volume=1)]
+[Delay(time=1)]
+[charslot(slot="r",posfrom="-30,0",posto="0,0",duration=0.5)]
+[charslot(slot="l",posfrom="30,0",posto="0,0",duration=0.5)]
+[Delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Delay(time=2)]
+[Background(image="41_g1_siestacommercialstreet_d",screenadapt="showall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[charslot(slot="l",name="avg_1033_swire2_1#8$1",focus="l")]
+[charslot(slot="r",name="avg_npc_1005_1#1$1",focus="l")]
+[name="Swire"]Snowsant, che stai guardando?
+[charslot(slot="r",name="avg_npc_1005_1#7$1",focus="r")]
+[name="Snowsant"]Signorina Swire! Ho scoperto che c'è qualcosa che non va nel tragitto che ha fatto prima quel signore per portarci qui! A guardare queste strade, dieci chilometri non ci sono proprio…
+[charslot(slot="l",name="avg_1033_swire2_1#10$1",focus="l")]
+[name="Swire"]Ah sì? Quello è proprio insaziabile… Eh, e questa mappa da dove salta fuori?
+[charslot(slot="r",name="avg_npc_1005_1#7$1",focus="r")]
+[name="Snowsant"]Prima ho detto che volevo farmi prestare una mappa per studiare gli itinerari turistici, e il signor Enis mi ha dato questa: ha detto che è l'edizione commemorativa uscita dopo il trasferimento di Siesta…
+[name="Snowsant"]E quindi mi ha preso altri certificati aurei…
+[Dialog]
+[charslot]
+Una mappa tutta stropicciata: sopra ci sono alcuni percorsi in cui non ci si raccapezza e, al posto del mare e del vulcano, scarabocchi in stile libro illustrato.
+[charslot(slot="l",name="avg_1033_swire2_1#10$1",focus="l")]
+[charslot(slot="r",name="avg_npc_1005_1#7$1",focus="l")]
+[name="Swire"]Ma questa è la mappa che danno gratis all'ingresso della città?!
+[charslot(slot="r",name="avg_npc_1005_1#4$1",focus="r")]
+[name="Snowsant"](Stupore)
+[charslot(slot="l",name="avg_1033_swire2_1#11$1",focus="l")]
+[name="Swire"]Quel furbastro… La prossima volta che lo incontro gli do una bella lezione.
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Delay(time=2)]
+[Background(image="41_g1_siestacommercialstreet_d",screenadapt="showall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[charslot(slot="m",name="avg_4106_bryota_1#1$1",duration=1.5)]
+[Delay(time=2.5)]
+[name="Enis"]Hmm hmm♪
+[charslot(slot="m",name="avg_4106_bryota_1#1$1",focus="none")]
+[name="Cliente rilassato"]Enis! Così di buonumore: hai di nuovo spillato soldi a qualche cliente appena arrivato? Prima o poi le prendi, sai!
+[charslot(slot="m",name="avg_4106_bryota_1#5$1",focus="m")]
+[name="Enis"]Mica li ho presi alla povera gente. Che ci posso fare se oggi mi è capitata una riccona?
+[name="Enis"]L'ho sentita parlare di grandi affari con quel tizio della società commerciale: chissà quanti soldi faranno qui. Questi sono spiccioli: a nome dei cittadini di Siesta, mi prendo una piccola percentuale in anticipo.
+[charslot(slot="m",name="avg_4106_bryota_1#3$1",focus="m")]
+[name="Enis"]Si va!
+[Dialog]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[charslot(duration=1.5)]
+[Delay(time=2.5)]
+[stopmusic(fadetime=1.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Delay(time=2)]
+[Background(image="41_g8_siestavolcanomuseum_inside",screenadapt="showall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[PlaySound(key="$rungeneral", volume=1)]
+[charslot(slot="r",name="avg_npc_991_1#1$1",duration=1.5)]
+[charslot(slot="l",name="avg_npc_992_1#1$1",duration=1.5)]
+[Delay(time=2.5)]
+[charslot(slot="l",name="avg_npc_992_1#1$1",focus="l")]
+[name="Bambina curiosa"]È questa?
+[charslot(slot="r",name="avg_npc_991_1#1$1",focus="r")]
+[name="Bambino curioso"]Non mi pare. Guarda la forma della montagna lì accanto: ha tre cime, e in quella della foto ce ne sono solo due, non corrisponde…
+[name="Bambino curioso"]Cerchiamo ancora.
+[Dialog]
+[PlaySound(key="$rungeneral", volume=1)]
+[charslot(duration=1.5)]
+[Delay(time=2.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Delay(time=2.5)]
+[charslot(slot="l",name="avg_180_amgoat_1#1$1")]
+[charslot(slot="r",name="avg_npc_999_1#1$1")]
+[Background(image="41_g8_siestavolcanomuseum_inside",screenadapt="showall")]
+[PlayMusic(key="$normal_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[charslot(slot="l",name="avg_180_amgoat_1#1$1",focus="l")]
+[name="Adele"]Fiori sentinella dei vulcani…? Ricordo di aver visto questa pianta negli appunti della mamma.
+[charslot(slot="r",name="avg_npc_999_1#1$1",focus="r")]
+[name="Keller"]A Siesta circolavano leggende su di loro già molto tempo fa: una pianta che cambia colore a seconda dell'attività del vulcano. La prima volta che Katia e Magna vennero qui, la cercarono.
+[name="Keller"]Per ogni attività documentata del vulcano di Siesta si racconta che qualcuno avesse visto sui pendii una gran quantità di fiori sbocciati. Avevano colori e forme bellissimi, eppure erano un presagio di pericolo.
+[charslot(slot="l",name="avg_180_amgoat_1#1$1",focus="l")]
+[name="Adele"]E poi questi fiori sono scomparsi?
+[charslot(slot="r",name="avg_npc_999_1#2$1",focus="r")]
+[name="Keller"]In realtà sono solo leggende. Nessuno ha trovato prove che la pianta sia mai esistita, e da racconti tramandati a voce non si può dedurre nulla.
+[charslot(slot="l",name="avg_180_amgoat_1#4$1",focus="l")]
+[name="Adele"]Però, se lo stato biologico di una pianta fosse legato all'attività dell'Originium nell'ambiente circostante, la cosa avrebbe un senso.
+[charslot(slot="l",name="avg_180_amgoat_1#1$1",focus="l")]
+[name="Adele"]Se riuscissimo a trovare questi fiori, non avremmo un mezzo in più per difenderci dai disastri vulcanici?
+[charslot(slot="r",name="avg_npc_999_1#1$1",focus="r")]
+[name="Keller"]Forse. Ma non ho mai sentito parlare di fiori simili da nessun'altra parte.
+[charslot(slot="r",name="avg_npc_999_1#1$1",focus="r")]
+[name="Keller"]Siesta è fatta così: sarà che se le inventano per attirare i turisti, ma di leggende ce n'è sempre di ogni genere.
+[charslot(slot="r",name="avg_npc_999_1#2$1",focus="r")]
+[name="Keller"]Nuvole rosa nelle giornate di sole, pareti di roccia bianca sulla bocca del vulcano… E c'è sempre chi ci crede: ogni anno sono in parecchi a venire a Siesta in cerca di questi paesaggi leggendari.
+[charslot(slot="l",name="avg_180_amgoat_1#1$1",focus="l")]
+[name="Adele"]Professoressa Keller, se ricordo bene, lei e i miei genitori vi siete conosciuti proprio a Siesta?
+[charslot(slot="r",name="avg_npc_999_1#5$1",focus="r")]
+[name="Keller"]…Sì.
+[charslot(slot="l",name="avg_180_amgoat_1#8$1",focus="l")]
+[name="Adele"]Me l'hanno raccontato: erano venuti a Siesta per una spedizione sul vulcano e, in un caffè della città, hanno visto al tavolo accanto una studentessa che scriveva la tesi.
+[name="Adele"]Hanno scoperto che, guarda caso, anche lei studiava geologia, e tutti entusiasti se la sono portata dietro a scalare il vulcano.
+[charslot(slot="r",name="avg_npc_999_1#9$1",focus="r")]
+[name="Keller"]Non mi occupavo ancora di vulcani… E fu anche la prima volta che salii su quello. Il panorama era splendido, e la mia tesi finì in ritardo.
+[charslot(slot="l",name="avg_180_amgoat_1#12$1",focus="l")]
+[name="Adele"]Mamma e papà hanno sempre ricordato quei tempi con nostalgia.
+[charslot(slot="l",name="avg_180_amgoat_1#8$1",focus="l")]
+[name="Adele"]Professoressa Keller, mi racconta ancora qualcosa di allora? Vorrei conoscere meglio le loro storie…
+[charslot(slot="r",name="avg_npc_999_1#4$1",focus="r")]
+[name="Keller"]…
+[Dialog]
+[charslot(slot="r",name="avg_npc_999_1#5$1",focus="r")]
+[Delay(time=1.5)]
+La studiosa distoglie lo sguardo e riordina il pesante fascicolo che ha in mano. L'aria dei ricordi sembra durare poco, subito stemperata dalla realtà e dalle sue mille incombenze.
+[charslot(slot="r",name="avg_npc_999_1#1$1",focus="r")]
+[name="Keller"]…Concentriamoci sul lavoro che abbiamo davanti. Non è il momento delle chiacchiere.
+[Dialog]
+[charslot]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[charslot(slot="m",name="avg_npc_996_1#10$1",duration=1.5)]
+[Delay(time=2.5)]
+[name="Kahn"]Professoressa Keller.
+[Dialog]
+[charslot]
+[charslot(slot="l",name="avg_npc_999_1#1$1",focus="l")]
+[charslot(slot="r",name="avg_npc_996_1#10$1",focus="l")]
+[name="Keller"]La riunione al municipio è finita?
+[charslot(slot="r",name="avg_npc_996_1#3$1",focus="r")]
+[name="Kahn"]La gente protesta sempre di più contro l'abbandono della vecchia costa. Il municipio si è fissato con la previsione esatta della data dell'eruzione, e pretende che garantiamo noi per le stime che diamo.
+[charslot(slot="r",name="avg_npc_996_1#10$1",focus="r")]
+[name="Kahn"]Ho rifiutato categoricamente: è impossibile, oltre che irresponsabile. Facciamo il possibile perché le stime siano precise, ma l'osservazione scientifica non risponde dei sondaggi del governo.
+[charslot(slot="l",name="avg_npc_999_1#8$1",focus="l")]
+[name="Keller"]Grazie di occuparti di queste seccature al posto mio, dottor Kahn.
+[charslot(slot="r",name="avg_npc_996_1#3$1",focus="r")]
+[name="Kahn"]Figurati. Il museo è un progetto tuo, e se ti ho promesso una mano è perché tu possa concentrarti meglio su quello che va fatto.
+[charslot(slot="r",name="avg_npc_996_1#12$1",focus="r")]
+[name="Kahn"]Credo che sia una cosa importante per tutti i vulcanologi, e spero anche—
+[charslot(slot="r",name="avg_npc_996_1#7$1",focus="r")]
+[name="Kahn"]Adele…?
+[Dialog]
+[charslot]
+[charslot(slot="m",name="avg_180_amgoat_1#5$1",focus="m")]
+[name="Adele"]Signor Kahn!
+[Dialog]
+[charslot]
+[charslot(slot="l",name="avg_npc_999_1#7$1",focus="l")]
+[charslot(slot="r",name="avg_npc_996_1#7$1",focus="l")]
+[name="Keller"]Me n'ero dimenticata: voi due dovreste già conoscervi.
+[charslot(slot="r",name="avg_npc_996_1#10$1",focus="r")]
+[name="Kahn"]…
+[charslot(slot="r",name="avg_npc_996_1#3$1",focus="r")]
+[name="Kahn"]…Certo.
+[charslot(slot="r",name="avg_npc_996_1#10$1",focus="r")]
+[name="Kahn"]Sei stata tu a far venire Adele?
+[charslot(slot="l",name="avg_npc_999_1#2$1",focus="l")]
+[name="Keller"]Tra le collezioni del museo ci sono i risultati delle ricerche dei coniugi Naumann, e l'eruzione del vulcano di Siesta è un'occasione rara di osservazione. Per rispetto verso la volontà di Adele…
+[charslot(slot="r",name="avg_npc_996_1#10$1",focus="r")]
+[name="Kahn"]Pensavo solo che per un lavoro del genere non ci fosse bisogno di coinvolgere una mal… una ragazza così delicata.
+[Dialog]
+[charslot]
+[charslot(slot="m",name="avg_180_amgoat_1#8$1",focus="m")]
+[name="Adele"]Signor Kahn, in realtà sono in vacanza, e ne approfitto per dare una mano. Questo lavoro non mi pesa…
+[Dialog]
+[charslot]
+[charslot(slot="l",name="avg_npc_999_1#8$1",focus="l")]
+[charslot(slot="r",name="avg_npc_996_1#10$1",focus="l")]
+[name="Keller"]Anche Kahn ha ragione: non avrei dovuto trascurare le tue condizioni di salute. Devi riguardarti, Adele.
+[name="Keller"]Per oggi fermiamoci qui. Dottor Kahn, posso chiederti di riaccompagnare Adele al suo alloggio?
+[charslot(slot="r",name="avg_npc_996_1#3$1",focus="r")]
+[name="Kahn"]…Certo.
+[Dialog]
+[stopmusic(fadetime=1.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Delay(time=2)]
+[charslot(slot="l",name="avg_4106_bryota_1#1$1")]
+[charslot(slot="r",name="avg_npc_994_1#1$1")]
+[Background(image="41_g9_purewhitevolcano_inside",screenadapt="showall")]
+[playMusic(intro="$path_intro", key="$path_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=0.5)]
+[PlaySound(key="$d_avg_fauceton",volume=0.3,loop=true,channel="1")]
+[PlaySound(key="$d_avg_dishes",volume=1,loop=false,channel="4")]
+[charslot(slot="l",action="jump",power=2,times=5,duration=5,isblock=false)]
+[Delay(time=3.5)]
+[charslot(slot="r",name="avg_npc_994_1#1$1",focus="r")]
+[name="Negoziante alla moda"]Ottimo lavoro! Era da un po' che nessuno ci portava clienti. Ti premio con un cocktail: assaggia.
+[Dialog]
+[charslot(slot="l",name="avg_4106_bryota_1#1$1",focus="l")]
+[PlaySound(key="$d_avg_faucetoff",channel="2")]
+[StopSound(channel="1")]
+[charslot(slot="l",action="jump",power=1,times=1,duration=1,isblock=true)]
+[Delay(time=0.5)]
+[charslot(slot="l",name="avg_4106_bryota_1#1$1",focus="l")]
+[name="Enis"]Vuoi farmi fare di nuovo da cavia per uno dei tuoi drink originali, eh…
+[Dialog]
+[charslot(slot="l",posfrom="0,0",posto="20,0",duration=1,isblock=true)]
+[charslot(slot="l",posfrom="20,0",posto="0,0",duration=1,isblock=true)]
+[PlaySound(key="$d_avg_drinkswllw",channel="3")]
+[Delay(time=1.5)]
+[charslot(slot="l",name="avg_4106_bryota_1#2$1",focus="l")]
+[Delay(time=1.5)]
+[charslot(slot="r",name="avg_npc_994_1#5$1",focus="r")]
+[name="Negoziante alla moda"]Stavolta l'ho chiamato “Tramonto di cotone”. Che te ne pare?
+[charslot(slot="l",name="avg_4106_bryota_1#2$1",focus="l")]
+[name="Enis"]Mh… ha un sapore… come dire… molto innovativo.
+[charslot(slot="r",name="avg_npc_994_1#5$1",focus="r")]
+[name="Negoziante alla moda"]Che lingua velenosa.
+[name="Negoziante alla moda"]A proposito, la ragazza di prima è una tua amica?
+[charslot(slot="l",name="avg_4106_bryota_1#6$1",focus="l")]
+[name="Enis"]Lei… lascia perdere, non avrei il coraggio di farci amicizia.
+[charslot(slot="r",name="avg_npc_994_1#3$1",focus="r")]
+[name="Negoziante alla moda"]Mh, peccato.
+[name="Negoziante alla moda"]Senti un po': camionista, corriere, bigliettaio, e di recente pure istruttore di nuoto… A che numero di lavori siamo arrivati?
+[charslot(slot="l",name="avg_4106_bryota_1#2$1",focus="l")]
+[name="Enis"]È pur sempre alta stagione, bisogna approfittarne…
+[charslot(slot="r",name="avg_npc_994_1#1$1",focus="r")]
+[name="Negoziante alla moda"]Tutta questa fretta di fare soldi: c'è una ragazza che ti piace?
+[name="Negoziante alla moda"]Se la paghetta non ti basta, puoi sempre chiedermi un anticipo sullo stipendio, eh.
+[charslot(slot="l",name="avg_4106_bryota_1#8$1",focus="l")]
+[name="Enis"]Io non—
+[charslot(slot="l",name="avg_4106_bryota_1#2$1",focus="l")]
+[name="Enis"]Ma dai… con gli incassi del locale di questi mesi, è già tanto se mi dai da mangiare. Se hai davvero tempo da perdere, pensa piuttosto alla retta del convitto dei due piccoletti.
+[charslot(slot="r",name="avg_npc_994_1#1$1",focus="r")]
+[name="Negoziante alla moda"]Non sottovalutarmi: in confronto alle burrasche che ho passato, queste difficoltà non sono niente.
+[charslot(slot="l",name="avg_4106_bryota_1#20$1",focus="l")]
+[name="Enis"]Adesso mi racconti di nuovo di quando da giovane, in Kazimierz, guidavi la gente contro il signore locale a suon di rock, poi hai spopolato nella scena rock di Siesta, e alla fine ti sei ritirata qui ad aprire questo bar?
+[charslot(slot="r",name="avg_npc_994_1#5$1",focus="r")]
+[name="Negoziante alla moda"]Oh, te lo ricordi bene, eh.
+[charslot(slot="l",name="avg_4106_bryota_1#20$1",focus="l")]
+[name="Enis"]Ho passato l'età delle favole della buonanotte…
+[charslot(slot="l",name="avg_4106_bryota_1#17$1",focus="l")]
+[name="Enis"]A proposito, volevo discutere con te di una cosa.
+[name="Enis"]Vedi, è dall'anno scorso che il locale non va granché, e ho sentito che le terme vulcaniche artificiali di là se la cavano piuttosto bene. Certo, se…
+[charslot(slot="r",name="avg_npc_994_1#4$1",focus="r")]
+[name="Negoziante alla moda"]Ehi, ehi, che ti frulla di nuovo per la testa?
+[charslot(slot="l",name="avg_4106_bryota_1#20$1",focus="l")]
+[name="Enis"]…
+[charslot(slot="r",name="avg_npc_994_1#4$1",focus="r")]
+[name="Negoziante alla moda"]Non avere tanta fretta, giovanotto: questo locale non l'hai ancora ereditato. Sulla carta la padrona sono ancora io.
+[name="Negoziante alla moda"]Questo è il cocktail bar più figo di tutta Siesta. Dalla vecchia Siesta alla Nuova non è cambiato di una virgola, e non ho motivo di mollarlo per qualche mese di magra.
+[charslot(slot="l",name="avg_4106_bryota_1#10$1",focus="l")]
+[name="Enis"]Non è solo un periodo… Quelli del municipio sono già venuti un sacco di volte: potrebbero demolire l'intera via.
+[charslot(slot="r",name="avg_npc_994_1#4$1",focus="r")]
+[name="Negoziante alla moda"]Eppure l'insegna del negozio accanto l'hai riparata volentieri. La nostra è rotta da un pezzo: com'è che quella non hai voglia di aggiustarla?
+[charslot(slot="l",name="avg_4106_bryota_1#20$1",focus="l")]
+[name="Enis"]E basterebbe appendere un'insegna per salvare il locale…?
+[charslot(slot="r",name="avg_npc_994_1#5$1",focus="r")]
+[name="Negoziante alla moda"]Ehi, non fasciarti la testa prima di rompertela. La vita è ben lontana dall'essere brutta come te la immagini.
+[name="Negoziante alla moda"]Non portarti tutti questi pensieri addosso. Fa' quello che si fa alla tua età.
+[charslot(slot="l",name="avg_4106_bryota_1#17$1",focus="l")]
+[name="Enis"]…Quando sarà finito questo periodo pieno, vorrei uscire un po' di qui, fare un giro.
+[charslot(slot="r",name="avg_npc_994_1#5$1",focus="r")]
+[name="Negoziante alla moda"]Certo! Columbia o Victoria?
+[name="Negoziante alla moda"]Anzi, puoi andare anche più lontano, proprio come fa lui. Vedere il mondo là fuori, allargare gli orizzonti, affinare le idee: queste sono le cose che valgono di più.
+[charslot(slot="r",name="avg_npc_994_1#1$1",focus="r")]
+[name="Negoziante alla moda"]È da un po' che volevo dirtelo: un ragazzo della tua età non deve avere fretta di spendere le energie in faccende troppo concrete.
+[charslot(slot="l",name="avg_4106_bryota_1#10$1",focus="l")]
+[name="Enis"]Intendevo… che potrei stare via per un bel po' di tempo.
+[Dialog]
+[charslot(slot = "l", action="shake",random=true, power=5, times=5,isblock=true,duration=0.5)]
+[charslot(slot="l",name="avg_4106_bryota_1#9$1",focus="l")]
+[Delay(time=1)]
+[charslot(slot="r",name="avg_npc_994_1#6$1",focus="r")]
+[name="Negoziante alla moda"]Ehi, che ti succede?
+[charslot(slot="l",name="avg_4106_bryota_1#15$1",focus="l")]
+[name="Enis"]Ah, ho preso un colpo spostando della roba, prima. Pensavo non fosse niente di serio.
+[Dialog]
+[charslot(slot="r",posfrom="0,0",posto="-80,0",duration=1,isblock=true)]
+[PlaySound(key="$d_avg_clothmovement", volume=1)]
+[charslot(slot="r",action="jump",power=3,times=2,duration=1.5,isblock=true)]
+[Delay(time=1)]
+[charslot(slot="l",name="avg_4106_bryota_1#10$1",focus="all")]
+[Delay(time=1.5)]
+[charslot(slot="r",posfrom="-80,0",posto="0,0",duration=1,isblock=true)]
+[charslot(slot="r",name="avg_npc_994_1#6$1",focus="r")]
+[name="Negoziante alla moda"]Mh, anche l'aria, quest'estate a Siesta, è un po' troppo secca. Devi mangiare più frutta e verdura. Vuoi che ti prepari una dieta su misura?
+[charslot(slot="l",name="avg_4106_bryota_1#10$1",focus="l")]
+[name="Enis"]Smettila di trattarmi come un bambino…
+[charslot(slot="r",name="avg_npc_994_1#5$1",focus="r")]
+[name="Negoziante alla moda"]E tu smettila di avere l'aria di uno per cui bisogna preoccuparsi. Prima di prenderti cura degli altri, comincia a sembrare tu una persona su cui contare.
+[Dialog]
+[charslot(slot="l",name="avg_4106_bryota_1#10$1",focus="l")]
+[Delay(time=1.5)]
+[charslot(slot="l",name="avg_4106_bryota_1#2$1",focus="l")]
+[name="Enis"]…Ho capito, mamma.
+[Dialog]
+[stopmusic(fadetime=1.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Delay(time=2)]
+[Background(image="41_g4_siestanewstreet_n",screenadapt="showall")]
+[PlayMusic(key="$normal_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[charslot(slot="l",name="avg_180_amgoat_1#1$1",duration=1.5)]
+[charslot(slot="r",name="avg_npc_996_1#3$1",duration=1.5)]
+[Delay(time=2.5)]
+[charslot(slot="l",name="avg_180_amgoat_1#8$1",focus="l")]
+[name="Adele"]Signor Kahn, grazie di avermi accompagnata a quest'ora.
+[name="Adele"]Avrà ancora molto lavoro da sbrigare. Da qui posso tornare da sola.
+[charslot(slot="r",name="avg_npc_996_1#10$1",focus="r")]
+[name="Kahn"]No, preferisco…
+[charslot(slot="l",name="avg_180_amgoat_1#9$1",focus="l")]
+[name="Adele"]Mi scusi, signor Kahn, potrebbe parlare un po' più forte? Qui fuori c'è rumore e non la sento bene…
+[charslot(slot="r",name="avg_npc_996_1#2$1",focus="r")]
+[name="Kahn"]…
+[charslot(slot="l",name="avg_180_amgoat_1#8$1",focus="l")]
+[name="Adele"]Dice che è preoccupato per me? Non ce n'è bisogno, ormai alla vita di tutti i giorni mi sono più o meno abituata.
+[charslot(slot="r",name="avg_npc_996_1#2$1",focus="r")]
+[name="Kahn"]Non pensavo di ritrovarti proprio a Siesta… Come stai, ultimamente?
+[name="Kahn"]La tua malattia…
+[charslot(slot="l",name="avg_180_amgoat_1#8$1",focus="l")]
+[name="Adele"]Mh… l'oripatia peggiora, è inevitabile, ma nel complesso è sotto controllo.
+[charslot(slot="l",name="avg_180_amgoat_1#8$1",focus="l")]
+[name="Adele"]Certo, nella vita di ogni giorno non posso fare a meno dell'apparecchio acustico, e nelle spedizioni mi servono anche degli occhiali… ma un po' alla volta mi ci sto abituando. Ah, e adesso so leggere benissimo il labiale!
+[charslot(slot="r",name="avg_npc_996_1#2$1",focus="r")]
+[name="Kahn"]…Per una ragazza così giovane, una sorte del genere è davvero ingiusta.
+[charslot(slot="l",name="avg_180_amgoat_1#2$1",focus="l")]
+[name="Adele"]Non è questione di giusto o ingiusto…
+[name="Adele"]A Rhodes Island ho conosciuto tanti infetti. Alcuni più giovani di me, altri ancora bambini che non capiscono niente, e nessuno sa dove si fermerà la propria vita…
+[charslot(slot="l",name="avg_180_amgoat_1#8$1",focus="l")]
+[name="Adele"]Almeno per adesso io ho un obiettivo chiaro, e un corpo che mi regge ancora abbastanza da poter fare qualcosa. In confronto a tanti altri, sono già molto fortunata.
+[charslot(slot="r",name="avg_npc_996_1#3$1",focus="r")]
+[name="Kahn"]Da quando ti ho accompagnata a Rhodes Island è già passato così tanto tempo, in un batter d'occhio. Ho sentito che vai ancora sui vulcani per i rilevamenti sul campo, e sempre più spesso.
+[charslot(slot="r",name="avg_npc_996_1#10$1",focus="r")]
+[name="Kahn"]Così rischi di… Adele, è pericoloso.
+[charslot(slot="l",name="avg_180_amgoat_1#4$1",focus="l")]
+[name="Adele"]Me l'hanno detto in tanti, tra i medici di Rhodes Island. Quanto tempo mi resta, più o meno lo so anch'io…
+[charslot(slot="l",name="avg_180_amgoat_1#2$1",focus="l")]
+[name="Adele"]Ma ci sono ancora così tante cose da finire… Non posso lasciare che le ricerche dei miei genitori finiscano così, e non voglio.
+[charslot(slot="r",name="avg_npc_996_1#2$1",focus="r")]
+[name="Kahn"]Non sei obbligata a portarle a termine tu. Sei una… malata.
+[charslot(slot="l",name="avg_180_amgoat_1#2$1",focus="l")]
+[name="Adele"]Ma senza queste ricerche non so proprio che altro potrei fare…
+[name="Adele"]Signor Kahn, la verità è che… mi mancano tanto…
+[charslot(slot="l",name="avg_180_amgoat_1#2$1",focus="none")]
+[stopmusic(fadetime=1.5)]
+[name="？？？"]Povera piccola, non hai già abbastanza catene nella vita?
+[charslot(slot="l",name="avg_180_amgoat_1#2$1",focus="l")]
+[name="Adele"]Come? Per me non sono catene…
+[charslot(slot="r",name="avg_npc_996_1#10$1",focus="r")]
+[name="Kahn"]Adele, cos'hai detto?
+[charslot(slot="l",name="avg_180_amgoat_1#3$1",focus="l")]
+[name="Adele"]Io… eh?
+[charslot(slot="r",name="avg_npc_996_1#2$1",focus="r")]
+[name="Kahn"]Adele… voglio che tu sappia che per molti anni ho lavorato al fianco della dottoressa Naumann.
+[name="Kahn"]È la maestra che più rispetto. È stata lei a portarmi via da quella cittadina sperduta e a mettermi sulla strada della ricerca.
+[charslot(slot="r",name="avg_npc_996_1#3$1",focus="r")]
+[name="Kahn"]Mi ha cambiato la vita. Se non l'avessi incontrata, starei ancora sprecando il mio tempo senza uno scopo. È un debito che non potrò mai ripagare.
+[charslot(slot="l",name="avg_180_amgoat_1#8$1",focus="l")]
+[name="Adele"]…Anche la mamma mi parlava spesso di lei: diceva che era l'allievo che stimava di più.
+[Dialog]
+[charslot(slot="r",name="avg_npc_996_1#2$1",focus="r")]
+[Delay(time=1.5)]
+Kahn esita un istante, come se stesse prendendo una decisione difficilissima.
+[playMusic(intro="$loneliness_intro", key="$loneliness_loop", volume=0.6)]
+[charslot(slot="r",name="avg_npc_996_1#12$1",focus="r")]
+[name="Kahn"]Per questo non posso assolutamente accettare che sul loro sacrificio resti un'ombra mai chiarita.
+[charslot(slot="l",name="avg_180_amgoat_1#2$1",focus="l")]
+[name="Adele"]Signor Kahn, che cosa intende? Non capisco bene…
+[Dialog]
+[charslot]
+Soffia una lieve brezza della sera, e porta con sé, appena percettibile, il suono di una chitarra acustica.
+Ai lati della strada i lampioni si accendono uno dopo l'altro, e le loro macchie di luce sfocate si uniscono in una linea che punta al “vulcano” del centro. Più lontano si alza il vapore delle terme e vela l'intero cielo notturno.
+Adele si strofina gli occhi.
+[charslot(slot="r",name="avg_npc_996_1#10$1",focus="r")]
+[charslot(slot="l",name="avg_180_amgoat_1#2$1",focus="r")]
+[name="Kahn"]Nell'ultimo anno di vita dei coniugi Naumann, tu non li hai mai visti, vero?
+[charslot(slot="l",name="avg_180_amgoat_1#2$1",focus="l")]
+[name="Adele"]Ricordo che in quel periodo erano sempre molto presi, praticamente vivevano nel laboratorio dell'università. Quando dicevo di volerli andare a trovare, c'era sempre qualche motivo per dirmi di no…
+[charslot(slot="l",name="avg_180_amgoat_1#11$1",focus="l")]
+[name="Adele"]Vuol dire che in quei giorni è successo qualcosa?
+[charslot(slot="r",name="avg_npc_996_1#12$1",focus="r")]
+[name="Kahn"]Sono uno scienziato, so bene che le conclusioni non si traggono da idee preconcette. Eppure non posso fare a meno di sospettare…
+[charslot(slot="r",name="avg_npc_996_1#12$1",focus="none")]
+[name="？？？"]Ohoh, un altro fissato da far venire il mal di testa.
+[charslot(slot="l",name="avg_180_amgoat_1#11$1",focus="l")]
+[name="Adele"]Cos…?
+[charslot(slot="r",name="avg_npc_996_1#8$1",focus="r")]
+[name="Kahn"]Adele, io non mi fido di Keller… E anche tu dovresti stare in guardia.
+[charslot(slot="r",name="avg_npc_996_1#8$1",focus="none")]
+[name="？？？"]Proprio non capisco: perché agli esseri umani piace tanto discutere con aria solenne di cose che non hanno mai visto? Perché fingere di avere una saggezza che va oltre quello che conoscono?
+[charslot(slot="l",name="avg_180_amgoat_1#2$1",focus="l")]
+[name="Adele"]Signor Kahn… dev'esserci un problema con l'apparecchio acustico, quello che ha detto non l'ho sentito bene…
+[charslot(slot="r",name="avg_npc_996_1#2$1",focus="r")]
+[name="Kahn"]…Scusami. Non ci vedevamo da tanto, e mi sono lasciato un po' trasportare.
+[name="Kahn"]È molto tardi, vai a riposare.
+[name="Kahn"]…Arrivederci.
+[Dialog]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[charslot(slot="r",posfrom="0,0",posto="100,0",duration=1.5)]
+[charslot(slot="r",afrom=1,ato=0,duration=1)]
+[Delay(time=2.5)]
+[charslot(slot="l",posfrom="0,0",posto="200,0",duration=3,isblock=true)]
+[charslot(slot="l",name="avg_180_amgoat_1#11$1",posfrom="200,0",posto="200,0",focus="l")]
+[name="Adele"]Ma che cosa voleva dire, il signor Kahn…
+[charslot(slot="l",name="avg_180_amgoat_1#11$1",posfrom="200,0",posto="200,0",focus="none")]
+[stopmusic(fadetime=1.5)]
+[name="？？？"]Piccola, ehi, piccola?
+[name="？？？"]Ehm ehm, pronto, mi senti?
+[charslot(slot="l",name="avg_180_amgoat_1#3$1",posfrom="200,0",posto="200,0",focus="l")]
+[name="Adele"]C'è qualcuno che mi chiama?
+[Dialog]
+[charslot]
+[delay(time=0.5)]
+[charslot(slot="m",name="avg_npc_1014_1#1$1",afrom=0,ato=0,action="zoom",poszoom="0.5,0.5",scale=0.6,duration=0,isblock=false)]
+[Delay(time=0.1)]
+[PlaySound(key="$d_avg_blcksheepborn", volume=1,channel="1")]
+[charslot(slot="m",action="zoom",poszoom="0.5,0.5",scale=1,duration=0.35,isblock=false)]
+[charslot(slot="m",afrom=0,ato=1,duration=0.3,isblock=false)]
+[CameraShake(duration=0.3, xstrength=20, ystrength=20, vibrato=30, randomness=50, fadeout=true, block=false)]
+[bgeffect(name="$eb_sheepshow",layer=1)]
+[Delay(time=1.5)]
+[name="？？？"]Salve?
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=2)]
+[charslot]
+[Image]

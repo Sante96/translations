@@ -1,0 +1,387 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[Background(image="bg_ltroom",screenadapt="coverall")]
+[playMusic(intro="$darkness02_intro",key="$darkness02_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=2)]
+[name="Ospite dell'intervista"]Le vaste terre di frontiera nascondono ancora un notevole potenziale di sviluppo, e siamo lieti di accogliervi tutti quei cittadini il cui talento non ha ancora trovato spazio.
+[name="Ospite dell'intervista"]E anche per chi resta fedele alla propria terra abbiamo pronto qualcosa: il piano di riqualificazione delle piattaforme.
+[name="Presentatore"]Il piano di riqualificazione delle piattaforme?
+[name="Ospite dell'intervista"]Per alcune piattaforme dall'industria ormai arretrata abbiamo messo a punto un piano che le rimetterà completamente a nuovo. Le imprese ad alta tecnologia attirate dal governo dello stato sfrutteranno queste preziose piattaforme per sviluppare settori d'avanguardia.
+[name="Presentatore"]Che notizia entusiasmante! Immagino che gli abitanti di quelle piattaforme non vedano l'ora di assistere a un futuro così luminoso.
+[name="Ospite dell'intervista"]Il governo dello stato ha già preparato un piano di riqualificazione per diverse piattaforme: Bayswood, Deadhorse, Davistown…
+[name="Presentatore"]Chissà se tra i nostri telespettatori c'è qualcuno che vive lì. Per loro dev'essere la prima bella notizia dell'anno nuovo!
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[delay(time=1)]
+[Background(image="42_g9_modernoffice",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[charslot(slot = "left", name = "avg_npc_176",duration = 1)]
+[charslot(slot = "right", name = "avg_npc_1036_1#1$1",duration = 1)]
+[delay(time=1.5)]
+[charslot(slot = "left", name = "avg_npc_176",focus="l")]
+[name="Presidente della banca"]Signor Cliff, al pensiero di poter ammirare con i miei occhi l'imponenza di Fort Barron, non sto più nella pelle.
+[charslot(slot = "r", name = "avg_npc_1036_1#8$1",focus="r")]
+[name="“Clip” Cliff"]Lei è troppo gentile… Poter collaborare con un'azienda come la vostra è una fortuna per noi.
+[charslot(slot = "left", name = "avg_npc_176",focus="l")]
+[name="Presidente della banca"]Ahah, signor Cliff, se possibile vorremmo proseguire la nostra collaborazione anche per certi affari nelle terre di frontiera.
+[charslot(slot = "r", name = "avg_npc_1036_1#8$1",focus="r")]
+[name="“Clip” Cliff"]È proprio quello che pensavamo anche noi.
+[charslot(slot = "left", name = "avg_npc_176",focus="l")]
+[name="Presidente della banca"]Conversare con lei è sempre un piacere, e spero che continui a esserlo. Il traino, dopotutto, è un processo lungo: ci saluteremo soltanto in primavera, quando la neve si sarà sciolta del tutto.
+[charslot(slot = "r", name = "avg_npc_1036_1#8$1",focus="r")]
+[name="“Clip” Cliff"]È davvero troppo poco, mi dispiacerà—
+[Stopmusic(fadetime=2)]
+[charslot(slot = "m", focus = "n")]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Jessica"]Signor Cliff! Signor Cliff!
+[PlaySound(key="$doorknockquite")]
+[name="Jessica"]Signor Cliff, apra, per favore! Devo riferirle una cosa molto urgente!
+[charslot(slot = "r", name = "avg_npc_1036_1#8$1",focus="r")]
+[name="“Clip” Cliff"]Per qualunque necessità legata alla nostra collaborazione, può contattarmi in ogni—
+[charslot(slot = "m", focus = "n")]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Jessica"]Apra, la prego, è davvero urgente! Signor Cliff!!
+[charslot(slot = "left", name = "avg_npc_176",focus="l")]
+[name="Presidente della banca"]…Pare che abbia una questione importante da sbrigare.
+[charslot(slot = "r", name = "avg_npc_1036_1#1$1",focus="r")]
+[name="“Clip” Cliff"]Un attimo solo, mi scusi.
+[dialog]
+[charslot]
+[playsound(key="$d_avg_glassdooropen")]
+[charslot(slot = "m", name = "avg_1034_jesca2_1#11$1",duration=1)]
+[delay(time=2)]
+[playMusic(key="$formal_loop", volume=0.6)]
+[charslot(slot = "m", name = "avg_npc_1036_1#6$1")]
+[name="“Clip” Cliff"]Jessica, che sei venuta a fare? Chi ti ha dato il permesso di urlare davanti alla mia porta?
+[charslot(slot = "m", focus = "n")]
+[name="Segretario"]Mi scusi, signor Cliff, ma quello che la signorina Jessica deve riferire è davvero urgente.
+[charslot(slot = "m", name = "avg_npc_1036_1#6$1")]
+[name="“Clip” Cliff"]Allora parla, svelta.
+[charslot(slot = "m", name = "avg_1034_jesca2_1#1$1")]
+[name="Jessica"]Quel signore…
+[charslot(slot = "m", name = "avg_npc_176")]
+[name="Presidente della banca"]Signor Cliff, potrei approfittare del suo bagno?
+[charslot(slot = "m", name = "avg_npc_1036_1#8$1")]
+[name="“Clip” Cliff"]Prego.
+[dialog]
+[charslot]
+[playsound(key="$d_gen_walk_n",volume=0.7)]
+[delay(time=2)]
+[charslot(slot = "l", name = "avg_1034_jesca2_1#1$1",duration=0.5)]
+[charslot(slot = "r", name = "avg_npc_1036_1#1$1",duration=0.5)]
+[delay(time=1)]
+[charslot(slot = "r", name = "avg_npc_1036_1#1$1",focus="r")]
+[name="“Clip” Cliff"]Allora, che cosa è successo di tanto grave da venire a bussare alla mia porta?
+[charslot(slot = "l", name = "avg_1034_jesca2_1#11$1",focus="l")]
+[name="Jessica"]La banca, con in mano un'autorizzazione del governo dello stato, ci ha chiesto di usare la forza contro la folla.
+[charslot(slot = "r", name = "avg_npc_1036_1#1$1",focus="r")]
+[name="“Clip” Cliff"]E voi l'avete fatto?
+[charslot(slot = "l", name = "avg_1034_jesca2_1#10$1",focus="l")]
+[name="Jessica"]Almeno finché ero lì, no. Adesso non… non so…
+[charslot(slot = "l", name = "avg_1034_jesca2_1#11$1",focus="l")]
+[name="Jessica"]No…
+[name="Jessica"]No, non lo faremo.
+[charslot(slot = "r", name = "avg_npc_1036_1#1$1",focus="r")]
+[name="“Clip” Cliff"]Bene, ho capito. Puoi andare.
+[charslot(slot = "l", name = "avg_1034_jesca2_1#10$1",focus="l")]
+[name="Jessica"]E quella gente che fine farà?
+[charslot(slot = "r", name = "avg_npc_1036_1#1$1",focus="r")]
+[name="“Clip” Cliff"]Non è affar tuo.
+[charslot(slot = "l", name = "avg_1034_jesca2_1#10$1",focus="l")]
+[name="Jessica"]Ma lei potrebbe almeno…
+[charslot(slot = "r", name = "avg_npc_1036_1#1$1",focus="r")]
+[name="“Clip” Cliff"]Se non ti è chiaro, posso dirtelo in modo ancora più esplicito.
+[charslot(slot = "r", name = "avg_npc_1036_1#10$1",focus="r")]
+[name="“Clip” Cliff"]Non è affar tuo, e non è affar mio.
+[charslot(slot = "l", name = "avg_1034_jesca2_1#11$1",focus="l")]
+[name="Jessica"]Ah, no…?
+[name="Jessica"]E allora qual è l'affar suo…? Il lauto compenso che le versa la banca, i poteri speciali che le ha concesso l'esercito? Oppure quella sensazione che prova quando calpesta gli altri a suo piacimento, quel…
+[name="Jessica"]Quel piacere di sentirsi superiore?
+[charslot(slot = "m", focus = "n")]
+Cliff socchiude gli occhi e squadra da capo a piedi la mercenaria che ha davanti, che all'improvviso gli sembra quasi un'estranea.
+[charslot(slot = "r", name = "avg_npc_1036_1#2$1",focus="r")]
+[name="“Clip” Cliff"]Ho più di novant'anni, Jessica. Per farmi provare piacere ci vuole ben altro.
+[charslot(slot = "l", name = "avg_1034_jesca2_1#11$1",focus="l")]
+[name="Jessica"]E allora perché…? A mettersi con gente come quella, che cosa ci guadagna?
+[name="Jessica"]Mi è difficile non chiedermelo. Per come la vedo io… pur di ottenerlo, lei ha perso quasi ogni traccia di umanità.
+[charslot(slot = "r", name = "avg_npc_1036_1#10$1",focus="r")]
+[name="“Clip” Cliff"]Umanità… Per me è una parola un po' lontana. Sono il capo di una compagnia di mercenari, la Blacksteel: che me ne faccio di queste belle parole?
+[name="“Clip” Cliff"]Tu, piuttosto, signorina Jessica: se ci tieni tanto a queste qualità… che cosa sei venuta a fare alla Blacksteel?
+[charslot(slot = "l", name = "avg_1034_jesca2_1#10$1",focus="l")]
+[name="Jessica"]Io…
+[charslot(slot = "r", name = "avg_npc_1036_1#1$1",focus="r")]
+[name="“Clip” Cliff"]Ricordo che una volta tuo padre mi disse che sei rimasta qui perché volevi risolvere dei problemi, proteggere qualcosa…
+[charslot(slot = "l", name = "avg_1034_jesca2_1#1$1",focus="l")]
+[name="Jessica"]Sì…
+[charslot(slot = "r", name = "avg_npc_1036_1#1$1",focus="r")]
+[name="“Clip” Cliff"]E allora perché non hai fatto l'agente di polizia, il giudice, lo sceriffo? Mal che vada, potevi arruolarti: fare il soldato e difendere la patria non andava bene?
+[name="“Clip” Cliff"]Invece hai scelto di fare la mercenaria. Hai scelto un lavoro in cui si vende la forza in cambio di denaro, un lavoro fatto di sangue e violenza, un lavoro che non si può certo dire nobile e che non porta nessun onore.
+[name="“Clip” Cliff"]E i soldi non ti mancano, Jessica. Allora, per che cosa lo fai?
+[charslot(slot = "l", name = "avg_1034_jesca2_1#14$1",focus="l")]
+[name="Jessica"]…
+[charslot(slot = "r", name = "avg_npc_1036_1#1$1",focus="r")]
+[name="“Clip” Cliff"]Se non ci sei ancora arrivata, posso dartela io una risposta: ci sono passato anch'io.
+[charslot(slot = "l", name = "avg_1034_jesca2_1#11$1",focus="l")]
+[name="Jessica"]Per ambizione… Per la mia ambizione, per dimostrare che non valgo meno di mio fratello e delle mie sorelle, per dimostrare che in famiglia non sono io… la mediocre.
+[name="Jessica"]È per questo che sono venuta qui.
+[charslot(slot = "r", name = "avg_npc_1036_1#1$1",focus="r")]
+[name="“Clip” Cliff"]Non male. Sai guardarti dentro con molta lucidità.
+[name="“Clip” Cliff"]Perciò smettila di startene lì a criticare il modo in cui faccio affari. Anche tuo padre è un ottimo uomo d'affari: tu che sei sua figlia, dovresti imparare da lui.
+[name="“Clip” Cliff"]Un po' più matura, un po' più razionale, un po' meno impulsiva.
+[charslot(slot = "r", name = "avg_npc_1036_1#6$1",focus="r")]
+[name="“Clip” Cliff"]Segretario, accompagnala fuori. D'ora in poi, ogni volta che viene a cercarmi, per lei non ci sono.
+[charslot(slot = "l", name = "avg_1034_jesca2_1#11$1",focus="l")]
+[name="Jessica"]…Decenni fa sei rimasto a guardare mentre i tuoi amici venivano fatti prigionieri, e decenni dopo resti a guardare mentre la gente viene cacciata da casa propria.
+[name="Jessica"]Se è questa quella che tu chiami una scelta matura, razionale, non impulsiva…
+[name="Jessica"]Allora preferisco restare immatura per tutta la vita… restare per tutta la vita soltanto una sciocca mediocre.
+[charslot]
+[name="Segretario"]Signorina Jessica, adesso la prego di uscire.
+[charslot(slot = "m", name = "avg_1034_jesca2_1#11$1")]
+[name="Jessica"]Non mi tocchi… Vado da sola.
+[dialog]
+[playsound(key="$d_gen_walk_n",volume=0.7)]
+[charslot(slot = "m",posfrom = "0,0", posto = "-200,0",duration = 1.5)]
+[delay(time=1)]
+[charslot(duration=1)]
+[playsound(key="$d_avg_glassdoorclose")]
+[delay(time=1.5)]
+[charslot]
+[charslot(slot = "m", name = "avg_npc_1036_1#7$1")]
+[name="“Clip” Cliff"]…
+[dialog]
+[charslot]
+[playsound(key="$d_gen_walk_n",volume=0.6)]
+[charslot(slot = "m", name = "avg_npc_176",duration=1)]
+[delay(time=1.5)]
+[name="Presidente della banca"]A quanto pare ha già sistemato la sua faccenda, signor Cliff.
+[charslot(slot = "m", name = "avg_npc_1036_1#1$1")]
+[name="“Clip” Cliff"]Esatto, signor presidente.
+[name="“Clip” Cliff"]Però ho appena saputo una cosa. Una brutta notizia, molto, molto brutta.
+[name="“Clip” Cliff"]Una tua sottoposta, davanti alla banca, ha dato ai miei sottoposti l'ordine di aprire il fuoco.
+[name="“Clip” Cliff"]Senza chiedere e senza permesso.
+[charslot(slot = "m", name = "avg_npc_176")]
+[name="Presidente della banca"]E che cosa c'è di male, signor Cliff?
+[name="Presidente della banca"]Abbiamo l'autorizzazione del governo, e quella squadra ce l'ha assegnata lei. Quando la situazione è urgente e serve il pugno di ferro, non credo sia necessario riferirle nel dettaglio ogni singola misura.
+[name="Presidente della banca"]Stia tranquillo, i nostri sanno quello che fanno. Ma in caso di emergenza non si può andare per il sottile, e naturalmente mettiamo le nostre esigenze al primo posto.
+[charslot(slot = "m", name = "avg_npc_1036_1#10$1")]
+[Stopmusic(fadetime=3)]
+[name="“Clip” Cliff"]Signor presidente, non hai capito che cosa sto dicendo.
+[name="“Clip” Cliff"]La notizia è molto brutta. Non per me: per te.
+[charslot(slot = "m", name = "avg_npc_176")]
+[name="Presidente della banca"]Lei… lei sta scherzando.
+[dialog]
+[charslot(slot = "m", name = "avg_npc_1036_1#6$1")]
+[playsound(key="$d_avg_gunload")]
+[delay(time=1.5)]
+[charslot(slot = "m", name = "avg_npc_1036_1#6$1")]
+[name="“Clip” Cliff"]Nessuno può scavalcarmi e comandare i miei uomini. Se vuoi che in futuro andiamo ancora d'accordo, spero che questa frase te la stampi bene in testa.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[delay(time=1)]
+[Background(image="42_g4_bank",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[playMusic(intro="$ponder_intro",key="$ponder_loop", volume=0.6)]
+[delay(time=1)]
+[charslot(slot = "l", name = "avg_npc_1039_1#1$1",duration=0.5)]
+[charslot(slot = "r", name = "avg_npc_1041_1#1$1",duration=0.5)]
+[delay(time=1)]
+[charslot(slot = "r", name = "avg_npc_1041_1#1$1",focus="r")]
+[name="Direttrice della banca"]Quella pila di documenti l'hai già suddivisa?
+[charslot(slot = "l", name = "avg_npc_1039_1#1$1",focus="l")]
+[name="Sylvia"]Ci sto lavorando… S-subito, è quasi pronta.
+[name="Sylvia"]Senta… ho appena visto un atto di pegno su delle quote. Ma Leone Theremin le sue quote le ha vendute solo da poco…
+[name="Sylvia"]Eppure questo contratto in bianco, preparato per lui, era in un mucchio di documenti di più di dieci anni fa.
+[name="Sylvia"]E poi non è l'unico, ce ne sono molti archiviati nel posto sbagliato… e non li ha firmati nessuno.
+[charslot(slot = "r", name = "avg_npc_1041_1#1$1",focus="r")]
+[name="Direttrice della banca"]Non sono nel posto sbagliato. Li avevamo preparati in anticipo.
+[charslot(slot = "l", name = "avg_npc_1039_1#8$1",focus="l")]
+[name="Sylvia"]Ma più di dieci anni fa… molti di loro in banca non ci avevano nemmeno mai messo piede.
+[charslot(slot = "r", name = "avg_npc_1041_1#1$1",focus="r")]
+[name="Direttrice della banca"]Sylvia, abbiamo un sistema di calcolo attuariale molto sofisticato. Degli interessi di qualche prestito non sappiamo che farcene.
+[name="Direttrice della banca"]Quello a cui puntiamo è tutto ciò che c'è qui. Da sempre, e non è mai cambiato.
+[charslot(slot = "l", name = "avg_npc_1039_1#8$1",focus="l")]
+[name="Sylvia"]M-ma non è… n-non è quello che mi avevate detto allora…
+[charslot(slot = "r", name = "avg_npc_1041_1#1$1",focus="r")]
+[name="Direttrice della banca"]Già, tu sei un po' lontana dal cuore dei nostri affari, è normale che non lo sapessi. Dovresti essere più ambiziosa.
+[name="Direttrice della banca"]Ma adesso, direi… l'occasione ce l'hai davanti, e non hai nessun motivo per non coglierla.
+[Stopmusic(fadetime=2)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[delay(time=1)]
+[Background(image="42_g3_diner",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[playMusic(intro="$warm_intro",key="$warm_loop", volume=0.6)]
+[delay(time=1)]
+[PlaySound(key="$d_avg_doorbell", volume=1)]
+[charslot(slot = "r", name = "avg_npc_1034_1#1$1",duration=1)]
+[delay(time=2)]
+[charslot(slot = "l", name = "avg_4104_coldst_1#2$1",duration=0.5)]
+[delay(time=0.6)]
+[charslot(slot = "l", name = "avg_4104_coldst_1#2$1",focus="l")]
+[name="Helena"]Woody… dove sei stato?
+[charslot(slot = "r", name = "avg_npc_1034_1#10$1",focus="r")]
+[name="Woodrow"]Che ti sei fatta al braccio?
+[charslot(slot = "l", name = "avg_4104_coldst_1#4$1",focus="l")]
+[name="Helena"]Per una volta ho voluto fare la testa calda… e alla fine mi hanno dato una lezione.
+[charslot(slot = "r", name = "avg_npc_1034_1#5$1",focus="r")]
+[name="Woodrow"]Helena, se… se io me ne andassi da qui, tu verresti con me?
+[charslot(slot = "l", name = "avg_4104_coldst_1#2$1",focus="l")]
+[name="Helena"]…Che ti ha detto, quello?
+[charslot(slot = "r", name = "avg_npc_1034_1#7$1",focus="r")]
+[name="Woodrow"]Niente di che… È bastato parlarci per avere un'altra conferma: è rimasto il bastardo disgustoso di sempre.
+[charslot(slot = "l", name = "avg_4104_coldst_1#9$1",focus="l")]
+[name="Helena"]Però allora, per un bastardo così, hai lasciato Laterano senza pensarci due volte, sei venuto in Columbia e ti sei buttato in una guerra che ti ha portato via quasi tutto.
+[charslot(slot = "r", name = "avg_npc_1034_1#2$1",focus="r")]
+[name="Woodrow"]Helena, l'ideale che mi dipingeva era troppo bello… Diventare un eroe, guidare la gente fino alla fine della guerra, costruire fuori da Laterano un paradiso tutto nuovo.
+[charslot(slot = "r", name = "avg_npc_1034_1#1$1",focus="r")]
+[name="Woodrow"]E poi, in mezzo a un branco di ragazzini con la testa confusa, lui era sempre deciso, aveva sempre le idee chiare. Era difficile non volerlo seguire.
+[charslot(slot = "l", name = "avg_4104_coldst_1#3$1",focus="l")]
+[name="Helena"]Woody… lo capisco, lo capisco benissimo. Non sto dicendo che ti sei fatto abbindolare, o cose del genere.
+[charslot(slot = "l", name = "avg_4104_coldst_1#2$1",focus="l")]
+[name="Helena"]Voglio solo dire che non devi vergognarti del tuo passato. Qualunque cosa ti abbia messo in viaggio, alla fine ti ha portato fin qui, dove sei adesso.
+[name="Helena"]Woody, sono stati quegli errori a fare di te quello che sei.
+[name="Helena"]Ogni tanto puoi voltarti a guardare indietro, ma non pentirtene. Mai, per nessun motivo.
+[charslot(slot = "r", name = "avg_npc_1034_1#5$1",focus="r")]
+[name="Woodrow"]Helena…
+[charslot(slot = "l", name = "avg_4104_coldst_1#1$1",focus="l")]
+[name="Helena"]Ti va di ballare, Woody? Posso insegnarti io.
+[name="Helena"]Quando avevo diciott'anni, un tipo un po' tonto mi ha insegnato i passi. Era uno scemo dalla testa ai piedi, ma questo non mi ha impedito di innamorarmi di quel ballo.
+[charslot(slot = "r", name = "avg_npc_1034_1#1$1",focus="r")]
+[name="Woodrow"]A dire il vero, io so ballare…
+[charslot(slot = "l", name = "avg_4104_coldst_1#8$1",focus="l")]
+[name="Helena"]Ma dai… E com'è che non l'ho mai saputo? Quando hai imparato?
+[charslot(slot = "r", name = "avg_npc_1034_1#1$1",focus="r")]
+[name="Woodrow"]…Quand'ero molto giovane. Non te l'ho mai detto, è ovvio che non lo sapevi.
+[charslot(slot = "l", name = "avg_4104_coldst_1#1$1",focus="l")]
+[name="Helena"]E dove?
+[charslot(slot = "r", name = "avg_npc_1034_1#1$1",focus="r")]
+[name="Woodrow"]…Per strada, tornando al dormitorio.
+[charslot(slot = "l", name = "avg_4104_coldst_1#1$1",focus="l")]
+[name="Helena"]Allora ti va di fare un ballo?
+[charslot(slot = "r", name = "avg_npc_1034_1#8$1",focus="r")]
+[name="Woodrow"]…Prego, signora.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=3, block=true)]
+[charslot]
+[delay(time=1)]
+[Background(image="42_g7_sonwydowntown_n",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[charslot(slot = "l", name = "avg_106_franka_1#1$1",duration=1)]
+[charslot(slot = "r", name = "avg_107_liskam_1#1$1",duration=1)]
+[delay(time=1.5)]
+[charslot(slot = "l", name = "avg_106_franka_1#1$1",focus="l")]
+[name="Franka"]Prima, quando è arrivato l'ordine di ritirarsi, perché non te ne sei andata?
+[charslot(slot = "r", name = "avg_107_liskam_1#3$1",focus="r")]
+[name="Liskarm"]Disobbedire una volta è disobbedire. Disobbedire due volte, pure.
+[charslot(slot = "l", name = "avg_106_franka_1#9$1",focus="l")]
+[name="Franka"]Tsk… Che bisogno c'era di fare l'eroina? L'hanno capito perfino le squadre arrivate dopo che eri rimasta per impedire che facessero qualcosa di troppo alla gente.
+[charslot(slot = "l", name = "avg_106_franka_1#11$1",focus="l")]
+[name="Franka"]La fronte ti fa ancora male? Chi l'avrebbe detto: con la folla i nostri colleghi si sono comportati bene, ma con i loro non hanno avuto il minimo riguardo.
+[charslot(slot = "r", name = "avg_107_liskam_1#1$1",focus="r")]
+[name="Liskarm"]Sto bene, è solo un graffio.
+[name="Liskarm"]E poi, in fin dei conti, siamo state noi le prime a disobbedire… Non sapevo che cos'altro potessi fare, e allora mi sono limitata alle basi: badare che non si facesse male nessuno.
+[charslot(slot = "l", name = "avg_106_franka_1#11$1",focus="l")]
+[name="Franka"]Hai già fatto un ottimo lavoro, prima della classe.
+[charslot(slot = "r", name = "avg_107_liskam_1#1$1",focus="r")]
+[name="Liskarm"]…
+[charslot(slot = "l", name = "avg_106_franka_1#3$1",focus="l")]
+[name="Franka"]…A proposito, è tutto il giorno che voglio dirti una cosa, ma non ne ho avuto il tempo…
+[charslot(slot = "r", name = "avg_107_liskam_1#1$1",focus="r")]
+[name="Liskarm"]Mh?
+[charslot(slot = "l", name = "avg_106_franka_1#7$1",focus="l")]
+[name="Franka"]Buon anno.
+[charslot(slot = "r", name = "avg_107_liskam_1#9$1",focus="r")]
+[name="Liskarm"]Fammi guardare l'orologio… Mi spiace, Franka, mezzanotte è già passata.
+[charslot(slot = "l", name = "avg_106_franka_1#3$1",focus="l")]
+[name="Franka"]E che importa?
+[charslot(slot = "r", name = "avg_107_liskam_1#10$1",focus="r")]
+[name="Liskarm"]In effetti non importa. È solo che mi secca un po' che tu l'abbia detto per prima…
+[charslot(slot = "r", name = "avg_107_liskam_1#9$1",focus="r")]
+[name="Liskarm"]Buon anno.
+[Stopmusic(fadetime=2)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=3, block=true)]
+[charslot]
+[delay(time=1)]
+[Background(image="42_g5_banktreasury",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[playMusic(intro="$storyendjp_intro",key="$storyendjp_loop", volume=0.6)]
+[delay(time=1)]
+[charslot(slot = "m", name = "avg_npc_1039_1#1$1",duration=1)]
+[delay(time=1)]
+[name="Sylvia"]…
+[name="Sylvia"]…
+[charslot(slot = "m", focus = "n")]
+La pesante porta di ferro si chiude per bene, il meccanismo scatta con un tonfo sordo e taglia fuori l'odore d'inchiostro da stampa che esala da dietro il battente.
+È un odore che inebria.
+Chi lo respira cade in una splendida illusione: tutto ciò che desidera è a portata di mano, ogni rimpianto può essere colmato.
+[charslot(slot = "m", name = "avg_npc_1039_1#8$1")]
+[name="Sylvia"]Che cosa vuoi… davvero?
+[name="Sylvia"]E che cosa… che cosa rimpiangi?
+[charslot(slot = "m", name = "avg_npc_1039_1#2$1")]
+[name="Sylvia"]…Sylvia.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[delay(time=1)]
+[CameraEffect(effect="Grayscale", fadetime=0, keep=true, initamount=0, amount=0.7, block=true)]
+[Background(image="42_g6_sonwydowntown_d",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[name="Voce gentile"]Di nuovo la prima, agli esami di fine anno… Ma come ho fatto io a mettere al mondo una bambina così intelligente? Sylvie, sono così fiera di te.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="42_g7_sonwydowntown_n",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[name="Voce gentile"]Davvero, Sylvie? Ma è la migliore facoltà di finanza di tutta la Columbia… Santo cielo, mia figlia ce l'ha fatta! Sylvie, sono fiera di te, potrei ripetertelo all'infinito e non basterebbe.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="29_g8_alley_n",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[name="Voce gentile"]Sylvie, sei sicura di voler lavorare nella banca di casa nostra? Sai… la mamma non vorrebbe che la sua posizione influenzasse le tue scelte, soprattutto per una cosa così importante.
+[name="Voce gentile"]…Sono fiera di te, bambina mia.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="bg_windows",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[name="Voce gentile"]Coff coff… coff coff, Sylvie… Vai via da quel posto, puoi trovarti un altro lavoro… Per la mamma… per la mamma non preoccuparti.
+[name="Voce gentile"]Qualunque… qualunque cosa tu faccia… la mamma sarà fiera di te.
+[name="Voce gentile"]Anche… alla fine della vita… sarà lo stesso.
+[name="Voce gentile"]Sempre… sarò sempre fiera di te.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[delay(time=1)]
+[charslot(slot = "m", name = "avg_npc_1039_1#2$1")]
+[CameraEffect(effect="Grayscale", fadetime=0, amount=0, block=true)]
+[Background(image="42_g5_banktreasury",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[name="Sylvia"]Mamma…
+[charslot(slot = "m", name = "avg_npc_1039_1#4$1")]
+[name="Sylvia"]Io… io spero che tu possa essere sempre fiera di me.
+[charslot(duration=1)]
+È un odore dal potere quasi magico, capace di scompigliare il tempo.
+Dentro di esso, un neonato afferra l'aquilone che potrà far volare solo tra decenni, e un vecchio al tramonto ritrova la caramella di miele che sognava giorno e notte a tre anni.
+Nessuno può resistere alla sua tentazione.
+[dialog]
+[PlaySound(key="$d_avg_gateopen", volume=1)]
+[Dialog]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=3, block=true)]
+[Image]
+[stopmusic(fadetime=2)]
+[charslot]
+[Image]

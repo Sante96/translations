@@ -1,0 +1,699 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[stopmusic]
+[warp(name="chiyu01")]
+[Dialog]
+[Delay(time=1)]
+[Background(image="42_g10_blacksteelarmory",screenadapt="coverall")]
+[playMusic(intro="$darkness01_intro",key="$darkness01_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=2)]
+[charslot(slot = "m", name = "avg_106_franka_1#1$1",duration=0.5)]
+[Delay(time=1)]
+[name="Franka"]La squadra è pronta al completo, possiamo rientrare alla nave madre in qualsiasi momento.
+[charslot(slot = "m", name = "avg_107_liskam_1#7$1")]
+[name="Liskarm"]E Jessica? Ancora irraggiungibile?
+[charslot(slot = "m", name = "avg_4105_almond_1#9$1")]
+[name="Laura"]Il suo comunicatore… si è rotto di nuovo.
+[charslot(slot = "m", name = "avg_106_franka_1#9$1")]
+[name="Franka"]Due volte in una sola missione? Che razza di coincidenza sarebbe? Ma si può sapere che sta combinando?
+[charslot(slot = "m", name = "avg_4105_almond_1#10$1")]
+[name="Laura"]…
+[dialog]
+[charslot]
+[PlaySound(key="$dooropenquite",volume=1)]
+[Delay(time=0.5)]
+[charslot(slot = "m", name = "avg_1034_jesca2_1#1$1",duration=1)]
+[Delay(time=1.5)]
+[charslot(slot = "m", name = "avg_4105_almond_1#11$1")]
+[name="Laura"]Jessica, finalmente sei tornata!
+[charslot(slot = "m", name = "avg_1034_jesca2_1#9$1")]
+[name="Jessica"]…Scusatemi.
+[charslot(slot = "m", name = "avg_106_franka_1#3$1")]
+[name="Franka"]Tranquilla, Laura ti ha già preparato i bagagli.
+[charslot(slot = "m", name = "avg_1034_jesca2_1#9$1")]
+[name="Jessica"]No… io…
+[charslot(slot = "m", name = "avg_1034_jesca2_1#10$1")]
+[name="Jessica"]Sono venuta… a dirvi addio.
+[charslot(slot = "m", name = "avg_106_franka_1#9$1")]
+[name="Franka"]Addio?
+[charslot(slot = "m", name = "avg_107_liskam_1#1$1")]
+[name="Liskarm"]Stai chiedendo un congedo temporaneo dalla squadra?
+[charslot(slot = "m", name = "avg_1034_jesca2_1#9$1")]
+[name="Jessica"]…Una cosa del genere.
+[charslot(slot = "m", name = "avg_107_liskam_1#1$1")]
+[name="Liskarm"]E il motivo del congedo?
+[charslot(slot = "m", name = "avg_1034_jesca2_1#1$1")]
+[name="Jessica"]Questioni personali. Una cosa mia, che devo fare per forza.
+[charslot(slot = "m", name = "avg_107_liskam_1#1$1")]
+[name="Liskarm"]Quanto starai via?
+[charslot(slot = "m", name = "avg_1034_jesca2_1#9$1")]
+[name="Jessica"]Non lo so. Forse una settimana, forse un anno…
+[charslot(slot = "m", name = "avg_107_liskam_1#4$1")]
+[name="Liskarm"]Jessica, sei in te? Chi vuoi che ti conceda un congedo temporaneo di un anno intero?
+[charslot(slot = "m", name = "avg_1034_jesca2_1#10$1")]
+[name="Jessica"]Se il congedo temporaneo non è possibile, allora… posso chiedere di lasciare la squadra?
+[charslot(slot = "m", name = "avg_106_franka_1#5$1")]
+[name="Franka"]Lasciare la squadra?!
+[charslot(slot = "m", name = "avg_1034_jesca2_1#9$1")]
+[name="Jessica"]…
+[charslot(slot = "m", name = "avg_106_franka_1#4$1")]
+[name="Franka"]Ho capito. L'hai detto fin dall'inizio: sei venuta a dirci addio. E per dire addio non serve nessuna richiesta.
+[dialog]
+[charslot]
+[charslot(slot = "m", name = "avg_107_liskam_1#4$1")]
+[delay(time=1)]
+[name="Liskarm"]Jessica, non so cosa ti abbia messo in testa quest'idea all'improvviso, ma devo avvertirti: se lasci la squadra, tutto l'impegno che hai messo alla Blacksteel andrà molto probabilmente in fumo.
+[name="Liskarm"]Quello che vuoi fare vale davvero tutti gli sforzi che hai fatto finora?
+[charslot(slot = "m", name = "avg_1034_jesca2_1#14$1")]
+[name="Jessica"]…
+[MusicVolume(volume=0.4, fadetime=3)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[delay(time=1)]
+[CameraEffect(effect="Grayscale", fadetime=0, keep=true, initamount=0, amount=0.7, block=true)]
+[Background(image="bg_labcorridor",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[charslot(slot = "l", name = "avg_1034_jesca2_1#1$1",duration=1)]
+[charslot(slot = "r", name = "avg_npc_1035_1#1$1",duration=1)]
+[delay(time=2)]
+[charslot(slot = "r", name = "avg_npc_1035_1#1$1",focus="r")]
+[name="Leone"]Questo è l'ultimo esplosivo rimasto nella miniera. Portiamolo fuori tutto insieme.
+[charslot(slot = "l", name = "avg_1034_jesca2_1#1$1",focus="l")]
+[name="Jessica"]Sì.
+[dialog]
+[charslot(slot = "m", focus = "all")]
+[playsound(key="$d_avg_clothmovement",volume=0.4)]
+[CameraShake(duration=0.2, xstrength=7, ystrength=5, vibrato=20, randomness=90, fadeout=true, block=false)]
+[charslot(slot = "r",posfrom = "0,0", posto = "0,-30",duration = 0.5)]
+[delay(time=0.8)]
+[playsound(key="$d_avg_clothmovement",volume=0.4)]
+[CameraShake(duration=0.2, xstrength=7, ystrength=5, vibrato=20, randomness=90, fadeout=true, block=false)]
+[charslot(slot = "l",posfrom = "0,0", posto = "0,-30",duration = 0.5)]
+[delay(time=1)]
+[charslot(slot = "r",posfrom = "0,-30", posto = "0,0",duration = 0.5)]
+[charslot(slot = "l",posfrom = "0,-30", posto = "0,0",duration = 0.5)]
+[delay(time=0.8)]
+[charslot(slot = "l",posfrom = "0,0", posto = "-100,0",duration = 1)]
+[charslot(slot = "r",posfrom = "0,0", posto = "100,0",duration = 1)]
+[delay(time=1)]
+[CameraShake(duration=0.2, xstrength=7, ystrength=15, vibrato=10, randomness=90, fadeout=true, block=false)]
+[playsound(key="$bodyfalldown1",volume=0.4)]
+[delay(time=1)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[charslot]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[delay(time=0.5)]
+[charslot(slot = "l", name = "avg_1034_jesca2_1#1$1",focus="r")]
+[charslot(slot = "r", name = "avg_npc_1035_1#9$1",focus="r")]
+[name="Leone"]Al controllo ci penso io, tu riposati un po'.
+[charslot(slot = "l", name = "avg_1034_jesca2_1#1$1",focus="l")]
+[name="Jessica"]Senta, signor Leone…
+[charslot(slot = "r", name = "avg_npc_1035_1#1$1",focus="r")]
+[name="Leone"]Che c'è?
+[charslot(slot = "l", name = "avg_1034_jesca2_1#10$1",focus="l")]
+[name="Jessica"]Far saltare il reattore… è davvero la cosa giusta?
+[name="Jessica"]So che non dovrei dirlo, ma quando abbiamo discusso di far esplodere la torre, pensavo che lei si sarebbe opposto con tutte le forze…
+[charslot(slot = "r", name = "avg_npc_1035_1#8$1",focus="r")]
+[name="Leone"]Se non facciamo saltare la torre, come lo chiudo il passaggio segreto? Come le copro le tracce, a Helena?
+[charslot(slot = "l", name = "avg_1034_jesca2_1#1$1",focus="l")]
+[name="Jessica"]…
+[charslot(slot = "r", name = "avg_npc_1035_1#1$1",focus="r")]
+[name="Leone"]Quanto a quello che ne penso io… non importa. Ormai non importa più.
+[name="Leone"]Qui, in questa Davistown, non c'è più niente che si possa salvare.
+[name="Leone"]Ma con quei soldi, in futuro, nelle terre di frontiera, una speranza c'è ancora… no?
+[charslot(slot = "l", name = "avg_1034_jesca2_1#11$1",focus="l")]
+[name="Jessica"]…Ci sarà. Ne sono sicura.
+[charslot(slot = "r", name = "avg_npc_1035_1#9$1",focus="r")]
+[name="Leone"]Heh. Speranza, speranza… Cazzo se costa cara, questa briciola di speranza.
+[charslot(slot = "r", name = "avg_npc_1035_1#7$1",focus="r")]
+[name="Leone"]Ma per questa briciola di speranza, perché questo biglietto non arrivi al capolinea proprio oggi… se anche dovessi metterci tutta la vita, pazienza, mi sta bene.
+[MusicVolume(volume=0.6, fadetime=3)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[CameraEffect(effect="Grayscale", fadetime=0, amount=0, block=true)]
+[Background(image="42_g10_blacksteelarmory",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[charslot(slot = "m", name = "avg_106_franka_1#1$1")]
+[name="Franka"]Jessica, io non so cosa vai a fare, ma puoi garantirmi che di quella cosa non te ne pentirai mai?
+[charslot(slot = "m", name = "avg_1034_jesca2_1#14$1")]
+[name="Jessica"]…
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[charslot(slot = "l", name = "avg_4104_coldst_1#1$1")]
+[charslot(slot = "r", name = "avg_1034_jesca2_1#1$1")]
+[CameraEffect(effect="Grayscale", fadetime=0, keep=true, initamount=0, amount=0.7, block=true)]
+[Background(image="42_g3_diner",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[charslot(slot = "l", name = "avg_4104_coldst_1#1$1",focus="l")]
+[name="Helena"]Quando usi la torcia per saldare, occhio all'angolo con il giunto: se la inclini troppo aumentano gli schizzi, e farsi male è un attimo.
+[charslot(slot = "r", name = "avg_1034_jesca2_1#16$1",focus="r")]
+[name="Jessica"]Per essere la padrona di una tavola calda… ne sa fare fin troppe, di cose.
+[charslot(slot = "l", name = "avg_4104_coldst_1#1$1",focus="l")]
+[name="Helena"]Eheh, ho passato più di vent'anni a girare in lungo e in largo per la sconfinata Columbia. Mica ho fatto solo la padrona di una tavola calda.
+[charslot(slot = "r", name = "avg_1034_jesca2_1#3$1",focus="r")]
+[name="Jessica"]…Dopo che l'hanno separata dal suo innamorato, non ha mai pensato di tornare a casa?
+[charslot(slot = "l", name = "avg_4104_coldst_1#8$1",focus="l")]
+[name="Helena"]Separata?
+[charslot(slot = "l", name = "avg_4104_coldst_1#1$1",focus="l")]
+[name="Helena"]Ah, ho capito: chiacchierando, quel testone di Leone deve averti raccontato male la storia.
+[charslot(slot = "l", name = "avg_4104_coldst_1#4$1",focus="l")]
+[name="Helena"]No, a lasciarlo sono stata io. Sotto sotto era uno tutto casa e regole… il contrario di quella faccia da duro che si ritrovava.
+[name="Helena"]All'epoca io ero decisa a vagabondare per Columbia con lui, e lui invece si lamentava che ero troppo matta… Però in quel periodo, nelle lande, ci siamo fatti forza a vicenda, e in fondo non si viveva male.
+[charslot(slot = "l", name = "avg_4104_coldst_1#5$1",focus="l")]
+[name="Helena"]Poi una sera, di punto in bianco, mi chiede di sposarlo. Dice che non ne può più di vagabondare, che vuole andare su una piattaforma mobile a guadagnarsi una vita tranquilla.
+[name="Helena"]Rigirarsi nello stesso posto a vivere sempre lo stesso giorno? Da far venire i brividi.
+[name="Helena"]Così gli ho detto di no, gli ho lasciato la roba e i soldi, gli ho spiegato che non sarei stata una brava moglie, poi sono salita su una bestia da soma e me ne sono andata.
+[charslot(slot = "r", name = "avg_1034_jesca2_1#9$1",focus="r")]
+[name="Jessica"]Ma poi… alla fine a Davistown ci è venuta.
+[charslot(slot = "l", name = "avg_4104_coldst_1#4$1",focus="l")]
+[name="Helena"]Nella sua lettera diceva di aver finalmente realizzato il sogno di quegli anni, e mi chiedeva di venire a Davistown a trovarlo.
+[charslot(slot = "l", name = "avg_4104_coldst_1#2$1",focus="l")]
+[name="Helena"]E io sono partita, chiedendomi come dirgli di no salvandogli almeno la dignità, a quell'età.
+[charslot(slot = "l", name = "avg_4104_coldst_1#3$1",focus="l")]
+[name="Helena"]Ma… lo sai anche tu, sono arrivata tardi. Era già morto.
+[charslot(slot = "r", name = "avg_1034_jesca2_1#9$1",focus="r")]
+[name="Jessica"]E allora ha ereditato il suo locale ed è rimasta qui…
+[charslot(slot = "l", name = "avg_4104_coldst_1#11$1",focus="l")]
+[name="Helena"]Ereditato no, riconquistato. Una banda di ragazzotti l'aveva ridotto a un porcile: quel giorno, a suon di botte, ne avrò messi in fuga almeno quindici.
+[charslot(slot = "r", name = "avg_1034_jesca2_1#3$1",focus="r")]
+[name="Jessica"]Eh?
+[charslot(slot = "l", name = "avg_4104_coldst_1#1$1",focus="l")]
+[name="Helena"]La vita è così: una storia romantica non sempre ha un inizio, uno svolgimento e una fine romantici. Il più delle volte non sai se ridere o piangere.
+[charslot(slot = "r", name = "avg_1034_jesca2_1#1$1",focus="r")]
+[name="Jessica"]E in tutti questi anni… si è mai pentita?
+[charslot(slot = "l", name = "avg_4104_coldst_1#2$1",focus="l")]
+[name="Helena"]Pentita?
+[charslot(slot = "r", name = "avg_1034_jesca2_1#10$1",focus="r")]
+[name="Jessica"]La fuga d'amore, l'essersene andata, il non averlo rivisto un'ultima volta, e poi l'essere rimasta a Davistown… tutto quanto.
+[charslot(slot = "l", name = "avg_4104_coldst_1#1$1",focus="l")]
+[name="Helena"]No.
+[name="Helena"]Di rimpianti ne ho tanti, ma non mi pento di niente.
+[charslot(slot = "l", name = "avg_4104_coldst_1#10$1",focus="l")]
+[name="Helena"]Mi godo con la coscienza a posto i frutti delle mie scelte, e ne accetto anche il prezzo.
+[Stopmusic(fadetime=3)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[CameraEffect(effect="Grayscale", fadetime=0, amount=0, block=true)]
+[charslot(slot = "m", name = "avg_1034_jesca2_1#14$1")]
+[Background(image="42_g10_blacksteelarmory",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[charslot(slot = "m", name = "avg_1034_jesca2_1#14$1")]
+[name="Jessica"]…Non lo so.
+[charslot(slot = "m", name = "avg_106_franka_1#8$1")]
+[name="Franka"]Prendi una decisione così enorme e non ci hai nemmeno pensato?!
+[charslot(slot = "m", name = "avg_1034_jesca2_1#1$1")]
+[playMusic(key="$calm_loop", volume=0.6)]
+[name="Jessica"]No, alle vostre domande ci ho pensato, a tutte. E ho anche sentito come risponderebbero altri. Trovo perfino che abbiano ragione.
+[charslot(slot = "m", name = "avg_1034_jesca2_1#9$1")]
+[name="Jessica"]Ma non posso ripetere le loro parole e lasciare che rispondano al posto mio… perché quelle risposte non sono le mie.
+[name="Jessica"]Non so se la mia scelta valga tutta la vita che ho avuto finora, non so se me ne pentirò, non so che futuro ne verrà fuori…
+[charslot(slot = "m", name = "avg_1034_jesca2_1#11$1")]
+[name="Jessica"]Ma non posso non farlo.
+[dialog]
+[charslot(slot = "m", name = "avg_107_liskam_1#1$1")]
+[delay(time=1)]
+[name="Liskarm"]Ho capito.
+[name="Liskarm"]Ma respingo comunque la richiesta di congedo temporaneo di Jessica Brynley.
+[charslot(slot = "m", name = "avg_1034_jesca2_1#10$1")]
+[name="Jessica"]Allora… lasciare la squadra…
+[charslot(slot = "m", name = "avg_107_liskam_1#4$1")]
+[name="Liskarm"]Jessica…
+[charslot(slot = "m", name = "avg_1034_jesca2_1#9$1")]
+[name="Jessica"]Liskarm…? Caposquadra?
+[charslot(slot = "m", name = "avg_107_liskam_1#4$1")]
+[name="Liskarm"]Neanche il più scafato dei veterani, uno che del lavoro se ne infischia da una vita, riuscirebbe a dire “lascio la squadra” con la naturalezza con cui lo dici tu.
+[charslot(slot = "m", name = "avg_107_liskam_1#8$1")]
+[name="Liskarm"]Però poi mi viene da pensare che, tolti i dubbi su se stessa e le mille paure, la Jessica che ha davvero trovato la sua strada… forse è proprio questa che abbiamo davanti.
+[name="Liskarm"]Continuo a essere del tutto contraria alla tua scelta, ma se hai già deciso…
+[charslot(slot = "m", name = "avg_1034_jesca2_1#7$1")]
+[name="Jessica"]Mi dispiace, mi dispiace davvero tanto…
+[charslot(slot = "m", name = "avg_106_franka_1#11$1")]
+[name="Franka"]Non dire altro.
+[name="Franka"]…Fai attenzione, là fuori.
+[charslot(slot = "m", name = "avg_4105_almond_1#9$1")]
+[name="Laura"]Jessica…
+[charslot(slot = "m", name = "avg_1034_jesca2_1#9$1")]
+[name="Jessica"]Scusami, Laura…
+[charslot(slot = "m", name = "avg_4105_almond_1#11$1")]
+[name="Laura"]A dire il vero, da quando non riuscivamo più a contattarti, un brutto presentimento ce l'avevo… Ma se ormai hai deciso, dammi un ultimo abbraccio, come regalo d'addio. Ti va?
+[dialog]
+[charslot(duration=0.5)]
+[PlaySound(key="$d_avg_clothmovement",volume=0.7)]
+Senza nemmeno aspettare la risposta, Laura fa qualche passo avanti e la stringe forte a sé.
+Dando le spalle a Liskarm e Franka, infila un pezzettino di carta nella tasca di Jessica.
+[charslot(slot = "l", name = "avg_4105_almond_1#11$1",focus="l")]
+[charslot(slot = "m", name = "avg_1034_jesca2_1#9$1",focus="l")]
+[name="Laura"](Sussurra) Leggilo quando ce ne saremo andate.
+[charslot(slot = "l", name = "avg_4105_almond_1#3$1",focus="l")]
+[name="Laura"](Sussurra) Abbi cura di te, Jessica… abbi cura di te.
+[dialog]
+[charslot]
+[charslot(slot = "m", name = "avg_106_franka_1#1$1")]
+[name="Franka"]Abbiamo altro da fare qui, caposquadra?
+[charslot(slot = "m", name = "avg_107_liskam_1#1$1")]
+[name="Liskarm"]No, niente.
+[charslot(slot = "m", name = "avg_106_franka_1#10$1")]
+[name="Franka"]Allora… andiamo.
+[dialog]
+[charslot]
+[charslot(slot = "l",name = "avg_npc_1045_1#1$1")]
+[charslot(slot = "r",name = "avg_npc_1045_1#1$1")]
+[delay(time=0.5)]
+[PlaySound(key="$d_gen_soldiersrun",volume=0.7)]
+[charslot(slot = "r",posfrom = "0,0", posto = "100,0",duration = 1)]
+[charslot(slot = "l",posfrom = "0,0", posto = "250,0",duration = 1.5)]
+[charslot(duration=0.5)]
+[delay(time=1.5)]
+[charslot]
+[charslot(slot = "r",name = "avg_107_liskam_1#1$1")]
+[charslot(slot = "l",name = "avg_106_franka_1#1$1")]
+[delay(time=0.5)]
+[charslot(duration=0.5)]
+[delay(time=1.5)]
+[charslot]
+[charslot(slot = "l",name = "avg_4105_almond_1#2$1",focus="m")]
+[charslot(slot = "m",name = "avg_1034_jesca2_1#14$1",focus="m")]
+[delay(time=1)]
+[charslot(slot = "l",posfrom = "0,0", posto = "500,0",duration = 2.5,focus="m")]
+[delay(time=1)]
+[charslot(slot = "l",afrom=1,ato=0,duration = 1,focus="m")]
+[delay(time=2.5)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[CameraEffect(effect="Grayscale", fadetime=0, keep=true, initamount=0, amount=1, block=true)]
+[Image(image="42_i02",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[CameraEffect(effect="Grayscale", fadetime=1.5, amount=0, block=true)]
+[bgeffect(name="$eb_lightsnow",layer=1)]
+[name="Jessica"]Signor Woodrow, lei e il signor Leone sarete davvero abbastanza al sicuro nel bosco? Dopo la rapina vi daranno la caccia in tantissimi.
+[name="Woodrow"]Invece di preoccuparti per due vecchi come noi, pensa piuttosto a cosa farai tu dopo.
+[name="Jessica"]…Tanto non ho mai avuto le idee chiare, nemmeno prima. Magari in prigione avrò un sacco di tempo per pensarci.
+[name="Woodrow"]Dopo non hai intenzione di continuare a fare la mercenaria?
+[name="Jessica"]È solo che non voglio restare su un campo di battaglia per sempre.
+[name="Woodrow"]Jessica… che tu continui a combattere o che lasci il campo di battaglia, spero che non ti tormenterai e non ti darai la colpa perché non trovi una risposta.
+[name="Jessica"]E lei cos'ha scelto, signor Woodrow?
+[name="Woodrow"]Finita la Guerra d'indipendenza, sono rimasto smarrito per un bel pezzo. Alla fine ho scelto di vivere una vita noiosa, un giorno uguale all'altro.
+[name="Jessica"]E questa può davvero chiamarsi una risposta?
+[name="Woodrow"]Perché no?
+[name="Woodrow"]Una risposta in cui credi solo tu non è per forza sbagliata.
+[name="Woodrow"]Sei ancora giovane, hai tanta strada davanti.
+[bgeffect]
+[CameraEffect(effect="Grayscale", fadetime=2, keep=true, initamount=0, amount=1, block=false)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[image]
+[CameraEffect(effect="Grayscale", fadetime=0, amount=0, block=true)]
+[charslot(slot = "m", name = "avg_1034_jesca2_1#2$1")]
+[Background(image="42_g10_blacksteelarmory",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[charslot(slot = "m", name = "avg_1034_jesca2_1#9$1")]
+[name="Jessica"]La troverò… anch'io?
+[charslot(slot = "m", focus = "n")]
+Guardando la casa sicura ormai vuota, Jessica sente all'improvviso un nodo alla gola.
+Tira su col naso e apre il bigliettino.
+[PlaySound(key="$d_gen_walk_n",volume=0.7)]
+[charslot(duration=0.5)]
+Seguendo le indicazioni dei pochi numeri scarabocchiati sul foglietto, Jessica svolta in un angolo nascosto della casa sicura, dove c'è un tramezzo fatto di assi di legno.
+[charslot(slot = "m", name = "avg_1034_jesca2_1#1$1")]
+[name="Jessica"]Cinque, sei, sette…
+[charslot(slot = "m", name = "avg_1034_jesca2_1#10$1")]
+[name="Jessica"]Dietro l'ottava asse è vuoto…
+[dialog]
+[charslot(duration=0.5)]
+[PlaySound(key="$d_avg_woodenladder")]
+[delay(time=1.5)]
+Lo spazio dietro l'asse è pieno zeppo di equipaggiamento: è quello che Jessica aveva portato con sé partendo dalla nave madre della Blacksteel.
+Sopra c'è un altro biglietto, scritto con la stessa grafia frettolosa.
+[PlaySound(key="$d_avg_paper1")]
+“Immagino che a Davistown tu abbia ancora qualcosa da fare. Questo equipaggiamento ti servirà.
+“Buttati, senza esitare. Io credo nella tua scelta, e devi crederci anche tu.”
+In fondo al foglietto c'è un'ultima riga.
+“Addio, Jessica. Spero che siamo riuscite a salutarci come si deve.”
+[Stopmusic(fadetime=2)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[delay(time=1)]
+[Background(image="42_g7_sonwydowntown_n",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[playMusic(intro="$nervous_intro",key="$nervous_loop", volume=0.6)]
+[charslot(slot = "m", name = "avg_1034_jesca2_1#1$2",duration=0.5)]
+[delay(time=1)]
+[name="Jessica"]Scusate, non sono in ritardo, vero? Mi ci è voluto un po' per sistemare l'equipaggiamento.
+[charslot(slot = "m", name = "avg_npc_1034_1#1$1")]
+[name="Woodrow"]Tranquilla, mancano ancora cinque minuti.
+[charslot(slot="m",name="avg_4104_coldst_1#1$2")]
+[name="Helena"]E questa roba da dove salta fuori?
+[charslot(slot = "m", name = "avg_1034_jesca2_1#15$2")]
+[name="Jessica"]Il regalo di un'amica.
+[charslot(slot="m",name="avg_4104_coldst_1#1$2")]
+[name="Helena"]Se un giorno rivedremo le tue compagne, bisognerà ringraziarle come si deve.
+[charslot(slot = "m", name = "avg_npc_1034_1#6$1")]
+[name="Woodrow"]Ripassiamo un'ultima volta. Una volta entrati, Helena e Leone si occupano di liberare la strada e prendere i soldi; io e Jessica teniamo sotto controllo la gente, poi vi raggiungiamo.
+[name="Woodrow"]A cose fatte, Helena se ne va con i soldi dal passaggio segreto e noi attiriamo l'attenzione al posto suo. Domande?
+[charslot(slot="m",name="avg_npc_1035_1#7$1")]
+[name="Leone"]Se solo avessimo abbastanza esplosivo… Con una banca bisognerebbe andare dritti al sodo e farle una bella sorpresa.
+[charslot(slot="m",name="avg_4104_coldst_1#2$2")]
+[name="Helena"]Calma. Se i dati di Sylvia sono giusti, la maggior parte dell'esplosivo va tenuta per l'ultima porta.
+[charslot(slot = "m", name = "avg_npc_1034_1#6$1")]
+[name="Woodrow"]Bisogna fare tutto in fretta, il tempo è poco: fra mezz'ora i mercenari di ronda ripasseranno di qui.
+[charslot(slot = "m", name = "avg_1034_jesca2_1#11$2")]
+[name="Jessica"]Anche se ce la caviamo in mezz'ora, il botto della porta del caveau attirerà di sicuro la Blacksteel. Però stasera quasi tutti i mercenari sono sulla nave madre: ci metteranno un po' di più ad arrivare.
+[charslot(slot = "m", name = "avg_npc_1034_1#6$1")]
+[name="Woodrow"]A quel punto lasciate fare a me, vi farò guadagnare tutto il tempo che serve.
+[charslot(slot="m",name="avg_npc_1035_1#1$1")]
+[name="Leone"]È ora di andare.
+[Dialog]
+[playsound(key="$d_avg_crowdrun")]
+[Dialog]
+[curtain(direction = 2,fillfrom = 0,fillto = 1,grad = false,block=true,fadetime=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[charslot]
+[curtain]
+[delay(time=1)]
+[curtain(direction = 2,fillfrom = 0,fillto = 1,grad = false,block=true,fadetime=1)]
+[Background(image="42_g4_bank",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[PlaySound(key="$d_avg_glassdooropen", volume=0.7)]
+[curtain(direction = 2,fillfrom = 1,fillto = 0,grad = false,block=true,fadetime=1)]
+[delay(time=1)]
+[CameraShake(duration=0.3, xstrength=20, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Impiegata di banca terrorizzata"]Ma che cosa—!
+[dialog]
+[charslot(slot = "m", name = "avg_npc_1034_1#6$1")]
+[CameraShake(duration=0.2, xstrength=10, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[playsound(key="$d_avg_revolver")]
+[delay(time=1)]
+[name="Woodrow"]Togli la mano dall'allarme.
+[charslot]
+[name="Impiegata di banca terrorizzata"]Aah—
+[charslot(slot = "m", name = "avg_1034_jesca2_1#13$2")]
+[name="Jessica"]Questa è una rapina.
+[charslot(slot="m",name="avg_4104_coldst_1#6$2")]
+[name="Helena"]Se collaborate con noi, stanotte nessuno si farà male e nessuno morirà.
+[charslot]
+[name="Impiegato di banca nervoso"]No, non può essere—
+[dialog]
+[playsound(key="$d_avg_revolver")]
+[CameraShake(duration=0.2, xstrength=10, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[charslot(slot = "m", name = "avg_npc_1034_1#10$1")]
+[delay(time=1)]
+[name="Woodrow"]Shh… Adesso un avvertimento l'hai avuto anche tu, come quella signorina. La prossima volta non sarò così gentile.
+[name="Woodrow"]Signori, niente panico, prego, e fate quello che vi diciamo.
+[name="Woodrow"]È l'unico modo per salvarvi la pelle.
+[charslot]
+[name="Impiegati di banca"]…
+[charslot(slot="m",name="avg_4104_coldst_1#6$2")]
+[name="Helena"]Se non ci sono obiezioni, vi prego di radunarvi tutti nel salone e di accovacciarvi con le mani sulla testa.
+[name="Helena"]Ci conosciamo tutti da una vita, non fatevi venire strane idee…
+[name="Helena"]Muoversi!
+[dialog]
+[CameraShake(duration=0.2, xstrength=10, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[playsound(key="$d_avg_gunshot",volume=0.6)]
+[delay(time=1.5)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[charslot(slot = "m", name = "avg_npc_1039_1#4$1")]
+[CameraEffect(effect="Grayscale", fadetime=0, keep=true, initamount=0, amount=0.7, block=true)]
+[Background(image="42_g3_diner",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[name="Sylvia"]Per arrivare al caveau bisogna passare in tutto quattro porte. La prima è quella della sala ricevimento: serve la chiave, ma può procurarsela qualunque impiegato.
+[name="Sylvia"]La seconda è dentro la sala ricevimento e si apre con un codice. Cambia ogni giorno, ma segue una regola.
+[name="Sylvia"]Secondo i miei calcoli, quel giorno il codice dovrebbe essere…
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[CameraEffect(effect="Grayscale", fadetime=0, amount=0, block=true)]
+[curtain(direction = 2,fillfrom = 0,fillto = 1,grad = false,block=true,fadetime=1)]
+[Background(image="bg_ltroom",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[curtain(direction = 2,fillfrom = 1,fillto = 0,grad = false,block=true,fadetime=1)]
+[playsound(key="$d_avg_doorknob")]
+[delay(time=0.5)]
+[charslot(slot="m",name="avg_npc_1035_1#1$1",duration=0.5)]
+[delay(time=1)]
+[name="Leone"]Benissimo, la chiave della sala ricevimento funziona.
+[charslot(slot="m",name="avg_4104_coldst_1#6$2")]
+[name="Helena"]Adesso la porta nascosta… Entrando, a destra, dietro l'arazzo… Eccola qua. Sylvia ha detto giusto.
+[dialog]
+[charslot]
+[playsound(key="$d_avg_clothmovement",volume=0.7)]
+[delay(time=1)]
+[playsound(key="$d_avg_devicebeep")]
+[playsound(key="$d_avg_devicebeep",channel="a",delay=0.2)]
+[playsound(key="$d_avg_devicebeep",channel="b",delay=0.6)]
+[delay(time=1)]
+[charslot(slot="m",name="avg_npc_1035_1#10$1")]
+[name="Leone"]Sette, nove, quattro, quattro, sei, uno… Si è aperta? Quella ragazza… ci sa proprio fare.
+[charslot(slot="m",name="avg_4104_coldst_1#6$2")]
+[name="Helena"]E poi…
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[delay(time=1)]
+[CameraEffect(effect="Grayscale", fadetime=0, keep=true, initamount=0, amount=0.7, block=true)]
+[charslot(slot = "m", name = "avg_npc_1039_1#4$1")]
+[Background(image="42_g3_diner",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[name="Sylvia"]Nel caveau ci sono altre due porte: un cancello a sbarre e una porta blindata che pesa decine di tonnellate.
+[name="Sylvia"]Il cancello sembra facile da forzare, ma è collegato al sistema d'allarme: si può aprire solo con il codice.
+[name="Sylvia"]Il codice è diviso in tre parti: una ce l'ha il presidente, una la direttrice, e la terza è un numero del tutto casuale, prodotto da un generatore di codici.
+[name="Sylvia"]Il generatore sta nella cassaforte della sala ricevimento, e quella si può aprire solo con la forza.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[delay(time=1)]
+[CameraEffect(effect="Grayscale", fadetime=0, amount=0, block=true)]
+[Background(image="bg_ltroom",screenadapt="coverall")]
+[playsound(key="$d_avg_explosion")]
+[CameraShake(duration=1.5, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1.5, block=true)]
+[delay(time=0.5)]
+[charslot(slot="m",name="avg_4104_coldst_1#2$2")]
+[name="Helena"]Com'è andata? La roba lì dentro non è saltata in aria, vero?
+[charslot(slot="m",name="avg_npc_1035_1#1$1")]
+[name="Leone"]Tutto intatto.
+[charslot(slot="m",name="avg_4104_coldst_1#1$2")]
+[name="Helena"]Anni che non ti esercitavi, e non hai perso un briciolo di mano.
+[charslot(slot="m",name="avg_npc_1035_1#1$1")]
+[name="Leone"]…
+[charslot(slot="m",name="avg_4104_coldst_1#1$2")]
+[name="Helena"]Che c'è? Pensavo che mi saresti venuto dietro con un paio di vanterie. Con un talento così, a Davistown, ci sei solo tu.
+[charslot(slot="m",name="avg_npc_1035_1#8$1")]
+[name="Leone"]Niente, è che sono un po' in pensiero per Woodrow…
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[charslot(slot = "m", name = "avg_npc_1034_1#1$1")]
+[Background(image="42_g4_bank",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[name="Woodrow"]…E ventidue. Ecco, sono tutti legati.
+[name="Woodrow"]E adesso—
+[charslot]
+[dialog]
+[charslot(slot = "m", name = "avg_npc_1041_1#1$1",duration=0.5)]
+[delay(time=1)]
+[name="Direttrice della banca"]Mai e poi mai avrei immaginato di rivederla in una situazione del genere, signorina Jessica…
+[charslot(slot = "m", name = "avg_1034_jesca2_1#13$2")]
+[name="Jessica"]Io credo che dovrebbe cominciare col chiedersi quanta colpa ne ha lei.
+[name="Jessica"]E poi ho sentito dire che questa banca ha una misteriosa sequenza di numeri, divisa in tre parti, due delle quali custodite da lei e da questo signore. Lei e il signor presidente vorrete essere così gentili da comunicarcele.
+[charslot(slot = "m", name = "avg_npc_1034_1#6$1")]
+[name="Woodrow"]Venite a fare un giro di sotto con noi. Se non collaborate, vi toccherà mangiare piombo.
+[dialog]
+[charslot]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[playsound(key="$fightgeneral",volume=0.5)]
+[delay(time=0.5)]
+[charslot(slot = "m", name = "avg_npc_1034_1#6$1")]
+[name="Woodrow"]Più svelti!
+[Dialog]
+[curtain(direction = 2,fillfrom = 0,fillto = 1,grad = false,block=true,fadetime=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[charslot]
+[curtain]
+[curtain(direction = 2,fillfrom = 0,fillto = 1,grad = false,block=true,fadetime=1)]
+[Background(image="42_g5_banktreasury",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.1, block=true)]
+[curtain(direction = 2,fillfrom = 1,fillto = 0,grad = false,block=true,fadetime=1)]
+[delay(time=0.5)]
+[charslot(slot="m",name="avg_4104_coldst_1#1$2",duration=0.5)]
+[delay(time=1)]
+[name="Helena"]Ehilà, buonasera a tutti e due.
+[charslot(slot = "m", name = "avg_npc_176")]
+[name="Presidente della banca"]He-Helena? C-cosa vuoi fare?
+[charslot(slot="m",name="avg_4104_coldst_1#1$2")]
+[name="Helena"]Niente paura, signor presidente, solo qualche domandina semplice semplice.
+[name="Helena"]A voi la scelta: ci dite il codice, o preferite farvi legare a questa porta e saltare in aria insieme a lei?
+[name="Helena"]Un consiglio da amica: rivelare un segreto per salvarsi la pelle non è reato.
+[charslot(slot = "m", name = "avg_npc_176")]
+[name="Presidente della banca"]Brutti bastardi—
+[charslot(slot = "m", name = "avg_npc_1034_1#6$1")]
+[name="Woodrow"]Cinque…
+[charslot(slot = "m", name = "avg_npc_176")]
+[name="Presidente della banca"]Scordatevelo! Bastardi, vi meritate tutti di finire sul lastrico, vi meritate di crepare nelle lande!
+[charslot(slot = "m", name = "avg_npc_1034_1#6$1")]
+[name="Woodrow"]Quattro…
+[charslot(slot = "m", name = "avg_npc_176")]
+[name="Presidente della banca"]Sapete pensare solo alla miniera, solo a campare di rendita, vi fate spolpare fino all'osso e avete pure il coraggio di venire a sbraitare in banca!
+[charslot(slot = "m", name = "avg_npc_1034_1#6$1")]
+[name="Woodrow"]Tre…
+[charslot(slot = "m", name = "avg_npc_176")]
+[name="Presidente della banca"]I vostri minerali non li vuole più nessuno da un pezzo! Questa è l'epoca dell'alta tecnologia, dell'automazione! L'unica cosa utile che potete fare per Columbia è sparire nelle terre di frontiera!
+[charslot(slot = "m", name = "avg_npc_1034_1#6$1")]
+[name="Woodrow"]Due…
+[charslot(slot = "m", name = "avg_npc_176")]
+[name="Presidente della banca"]Idioti! Non sapete nemmeno far di conto, ve lo meritate di farvi fregare, idioti che non siete altro…
+[charslot(slot = "m", name = "avg_npc_1034_1#2$1")]
+[name="Woodrow"]Uno…
+[dialog]
+[playsound(key="$d_avg_lighter",volume=0.7)]
+[delay(time=0.5)]
+[charslot(slot = "m", name = "avg_npc_176")]
+[CameraShake(duration=0.5, xstrength=20, ystrength=20, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Presidente della banca"]Seicinquequattrosetteottoquattro!
+[charslot(slot = "m", name = "avg_npc_1034_1#8$1")]
+[name="Woodrow"]Heh… In vita mia non ho mai visto nessuno sputare una fila di numeri così lunga a quella velocità.
+[charslot(slot="m",name="avg_npc_1035_1#7$1")]
+[name="Leone"]Il suo capo ha già parlato, signora. Adesso tocca a lei.
+[name="Leone"]O mi dà il codice, o muore.
+[charslot(slot = "m", name = "avg_npc_176")]
+[name="Presidente della banca"]Diglielo, sbrigati! Vuoi morire qui dentro?!
+[charslot(slot = "m", name = "avg_npc_1041_1#1$1")]
+[name="Direttrice della banca"]…Signor Leone, e una volta che avrete preso i soldi? Credete che nelle terre di frontiera vi libererete di noi e potrete ricominciare?
+[name="Direttrice della banca"]Non succederà. Noi siamo ovunque, seguiremo i vostri passi e arriveremo a destinazione insieme a voi.
+[name="Direttrice della banca"]Il denaro che rubate spanderà un profumo delizioso, e in men che non si dica i nostri colleghi del posto vi piomberanno addosso e vi divoreranno fino all'ultimo boccone.
+[name="Direttrice della banca"]E voi, davanti ai guadagni promessi, sarete i primi a venire a offrirci il collo—
+[dialog]
+[charslot(slot = "m", focus = "n")]
+[CameraShake(duration=0.5, xstrength=30, ystrength=90, vibrato=30, randomness=90, fadeout=true, block=false)]
+[playsound(key="$punch_n1",volume=0.7)]
+[delay(time=0.7)]
+[charslot]
+[charslot(slot="m",name="avg_npc_1035_1#4$1")]
+[name="Leone"]Qual è questo codice, si può sapere?!
+[charslot(slot = "m", name = "avg_npc_1041_1#1$1")]
+[name="Direttrice della banca"]Coff, coff…
+[name="Direttrice della banca"]Tre… sei… otto… sei… cinque… quattro.
+[name="Direttrice della banca"]Prendeteli pure, signori. Non combinerete niente.
+[name="Direttrice della banca"]Non combinerete niente. Non farete che ripetere questa stessa tragedia, ancora e ancora—
+[charslot(slot = "m", name = "avg_npc_1034_1#6$1")]
+[name="Woodrow"]Zitta.
+[charslot(slot = "m", name = "avg_npc_1041_1#1$1")]
+[name="Direttrice della banca"]Zitta? L'uomo è avido per natura, e il signor Leone ne è l'esempio perfetto. Se per avidità non avesse voluto tenersi stretto ciò che non è mai stato suo—
+[charslot(slot = "m", name = "avg_1034_jesca2_1#13$2")]
+[name="Jessica"]Chiuda quella bocca!
+[dialog]
+[charslot]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[playsound(key="$d_avg_gunsingle",volume=0.7)]
+[delay(time=1)]
+[charslot(slot = "m", name = "avg_npc_1041_1#1$1")]
+[name="Direttrice della banca"]Signorina Brynley… In combutta con questa gente. Quanto è caduta in basso.
+[name="Direttrice della banca"]Questo Leone Theremin avrebbe potuto andarsene di qui da un pezzo, portare i suoi figli a Ironforge City, a Nulaiteburgh, a Bunkerhill City…
+[name="Direttrice della banca"]Un artificiere, un pezzo di pane lo trova ovunque, no? Se non fosse stato così avido, si sarebbe mai ridotto a questo punto?
+[charslot(slot="m",name="avg_npc_1035_1#7$1")]
+[name="Leone"]Lei…
+[dialog]
+[charslot(slot="m",name="avg_4104_coldst_1#2$2")]
+[playsound(key="$d_avg_doorknob")]
+[delay(time=1)]
+[name="Helena"]…Leone, aveva ragione lei, la porta si è aperta!
+[charslot(slot="m",name="avg_npc_1035_1#5$1")]
+[name="Leone"]…
+[charslot]
+Leone si volta di scatto a guardare Helena. Non dice una parola, ma il terrore in fondo ai suoi occhi la fa rabbrividire.
+Solo dopo qualche secondo Helena capisce.
+[charslot(slot="m",name="avg_4104_coldst_1#8$2")]
+[name="Helena"]Scusa, volevo dire… il codice. Il codice che ci ha dato era giusto.
+[charslot(slot="m",name="avg_npc_1035_1#6$1")]
+[name="Leone"]Lo so. Non fa niente, lo so.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[CameraEffect(effect="Grayscale", fadetime=0, keep=true, initamount=0, amount=0.7, block=true)]
+[charslot(slot = "m", name = "avg_npc_1039_1#4$1")]
+[Background(image="42_g3_diner",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[name="Sylvia"]Se avete già aperto le prime tre porte, complimenti. Quella che viene dopo è solo una facile domanda bonus: sembra la più complicata, ma la soluzione è la più semplice di tutte…
+[charslot(slot = "m", name = "avg_npc_1039_1#5$1")]
+[name="Sylvia"]Fatela saltare.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[CameraEffect(effect="Grayscale", fadetime=0, amount=0, block=true)]
+[charslot(slot = "m", name = "avg_npc_1034_1#1$1")]
+[Background(image="42_g5_banktreasury",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[name="Woodrow"]Leone, a che punto sei con l'esplosivo?
+[charslot(slot="m",name="avg_npc_1035_1#7$1")]
+[name="Leone"]Quando vuoi, è pronto a saltare.
+[charslot(slot = "m", name = "avg_npc_1034_1#6$1")]
+[name="Woodrow"]E allora avanti.
+[dialog]
+[stopmusic(fadetime=2)]
+[charslot(duration=1)]
+[delay(time=2)]
+[CameraShake(duration=3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.6, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[playsound(key="$d_gen_explo_n")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.03, block=true)]
+[playsound(key="$d_avg_explosion_stone",channel="a")]
+[Blocker(a=1, r=1, g=1, b=1, fadetime=1, block=true)]
+[delay(time=1)]
+Come in un'operazione chirurgica di precisione, le barre d'acciaio annegate nel cemento vengono individuate una a una, e l'onda d'urto le torce fino a spezzarle.
+Il combustibile, innescato dal calore, sboccia in strati e strati di fiamme che avvolgono l'acciaio con dolcezza.
+Poi, quando meno se l'aspetta, lo spogliano di ogni difesa.
+[dialog]
+[CameraShake(duration=5, xstrength=20, ystrength=20, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1.5, block=false)]
+[playsound(key="$d_avg_collapse")]
+[dialog]
+[delay(time=2)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[delay(time=1.5)]
+[image(image="42_i07",screenadapt="coverall",xScale=1.05, yScale=1.05,x=0,y=-30)]
+[ImageTween( xScaleFrom=1.1, yScaleFrom=1.1, xScaleTo=1, yScaleTo=1,  yTo=0, duration=20)]
+[playsound(key="$d_avg_moneyfly", loop=true, channel="bgs",volume=0)]
+[SoundVolume(volume=1, fadetime=5,channel="bgs")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[playMusic(intro="$bar_intro",key="$bar_loop", volume=0.6)]
+[delay(time=1)]
+Il vento furioso dell'esplosione squarcia le mazzette in cima alle pile; i brandelli di carta volteggiano nella cavità sotterranea, e per un momento lì sotto nevica perfino più forte che a Davistown.
+Sotto questa “neve” che innumerevoli persone possono solo sognare, i quattro restano per un attimo senza parole.
+[StopSound(channel="bgs", fadetime=3)]
+[dialog]
+[delay(time=2)]
+[name="Woodrow"]Roba da lasciare a bocca aperta…
+[name="Helena"]…Ve lo dico chiaro e tondo: tanti soldi tutti insieme non li ho mai visti in vita mia.
+[name="Leone"]Eppure non sono niente, in confronto a quanto la banca ha spremuto a noi.
+[name="Woodrow"]Signori, non c'è tempo per commuoversi: riempiamo le borse. Con tutta questa roba avremo il nostro bel daffare.
+[name="Jessica"]…
+[name="Woodrow"]Jessica… non restare lì impalata. A che pensi?
+[name="Jessica"]A niente, è solo che…
+[name="Jessica"]È la prima volta in vita mia che desidero così tanto dei soldi. È una sensazione… nuova.
+[Dialog]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=3, block=true)]
+[Image]
+[stopmusic(fadetime=2)]
+[charslot]
+[Image]

@@ -1,0 +1,548 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[playMusic(intro="$nervous_intro", key="$nervous_loop", volume=0.6)]
+[PlaySound(key="$d_avg_churchfire", volume=0.4, loop=true, channel="bse")]
+[Delay(time=2)]
+Il fuoco è un demonio che divora ogni cosa.
+Per quanto un oggetto sia prezioso, per quanto qualcosa ci stia a cuore, basta una fiammata, e tutto sparisce.
+[dialog]
+[dialog]
+[Image(image="39_i03",fadetime=0,screenadapt="coverall")]
+[Delay(time=2)]
+[ImageTween(xScaleFrom=1.1, yScaleFrom=1.1, xScaleTo=1, yScaleTo=1, duration=10,block=false)]
+[SoundVolume(volume=0.8, fadetime=2,channel="bse")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+Una volta Gerald mi disse che i Sarkaz non hanno una patria, ma solo la guerra che li segue come un'ombra. Lui, però, sperava che potessero averne una: per questo avevano scelto di seguire un grande personaggio.
+Solo che poi rimase deluso, e decise di andarsene.
+Allora non ebbi il coraggio di chiedergli perché.
+Quando arrivammo qui, eravamo pieni di speranza.
+In questi anni la vita è stata dura, eppure eravamo felici.
+Ma adesso… adesso.
+Adesso stanno per andarsene. E io non posso fare a meno di chiedermi: è perché anche la vita di qui lo ha deluso?
+E io? Che ne è di me?
+Ora io sto… sto guardando le cose che amavo bruciare davanti ai miei occhi.
+Bruciare.
+Svanire del tutto.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[image]
+[charslot]
+[Background(image="39_g2_abandonsancturay",screenadapt="coverall")]
+[Blocker(a=0.2, r=0.92, g=0.4, b=0.3, fadetime=2, block=true)]
+[delay(time=0.5)]
+[charslot(slot="m",name="avg_npc_924_1#3$1",focus="m")]
+[name="Clément"]…
+[charslot(slot="m",name="avg_npc_924_1#3$1",focus="m")]
+[name="Clément"]È tutto… finito…
+[charslot(slot = "m", name = "avg_npc_188",focus="m")]
+[name="Abitante in ansia"]Scotta…! È enorme!
+[charslot(slot="m",name="avg_npc_187",focus="m")]
+[name="Abitante nel panico"]Brucia! Il santuario… il santuario va a fuoco! Presto! Presto, prendete l'acqua, bisogna spegnerlo!
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[StopSound(channel="bse")]
+[Background(image="39_g8_outsidepath",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=1)]
+[charslot(slot="m",name="avg_npc_931_1#6$1",focus="m")]
+[name="Raimund"]Che succede? Ho visto un bagliore. Che cosa è successo?
+[charslot(slot="m",name="avg_npc_187",focus="m")]
+[name="Abitante nel panico"]Raimund! Che ci fai qui? Ma voi non… non eravate già…
+[charslot(slot="m",name="avg_npc_931_1#6$1",focus="m")]
+[name="Raimund"]…Non è il momento di parlarne!
+[charslot(slot="m",name="avg_npc_187",focus="m")]
+[name="Abitante nel panico"]Ah! Sì, sì, hai ragione…!
+[charslot(slot="m",name="avg_npc_187",focus="m")]
+[name="Abitante nel panico"]Capiti a proposito! Il santuario è in fiamme, vieni ad aiutarci!
+[charslot(slot="m",name="avg_npc_931_1#6$1",focus="m")]
+[CameraShake(duration=0.3, xstrength=10, ystrength=10, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Raimund"]Il santuario?!
+[charslot(slot="m",name="avg_npc_931_1#6$1",focus="m")]
+[name="Raimund"]Come ha fatto il santuario a… come ha fatto a prendere fuoco così, all'improvviso?
+[charslot(slot="m",name="avg_npc_187",focus="m")]
+[name="Abitante nel panico"]Vorrei saperlo anch'io! In questa stagione qualche incendio c'è già stato anche gli altri anni, ma mai uno così violento. E doveva scoppiare proprio adesso?
+[charslot(slot="m",name="avg_npc_187",focus="m")]
+[name="Abitante nel panico"]Sigh, prima di tutto spegniamolo! Per fortuna non sono andati a fuoco gli alloggi della gente…
+[charslot(slot="m",name="avg_npc_931_1#7$1",focus="m")]
+[name="Raimund"]…
+[charslot(slot="m",name="avg_npc_931_1#7$1",focus="m")]
+[name="Raimund"]Pensiamo all'incendio. Aspettate, vado a chiamare gli altri.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Background(image="39_g2_abandonsancturay",screenadapt="coverall")]
+[PlaySound(key="$d_avg_churchfire", volume=0.8, loop=true, channel="bse")]
+[PlaySound(key="$d_avg_labber")]
+[PlaySound(key="$d_avg_labber", volume=1, loop=false, channel="water1",delay=1.1)]
+[CameraShake(duration=2, xstrength=10, ystrength=10, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.2, r=0.92, g=0.4, b=0.3,  fadetime=1, block=true)]
+[delay(time=2)]
+[charslot(slot = "m", name = "avg_npc_188",focus="m")]
+[name="Abitante in ansia"]L'acqua! Coff… coff coff, c'è ancora acqua? Andate a prenderne altra!
+[charslot(slot="m",name="avg_npc_937_1#1$1",focus="m")]
+[name="Abitante calmo"]Niente da fare, l'incendio non si riesce a domare.
+[charslot(slot="m",name="avg_npc_937_1#1$1",focus="m")]
+[name="Abitante calmo"]Stai attento, non respirare il fumo… Bisogna chiudere il portone, forse così il fuoco non arriverà fin qui fuori…
+[charslot(slot = "m", name = "avg_npc_188",focus="m")]
+[name="Abitante in ansia"]No! Ma che stronzate dici?!
+[charslot(slot = "m", name = "avg_npc_188",focus="m")]
+[name="Abitante in ansia"]È il santuario! C'è ancora dentro la statua sacra! Chiudere il portone, coff, chiudere il portone serve forse a spegnere il fuoco?!
+[charslot(slot="m",name="avg_npc_937_1#1$1",focus="m")]
+[name="Abitante calmo"]Non intendevo questo! Ma adesso è troppo pericoloso!
+[charslot(slot="m",name="avg_1032_excu2_1#1$1",focus="m")]
+[name="Federico"]Valutazione corretta.
+[charslot(slot = "m", name = "avg_npc_188",focus="m")]
+[name="Abitante in ansia"]Eh? Che ne sai, tu…? E chi sei?
+[charslot]
+[charslot(slot="l",name="avg_npc_929_1#2$1")]
+[charslot(slot="r",name="avg_npc_928_1#2$1")]
+[name="Estara & Erendel"]…
+[charslot]
+[charslot(slot = "m", name = "avg_npc_188",focus="m")]
+[name="Abitante in ansia"]Questi due bambini sono… No, un momento, c-come puoi lasciare dei bambini in un posto così pericoloso?!
+[charslot(slot = "m", name = "avg_npc_188",focus="m")]
+[name="Abitante in ansia"]Allontanatevi, presto! Qui non è sicuro!
+[charslot(slot="m",name="avg_1032_excu2_1#1$1",focus="m")]
+[name="Federico"]Ha ragione, qui non è sicuro.
+[charslot(slot="m",name="avg_1032_excu2_1#1$1",focus="m")]
+[name="Federico"]Lei ha già inalato una notevole quantità di fumo. Se non adotta subito le opportune misure di protezione, si prevede che a breve compariranno reazioni fisiologiche quali vertigini e visione doppia.
+[charslot(slot = "m", name = "avg_npc_188",focus="m")]
+[name="Abitante in ansia"]E allora? Dopo tutte queste chiacchiere, non hai niente di utile da dire?
+[charslot(slot = "m", name = "avg_npc_188",focus="m")]
+[name="Abitante in ansia"]Io non ti ho mai visto, t-tu sei un Sankta, sei uno di quelli venuti da Laterano, vero? Fa' qualcosa, quella è la statua sacra di Laterano!
+[charslot(slot="m",name="avg_1032_excu2_1#1$1",focus="m")]
+[name="Federico"]La statua sacra non rientra tra gli obiettivi da tutelare previsti dalla mia missione.
+[charslot(slot = "m", name = "avg_npc_188",focus="m")]
+[name="Abitante in ansia"]Ma che stai dicendo…? Quale missione e missione! Ti sembra il momento?!
+[charslot(slot = "m", name = "avg_npc_188",focus="m")]
+[name="Abitante in ansia"]Non puoi usare quelle… quelle Arti, non so, e spegnere questo maledetto incendio? Se non sai fare niente di niente, fatti da parte e non intralciarmi!
+[charslot(slot="m",name="avg_1032_excu2_1#1$1",focus="m")]
+[name="Federico"]…Mi dispiace, non sono in grado di usare Arti dell'Originium di quel tipo.
+[charslot(slot="m",name="avg_1032_excu2_1#1$1",focus="m")]
+[name="Federico"]Per limitare il più possibile i danni, occorre che più persone partecipino allo spegnimento.
+[charslot(slot = "m", name = "avg_npc_188",focus="m")]
+[name="Abitante in ansia"]Vado subito a chiamare qualcuno!
+[charslot(slot="m",name="avg_1032_excu2_1#1$1",focus="m")]
+[name="Federico"]Non serve.
+[charslot(slot="m",name="avg_1032_excu2_1#1$1",focus="m")]
+[name="Federico"]Sta arrivando gente.
+[charslot]
+[dialog]
+[PlaySound(key="$d_avg_crowdrun",volume=0.8)] 
+[charslot(slot="r",name="avg_npc_933_1#1$1",duration=1)]
+[charslot(slot="l",name="avg_npc_932_1#1$1",duration=1)]
+[delay(time=2)]
+[charslot]
+[charslot(slot = "m", name = "avg_npc_188",focus="m")]
+[name="Abitante in ansia"]Voi…
+[charslot]
+[charslot(slot="r",name="avg_npc_933_1#1$1",focus="l")]
+[charslot(slot="l",name="avg_npc_932_1#1$1",focus="l")]
+[name="Abitante sarkaz prudente"]Siamo qui per aiutare. Ci ha avvertiti Raimund.
+[charslot(slot="r",name="avg_npc_933_1#1$1",focus="r")]
+[name="Abitante sarkaz irascibile"]Meno chiacchiere, forza, passami i secchi! Io vado a prenderne altri due!
+[charslot]
+[charslot(slot = "m", name = "avg_npc_188",focus="m")]
+[name="Abitante in ansia"]Ah, sì, sì!
+[dialog]
+[charslot]
+[PlaySound(key="$rungeneral", volume=0.9)]
+[charslot(slot="m",name="avg_npc_931_1#1$1",focus="m",duration=1)]
+[delay(time=1)]
+[name="Raimund"]Eccone un altro!
+[charslot(slot="m",name="avg_1032_excu2_1#1$1",focus="m")]
+[name="Federico"]Ci penso io.
+[dialog]
+[charslot(slot="l",name="avg_npc_929_1#2$1",posfrom="-300,0",posto="-200,0",duration=1,isblock=false)]
+[charslot(slot="r",name="avg_npc_928_1#2$1",posfrom="300,0",posto="200,0",afrom=0,ato=1,duration=1,isblock=false)]
+[Delay(time=1.5)]
+[charslot(slot="m",name="avg_1032_excu2_1#1$1",focus="m")]
+[name="Federico"]Voi andate ad aspettare in un posto sicuro.
+[charslot]
+[charslot(slot="m",name="avg_npc_931_1#6$1",focus="m")]
+[name="Raimund"]Ma tu sei quello di Laterano…
+[charslot(slot="m",name="avg_npc_931_1#6$1",focus="m")]
+[name="Raimund"]E questi due bambini?
+[charslot(slot="m",name="avg_1032_excu2_1#1$1",focus="m")]
+[name="Federico"]Sconsiglio di spendere tempo adesso per discutere la questione.
+[charslot(slot="m",name="avg_npc_931_1#7$1",focus="m")]
+[name="Raimund"]Tsk.
+[dialog]
+[PlaySound(key="$d_avg_stickimp", volume=0.6)]
+[CameraShake(duration=0.5, xstrength=10, ystrength=10, vibrato=30, randomness=90, fadeout=true, block=false)]
+[delay(time=1)]
+[charslot(slot="m",name="avg_npc_931_1#7$1",focus="m")]
+[name="Raimund"]Eccoti il secchio, reggilo bene, ragazzo!
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Background(image="39_g2_abandonsancturay",xScale=1.1, yScale=1.1,screenadapt="coverall",block=true)]
+[delay(time=1)]
+[PlaySound(key="$d_gen_walk_n",volume=0.6)]
+[Blocker(a=0.2, r=0.92, g=0.4, b=0.3,  fadetime=1, block=true)]
+[delay(time=2)]
+[charslot(slot="m",name="avg_npc_937_1#1$1",focus="m")]
+[name="Abitante calmo"]Clément!
+[charslot(slot="m",name="avg_npc_937_1#1$1",focus="m")]
+[name="Abitante calmo"]Ehi, non andare avanti, fermati… Clément!
+[Dialog]
+[charslot(slot="m",name="avg_1032_excu2_1#6$1",focus="m")]
+[PlaySound(key="$d_avg_clothmovementsp",volume=0.8)]
+[delay(time=1)]
+[name="Federico"]Le sconsiglio di entrare adesso nell'area dell'incendio.
+[PlaySound(key="$d_avg_runstop")]
+[charslot(slot="m",name="avg_npc_924_1#6$1",focus="m")]
+[CameraShake(duration=0.5, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Clément"]Mi lasci… mi lasci andare!
+[charslot(slot="m",name="avg_1032_excu2_1#6$1",focus="m")]
+[name="Federico"]Senza adeguate misure di protezione, è estremamente pericoloso.
+[charslot(slot="m",name="avg_npc_937_1#1$1",focus="m")]
+[name="Abitante calmo"]Questo giovanotto ha ragione!
+[charslot(slot="m",name="avg_npc_937_1#1$1",focus="m")]
+[name="Abitante calmo"]Ma che fai? Vuoi rimetterci la pelle?!
+[charslot(slot="m",name="avg_npc_924_1#6$1",focus="m")]
+[name="Clément"]Devo andare—
+[charslot(slot="m",name="avg_npc_924_1#5$1",focus="m")]
+[name="Clément"]Devo…
+[dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Image(image="39_i03", fadetime=0,screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[delay(time=2)]
+[dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Image]
+[Blocker(a=0.2, r=0.92, g=0.4, b=0.3, fadetime=0.5, block=true)]
+[charslot(slot="m",name="avg_npc_924_1#5$1",focus="m")]
+[name="Clément"]…
+[charslot(slot="m",name="avg_npc_924_1#5$1",focus="m")]
+[name="Clément"]…Scusate, per un attimo mi è girata la testa.
+[charslot(slot="m",name="avg_npc_937_1#1$1",focus="m")]
+[name="Abitante calmo"]…Lo so che per te è peggio che per chiunque altro, ma non perdere la testa. Qui non si scherza.
+[charslot(slot="m",name="avg_npc_937_1#1$1",focus="m")]
+[name="Abitante calmo"]I tuoi fiori… I fiori si possono sempre ripiantare.
+[charslot(slot="m",name="avg_npc_924_1#7$1",focus="m")]
+[name="Clément"]…
+[charslot(slot="m",name="avg_npc_924_1#7$1",focus="m")]
+[name="Clément"]I secchi sono quasi vuoti, vado a prendere altra acqua.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Background(image="39_g2_abandonsancturay",xScale=1.3, yScale=1.3,screenadapt="coverall",block=true)]
+[Blocker(a=0.4, r=0.92, g=0.4, b=0.3, fadetime=1, block=true)]
+[delay(time=1)]
+[charslot(slot="m",name="avg_npc_931_1#7$1",focus="m")]
+[name="Raimund"]Non possiamo andare più avanti di così! Il fuoco è troppo forte, e poi il fumo…!
+[charslot(slot="m",name="avg_1032_excu2_1#1$1",focus="m")]
+[name="Federico"]Lei può restare qui.
+[charslot(slot="m",name="avg_1032_excu2_1#1$1",focus="m")]
+[name="Federico"]Per evitare un'intossicazione da fumo, le consiglio di non parlare ad alta voce.
+[charslot(slot="m",name="avg_npc_931_1#5$1",focus="m")]
+[name="Raimund"]E secondo te per chi mi sto sgolando?!
+[charslot(slot="m",name="avg_1032_excu2_1#1$1",focus="m")]
+[name="Federico"]Non è necessario che mi segua.
+[charslot(slot="m",name="avg_npc_931_1#7$1",focus="m")]
+[name="Raimund"]…Io di te non mi fido. Devo tenerti d'occhio.
+[charslot]
+[dialog]
+[playsound(key="$d_avg_statueshake", volume=0.6)]
+[CameraShake(duration=2, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=true)]
+[charslot(slot="m",name="avg_npc_931_1#6$1",focus="m")]
+[name="Raimund"]Un momento, non hai sentito un rumore?
+[dialog]
+[charslot]
+Le fiamme divampano, e la statua sacra con il fucile emette un ronzio sinistro.
+Un'ombra rovente si posa su Raimund, quasi volesse giudicare il Sarkaz che ha osato entrare in un santuario Sankta: nel mare di fuoco, l'enorme statua si inclina e cade.
+[dialog]
+[charslot(slot="m",name="avg_npc_931_1#6$1",focus="m")]
+[name="Raimund"]—!
+[charslot(slot="m",name="avg_1032_excu2_1#1$1",focus="m")]
+[CameraShake(duration=0.5, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Federico"]Indietro!
+[dialog]
+[PlaySound(key="$d_avg_runstop")]
+[charslot(duration=0.2)]
+[delay(time=0.5)]
+[PlaySound(key="$d_avg_land_impact",volume=0.5)]
+[PlaySound(key="$d_avg_statuecollapse",volume=0.6,delay=0.4)]
+[PlaySound(key="$bodyfalldown2",volume=1,delay=0.6)]
+[CameraShake(duration=2, ystrength=40, vibrato=30, randomness=90, fadeout=true, block=true)]
+Uno schianto lacerante risuona accanto alle sue orecchie. Il dolore che si aspettava non arriva.
+L'esecutore è davanti al Sarkaz a fargli da scudo, con il braccio levato e il fucile stretto in pugno.
+[dialog]
+[PlaySound(key="$d_avg_gunsingle", volume=0.9)]
+[Blocker(a=1,r=1, g=1, b=1, fadetime=0.01, block=true)]
+[Blocker(a=0.4, r=0.92, g=0.4, b=0.3, fadetime=0.5, block=false)]
+[delay(time=0.5)]
+[PlaySound(key="$d_sp_ballista",volume=0.6)]
+[CameraShake(duration=1.5, xstrength=20, ystrength=20, vibrato=30, randomness=90, fadeout=true, block=false)]
+[delay(time=2)]
+[charslot(slot="m",name="avg_1032_excu2_1#1$1",focus="m")]
+[name="Federico"]C'è il rischio di un secondo crollo, venga da questa parte!
+[charslot(slot="m",name="avg_npc_931_1#7$1",focus="m")]
+[name="Raimund"]Il tuo braccio…!
+[charslot(slot="m",name="avg_npc_931_1#6$1",focus="m")]
+[name="Raimund"]No, aspetta, hai fatto a pezzi la statua sacra?!
+[charslot(slot="m",name="avg_1032_excu2_1#1$1",focus="m")]
+[name="Federico"]Non è in pezzi. Se non avessi deviato la sua caduta, l'avrebbe colpita.
+[charslot(slot="m",name="avg_npc_931_1#6$1",focus="m")]
+[name="Raimund"]Ma è la vostra statua sacra…
+[charslot(slot="m",name="avg_1032_excu2_1#1$1",focus="m")]
+[name="Federico"]Non è importante.
+[charslot(slot="m",name="avg_npc_931_1#1$1",focus="m")]
+[name="Raimund"]…
+[charslot(slot="m",name="avg_1032_excu2_1#1$1",focus="m")]
+[name="Federico"]L'incendio continua a crescere. È strano.
+[charslot(slot="m",name="avg_1032_excu2_1#1$1",focus="m")]
+[name="Federico"]Le panche e gli altri arredi in legno sono infiammabili, ma il punto in cui è nato l'incendio è anomalo. Non si può escludere che all'interno ci fosse anche un accelerante.
+[charslot(slot="m",name="avg_npc_931_1#7$1",focus="m")]
+[name="Raimund"]Come sarebbe? Che cosa stai cercando di dire?
+[charslot(slot="m",name="avg_1032_excu2_1#1$1",focus="m")]
+[name="Federico"]…
+[charslot(slot="m",name="avg_1032_excu2_1#5$1",focus="m")]
+[name="Federico"]Mh?
+[charslot(slot="m",name="avg_1032_excu2_1#5$1",focus="m")]
+[name="Federico"]Questo è…
+[Dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[StopSound(channel="bse")]
+[Background(image="39_g6_villagestreet", screenadapt="coverall", block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[playMusic(intro="$mist_intro", key="$mist_loop", volume=0.6)]
+[charslot(slot="m",name="avg_npc_925_1#5$1",focus="m")]
+[name="Lemuen"](È qui che vivono i Sarkaz?)
+[charslot(slot="m",name="avg_npc_925_1#5$1",focus="m")]
+[name="Lemuen"](…Con delle pareti così sottili, è impossibile tenere fuori il vento gelido della landa.)
+[charslot(slot="m",name="avg_npc_925_1#5$1",focus="m")]
+[name="Lemuen"](Brr… fa davvero un po' freddo.)
+[charslot(slot="m",name="avg_npc_925_1#8$1",focus="m")]
+[name="Lemuen"](Ci ho messo troppo, è già buio.)
+[charslot(slot="m",name="avg_npc_925_1#8$1",focus="m")]
+[name="Lemuen"](Mh?)
+[charslot(slot="m",name="avg_npc_925_1#6$1",focus="m")]
+[name="Lemuen"](Lassù, in cima a quell'edificio… è un incendio?)
+[charslot(slot="m",name="avg_npc_925_1#6$1",focus="m")]
+[name="Lemuen"](Un incendio, proprio adesso…)
+[charslot(slot="m",name="avg_npc_925_1#6$1",focus="m")]
+[name="Lemuen"](A quanto pare anche dalle parti di Federico c'è qualche bel problema.)
+[charslot(slot="m",name="avg_npc_925_1#4$1",focus="m")]
+[name="Lemuen"](…! Arriva qualcuno!)
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Background(image="39_g6_villagestreet", screenadapt="coverall", block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[charslot(slot="m",name="avg_npc_934_1#1$1",focus="m")]
+[name="Abitante sarkaz preoccupato"]Sono andati tutti al monastero ad aiutare. Che dici, andiamo a dare un'occhiata anche noi?
+[charslot(slot="m",name="avg_npc_934_1#1$1",focus="m")]
+[name="Abitante sarkaz preoccupato"]Stefano è sempre stato buono con noi. Anche se ormai ce ne andiamo…
+[charslot(slot="m",name="avg_npc_932_1#1$1",focus="m")]
+[name="Abitante sarkaz risentito"]Se vuoi andarci, vacci tu, io non ci vado di certo!
+[charslot(slot="m",name="avg_npc_932_1#1$1",focus="m")]
+[name="Abitante sarkaz risentito"]Non ci sono anche quelli di Laterano, arrivati oggi? Che li salvino loro! Noi non ne siamo capaci, meglio non andare a farci odiare!
+[charslot(slot="m",name="avg_npc_925_1#6$1",focus="m")]
+[name="Lemuen"](Oh, mi sono nascosta per abitudine.)
+[charslot(slot="m",name="avg_npc_925_1#6$1",focus="m")]
+[name="Lemuen"](A quanto pare hanno litigato? Quando io e Oren siamo arrivati qui, non mi sembrava che ci fosse quest'aria…)
+[charslot(slot="m",name="avg_npc_934_1#1$1",focus="m")]
+[name="Abitante sarkaz preoccupato"]Non prendertela così, Leyla… nemmeno lei l'ha detto apposta.
+[charslot(slot="m",name="avg_npc_932_1#1$1",focus="m")]
+[name="Abitante sarkaz risentito"]Se non l'ha detto apposta, vuol dire che in fondo lo pensa davvero!
+[charslot(slot="m",name="avg_npc_932_1#1$1",focus="m")]
+[name="Abitante sarkaz risentito"]Mi accusa di averle rubato i vestiti invernali! Quando mai ho fatto una porcata del genere? Tutti gli anni me ne sono sempre occupato io, e com'è che prima non ha mai sospettato di niente?
+[charslot(slot="m",name="avg_npc_934_1#1$1",focus="m")]
+[name="Abitante sarkaz preoccupato"]Quelli… Sigh.
+[charslot(slot="m",name="avg_npc_932_1#1$1",focus="m")]
+[name="Abitante sarkaz risentito"]Pensa che siamo solo d'impiccio! Lo pensano tutti! Non ci hanno mai considerati dei loro!
+[charslot(slot="m",name="avg_npc_932_1#1$1",focus="m")]
+[name="Abitante sarkaz risentito"]Stefano non vuole mollarci qui e tornarsene a Laterano, e loro adesso ci odiano! Ora l'ho capito: eravamo solo noi a illuderci, quella gente non ci ha mai considerati dei loro!
+[charslot(slot="m",name="avg_npc_934_1#1$1",focus="m")]
+[name="Abitante sarkaz preoccupato"]…
+[charslot(slot="m",name="avg_npc_932_1#1$1",focus="m")]
+[name="Abitante sarkaz risentito"]Quando il capo Gerald ha detto che bisognava andarsene, avevo ancora qualche dubbio. Adesso vedo che è proprio quello che dobbiamo fare!
+[charslot(slot="m",name="avg_npc_932_1#1$1",focus="m")]
+[name="Abitante sarkaz risentito"]Ce ne andiamo e basta, chi ha paura?
+[charslot(slot="m",name="avg_npc_934_1#1$1",focus="m")]
+[name="Abitante sarkaz preoccupato"]Però… riusciremo davvero a uscire da queste terre selvagge? I ragazzi andati in avanscoperta non sono ancora tornati…
+[charslot(slot="m",name="avg_npc_932_1#1$1",focus="m")]
+[name="Abitante sarkaz risentito"]È sempre meglio che continuare a stare qui. Ho paura che, se ricapita, non riuscirò a trattenermi dal prendere a pugni qualcuno!
+[charslot(slot="m",name="avg_npc_925_1#6$1",focus="m")]
+[name="Lemuen"]（…）
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[charslot]
+[Background(image="39_g6_villagestreet", screenadapt="coverall", block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[charslot(slot="m",name="avg_npc_925_1#6$1",focus="m")]
+[name="Lemuen"]…Che freddo che fa.
+[charslot(slot="m",name="avg_npc_925_1#6$1",focus="m")]
+[name="Lemuen"]A furia di starmene chiusa in camera, non mi ero nemmeno accorta che qui fuori le notti fossero così fredde.
+[charslot(slot="m",name="avg_npc_925_1#1$1",focus="m")]
+[name="Lemuen"]Che grave negligenza. Mi sa che Velliv mi taglierà lo stipendio.
+[charslot(slot="m",name="avg_npc_925_1#11$1",focus="m")]
+[name="Lemuen"]Mh, se me lo taglia davvero, tra due mesi non compro a Mostima quella torta di frutta luccicante a sei piani: gliene faccio una io, così risparmio.
+[charslot(slot="m",name="avg_npc_925_1#7$1",focus="m")]
+[name="Lemuen"]Non c'è più tempo da perdere…
+[dialog]
+[charslot]
+[charslot(slot="m",name="avg_npc_930_1#1$1",focus="m",afrom=0,ato=1,duration=0.4)]
+[delay(time=0.8)]
+[charslot(slot="m",posfrom = "0,0", posto = "200,0",duration=0.5)]
+[PlaySound(key="$d_avg_kneelsnow_s", volume=0.8)]
+[charslot(duration=0.5)]
+[delay(time=0.8)]
+[charslot]
+[charslot(slot="m",name="avg_npc_925_1#7$1",focus="m")]
+[name="Lemuen"]—Trovato!
+[stopmusic(fadetime=2)]
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="39_g3_abandonsancturay_ex", screenadapt="coverall", block=true)]
+[delay(time=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[playMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.6)]
+[charslot(slot="m",name="avg_npc_937_1#1$1",focus="m",duration=1)]
+[Delay(time=2)]
+[name="Abitante calmo"]Finalmente è spento…
+[charslot(slot="m",name="avg_npc_937_1#1$1",focus="m")]
+[name="Abitante calmo"]È bruciato praticamente tutto. Meno male che almeno il fuoco non è arrivato agli alloggi di sotto…
+[charslot(slot="m",name="avg_npc_187",focus="m")]
+[name="Abitante nel panico"]Meno male? Meno male un corno!
+[charslot(slot="m",name="avg_npc_187",focus="m")]
+[name="Abitante nel panico"]La statua sacra è ridotta in quello stato, e poi le aiuole… Ehm.
+[charslot(slot="m",name="avg_npc_924_1#5$1",focus="m")]
+[name="Clément"]…
+[charslot]
+[charslot(slot="r",name="avg_npc_933_1#1$1",focus="l")]
+[charslot(slot="l",name="avg_npc_932_1#1$1",focus="l")]
+[name="Abitante sarkaz prudente"]L'importante è che non si sia fatto male nessuno.
+[charslot(slot="r",name="avg_npc_933_1#1$1",focus="r")]
+[name="Abitante sarkaz irascibile"]Ehi, Raimund, voi lì tutto bene?
+[charslot]
+[charslot(slot="m",name="avg_npc_931_1#1$1",focus="m")]
+[name="Raimund"]Insomma. Si sopravvive.
+[charslot(slot="m",name="avg_npc_933_1#1$1",focus="m")]
+[name="Abitante sarkaz irascibile"]Hai la pellaccia dura, tu! Ma come t'è venuto in mente di buttarti dentro così?
+[charslot(slot="m",name="avg_npc_933_1#1$1",focus="m")]
+[name="Abitante sarkaz irascibile"]Vedrai che botte ti dà Gerald, quando lo viene a sapere!
+[charslot(slot="m",name="avg_npc_931_1#8$1",focus="m")]
+[name="Raimund"]…Non ditelo al capo Gerald.
+[charslot(slot="m",name="avg_npc_933_1#1$1",focus="m")]
+[name="Abitante sarkaz irascibile"]Ah, adesso hai paura?
+[charslot(slot = "m", name = "avg_npc_188",focus="m")]
+[name="Abitante in ansia"]Con tutto quello che è successo, come mai il vescovo non è ancora venuto? Qualcuno l'ha avvertito?
+[charslot(slot="m",name="avg_npc_937_1#1$1",focus="m")]
+[name="Abitante calmo"]Per oggi fermiamoci qui, tanto non c'è altro da fare. Intanto avvertiamo il vescovo.
+[charslot(slot="m",name="avg_npc_937_1#1$1",focus="m")]
+[name="Abitante calmo"]State tutti attenti, che non capitino altri incidenti come questo…
+[dialog]
+[charslot]
+[PlaySound(key="$d_gen_walk_n")]
+[charslot(slot="m",name="avg_1032_excu2_1#6$1",focus="m",duration=1)]
+[delay(time=2)]
+[name="Federico"]Non è stato un incidente.
+[charslot]
+[charslot(slot="l",name="avg_npc_929_1#4$1")]
+[charslot(slot="r",name="avg_npc_928_1#4$1")]
+[name="Estara & Erendel"]Fratellone!
+[charslot]
+[charslot(slot="m",name="avg_npc_937_1#1$1",focus="m")]
+[name="Abitante calmo"]…Come hai detto?
+[charslot(slot="m",name="avg_1032_excu2_1#6$1",focus="m")]
+[name="Federico"]Non è stato un incidente. In via preliminare, ritengo che qualcuno abbia appiccato il fuoco di proposito.
+[charslot(slot="m",name="avg_npc_932_1#1$1",focus="m")]
+[name="Abitante sarkaz prudente"]Ragazzo di Laterano, queste non sono cose da dire alla leggera.
+[charslot(slot = "m", name = "avg_npc_188",focus="m")]
+[name="Abitante in ansia"]Impossibile… Chi mai vorrebbe bruciare il santuario?
+[charslot(slot="m",name="avg_npc_931_1#6$1",focus="m")]
+[name="Raimund"]Ehi, e su che base lo dici?
+[charslot(slot="m",name="avg_1032_excu2_1#4$1",focus="m")]
+[name="Federico"]L'ho già detto.
+[charslot(slot="m",name="avg_npc_931_1#6$1",focus="m")]
+[name="Raimund"]Eh?
+[charslot(slot="m",name="avg_1032_excu2_1#4$1",focus="m")]
+[name="Federico"]L'incendio non era normale. C'era un accelerante.
+[charslot(slot="m",name="avg_npc_931_1#7$1",focus="m")]
+[name="Raimund"]…E basta?
+[charslot(slot="m",name="avg_1032_excu2_1#4$1",focus="m")]
+[name="Federico"]È sufficiente per trarre una conclusione.
+[charslot(slot="m",name="avg_npc_931_1#7$1",focus="m")]
+[name="Raimund"]Ma tu guarda questo—
+[charslot(slot="m",name="avg_npc_187",focus="m")]
+[name="Abitante nel panico"]Aspetta un attimo, Raimund.
+[charslot(slot="m",name="avg_npc_931_1#6$1",focus="m")]
+[name="Raimund"]Che c'è? Vuoi dire anche tu che qualcuno ha appiccato il fuoco apposta?
+[charslot(slot="m",name="avg_npc_187",focus="m")]
+[name="Abitante nel panico"]Io… non ne sono sicuro. Però prima…
+[charslot(slot="m",name="avg_npc_187",focus="m")]
+[name="Abitante nel panico"]Prima, quando sono andato a chiamare aiuto… Qui di solito non viene molta gente, e soprattutto… soprattutto non ci venite voi Sarkaz…
+[charslot(slot="m",name="avg_npc_187",focus="m")]
+[name="Abitante nel panico"]Eppure qui vicino ho incontrato te…
+[charslot(slot="m",name="avg_npc_933_1#1$1",focus="m")]
+[name="Abitante sarkaz irascibile"]Ehi, un momento, e questo che vorrebbe dire?!
+[charslot(slot="m",name="avg_npc_931_1#7$1",focus="m")]
+[CameraShake(duration=0.5, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Raimund"]Fernand, non interrompere!
+[charslot(slot="m",name="avg_npc_931_1#7$1",focus="m")]
+[name="Raimund"]Lascialo finire.
+[charslot(slot="m",name="avg_npc_187",focus="m")]
+[name="Abitante nel panico"]I-io non volevo dire niente. Volevo solo chiederti…
+[charslot(slot="m",name="avg_npc_187",focus="m")]
+[name="Abitante nel panico"]Raimund, com'è che ti trovavi proprio qui?
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="39_g11_monasterycorridor_n",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[charslot(slot="m",name="avg_npc_923_1#5$1",focus="m")]
+[name="Vescovo del monastero"]…È questo che volevi farmi vedere, Gerald?
+[charslot(slot="m",name="avg_npc_926_1#1$1",focus="m")]
+[name="Gerald"]Quando ci siamo tu e io, tutti si trattengono. Di parole sincere se ne sentono poche.
+[charslot(slot="m",name="avg_npc_923_1#5$1",focus="m")]
+[name="Vescovo del monastero"]…
+[charslot(slot="m",name="avg_npc_926_1#1$1",focus="m")]
+[name="Gerald"]Questa è la nostra situazione, Stefano.
+[charslot(slot="m",name="avg_npc_923_1#2$1",focus="m")]
+[name="Vescovo del monastero"]Lo so. L'ho sempre saputo.
+[charslot(slot="m",name="avg_npc_926_1#1$1",focus="m")]
+[name="Gerald"]Non ce l'ho con nessuno. Nessuno ha colpa. Tutti vogliono solo vivere bene, in santa pace, ma le cose stanno così.
+[charslot(slot="m",name="avg_npc_926_1#1$1",focus="m")]
+[name="Gerald"]I Sarkaz… sono destinati a vagare.
+[charslot(slot="m",name="avg_npc_923_1#1$1",focus="m")]
+[name="Vescovo del monastero"]…Te l'ho detto: questa sarà la vostra casa.
+[charslot(slot="m",name="avg_npc_926_1#1$1",focus="m")]
+[name="Gerald"]Sì, l'hai detto.
+[charslot(slot="m",name="avg_npc_923_1#1$1",focus="m")]
+[name="Vescovo del monastero"]E tu hai detto che volevi provare a far mettere radici qui a quei ragazzi.
+[charslot(slot="m",name="avg_npc_926_1#1$1",focus="m")]
+[name="Gerald"]Forse mi sbagliavo.
+[charslot(slot="m",name="avg_npc_923_1#5$1",focus="m")]
+[name="Vescovo del monastero"]L'hai detto tu che nessuno ha colpa.
+[charslot(slot="m",name="avg_npc_926_1#1$1",focus="m")]
+[name="Gerald"]…Stefano, ultimamente hai un gran peso sul cuore.
+[charslot(slot="m",name="avg_npc_926_1#1$1",focus="m")]
+[name="Gerald"]Che cosa hai in mente?
+[charslot(slot="m",name="avg_npc_926_1#1$1",focus="m")]
+[name="Gerald"]O forse dovrei chiederti: con questo incendio… tu c'entri qualcosa?
+[Dialog]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=3, block=true)]
+[Image]
+[stopmusic(fadetime=2)]
+[charslot]
+[Image]

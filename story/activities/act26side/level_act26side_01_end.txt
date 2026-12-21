@@ -1,0 +1,431 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[Background(image="39_g10_monasterycorridor_d",screenadapt="coverall")]
+[playMusic(intro="$darkness02_intro", key="$darkness02_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=2)]
+[playsound(key="$d_gen_walk_n")]
+[charslot(slot = "m", name = "avg_npc_927_1#1$1",duration=1)]
+[delay(time=2)]
+[name="Fortuna"](Quel Raimund, con tutti i suoi misteri…)
+[name="Fortuna"](Che cos'avrà da dirmi che non si può dire adesso e deve aspettare stasera?)
+[charslot(slot = "m", name = "avg_npc_927_1#7$1")]
+[name="Fortuna"](Boh, non capisco. Vabbè, lasciamolo perdere per ora.)
+[charslot(slot = "m", name = "avg_npc_927_1#5$1")]
+[name="Fortuna"](Oggi le porto da mangiare così tardi, la signorina Lemuen starà morendo di fame… Sigh, e poi c'è così poca roba.)
+[PlaySound(key="$d_avg_hungry")]
+[charslot(slot = "m", name = "avg_npc_927_1#3$1")]
+[name="Fortuna"]（…）
+[charslot(slot = "m", name = "avg_npc_927_1#6$1")]
+[name="Fortuna"](Un po' di dignità, pancia mia! Smettila di brontolare, basta, non hai appena mangiato?!)
+[charslot(slot = "m", name = "avg_npc_927_1#5$1")]
+[name="Fortuna"](Sigh…)
+[name="Fortuna"](Come vorrei, un giorno, potermi abbuffare senza pensare a niente…)
+[dialog]
+[charslot]
+[PlaySound(key="$d_avg_cloakmovement")]
+[delay(time=1.5)]
+[charslot(slot = "m", name = "avg_npc_927_1#6$1")]
+[name="Fortuna"]…!
+[name="Fortuna"]C-chi è?
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Fortuna"]Chi c'è laggiù? Guarda che ti ho già visto…!
+[name="Fortuna"]…
+[name="Fortuna"]Insomma, chi è che si nasconde lì?
+[name="Fortuna"]Anche se non parli lo so che ci sei, ti… ti ho visto! Tu non sei del monastero!
+[dialog]
+[PlaySound(key="$bullet_loading",volume=0.8)]
+[delay(time=1)]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Fortuna"]Vieni fuori, sbrigati! Se… se non esci, chiamo qualcu… no, premo il grilletto!
+[charslot]
+[name="？？？"]Va bene, va bene, esco.
+[name="？？？"]Sigh, che passo falso…
+[dialog]
+[playsound(key="$d_gen_walk_n")]
+[charslot(slot = "m", name = "avg_4015_spuria_1#1$1",duration=1)]
+[delay(time=1.5)]
+[name="Serpilia"]Hai proprio gli occhi buoni. Mi si vedevano le ali di luce? Lo dico sempre, io, che con queste aureole e queste ali, una diversa dall'altra, noi Sankta ci facciamo beccare subito…
+[name="Serpilia"]Uffa, e io che pensavo che qui non servisse stare così attenta.
+[charslot(slot = "m", name = "avg_npc_927_1#6$1")]
+[name="Fortuna"]…Non ti ho mai vista prima. Chi sei?
+[charslot(slot = "m", name = "avg_4015_spuria_1#1$1")]
+[name="Serpilia"]Salve, signorina. Prima di tutto metti giù il fucile, non è una cosa che una brava ragazza punta contro la sua stessa gente.
+[name="Serpilia"]E poi sei una Sankta anche tu, quindi dovresti sentirlo: non ho la minima cattiva intenzione.
+[charslot(slot = "m", name = "avg_4015_spuria_1#10$1")]
+[name="Serpilia"]Io sono, ehm… stavolta posso dire di essere una paladina della giustizia? Più o meno, dai, in fondo sono venuta a salvare qualcuno…
+[charslot(slot = "m", name = "avg_npc_927_1#6$1")]
+[name="Fortuna"]…Se non vuoi dirmelo, fa niente. Adesso chiamo gli altri…
+[charslot]
+[dialog]
+[PlaySound(key="$d_avg_clothmovementsp")]
+[charslot(slot = "r",name = "avg_npc_927_1#6$1",posfrom = "0,0", posto = "0,0",duration = 0)]
+[charslot(slot = "l",name = "avg_4015_spuria_1#1$1",posfrom = "50,0", posto = "200,0",duration = 0.5)]
+[delay(time=0.5)]
+[charslot(slot ="r", action="shake", power=10, times=50, duration=0.5)]
+[delay(time=1)]
+[charslot(slot = "r", name = "avg_npc_927_1#6$1",focus="l")]
+[charslot(slot = "l", name = "avg_4015_spuria_1#1$1",focus="l")]
+[name="Serpilia"]Ehi, ehi, non ti agitare.
+[charslot(slot ="r", action="shake", power=10, times=50, duration=0.5)]
+[charslot(slot = "r", name = "avg_npc_927_1#6$1",focus="r")]
+[name="Fortuna"]Mmm mmm mmm!
+[name="Fortuna"](Lasciami andare!)
+[charslot(slot = "l", name = "avg_4015_spuria_1#1$1",focus="l")]
+[name="Serpilia"]Certo, ma non metterti a urlare sul serio, eh.
+[dialog]
+[PlaySound(key="$d_avg_clothmovement", volume=0.6)]
+[charslot(slot = "l",posfrom = "200,0", posto = "0,0",duration = 1)]
+[delay(time=2)]
+[charslot(slot = "r", name = "avg_npc_927_1#5$1",focus="r")]
+[name="Fortuna"]Fiuu… ah…
+[charslot(slot = "l", name = "avg_4015_spuria_1#1$1",focus="l")]
+[name="Serpilia"]Scusa, non ho controllato bene la forza. Tutto a posto?
+[charslot(slot = "r", name = "avg_npc_927_1#6$1",focus="r")]
+[name="Fortuna"]Coff… coff coff, ma si può sapere chi sei? Che cosa vuoi?!
+[charslot(slot = "l", name = "avg_4015_spuria_1#1$1",focus="l")]
+[name="Serpilia"]Non c'è niente di male a dirtelo: cerco una persona.
+[name="Serpilia"]Una Sankta come noi due, capelli rosa, probabilmente ancora sulla sedia a rotelle. Ha un'aria gentilissima, anche se di carattere, in realtà, non è poi così buona…
+[charslot(slot = "r", name = "avg_npc_927_1#3$1",focus="r")]
+[name="Fortuna"](Sta parlando della signorina Lemuen?!)
+[charslot(slot = "l", name = "avg_4015_spuria_1#7$1",focus="l")]
+[name="Serpilia"]Oh? Quella faccia… Vi conoscete? Allora la fortuna è dalla mia parte.
+[charslot(slot = "l", name = "avg_4015_spuria_1#1$1",focus="l")]
+[name="Serpilia"]Prima portavi un vassoio: era per qualcuno? Tiro a indovinare… non sarà mica per Lemuen?
+[charslot(slot = "r", name = "avg_npc_927_1#4$1",focus="r")]
+[name="Fortuna"](Eh?!)
+[name="Fortuna"](E lei come fa a saperlo??)
+[charslot(slot = "l", name = "avg_4015_spuria_1#7$1",focus="l")]
+[name="Serpilia"]Ahah, ho azzeccato di nuovo? Ti si legge tutto in faccia!
+[charslot(slot = "l", name = "avg_4015_spuria_1#1$1",focus="l")]
+[name="Serpilia"]E allora, non è che mi diresti se in questi giorni la signorina Lemuen se la passa bene?
+[charslot(slot = "r", name = "avg_npc_927_1#6$1",focus="r")]
+[name="Fortuna"]…
+[charslot(slot = "l", name = "avg_4015_spuria_1#1$1",focus="l")]
+[name="Serpilia"]Non vuoi dirlo? O non puoi? Sei indecisa, e hai anche un po' paura…
+[charslot(slot = "r", name = "avg_npc_927_1#6$1",focus="r")]
+[name="Fortuna"]N-non dire cose a caso!
+[charslot(slot = "l", name = "avg_4015_spuria_1#1$1",focus="l")]
+[name="Serpilia"]Se le dico a caso o no, lo sai meglio tu di me.
+[name="Serpilia"]A vederti sembra che tu abbia un sacco di pensieri. Che strano: credevo che, vivendo in un posto così fuori dal mondo, non ci fossero poi tante grane.
+[name="Serpilia"]Che cosa c'è sotto? Qui non hai molta gente della tua razza, e allora hai litigato con gli altri?
+[charslot(slot = "r", name = "avg_npc_927_1#4$1",focus="r")]
+[name="Fortuna"]…Non sono affari tuoi.
+[charslot(slot = "l", name = "avg_4015_spuria_1#1$1",focus="l")]
+[name="Serpilia"]Ah, no? Allora è perché quel fucile custode che hai in mano non riceve manutenzione da un pezzo e si è un po' arrugginito?
+[name="Serpilia"]Se è per quello, posso darti una mano: a riparare armi da fuoco me la cavo piuttosto bene, sai. Basta che tu mi dica dov'è Lemuen. È un affare, no?
+[name="Serpilia"]Dimmelo, dai. In fondo l'hai già capito chi sono, vero? Mi sembri una ragazza sveglia.
+[charslot(slot = "r", name = "avg_npc_927_1#6$1",focus="r")]
+[name="Fortuna"]…
+[charslot(slot = "r", name = "avg_npc_927_1#4$1",focus="r")]
+[name="Fortuna"]Sei come la signorina Lemuen… Ti ha mandata Laterano?
+[charslot(slot = "l", name = "avg_4015_spuria_1#1$1",focus="l")]
+[name="Serpilia"]Risposta esatta.
+[charslot(slot = "l", name = "avg_4015_spuria_1#12$1",focus="l")]
+[name="Serpilia"]Bene, basta con le chiacchiere. Ho i minuti contati…
+[name="Serpilia"]Davvero non vuoi dirmi dov'è Lemuen?
+[charslot(slot = "r", name = "avg_npc_927_1#4$1",focus="r")]
+[name="Fortuna"]…
+[charslot(slot = "l", name = "avg_4015_spuria_1#1$1",focus="l")]
+[name="Serpilia"]Mh, se non vuoi dirmelo, pazienza.
+[name="Serpilia"]Ah, senti.
+[dialog]
+[charslot(slot = "l",posfrom = "0,0", posto = "150,0",duration = 0.5)]
+[delay(time=0.5)]
+[PlaySound(key="$d_avg_glassclink", volume=0.6)]
+[delay(time=1)]
+[charslot(slot = "l",posfrom = "150,0", posto = "0,0",duration = 0.8)]
+[delay(time=1.2)]
+[charslot(slot = "l", name = "avg_4015_spuria_1#1$1",focus="l")]
+[name="Serpilia"]A portarle da mangiare ci penso io.
+[charslot(slot = "r", name = "avg_npc_927_1#3$1",focus="r")]
+[name="Fortuna"]Ah…!
+[charslot(slot = "l", name = "avg_4015_spuria_1#1$1",focus="l")]
+[name="Serpilia"]Allora siamo d'accordo. Ci si vede!
+[dialog]
+[PlaySound(key="$d_gen_walk_n",volume=0.6)]
+[charslot(slot = "l",posfrom = "0,0", posto = "-200,0",duration = 1.5)]
+[charslot(slot = "l",afrom= 1, ato = 0,duration = 1)]
+[delay(time=2)]
+[stopmusic(fadetime=2)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[delay(time=1)]
+[Background(image="39_g4_gatheringplace_d",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[playMusic(intro="$ponder_intro",key="$ponder_loop", volume=0.6)]
+[delay(time=1)]
+[playsound(key="$d_avg_revolver")]
+[CameraShake(duration=0.5, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[delay(time=1)]
+[playsound(key="$bodyfalldown1")]
+[delay(time=1)]
+[charslot(slot = "m", name = "avg_npc_372_1#6$1",duration=0.5)]
+[delay(time=1)]
+[name="Richele"]E questo era l'ultimo. Fatto.
+[charslot(slot = "m", name = "avg_npc_372_1#5$1")]
+[name="Richele"]E questi sarebbero… banditi? Ne hanno di energie da buttare.
+[name="Richele"]Federico, da te come va? Mi è parso di sentire un gran fracasso. Non avrai mica danneggiato l'edificio?
+[charslot(slot = "m", name = "avg_1032_excu2_1#1$1")]
+[name="Federico"]No.
+[charslot(slot = "m", name = "avg_npc_372_1#1$1")]
+[name="Richele"]Benissimo. Ottimo lavoro, anche qui è tutto sistemato.
+[charslot(slot = "m", name = "avg_npc_924_1#8$1")]
+[name="Clément"]Non so davvero come ringraziarvi, siete bravissimi…
+[name="Clément"]Con questo, quei banditi dovrebbero starsene buoni per un po'.
+[charslot(slot = "m", name = "avg_npc_372_1#8$1")]
+[name="Richele"]Da come ne parla, immagino che non sia la prima volta che vi danno noie.
+[name="Richele"]Vi capita spesso una cosa del genere?
+[charslot(slot = "m", name = "avg_npc_931_1#1$2")]
+[name="Raimund"]Voi venite da Laterano, quindi dovreste sapere quant'è dura la strada per arrivare qui.
+[charslot(slot = "m", name = "avg_npc_372_1#1$1")]
+[name="Richele"]Se non avessimo avuto un mezzo, temo che nemmeno noi saremmo arrivati senza intoppi.
+[charslot(slot = "m", name = "avg_npc_931_1#8$2")]
+[name="Raimund"]A parte chi non ha più dove andare, nessuno si mette a girare in un posto del genere.
+[charslot(slot = "m", name = "avg_npc_931_1#1$2")]
+[name="Raimund"]L'avete visto anche voi: in queste terre selvagge, a parte il monastero, non c'è un bel niente. Una volta che ci hanno trovati, quelle carogne figuriamoci se ci lasciano in pace.
+[charslot(slot = "m", name = "avg_npc_924_1#1$1")]
+[name="Clément"]Già. E adesso che si avvicina l'inverno, verranno solo più spesso.
+[charslot(slot = "m", name = "avg_npc_924_1#11$1")]
+[name="Clément"]A proposito, mi ricordo che l'altra volta Benny si era ferito malamente alla gamba destra. Adesso come sta?
+[charslot(slot = "m", name = "avg_npc_931_1#1$2")]
+[name="Raimund"]Zoppica ancora un po'. Non può far altro che stringere i denti.
+[charslot(slot = "m", name = "avg_npc_924_1#1$1")]
+[name="Clément"]…
+[name="Clément"]Ehm, giusto, questi due signori…
+[charslot(slot = "m", name = "avg_npc_372_1#1$1")]
+[name="Richele"]Veniamo da Laterano e, mm, diciamo che a voler essere generosi possiamo definirci degli inviati, no?
+[charslot(slot = "m", name = "avg_npc_924_1#10$1")]
+[name="Clément"]Ah, gli ospiti di Laterano… Come posso chiamarvi?
+[charslot(slot = "m", name = "avg_1032_excu2_1#1$1")]
+[name="Federico"]Federico, esecutore dell'Ufficio Notarile di Laterano.
+[charslot(slot = "m", name = "avg_npc_372_1#1$1")]
+[name="Richele"]Esecutore Richele. C'è anche una nostra compagna di viaggio, ma lei si è già avviata.
+[charslot(slot = "m", name = "avg_npc_924_1#1$1")]
+[name="Clément"]Signor Federico, signor Richele.
+[charslot(slot = "m", name = "avg_npc_372_1#5$1")]
+[name="Richele"]Non sembra affatto sorpreso.
+[charslot(slot = "m", name = "avg_npc_924_1#1$1")]
+[name="Clément"]Mm, perché sapevamo tutti che Laterano avrebbe mandato di nuovo qualcuno. Solo che nessuno poteva dire con certezza che genere di ospiti sarebbero stati.
+[charslot(slot = "m", name = "avg_npc_924_1#7$1")]
+[name="Clément"]E io che pensavo…
+[charslot(slot = "m", focus="n")]
+L'uomo di mezza età, alto, magro e dall'aria fragile, lancia senza volerlo un'occhiata alle armi che i due di Laterano hanno in mano.
+[charslot(slot = "m", name = "avg_npc_924_1#1$1")]
+[name="Clément"]Pensavo che Laterano avrebbe mandato direttamente qualcuno a punirci per le nostre colpe…
+[charslot(slot = "m", name = "avg_1032_excu2_1#10$1")]
+[name="Federico"]Colpe? Quale reato avete commesso?
+[name="Federico"]All'Ufficio Notarile, la maggior parte dei responsabili di un reato può ottenere una riduzione della pena, purché si costituisca e riceva il perdono della parte lesa.
+[charslot(slot = "m", name = "avg_npc_924_1#3$1")]
+[name="Clément"]C-costituirci? Riduzione della pena?
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[charslot(slot = "m", name = "avg_npc_931_1#7$2")]
+[name="Raimund"]Eh? Che stai dicendo, bastardo?!
+[charslot(slot = "m", name = "avg_npc_372_1#6$1")]
+[name="Richele"]Aspetta, Federico! La situazione non è ancora chiara, di queste cose parliamone quando avremo trovato Lemuen e Oren.
+[charslot(slot = "m", name = "avg_npc_372_1#5$1")]
+[name="Richele"]Ci scusi, vorremmo incontrare il responsabile di qui. Può avvisarlo, per favore?
+[charslot(slot = "m", name = "avg_npc_924_1#10$1")]
+[name="Clément"]Ah, certo! Attendete un momento, vado subito a…
+[dialog]
+[charslot]
+[playsound(key="$d_gen_walk_n")]
+[charslot(slot = "left", name = "avg_npc_926_1#1$2",duration = 1)]
+[charslot(slot = "right", name = "avg_npc_923_1#1$1",duration = 1)]
+[delay(time=2)]
+[charslot(slot = "right", name = "avg_npc_923_1#1$1",focus="r")]
+[name="Vescovo del monastero"]Non ce n'è bisogno.
+[name="Vescovo del monastero"]Vi ringrazio dell'aiuto. La persona che cercate sono io.
+[charslot(slot = "left", name = "avg_npc_926_1#1$2",focus="l")]
+[name="Gerald"]Scusate, sono arrivato tardi.
+[charslot]
+[charslot(slot = "m", name = "avg_npc_924_1#3$1")]
+[name="Clément"]Signor vescovo! E c'è anche Gerald…
+[charslot(slot = "m", name = "avg_npc_931_1#11$2")]
+[name="Raimund"]Capo!
+[charslot(slot = "m", name = "avg_npc_372_1#1$1")]
+[name="Richele"]È lei il vescovo di questo monastero? E il signor, ehm, Gerald, anche lui è uno dei responsabili?
+[charslot(slot = "m", name = "avg_1032_excu2_1#6$1")]
+[name="Federico"]…No.
+[charslot(slot = "m", name = "avg_1032_excu2_1#1$1")]
+[name="Federico"]Lui no.
+[charslot(slot = "m", name = "avg_npc_926_1#10$2")]
+[name="Gerald"]Ahah, in effetti non sono una persona così importante.
+[charslot(slot = "m", name = "avg_npc_923_1#1$1")]
+[name="Vescovo del monastero"]…
+[charslot(slot = "m", name = "avg_npc_923_1#10$1")]
+[name="Vescovo del monastero"]So che avrete certamente molte domande da farmi.
+[name="Vescovo del monastero"]Vogliate seguirmi: parliamone in un luogo più adatto.
+[StopMusic(fadetime=2)]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[delay(time=2)]
+[Background(image="39_g7_chapel",screenadapt="coverall")]
+[playMusic(key="$monastery_sad_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=1)]
+[charslot(slot = "m", name = "avg_npc_923_1#1$1")]
+[name="Vescovo del monastero"]Clément, per favore, chiudi il portone, e per ora non lasciare avvicinare nessuno.
+[charslot(slot = "m", name = "avg_npc_924_1#10$1")]
+[name="Clément"]Ma, signor vescovo…
+[charslot(slot = "m", name = "avg_npc_926_1#1$2")]
+[name="Gerald"]Ci sono io.
+[name="Gerald"]Raimund, tu continua a fare quello che devi.
+[charslot(slot = "m", name = "avg_npc_931_1#1$2")]
+[name="Raimund"]…Va bene. Sta' attento, capo.
+[dialog]
+[charslot(slot = "m",posfrom = "0,0", posto = "200,0",duration = 1)]
+[PlaySound(key="$d_gen_walk_n",volume=1)]
+[charslot(duration=1)]
+[delay(time=1.8)]
+[charslot]
+[charslot(slot = "m", name = "avg_npc_924_1#1$1")]
+[name="Clément"]Allora vi aspetto fuori dalla porta… Se avete bisogno di qualcosa, chiamatemi in qualsiasi momento.
+[dialog]
+[charslot(slot = "m",posfrom = "0,0", posto = "200,0",duration = 1)]
+[PlaySound(key="$d_gen_walk_n",volume=1)]
+[charslot(duration=1)]
+[delay(time=1.5)]
+[PlaySound(key="$doorclosequite",volume=1)]
+[delay(time=2)]
+[charslot]
+[charslot(slot = "m", name = "avg_npc_923_1#1$1")]
+[name="Vescovo del monastero"]Bene, così nessuno ci disturberà.
+[name="Vescovo del monastero"]Sono Stefano Torregrossa, vescovo di questo luogo e anche abate del monastero.
+[name="Vescovo del monastero"]Avete fatto tanta strada, e la nostra ospitalità non è all'altezza…
+[charslot(slot = "m", name = "avg_1032_excu2_1#1$1")]
+[name="Federico"]Non è necessario perdersi in inutili convenevoli.
+[name="Federico"]Per incarico di Sua Santità Yvangelista XI, i miei colleghi e io siamo qui per ritrovare due inviati speciali di Laterano. Risponda, prego: dove si trovano Lemuen e Oren Argiolas?
+[charslot(slot = "m", name = "avg_npc_923_1#7$1")]
+[name="Vescovo del monastero"]…
+[charslot(slot = "m", name = "avg_npc_923_1#1$1")]
+[name="Vescovo del monastero"]Credo di poterle dire soltanto questo…
+[name="Vescovo del monastero"]L'inviata Lemuen è ospite del monastero.
+[name="Vescovo del monastero"]Non si preoccupi: non manchiamo di rispetto agli ospiti. È assolutamente al sicuro.
+[charslot(slot = "m", name = "avg_1032_excu2_1#1$1")]
+[name="Federico"]Non ha menzionato Oren Argiolas.
+[charslot(slot = "m", name = "avg_npc_923_1#4$1")]
+[name="Vescovo del monastero"]Che fine abbia fatto l'inviato Oren… dovrei essere io a chiederlo a voi.
+[name="Vescovo del monastero"]Non è forse perché l'inviato Oren ha contattato Laterano che siete arrivati così in fretta?
+[charslot(slot = "m", name = "avg_1032_excu2_1#9$1")]
+[name="Federico"]…Come?
+[charslot(slot = "m", name = "avg_npc_372_1#5$1")]
+[name="Richele"]Mi scusi, signor vescovo, ma questo non combacia del tutto con le informazioni che abbiamo noi.
+[name="Richele"]Secondo le nostre informazioni, il monastero Sanctilaminium Ambrosii, situato nelle terre selvagge, ha inviato a Laterano una richiesta di soccorso. In seguito abbiamo mandato qui due inviati speciali, ma si sono persi i contatti con entrambi.
+[name="Richele"]Per questo Sua Santità ci ha incaricati di venire a cercarli e di indagare sulla situazione…
+[name="Richele"]Fin qui, c'è qualcosa che non corrisponde a quello che sa lei?
+[charslot(slot = "m", name = "avg_npc_923_1#1$1")]
+[name="Vescovo del monastero"]…Non siamo riusciti a trattenere l'inviato Oren.
+[charslot(slot = "m", name = "avg_1032_excu2_1#1$1")]
+[name="Federico"]Intende dire che Oren non ha subito limitazioni nei movimenti.
+[charslot(slot = "m", name = "avg_npc_926_1#1$2")]
+[name="Gerald"]Posso confermarlo io. Quell'inviato, Oren, stava molto in guardia.
+[name="Gerald"]Mentre “invitavamo” la signorina Lemuen a fermarsi come nostra ospite, ha approfittato di un attimo di distrazione dei nostri ed è sfuggito all'accerchiamento.
+[name="Gerald"]Dove sia andato dopo, non lo sappiamo nemmeno noi.
+[charslot(slot = "m", name = "avg_npc_372_1#1$1")]
+[name="Richele"]Federico.
+[charslot(slot = "m", name = "avg_1032_excu2_1#1$1")]
+[name="Federico"]Mm?
+[charslot(slot = "m", name = "avg_npc_372_1#1$1")]
+[name="Richele"]Oren è scappato, ma non si fa vedere e non dà notizie.
+[name="Richele"]Non hai anche tu un brutto presentimento?
+[charslot(slot = "m", name = "avg_1032_excu2_1#6$1")]
+[name="Federico"]Mm.
+[charslot(slot = "m", name = "avg_npc_372_1#5$1")]
+[name="Richele"]Non puoi cavartela solo con un “mm”…
+[name="Richele"]E poi c'è lei, amico col mantello. Un abitante qualunque non dovrebbe sapere tutte queste cose. Si può sapere chi è, lei?
+[charslot(slot = "m", name = "avg_npc_926_1#1$2")]
+[name="Gerald"]Diciamo il rappresentante dei cacciatori di qui, e anche guardia del corpo. Non fate caso a me.
+[charslot(slot = "m", name = "avg_1032_excu2_1#1$1")]
+[name="Federico"]…
+[charslot(slot = "m", name = "avg_npc_372_1#1$1")]
+[name="Richele"]E va bene, mm, per ora facciamo finta che sia così…
+[charslot(slot = "m", name = "avg_1032_excu2_1#10$1")]
+[name="Federico"]Lasciamo da parte la questione di Oren. Quanto all'inviata Lemuen, ho bisogno di una spiegazione plausibile.
+[name="Federico"]Per quale motivo il monastero limita i movimenti di un'inviata di Laterano venuta a prestare soccorso? In base alla sua risposta stabilirò come procedere.
+[charslot(slot = "m", name = "avg_npc_923_1#1$1")]
+[name="Vescovo del monastero"]…Se siete inviati di Laterano, dovreste entrambi conoscere la storia di questo monastero.
+[charslot(slot = "m", name = "avg_1032_excu2_1#1$1")]
+[name="Federico"]Limitatamente a quanto riportato nel fascicolo della missione.
+[charslot(slot = "m", name = "avg_npc_923_1#7$1")]
+[name="Vescovo del monastero"]Più di dieci anni fa… per sfuggire a una Catastrofe finimmo per errore in queste terre selvagge. Il combustibile si esaurì, e l'intero monastero rimase bloccato qui.
+[name="Vescovo del monastero"]Senza modo di comunicare con l'esterno, non ci restava che provare a coltivare da soli. Ma qui la terra è sempre stata povera, e oggi nei campi non cresce quasi più nulla.
+[name="Vescovo del monastero"]E non è tutto: le belve di queste lande, e i predoni, ancora più feroci delle belve, sono una minaccia enorme.
+[name="Vescovo del monastero"]Allora non avevamo scelta…
+[charslot(slot = "m", name = "avg_1032_excu2_1#1$1")]
+[name="Federico"]Per questo avete deciso di dare asilo ai vagabondi delle lande.
+[charslot(slot = "m", name = "avg_npc_926_1#6$2")]
+[name="Gerald"]…
+[charslot(slot = "m", name = "avg_npc_923_1#2$1")]
+[name="Vescovo del monastero"]“Dare asilo” è un'espressione troppo arrogante. No, noi non abbiamo dato asilo a nessuno.
+[charslot(slot = "m", name = "avg_npc_923_1#1$1")]
+[name="Vescovo del monastero"]Abbiamo soltanto accolto chi non aveva una casa. Per mille ragioni la gente perde il luogo a cui tornare: noi gliene abbiamo dato un altro.
+[charslot(slot = "m", name = "avg_npc_926_1#4$2")]
+[name="Gerald"]Stefano…
+[stopmusic(fadetime=2)]
+[charslot(slot = "m", name = "avg_1032_excu2_1#3$1")]
+[name="Federico"]Mi permetta di interromperla.
+[charslot(slot = "m", name = "avg_1032_excu2_1#1$1")]
+[name="Federico"]C'è una cosa che devo verificare.
+[charslot(slot = "m", name = "avg_npc_372_1#7$1")]
+[name="Richele"]Ehi, Federico, che cos'hai intenzione di fare…
+[dialog]
+[charslot(slot = "m", name = "avg_1032_excu2_1#1$1")]
+[Delay(time=1)]
+[playsound(key="$knifegore")]
+[PlaySound(key="$d_avg_ftrub", volume=0.9,delay=0.6)]
+[Blocker(a=0.6, r=1, g=1, b=1, fadetime=0.03, block=true)]
+[charslot(slot = "m",action="zoom", poszoom = "0.5,0.52", scale=1.05,duration = 0.3)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=false)]
+[charslot(duration=0.3)]
+[Delay(time=1)]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[charslot(slot = "m", name = "avg_npc_926_1#5$2")]
+[name="Gerald"]—! Fermo!
+[dialog]
+[playMusic(intro="$suspenseful_intro",key="$suspenseful_loop", volume=0.6)]
+[playsound(key="$d_avg_clothmovement", volume=0.7)]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=90, fadeout=true, block=false)]
+[charslot(slot = "m", name = "avg_npc_926_1#5$1",bstart=0.05,bend=0.13,duration=0.5)]
+[Delay(time=1.5)]
+[charslot(slot = "m", name = "avg_npc_923_1#10$1")]
+[name="Vescovo del monastero"]Signor esecutore! Ma che cosa fa!
+[charslot(slot = "m", name = "avg_1032_excu2_1#1$1")]
+[name="Federico"]Verifica completata.
+[dialog]
+[charslot]
+[charslot(slot = "m", name = "avg_npc_926_1#6$1",duration=1)]
+[Delay(time=2)]
+[name="Gerald"]…
+[charslot(slot = "m", name = "avg_npc_372_1#8$1")]
+[name="Richele"]Certo che anche tu fai delle cose assurde…
+[name="Richele"]Però, questa sì che è una scoperta. Signor vescovo, può spiegarci che cosa significa?
+[name="Richele"]Dentro un monastero di Laterano…
+[charslot(slot = "m", name = "avg_npc_372_1#5$1")]
+[name="Richele"]…come mai c'è un Sarkaz?
+[charslot(slot = "m", name = "avg_npc_923_1#7$1")]
+[name="Vescovo del monastero"]…
+[dialog]
+[charslot]
+[charslot(slot = "m", name = "avg_npc_926_1#1$1")]
+[name="Gerald"]…Questa poi…
+[charslot(slot = "m", name = "avg_1032_excu2_1#10$1")]
+[name="Federico"]Se è stato sgradevole per lei, posso scusarmi.
+[charslot(slot = "m", name = "avg_1032_excu2_1#1$1")]
+[name="Federico"]Lei chi è?
+[charslot(slot = "m", name = "avg_npc_926_1#1$1")]
+[name="Gerald"]Mi pare di averglielo già detto. Sono solo un cacciatore. Gerald, il cacciatore.
+[charslot(slot = "m", name = "avg_npc_926_1#4$1")]
+[name="Gerald"]…Peccato. A quanto pare non mi crede.
+[Dialog]
+[Blocker(a=0, r=0,g=0, b=0, fadetime=0, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=3, block=true)]
+[Image]
+[stopmusic(fadetime=2)]
+[charslot]
+[Image]
